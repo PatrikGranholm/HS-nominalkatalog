@@ -1,0 +1,82 @@
+export interface Box {
+  box: number;
+  range: string;
+  title: string;
+  dark_id: string;
+  manifest: string;
+  digitalt: string;
+  libris: string | null;
+  license: string | null;
+  cards: number;
+  ocr: number;
+}
+
+/** [x0, y0, x1, y1, text]; coordinates on a 0–1000 scale, null when unknown. */
+export type Block = [number | null, number | null, number | null, number | null, string];
+
+export interface Card {
+  id: string;
+  box: number;
+  seq: number;
+  canvas: string;
+  iiif: string;
+  width: number;
+  height: number;
+  ocr: { engine: string; model: string } | null;
+  heading?: string | null;
+  surname?: string | null;
+  forenames?: string | null;
+  dates?: string | null;
+  role?: string | null;
+  description?: string | null;
+  shelfmarks?: string[];
+  see?: string[];
+  marker?: string | null;
+  guide?: boolean;
+  text?: string;
+  blocks?: Block[];
+}
+
+export interface SearchDoc {
+  id: string;
+  h: string; // heading
+  s: string; // surname
+  d: string; // dates
+  m: string; // shelfmarks
+  t: string; // full text
+}
+
+const base = import.meta.env.BASE_URL;
+
+async function getJSON<T>(path: string): Promise<T> {
+  const r = await fetch(`${base}${path}`);
+  if (!r.ok) throw new Error(`${path}: HTTP ${r.status}`);
+  return r.json() as Promise<T>;
+}
+
+export const loadBoxes = () => getJSON<Box[]>("data/boxes.json");
+export const loadSearchDocs = () => getJSON<SearchDoc[]>("data/search.json");
+
+const boxCache = new Map<number, Promise<Card[]>>();
+
+export function loadBox(box: number): Promise<Card[]> {
+  let p = boxCache.get(box);
+  if (!p) {
+    p = getJSON<Card[]>(`data/cards/${String(box).padStart(2, "0")}.json`);
+    boxCache.set(box, p);
+    p.catch(() => boxCache.delete(box));
+  }
+  return p;
+}
+
+export async function loadCard(id: string): Promise<{ card: Card; cards: Card[] } | null> {
+  const box = Number(id.split("-")[0]);
+  if (!Number.isFinite(box)) return null;
+  const cards = await loadBox(box);
+  const card = cards.find((c) => c.id === id);
+  return card ? { card, cards } : null;
+}
+
+export const boxOf = (id: string) => Number(id.split("-")[0]);
+
+export const thumb = (c: Card, w = 400) => `${c.iiif}/full/${w},/0/default.jpg`;
