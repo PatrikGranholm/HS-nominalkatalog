@@ -138,6 +138,9 @@ so it is several times slower than vLLM:
 .venv/bin/python -m pipeline.evaluate report                    # eval/report.md
 ```
 
+`eval/gt/` holds 40 cards from boxes 1–2, drafted from the images and then checked by hand against the cards.
+The transcription conventions are in the docstring of `pipeline/evaluate.py`.
+
 `evaluate report` compares every result set under `data/ocr/` that covers all ground-truth cards. To compare
 another model, run `pipeline.ocr` on the sample with `--model`. LightOnOCR-3-1B (Mistral3-based) returned empty
 output with transformers 5.19 in the pilot and is not yet usable.

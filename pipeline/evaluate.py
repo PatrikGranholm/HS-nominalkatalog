@@ -5,7 +5,10 @@
 
 Ground truth lives in eval/gt/{id}.txt: the card text as typed, one
 paragraph per block separated by blank lines, letter-spaced names written
-normally ("Abell", not "A b e l l").
+normally ("Abell", not "A b e l l"). Words split at a line end are joined
+("insänt", not "in- sänt"); hyphens that belong to the word are kept.
+Handwriting is transcribed only when it adds something; faint duplicates
+of typed text are left out.
 """
 
 from __future__ import annotations
