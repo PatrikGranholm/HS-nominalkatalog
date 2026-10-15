@@ -1,0 +1,15 @@
+{
+ "id": "02-0261",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](748,93,914,158) A.552 a.\n\n![text](37,248,592,322) Anteckningsbok\n\n![text](37,361,999,551) [Anteckningsbok, innehållande religiös uppbygelse. Förf.okänd]. 8:o. 80 bl.från början, 2 från slutet, samt återst.större delen blanka bl.\n\n![text](31,779,236,849) 1960/25:2."
+}

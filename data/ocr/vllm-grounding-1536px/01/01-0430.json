@@ -1,0 +1,15 @@
+{
+ "id": "01-0430",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "seconds": 15.16,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](629,48,931,122) Vp 11d:1979/80:1\n\n![text](72,116,431,229) Ahlborn, Anders förf.\n\n![text](74,345,481,400) Samtalet med Leopardi.\n\n![text](72,677,950,748) Pjäshäfte Dramaten spelåret 1979/80. [Duplic.]\n\n![image](468,811,538,938) circular black stamp with vertical white line"
+}

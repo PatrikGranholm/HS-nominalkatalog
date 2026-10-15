@@ -1,0 +1,16 @@
+{
+ "id": "01-0053",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](757,25,928,101) * D.183.\n\n![text](46,247,200,311) A c t a\n\n![text](48,351,926,478) ad historiam Svecanam 1629-1740. Afskrift. från 1700-talet. - 4:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0714",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](532,51,836,122) Vp 11e:1970/71:8\n\n![text](51,135,798,204) A s p e n s t r ö m , Werner (1918- )\n\n![text](51,251,726,315) Se: Westerberg, Staffan. Gula Tassen"
+}

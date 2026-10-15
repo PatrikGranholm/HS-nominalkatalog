@@ -1,0 +1,15 @@
+{
+ "id": "02-0578",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/578",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,241,535,314) A r t z n e i j b u c h,\n\n![text](42,355,616,429) Se : Cratelius, Engelbertus."
+}

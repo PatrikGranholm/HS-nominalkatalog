@@ -1,0 +1,15 @@
+{
+ "id": "01-0651",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/651",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "seconds": 12.91,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![list](16,213,420,282)\n+ [ A l m l ö f, Knut ]\n\n![text](55,376,861,451) Se: [Wahlenberg, A.], Biographica. (I.v.1 a.)"
+}

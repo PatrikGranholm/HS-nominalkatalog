@@ -1,0 +1,15 @@
+{
+ "id": "02-0711",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](58,114,929,222) A s p, Pehr Olof von (1745-1808) minister, pol. o. nationalekonomisk skriftställare\n\n![text](58,283,856,342) Resepass för betjänten Fredric Hertman 1775\n\n![text](116,403,411,457) i: Autografsaml."
+}

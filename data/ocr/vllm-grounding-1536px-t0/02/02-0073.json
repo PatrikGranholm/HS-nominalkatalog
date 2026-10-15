@@ -1,0 +1,16 @@
+{
+ "id": "02-0073",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](35,232,575,302) Andersson, Gustaf\n\n![text](37,344,955,532) G. A:s brevsamling, som länge ansetts förkommen, är numera deponerad på Univ.Bibl. i Lund men skall tills vidare hållas förseglad."
+}

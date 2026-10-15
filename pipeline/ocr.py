@@ -31,7 +31,8 @@ DEFAULT_MODEL = "lightonai/LightOnOCR-3-0.8B"
 class LightOnOCR:
     engine = "lightonocr"
 
-    def __init__(self, model_id: str = DEFAULT_MODEL, grounding: bool = False, max_new_tokens: int = 512):
+    def __init__(self, model_id: str = DEFAULT_MODEL, grounding: bool = False, max_new_tokens: int = 512,
+                 temperature: float = 0.2):
         import torch
         # 0.8B/4B are Qwen3.5-based, 1B is Mistral3-based; the auto class handles both.
         from transformers import AutoModelForImageTextToText, AutoProcessor
@@ -40,6 +41,7 @@ class LightOnOCR:
         self.model_id = model_id
         self.prompt = "grounding" if grounding else ""
         self.max_new_tokens = max_new_tokens
+        self.temperature = temperature
         cuda = torch.cuda.is_available()
         self.device = torch.cuda.get_device_name(0) if cuda else "cpu"
         if not cuda:
@@ -65,7 +67,9 @@ class LightOnOCR:
         ).to(self.model.device)
         with self.torch.inference_mode():
             out = self.model.generate(
-                **inputs, max_new_tokens=self.max_new_tokens, do_sample=True, temperature=0.2,
+                **inputs, max_new_tokens=self.max_new_tokens,
+                # temperature 0 = greedy (deterministic) decoding
+                **({"do_sample": True, "temperature": self.temperature} if self.temperature > 0 else {"do_sample": False}),
                 # The model's generation_config ships with use_cache=False, which
                 # recomputes the whole prompt for every token (minutes per card on CPU).
                 use_cache=True,
@@ -78,12 +82,13 @@ class VLLM:
     device = "vllm"  # whatever GPU the server runs on
 
     def __init__(self, model_id: str = DEFAULT_MODEL, grounding: bool = False, max_new_tokens: int = 512,
-                 base_url: str | None = None):
+                 temperature: float = 0.2, base_url: str | None = None):
         from openai import OpenAI
 
         self.model_id = model_id
         self.prompt = "grounding" if grounding else ""
         self.max_new_tokens = max_new_tokens
+        self.temperature = temperature
         self.client = OpenAI(base_url=base_url or os.environ.get("VLLM_URL", "http://localhost:8000/v1"),
                              api_key=os.environ.get("VLLM_API_KEY", "EMPTY"))
 
@@ -94,12 +99,21 @@ class VLLM:
         content = [{"type": "image_url", "image_url": {"url": url}}]
         if self.prompt:
             content.append({"type": "text", "text": self.prompt})
-        r = self.client.chat.completions.create(
-            model=self.model_id,
-            messages=[{"role": "user", "content": content}],
-            max_tokens=self.max_new_tokens, temperature=0.2, top_p=0.9,
-        )
-        return r.choices[0].message.content or ""
+        def ask(temperature: float):
+            return self.client.chat.completions.create(
+                model=self.model_id,
+                messages=[{"role": "user", "content": content}],
+                max_tokens=self.max_new_tokens, temperature=temperature,
+                top_p=0.9 if temperature > 0 else 1.0,
+            ).choices[0]
+
+        choice = ask(self.temperature)
+        if choice.finish_reason == "length" and self.temperature == 0:
+            # Greedy decoding can get stuck repeating itself until the token
+            # limit; a little sampling usually breaks the loop.
+            print("token limit reached at temperature 0, retrying at 0.2", flush=True)
+            choice = ask(0.2)
+        return choice.message.content or ""
 
 
 class Tesseract:
@@ -143,6 +157,8 @@ def main() -> None:
     ap.add_argument("--limit", type=int, help="max cards per box")
     ap.add_argument("--grounding", action="store_true", help="also output bounding boxes")
     ap.add_argument("--max-new-tokens", type=int, default=512)
+    ap.add_argument("--temperature", type=float, default=0.2,
+                    help="sampling temperature (LightOn's recommendation); 0 = greedy, same output every run")
     ap.add_argument("--max-side", type=int, default=2048,
                     help="downscale so the longest side is at most this (fewer vision tokens, faster on CPU)")
     ap.add_argument("--tag", help="override output folder name (default derived from engine/model/max-side)")
@@ -178,7 +194,8 @@ def main() -> None:
         print("Inget att göra.")
         return
 
-    ocr = ENGINES[args.engine](model_id=model_id, grounding=args.grounding, max_new_tokens=args.max_new_tokens)
+    kwargs = {} if args.engine == "tesseract" else {"temperature": args.temperature}
+    ocr = ENGINES[args.engine](model_id=model_id, grounding=args.grounding, max_new_tokens=args.max_new_tokens, **kwargs)
     kb = KBClient(min_interval=0.5) if args.fetch else None
     lock = threading.Lock()
     stats = {"n": 0, "secs": 0.0, "t0": time.perf_counter()}
@@ -201,7 +218,8 @@ def main() -> None:
         secs = time.perf_counter() - t0
         write_json(ocr_path(tag, card), {
             "id": card["id"], "canvas": card["canvas"], "engine": ocr.engine, "model": model_id,
-            "device": ocr.device, "workers": args.workers, "grounding": args.grounding, "seconds": round(secs, 2),
+            "device": ocr.device, "workers": args.workers, "grounding": args.grounding,
+            "temperature": None if args.engine == "tesseract" else args.temperature, "seconds": round(secs, 2),
             "image_size": list(image.size), "text": text,
         })
         with lock:

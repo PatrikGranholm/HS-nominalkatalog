@@ -1,0 +1,15 @@
+{
+ "id": "02-0864",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/864",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "seconds": 1.55,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](51,117,892,284) Aurivillius, Per Fabian (1756-1829) biblioteksman, prof. i vitterhet\n\n![text](53,348,206,406) Autograf\n\n![text](111,463,407,514) i: Autografsaml."
+}

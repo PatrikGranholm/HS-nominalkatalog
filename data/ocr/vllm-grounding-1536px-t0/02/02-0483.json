@@ -1,0 +1,16 @@
+{
+ "id": "02-0483",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](75,122,946,239) Armfelt, Idaron Otto Reinhold (1753-1812) generaladjutant\n\n![text](75,290,930,406) Intyg rörande överadjutanten Carl Henric Klick 1788\n\n![text](132,468,426,524) i: Autografsaml."
+}

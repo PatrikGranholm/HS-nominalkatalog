@@ -1,0 +1,16 @@
+{
+ "id": "01-0523",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](75,111,957,227) Albedyhl, Gustaf Ernst (1655-1710) generallöjtnant\n\n![text](77,279,994,395) Resepass för baron Carl Gustaf Fröhlich, utfärdat 1706\n\n![text](137,454,433,509) i: Autografsaml.\n\n![text](78,786,214,858) 1951/38"
+}

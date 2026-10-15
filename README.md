@@ -41,9 +41,7 @@ Pipeline and app:
 
 ```bash
 python3 -m venv .venv
-.venv/bin/pip install -e '.[dev,eval]'
-.venv/bin/pip install torch torchvision    # CUDA build from PyPI
-.venv/bin/pip install 'transformers>=5.5.4' accelerate
+.venv/bin/pip install -e '.[ocr,vllm,dev,eval]'   # torch from PyPI includes CUDA
 
 .venv/bin/python -m pipeline.harvest                    # 52 boxes -> data/boxes.json, data/cards/*.json
 .venv/bin/python -m pipeline.fetch --box 1-2            # images -> cache/img/ (resumable)
@@ -68,79 +66,87 @@ SITE_URL=https://<user>.github.io/HS-nominalkatalog .venv/bin/python -m pipeline
 
 - **Model and mode:** `LightOnOCR-3-0.8B` in grounding mode at 1536 px. Grounding output gives one
   block per paragraph with coordinates (0–1000). These coordinates are used for parsing, for the
-  highlights in the viewer, and as `xywh` targets in the IIIF annotations.
+  highlights in the viewer, and as `xywh` targets in the IIIF annotations. Plain mode reads the text as well
+  but returns each card as a single line, so the fields can't be parsed (57% of surnames right instead of 98%).
+- **Temperature 0:** `--temperature 0` (greedy decoding) gives the same text on every run and scored best on the
+  ground truth. The default is 0.2, LightOn's recommendation. Greedy decoding can in rare cases loop until the
+  token limit; the vLLM engine then retries that card once at 0.2 and logs it.
 - **KV cache:** the model's `generation_config.json` has `use_cache: false`, which made generation
   about 10× slower. `ocr.py` forces `use_cache=True`.
-- **Result files:** stored per card in `data/ocr/{tag}/{box}/{id}.json`. Cards that already have a result are
-  skipped, so runs can be resumed. `--force` reruns them.
-- **CPU speed** (8 cores, float32), measured on the pilot. This is too slow for the whole catalogue (about 8 days):
+- **Number stamp:** cards in boxes 43–52 have an upside-down "box card" number stamp at the bottom, right of the
+  punch hole. The model reads it as a block of its own, and `parse.py` drops it.
+- **Result files:** stored per card in `data/ocr/{tag}/{box}/{id}.json`, with engine, model, device, temperature
+  and timing. Cards that already have a result are skipped, so runs can be resumed. `--force` reruns them.
+- **Speed:**
 
-  | max side | s/card | note |
+  | setup | s/card | full catalogue |
   |---|---|---|
-  | 1024 px | ~7 | loses detail ("J16:2" instead of "J. 16 : 2") |
-  | 1536 px | ~14 (~19 with grounding) | chosen setting |
-  | 2048 px | ~27 | |
+  | CPU, 8 cores, transformers (float32) | ~19 | ~8 days |
+  | RTX 3060, transformers (bf16), one card at a time | ~2.7 | ~26 h |
+  | RTX 3060, vLLM, 16 cards in parallel | ~0.2–0.5 | ~2–5 h |
+
+  On CPU, 1024 px was faster (~7 s) but lost detail ("J16:2" instead of "J. 16 : 2").
 
 ## Full run on a GPU (e.g. RTX 3060 12 GB)
 
-1. Install vLLM in the environment:
+1. **Images.** Either import them from a local copy of the scans (fast) or let step 4 download them from KB
+   (about 5 hours, throttled to 2 requests per second to avoid HTTP 429).
+
+   For a local copy, the folder needs one subfolder per box named `NN_…` (e.g. `01_A-Am`) holding the JPEGs under
+   the names KB published (`Nominal_20151207_070619_000001.jpg`); other folders are ignored. Each file is
+   checked against the pixel size in KB's manifest, scaled to 2048 px and saved in `cache/img/`. All 35,206
+   cards take a few minutes. Use the production files: in the published images boxes 47–52 are rotated 180°
+   from the original scans.
 
    ```bash
-   .venv/bin/pip install -e '.[vllm]' vllm
+   .venv/bin/python -m pipeline.fetch --box all --from-dir /path/to/Nominalkatalogen
    ```
 
-   vLLM pins its own torch version and publishes wheels only for some Python versions. If pip can't find a
-   wheel for the system Python, create the environment with an older Python instead, for example with
-   [uv](https://docs.astral.sh/uv/): `uv venv --python 3.12 .venv`, then reinstall.
-
-2. Start the model server (terminal 1). The 0.8B model needs about 2 GB; the rest of the memory is KV cache for batching:
+2. **Install vLLM** in an environment of its own, since it pins its own torch version:
 
    ```bash
-   .venv/bin/vllm serve lightonai/LightOnOCR-3-0.8B --trust-remote-code \
+   python3 -m venv .venv-vllm
+   .venv-vllm/bin/pip install vllm
+   ```
+
+   Tested with vLLM 0.31.0 on Python 3.14. If pip finds no wheel for your Python, create the environment with
+   an older one, e.g. with [uv](https://docs.astral.sh/uv/): `uv venv --python 3.12 .venv-vllm`.
+
+3. **Start the model server** (terminal 1). The 0.8B model needs about 2 GB; the rest of the memory is KV cache
+   for batching. Startup takes a minute or two.
+
+   ```bash
+   VLLM_USE_FLASHINFER_SAMPLER=0 .venv-vllm/bin/vllm serve lightonai/LightOnOCR-3-0.8B --trust-remote-code \
      --default-chat-template-kwargs '{"enable_thinking": false}' \
      --max-model-len 8192 --gpu-memory-utilization 0.85 --max-num-seqs 32 \
      --limit-mm-per-prompt '{"image": 1}'
    ```
 
-3. Run OCR (terminal 2). It fetches images from KB on the fly, sends 16 cards at a time and can be resumed:
+   `VLLM_USE_FLASHINFER_SAMPLER=0` makes vLLM use its own sampler. FlashInfer's sampler compiles code at
+   startup and fails without the CUDA compiler (`nvcc`), which the NVIDIA driver alone doesn't provide.
+
+4. **Run OCR** (terminal 2). It sends 16 cards at a time and can be stopped and resumed. Add `--fetch` if the
+   images aren't in `cache/img/` yet:
 
    ```bash
-   .venv/bin/python -m pipeline.ocr --engine vllm --workers 16 --fetch \
-     --box all --grounding --max-side 1536 --max-new-tokens 1024 \
+   .venv/bin/python -m pipeline.ocr --engine vllm --workers 16 --box all --grounding \
+     --max-side 1536 --max-new-tokens 1024 --temperature 0 \
      --tag LightOnOCR-3-0.8B-grounding-1536px
    ```
 
    The server address defaults to `http://localhost:8000/v1`; set `VLLM_URL` to use another one.
 
-4. Build the web data:
+5. **Build the web data:**
 
    ```bash
    .venv/bin/python -m pipeline.build
    ```
 
-The bottleneck is image downloads from KB, which are throttled to 2 per second to avoid HTTP 429. That makes a
-full run about 5 hours. To fetch images ahead of time, run `pipeline.fetch --box all` (its `--interval` option sets
-the delay between requests; lowering it risks 429 responses).
-
-### Images from a local copy of the scans
-
-If you have the scanned files, import them instead of downloading. The folder needs one subfolder per box named
-`NN_…` (e.g. `01_A-Am`) holding the JPEGs under the names KB published (`Nominal_20151207_070619_000001.jpg`);
-other folders are ignored. Each file is checked against the pixel size in KB's manifest, scaled to 2048 px and
-saved in `cache/img/`. All 35,206 cards take a few minutes:
+If vLLM won't run, the transformers engine also uses the GPU (bf16). It processes one card at a time, about
+2.7 s per card on the 3060:
 
 ```bash
-.venv/bin/python -m pipeline.fetch --box all --from-dir /path/to/Nominalkatalogen
-```
-
-Then run step 3 without `--fetch`. Use the production files: in the published images boxes 47–52 are rotated
-180° from the original scans.
-
-If vLLM won't install, the transformers engine also runs on the GPU (bf16). It processes one card at a time,
-so it is several times slower than vLLM:
-
-```bash
-.venv/bin/python -m pipeline.ocr --box all --fetch --grounding --max-side 1536 --max-new-tokens 1024
+.venv/bin/python -m pipeline.ocr --box all --grounding --max-side 1536 --max-new-tokens 1024 --temperature 0
 ```
 
 ## Evaluation

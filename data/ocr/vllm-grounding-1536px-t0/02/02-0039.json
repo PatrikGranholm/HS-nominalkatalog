@@ -1,0 +1,16 @@
+{
+ "id": "02-0039",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](801,21,942,112) Vo. 5a.\n\n![text](27,266,505,330) Ancora-Orden\n\n![text](29,376,968,705) Andora-ordens fundamental-statuter jämte insänt scriptum \"Rödt och svart. Resehågkomster samlade av M · \". 1 pf., fol. 8 bl. & 96 pag. sidor.\n\n![text](46,830,194,909) 1949/31"
+}

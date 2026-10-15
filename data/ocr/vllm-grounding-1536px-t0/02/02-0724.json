@@ -1,0 +1,16 @@
+{
+ "id": "02-0724",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/724",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](737,54,928,115) L 111:1-51\n\n![text](34,141,616,261) Asplund, Karl (1890-1978) förf., prof.\n\n![text](35,372,980,606) Karl Asplunds papper. Brev till och från Karl Asplund samt andra medlemmar av familjen, anteckningsböcker, manuskript, biographica, tidn.-urklipp m.m. [Se innehålls- och brevförteckning i realkat.]\n\n![text](35,803,337,871) acc. 1972/16, 53"
+}

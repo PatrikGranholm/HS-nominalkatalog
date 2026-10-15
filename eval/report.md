@@ -6,8 +6,14 @@ Tid = modellens sekunder per kort i respektive körning. Jämför bara tider fr�
 
 | Resultat | Kort | CER | WER | Efternamn rätt | Signum rätt | s/kort | Körning |
 |---|---:|---:|---:|---:|---:|---:|---|
+| vllm-grounding-1536px-t0 | 40 | 0.60% | 5.72% | 98% | 100% | 3.1 | vllm, vllm, 16 parallella |
 | LightOnOCR-3-0.8B-grounding-1536px | 40 | 0.63% | 5.72% | 98% | 100% | 40.4 | lightonocr, cpu |
+| vllm-grounding-1536px | 40 | 0.67% | 6.25% | 92% | 100% | 7.7 | vllm, vllm, 16 parallella |
+| vllm-plain-1536px | 40 | 0.71% | 6.91% | 57% | 70% | 2.5 | vllm, vllm, 16 parallella |
 
 ## Sämsta kort per resultat
 
 - **LightOnOCR-3-0.8B-grounding-1536px**: 02-0363 (3%), 01-0059 (3%), 02-0578 (2%), 02-0795 (2%), 02-0152 (2%)
+- **vllm-grounding-1536px**: 01-0799 (3%), 01-0059 (3%), 02-0717 (3%), 02-0578 (2%), 02-0795 (2%)
+- **vllm-grounding-1536px-t0**: 01-0059 (3%), 02-0578 (2%), 02-0795 (2%), 02-0152 (2%), 02-0630 (2%)
+- **vllm-plain-1536px**: 01-0059 (3%), 02-0363 (2%), 02-0578 (2%), 01-0242 (2%), 02-0795 (2%)

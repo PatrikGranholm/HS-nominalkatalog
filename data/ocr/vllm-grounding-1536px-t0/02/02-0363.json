@@ -1,0 +1,16 @@
+{
+ "id": "02-0363",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,190,701,267) [ Archenholtz, Johan ]\n\n![text](40,307,922,492) Se : Stråle, G.H.: Utkast till en biografi öfver hofrådet Johan Archenholtz. Koncept m.m. Fol. I.a. 18"
+}
