@@ -9,7 +9,7 @@ export function fold(s: string): string {
     .replace(/ø/g, "o")
     .replace(/œ/g, "oe")
     .replace(/ß/g, "ss")
-    .normalize("NFD")
+    .normalize("NFKD") // also "2ʳ" -> "2r", "ˣ" -> "x"
     .replace(/[̀-ͯ]/g, "");
 }
 
@@ -33,7 +33,17 @@ export function buildIndex(docs: SearchDoc[]): MiniSearch<SearchDoc> {
   return ms;
 }
 
-export type Field = "" | "person" | "plats" | "signum";
+export type Field = "" | "person" | "plats" | "organisation" | "verk" | "ovrigt" | "signum";
+
+/** Search modes, with the heading kind each one is limited to. */
+export const FIELDS: Record<Exclude<Field, "">, { label: string; kind?: string }> = {
+  person: { label: "Person", kind: "person" },
+  plats: { label: "Plats", kind: "place" },
+  organisation: { label: "Organisation", kind: "org" },
+  verk: { label: "Verk", kind: "work" },
+  ovrigt: { label: "Ämne/övrigt", kind: "other" },
+  signum: { label: "Signum" },
+};
 
 /** Letters and digits only, folded: "L 147:1" -> "l1471". */
 const compact = (s: string) => fold(s).replace(/[^\p{L}\p{N}]+/gu, "");
@@ -69,8 +79,9 @@ export function search(ms: MiniSearch<SearchDoc>, q: string, box?: number, field
     // name in the description or references.
     return tiered(ms, q, [{ fields: ["h", "s", "d"], keep: (r) => r.k === "person" }, { fields: ["n"] }], inBox, fuzzy);
   }
-  if (field === "plats") {
-    return tiered(ms, q, [{ fields: ["h"], keep: (r) => r.k === "place" }], inBox, fuzzy);
+  if (field === "plats" || field === "organisation" || field === "verk" || field === "ovrigt") {
+    const kind = FIELDS[field].kind;
+    return tiered(ms, q, [{ fields: ["h"], keep: (r) => r.k === kind }], inBox, fuzzy);
   }
   if (field === "signum") {
     // Shelfmarks must contain the query as typed, ignoring spaces and punctuation,

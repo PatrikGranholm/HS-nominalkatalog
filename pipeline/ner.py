@@ -10,8 +10,8 @@ Each entity is [label, text, score, start, end], with character offsets into
 the heading or body text (see card_texts). Entities are whole words
 ("max" aggregation), so a name is never cut off mid-word.
 
-"sha" identifies the OCR text the entities came from; cards whose OCR has
-changed since are redone. How the entities are used (heading type, mentioned
+"sha" identifies the parsed text the entities came from; cards whose OCR or
+parsing has changed since are redone. How the entities are used (heading type, mentioned
 names) is decided in pipeline/names.py, so those rules can change without
 running the model again.
 """
@@ -65,6 +65,8 @@ def main() -> None:
     def entities(texts: list[str]) -> list[list]:
         out = [[] for _ in texts]
         todo = [(i, t) for i, t in enumerate(texts) if t.strip()]
+        if not todo:
+            return out  # the pipeline refuses an empty batch
         for (i, _), ents in zip(todo, ner([t for _, t in todo], batch_size=args.batch_size)):
             out[i] = [[e["entity_group"], e["word"], round(float(e["score"]), 3), e["start"], e["end"]]
                       for e in ents]
@@ -77,12 +79,14 @@ def main() -> None:
             ocr = load_ocr(args.tag, card)
             if not ocr:
                 continue
-            sha = hashlib.sha1(ocr["text"].encode()).hexdigest()[:12]
+            texts = card_texts(ocr["text"])
+            if not texts:
+                continue
+            # of the parsed texts, so a parser change also redoes the card
+            sha = hashlib.sha1("\n".join(texts).encode()).hexdigest()[:12]
             if done.get(card["id"], {}).get("sha") == sha and not args.force:
                 continue
-            texts = card_texts(ocr["text"])
-            if texts:
-                todo.append((card["id"], sha, *texts))
+            todo.append((card["id"], sha, *texts))
         if not todo:
             continue
         heads = entities([t[2] for t in todo])

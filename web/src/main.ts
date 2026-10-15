@@ -1,7 +1,7 @@
 import "./style.css";
 import type MiniSearch from "minisearch";
 import { type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
-import { buildIndex, fold, queryTerms, search, type Field } from "./search";
+import { FIELDS, buildIndex, fold, queryTerms, search, type Field } from "./search";
 import { CardViewer } from "./viewer";
 
 const PAGE = 60;
@@ -70,7 +70,7 @@ function parseHash(): Route {
   return {
     q: p.get("q") ?? "",
     exact: p.get("exakt") === "1",
-    field: (["person", "plats", "signum"].includes(p.get("fält") ?? "") ? p.get("fält") : "") as Field,
+    field: (p.get("fält") ?? "") in FIELDS ? (p.get("fält") as Field) : "",
     box: Number.isFinite(box) && box > 0 ? box : null,
     card: p.get("kort"),
     page: Math.max(1, Number(p.get("sida")) || 1),
@@ -171,7 +171,7 @@ async function renderList(r: Route): Promise<void> {
     const cards = await cardsFor(slice);
     if (renderedList !== key) return;
     resultsEl.innerHTML = `
-      <p class="status">${hits.length.toLocaleString("sv")} träffar för <strong>${esc(r.q)}</strong>${r.field ? ` i ${r.field}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
+      <p class="status">${hits.length.toLocaleString("sv")} träffar för <strong>${esc(r.q)}</strong>${r.field ? ` i ${FIELDS[r.field].label.toLowerCase()}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
       ${hits.length ? `<ol class="result-list">${cards.map((c) => resultItem(c, r, terms)).join("")}</ol>` : `<p class="empty">Inga träffar. Prova en kortare sökning eller kontrollera stavningen – OCR-texten kan avvika från kortet.</p>`}
       ${pager(r, hits.length)}`;
   } else if (r.box) {
@@ -219,7 +219,7 @@ async function renderCard(r: Route): Promise<void> {
     ["Finns i", card.shelfmarks?.join(" ; ")],
     ["Se", card.see?.join(" ; ")],
   ];
-  const kinds = { person: "Person", place: "Plats", org: "Organisation", other: "Ämne/övrigt" };
+  const kinds = { person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt" };
   const mentions = card.mentions?.length
     ? `<dt>Nämnda personer</dt><dd>${card.mentions
         .map((n) => `<a href="${hashFor({ q: n, field: "person" })}">${highlight(n, terms)}</a>`)

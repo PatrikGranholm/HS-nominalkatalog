@@ -33,7 +33,7 @@ export interface Card {
   see?: string[];
   marker?: string | null;
   guide?: boolean;
-  kind?: "person" | "place" | "org" | "other" | null; // what the heading names
+  kind?: "person" | "place" | "org" | "work" | "other" | null; // what the heading names
   mentions?: string[]; // persons named in the description and references
   text?: string;
   blocks?: Block[];

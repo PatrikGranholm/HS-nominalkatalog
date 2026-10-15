@@ -26,7 +26,7 @@ def body_text(p: dict) -> str:
 
 
 def heading_kind(rec: dict, head: list | None) -> str:
-    """'person', 'place', 'org' or 'other'."""
+    """'person', 'place', 'org', 'work' (a title: "Codex Aureus", "Iliaden") or 'other'."""
     labels = [e[0] for e in head or []]
     catalogue_form = bool(rec.get("forenames") or rec.get("dates"))
     if catalogue_form and ("PER" in labels or not labels):
@@ -39,6 +39,8 @@ def heading_kind(rec: dict, head: list | None) -> str:
             return "place"
         if first == "ORG":
             return "org"
+        if first == "WRK":
+            return "work"
     return "person" if catalogue_form else "other"
 
 
