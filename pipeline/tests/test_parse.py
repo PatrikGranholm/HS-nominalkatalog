@@ -172,3 +172,10 @@ def test_latex_from_ocr():
 def test_stamp_in_latex_dropped():
     raw = "![title](29,247,340,312) Stenstil\n\n![text](700,800,870,880) $\\text{43 87}$"
     assert [b["text"] for b in parse(raw)["blocks"]] == ["Stenstil"]
+
+
+def test_short_heading_with_digit_is_not_a_shelfmark():
+    r = parse("![text](22,234,927,312) Codex Vaticanus lat. 5742\n\n![text](24,354,920,424) Se: Missale plenum.")
+    assert r["heading"] == "Codex Vaticanus lat. 5742" and r["shelfmarks"] == []
+    r = parse("![header](54,37,400,90) 1. Ep. A 2 a:1-11\n\n![title](30,200,600,260) Dalupproret 1743")
+    assert r["shelfmarks"] == ["1. Ep. A 2 a:1-11"] and r["heading"] == "Dalupproret 1743"

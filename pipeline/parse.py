@@ -152,14 +152,24 @@ def collapse_spaced(s: str) -> str:
 
 
 def is_corner_shelfmark(b: dict) -> bool:
-    """Shelfmark typed in the top-right corner, e.g. "Vp 11d:1965/66:42",
-    "* D.183.", "1982/124". Grounding marks it as a header at the top right;
-    in plain text it is a short first block with a digit and no "(" (headings
-    with life dates always have one)."""
-    if b["label"] == "header" and b["box"] and b["box"][0] >= 500 and b["box"][1] <= 200:
-        return True
+    """Shelfmark typed above the heading, usually in the top-right corner, e.g.
+    "Vp 11d:1965/66:42", "* D.183.", "1982/124", or a continuation card's
+    "1. Ep. A 2 a:1-11" at the top left. In plain text it is a short first
+    block with a digit and no "(" (headings with life dates always have one).
+    With grounding, the block's label and position decide: the model labels
+    shelfmarks header or page_number, while headings that happen to be short
+    and contain a digit ("Codex Vaticanus lat. 5742", "Dalupproret 1743")
+    come as title, list or text blocks further down."""
     t = b["text"]
-    return len(t) <= 25 and any(c.isdigit() for c in t) and "(" not in t
+    short = len(t) <= 25 and any(c.isdigit() for c in t) and "(" not in t
+    if not b["box"]:
+        return short
+    x0, y0 = b["box"][:2]
+    if b["label"] in ("header", "page_number", "header_image"):
+        return (x0 >= 500 and y0 <= 200) or short
+    if re.fullmatch(r"\d{1,2}\s*\.?", t):
+        return True  # continuation card number "1.", "2."
+    return b["label"] == "text" and y0 <= 130 and short
 
 
 def fold(s: str) -> str:
