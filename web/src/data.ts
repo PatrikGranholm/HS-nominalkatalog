@@ -33,6 +33,8 @@ export interface Card {
   see?: string[];
   marker?: string | null;
   guide?: boolean;
+  kind?: "person" | "place" | "org" | "other" | null; // what the heading names
+  mentions?: string[]; // persons named in the description and references
   text?: string;
   blocks?: Block[];
 }
@@ -43,6 +45,8 @@ export interface SearchDoc {
   s: string; // surname
   d: string; // dates
   m: string; // shelfmarks
+  k: string; // heading kind: person, place, org, other
+  n: string; // mentioned persons
   t: string; // full text
 }
 

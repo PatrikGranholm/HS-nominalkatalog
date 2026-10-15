@@ -67,7 +67,7 @@ function parseHash(): Route {
   const box = Number(p.get("låda") ?? p.get("lada"));
   return {
     q: p.get("q") ?? "",
-    field: (["person", "signum"].includes(p.get("fält") ?? "") ? p.get("fält") : "") as Field,
+    field: (["person", "plats", "signum"].includes(p.get("fält") ?? "") ? p.get("fält") : "") as Field,
     box: Number.isFinite(box) && box > 0 ? box : null,
     card: p.get("kort"),
     page: Math.max(1, Number(p.get("sida")) || 1),
@@ -77,7 +77,7 @@ function parseHash(): Route {
 function hashFor(r: Partial<Route>): string {
   const p = new URLSearchParams();
   if (r.q) p.set("q", r.q);
-  if (r.q && r.field) p.set("fält", r.field);
+  if (r.field) p.set("fält", r.field);
   if (r.box) p.set("låda", String(r.box));
   if (r.page && r.page > 1) p.set("sida", String(r.page));
   if (r.card) p.set("kort", r.card);
@@ -116,12 +116,15 @@ function resultItem(c: Card, r: Route, terms: string[]): string {
   const href = hashFor({ ...r, card: c.id });
   const meta = [c.dates, ...(c.shelfmarks ?? []).map((s) => `i: ${s}`)].filter(Boolean).join(" · ");
   const desc = c.description ?? c.text ?? "";
+  // Mentioned names that match the query; the description preview may cut them off.
+  const named = (c.mentions ?? []).filter((n) => n.split(/[^\p{L}\p{N}]+/u).some((w) => matches(fold(w), terms)));
   return `<li><a class="result${r.card === c.id ? " current" : ""}" href="${href}" data-id="${c.id}">
     <img loading="lazy" src="${thumb(c, 300)}" alt="" width="150" height="${Math.round((150 * c.height) / c.width)}" />
     <span class="result-body">
       <span class="result-heading">${highlight(cardTitle(c), terms)}</span>
       ${meta ? `<span class="result-meta">${highlight(meta, terms)}</span>` : ""}
       ${desc ? `<span class="result-desc">${highlight(desc.slice(0, 220), terms)}</span>` : ""}
+      ${named.length ? `<span class="result-named">Nämnd: ${named.map((n) => highlight(n, terms)).join(" ; ")}</span>` : ""}
       <span class="result-loc">${esc(boxLabel(c.box))}, kort ${c.seq}</span>
     </span></a></li>`;
 }
@@ -164,7 +167,7 @@ async function renderList(r: Route): Promise<void> {
     const cards = await cardsFor(slice);
     if (renderedList !== key) return;
     resultsEl.innerHTML = `
-      <p class="status">${hits.length.toLocaleString("sv")} träffar för <strong>${esc(r.q)}</strong>${r.field ? ` i ${r.field === "person" ? "person" : "signum"}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
+      <p class="status">${hits.length.toLocaleString("sv")} träffar för <strong>${esc(r.q)}</strong>${r.field ? ` i ${r.field}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
       ${hits.length ? `<ol class="result-list">${cards.map((c) => resultItem(c, r, terms)).join("")}</ol>` : `<p class="empty">Inga träffar. Prova en kortare sökning eller kontrollera stavningen – OCR-texten kan avvika från kortet.</p>`}
       ${pager(r, hits.length)}`;
   } else if (r.box) {
@@ -212,6 +215,12 @@ async function renderCard(r: Route): Promise<void> {
     ["Finns i", card.shelfmarks?.join(" ; ")],
     ["Se", card.see?.join(" ; ")],
   ];
+  const kinds = { person: "Person", place: "Plats", org: "Organisation", other: "Ämne/övrigt" };
+  const mentions = card.mentions?.length
+    ? `<dt>Nämnda personer</dt><dd>${card.mentions
+        .map((n) => `<a href="${hashFor({ q: n, field: "person" })}">${highlight(n, terms)}</a>`)
+        .join(" ; ")}</dd>`
+    : "";
 
   cardEl.hidden = false;
   mainEl.classList.add("has-card");
@@ -229,7 +238,7 @@ async function renderCard(r: Route): Promise<void> {
           ? `<dl class="fields">${fields
               .filter(([, v]) => v)
               .map(([k, v]) => `<dt>${k}</dt><dd>${highlight(v!, terms)}</dd>`)
-              .join("")}</dl>`
+              .join("")}${mentions}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""
       }
       ${
