@@ -30,3 +30,10 @@ def test_stray_space_joined_when_word_known():
     assert split_words("Missale Lin copense", vocab) == ["Lincopense"]
     assert split_words("Anckarsvär d, Michael", vocab) == ["Anckarsvärd"]
     assert split_words("brev och anteckningar", vocab) == []
+
+
+def test_works_are_not_mentioned_persons():
+    from pipeline.names import mentioned_names
+    rec = {"heading": "Skinberga kyrka", "description": None, "see": ["Missale Lincopense. Einhard, Vita Caroli Magni"]}
+    body = [["PER", "Missale Lincopense", 0.99, 4, 22], ["PER", "Einhard, Vita Caroli Magni", 0.95, 24, 50]]
+    assert mentioned_names(rec, body) == ["Einhard"]

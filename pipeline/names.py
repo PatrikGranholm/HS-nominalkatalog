@@ -90,6 +90,10 @@ def mentioned_names(rec: dict, body: list | None, forenames: set[str] = frozense
             continue
         # "fru Robert" -> "Robert": drop leading lower-case titles
         word = re.sub(r"^(?:[a-zåäö]+\s+)+", "", word)
+        # a work NER took for a person: "Missale Lincopense" goes, and
+        # "Einhard, Vita Caroli Magni" keeps its author
+        if WORK_RE.search(word):
+            word = word.split(",")[0] if "," in word and not WORK_RE.match(word.split(",")[0]) else ""
         name = clean_name(word)
         if not name or name in NOT_NAMES or (" " not in name and "," not in name and name in forenames):
             continue
