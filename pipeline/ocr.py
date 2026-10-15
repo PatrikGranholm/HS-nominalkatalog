@@ -15,6 +15,7 @@ import argparse
 import base64
 import io
 import os
+import re
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
@@ -26,6 +27,16 @@ from pipeline.fetch import SIZE, image_path
 from pipeline.kbapi import DATA, KBClient, box_selection, load_cards, read_json, write_json
 
 DEFAULT_MODEL = "lightonai/LightOnOCR-3-0.8B"
+# Image sizes to retry at when a result is empty or ends in a repetition loop.
+# At 1536 px in grounding mode the model returns nothing for some cards
+# (e.g. 04-0395) that read fine at 1280 or 2048 px.
+FALLBACK_SIDES = (1280, 2048)
+LOOP_RE = re.compile(r"(\S.{0,30}?)(?:\s*\1){9,}\s*$", re.S)
+
+
+def failed(text: str) -> bool:
+    """Empty, or ends with the same short piece repeated ten times or more."""
+    return not text.strip() or bool(LOOP_RE.search(text.strip()))
 
 
 class LightOnOCR:
@@ -108,10 +119,11 @@ class VLLM:
             ).choices[0]
 
         choice = ask(self.temperature)
-        if choice.finish_reason == "length" and self.temperature == 0:
+        if self.temperature == 0 and (choice.finish_reason == "length" or not (choice.message.content or "").strip()):
             # Greedy decoding can get stuck repeating itself until the token
-            # limit; a little sampling usually breaks the loop.
-            print("token limit reached at temperature 0, retrying at 0.2", flush=True)
+            # limit, or return nothing for a card that has text; a little
+            # sampling usually gets past both.
+            print(f"{choice.finish_reason or 'empty'} at temperature 0, retrying at 0.2", flush=True)
             choice = ask(0.2)
         return choice.message.content or ""
 
@@ -211,16 +223,28 @@ def main() -> None:
             tmp = img_file.with_suffix(f".{threading.get_ident()}.tmp")
             tmp.write_bytes(r.content)
             tmp.replace(img_file)
-        image = Image.open(img_file).convert("RGB")
+        original = Image.open(img_file).convert("RGB")
+        image = original.copy()
         image.thumbnail((args.max_side, args.max_side))
         t0 = time.perf_counter()
         text = ocr.transcribe(image)
+        fallback = None
+        for side in FALLBACK_SIDES if failed(text) and ocr.engine != "tesseract" else ():
+            if side == args.max_side:
+                continue
+            image = original.copy()
+            image.thumbnail((side, side))
+            text, fallback = ocr.transcribe(image), side
+            if not failed(text):
+                break
+        if fallback:
+            print(f"{card['id']}: tom eller loop, {'ok' if not failed(text) else 'fortfarande fel'} vid {fallback} px", flush=True)
         secs = time.perf_counter() - t0
         write_json(ocr_path(tag, card), {
             "id": card["id"], "canvas": card["canvas"], "engine": ocr.engine, "model": model_id,
             "device": ocr.device, "workers": args.workers, "grounding": args.grounding,
             "temperature": None if args.engine == "tesseract" else args.temperature, "seconds": round(secs, 2),
-            "image_size": list(image.size), "text": text,
+            "image_size": list(image.size), **({"fallback_side": fallback} if fallback else {}), "text": text,
         })
         with lock:
             stats["n"] += 1
