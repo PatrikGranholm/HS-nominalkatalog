@@ -1,4 +1,4 @@
-from pipeline.parse import collapse_spaced, fold, parse
+from pipeline.parse import collapse_spaced, fold, parse, split_blocks
 
 AAKJAER = """\
 A a k j ae r, Jeppe (1866-1930)
@@ -179,3 +179,48 @@ def test_short_heading_with_digit_is_not_a_shelfmark():
     assert r["heading"] == "Codex Vaticanus lat. 5742" and r["shelfmarks"] == []
     r = parse("![header](54,37,400,90) 1. Ep. A 2 a:1-11\n\n![title](30,200,600,260) Dalupproret 1743")
     assert r["shelfmarks"] == ["1. Ep. A 2 a:1-11"] and r["heading"] == "Dalupproret 1743"
+
+
+def test_block_label_variants():
+    raw = ("![text](40,181,999,251) Kramer, Joachim 1-5. 1 ![text+](164,431,1000,494) Brev.\n\n"
+           "![footer_image](464,831,533,948) black circular stamp with vertical white line\n\n"
+           '![header_image](701,33,900,90) stamp "J.e. 2 h"')
+    assert [b["text"] for b in split_blocks(raw)] == ["Kramer, Joachim 1-5. 1", "Brev.", "J.e. 2 h"]
+
+
+def test_shelfmark_on_its_own_line():
+    r = parse("![text](30,200,600,260) Anckarström, Jacob Johan\n\n![text](30,300,600,360) Se: Anckarström\n\n![text](30,400,300,450) D 1020 c")
+    assert r["shelfmarks"] == ["D 1020 c"]
+    assert parse("![title](30,200,600,260) Stenstil\n\n![text](30,300,600,360) Brev 1758")["shelfmarks"] == []
+
+
+def test_shelfmark_after_each_work():
+    raw = ("![title](27,247,833,319) Riksdagsanteckningar\n\n"
+           "![text](29,362,974,539) Se: Lanærus, A.: Utdrag 1792.- i: Wåhlin, Chr.: Anteckn. 1812. D.1059:3\n\n"
+           "![text](31,651,981,830) \" : Wåhlin, Chr.: Anteckningar vid 1809 och 1818 års riksdagar.D.1059: 1-4.")
+    assert parse(raw)["shelfmarks"][-1] == "D.1059: 1-4"
+    assert parse("![title](1,200,500,260) Sevelin\n\n![text](1,300,900,360) Brev 1 Vol. 4:o")["shelfmarks"] == []
+    assert parse("![title](1,200,500,260) Sevelin\n\n![text](1,300,900,360) Se : Sevelin, P.E. 1823")["shelfmarks"] == []
+    assert parse("![title](1,200,500,260) X\n\n![text](1,300,900,360) Afskrifter. = Engestr. C.XII.1.6.")["shelfmarks"] == ["Engestr. C.XII.1.6"]
+
+
+def test_shelfmark_lists_split():
+    from pipeline.parse import split_shelf_list
+    assert split_shelf_list("D. 1034, 1035") == ["D. 1034", "D. 1035"]
+    assert split_shelf_list("B. 63, 67") == ["B. 63", "B. 67"]
+    assert split_shelf_list("Engestr. B.VI.2,35") == ["Engestr. B.VI.2,35"]
+    assert split_shelf_list("L 70:57") == ["L 70:57"]
+    r = parse("![title](1,200,500,260) Sveaborg .\n\n![text](1,300,900,360) Se: Hausswolff, Journal 1808. 4:o.Orig. D. 1034, 1035.")
+    assert r["shelfmarks"] == ["D. 1034", "D. 1035"]
+
+
+def test_space_before_shelfmark_dot():
+    r = parse("![text](27,187,481,259) Koskinen, Yrjö\n\n![text](27,297,985,377) Se: Forssman, G.Z., Om...Sprengtporten. $^{\\text{D}}$ .1017.")
+    assert r["shelfmarks"] == ["D.1017"]
+
+
+def test_latex_thin_spaces():
+    from pipeline.parse import latex_to_text
+    assert latex_to_text("$\\mathcal{A} \\, n \\, s \\, s \\, a$") == "A   n   s   s   a"
+    assert parse("![text](31,217,770,292) $\\mathcal{A} \\, n \\, s \\, s \\, a \\, g \\, a$")["heading"] == "Anssaga"
+    assert latex_to_text("$\\mathcal{A} n s \\ s a g a \\ b o g s v e i g i s$") == "Ans saga bogsveigis"

@@ -25,7 +25,12 @@ from __future__ import annotations
 import re
 import unicodedata
 
-BLOCK_RE = re.compile(r"^!\[(\w+)\]\((\d+),(\d+),(\d+),(\d+)\)\s*(.*)$")
+# Labels may end in "+" ("text+", "list+"), apparently a block continuing another.
+BLOCK_RE = re.compile(r"^!\[(\w+)\+?\]\((\d+),(\d+),(\d+),(\d+)\)\s*(.*)$")
+# A block start the model put on the same line as the previous block's text.
+INLINE_BLOCK_RE = re.compile(r"[ \t]*(?=!\[\w+\+?\]\(\d+,\d+,\d+,\d+\))")
+# Image blocks with a shelfmark come with a description: 'stamp "15-16"'.
+DESCRIBED_RE = re.compile(r'^(?:stamp|handwritten|printed|typed)\s+"?(.*?)"?$', re.I)
 # Markup LightOnOCR may emit (markdown headings, emphasis, html tags).
 # Leading "* " / "- " are kept: typed asterisks occur in shelfmarks ("* D.183.").
 MD_RE = re.compile(r"^\s*#{1,6}\s+|\*\*|__|</?[a-z][^>]*>", re.M)
@@ -34,13 +39,40 @@ SPACED_RE = re.compile(r"(?<![\w])((?:[^\W\d_]{1,2} ){2,}[^\W\d_]{1,2})(?![\w])"
 DATES_RE = re.compile(r"\(\s*([^()]*?\d{3,4}[^()]*?)\s*\)")
 SHELF_RE = re.compile(r"(?:^|(?<=\s))i\s*[:;]\s*(\S.*?)\s*$", re.M)
 SEE_RE = re.compile(r"(?:^|(?<=\s))Se(?: även| också)?\s*(?::\s*|\s+)(\S.*?)\s*$", re.M)
+# A block that is nothing but a shelfmark, typed on its own line below the
+# description instead of after "i:": "D 1020 c", "L 70:57", "F.1.9:2.", "A. 177."
+SHELF_ONLY_RE = re.compile(r"\*?\s*[A-ZÅÄÖ][A-Za-zåäö]{0,2}\.?\s?\d+(?:\s?[a-z])?(?:[:.,]\s?\d+[a-z]?)*(?:\s?[a-z])?\.?")
+# A shelfmark at the end of a block, after the work it belongs to: "... riksd.
+# 1812. D.1059:3", "... Ep. L. 18: 1-8.", "= Engestr. C.XII.1.6." Not formats
+# or dates ("1 Vol. 4:o", "Jan. 1758") or a year after initials ("P.E. 1823").
+_NUM = r"\d+[a-z]?(?:\s?[:.,]\s?\d+[a-z]?(?:\s?[-–]\s?\d+)?)*(?:\s?[a-z]\b)?"
+END_SHELF_RE = re.compile(
+    r"(?:^|[\s.(=])("
+    r"Engestr\s?\.\s?[A-Z]\.\s?[IVXL]+\.\s?" + _NUM +
+    r"|(?:Ep\.\s?)?\*?\s?(?<![A-ZÅÄÖ]\.)"
+    r"(?!(?:Vol|Fol|Lit|Orig|Pag|Perg|Papp|Nr|No|Bl|Dat|Tr|Uppl|Jan|Febr?|Mar|Apr|Jun|Jul|Aug|Sept?|Okt|Oct|Nov|Dec)\b)"
+    r"[A-ZÅÄÖ][A-Za-zåäö]{0,2}\.\s?" + _NUM +
+    r")\.?\s*$")
+# "D. 1034, 1035" is two shelfmarks, D. 1034 and D. 1035. Only simple series
+# (a few letters and a full stop), not "Engestr. B.VI.2,35", whose comma is
+# part of one shelfmark.
+SHELF_LIST_RE = re.compile(r"(\*?\s?[A-ZÅÄÖ][A-Za-zåäö]{0,2}\.\s?)(\d+\s?[a-z]?(?:\s?,\s?\d+\s?[a-z]?)+)")
+
+
+def split_shelf_list(s: str) -> list[str]:
+    m = SHELF_LIST_RE.fullmatch(s)
+    if not m:
+        return [s]
+    return [m[1] + n.strip() for n in m[2].split(",")]
+
+
 GUIDE_RE = re.compile(r"^\s*(START|SLUT|STOP)\b", re.I)
 # Corner mark (⌊ read as L/|/[) or "+" before a heading, followed by a spaced
 # surname or a bracketed name.
 MARKER_RE = re.compile(r"^\s*(?:([L⌊|+])\s+(?=(?:[^\W\d_]{1,2} ){2,}|\[)|(\+)\s*(?=\[))")
 # Grounding labels that describe non-text regions (e.g. the punch hole,
 # which the model reports as "black circular stamp ...").
-NON_TEXT = {"image", "figure", "picture", "chart", "photo", "logo", "stamp"}
+NON_TEXT = {"image", "footer_image", "figure", "picture", "chart", "photo", "logo", "stamp"}
 # Boxes 43-52 have an upside-down "box  card" number stamp ("43 064") at the
 # bottom, right of the punch hole. LightOnOCR reads it as its own block, often
 # with upside-down digits taken for letters ("891 44", "LbO Lb").
@@ -62,6 +94,7 @@ def split_blocks(raw: str) -> list[dict]:
     """Split OCR output into blocks; plain (non-grounding) text becomes
     paragraph blocks without boxes."""
     raw = unicodedata.normalize("NFC", raw).replace(" ", " ")
+    raw = INLINE_BLOCK_RE.sub("\n\n", raw)
     blocks: list[dict] = []
     for chunk in re.split(r"\n\s*\n", raw.strip()):
         chunk = chunk.strip()
@@ -74,6 +107,8 @@ def split_blocks(raw: str) -> list[dict]:
                 continue
             rest = chunk.splitlines()[1:]
             text = "\n".join([first, *rest]).strip()
+            if label == "header_image":
+                text = DESCRIBED_RE.sub(r"\1", text)
             box = [int(x0), int(y0), int(x1), int(y1)]
             if is_stamp(box, clean(text)):
                 continue
@@ -103,7 +138,7 @@ LATEX_SYMBOLS = {
     "iota": "ι", "lambda": "λ", "nu": "ν", "pi": "π", "varphi": "φ", "chi": "χ",
 }
 FRACTIONS = {("1", "2"): "½", ("1", "4"): "¼", ("3", "4"): "¾", ("1", "3"): "⅓", ("2", "3"): "⅔"}
-MATH_RE = re.compile(r"\$([^$\n]{1,80})\$")
+MATH_RE = re.compile(r"\$([^$\n]{1,300})\$")
 WRAPPER_RE = re.compile(r"\\(?:text|textbf|textit|math[a-z]*|underline|overline|boxed|bar|dot|tilde|check|acute)"
                         r"\s*\{([^{}]*)\}")
 
@@ -119,6 +154,13 @@ def latex_to_text(text: str) -> str:
 
     def convert(m: re.Match) -> str:
         s = m.group(1)
+        # Letter-spaced text typeset as maths with "\\ " between words:
+        # "$\\mathcal{A} n s \\ s a g a \\ b o g s$" -> "Ans saga bogs".
+        if "\\ " in s:
+            plain = WRAPPER_RE.sub(r"\1", s)
+            letters = plain.replace("\\ ", " ").split()
+            if len(letters) >= 6 and sum(len(t) == 1 for t in letters) / len(letters) > 0.8:
+                return " ".join("".join(w.split()) for w in plain.split("\\ "))
         for _ in range(3):  # nested wrappers: "^{\\text{D.}}"
             s = WRAPPER_RE.sub(r"\1", s)
         s = re.sub(r"\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}",
@@ -129,6 +171,7 @@ def latex_to_text(text: str) -> str:
         s = re.sub(r"\^\{([^{}]*)\}|\^(\w)", lambda u: superscript((u[1] or u[2]).strip()), s)
         s = re.sub(r"_\{([^{}]*)\}|_(\w)", lambda u: u[1] or u[2], s)
         s = re.sub(r"\\(begin|end)\s*\{[^{}]*\}", "", s)
+        s = re.sub(r"\\[,;:! ]", " ", s)  # LaTeX spacing: letter-spaced headings come as "A \\, n \\, s"
         s = re.sub(r"\\([A-Za-z]+)", lambda c: LATEX_SYMBOLS.get(c[1], ""), s)
         return s.replace("{", "").replace("}", "")
 
@@ -139,8 +182,13 @@ def latex_to_text(text: str) -> str:
     return text
 
 
+# "D .1017", "X . 817": a space before a shelfmark's full stop, mostly where
+# the OCR went through LaTeX ("$^{\\text{D}}$ .1017").
+SPACED_DOT_RE = re.compile(r"\b([A-ZÅÄÖ][a-zåäö]{0,2}) \.(?=\s?\d)")
+
+
 def clean(text: str) -> str:
-    text = MD_RE.sub("", latex_to_text(text))
+    text = SPACED_DOT_RE.sub(r"\1.", MD_RE.sub("", latex_to_text(text)))
     return "\n".join(" ".join(ln.split()) for ln in text.splitlines()).strip()
 
 
@@ -201,10 +249,23 @@ def parse(raw: str) -> dict:
         if not texts and len(blocks) > 1 and is_corner_shelfmark(b):
             rec["shelfmarks"].append(t.rstrip(".,"))
             continue
+        if texts and SHELF_ONLY_RE.fullmatch(t):
+            rec["shelfmarks"].append(t.rstrip(".,"))
+            continue
         rec["shelfmarks"] += [m.group(1).rstrip(".,") for m in SHELF_RE.finditer(t)]
         t = SHELF_RE.sub("", t).strip()
         if t:
             texts.append(t)
+
+    # shelfmarks typed after each work in the description or references
+    have = "".join(rec["shelfmarks"]).replace(" ", "")
+    for t in texts[1:]:
+        m = END_SHELF_RE.search(" ".join(t.split()))
+        if m and m.group(1).replace(" ", "") not in have:
+            rec["shelfmarks"].append(m.group(1).strip())
+            have += m.group(1).replace(" ", "")
+
+    rec["shelfmarks"] = [s for sm in rec["shelfmarks"] for s in split_shelf_list(sm)]
 
     heading_raw = " ".join(texts[0].split()) if texts else ""
     body = texts[1:]
