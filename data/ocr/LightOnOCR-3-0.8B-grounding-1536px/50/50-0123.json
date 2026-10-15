@@ -1,0 +1,16 @@
+{
+ "id": "50-0123",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](788,51,911,121) I v 16\n\n![text](53,161,816,237) [ W e l l i n g k, Mauritz (1651-1727) ]\n\n![text](51,285,853,404) Stråle, G.H., Utkast till en biografi öfver Riksrådet Grefve Mauritz Wellingk.\n\n![text](52,404,225,464) Orig. 4:0\n\n![text](704,801,876,875) ZZL 05"
+}

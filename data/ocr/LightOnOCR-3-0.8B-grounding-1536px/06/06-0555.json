@@ -1,0 +1,16 @@
+{
+ "id": "06-0555",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/555",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](100,133,958,202) [B r o d i n u s, Johannes (1619-1680) biskop]\n\n![text](99,242,846,312) Adlerstedt, Carl (1655-1737) kommerseråd\n\n![text](99,357,958,537) Inlaga till Åbo hovrätt i ekonomisk tvist mellan brukspatron Jacob Zeijell och biskopen Johannes Brodini arvingar, 1708\n\n![text](156,592,455,649) i: Autografsaml."
+}

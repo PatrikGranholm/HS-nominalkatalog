@@ -1,0 +1,16 @@
+{
+ "id": "19-0559",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](703,23,857,80) F d 10 b\n\n![text](32,129,948,252) H i e r t a, Per Gustaf Abraham (1864–1924) godsägare, bibliofil\n\n![text](33,304,986,430) Har ägt Sophocles, Tragoediae Sophoclis ... Antverpiae 1570."
+}

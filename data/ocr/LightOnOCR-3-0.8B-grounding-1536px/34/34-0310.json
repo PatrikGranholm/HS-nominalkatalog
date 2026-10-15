@@ -1,0 +1,16 @@
+{
+ "id": "34-0310",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](29,249,485,312) Ottonis, Ericus\n\n![text](28,358,999,484) Een liten underwisning hvadan messa hafwer sitt ursprung ... Afskr.\n\n![text](214,525,603,596) Rålamb. 8:o N:o 15."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0347",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/347",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](798,22,968,104) $\\times$ D. 725.\n\n![text](29,248,425,314) Rålamb, Claes\n\n![text](29,357,931,483) Om 1680 åhrs riksdagz ährender ... och stora commissionen."
+}

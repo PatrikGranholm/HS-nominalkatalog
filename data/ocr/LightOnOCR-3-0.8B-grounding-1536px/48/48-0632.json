@@ -1,0 +1,16 @@
+{
+ "id": "48-0632",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/632",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,239,790,311) Uppsala Universitet\n\n![text](19,352,953,476) Handlingar rör. Uppsala Academie. Privilegier m.m. Afskr.\n\n![text](227,527,616,592) Engestr. B.IX.1.35.\n\n![footer](705,806,877,877) LC9 87"
+}

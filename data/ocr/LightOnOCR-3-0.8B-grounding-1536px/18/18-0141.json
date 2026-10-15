@@ -1,0 +1,16 @@
+{
+ "id": "18-0141",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,182,355,247) Hammar, O\n\n![text](40,293,996,503) Minne af Carl XIII, uppläst i Gustafs loge i Carlskrona 26 apr. 1818. Tillägn. A.S.Rålamb.- = Rålamb. 4:o.,nr. 175."
+}

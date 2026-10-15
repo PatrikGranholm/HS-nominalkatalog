@@ -1,0 +1,16 @@
+{
+ "id": "11-0403",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](627,22,912,90) Kempes autogr.\n\n![text](40,240,870,312) Ehrensvärd, Augustin (1710-1772)\n\n![text](40,352,994,535) Ödmukt Memorial [till statskontoret ang. spisordning vid militärtransport till Stralsund] dat.8 juli 1857. Fol. 3 beskr.bl."
+}

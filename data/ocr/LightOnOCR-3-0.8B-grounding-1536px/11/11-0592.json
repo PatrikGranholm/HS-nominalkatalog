@@ -1,0 +1,16 @@
+{
+ "id": "11-0592",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](125,201,350,263) Ekebyborna.\n\n![text](125,314,349,372) Gravskrift.\n\n![text](124,421,774,490) F.b.14. J.Messenius.Collectanea."
+}

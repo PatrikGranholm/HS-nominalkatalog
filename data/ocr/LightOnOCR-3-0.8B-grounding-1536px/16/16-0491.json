@@ -1,0 +1,16 @@
+{
+ "id": "16-0491",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/491",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](55,198,525,261) Gustaf II Adolf\n\n![text](54,374,997,551) Afskrift utaf den stormäktige konungens, konung Gustavi Adolphi bref til Sweriges rikes råd dat. Golnow d. 4 december år 1630.\n\n![text](274,599,636,667) I: V.s.33 a (nr 29)."
+}

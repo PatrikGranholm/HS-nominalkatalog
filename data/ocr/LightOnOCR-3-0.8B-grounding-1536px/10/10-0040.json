@@ -1,0 +1,16 @@
+{
+ "id": "10-0040",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,133,475,205) [D i l l i n g, jägare]\n\n![text](45,244,916,367) Fleetwood, Carl Mårten (1703-1751) hovmarskalk, landshövding\n\n![text](46,421,845,540) Anhållan om resepass för jägarna Brauns och Dilling, 1733\n\n![text](103,597,398,652) i: Autografsaml."
+}

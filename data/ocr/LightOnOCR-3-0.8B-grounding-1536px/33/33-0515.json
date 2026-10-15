@@ -1,0 +1,16 @@
+{
+ "id": "33-0515",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.56,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,247,385,321) Nå gonting\n\n![text](28,364,601,433) Någonting för nervösa fruar.\n\n![text](90,451,461,514) Se: Fredrikson, G.\n\n![text](762,439,994,518) V.p. 185 a."
+}

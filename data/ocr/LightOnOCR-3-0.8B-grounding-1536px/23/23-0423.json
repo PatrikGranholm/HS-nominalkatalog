@@ -1,0 +1,16 @@
+{
+ "id": "23-0423",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](792,0,925,107) Autogr. Sv.\n\n![text](31,97,912,174) Kjellgren, Josef (1907–48) förf. Böcker\n\n![text](35,214,722,287) Nya äventyr i skärgården. Sthlm 1942.\n\n![text](35,325,775,400) Med lång egenh. dedikation till \"Russe\"."
+}

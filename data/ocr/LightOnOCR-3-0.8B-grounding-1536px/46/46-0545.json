@@ -1,0 +1,16 @@
+{
+ "id": "46-0545",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](54,81,505,222) T a l m u d, babylonisk Hebreiskt fragment.\n\n![text](57,446,487,503) i X94. Se realkatalogen\n\n![page_number](709,804,882,879) 46 543"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0131",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](769,52,923,119) X.551:5\n\n![text](38,221,614,289) Andrée, Salomon August\n\n![text](38,336,978,461) Tredje duvposten från Andrées polarexpedition, utsänd den 13 juli 1897 kl. 12.30 e.m."
+}

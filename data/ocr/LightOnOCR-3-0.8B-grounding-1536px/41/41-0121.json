@@ -1,0 +1,16 @@
+{
+ "id": "41-0121",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](790,42,1000,102) I s 11:2:22\n\n![text](31,117,927,246) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](33,269,518,390) Konstens gång genom tiden. 19 blad fol."
+}

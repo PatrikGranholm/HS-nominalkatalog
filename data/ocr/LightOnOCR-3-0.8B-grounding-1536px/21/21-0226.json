@@ -1,0 +1,16 @@
+{
+ "id": "21-0226",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](792,22,942,92) Vr. 29.\n\n![header](722,101,961,158) saken 19.8.1926\n\n![text](41,209,516,274) Ivan Lejonriddaren\n\n![text](39,324,940,499) Nysvensk trans-scription från 1600-talet efter medeltidshandskriften i Cod.Verelianus.- 1 häfte Fol."
+}

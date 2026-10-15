@@ -1,0 +1,16 @@
+{
+ "id": "16-0021",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](631,57,918,124) Kempes autogr.\n\n![text](42,250,857,374) Graffman, Carl Samuel (1802–1862) målare\n\n![text](44,424,953,547) [Utkast till bemötande av Aftonbladsartikel]. [Odat.] Tv.16:0. 1 bl."
+}

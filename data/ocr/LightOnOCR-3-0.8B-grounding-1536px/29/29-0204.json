@@ -1,0 +1,16 @@
+{
+ "id": "29-0204",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](531,57,859,122) Vp11e:1998/99:17\n\n![text](100,172,635,237) Lugn, Kristina (1948- )\n\n![text](99,404,914,574) Lugn bara Lugn. Dikter av Kristina Lugn. Sammanställda av Agneta Ehrensvärd och Marika Lindström för Soppteatern. 1999.\n\n![text](20,657,981,719) Pjäspjäshäfte Stockholms Stadsteater. (Duplic.)"
+}

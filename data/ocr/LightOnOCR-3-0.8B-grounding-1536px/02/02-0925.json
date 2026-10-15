@@ -1,0 +1,16 @@
+{
+ "id": "02-0925",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/925",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.72,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](714,37,959,102) i: Vt.128:1.\n\n![text](37,207,694,276) Axelsson, Andreas m.fl.\n\n![text](38,322,612,390) Verser till A-,m.fl. - Fol."
+}

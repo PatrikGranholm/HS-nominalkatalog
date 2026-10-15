@@ -1,0 +1,16 @@
+{
+ "id": "19-0259",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](100,96,494,153) Helander-Fougstedt, Maj\n\n![text](100,207,546,271) g.m. Erik Wessel-Fougstedt\n\n![text](100,314,524,371) Brev till och från M.H-F.\n\n![text](100,431,496,487) Se Realkatalogen L 240\n\n![text](100,562,359,619) Acc.nr. 1990/28"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0437",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](831,45,961,113) K. 54.\n\n![text](41,167,314,229) Danmark\n\n![text](44,272,983,449) [Danske] Kongers Historier. Hvorudi korteligen udi Riom er befattet deres Liff och Leffnet och fornemste bedrifter. - Fol."
+}

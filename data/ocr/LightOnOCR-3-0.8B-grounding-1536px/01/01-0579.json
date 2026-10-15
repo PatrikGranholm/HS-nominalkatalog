@@ -1,0 +1,16 @@
+{
+ "id": "01-0579",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/579",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](187,287,799,357) Algutsryms socken, Kalmar län.\n\n![text](183,394,475,469) F.h.8. avd.39."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0064",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](33,84,753,158) [B i e l k e, Ture (1548-1600) riksråd]\n\n![text](33,201,495,266) Ahnlund, Nils, excerpter.\n\n![text](87,314,295,379) i: L 69:112"
+}

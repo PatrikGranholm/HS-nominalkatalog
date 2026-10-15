@@ -1,0 +1,16 @@
+{
+ "id": "38-0004",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,31,931,112) A. 137.\n\n![text](27,252,629,317) Rhabanus Maurus\n\n![text](27,366,887,436) Expositiones in libros Regum. Perg. folio."
+}

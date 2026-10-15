@@ -1,0 +1,16 @@
+{
+ "id": "24-0246",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](64,207,512,271) Korn, Christ Philip\n\n![text](62,376,938,500) Några kortta utdrag om målare konsten. Från tyskan försvenskade.\n\n![text](64,550,877,624) Se: Hörberg, P., Målare-nöjen och nytta. \\$S.54\\$."
+}

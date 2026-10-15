@@ -1,0 +1,16 @@
+{
+ "id": "04-0573",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](41,209,496,284) Billberg, Jean\n\n![text](41,331,937,401) De systematibus et motu terrae. På svenska.\n\n![list](62,392,287,451)\n- Afskrift.\n\n![text](162,505,590,567) = Engestr. C.XV.1.14."
+}

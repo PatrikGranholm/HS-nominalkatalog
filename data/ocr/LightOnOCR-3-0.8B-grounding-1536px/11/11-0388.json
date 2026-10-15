@@ -1,0 +1,16 @@
+{
+ "id": "11-0388",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](92,97,462,151) Ehrensvahn, Martin\n\n![text](93,209,481,263) Sköldebrev 4/5 1759\n\n![text](92,321,727,381) i: Sköldebrevssamlingen, skåp 1\n\n![image](474,827,546,944) black circular stamp with vertical white line"
+}

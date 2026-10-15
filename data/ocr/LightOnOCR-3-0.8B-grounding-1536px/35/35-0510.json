@@ -1,0 +1,16 @@
+{
+ "id": "35-0510",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](27,246,674,314) Petrus Lombardus\n\n![text](31,357,992,537) Se: Bernardus Wessel. [Föreläsningar vid Rostocks universitet 1461-62 över Petri Lombardi Sententiarum libri quatuor]. A. 15."
+}

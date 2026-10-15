@@ -1,0 +1,16 @@
+{
+ "id": "12-0509",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](581,31,887,106) Vp 11e:1978/79:5\n\n![text](62,149,772,219) Eriksson, Göran O. (1929-1993)\n\n![text](64,267,400,324) En skandal i Wien.\n\n![text](62,380,992,447) Pjäshäfte Stockholms Stadsteater spelåret 1978/79.\n\n![text](64,434,237,503) [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0172",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](59,117,683,210) [Konstantinopel]\n\n![text](61,247,998,431) Se: Post, C. Eric A.T. von, Avskrifter av gravstenarna på svenska kyrkogården i Periköy, Istanbul. 1950. J 59 f."
+}

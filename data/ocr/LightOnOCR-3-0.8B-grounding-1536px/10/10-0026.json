@@ -1,0 +1,16 @@
+{
+ "id": "10-0026",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](41,153,700,217) Dietrichsson, Lorens\n\n![text](41,264,985,453) Den av L.D. publicerade dagboken från det turkiskt-venezianska kriget 1686-87 har numera signaturen = D. 1496."
+}

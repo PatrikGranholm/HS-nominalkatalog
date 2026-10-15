@@ -1,0 +1,16 @@
+{
+ "id": "39-0173",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,277,585,354) [Rutgersius, Jan]\n\n![text](27,394,964,520) Se: Gustav II Adolf, Litteræ ad R-, aug. 1624. Engestr. B.I.2.2.(N:o 39)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0167",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/167",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](153,261,738,324) Stenkvista socken. Söderm. län.\n\n![text](150,366,516,440) F.h.6. avd.94,106.\n\n![text](150,482,316,552) F.1.9:2.\n\n![text](148,590,496,667) F.1.5:5 bl.42,43.\n\n![text](148,701,437,776) F.1.5:6 bl.41.\n\n![page_number](701,801,872,881) 44 165"
+}

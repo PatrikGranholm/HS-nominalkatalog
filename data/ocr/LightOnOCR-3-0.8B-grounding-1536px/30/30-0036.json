@@ -1,0 +1,16 @@
+{
+ "id": "30-0036",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](30,251,711,327) Magni, Laurentius, Helsingus\n\n![text](33,367,972,436) Se: Liber Antiphonarius. S. 107."
+}

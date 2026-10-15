@@ -1,0 +1,16 @@
+{
+ "id": "48-0576",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](21,235,546,312) Upplandslagen\n\n![text](20,347,537,422) B. 52, 57, 200, 202, 203.\n\n![text](25,414,999,479) Dessutom kyrkobalken i ett flertal handskrifter.\n\n![page_number](705,803,877,877) 525 8b"
+}

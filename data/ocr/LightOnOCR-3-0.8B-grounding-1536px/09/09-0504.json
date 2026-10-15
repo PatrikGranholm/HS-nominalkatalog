@@ -1,0 +1,16 @@
+{
+ "id": "09-0504",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](585,31,842,111) V.p. 11 b: 8\n\n![text](62,207,931,287) Daudet, Alphonse & Bélot, Adolphe\n\n![text](65,384,992,622) Fromont junior och Risler senior. Skådespel i 5 akter och 6 tablåer. Fri öfversättning. 1880-talet. Fol."
+}

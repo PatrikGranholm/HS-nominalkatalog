@@ -1,0 +1,16 @@
+{
+ "id": "38-0592",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](27,247,707,314) Ross-Arznei-Buch\n\n![text](27,362,968,551) aus vornehmer Ärzte Büchern zusammengetragen. 1610 utskriven für Hans Weijdenhayn, Kurfurstlig \"Reitschmiedt\". 4:0.\n\n![text](231,580,639,657) Rålamb. 4:0. N:o 64."
+}

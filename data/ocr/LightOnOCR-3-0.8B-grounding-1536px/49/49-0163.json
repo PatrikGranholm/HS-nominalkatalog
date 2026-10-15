@@ -1,0 +1,16 @@
+{
+ "id": "49-0163",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](75,157,805,227) Wahlström & Widstrand\n\n![text](75,271,840,341) Brev till Waldemar Hammenhög, 4 st., 1941\n\n![text](135,392,322,455) i: L 124:1\n\n![text](612,317,948,429) 22.7. 1941-71\n\n![text](705,801,875,877) 88L 67"
+}

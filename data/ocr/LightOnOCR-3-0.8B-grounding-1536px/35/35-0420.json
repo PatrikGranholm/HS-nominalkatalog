@@ -1,0 +1,16 @@
+{
+ "id": "35-0420",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](25,188,811,259) Peterson-Berger, Wilhelm\n\n![text](27,357,954,533) Tonsättning till \"Holder du ...\", Marits visor. Nr 3 (Op. 12: 3.) i egenhändig utskrift. 1 konvolut fol. 2 bl.\n\n![text](314,584,498,647) i S. 221."
+}

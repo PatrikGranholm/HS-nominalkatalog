@@ -1,0 +1,16 @@
+{
+ "id": "20-0596",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/596",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](124,174,702,287) Hägg, Ferdinand (1807-1874) handlande\n\n![text](124,317,920,439) Juridiska dokument, affärshandlingar o.dyl. rörande Ferdinand Hägg\n\n![text](199,462,368,521) i: L 97:5"
+}

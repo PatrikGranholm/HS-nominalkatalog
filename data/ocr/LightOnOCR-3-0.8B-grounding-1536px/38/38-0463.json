@@ -1,0 +1,16 @@
+{
+ "id": "38-0463",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](761,21,987,94) i: Vt. 128.\n\n![text](27,246,888,312) Rosén von Rosenstein, Nils\n\n![text](27,361,964,602) Tal öfver Presidenten i Kongl. Svea Hof-Rätt Commendeuren af Kongl. Nordstierne Orden Högvälborne Friherre Hⁿ Johan Rosir. [1889.] 4:0. 4 bl."
+}

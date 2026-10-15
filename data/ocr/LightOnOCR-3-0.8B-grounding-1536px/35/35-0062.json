@@ -1,0 +1,16 @@
+{
+ "id": "35-0062",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](707,46,864,114) R 34:158\n\n![text](26,111,992,197) [P a l m b l a d, Vilhelm Fredrik(1788-1852), förf.]\n\n![text](40,232,507,301) Warburg, Karl (1852-1918)\n\n![text](40,292,822,362) Föreläsning vid Göteborgs högskola år 1889"
+}

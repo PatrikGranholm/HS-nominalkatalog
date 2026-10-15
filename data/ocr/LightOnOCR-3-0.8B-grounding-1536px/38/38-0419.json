@@ -1,0 +1,16 @@
+{
+ "id": "38-0419",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](60,140,637,220) [R o o s, Jonas Emanuel, stud.]\n\n![text](59,254,859,330) Drissel, Johan Daniel, prof. i jur., rektor\n\n![text](57,371,857,446) Resepass för stud. Jonas Emanuel Roos, 1813\n\n![text](114,487,411,547) i: Autografsaml."
+}

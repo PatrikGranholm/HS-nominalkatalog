@@ -1,0 +1,16 @@
+{
+ "id": "04-0236",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](816,48,942,116) A.653.\n\n![text](41,166,457,234) Bergman, Olof\n\n![text](42,276,964,403) The trognes lif i och af sin uppståndne fräl- sare christo...predikan 7 april 1740."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0791",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/791",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.98,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,173,468,247) F ö r s i g t i g e .\n\n![text](39,289,551,411) Den fürsigtige. Comedie.- Se: Kurländer, F. A. von\n\n![text+](648,337,855,411) = Vp. 107."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0010",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](761,29,968,95) i: Vu. 1.\n\n![text](22,244,747,306) Tractatus ritmicus\n\n![text](20,357,972,592) precedenti prosaico dictamine iuxta principalia tria eius membra in snia omnino consonus. Bl. 138 v - 139. (hs. från medlet och senare hälften av 1400-t.)\n\n![footer](707,803,879,875) 600 87"
+}

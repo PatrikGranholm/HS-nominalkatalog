@@ -1,0 +1,16 @@
+{
+ "id": "06-0255",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](657,11,942,74) Kempes autogr.\n\n![text](51,242,842,364) B r e d a, John Fredrik von (1788–1835) målare\n\n![text](51,406,963,527) Ödmjuk promémoria till Sundhetscollegium ang. dess porträttsamling. 30 juni 1830."
+}

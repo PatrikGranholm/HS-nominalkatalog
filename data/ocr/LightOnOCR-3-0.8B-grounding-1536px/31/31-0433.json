@@ -1,0 +1,16 @@
+{
+ "id": "31-0433",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](721,22,912,87) L 113:1:13\n\n![text](44,136,843,254) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](46,306,844,375) Det gamla riket. Roman. 143 bl. [Tr. 1953.]\n\n![text](46,402,233,456) Maskinskr."
+}

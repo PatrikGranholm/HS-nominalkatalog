@@ -1,0 +1,16 @@
+{
+ "id": "22-0191",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](11,202,622,290) [K a f l e, Lasse, på Hallarö]\n\n![text](26,319,987,464) Se: Gustaf I, Bröllops bref till L- K-. 1536.i: Engestr. B.IV.1.7.(nr 9)."
+}

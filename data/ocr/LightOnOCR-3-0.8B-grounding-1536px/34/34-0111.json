@@ -1,0 +1,16 @@
+{
+ "id": "34-0111",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](25,250,459,314) \"O l s - m e s s a n\"\n\n![text](27,369,372,424) dramatisk t skämt.\n\n![text](111,477,999,661) i: Brandt, Chr., Ett sammelband, innehållande vers o. prosa, orig. o. öfvers. fr. 1764-89. 4:o. Vs. 71."
+}

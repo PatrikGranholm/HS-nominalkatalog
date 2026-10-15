@@ -1,0 +1,16 @@
+{
+ "id": "32-0264",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](762,22,951,96) I. m. 29.\n\n![text](29,234,811,309) [M ö r n e r , Carl Otto Öfverste]\n\n![text](29,349,928,477) Till Öfversten friherre C. O. M-s. biografi; strödda bidrag, bref m.m. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0054",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,250,181,321) Saga\n\n![text](27,361,952,484) En gammal saga som icke är ny, om hiorten, om hästen och om skytten, jan. 1743.\n\n![text](168,524,741,600) Engestr. B.II.2.20.(N:o 68)."
+}

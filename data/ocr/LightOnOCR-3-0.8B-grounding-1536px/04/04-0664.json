@@ -1,0 +1,16 @@
+{
+ "id": "04-0664",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](807,42,955,111) A. 77a.\n\n![text](38,164,387,229) Birgitta.\n\n![text](40,266,997,690) Fotografiska reproduktioner ur tre Birgittinerhs. 1) Tre sidor ur en hs. inneh. Quindecim oraciones...från slutet av 1400-t. el. början av 1500-talet. - 2) Ur Cod.theol.Berolinensis lat. 8:o,nr.71 (bl.113 vo-114 ro). - 3) Ur Cod. Havniensis Arnam agn. 422 in 12:o,(bl.50 vo-51 ro)."
+}

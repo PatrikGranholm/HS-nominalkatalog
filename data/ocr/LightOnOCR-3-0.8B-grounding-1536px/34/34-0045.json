@@ -1,0 +1,16 @@
+{
+ "id": "34-0045",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.69,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](94,84,320,143) Olivekrantz\n\n![text](92,199,909,259) se Realkatalogen: Heraldik (efter D 299)"
+}

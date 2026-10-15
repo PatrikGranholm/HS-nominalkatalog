@@ -1,0 +1,16 @@
+{
+ "id": "01-0367",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/367",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.89,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](88,101,946,384) A f z e l i u s, Eric (1698-1762) kyrkoherde Ämbetsbetyg rörande drängen Eric Larsson, 1735 i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0457",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](81,184,405,240) Stockholm\n\n![text](82,296,790,354) Franciskanerklostret på Gråmunkeholmen\n\n![text](138,408,956,520) Se: Kalendarium perpetuum fratrum franciscanorum Stockholmiae.\n\n![text](781,519,864,579) A 21\n\n![text](707,796,880,870) 44 454"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0056",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](780,32,1000,103) i: Vt. 128.\n\n![text](25,244,544,321) [Smerling, Julia]\n\n![text](25,357,903,427) Verser till henne vid hennes sons död 1869.\n\n![text](712,796,885,875) 550 37"
+}

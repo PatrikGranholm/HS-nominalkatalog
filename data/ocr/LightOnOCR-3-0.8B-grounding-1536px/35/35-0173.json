@@ -1,0 +1,16 @@
+{
+ "id": "35-0173",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,251,429,322) Pasquiller\n\n![text](27,364,875,491) Politiska p., konjunkturskrifter, tal och verser. 1693–1714.\n\n![text](194,534,603,602) Rålamb. Fol. N:o 71."
+}

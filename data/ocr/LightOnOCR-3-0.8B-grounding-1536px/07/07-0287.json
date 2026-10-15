@@ -1,0 +1,16 @@
+{
+ "id": "07-0287",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/287",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](74,159,985,281) C a r p e l a n, Johan Fredrik (1745-1808) landshövding, generallöjtnant\n\n![text](71,331,966,447) Resepass för ryske handlanden Friedrich Lipponen 1794\n\n![text](130,503,425,557) i: Autografsaml."
+}

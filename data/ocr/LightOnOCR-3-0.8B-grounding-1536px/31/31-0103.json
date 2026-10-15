@@ -1,0 +1,16 @@
+{
+ "id": "31-0103",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](779,13,931,104) X. 566.\n\n![text](24,234,582,313) Mellin, Lars (Major)\n\n![text](25,350,335,422) Mekaniken. 4:0."
+}

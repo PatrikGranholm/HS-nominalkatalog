@@ -1,0 +1,16 @@
+{
+ "id": "42-0018",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](14,128,818,188) Siegried, Herbert, tysk ambassadör\n\n![text](12,233,981,306) Se: [Löfstedt, Haimon Einar Harald], Parentation ...\n\n![text](87,326,258,387) I: Biogr."
+}

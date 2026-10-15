@@ -1,0 +1,16 @@
+{
+ "id": "11-0125",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,113,409,187) Edinburgh\n\n![text](48,224,440,303) Advocates' library.\n\n![text](48,341,974,533) Se: Kepp, I.G., Catalogue of the Northern manuscripts in the Advocates' library ... 1830. U. 384."
+}

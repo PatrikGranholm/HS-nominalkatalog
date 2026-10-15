@@ -1,0 +1,16 @@
+{
+ "id": "06-0284",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/284",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](755,12,944,90) * D. 886.\n\n![text](42,162,638,237) Brehmer, J von (?)\n\n![text](44,281,968,462) En swänsk uthomlands vistande Adelsmans Breef til sina bägge systersöhner i Sverige. (Ströskrift i tronföljarefrågan 1743.)"
+}

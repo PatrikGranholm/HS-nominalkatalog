@@ -1,0 +1,16 @@
+{
+ "id": "22-0249",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,196,840,281) [ K a l m a r s t i f t s matrikel ]\n\n![text](42,316,880,441) Se: Ståhl, M. L.: Calmar st-s m- 1809.- = I. 137."
+}

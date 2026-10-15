@@ -1,0 +1,16 @@
+{
+ "id": "16-0179",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,231,364,301) [G r i j s, Paul]\n\n![text](733,237,938,294) boktryckare\n\n![text](48,379,994,497) Se: Collijn, I., Samlingar till svensk boktryckeri-historia. [Jfr. realkat.]\n\n![text](655,519,847,581) U 387:18:4"
+}

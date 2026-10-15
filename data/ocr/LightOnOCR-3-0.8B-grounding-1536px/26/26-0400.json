@@ -1,0 +1,16 @@
+{
+ "id": "26-0400",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](775,27,924,99) B. 190.\n\n![text](24,252,427,321) Landslagen\n\n![text](24,364,966,503) Landslagen m.m. Avskr. från 1600-t. Papp. 4:0. l pf."
+}

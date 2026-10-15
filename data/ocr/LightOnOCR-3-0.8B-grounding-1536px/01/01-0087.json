@@ -1,0 +1,16 @@
+{
+ "id": "01-0087",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/87",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](740,41,924,111) V.f. 1 b.\n\n![text](29,217,787,293) Adelborg, Eva Ottilia, f. 1855\n\n![text](27,337,927,471) Gråns, en by som varit. 1918. 1 vol. i pappportf. 4:0."
+}

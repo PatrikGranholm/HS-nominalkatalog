@@ -1,0 +1,16 @@
+{
+ "id": "05-0264",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,122,955,284) Björnstjerna, Magnus Fredrik Ferdinand (1779-1847) generaladjutant, minister\n\n![text](42,346,919,457) Borgensförbindelse för kanslisten Alexis Noring 1828\n\n![text](100,519,396,572) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0203",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,51,940,119) I.a 2.\n\n![text](40,221,840,284) Adlerfelt, Carl Maximilian von\n\n![text](42,335,916,396) Journal från vistelsen i Stockholm 1720-23.\n\n![text](40,394,570,456) Fragment af koncept.- Fol."
+}

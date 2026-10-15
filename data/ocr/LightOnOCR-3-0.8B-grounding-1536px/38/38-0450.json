@@ -1,0 +1,16 @@
+{
+ "id": "38-0450",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](114,113,549,171) Rosen, Clarence von\n\n![text](116,222,253,284) Samling\n\n![text](172,339,859,395) Se provisorisk förteckning i realkat.\n\n![text](655,448,885,512) [L] 1982/114"
+}

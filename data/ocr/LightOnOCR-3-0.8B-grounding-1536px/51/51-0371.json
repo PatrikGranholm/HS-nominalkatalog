@@ -1,0 +1,16 @@
+{
+ "id": "51-0371",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](784,32,926,103) L 56: 4\n\n![text](48,116,867,239) Vult von Steyern, Nils Henrik (1839-1899) jurist, statsråd\n\n![text](49,287,999,408) \"Bidrag till Svenska riksdagens historia 1600-1650.\" Förarbeten, manuskript och avhandling 1863.\n\n![text](690,804,862,884) 028 19"
+}

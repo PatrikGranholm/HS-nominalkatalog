@@ -1,0 +1,16 @@
+{
+ "id": "07-0548",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/548",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![header](22,27,911,94) 1. L.27:1-12.\n\n![text](50,245,951,369) Cederström, Gustaf Olof (1845-1933) målare, skriftst.\n\n![text](50,420,999,590) Ur Gustaf Cederströms efterlämnade papper. Biographica, manuskript till böcker och tidningsartiklar m.m.\n\n![list](88,612,991,790)\n1. Almanacksanteckningar 1873-1933. 31 st. 2a-b. Räkenskapsböcker 1890-1926. 20 st. 3. Strödda biographica."
+}

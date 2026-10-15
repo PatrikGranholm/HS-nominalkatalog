@@ -1,0 +1,16 @@
+{
+ "id": "03-0009",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.97,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](792,31,919,96) Vu.28.\n\n![text](37,202,841,269) Bachaumont & Chapelle\n\n![text](38,314,962,494) Lettre à Merss. du Broussin, contenant la description d'un voyage de Paris à Lyon. Moitié en vers et moitié en prose.\n\n![text](100,488,999,662) item: Recueil de Chansons et de poesies diverses Kungl.Bibl. 1734 års Kat. Phil. in Fol. nr 70 a."
+}

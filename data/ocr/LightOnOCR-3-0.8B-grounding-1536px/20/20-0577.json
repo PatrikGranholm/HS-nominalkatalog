@@ -1,0 +1,16 @@
+{
+ "id": "20-0577",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](39,201,783,272) Hägerberg, Magnus, kassör\n\n![text](40,311,944,541) Se: Bergen, L.M. von: Handlingar i revisions-saken emellan med. dr. L.M. von Bergen och kassören Magnus Hägerberg.-1775-76. - = * B. 480."
+}

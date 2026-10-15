@@ -1,0 +1,16 @@
+{
+ "id": "08-0533",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](775,39,964,106) D. 977 a.\n\n![text](46,147,882,216) Cronstedt, Carl Olof (1756-1820)\n\n![text](44,263,966,554) Order Bok under Campagnen 1789. [Omfattar tiden 7/6-4/11 1789.] Till största delen egenhändigt förd av C.O.Cronstedt, några order införda av K.N.Klercker. - 1 Vol. 4:o. Gråblått pappersband."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0431",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](618,54,918,127) Vp 11e:1975/76:1\n\n![text](66,172,420,285) Ahlbo m, Anders förf.\n\n![text](64,346,766,457) Vampyren - Sveriges farligaste kvinna. Musik: Gunnar Edander.\n\n![text](57,542,988,611) Pjäshäfte Stadsteatern spelåret 1975/76. [Duplic.]\n\n![image](467,811,538,931) black circular stamp with vertical white line"
+}

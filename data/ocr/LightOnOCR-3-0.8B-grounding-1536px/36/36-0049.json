@@ -1,0 +1,16 @@
+{
+ "id": "36-0049",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,254,301,319) Pietism\n\n![text](27,361,477,434) Emot Pietisterna. 4:0.\n\n![text](149,474,517,551) Engestr. B.X.1.88."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0438",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](625,27,914,92) Kempes autogr.\n\n![text](34,247,914,366) Cedergren, Pehr Wilhelm (1823–1896) marinmålare\n\n![text](34,414,999,483) Tankar vid besök i Visby. [Dikt.1872]. 4:0.1 bl.\n\n![image](461,806,533,933) black circular stamp with vertical white line"
+}

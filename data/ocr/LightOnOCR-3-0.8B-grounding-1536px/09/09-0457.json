@@ -1,0 +1,16 @@
+{
+ "id": "09-0457",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,162,194,227) Dans\n\n![text](44,274,921,404) Se: Lindhé, Johan P.: Beskrifning på contra-danser för A.S. Rålamb.1764. -\n\n![text](205,447,612,516) = Rålamb. 8:0, nr.6."
+}

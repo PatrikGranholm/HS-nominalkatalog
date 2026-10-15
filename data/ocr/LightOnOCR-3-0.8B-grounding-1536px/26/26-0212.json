@@ -1,0 +1,16 @@
+{
+ "id": "26-0212",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](34,31,152,90) Dikter\n\n![text](35,162,872,282) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](36,374,967,492) I shall die... Transl. from the Swedish by Terence Heywood.\n\n![text](184,572,948,688) i: L 120:1 Bil. till brev från T. H. till Pär Lagerkvist\n\n![image](462,826,533,943) black circle with vertical gray line"
+}

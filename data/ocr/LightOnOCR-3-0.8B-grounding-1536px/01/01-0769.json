@@ -1,0 +1,16 @@
+{
+ "id": "01-0769",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/769",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](803,31,952,96) M. 218.\n\n![text](49,230,805,298) Alströmer, Jonas (1685-1761)\n\n![text](50,347,933,524) Resa i England 1719,1720 ; - Resejournal i Frankrike 1723. Afskrifna af G.H.Stråle. - 4:0."
+}

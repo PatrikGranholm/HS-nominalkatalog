@@ -1,0 +1,16 @@
+{
+ "id": "45-0407",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.64,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](640,54,868,112) L 178:24:37\n\n![page_number](883,104,950,160) Fol\n\n![text](109,168,723,227) Strindberg, August (1849-1912)\n\n![text](108,281,999,508) TILL DAMASKUS. Scenbearb. av del II med en avslutning ur del III av Olof Molander 1943. Regiex. Till Dramaten II och III. Dramaten 1944.\n\n![text](112,566,456,627) (Duplic. pjäsex.)\n\n![text](705,806,876,879) 405 54"
+}

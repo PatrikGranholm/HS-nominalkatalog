@@ -1,0 +1,16 @@
+{
+ "id": "25-0230",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](37,146,507,204) Kvinnoförbund\n\n![text](37,290,781,348) Se Frisinnade folkpartiets kvinnoförbund"
+}

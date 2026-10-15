@@ -1,0 +1,16 @@
+{
+ "id": "13-0323",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](0,227,603,303) +F e r n a bruk, Västmanland\n\n![text](22,336,1000,419) Se Nordenfelt, E., Några strödda barndomsminnen\n\n![text](753,429,933,521) J. n. 8 b."
+}

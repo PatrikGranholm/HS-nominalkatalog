@@ -1,0 +1,16 @@
+{
+ "id": "09-0160",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](814,34,959,99) Vo. 13.\n\n![text](40,163,697,230) Dahlgren, Fredrik August\n\n![text](40,277,940,455) Anteckningar rörande Franciskaner-orden (ett Uppsalasällskap på 1780- och 1790-talen.) - Fol."
+}

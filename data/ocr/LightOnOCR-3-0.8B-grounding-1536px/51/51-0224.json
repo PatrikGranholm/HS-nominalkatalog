@@ -1,0 +1,16 @@
+{
+ "id": "51-0224",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](579,31,922,103) Vp 11d:1968/69:107\n\n![text](60,142,566,254) Wolgers, Beppe (1928-förf.\n\n![text](61,317,398,375) Djur som inte ....\n\n![text](64,474,868,541) Pjäshäfte Dramaten spelåret 1968/69. [Dupl.]\n\n![image](466,812,537,931) circular hole with green and black vertical stripes\n\n![text](698,806,870,876) CZZ LS"
+}

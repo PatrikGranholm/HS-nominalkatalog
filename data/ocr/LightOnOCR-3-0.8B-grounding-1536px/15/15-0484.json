@@ -1,0 +1,16 @@
+{
+ "id": "15-0484",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,227,500,299) Gigerus, Matthias\n\n![text](27,337,799,404) Brev till Gustav II Adolf. U.å. Avskr.\n\n![text](127,444,657,522) Engestr. B.I.2.5. (nr 18)."
+}

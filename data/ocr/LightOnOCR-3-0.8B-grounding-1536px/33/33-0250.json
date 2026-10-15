@@ -1,0 +1,16 @@
+{
+ "id": "33-0250",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,139,887,260) Norlind, Johan Henrik Tobias (1879-1947) musikforskare, prof.\n\n![text](30,370,618,436) Smetana i Göteborg. (Manuskript)\n\n![text](140,539,764,609) i: L 112:2: $\\alpha$ (Smetana-samlingen)\n\n![image](466,806,540,927) black circle with vertical gray line"
+}

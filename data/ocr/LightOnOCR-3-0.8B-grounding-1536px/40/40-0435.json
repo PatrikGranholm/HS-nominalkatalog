@@ -1,0 +1,16 @@
+{
+ "id": "40-0435",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](761,24,966,103) i: *D. 944.\n\n![text](26,244,392,311) Schau, Arvid,\n\n![text+](657,251,885,314) Borgmästare\n\n![text](22,352,990,481) Ödmjukt memorial [ang. växelkursen, mot Norden- crantz] 27 april 1761. 10 bl."
+}

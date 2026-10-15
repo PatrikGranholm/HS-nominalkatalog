@@ -1,0 +1,16 @@
+{
+ "id": "42-0197",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](27,248,461,314) # Sinnessjuke\n\n![text](28,361,999,655) Se: Ekströmer, C.J.: Skrifter och anteckningar i medicin. 4: Handlingar rörande komittén för afgifvande af förslag till stadga för sinnessjuka 1855 af G.Böttiger. Med ändringar af E-. X. 8."
+}

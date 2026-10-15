@@ -1,0 +1,16 @@
+{
+ "id": "52-0466",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](12,181,250,261) +Örebro\n\n![text](55,361,966,486) Se: Barr, K.A., Kring konstlivet i Örebro på 80- och 90-talen. (Föredrag ... 1927.)\n\n![text](55,537,705,600) I : [Barr, K.A.], Handlingar rörande.\n\n![text](662,590,809,697) \\$J.b.7b.\\$\n\n![page_number](690,818,862,897) 99b 75"
+}

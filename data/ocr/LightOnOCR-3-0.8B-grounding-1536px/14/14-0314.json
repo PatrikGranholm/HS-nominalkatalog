@@ -1,0 +1,16 @@
+{
+ "id": "14-0314",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](42,165,777,232) Fries, Samuel Andreas, d.1914.\n\n![text](42,279,967,461) Efterlämnade handskrifter, brev och samlingar ha överlämnats till Uppsala universitetsbibliotek. -"
+}

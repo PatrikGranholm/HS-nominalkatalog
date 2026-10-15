@@ -1,0 +1,16 @@
+{
+ "id": "20-0208",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,201,987,330) [ Horn af Åminne, Bengt, frih. riksråd president (1623-1678) ]\n\n![text](50,357,970,597) [Acta biographica. 5 st.]- i: Horn af åminne: Acta biographica till friherrar och grevar av ätten Horn af Åminne.- = I.h. 25:2:2."
+}

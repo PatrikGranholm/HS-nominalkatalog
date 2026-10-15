@@ -1,0 +1,16 @@
+{
+ "id": "06-0643",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,172,814,244) [B r u h n , Sophie Mathilda, g. Swanberg]\n\n![text](54,295,669,351) M a l m s t r ö m , Bernhard Elis\n\n![text](53,371,909,441) Konvaljen. [Dikt] till S[ophie] B[ruhn] (1838)\n\n![text](55,464,688,522) Avskrift av Johannes Swanberg 1876\n\n![text](131,574,370,637) i: Ep.V.27:34"
+}

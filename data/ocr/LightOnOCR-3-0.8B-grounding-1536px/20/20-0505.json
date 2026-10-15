@@ -1,0 +1,16 @@
+{
+ "id": "20-0505",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](713,34,898,99) L.26:10d.\n\n![text](40,257,946,384) Hyltén-Cavallius, Gunnar Olof (1818–1889)\n\n![text](40,433,999,609) Tal öfver det sköna i Sverges historia, hållet af G– O– H– C– . Vexjö d. 24 maji 1834. 8:0. 1 häfte. 12 bl."
+}

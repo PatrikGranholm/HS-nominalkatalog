@@ -1,0 +1,16 @@
+{
+ "id": "21-0025",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](616,37,918,108) Vp 11e:1974/75:1\n\n![text](61,152,600,269) I b s e n, Henrik (1828-1906) no. förf.\n\n![text](60,324,937,384) Peer Gynt. Del I och II. Övers.: Lars Forssell.\n\n![text](64,494,962,567) Pjäshäfte Stadsteatern spelåret 1974/75. [Dupl.]"
+}

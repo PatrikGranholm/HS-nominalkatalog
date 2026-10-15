@@ -1,0 +1,16 @@
+{
+ "id": "04-0668",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/668",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](814,34,940,106) A. 76.\n\n![text](44,164,392,236) Birgitta.\n\n![text](44,280,917,411) Fragmentum revelationum S.Birgittae. Hskr. från 1430-50. - 10 pergam.bl. fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0603",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](63,88,351,153) J omsburg\n\n![text](64,197,546,262) 1937, 38, 39. Tysk tidskr.\n\n![text](63,314,527,375) Ahnlund, Nils, excerpter.\n\n![text](121,427,310,489) i: L 69:79"
+}

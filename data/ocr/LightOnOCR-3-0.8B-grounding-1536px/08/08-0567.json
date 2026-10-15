@@ -1,0 +1,16 @@
+{
+ "id": "08-0567",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](28,215,585,287) Cronström, Elisabet\n\n![text](28,333,722,400) Se: Reenstierna, E., f. Cronström."
+}

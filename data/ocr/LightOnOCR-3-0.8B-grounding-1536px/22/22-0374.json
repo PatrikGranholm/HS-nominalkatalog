@@ -1,0 +1,16 @@
+{
+ "id": "22-0374",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,82,783,159) [K a r l I X (1550-1611) svensk konung]\n\n![text](24,199,487,264) Ahnlund, Nils, excerpter.\n\n![text](78,314,472,379) i: L 69:149:Sigismund"
+}

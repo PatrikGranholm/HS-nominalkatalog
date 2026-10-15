@@ -1,0 +1,16 @@
+{
+ "id": "32-0522",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](785,23,954,101) I. n. 8.\n\n![text](31,236,346,311) [N i e r o t h]\n\n![text](31,357,997,537) Handlingar inför Kungl. General-Krigs-rätten i Riga emot Öfversten, Friherre Nieroth, anklagad för högföräderi (på Tyska). Afskr. 8:0\n\n![image](466,831,540,951) black circle with vertical white line inside"
+}

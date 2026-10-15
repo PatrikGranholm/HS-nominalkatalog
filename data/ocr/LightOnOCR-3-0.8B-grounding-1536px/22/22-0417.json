@@ -1,0 +1,16 @@
+{
+ "id": "22-0417",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,167,538,231) Carl X Gustaf\n\n![text](40,281,981,404) Se: Goldmayer, A.: Jahres Revolutiones ... Carl Gustavi ... = X. 757."
+}

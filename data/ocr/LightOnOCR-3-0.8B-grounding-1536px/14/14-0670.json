@@ -1,0 +1,16 @@
+{
+ "id": "14-0670",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/670",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](124,214,292,293) Fågelås.\n\n![text](124,337,901,406) Testamentsbrev till Fugleås prestebol.\n\n![text](124,437,229,511) 1468.\n\n![text](124,558,431,624) F.b.6.. sid.212."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0020",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](787,27,975,98) * A.1034.\n\n![text](45,185,642,254) Fagerberg, Catharina\n\n![text](46,297,925,418) Die von dem gemeinen Volck so genannte weise Jungfer Catharina Fagerberg. -"
+}

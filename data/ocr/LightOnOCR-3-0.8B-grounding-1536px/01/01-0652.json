@@ -1,0 +1,16 @@
+{
+ "id": "01-0652",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/652",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](103,157,926,274) A l m l ö f, Nils Wilhelm (1799-1875) skådespelare\n\n![text](103,328,831,396) Kvitto för läraren Johan Cronhamn, 1859\n\n![text](161,448,457,502) i: Autografsaml."
+}

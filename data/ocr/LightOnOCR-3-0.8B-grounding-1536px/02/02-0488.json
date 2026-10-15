@@ -1,0 +1,16 @@
+{
+ "id": "02-0488",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](712,17,960,90) i: V.s. 143.\n\n![text](38,195,231,266) Arndt\n\n![text](39,311,572,381) Kriegslied der Schweden. -"
+}

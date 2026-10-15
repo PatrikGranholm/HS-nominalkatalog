@@ -1,0 +1,16 @@
+{
+ "id": "16-0517",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](38,151,659,249) [ Gustaf II Adolf ]\n\n![text](40,266,999,457) Äreminne öfver G II Ad. af Höpken och Ekeblad.- i: Samlingar, Vittra, ur de Hornska papper. Afskr. fr. 1700-t.- Fol. = Vs.44."
+}

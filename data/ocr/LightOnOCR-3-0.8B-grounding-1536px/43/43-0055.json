@@ -1,0 +1,16 @@
+{
+ "id": "43-0055",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](638,38,961,107) Vp 11e:1990/91:12\n\n![text](63,154,404,212) S m e d s , Barbro\n\n![text](63,259,287,324) SOL OCH VÅR.\n\n![text](62,377,994,447) Pjäshäfte Stockholms Stadsteater spelåret 1990/91.\n\n![text](64,435,237,503) [Duplic.]\n\n![page_number](712,801,886,877) 43 054"
+}

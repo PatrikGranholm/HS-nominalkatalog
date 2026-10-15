@@ -1,13 +1,16 @@
 {
  "id": "01-0073",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/73",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 19.98,
+ "temperature": 0.0,
+ "seconds": 4.04,
  "image_size": [
   1536,
   902
  ],
- "text": "![text](34,86,522,161) [A d a m a v B r e m e n]\n\n![text](40,202,501,267) Ahnlund, Nils, excerpter.\n\n![text](96,314,304,379) i: L 69:111"
+ "text": "![text](35,87,522,162) [Adam av Bremen]\n\n![text](41,202,501,266) Ahnlund, Nils, excerpter.\n\n![text](96,314,303,377) i: L 69:111"
 }

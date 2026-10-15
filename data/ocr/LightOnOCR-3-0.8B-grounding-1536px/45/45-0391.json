@@ -1,0 +1,16 @@
+{
+ "id": "45-0391",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](607,72,909,137) SgA:Börjesson 10\n\n![text](67,181,574,249) S t r i n d b e r g, August\n\n![text](68,298,496,361) Svarta fanor. Orig.-ms.\n\n![text](64,412,181,474) 2 vol.\n\n![page_number](707,801,880,881) 68C Sb"
+}

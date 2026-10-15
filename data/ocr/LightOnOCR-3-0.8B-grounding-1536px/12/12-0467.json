@@ -1,0 +1,16 @@
+{
+ "id": "12-0467",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](775,25,966,100) * D. 536.\n\n![text](44,154,297,218) E r i k XIV\n\n![text](47,262,947,391) Oratio de injusto bello Regis Daniae Anno 1563 contra Regem Sveciae Ericum XIV, gesto.-"
+}

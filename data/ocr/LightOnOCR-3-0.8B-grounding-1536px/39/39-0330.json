@@ -1,0 +1,16 @@
+{
+ "id": "39-0330",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,245,507,319) Rålamb, C H\n\n![text](29,352,850,431) Bref till G. M. Gyllenhoff 1841, 42, (2)\n\n![text](134,471,970,599) i: Gyllenhoff, G. M., Bref till. 3. Ep. G. 27."
+}

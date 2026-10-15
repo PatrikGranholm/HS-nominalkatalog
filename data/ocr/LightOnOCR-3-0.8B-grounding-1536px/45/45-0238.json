@@ -1,0 +1,16 @@
+{
+ "id": "45-0238",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/238",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.72,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](711,42,918,110) V.f.196 e.\n\n![text](37,239,836,313) Strindberg, August (1849–1912)\n\n![text](40,358,834,424) I Havsbandet af August Strindberg. 8:0.\n\n![footer](37,833,188,911) 1961/89\n\n![page_number](703,803,875,883) 987 54"
+}

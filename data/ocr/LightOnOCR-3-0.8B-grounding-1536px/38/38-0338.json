@@ -1,0 +1,16 @@
+{
+ "id": "38-0338",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,247,424,311) Rodmaskin\n\n![text](27,357,988,480) Se: Finkenberg, P.A., Ny uppfinning av en roddmaskin ... x. 804."
+}

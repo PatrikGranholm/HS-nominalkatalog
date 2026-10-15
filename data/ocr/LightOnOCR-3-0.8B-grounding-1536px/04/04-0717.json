@@ -1,0 +1,16 @@
+{
+ "id": "04-0717",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](794,48,959,113) A. 14 f.\n\n![text](46,187,617,262) [ Birgitta, Sancta' ]\n\n![text](42,307,961,487) Summarium processus canonisationis B. Brigit-tae. Fotostatkopia efter Cod. Nordenskiöld i Helsingfors Univ-bibl. - Fol. 73$^r$-90$^v$."
+}

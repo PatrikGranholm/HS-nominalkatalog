@@ -1,0 +1,16 @@
+{
+ "id": "12-0435",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](44,109,918,239) [Erik den helige (-1160) svensk konung]\n\n![text](44,290,212,347) S:t Erik.\n\n![text](43,405,505,465) Ahnlund, Nils, excerpter.\n\n![text](99,518,306,580) i: L 69:114"
+}

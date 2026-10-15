@@ -1,0 +1,16 @@
+{
+ "id": "04-0692",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/692",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,193,387,262) Birgitta.\n\n![text](40,311,366,372) Sermo angelicus.\n\n![text](99,364,711,429) Se: Codex Oxenstierna. s.1-89.\n\n![text](766,419,918,484) A. 110."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0525",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](777,19,946,92) I. v. 9.\n\n![text](24,237,381,317) [Wasaborg]\n\n![text](25,357,990,481) Handlingar rörande familjen Wasaborg och grefve G. H. Strahlenheim. Orig. Fol.\n\n![page_number](703,801,875,879) 6b5 6b"
+}

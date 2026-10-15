@@ -1,0 +1,16 @@
+{
+ "id": "41-0386",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](777,22,990,101) Ep. S. 11.\n\n![text](12,217,607,339) [S c h ö n b e c k , H 0 ]\n\n![text](25,353,999,427) Brev till prosten, riksdagsmannen m.m. H- O- S-."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0783",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/783",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](154,254,464,330) Stångebro slag.\n\n![text](153,372,420,444) F.h.7. avd.3.\n\n![text](707,796,878,875) 45 780"
+}

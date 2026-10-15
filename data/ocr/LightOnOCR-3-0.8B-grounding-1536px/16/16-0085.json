@@ -1,0 +1,16 @@
+{
+ "id": "16-0085",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](44,153,335,220) Grau, Olof\n\n![text](44,266,655,335) Några anmärkningar om hästar.-\n\n![text](124,331,959,567) i: Grau, O.: En nyttig book, som innehåller så väl en god hushållning som hälsans i achttagande. Sid. 356-361, 409-418.- = X. 391."
+}

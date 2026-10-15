@@ -1,0 +1,16 @@
+{
+ "id": "44-0245",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](811,46,951,112) F d 10a\n\n![text](55,103,580,167) S t i e r n h i e l m, Georg\n\n![text](56,189,319,249) Anteckningar i\n\n![text](55,274,671,335) A x e h i ä l m, Johan Henriksson\n\n![text](55,335,634,389) Utkast till ett svenskt lexikon\n\n![page_number](707,803,877,875) 44 243"
+}

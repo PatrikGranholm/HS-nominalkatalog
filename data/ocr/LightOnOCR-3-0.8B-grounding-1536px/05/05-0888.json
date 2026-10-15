@@ -1,0 +1,16 @@
+{
+ "id": "05-0888",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/888",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  986
+ ],
+ "text": "![text](25,129,619,241) B o y e, Karin Maria (1900-1941) förf:a\n\n![text](25,340,436,403) Till Bo Bergman [dikt]\n\n![text](117,501,951,610) i: L 75:1 Bil. till brev från Signe Boye till Bo Bergman"
+}

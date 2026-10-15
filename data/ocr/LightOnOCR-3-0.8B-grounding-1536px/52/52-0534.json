@@ -1,0 +1,16 @@
+{
+ "id": "52-0534",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/534",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](161,198,788,270) Össeby-Garns socken, Sthlms län.\n\n![text](161,312,648,383) F.h.3 bl.30-33; 171-172.\n\n![page_number](698,814,870,891) 52 534"
+}

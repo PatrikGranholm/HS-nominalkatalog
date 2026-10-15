@@ -1,0 +1,16 @@
+{
+ "id": "14-0123",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,162,744,227) Fredenheim, Carl Fredrik\n\n![text](45,269,942,398) Handlingar om F-s Minerva Pacifera och monument över ärkebiskop Mennander. -\n\n![text](111,384,962,514) i: Fredenheim, C.F.: Beskrivning över statuer m.m. i Kongl. Museum. = S. 19."
+}

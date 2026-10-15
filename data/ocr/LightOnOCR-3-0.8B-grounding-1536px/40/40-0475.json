@@ -1,0 +1,16 @@
+{
+ "id": "40-0475",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/475",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](574,91,990,161) F. e. 7 a; M. 61 a.\n\n![text](27,250,644,311) Schefferus, Johannes\n\n![text](25,357,990,481) Upsala. Ups. 1666 (Tr.) Med tillägg och rättelser af förf. 8:o.\n\n![text](27,477,911,599) med Schefferi rättelser och tillägg afskr. af S. Triewald. 1726. 8:o."
+}

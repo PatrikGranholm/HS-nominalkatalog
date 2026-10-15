@@ -1,0 +1,16 @@
+{
+ "id": "20-0195",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/195",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](798,25,966,99) I.h. 33.\n\n![text](42,207,798,280) Horn, Agneta, g. Cruus (1629-72)\n\n![text](44,322,537,391) Album.- Orig. Tv.-8:0.-"
+}

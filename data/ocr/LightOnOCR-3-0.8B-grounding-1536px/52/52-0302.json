@@ -1,0 +1,16 @@
+{
+ "id": "52-0302",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](31,92,211,169) Å r s t a\n\n![text](31,207,131,282) Åros.\n\n![text](31,334,496,403) Ahnlund, Nils, excerpter.\n\n![text](87,448,278,514) i: L 69:36\n\n![text](696,814,869,889) 302 75"
+}

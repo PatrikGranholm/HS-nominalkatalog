@@ -1,0 +1,16 @@
+{
+ "id": "21-0241",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,204,518,272) I v e r u s , J F\n\n![text](40,321,981,450) Se: Poemer, Strödda, från slutet af 18:de och början af 19:de årh. - 4:0. = Vs. 81."
+}

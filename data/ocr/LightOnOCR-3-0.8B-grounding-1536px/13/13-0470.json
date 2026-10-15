@@ -1,0 +1,16 @@
+{
+ "id": "13-0470",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](33,114,244,170) F i s k e t\n\n![text](34,226,496,287) Ahnlund, Nils, excerpter.\n\n![text](88,337,278,401) i: L 69:39"
+}

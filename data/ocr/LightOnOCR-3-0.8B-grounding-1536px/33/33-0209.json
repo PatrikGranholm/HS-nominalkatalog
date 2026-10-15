@@ -1,0 +1,16 @@
+{
+ "id": "33-0209",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](622,67,807,127) Vp 11h:13\n\n![text](111,172,801,237) N o r é n , Lars (1944- ) förf.\n\n![text](111,290,701,348) Løvet i Vallombrosa. Del 1-2.\n\n![text](114,349,863,407) (Originaltitel: Löven i Vallombrosa.)\n\n![text](111,404,659,467) Övers.: Kyrre Haugen Bakke.\n\n![text](111,464,987,524) Duplic. pjäshäfte & teaterprogram (1996/97)"
+}

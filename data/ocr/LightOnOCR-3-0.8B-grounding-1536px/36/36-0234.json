@@ -1,0 +1,16 @@
+{
+ "id": "36-0234",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![header](772,39,944,104) L 54:53 c\n\n![text](21,144,483,217) [Polenhjälpen]\n\n![text](19,295,924,412) Div. handlingar samt pressmeddelanden från polska legationen i Sthlm 1944.\n\n![text](109,468,942,590) Se även L 54 Brev till Mia Leche Löfgren från Glimstedt, Gunhild (bilagor)"
+}

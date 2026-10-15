@@ -1,0 +1,16 @@
+{
+ "id": "27-0377",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](800,31,966,102) Vp. 102.\n\n![text](27,247,644,316) Leopold, Carl Gustaf af\n\n![text](27,369,992,612) Frigga. Opera i en act. [Efter Gustaf III:s komedi Frigga.] Musiken af O. Åhlström. [Uppförda första gången 1784.] 4:o. 34 s. (Från C XIII:s bibliotek.)"
+}

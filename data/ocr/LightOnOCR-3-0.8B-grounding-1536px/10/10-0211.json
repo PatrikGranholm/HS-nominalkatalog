@@ -1,0 +1,16 @@
+{
+ "id": "10-0211",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,161,979,457) \" Dramatiska sammankomsten\". Uppförd på Haga 31 Dec. 1789. 4:0. Se: Bellman, C. M. = Vp. 77."
+}

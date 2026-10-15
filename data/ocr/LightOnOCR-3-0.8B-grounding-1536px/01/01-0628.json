@@ -1,0 +1,16 @@
+{
+ "id": "01-0628",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](803,42,950,109) I.x. 3.\n\n![text](31,235,690,301) Almanacks - anteckningar\n\n![text](31,342,988,477) 1663 af en hos Åke Axelsson Natt och Dag såsom informator eller huspredikant anställd person.\n\n![text](196,477,442,538) Orig. 12:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0363",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.29,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](33,27,64,92) C\n\n![header](801,13,935,90) T. 23 a\n\n![text](16,244,704,310) P e r s o n n e, Nils Edvard (1850-1928)\n\n![text](16,288,224,352) Papper. 3.\n\n![text](22,362,292,415) Svenska teatern.\n\n![text](22,415,124,474) [1]-4.\n\n![text](22,474,258,532) Sthlm 1913-16.\n\n![text](68,530,801,590) Exemplar med tillägg och rättelser av förf.\n\n![page_number](935,474,977,538) 8.\n\n![footer](34,866,159,940) 1928/27"
+}

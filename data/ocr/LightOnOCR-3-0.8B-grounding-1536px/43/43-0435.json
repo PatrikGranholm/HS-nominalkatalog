@@ -1,0 +1,16 @@
+{
+ "id": "43-0435",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](800,22,968,106) $\\text{XD. 930.}$\n\n![text](27,247,807,318) Sprengporten, Jacob Magnus\n\n![text](25,348,931,488) Beskrifning öfver H.K.Maj $^{\\text{ts}}$ , Adolph Fredrics resa sjöledes till Finland 1752.\n\n![text](707,807,877,881) $\\text{43 87}$"
+}

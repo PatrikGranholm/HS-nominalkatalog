@@ -1,0 +1,16 @@
+{
+ "id": "07-0423",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](794,39,942,109) H.c. 1.\n\n![text](41,165,537,241) [Cedercreutz]\n\n![text](38,284,940,359) Anteckningar rörande adl. ätten C- . - 4:o."
+}

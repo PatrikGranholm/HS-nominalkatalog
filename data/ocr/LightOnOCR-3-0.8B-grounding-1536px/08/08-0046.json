@@ -1,0 +1,16 @@
+{
+ "id": "08-0046",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](550,32,851,101) Vp 11e:1979/80:2\n\n![text](52,148,372,207) C l a r k , Brian\n\n![text](51,261,927,380) Är det inte mitt liv, kanske? (Whose life is it anyway.) Övers: Kåre Santesson.\n\n![text](50,431,979,497) Pjäshäfte Stadsteatern spelåret 1979/80. [Duplic.]\n\n![image](457,836,530,957) black circular stamp with vertical white line"
+}

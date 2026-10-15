@@ -1,0 +1,16 @@
+{
+ "id": "04-0368",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](48,205,524,287) [ Bergverken ]\n\n![text](44,327,925,454) Relation om Swea Rikes Bergwärck af konstmästaren Nils Jonsson 1624. - 4:0. Afskr.\n\n![text](231,494,640,561) = Engestr. C.X.1.29."
+}

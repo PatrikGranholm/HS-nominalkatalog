@@ -1,0 +1,16 @@
+{
+ "id": "30-0190",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](41,167,879,289) M a l m s t r ö m , Bernhard Elis (1816-1865) prof., skald\n\n![text](42,306,990,397) Konvaljen. [Dikt] till S[ophie] B[ruhn] g.Swanberg. 1838.\n\n![text](44,396,701,457) Avskrift av Johannes Swanberg. 1876.\n\n![text](100,480,360,544) i: Ep. H 27:34\n\n![text+](472,478,956,598) (bil. till brev från Swanberg till Nordenson)"
+}

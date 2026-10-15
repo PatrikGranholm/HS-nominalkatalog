@@ -1,0 +1,16 @@
+{
+ "id": "46-0143",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,16,925,92) T. 9.\n\n![text](26,236,994,303) Svenska Comiska Theatern\n\n![text](25,350,999,531) Förteckning och Register af de på S- C- Th- upp- förda piecer ifrån d. 31 Maji 1780. [Upphör med 1700-talet.] 1 vol. Fol.\n\n![page_number](703,801,874,875) 2bL 9b"
+}

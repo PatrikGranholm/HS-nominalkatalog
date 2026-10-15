@@ -1,0 +1,16 @@
+{
+ "id": "07-0350",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](38,197,350,261) Catullus\n\n![text](37,306,959,424) Se: Översättningar av klassiska författare. - Vö. 11."
+}

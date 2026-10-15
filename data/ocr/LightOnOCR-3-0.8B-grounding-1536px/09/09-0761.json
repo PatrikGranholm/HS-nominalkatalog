@@ -1,0 +1,16 @@
+{
+ "id": "09-0761",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/761",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,198,392,264) Demirgian\n\n![text](46,309,881,431) [Porträtt och biographica rörande D-. i: S. 81.]"
+}

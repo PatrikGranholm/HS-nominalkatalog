@@ -1,0 +1,16 @@
+{
+ "id": "03-0708",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/708",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,251,740,318) Benzestiern, Gustaf\n\n![text](40,367,916,431) Alphabetiska anteckningar i bibliographien.\n\n![list](42,429,450,496)\n- 2 Vol. 4:o. Orig.\n\n![text](204,537,633,606) = Engestr. C.V.1.8.9."
+}

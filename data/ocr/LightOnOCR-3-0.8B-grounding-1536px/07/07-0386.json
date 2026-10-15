@@ -1,0 +1,16 @@
+{
+ "id": "07-0386",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.9,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](25,200,666,281) [Ceder, Johan, bergmästare]\n\n![text](24,319,988,566) Utdrag ur Värmlands Västersyssles häradsrätts protokoll 14 okt. 1687 ang. bergsprofossen Philip Oloffssons klagomål mot bergmästare Johan Ceder. Orig.-utskr.\n\n![text](168,602,719,678) Engestr. B.II.1.12.(nr 78)."
+}

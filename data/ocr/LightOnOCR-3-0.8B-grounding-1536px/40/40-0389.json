@@ -1,0 +1,16 @@
+{
+ "id": "40-0389",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,16,946,99) $\\times$ D. 693.\n\n![text](25,244,605,314) Saxstrup, N P\n\n![text](25,358,969,540) Kort og sandfærdig, i danske Vers forfattet Beskrivelse over de Svenskes Landgang paa Lolland, m.m. sammanskrevet 1659."
+}

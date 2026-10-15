@@ -1,0 +1,16 @@
+{
+ "id": "47-0537",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/537",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](801,13,966,106) $^{\\times}A. 726.$\n\n![text](20,240,457,314) T i l l æ u s , Georg\n\n![text](18,352,983,424) Konungs rätt öfver undersåtare ... predikan ...\n\n![text](20,414,553,483) 31 aug. 1739. 1 häfte 4:0.\n\n![footer](707,801,879,876) 9CS 47"
+}

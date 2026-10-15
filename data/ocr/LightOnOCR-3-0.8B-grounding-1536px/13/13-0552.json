@@ -1,0 +1,16 @@
+{
+ "id": "13-0552",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/552",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![list](7,195,588,274)\n+ Fleming, Erik (1616-1679)\n\n![text](53,374,924,448) Se: Bergslagen, Förordning om kolhandeln ... 1654.\n\n![text](51,488,397,558) I : D. 151, s. 147."
+}

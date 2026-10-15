@@ -1,0 +1,16 @@
+{
+ "id": "27-0099",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](31,198,659,271) [L a u r i n , Barbro (1904-1916)]\n\n![text](35,313,927,383) Boberg, Anna, verser vid Barbro Laurins bår 1916\n\n![text](90,412,262,471) i: L 57:4"
+}

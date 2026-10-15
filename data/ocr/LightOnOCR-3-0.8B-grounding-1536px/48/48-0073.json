@@ -1,0 +1,16 @@
+{
+ "id": "48-0073",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,19,970,101) i: Vt. 128.\n\n![text](5,239,407,319) [Troili, Uno]\n\n![text](5,354,478,431) Verser till honom 1851.\n\n![page_number](698,801,875,883) 48 072"
+}

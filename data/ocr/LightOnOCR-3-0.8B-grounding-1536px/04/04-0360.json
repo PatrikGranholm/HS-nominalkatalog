@@ -1,0 +1,16 @@
+{
+ "id": "04-0360",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](818,37,948,103) X.327.\n\n![title](44,206,361,272) Bergverk\n\n![text](44,319,970,437) Handlingar rörande rikets bergverk. Saml. av författningar m.m. från 1600- och 1700-talen."
+}

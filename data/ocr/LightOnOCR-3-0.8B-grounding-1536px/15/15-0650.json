@@ -1,0 +1,16 @@
+{
+ "id": "15-0650",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/650",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  922
+ ],
+ "text": "![header](729,6,877,76) L.39:8.\n\n![text](35,229,837,359) Goldschmidt, Otto (1829–1907) pianist, tonsättare\n\n![text](34,404,548,472) Äktenskapshandlingar m.m."
+}

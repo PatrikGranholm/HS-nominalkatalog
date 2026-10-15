@@ -1,0 +1,16 @@
+{
+ "id": "33-0116",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](744,84,927,157) i: 0. 26.\n\n![text](33,256,669,325) Nordström, Johan Jacob\n\n![text](34,364,994,558) Till insändaren af \"Några ord om de väsentligaste bristerna vid universitetsexamina m.m.\" - Original."
+}

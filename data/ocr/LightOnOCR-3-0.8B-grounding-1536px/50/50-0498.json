@@ -1,0 +1,16 @@
+{
+ "id": "50-0498",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](751,22,920,90) M.212 a.\n\n![text](40,250,168,316) Vi 3\n\n![text](40,361,983,598) Vi 3. [Loggbok för segelbåten Vi 3,1906-10, förd av bl.a.:] Georg Strandberg, Adolf Lindberg och Herman Rydin. 8:o, 1 opag.vol. & inlagda lösa bl.\n\n![footer](40,837,191,917) 1960/87\n\n![page_number](696,806,868,884) 26b 05"
+}

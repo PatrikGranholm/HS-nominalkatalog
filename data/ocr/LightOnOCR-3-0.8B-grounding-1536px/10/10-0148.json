@@ -1,0 +1,16 @@
+{
+ "id": "10-0148",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](742,51,898,127) B 737 a\n\n![title](53,244,325,306) D o m b r e v\n\n![text](53,354,972,706) utfärdat i München pingstdagen år 1479 av Albrecht, pfalzgreve vid Rhen och hertig av Ober- och Niederbayern, rörande en tvist mellan smeden Christoph från Affalterbach och tvenne representanter från benediktinerklostret i Ilmmünster. 1 bl. perg. Fol."
+}

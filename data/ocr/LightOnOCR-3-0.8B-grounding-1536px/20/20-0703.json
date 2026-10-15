@@ -1,0 +1,16 @@
+{
+ "id": "20-0703",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](166,249,642,317) Högs socken, Gävleb.län.\n\n![text](164,357,540,431) F.m.18. n:o 78-81.\n\n![text](166,474,334,545) F.1.9:5."
+}

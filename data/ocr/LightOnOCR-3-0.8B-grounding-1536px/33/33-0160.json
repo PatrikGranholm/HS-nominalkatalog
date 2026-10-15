@@ -1,0 +1,16 @@
+{
+ "id": "33-0160",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.09,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](677,5,967,67) Kempes autogr.\n\n![text](27,247,867,369) Nordenflycht, Carl (1703–1766) kanslråd\n\n![text](30,419,991,727) Intyg (pass) för Jöns Johan Tideman (d.1737, H.C.N:s trolovade) dat.18 febr.1736. 8:o. 1 bl. samt ett annat utfärdat för densamme av Christian Herkepæus (advokatfiskal, d.1736) dat. 9 jan.1735. 8:o. 1 bl."
+}

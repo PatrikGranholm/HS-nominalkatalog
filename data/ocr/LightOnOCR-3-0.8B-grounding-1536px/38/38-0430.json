@@ -1,0 +1,16 @@
+{
+ "id": "38-0430",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![title](27,148,801,211) Roos af Hjelmsäter, släkten\n\n![text](29,324,982,548) Lagerbergska släktarkivet, Brev, dagböcker, almanackor, manuskript och biographica av och om div. medlemmar av släkterna Lagerberg och Roos af Hjelmsäter\n\n![text](124,663,370,719) i: L 106:1-88"
+}

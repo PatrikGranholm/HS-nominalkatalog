@@ -1,0 +1,16 @@
+{
+ "id": "20-0364",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](696,31,964,99) Autografsaml.\n\n![text](40,197,640,381) Hultman, Frans Wilhelm Lektor Matematiker Formel för ränteberäkning.-\n\n![image](464,829,536,948) black circle with vertical white line inside"
+}

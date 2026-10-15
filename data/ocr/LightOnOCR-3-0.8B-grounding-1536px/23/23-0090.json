@@ -1,0 +1,16 @@
+{
+ "id": "23-0090",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](805,27,923,101) M 9 a\n\n![text](35,143,718,306) Kart beskrivningar och strömningsprojekt. Fol."
+}

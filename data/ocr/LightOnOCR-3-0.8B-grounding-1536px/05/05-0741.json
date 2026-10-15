@@ -1,0 +1,16 @@
+{
+ "id": "05-0741",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/741",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  979
+ ],
+ "text": "![text](46,198,377,269) [B o r g , Johan\n\n![text](814,198,964,262) målare]\n\n![text](44,309,984,524) Uppgift om B- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. I. 52."
+}

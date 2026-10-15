@@ -1,0 +1,16 @@
+{
+ "id": "44-0174",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](801,10,928,84) S. 23.\n\n![title](27,227,384,296) S t e n t r y c k\n\n![text](28,344,962,465) Hemligheten af stentrycket ... beskrifven av en Liebhaber. Från början av 1800-talet. Fol.\n\n![page_number](712,796,885,876) 44 172"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0079",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,38,948,107) S. 202.\n\n![text](33,187,357,253) Addner, A.\n\n![text](31,301,950,424) Kröningsmarsch för militärmusik, H.M.Konungen Carl XV i djupaste underdånighet tillägnad."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0503",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](68,77,544,152) P r o p o s i t i o n e r\n\n![text](70,188,536,261) Ahnlund, Nils, excerpter.\n\n![text](127,302,317,371) i: L 69:98"
+}

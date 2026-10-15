@@ -1,0 +1,16 @@
+{
+ "id": "52-0622",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,199,631,279) Östra Husby, Österg.län.\n\n![text](160,319,428,388) F.h.7. avd.9.\n\n![text](160,431,327,502) F.1.9:3.\n\n![page_number](694,818,866,892) 629 75"
+}

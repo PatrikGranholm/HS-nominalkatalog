@@ -1,0 +1,16 @@
+{
+ "id": "02-0628",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.21,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](790,64,938,127) F.b. 6.\n\n![text](44,187,579,250) Aschaneus, Martin\n\n![text](44,297,999,889) Wichtige kyrkosaker, testamenta, jordabref och hwssaker. 4:o. Innehåller bl.a.: Om Skeinigduken (se hänv.) ; Comoëdia oblectabilis mensalis ; Tabula mensalis; Gamble och sanne rijmförklaringh ; Monumenta Revalica; Antikviteter från Widbo härad, Husaby Arnevij , Ryd i Bro härad, Skanalda ; Testamenten till Enköping, Skara domkyrka ; Strengnäs; Vårfrukloster i Örebro ; Mariae Gillelag ; Helga 3 konungars och Syl- vestre gille m.m."
+}

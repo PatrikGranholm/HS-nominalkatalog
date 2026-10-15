@@ -1,0 +1,16 @@
+{
+ "id": "34-0081",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](801,33,931,117) I. 58.\n\n![text](29,256,604,320) Ollman, Arved Bernhard\n\n![text](29,372,987,431) Ostrogothiæ illustratae sectio literaria. P.1-2.\n\n![text](29,431,498,493) Orig. Fol. 86+356 sid.\n\n![text](29,488,998,611) 1: Historia gymnasii et scholarum per dioecesin Linkopiensem cum catalogo in iisdem docentium.\n\n![text](29,600,931,725) 2: Scripta gentis Ostrogothicae, additâ brevi scriptorum biographia."
+}

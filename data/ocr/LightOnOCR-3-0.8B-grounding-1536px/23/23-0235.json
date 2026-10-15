@@ -1,0 +1,16 @@
+{
+ "id": "23-0235",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,94,509,161) Kettil Runske\n\n![text](59,206,522,274) Ahnlund, Nils, excerpter.\n\n![text](114,319,304,387) i: L 69:77"
+}

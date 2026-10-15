@@ -1,0 +1,16 @@
+{
+ "id": "33-0357",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](22,237,518,316) Nousis (Åbo stift)\n\n![text](27,357,998,547) Se: Achrenius, A., Enfaldig berättelse ... 1797, 1: Samf:s Pro fide et christianismo arkiv, 3:2:4."
+}

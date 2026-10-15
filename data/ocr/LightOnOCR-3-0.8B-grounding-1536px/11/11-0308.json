@@ -1,0 +1,16 @@
+{
+ "id": "11-0308",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,138,996,207) Ehrenstéen, Edvard, riksråd. (1620-86).\n\n![text](42,254,735,320) Soliloqium ad filios 1687. Afskr.\n\n![text](183,366,611,431) = Rålamb. Fol., nr. 29.\n\n![text](184,433,592,491) = Engestr. B.I. 2. 32."
+}

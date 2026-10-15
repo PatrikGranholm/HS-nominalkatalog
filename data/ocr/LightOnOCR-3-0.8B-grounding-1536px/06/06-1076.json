@@ -1,0 +1,16 @@
+{
+ "id": "06-1076",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1076",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](740,22,928,94) * D. 651.\n\n![text](47,197,404,261) Boeclerus\n\n![text](47,309,952,435) Historia Belli Danici annis 1643, 1644, 1645 gesti."
+}

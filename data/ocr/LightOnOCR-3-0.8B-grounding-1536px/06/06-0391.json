@@ -1,0 +1,16 @@
+{
+ "id": "06-0391",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](620,46,906,109) Kempes autogr.\n\n![text](35,249,892,321) Brenner, Petrus Johannis (1677–1720)\n\n![text](36,364,974,484) Resepass för flera personer 31 okt. 1719. 8:0. 1 bl."
+}

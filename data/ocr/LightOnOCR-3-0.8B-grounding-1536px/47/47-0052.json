@@ -1,0 +1,16 @@
+{
+ "id": "47-0052",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](742,13,970,90) i: Vt. 128.\n\n![text](24,244,442,317) T e g n é r , Esaias\n\n![text](26,357,887,427) Till Snillet, Biskoppen och Pasqvillanten.\n\n![text](711,801,883,876) 47 051"
+}

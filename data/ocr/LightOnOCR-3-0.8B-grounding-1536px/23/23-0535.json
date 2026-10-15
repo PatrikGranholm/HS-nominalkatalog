@@ -1,0 +1,16 @@
+{
+ "id": "23-0535",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,190,971,307) \"Klingspor, Carl Gustafsson\", överste i Karl XII:s armé.\n\n![text](46,305,998,777) K:s anteckningar till Karl XII:s historia, som 1928 efterfrågats i KB, existera lika litet som deras angivne författare. K. är en fantasifigur, som konstruerats av den norskamerikanske författaren John Gade i hans 1916 utg. arbete Charles XII. (Se Lewenhaupt, Karl XII:s officerare, som ej upptar ngn överste K., lika litet som ättartalen)."
+}

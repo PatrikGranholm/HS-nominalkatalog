@@ -1,0 +1,16 @@
+{
+ "id": "06-0313",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](35,114,781,179) Bremer, Fredrika (1801-1865) förf:a\n\n![text](38,221,911,338) \"Allt är nu redo. Följen mig !\" Dat. \"Stockholm i Febr. 1865. Fr. B.\" 5 bl. 8:o.\n\n![text](92,398,388,454) i: Autografaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0092",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](498,50,829,113) Vp11e:1997/98:12\n\n![text](85,161,866,222) Pirandello, Luigi (1867-1936)\n\n![text](87,277,992,451) HENRIK IV. Övers.: Viveca Melander. Bearb.: Jonas Cornell. Pjäshäfte (duplic.)Stockholms Stadsteater.\n\n![text](87,511,434,567) Se realkatalogen!\n\n![image](457,831,530,951) black circular stamp with vertical white line"
+}

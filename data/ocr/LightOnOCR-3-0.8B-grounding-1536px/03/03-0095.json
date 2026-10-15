@@ -1,0 +1,16 @@
+{
+ "id": "03-0095",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,58,906,128) D.530\n\n![text](38,229,375,302) Banér, Anna\n\n![text](40,344,858,412) Ägarinna till Handlingar om Sturemorden."
+}

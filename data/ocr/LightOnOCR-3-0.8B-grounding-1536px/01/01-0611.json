@@ -1,0 +1,16 @@
+{
+ "id": "01-0611",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](40,101,326,165) A l l m o g e n\n\n![text](41,213,634,277) 1800-talet, i Stockholmstrakten.\n\n![text](41,331,503,394) Ahnlund, Nils, excerpter.\n\n![text](95,446,268,507) i: L 69:6"
+}

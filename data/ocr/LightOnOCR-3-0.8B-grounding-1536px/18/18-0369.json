@@ -1,0 +1,16 @@
+{
+ "id": "18-0369",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](7,224,548,293) Hans Johansson\n\n![text](7,389,664,467) Se: Fastebrev ... B. 500 a: 7-8."
+}

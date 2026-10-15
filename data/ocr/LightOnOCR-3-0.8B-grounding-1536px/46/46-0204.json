@@ -1,0 +1,16 @@
+{
+ "id": "46-0204",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](24,92,824,160) Sverige - Norge - Tyskland\n\n![text](27,207,487,269) Ahnlund, Nils, excerpter.\n\n![text](81,317,268,381) i: L 69:81\n\n![page_number](705,801,875,879) 46 202"
+}

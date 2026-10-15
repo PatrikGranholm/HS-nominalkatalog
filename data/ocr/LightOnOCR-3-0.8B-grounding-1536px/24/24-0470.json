@@ -1,0 +1,16 @@
+{
+ "id": "24-0470",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](26,246,707,321) [Kristina, sv. drottning]\n\n![text](25,366,762,433) Prognosticum om drottning Christina.\n\n![text](190,471,761,545) Engestr. B.IV.1.4. (N:o 10)."
+}

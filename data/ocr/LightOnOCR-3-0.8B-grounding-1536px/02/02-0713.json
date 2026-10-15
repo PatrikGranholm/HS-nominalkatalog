@@ -1,0 +1,16 @@
+{
+ "id": "02-0713",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](730,27,975,92) i: Vt,128:1.\n\n![title](37,209,351,274) Aspegren\n\n![text](38,307,916,505) Sista brefvet till min mor, skrifvet vid hennes öppna likkista 1807, undert.J.W.Aspegren. - 4:0."
+}

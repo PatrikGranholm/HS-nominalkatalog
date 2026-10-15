@@ -1,0 +1,16 @@
+{
+ "id": "39-0294",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/294",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](52,84,230,147) Rådet\n\n![text](53,196,517,261) Ahnlund, Nils, excerpter.\n\n![text](110,309,317,372) i: L 69:100"
+}

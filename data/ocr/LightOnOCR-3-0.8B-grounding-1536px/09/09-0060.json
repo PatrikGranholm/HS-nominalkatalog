@@ -1,0 +1,16 @@
+{
+ "id": "09-0060",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,18,961,84) I.d. 2 a.\n\n![text](44,148,722,212) Dahlcrona, Georg Gabriel\n\n![text](44,261,988,550) Stambok med inskrivna sentenser (huvudsakligen bibelspråk), till största delen härrörande från 1780- och 90-talen. - En vol. liten tväroktav, rött skinnband med pärmstämpeln G.G.D. i guldtryck."
+}

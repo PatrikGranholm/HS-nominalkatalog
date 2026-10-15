@@ -1,0 +1,16 @@
+{
+ "id": "22-0339",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](38,172,283,237) Carl IX.\n\n![text](35,282,922,411) Hertig Carls bref till k. Johan om k. Eriks begrafning, Segersjö 1577 27/3. o. 5/4.-\n\n![text](159,432,772,500) = Engestr. B.I.1.2. (Nr.56,57)."
+}

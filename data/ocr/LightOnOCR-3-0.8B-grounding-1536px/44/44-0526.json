@@ -1,0 +1,16 @@
+{
+ "id": "44-0526",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/526",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](734,29,957,91) i:H.10c:37.\n\n![text](38,252,962,316) Stockholm: Södermanlands-Närkes gille\n\n![text](37,364,998,481) Handlingar ur Södermanlands-Närkes gilles arkiv från 1800-talets första hälft.\n\n![page_number](700,804,870,879) 44 523"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0276",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](879,70,982,137) SgA: 9\n\n![text](84,149,589,214) S t r i n d b e r g, August\n\n![text](80,264,867,381) Ms-fragment. Troligtvis uteslutet parti av Kvarstadsresan.\n\n![text](710,801,882,876) 45 274"
+}

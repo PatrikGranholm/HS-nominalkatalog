@@ -1,0 +1,16 @@
+{
+ "id": "30-0282",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,29,950,106) M. 307.\n\n![text](30,251,709,314) Mandeville, Johannes de\n\n![text](31,364,931,485) Itinerarium Hierosolymitanum. En dansk Oversættelse fra det 16de Aarhundrede. (1459.)"
+}

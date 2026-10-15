@@ -1,0 +1,16 @@
+{
+ "id": "30-0444",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](26,130,918,248) Martinson, Helga Maria (Moa) (1890-1964) förf:a\n\n![text](30,339,361,394) Brandliljor. Pjas.\n\n![text](101,479,291,538) i: L 103:7"
+}

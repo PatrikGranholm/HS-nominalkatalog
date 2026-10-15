@@ -1,0 +1,16 @@
+{
+ "id": "14-0073",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](50,161,748,232) [ Franciskus av Assisi ]\n\n![text](48,277,990,399) Se: Bonaventura, Fragment av biografi över F-. = A. 161 a."
+}

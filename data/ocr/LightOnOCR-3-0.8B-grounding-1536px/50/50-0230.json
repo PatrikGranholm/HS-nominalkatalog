@@ -1,0 +1,16 @@
+{
+ "id": "50-0230",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,229,300,309) [Werner]\n\n![text](25,351,659,416) \"Werner målare elwe af Taraval\"\n\n![text](25,415,462,479) Upplysningar om honom\n\n![text](88,527,924,591) i: Biografiska saml. rör. sv. konstnärer.\n\n![text](798,579,966,655) I. 65 a.\n\n![text](705,800,879,875) 622 05"
+}

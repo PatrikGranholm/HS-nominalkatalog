@@ -1,0 +1,16 @@
+{
+ "id": "23-0053",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,187,438,250) Karlskrona\n\n![text](44,294,883,417) Se: Lind, J.: Beskrifning öfver Carlscrona stad. - = M. 125."
+}

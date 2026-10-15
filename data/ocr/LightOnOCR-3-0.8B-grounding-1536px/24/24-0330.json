@@ -1,0 +1,16 @@
+{
+ "id": "24-0330",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](31,190,931,266) [Kretz, mynteinspektor]\n\n![text](31,306,992,484) Se: Adlersteen, G., Reflectioner öfwer det project som ... och Kretz hafwa uppsatt ... B. 962."
+}

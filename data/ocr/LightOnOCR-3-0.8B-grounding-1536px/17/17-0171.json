@@ -1,0 +1,16 @@
+{
+ "id": "17-0171",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.58,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](742,42,857,122) P. 91\n\n![title](53,179,247,245) Gåtan\n\n![text](53,274,996,477) Den djupa gåtan. Kan i vår tid uppställas en objektiv moral och varpå kan denna i så fall grundas? - Maskinskr. (3), 248 bl. & 3 bil.-bl.\n\n![footer](59,847,209,928) 1959/69"
+}

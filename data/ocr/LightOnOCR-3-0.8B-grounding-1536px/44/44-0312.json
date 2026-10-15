@@ -1,0 +1,16 @@
+{
+ "id": "44-0312",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,244,989,433) Stjernklo-Lillienberg, Anders Daniel Se: Lillienberg, A.D. Stjernklo. i: I. 1. 12.\n\n![text](714,801,884,874) 44 310"
+}

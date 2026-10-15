@@ -1,0 +1,16 @@
+{
+ "id": "32-0084",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  971
+ ],
+ "text": "![text](25,232,444,293) Musik, svensk\n\n![text](27,335,946,454) Se: Förteckning öfver K.Bibl:s samling af svensk musik till 1884. Fol. U. 147."
+}

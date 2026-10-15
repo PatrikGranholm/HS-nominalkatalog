@@ -1,0 +1,16 @@
+{
+ "id": "09-0802",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/802",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.58,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](814,23,985,98) S. 66 b.\n\n![text](42,202,316,269) Dessins\n\n![text](44,313,757,383) antiques d'Italie. - 1 Vol. Fol."
+}

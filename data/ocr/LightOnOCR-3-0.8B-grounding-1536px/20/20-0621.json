@@ -1,0 +1,16 @@
+{
+ "id": "20-0621",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](824,17,911,87) L 97\n\n![text](105,103,996,229) Häggska familjepapper (Katthamra gårdsparkiv)\n\n![text](104,246,992,790) Papper 1747-1945 (& avskrift av 1 brev från 1690): brevsamling, papper rörande jord, fastigheter m.m. (lagfarter, arrenden m.m.), andra juridiska dokument, affärshandlingar m.m., manuskript & avskrifter, biographica, m.m.\n\n![image](470,806,542,928) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0263",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,165,903,244) [Adlersparre, Georg (1760-1835)]\n\n![text](44,284,942,466) Se: Adlersparre, C.A., Brev, dikter m.m. ... [Spec. innehållsförteckn. i realkat.] I. a. 5."
+}

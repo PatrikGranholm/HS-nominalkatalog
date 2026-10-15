@@ -1,0 +1,16 @@
+{
+ "id": "30-0060",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](29,244,629,324) [Magnus Ladulås]\n\n![text](29,364,948,494) Se: Förbättring, Sveriges cronos ... 1282 ... i: Engestr. B.IV.1.4.(N:o 1)."
+}

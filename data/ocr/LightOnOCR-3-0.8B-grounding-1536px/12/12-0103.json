@@ -1,0 +1,16 @@
+{
+ "id": "12-0103",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](694,52,831,117) L 51:25\n\n![text](31,214,831,337) Elmquist, Gustaf Henning (1871-1933) ämbetsman, socialpolitiker\n\n![text](33,394,980,506) Papper från Socialdepartementet samt protokoll över sociala ärenden."
+}

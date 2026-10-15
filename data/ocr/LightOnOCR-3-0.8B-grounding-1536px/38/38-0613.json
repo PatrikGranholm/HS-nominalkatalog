@@ -1,0 +1,16 @@
+{
+ "id": "38-0613",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](616,84,997,162) i: Vs. 142: 1:45 a\n\n![text](26,251,524,318) Rothman, J G\n\n![text](25,362,909,490) Nyckel till R:s tidskrift: \"Philolaus Parrhesiastes\" 1769."
+}

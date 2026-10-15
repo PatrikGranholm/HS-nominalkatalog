@@ -1,0 +1,16 @@
+{
+ "id": "22-0196",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](718,22,944,92) i: Vt. 128.\n\n![text](43,206,337,271) Kahl, Adam\n\n![text](44,314,927,441) Verser vid hans bröllop med Catharina Gahne 1754.-"
+}

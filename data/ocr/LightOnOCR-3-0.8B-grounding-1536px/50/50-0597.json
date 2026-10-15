@@ -1,0 +1,16 @@
+{
+ "id": "50-0597",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](772,10,938,74) V.u.83a.\n\n![text](35,234,919,362) Wieland, Christoph Martin (1733–1813) ty.förf.\n\n![text](39,407,773,478) [Gedichte]. 8:o. (1),591 & 1 bl.reg.\n\n![text](37,526,902,648) Afskriftsbok som tillhört Gustava Eleonora Lindahl, f. Gjörwell.\n\n![footer](36,897,183,969) 1962/55\n\n![text](709,796,883,875) 969 09"
+}

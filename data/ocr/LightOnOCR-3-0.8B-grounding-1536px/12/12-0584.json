@@ -1,0 +1,16 @@
+{
+ "id": "12-0584",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/584",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](38,107,933,224) E s s e n, Didrik Adolf von (1766-1832) överste- löjtnant\n\n![text](38,276,433,335) Militär rapport, 1806\n\n![text](96,396,392,451) i: Autografaml."
+}

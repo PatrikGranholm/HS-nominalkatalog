@@ -1,0 +1,16 @@
+{
+ "id": "12-0425",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](703,17,988,140) X. 319. Ligg-Fol.på B.\n\n![text](48,181,744,250) Ericson, Nils (1802-1870)\n\n![text](48,296,966,535) Mekaniska ritningar af Öfversten frih. N. E. m.fl. samlade af honom för ett tillernadt större verk öfwer vattenbyggnader i Sverige.- Atlas-Fol."
+}

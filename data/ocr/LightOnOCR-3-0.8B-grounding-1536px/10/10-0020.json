@@ -1,0 +1,16 @@
+{
+ "id": "10-0020",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.59,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](33,151,638,224) Dies rogationum\n\n![text](37,266,324,337) Se: Gångdagar."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0440",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](625,39,931,110) Vp 11e:1991/92:6\n\n![text](48,156,514,331) H a r t , Moss & K a u f m a n , George S.\n\n![text](50,381,947,495) ONCE IN A LIFETIME. Övers.: Lars Edström & Britt Olofsson\n\n![text](50,549,998,672) [Pjäshäfte Stockholms Stadsteater spelåret 1991/92. Duplic.]"
+}

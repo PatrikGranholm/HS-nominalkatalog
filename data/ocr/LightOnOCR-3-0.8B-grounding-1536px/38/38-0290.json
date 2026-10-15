@@ -1,0 +1,16 @@
+{
+ "id": "38-0290",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](681,25,991,101) i: I. r. 7 b:6.\n\n![text](31,251,405,316) R i s e l l , Jöns\n\n![text](31,364,641,427) Brev från R. till Carl Rinman."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0499",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,237,440,314) Schepperus\n\n![text](43,354,375,424) Se: Olai, Ericus"
+}

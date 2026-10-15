@@ -1,0 +1,16 @@
+{
+ "id": "52-0308",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](161,179,592,266) Ås socken, Skarab.län.\n\n![text](159,301,469,376) F.h.9. avd.123.\n\n![text](159,411,551,490) F.h.9. \" [II]:56.\n\n![page_number](696,814,868,891) 808 25"
+}

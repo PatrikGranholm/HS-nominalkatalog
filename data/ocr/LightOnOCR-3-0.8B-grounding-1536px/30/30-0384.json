@@ -1,0 +1,16 @@
+{
+ "id": "30-0384",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](27,251,499,317) Marklin, Gabriel\n\n![text](28,362,949,484) Se: Journal över \"Böcker lemnade till Bokbindaren\". U. 100."
+}

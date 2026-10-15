@@ -1,0 +1,16 @@
+{
+ "id": "39-0004",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](796,19,946,96) M. 262.\n\n![header](461,54,761,214) MfH 712\n\n![text](27,244,443,311) Rubenius, N\n\n![text](27,361,988,601) Anteckningar under sina resor med Jean Leijon-crona åren 1662–1668 (genom Sverige, Danmark, Tyskland, Nederländerna, Frankrike, Italien och Tyskland). Orig. 4:0."
+}

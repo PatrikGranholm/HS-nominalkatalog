@@ -1,0 +1,16 @@
+{
+ "id": "02-0417",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.79,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](790,56,901,123) S.162\n\n![text](44,222,698,294) \"Ariadne på Naxos\"\n\n![text](44,338,916,640) Duodrame af [J.Chr.] Brandes. Musiken af Georg Benda. Övers. af J.P.Stolpe. [Förf. på 1760-talet. Tryckt i Leipzig 1778 och 1781, gifven i Stockholm 1786-1837. - 1 tunn Vol. 4:0."
+}

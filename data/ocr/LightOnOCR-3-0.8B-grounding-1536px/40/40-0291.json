@@ -1,0 +1,16 @@
+{
+ "id": "40-0291",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](464,66,854,145) Vp 11d:1999/2000:13\n\n![text](240,241,487,300) Sandel, Cora\n\n![text](239,354,975,474) Kranes konditori. Dramatisering av Allan Edwall & bearb.: Kristina Lugn\n\n![text](238,641,974,751) Duplic. pjäsmanus, Stockholms Stads- teater\n\n![image](474,827,546,946) circular black stamp with vertical white stripe"
+}

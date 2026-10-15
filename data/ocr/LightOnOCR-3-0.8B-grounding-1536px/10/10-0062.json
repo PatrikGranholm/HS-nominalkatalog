@@ -1,0 +1,16 @@
+{
+ "id": "10-0062",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,194,464,266) Diplomatica\n\n![text](29,311,477,375) Sveon. diplomatica ...\n\n![text](133,421,907,488) Se: Brev. G. Benzelstjernas Electa ..."
+}

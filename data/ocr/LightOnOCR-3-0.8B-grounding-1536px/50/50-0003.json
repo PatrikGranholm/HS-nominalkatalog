@@ -1,0 +1,16 @@
+{
+ "id": "50-0003",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](794,11,940,80) S. 182.\n\n![text](25,242,999,653) Weber, Karl Maria Friedrich Ernst von Sångstycken ut ur Operetten \"Friskytten\" af von W. l häfte avl. 8:o. Innehåller därjeme musik av Stenborg, Struve, Hæffner samt stycken ur operor av utländska komponister. Från 1820-30-talen.\n\n![text](701,802,872,879) 700 05"
+}

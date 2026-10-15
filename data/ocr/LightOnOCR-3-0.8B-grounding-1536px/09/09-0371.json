@@ -1,0 +1,16 @@
+{
+ "id": "09-0371",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](540,50,667,116) Vp 312\n\n![text](110,160,747,222) D a l s t r ö m , Magnus (1963- )\n\n![text](112,276,863,336) Skjærebrenneren. Övers.: Bente Lavik.\n\n![text](111,392,520,451) Duplic. pjäsexemplar"
+}

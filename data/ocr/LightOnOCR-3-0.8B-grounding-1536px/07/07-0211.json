@@ -1,0 +1,16 @@
+{
+ "id": "07-0211",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](51,132,998,369) Carlheim-Gyllensköld, Carl Edvard (1768-1819) konteramiral\n\n![text](46,412,994,644) Akvareller, 2 st., varav den ena tillägnats kammarherre Gustaf Adolf Reuterholm, samt silhuett i medaljong, 1 st., möjligen föreställande Carl Edvard Carlheim-Gyllensköld\n\n![text](103,704,398,759) i: Autografaml."
+}

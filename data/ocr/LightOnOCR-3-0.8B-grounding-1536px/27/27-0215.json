@@ -1,0 +1,16 @@
+{
+ "id": "27-0215",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.29,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](775,66,897,130) S 78 d\n\n![text](40,179,726,300) Lehmann, Carl Peter (1794-1876) porträttmålare\n\n![text](40,355,950,586) Liggare med förteckning i kronologisk ordning av personer (samtliga?), som suttit modell för L. under åren 1840-1858. (I allmänhet har de avbildade själva skrivit sina namn.)\n\n![text](41,591,245,644) 1 vol. 8:o.\n\n![text](41,699,265,764) Acc. 1974/32\n\n![image](461,827,536,946) circular black stamp with vertical white line"
+}

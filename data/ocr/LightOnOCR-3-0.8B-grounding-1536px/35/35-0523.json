@@ -1,0 +1,16 @@
+{
+ "id": "35-0523",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](533,21,930,84) Ellen Keys saml. 68:8\n\n![text](88,216,925,340) Pettersson, Hedvig Ada Louisa Maria, f. Key (1851- )\n\n![text](91,392,444,451) Teckningsbok, 1872."
+}

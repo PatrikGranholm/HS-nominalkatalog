@@ -1,0 +1,16 @@
+{
+ "id": "45-0702",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/702",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,137,953,209) S t u r e, Eleonora Gustafva f Bonde (1746- )\n\n![text](42,251,564,307) Se: Bonde, Eleonora Gustafva\n\n![text](707,801,880,878) 669 Sb"
+}

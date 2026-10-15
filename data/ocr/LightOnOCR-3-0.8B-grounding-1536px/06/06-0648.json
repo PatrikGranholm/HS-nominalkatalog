@@ -1,0 +1,16 @@
+{
+ "id": "06-0648",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](50,111,868,224) Brulin, Johan Anders Herman (1840-1926) godsägare\n\n![text](51,274,645,336) Prov på katalogisering, 30 kort.\n\n![text](108,390,404,445) i: Autografsaml."
+}

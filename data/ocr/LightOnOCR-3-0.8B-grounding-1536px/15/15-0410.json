@@ -1,0 +1,16 @@
+{
+ "id": "15-0410",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,150,737,221) Germanus Antisiodorensis.\n\n![text](46,264,388,330) Legend om G-A-.\n\n![text](107,325,881,457) i: Klosterbok, Nådendals, bl. 239-248. - = A. 49."
+}

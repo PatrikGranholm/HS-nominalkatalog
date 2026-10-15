@@ -1,0 +1,16 @@
+{
+ "id": "05-0645",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/645",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,144,957,214) B o n d e, Christina f Bielkenstierna ( -1716)\n\n![text](47,253,587,313) Se: Bielkenstierna, Christina"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0494",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](777,22,946,98) *B. 917.\n\n![text](22,247,257,316) P r o j e t\n\n![text](24,357,888,487) tres interessant pour le Roi, l’Etat et le Publique. 1777."
+}

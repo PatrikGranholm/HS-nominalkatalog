@@ -1,0 +1,16 @@
+{
+ "id": "20-0191",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](46,172,418,247) [ Horn , Adam ]\n\n![text](44,295,982,474) Se: Duraeus, E.: De redeligen vandrandes salig- het efter döden. Predikan. 1778. - = I.h. 26."
+}

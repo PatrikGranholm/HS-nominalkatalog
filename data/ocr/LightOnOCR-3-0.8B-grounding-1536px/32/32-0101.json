@@ -1,0 +1,16 @@
+{
+ "id": "32-0101",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](468,64,797,137) Vp 11d:1998/99:9\n\n![text](120,164,470,230) Musset, Alfred de\n\n![text](118,277,835,399) Lek ej med kärleken. Övers.: Anders Bodegård.\n\n![text](116,451,976,585) Duplic. pjäsmanuskript, Dramaten, spelåret 1998–1999. Se realkatalogen"
+}

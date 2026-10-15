@@ -1,0 +1,16 @@
+{
+ "id": "32-0241",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](57,118,637,185) [M ö r n e, Arvid (1876–1946) ]\n\n![text](54,350,731,464) E k, Emy, Excerpter och anteckningar i: L 147:108"
+}

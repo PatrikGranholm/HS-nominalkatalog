@@ -1,0 +1,16 @@
+{
+ "id": "07-0619",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,172,370,247) Celse, M.v.\n\n![text](40,287,835,419) Manuscript nr 12 in folio - = I. 9. \" \" 14 \" 4:0 - = I.10."
+}

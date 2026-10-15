@@ -1,0 +1,16 @@
+{
+ "id": "42-0123",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](64,212,988,279) Silfverstolpe, Gudmund Leonard 1815-53\n\n![text](66,387,954,503) \"Afskedsuppvaktning på Malmö postkontor\". Dikt till överste E Troili, 1848. 2 bl., fol.\n\n![text](303,554,527,625) i R. 34: 144."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0889",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/889",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](366,42,835,103) Autogr. Böcker Sv. Boye\n\n![text](103,230,750,344) B o y e, Karin Maria (1900-1941) förf:a\n\n![text](103,432,975,662) Dedikationsdikt till brodern Sven julafton 1917 i: Hugo Hultenberg, Erövringen av Montezumas rike, Sthlm 1917 (Barnbibl. Saga nr 59)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0206",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](603,35,975,162) efter A 247: Hannover\n\n![title](30,151,305,221) Legende\n\n![text](31,262,988,454) Die Legende des heiligen Autor. [Mittelniederdeutsch. ] [Fotostatkopia från Kestner-Museum, Hannover.] 67 blad, fol."
+}

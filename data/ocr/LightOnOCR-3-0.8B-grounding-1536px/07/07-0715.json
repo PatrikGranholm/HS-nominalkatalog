@@ -1,0 +1,16 @@
+{
+ "id": "07-0715",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/715",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.34,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](576,34,922,204) Beskow-Dahlgrens autografsamling. Gustaf III.\n\n![text](48,244,437,317) [C h e n o n, Olof]\n\n![text+](670,250,999,309) lanträntmästare\n\n![text](46,364,1000,544) Resolution på landträntemästaren Fabian E. Bloms och cammarskrifvaren Olof Chenons ansökning, att få byta tjänster, dat.den 22 julii 1779."
+}

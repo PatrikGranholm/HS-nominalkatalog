@@ -1,0 +1,16 @@
+{
+ "id": "39-0118",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](740,29,988,98) Vp. 155:1-2.\n\n![text](27,247,646,315) Runeberg, Johan Ludvig\n\n![text](27,362,999,537) Die Könige auf Salamis. Trauerspiel in 5 Akten. Frei nach dem Schwedischen übers. von Hermann Denhardt. Th. 1-2. Fol. 66 + 44 s. Renskrift."
+}

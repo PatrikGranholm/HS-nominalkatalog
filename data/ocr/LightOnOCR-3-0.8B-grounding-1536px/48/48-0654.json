@@ -1,0 +1,16 @@
+{
+ "id": "48-0654",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/654",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](529,0,716,148) Ref(HA) U.99 c.\n\n![text](48,196,987,322) Uppsala universitetsbibliotek\n\n![text](51,367,964,549) Westinska samlingen. Maskinskriven avskrift av Eugène Lewenhaupts \"Katalog öfver Westins handskriftssamling\".\n\n![text](705,806,879,877) C59 8b"
+}

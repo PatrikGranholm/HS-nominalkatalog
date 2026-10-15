@@ -1,13 +1,16 @@
 {
  "id": "01-0046",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/46",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 57.13,
+ "temperature": 0.0,
+ "seconds": 3.37,
  "image_size": [
   1536,
   908
  ],
- "text": "![text](54,75,941,198) A c r e l, Olof af (1717-1806) kirurg, generaldir. över alla lasarett\n\n![text](55,249,868,368) \"Lazarettsrum för 120 siuka.\" 1 bl. fol., dat. 12/5 1784\n\n![text](107,427,390,484) i: Autografsaml."
+ "text": "![text](53,74,941,197) A c r e l, Olof af (1717-1806) kirurg, generaldir. över alla lasarett\n\n![text](54,247,868,369) \"Lazarettsrum för 120 siuka.\" 1 bl. fol., dat. 12/5 1784\n\n![text](107,427,389,483) i: Autografsaml."
 }

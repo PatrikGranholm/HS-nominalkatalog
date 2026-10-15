@@ -1,0 +1,16 @@
+{
+ "id": "16-0542",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](772,11,961,88) * D.1010.\n\n![text](40,185,372,251) Gustaf III\n\n![text](40,302,960,424) Bref från Gustaf III (1789, 90) till dåvarande generalmajoren Johan Frans Pollet.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0230",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.79,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](794,29,920,101) I. 13.\n\n![text](44,152,520,224) C o l l i n , J G\n\n![text](41,271,999,582) Biografiska anteckningar om deltagare i 1808-1809 årens finska krig. Dels ur Finska senatsarkivet (utdragna af Bohmansson) dels i enskilda bref till Collin, men honom tillhandakomna efter utgifvandet af hans arbete. - Orig. Fol.\n\n![image](466,829,537,948) black circle with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0082",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](53,224,570,284) Malagonelli, Antonio\n\n![text](54,397,958,574) Casus principis sive de laudibus Innocentii XII pont: opt: max. oratio Antonii de Malegonellis ... Habita d. 17 julii in horto reg: Christinae.\n\n![text](274,627,618,687) I: A. 987 a, nr 18."
+}

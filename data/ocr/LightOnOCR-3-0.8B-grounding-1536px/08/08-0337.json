@@ -1,0 +1,16 @@
+{
+ "id": "08-0337",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](792,44,961,120) Vp. 200.\n\n![text](42,158,574,227) Corneille, Pierre\n\n![text](40,272,983,396) Pompeji död. Tragedia. Öfvers. från midten af 1700-talet. Renskrift. - Fol."
+}

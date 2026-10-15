@@ -1,0 +1,16 @@
+{
+ "id": "50-0557",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/557",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](672,10,964,92) i: V. s. 143.\n\n![text](22,242,297,309) Wideman\n\n![text](22,352,677,424) Ny visa af studenterna i Upsala.\n\n![page_number](698,800,872,883) 955 05"
+}

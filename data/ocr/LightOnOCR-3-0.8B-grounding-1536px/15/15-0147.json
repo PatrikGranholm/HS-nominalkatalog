@@ -1,0 +1,16 @@
+{
+ "id": "15-0147",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](33,111,209,170) G a t o r\n\n![text](34,222,331,287) och torg. Äldre.\n\n![text](33,339,495,404) Ahnlund, Nils, excerpter.\n\n![text](87,452,277,516) i: L 69:40"
+}

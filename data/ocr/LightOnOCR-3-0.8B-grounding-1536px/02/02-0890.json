@@ -1,0 +1,16 @@
+{
+ "id": "02-0890",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/890",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](42,232,277,299) A v e s t a\n\n![text](44,348,435,411) Anteckningar om A-.\n\n![text](125,402,988,474) i: Tilas, Sv. topografiska saml. 3. M.23:3"
+}

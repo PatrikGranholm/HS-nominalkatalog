@@ -1,0 +1,16 @@
+{
+ "id": "07-0111",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](751,34,924,97) S d 1:1-2\n\n![text](50,137,994,261) C a r d o n, Matilda Kristina (Kerstin) (1843-1924) Ett etui+1 omsl. konstnär\n\n![text](49,254,383,312) Skissböcker. 2 st.\n\n![text](45,786,272,853) Acc. 1982/27"
+}

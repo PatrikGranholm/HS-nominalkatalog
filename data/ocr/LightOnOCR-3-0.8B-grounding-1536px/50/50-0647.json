@@ -1,0 +1,16 @@
+{
+ "id": "50-0647",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/647",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](627,29,855,102) Huseby 26 [A]\n\n![text](19,142,268,207) V i g i l i a\n\n![text](18,255,795,321) mortuorum. På latin och tyska. 1400-talet.\n\n![page_number](698,801,873,881) 50 645"
+}

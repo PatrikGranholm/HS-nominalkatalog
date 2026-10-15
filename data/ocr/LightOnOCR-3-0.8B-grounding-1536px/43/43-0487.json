@@ -1,0 +1,16 @@
+{
+ "id": "43-0487",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/487",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](55,227,250,292) Stadga\n\n![text](53,393,533,461) Konung Magni Ladulås stadga.\n\n![text](275,507,583,572) I: D. 151, s. 15.\n\n![text](703,799,874,876) 43 486"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0393",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/393",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](31,64,81,140) 5.\n\n![header](855,112,999,187) L 5:1-7\n\n![text](59,218,837,301) [ Hagberg, släkten, från Rasbo ]\n\n![text](140,341,998,469) 7:a-h. Verser, biographica, tidn.-urklipp, tryck och fotografier."
+}

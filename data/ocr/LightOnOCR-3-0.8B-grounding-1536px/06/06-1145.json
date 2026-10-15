@@ -1,0 +1,16 @@
+{
+ "id": "06-1145",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.04,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](90,79,564,139) Börtzell, Johan Abraham\n\n![text](90,193,502,248) Sköldebrev 5/11 1810\n\n![text](89,304,728,368) i: Sköldebrevssamlingen, skåp 1"
+}

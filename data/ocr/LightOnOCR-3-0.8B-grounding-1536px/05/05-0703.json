@@ -1,0 +1,16 @@
+{
+ "id": "05-0703",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](694,39,897,102) i: U. 373.\n\n![text](41,210,498,274) Bonnier, Isidor\n\n![text](42,323,898,388) Förteckning på Isidor Bonniers samling av:\n\n![list](142,384,818,448)\n1) Bellmansmanuskript och tryck ;\n\n![list](144,440,757,506)\n2) A. M. Lenngrens manuskript.\n\n![text](286,491,941,558) 2 skänkta till Kungl.Biblioteket 1929, nr.1 skingrade s.å. (?)."
+}

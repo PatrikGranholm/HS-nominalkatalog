@@ -1,0 +1,16 @@
+{
+ "id": "05-0150",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](144,254,494,322) Björklinge kyrka.\n\n![text](146,372,368,431) Gravskrift.\n\n![text](144,479,796,547) F.b.14. J.Messenius.Collectanea."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0334",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](48,225,966,354) Cormontaigne, Louis de (1695-1752) fr.ingenjörgeneral\n\n![text](51,406,803,522) Se: Mineuri-manuscriptes. X.860 a."
+}

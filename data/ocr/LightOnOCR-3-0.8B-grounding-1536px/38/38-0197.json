@@ -1,0 +1,16 @@
+{
+ "id": "38-0197",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](703,13,970,101) *D. 947: 1-5.\n\n![text](27,242,790,429) Riksdags-Memoraler Handskrifna. 1760-1762."
+}

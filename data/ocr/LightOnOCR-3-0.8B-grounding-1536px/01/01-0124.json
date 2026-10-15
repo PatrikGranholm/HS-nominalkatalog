@@ -1,0 +1,16 @@
+{
+ "id": "01-0124",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](790,33,938,103) B. 799.\n\n![text](42,185,698,267) Adelsprivilegier.\n\n![text](42,287,962,491) Förteckning på de kongl. privilegier, förordningar, brev etc., som finnas uti saml. om Ridderskapet och adeln. 4:0."
+}

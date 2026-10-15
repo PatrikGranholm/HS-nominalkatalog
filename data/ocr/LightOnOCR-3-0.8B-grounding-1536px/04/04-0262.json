@@ -1,0 +1,16 @@
+{
+ "id": "04-0262",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](596,37,900,107) Vp 11e:1971/72:5\n\n![text](59,150,624,329) Bergquist, Jan (1942- ) & Bendrik, Hans\n\n![text](60,388,301,441) Mr President.\n\n![text](61,490,990,558) Pjäshäfte Stadsteatern spelåret 1971/72. [Duplic.]\n\n![image](457,832,529,951) black circle with vertical white line"
+}

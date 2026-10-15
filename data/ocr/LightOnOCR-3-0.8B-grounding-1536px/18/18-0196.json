@@ -1,0 +1,16 @@
+{
+ "id": "18-0196",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](770,51,880,112) L 175\n\n![text](77,135,999,281) Hammarskjöld, Nina Beata (1873-1961) Stiftsjungfru\n\n![text](83,364,490,437) Efterlämnade papper.\n\n![text](83,454,699,607) Se förteckning i realkatalogen \"Övriga arkivbildare\" Pärm 13"
+}

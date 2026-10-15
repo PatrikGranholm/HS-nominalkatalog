@@ -1,0 +1,16 @@
+{
+ "id": "47-0164",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](777,17,940,94) $\\mathcal{D}. 200.$\n\n![text](25,240,474,307) Tessin, C. G.\n\n![text](24,359,964,542) Historia metallica seu numismatica. Är ett register öfver arbeten i mynt-vetenskapen.\n\n![page_number](703,801,874,879) 163 47"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0313",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](820,19,972,106) S. 238.\n\n![text](26,242,522,312) Millico, Guiseppe\n\n![text](27,357,905,481) Canzonette Sei Del Sig^r D.Guiseppe Millico. Muta prima et seconda."
+}

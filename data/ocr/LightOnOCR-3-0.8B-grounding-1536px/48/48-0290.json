@@ -1,0 +1,16 @@
+{
+ "id": "48-0290",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](160,198,699,271) Tävelsås socken, Kronob.län\n\n![text](159,306,327,381) F.1.9:4.\n\n![text](709,801,881,879) 682 84"
+}

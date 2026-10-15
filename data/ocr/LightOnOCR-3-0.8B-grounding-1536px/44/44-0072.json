@@ -1,0 +1,16 @@
+{
+ "id": "44-0072",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](25,84,839,159) [S t e n Ö n d s s o n (1400-talet) fogde]\n\n![text](25,204,487,266) Ahnlund, Nils, excerpter.\n\n![text](79,317,288,381) i: L 69:149\n\n![page_number](701,806,872,884) 44 071"
+}

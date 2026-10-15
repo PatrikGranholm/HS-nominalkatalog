@@ -1,0 +1,16 @@
+{
+ "id": "06-0230",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](571,27,875,97) Vp 11e:1986/87:6\n\n![text](54,140,667,207) Brecht, Bertolt (1898–1956)\n\n![text](53,257,981,321) KURAGE och hennes barn. Övers.: R. Lyth & J. Mark.\n\n![text](53,375,980,441) Pjäshäfte Stockholms Stadsteater spelåret 1986/87.\n\n![text](53,431,226,500) [Duplic.]"
+}

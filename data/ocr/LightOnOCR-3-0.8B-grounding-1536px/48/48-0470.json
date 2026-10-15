@@ -1,0 +1,16 @@
+{
+ "id": "48-0470",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,234,814,313) [Ulrika Eleonora d.y.]\n\n![text](29,354,929,483) Se: Düben, E.v., Sur le mort de la Reine de Svede ... Engestr. B.II.2.21.(N:o 13).\n\n![text](705,803,877,872) 69b 8b"
+}

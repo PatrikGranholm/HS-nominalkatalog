@@ -1,0 +1,16 @@
+{
+ "id": "40-0011",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.81,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](528,29,922,84) NS 1974/98:3 Edfelt\n\n![text](17,132,752,247) S a c h s, Nelly (Leonie) (1891-1970) förf.\n\n![text](17,311,983,597) Abram´s Erwachen oder Sehnsucht aus Durst. Oratorium für Scene von Nelly Sachs. (1) 30 s. (s. 1-22, 22a-30) = 32 bl. [Maskinskr., genom-slagskop.] Ded. till Johannes; och Brita Edfelt 16 maj 1954"
+}

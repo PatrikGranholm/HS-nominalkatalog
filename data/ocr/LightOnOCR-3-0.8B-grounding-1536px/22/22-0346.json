@@ -1,0 +1,16 @@
+{
+ "id": "22-0346",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](28,192,262,257) Karl IX\n\n![text](27,303,992,424) Brev till Johan Andersson Ekeblad, 15 st. orig. & l avskr., 1570-1606.\n\n![text](232,474,766,541) Engestr. B.IV.2.13.(nr 1)."
+}

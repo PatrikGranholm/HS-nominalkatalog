@@ -1,0 +1,16 @@
+{
+ "id": "35-0093",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](618,31,925,103) i: V. s. 144:2.\n\n![text](26,245,564,318) [Palmstedt, Carl]\n\n![text](26,363,992,544) Ur prof. Carl Palmstedts kvarlåtenskap. Gåva av direkt. Harald Lettström 25 nov. 1939. Samling av verser, pasquiller m.m."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0483",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](820,27,965,96) Va. 26.\n\n![title](25,145,258,204) Seneca\n\n![text](25,254,992,719) Tragædiæ. Liten fol; papper; en hand, humanistkursiv, Band av mjukt pergament. Hs:s tidigaste ägare har på bl. 175 r:o antecknat: Expliciunt Tragædie ... Senece per me Johannem de Grignoliis ... Pergentem ad scolas magistri Stefani de Capella de Montebarutio ... sub Millmo cccc mo septuagesimo quinto decomo vere klendis Septembris."
+}

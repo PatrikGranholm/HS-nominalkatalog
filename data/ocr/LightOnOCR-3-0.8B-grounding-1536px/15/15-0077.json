@@ -1,0 +1,16 @@
+{
+ "id": "15-0077",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.96,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](753,24,942,94) D. 129 a.\n\n![text](46,160,559,221) G a l t , Peder Pedersson\n\n![text](42,272,983,631) En Histori om den stormecktige Förstis Keyser Alexandri ... födsel, leffnit, seder, mandom, dygder, herlige og underlige Gerninger ... Nu först aff Tydsken utsatt Anno MDLXXXIII.- Fol., præktigt band med guldpressede or- nament. Troligen ur Seefelds bibliotek."
+}

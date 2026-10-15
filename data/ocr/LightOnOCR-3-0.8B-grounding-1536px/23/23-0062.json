@@ -1,0 +1,16 @@
+{
+ "id": "23-0062",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](35,10,917,75) 1. X.210a:1-66.\n\n![text](38,236,941,357) Karlsson, Karl Henrik (1856-1909) historiker, bibl.-amanuens\n\n![text](38,411,981,757) Ur K.H.Karlssons samlingar: egna biographica och brev, excerpter och avskrifter rörande landskapslagrar, ortnamn, topografi, medeltidshistoria, biografi, genealogi, Stockholms borgerskaps gubbhus, samt ms. till uppsatser m.m. i skilda ämnen. 1-66."
+}

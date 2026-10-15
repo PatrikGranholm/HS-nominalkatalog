@@ -1,0 +1,16 @@
+{
+ "id": "08-0130",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,144,842,212) C o h n, Georg (1887- ) da. kontorchef\n\n![text](42,291,950,410) Kan krig förhindras? Ett ämne för objektiv forskning av Georg Cohn. [Föredrag.]\n\n![text](152,489,950,608) i: L 54 (Sneidern, Julia v., Brev till Mia Leche Löfgren)"
+}

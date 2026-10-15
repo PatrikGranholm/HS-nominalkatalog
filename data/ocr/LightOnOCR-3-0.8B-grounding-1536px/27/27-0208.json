@@ -1,0 +1,16 @@
+{
+ "id": "27-0208",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](735,52,920,120) V.u.67 a.\n\n![text](37,271,961,401) L é g e r, Alexis St. [Pseud. St. John Perse] (1897-1975) fr.förf.\n\n![text](39,444,937,629) Allocution au Banquet Nobel du 10.xbre 1960 [par] St. John Perse. Pour la Bibliothèque Royale à Stockholm.-Egenh. ms. 13 beskr. bl.\n\n![page_number](34,857,164,931) 1961/1"
+}

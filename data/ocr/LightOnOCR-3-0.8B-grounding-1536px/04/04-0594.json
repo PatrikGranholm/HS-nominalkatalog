@@ -1,0 +1,16 @@
+{
+ "id": "04-0594",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/594",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](48,111,981,224) B i l d t, Didrik Anders Gillis (1820-1894) sv. minister, överståthållare, riksmarskalk\n\n![text](49,274,203,332) Autograf\n\n![text](105,388,404,446) i: Autografsaml."
+}

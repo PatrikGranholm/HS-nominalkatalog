@@ -1,0 +1,16 @@
+{
+ "id": "35-0527",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](780,19,949,102) Vf. 174.\n\n![text](24,244,991,424) Pettersson, Daniel (Borgmästare i Göteborg) Skrifter."
+}

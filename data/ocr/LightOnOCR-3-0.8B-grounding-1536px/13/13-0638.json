@@ -1,0 +1,16 @@
+{
+ "id": "13-0638",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/638",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](200,262,753,324) Flistads socken, Skarab.län.\n\n![text](199,374,487,442) F.h.9. avd.27."
+}

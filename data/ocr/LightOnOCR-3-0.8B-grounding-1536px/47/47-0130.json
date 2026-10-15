@@ -1,0 +1,16 @@
+{
+ "id": "47-0130",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,234,474,309) Terserus, Sam. [antecknare]\n\n![text](24,354,968,482) Se: Schefferus, J.: Collegia ... optimo librorum genera commentarius. i: R. 7.\n\n![text](709,797,881,877) 621 47"
+}

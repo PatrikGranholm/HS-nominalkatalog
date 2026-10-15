@@ -1,0 +1,16 @@
+{
+ "id": "10-0255",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](735,31,962,97) U. 236:1-2.\n\n![text](44,151,859,222) Drottningholms bibliotek.\n\n![text](43,269,983,510) Katalog öfver Kongl. Biblioteket på Drottningholm. - Katalogen är successive författad af Bokhandl Ulf, skrifmäst. Le fevre och lecteu- ren Beylon. - 2 Vol. Fol."
+}

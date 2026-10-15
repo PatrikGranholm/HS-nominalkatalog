@@ -1,0 +1,16 @@
+{
+ "id": "28-0702",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/702",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,239,587,309) Livland, grafstenar\n\n![text](29,354,988,424) Se: Aschaneus, M., Liber collectane ... F. 89."
+}

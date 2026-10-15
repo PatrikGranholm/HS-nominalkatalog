@@ -1,0 +1,16 @@
+{
+ "id": "03-0562",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](796,54,962,121) I.b. 12.\n\n![text](46,218,720,287) [ Bennet, Christina Brita ]\n\n![text](42,338,941,522) Fullmakt och resolution för hovfröken, friherrinnan Christina Brita Bennet, sederm. g. m. frih. E.L.Manderström. - Fol. 1 Vol."
+}

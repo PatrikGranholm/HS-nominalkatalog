@@ -1,0 +1,16 @@
+{
+ "id": "31-0061",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,198,733,379) Meissner, Hjalmar och Emma Efterlämnade ppper.\n\n![text](420,423,625,486) I.m. 12 a."
+}

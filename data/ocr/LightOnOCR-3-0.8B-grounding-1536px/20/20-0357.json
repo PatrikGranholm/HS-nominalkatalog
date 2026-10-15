@@ -1,0 +1,16 @@
+{
+ "id": "20-0357",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](774,11,983,80) i: Vt.128.\n\n![text](38,191,437,261) H u l t i n , Jakob\n\n![text](40,306,455,377) Vid hans graf 1790.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0786",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/786",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](785,16,905,82) D 1335\n\n![text](33,169,275,224) Chronik\n\n![text](31,271,903,402) des Teutschen Ritter-Ordens in Preussen [1226 - c. 1460].\n\n![text](67,452,769,513) s. 1-214: Die \"alte Preussen-Chronik\".\n\n![text](68,511,866,624) s. 215-450: Die Geschichte des \"preussischen Bundes\"."
+}

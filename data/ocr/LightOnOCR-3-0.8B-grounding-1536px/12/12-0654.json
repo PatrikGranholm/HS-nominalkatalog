@@ -1,0 +1,16 @@
+{
+ "id": "12-0654",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/654",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](851,109,921,179) D 4\n\n![text](24,192,531,254) Eufemiavisorna\n\n![text](23,624,250,687) Även MfH 136"
+}

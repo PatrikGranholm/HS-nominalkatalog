@@ -1,0 +1,16 @@
+{
+ "id": "07-0753",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/753",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](46,155,911,242) Christianus Democritus [Pseud.]\n\n![text](40,271,355,344) Se: Dippel, J.C."
+}

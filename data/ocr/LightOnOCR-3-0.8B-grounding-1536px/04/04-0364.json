@@ -1,0 +1,16 @@
+{
+ "id": "04-0364",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,218,431,293) [ Bergverk ]\n\n![text](37,336,892,404) Om Ryska bergverken 1786. - Fol. Afskrift.\n\n![text](220,453,668,519) = Engestr. C.XII.1.27."
+}

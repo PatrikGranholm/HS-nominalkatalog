@@ -1,0 +1,16 @@
+{
+ "id": "50-0680",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/680",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](794,29,927,113) P.65a.\n\n![text](62,244,393,305) Wikner, Pontus\n\n![text](61,356,922,480) Anteckningar från doc. Wikners kollegium i Philosophiens historia. 1870. [Av] Axel Raphael. 8:o.\n\n![page_number](703,804,878,879) 629 05"
+}

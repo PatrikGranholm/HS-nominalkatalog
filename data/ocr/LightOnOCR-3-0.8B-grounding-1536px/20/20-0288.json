@@ -1,0 +1,16 @@
+{
+ "id": "20-0288",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](568,96,946,159) Isl. perg. 4:0 nr 15\n\n![text](64,201,761,262) Homiliebogen, Stockholmska\n\n![text](64,345,223,404) Även MfH"
+}

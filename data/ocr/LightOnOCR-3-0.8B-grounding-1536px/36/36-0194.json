@@ -1,0 +1,16 @@
+{
+ "id": "36-0194",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](827,34,974,109) Va. 25.\n\n![text](29,252,427,311) Plutarchus\n\n![text](32,362,896,481) Vitæ illustrium virorum e græco in latinum traductæ.\n\n![text](73,476,503,546) (Sparfwenfeldt nr 7.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0224",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](102,132,771,250) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](102,304,940,476) Juramentum studiosorum för Andreas Andrée med anteckning av E.G. Geijer om examination och godkännande, 1823\n\n![text](231,534,605,590) i: Autografsamlingen\n\n![image](464,809,535,925) circular stamp with vertical black and white stripes"
+}

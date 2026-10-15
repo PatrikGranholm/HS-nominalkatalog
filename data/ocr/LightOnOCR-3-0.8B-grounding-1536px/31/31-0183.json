@@ -1,0 +1,16 @@
+{
+ "id": "31-0183",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](588,47,888,117) Vp 11d:1980/81:1\n\n![text](105,157,966,225) M e s c h k e, Michael (1931- ), teaterchef\n\n![text](107,246,169,307) Se:\n\n![text](109,333,757,393) Aischylos & Sofokles..Oidipussagan."
+}

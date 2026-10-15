@@ -1,0 +1,16 @@
+{
+ "id": "03-0054",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](57,132,953,247) B a g g e, Lorenz Benjamin (1835-1916) bibliotekarie\n\n![text](57,301,397,369) Handstilsprov 1879\n\n![text](114,419,411,479) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0241",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](775,25,966,99) * B. 748.\n\n![text](48,168,562,234) Geijer, Erik Gustaf\n\n![text](48,285,927,461) Svenska constitutionens historia. - I samma band: Fant, E.M.: Svenska lagarnes historia.-"
+}

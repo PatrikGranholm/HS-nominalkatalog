@@ -1,0 +1,16 @@
+{
+ "id": "05-0468",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](798,16,925,87) Va. 5.\n\n![text](44,183,962,322) Boethius, Anicius Manlius Torquatus Severinus.\n\n![text](44,342,966,479) De consolatione philosophiae. - Hs från början av 1200-talet. - 4:0. Perg. Perg.bd."
+}

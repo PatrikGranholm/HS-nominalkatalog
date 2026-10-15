@@ -1,0 +1,16 @@
+{
+ "id": "52-0085",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](709,29,962,101) Ep. Z 1 a:16\n\n![text](53,240,999,375) Zetterberg, Bernt (1766-1821) kofferdikapten\n\n![text](55,414,890,483) Almanacka med anteckningar, 1820. 1 hft.\n\n![page_number](690,816,864,896) S80 ZS"
+}

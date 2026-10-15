@@ -1,0 +1,16 @@
+{
+ "id": "22-0131",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](164,241,674,314) Järpås socken, Skarab.län.\n\n![text](162,352,573,431) F.h.9. avd.95,96-98.\n\n![text](161,442,637,516) F.h.9. \" 100 (Hörene)\n\n![text](162,533,579,611) F.h.9. \" [II]:50 \"\n\n![text](162,642,453,716) F.1.9:3 bl.69."
+}

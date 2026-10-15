@@ -1,0 +1,16 @@
+{
+ "id": "04-0713",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](44,152,596,229) [ Birgitta , Heliga]\n\n![text](44,272,900,394) Se: Laurentius Romanus: Processus et modus canonizationis B-ae.\n\n![text](64,404,981,531) \": Pertrus Amelius: Canonizatio B-ae. Anteckningar af K. H. Karlsson."
+}

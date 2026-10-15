@@ -1,0 +1,16 @@
+{
+ "id": "35-0408",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](829,22,977,98) S. 104.\n\n![title](11,244,309,324) [Peter I]\n\n![text](29,357,998,540) Peter I:s begravning. Ett långt smalt M.S. med figurer gjorda med penna. I liten rulle i pappfodr."
+}

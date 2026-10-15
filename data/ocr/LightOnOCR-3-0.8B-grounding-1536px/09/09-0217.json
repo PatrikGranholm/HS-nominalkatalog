@@ -1,0 +1,16 @@
+{
+ "id": "09-0217",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](61,141,487,214) [Dahlman, fröken]\n\n![text](59,256,983,376) Cederström, Olof Rudolf (1764-1833) generalamiral, statsråd, överståthållare\n\n![text](56,429,948,552) Anhållan om resepass för fröken Dahlman med kammarjungfru samt för fröken Birgerson 1820\n\n![text](112,604,408,660) i: Autografsaml."
+}

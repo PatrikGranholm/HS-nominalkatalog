@@ -1,0 +1,16 @@
+{
+ "id": "05-0006",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](36,134,794,207) [B i e l k e, Carin g. Banér (1612-1694)]\n\n![text](33,251,999,374) Falkenberg, Henrik Georg (1637-1709) hovråd, kansli-råd, vice pres. i Göta hovrätt\n\n![text](34,427,965,606) Order till friherrinnan Catharina Bielke från Göta hovrätt att inkomma med förklaring till hovrätten undertecknat av H.G. Falkenberg, 1690\n\n![text](93,666,388,720) i: Autografsaml."
+}

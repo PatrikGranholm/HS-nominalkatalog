@@ -1,0 +1,16 @@
+{
+ "id": "01-0231",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![title](27,212,711,290) [Adler Salvius, Johan]\n\n![text](29,331,999,519) Se: Oxenstierna, A., På memorialen ... gifwen ... h. Salvio är detta ... A- O-s betänkiande 14 aug. 1635. Engestr.B.I.2.10.(nr 28)."
+}

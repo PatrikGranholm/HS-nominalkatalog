@@ -1,0 +1,16 @@
+{
+ "id": "16-0588",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](22,25,703,92) Gustaf III (1746–1792) konung\n\n![text](24,116,933,284) Excerpt ur brev om honom, skrivet till okänd adressat av dåv. franska sändebudet de Bourgoing. Bil.: 1 reg.kort ang. Gustaf III. 1803\n\n![text](25,344,721,406) i: L 128:4 B $\\mathfrak{P}$ Olle Holmbergs papper\n\n![image](466,827,537,944) circular black stamp with vertical white stripe"
+}

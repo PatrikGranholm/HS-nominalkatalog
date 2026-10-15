@@ -1,0 +1,16 @@
+{
+ "id": "05-0274",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,177,997,352) Björnstierna, Magnus Fredrik Ferdinand, generallöjtnant, f.1777. d.1847.\n\n![text](45,352,657,422) Se: Graaner, J.A., Bref till B-\n\n![text](229,464,654,536) = Engestr. C.IV,1.39."
+}

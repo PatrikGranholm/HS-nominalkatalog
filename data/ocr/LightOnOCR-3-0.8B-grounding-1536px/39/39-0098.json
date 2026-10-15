@@ -1,0 +1,16 @@
+{
+ "id": "39-0098",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,248,303,311) Rufinus\n\n![text](31,353,968,424) Se: Eusebius Pamphili kyrkohistoria. A. 152."
+}

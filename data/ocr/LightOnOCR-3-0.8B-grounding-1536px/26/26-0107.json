@@ -1,0 +1,16 @@
+{
+ "id": "26-0107",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](770,86,938,148) D.332 b.\n\n![text](54,219,935,287) Lagergren, Johan Edvard (1796–1864)\n\n![text](57,339,918,403) Sveriges historia, geografi och statistik.\n\n![text](57,421,958,487) Tofteryd d.28.aug.1813. 70, (22)s.\n\n![text](58,760,321,828) acc. 1959/57."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0213",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.98,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](738,56,909,120) L 96:11:2\n\n![text](32,136,738,251) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](30,306,999,371) En handfull dun. Novellsamling. [Tr.1922\n\n![text](31,423,963,602) En stormträta, De svenska sedlarna, Tiggarpojken i Catania, Hon har gått över vildgräs, Leonard köper hyllpapper\n\n![text](31,623,386,680) Ofullst. manuskript"
+}

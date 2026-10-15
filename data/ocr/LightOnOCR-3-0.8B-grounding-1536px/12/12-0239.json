@@ -1,0 +1,16 @@
+{
+ "id": "12-0239",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](61,127,992,244) Engeström, Johan (1699-1777) biskop, feol. prof.\n\n![text](61,295,214,354) Autograf\n\n![text](59,413,972,529) Se: Engeström, Jonas & Engeström, Johan, Autografer"
+}

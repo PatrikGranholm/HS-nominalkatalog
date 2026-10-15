@@ -1,0 +1,16 @@
+{
+ "id": "15-0157",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](53,112,889,217) G a v e l i u s, Mårten (1638-1709) direktör, adlad Cronstedt\n\n![text](54,267,448,324) Se: Cronstedt, Mårten"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0204",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.83,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](770,33,958,96) K.67:1-2.\n\n![text](41,181,714,244) Fredrik III av Danmark.\n\n![text](41,295,978,656) Fredrik III:s av Danmark handfästning, avgiven på Köpenhamns slott den 6 juli 1648 och undertecknad av honom själv jämte sexton av rikets råd. - Original.- Urspr. vidhängda sigill - 18 till antalet - senare lösgjorda från handlingen och numera förvarade särskilt."
+}

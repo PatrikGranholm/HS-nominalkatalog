@@ -1,0 +1,16 @@
+{
+ "id": "42-0415",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,240,950,319) \"S j ö s l a g e t o c h m a r k a t t a n\"\n\n![text](30,364,292,424) Se: Kotzebue.\n\n![text](840,352,990,424) Vp. 11."
+}

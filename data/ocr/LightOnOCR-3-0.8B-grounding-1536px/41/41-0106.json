@@ -1,0 +1,16 @@
+{
+ "id": "41-0106",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](744,77,940,142) Is 11:1:4\n\n![text](53,159,954,278) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](55,337,598,448) Acharius. Lyrik, diverse rim. 1 vol. 8:0"
+}

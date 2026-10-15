@@ -1,0 +1,16 @@
+{
+ "id": "34-0123",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](84,169,423,229) Olsson, Ninne\n\n![text](84,282,880,344) Gabrielle av Ninne Olsson, Inga Sarri m.fl.\n\n![text](618,427,921,492) Vp 11e:1975/76:5"
+}

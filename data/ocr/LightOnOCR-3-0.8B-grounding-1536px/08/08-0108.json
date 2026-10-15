@@ -1,0 +1,16 @@
+{
+ "id": "08-0108",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](72,121,472,190) C o d e x Agricola\n\n![text](74,240,292,311) Se: B 127"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0595",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/595",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](762,22,968,96) i: Vt.128.\n\n![text](9,241,490,324) [Linnaeus, Johan]\n\n![text](28,363,314,431) Vid hans graf."
+}

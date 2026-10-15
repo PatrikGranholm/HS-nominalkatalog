@@ -1,0 +1,16 @@
+{
+ "id": "07-0191",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](48,140,902,260) Carlén, Johan Gabriel (1814-1875) jurist, förf.\n\n![text](45,311,977,435) Se: Carlén, Emilie Flygare & Carlén, Johan Gabriel Autografer, 2 st."
+}

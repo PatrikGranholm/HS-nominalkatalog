@@ -1,0 +1,16 @@
+{
+ "id": "20-0057",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](770,21,924,92) X. 828.\n\n![text](38,190,661,261) Holland : Örlogsflottan\n\n![text](40,309,985,372) Stater för holländska örlogsflottan m.m.1629.-"
+}

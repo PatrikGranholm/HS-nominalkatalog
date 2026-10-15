@@ -1,0 +1,16 @@
+{
+ "id": "17-0060",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](664,24,898,97) X. 281a: 14\n\n![text](40,143,975,267) G y l l e n h a a l, [Johan] Abraham (1750-88) direktör, bergmästare\n\n![text](38,288,976,411) Om uråldriga bergen i Skaraborgs län i allmänhet. U.å. 4:o. 234 maskinpag. bl. i pf."
+}

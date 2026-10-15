@@ -1,0 +1,16 @@
+{
+ "id": "04-0566",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](22,101,994,293) Bilberg, Johannes (1646–1717), professor biskop i Strängnäs Brev till Daniel Lindberg, 1, 1686 2/3.\n\n![text](612,338,938,409) i: D 151, s.319."
+}

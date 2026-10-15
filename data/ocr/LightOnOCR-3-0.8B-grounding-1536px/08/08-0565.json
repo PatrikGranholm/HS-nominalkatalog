@@ -1,0 +1,16 @@
+{
+ "id": "08-0565",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](29,224,648,302) [C r o n s t r ö m, Christina]\n\n![text](29,343,953,474) Extract af Kongl. Swea håffrättz protocoll, 7 mars 1692 [ang. fru C- C-s supplik].\n\n![text](194,511,742,587) Engestr. B.II.1.12.(nr 92)."
+}

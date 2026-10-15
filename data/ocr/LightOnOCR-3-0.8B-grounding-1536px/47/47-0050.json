@@ -1,0 +1,16 @@
+{
+ "id": "47-0050",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](290,31,970,101) i: Beskow-Dahlgrens autogr.-saml.\n\n![text](24,246,442,318) T e g n é r , Esaias\n\n![text](25,357,996,541) Till Hans Majestät konung Karl XIV Johan. [Avskrift med egenhändiga rättelser och tillägg af förf., bl.a. en otr. strof].\n\n![text](705,803,877,875) 670 27"
+}

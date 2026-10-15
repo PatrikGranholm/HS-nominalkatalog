@@ -1,0 +1,16 @@
+{
+ "id": "31-0166",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](685,48,917,117) M 171 a 17:3\n\n![text](83,207,914,282) [M e n t z e r, Liborius (1598-1671) överste]\n\n![text](81,336,897,452) Dahlgren, Erik W., Excerpter angående Bergsregementet 1658-1660."
+}

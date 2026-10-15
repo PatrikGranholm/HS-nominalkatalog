@@ -1,0 +1,16 @@
+{
+ "id": "21-0436",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](42,212,333,277) Johan III\n\n![text](41,316,898,504) Se: Gustaf I, Testam.- Johanni filio Finl. princ. - = Engestr. B.IV.1.6."
+}

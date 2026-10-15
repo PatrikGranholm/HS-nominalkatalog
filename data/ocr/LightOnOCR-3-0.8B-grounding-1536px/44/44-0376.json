@@ -1,0 +1,16 @@
+{
+ "id": "44-0376",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,17,953,100) i: M. 54.\n\n![text](29,247,875,312) S t o c k e n s t r ö m , Göran Andersson\n\n![text](29,354,996,540) Förteckning huru wedh [Katarina] kyrkiebygningen på Södermalm skall förhållas. Orig. 4:0. 10 sid.\n\n![text](711,794,882,874) 373 bb"
+}

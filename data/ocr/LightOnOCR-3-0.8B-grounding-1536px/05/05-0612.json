@@ -1,0 +1,16 @@
+{
+ "id": "05-0612",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.93,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](572,55,901,121) Vp11e:1994/95:20\n\n![text](104,178,508,292) B o m a n , Iwa skådesp.\n\n![text](105,341,794,402) DET ÄR VÄL INGENTING ATT BRÅKA OM!\n\n![text](105,456,940,578) En föreställning om manligt och kvinnligt språk. Uppförd på Klara Soppteater.\n\n![text](105,601,818,662) Duplic. pjäsex. [Se Realkatalogen!]"
+}

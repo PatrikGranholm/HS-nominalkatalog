@@ -1,0 +1,16 @@
+{
+ "id": "15-0611",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](48,147,687,218) Gluck, Christoph Willibald\n\n![text](48,261,274,324) \"Alceste\".\n\n![text](107,321,869,448) Se: Klavérutdrag, Samlingar av ... ur Operor. - = S. 171."
+}

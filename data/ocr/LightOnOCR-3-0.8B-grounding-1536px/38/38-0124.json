@@ -1,0 +1,16 @@
+{
+ "id": "38-0124",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](50,96,279,152) Riksarkivet\n\n![text](51,202,969,379) Förteckning över Ludvig Manderströms samling. Upprättad av Tor Berg och överlämnad till KB i november 1952.\n\n![text](112,436,972,554) Uppställd bland handskriftsmagasinets förteckningar."
+}

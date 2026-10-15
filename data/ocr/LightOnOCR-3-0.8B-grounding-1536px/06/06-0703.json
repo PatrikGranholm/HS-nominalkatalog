@@ -1,0 +1,16 @@
+{
+ "id": "06-0703",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](772,45,940,120) * A.507.\n\n![text](42,159,483,227) Brunnerus, M\n\n![text](42,272,922,401) Praelectiones privatae super locos communes Theologicos. Upsaliae 1678. - 1 Vol. 4:o."
+}

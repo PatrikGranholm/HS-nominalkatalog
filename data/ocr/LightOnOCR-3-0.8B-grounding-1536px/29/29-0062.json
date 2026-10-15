@@ -1,0 +1,16 @@
+{
+ "id": "29-0062",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,237,483,316) [L o d e , Gustaf von]\n\n![text](25,354,972,538) Kungl. brev 14 maj 1690 ang. tvist mellan Gustaf von Lode och Johan Georg Morenschöld ang. fattigdomsd.\n\n![text](191,578,741,651) Engestr. B.II.1.2.(N:o 77)."
+}

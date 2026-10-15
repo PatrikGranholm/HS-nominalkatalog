@@ -1,0 +1,16 @@
+{
+ "id": "39-0002",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,244,954,324) [Ruben, Ludvig, f.1818, d.1875, gravör]\n\n![text](29,367,577,432) Biografiska uppgifter om R.\n\n![text](111,482,985,606) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Gravörer och tecknare. I.52."
+}

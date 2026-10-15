@@ -1,0 +1,16 @@
+{
+ "id": "51-0479",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](152,187,440,248) Wärsta socken.\n\n![text](152,296,440,359) Se: Väderstad.\n\n![text](700,798,874,875) 51 478"
+}

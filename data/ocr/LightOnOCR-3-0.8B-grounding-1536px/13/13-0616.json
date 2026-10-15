@@ -1,0 +1,16 @@
+{
+ "id": "13-0616",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](57,87,742,157) [Flemström, Frithiof Abraham]\n\n![text](55,204,777,269) Flemströms förteckning i Östersund m.m.\n\n![text](56,325,517,384) Ahnlund, Nils, excerpter.\n\n![text](112,438,318,499) i: L 69:115"
+}

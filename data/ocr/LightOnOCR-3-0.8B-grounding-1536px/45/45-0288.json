@@ -1,0 +1,16 @@
+{
+ "id": "45-0288",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](58,132,542,191) S t r i n d b e r g , August\n\n![text](58,230,807,288) Les relations de la France avec la Suède ...\n\n![text](58,319,474,378) kopia av ms i privat ägo\n\n![page_number](704,801,877,877) 45 286"
+}

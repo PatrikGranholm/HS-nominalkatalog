@@ -1,0 +1,16 @@
+{
+ "id": "50-0205",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,232,520,307) [V er elius, Olof]\n\n![text](22,354,255,418) Hans lefnad\n\n![text](87,464,983,589) i: Celse nr 14, Berömmelige och lärde mäns minnen, sid. 129. I. 10.\n\n![text](714,798,886,872) 50 204"
+}

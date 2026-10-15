@@ -1,0 +1,16 @@
+{
+ "id": "13-0004",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](698,18,960,80) Rålamb. Fol.120\n\n![text](16,134,974,197) Fabrice, Friedrich Ernst von, diplomat (1683-1750)\n\n![text](16,254,992,368) Callabaliquen eller konung Carl XII:s difference med turkarne och tartarerne wid Bender. - Avskrift.\n\n![text](65,425,940,540) Annan avskrift kallad \"Konung Carl XII:s difference med turkarne och tartarerne wid Bender\". *D. 799"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0382",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](766,25,974,99) i: Vt.128.\n\n![text](51,167,670,236) Jernstedt, Nils Jacob\n\n![text](51,279,787,346) Vid hans bår 1733 af Nils Westmark.-"
+}

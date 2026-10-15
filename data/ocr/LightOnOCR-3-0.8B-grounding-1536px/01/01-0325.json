@@ -1,0 +1,16 @@
+{
+ "id": "01-0325",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](757,61,885,131) D.655.\n\n![text](44,172,842,247) Adolph Johan, pfaltzgrefve,\n\n![text](47,292,909,417) Jordebok uttöfver.... Härtig Adolph Johans .... godz... 1653. Folio."
+}

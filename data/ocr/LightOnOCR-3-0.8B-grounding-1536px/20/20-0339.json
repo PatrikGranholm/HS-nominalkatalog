@@ -1,0 +1,16 @@
+{
+ "id": "20-0339",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](755,10,961,72) i: Vt.128.\n\n![text](38,200,557,264) H uph e r s , Abraham\n\n![text](40,311,985,437) Verser vid hans bröllop med Christina Westdahl 1729 af Valentin Bergklinth.-"
+}

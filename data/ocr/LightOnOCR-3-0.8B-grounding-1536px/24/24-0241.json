@@ -1,0 +1,16 @@
+{
+ "id": "24-0241",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](798,9,944,74) S. 126.\n\n![title](27,229,341,292) Koralbok\n\n![text](29,348,711,417) 420 nr., flera vakanta. Tvär 8:0.\n\n![text](29,412,969,705) På frampärmens insida är antecknat: Denna Choralbok tillhörer mig. Skuttunge d.7de maj 1799. C.G.af Sillen.-På bakpärmens insida:Köpt 7de maj 1799 uppå Auction efter avlidne Orgel-nisten Eric Norman."
+}

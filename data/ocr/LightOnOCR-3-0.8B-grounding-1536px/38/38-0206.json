@@ -1,0 +1,16 @@
+{
+ "id": "38-0206",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](24,250,627,317) Riksens Ständer\n\n![text](26,364,911,488) Relation om Handels-Balancen till Riksdagen 1746. m.m. Fol. Afskrift.\n\n![text](211,535,618,601) Engestr. B.VII.1.15."
+}

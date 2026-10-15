@@ -1,0 +1,16 @@
+{
+ "id": "08-0403",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](40,131,591,200) [C r e u t z ,Gustaf Filip]\n\n![text](38,244,935,364) Kallelsebref 1767 till l'ordre du Firmament. Se: Firmament,Ordre du - i: Vo.49."
+}

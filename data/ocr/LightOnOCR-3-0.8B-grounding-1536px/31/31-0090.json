@@ -1,0 +1,16 @@
+{
+ "id": "31-0090",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](64,214,516,271) Mellin, Gustaf Henrik\n\n![text](66,387,917,450) Epigram till konstnären Gustaf Wilhelm Palm, 1837,\n\n![text](302,496,527,564) i R. 34: 144."
+}

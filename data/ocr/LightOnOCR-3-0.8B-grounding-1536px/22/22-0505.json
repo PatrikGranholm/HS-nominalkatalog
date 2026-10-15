@@ -1,0 +1,16 @@
+{
+ "id": "22-0505",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](46,171,381,251) [ Carl XII ]\n\n![text](44,289,911,417) Handlingar rör. k. C.XII:s regering. (Mest afskr.) - Fol.\n\n![text](190,464,600,531) = Engestr. B.II.2.1."
+}

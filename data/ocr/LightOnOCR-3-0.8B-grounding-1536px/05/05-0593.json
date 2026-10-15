@@ -1,0 +1,16 @@
+{
+ "id": "05-0593",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](735,33,908,96) R 58:1-31\n\n![text](92,142,780,204) Sällsk. Bokvännerna, arkiv\n\n![text](90,255,981,433) Manuskript m. m., bl. a. 8.640 brev till Sällsk. Bokvännerna från 2.602 brevskrivare. [Se för-teckning i realkatalogen!]"
+}

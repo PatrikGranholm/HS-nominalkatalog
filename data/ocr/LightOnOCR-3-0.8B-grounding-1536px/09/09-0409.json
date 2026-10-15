@@ -1,0 +1,16 @@
+{
+ "id": "09-0409",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](848,40,980,111) K. 77.\n\n![text](41,162,531,230) Danica. Varia V.\n\n![text](42,270,957,449) Småskrifter angående Danmark och kriget 1864, av militär-topografiskt innehåll. Afskrifter. Fol."
+}

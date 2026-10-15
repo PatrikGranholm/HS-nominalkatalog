@@ -1,0 +1,16 @@
+{
+ "id": "11-0648",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,214,583,279) E k e r m a n, Carl Fredrik\n\n![text](27,329,948,454) Inträdestal i Samf. Pro fide et christianismo år 1788.\n\n![text](67,493,555,566) i: Samf:s arkiv, 3:1:34."
+}

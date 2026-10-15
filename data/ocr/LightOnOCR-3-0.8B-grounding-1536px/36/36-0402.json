@@ -1,0 +1,16 @@
+{
+ "id": "36-0402",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](801,15,952,92) B. 866.\n\n![text](25,248,425,311) Postverket\n\n![text](27,358,999,484) Strödda handlingar rörande svenska postväsendet. 4:0, 1 portf."
+}

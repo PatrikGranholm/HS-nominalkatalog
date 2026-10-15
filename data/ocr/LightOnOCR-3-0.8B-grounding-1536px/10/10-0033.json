@@ -1,0 +1,16 @@
+{
+ "id": "10-0033",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,171,497,240) Dijkman, Petrus\n\n![text](42,281,944,524) [Det ex.av \"Philolog.anm.om byanamnen Sala, Upsala ,\" som utgjorde nr 121 i Nescherska saml., har aldrig överlämnats till K.B. utan troligen i äldre tid förkommit.]. -\n\n![text](164,532,964,648) Obs! ett ex. i U.B. Köpenhamn. Troligen det Nescherska."
+}

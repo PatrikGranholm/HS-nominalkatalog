@@ -1,0 +1,16 @@
+{
+ "id": "02-0602",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](753,19,903,92) I.a. 27\n\n![text](42,227,657,414) Arwidsson, Sten Sture Stambok. - Orig. Tv. 8:0."
+}

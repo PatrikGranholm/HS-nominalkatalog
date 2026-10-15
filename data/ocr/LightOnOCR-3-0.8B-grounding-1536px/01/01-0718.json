@@ -1,0 +1,16 @@
+{
+ "id": "01-0718",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/718",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](24,211,581,280) Almquist, Eric Jonas\n\n![text](24,324,961,562) Se: Halén, D., Sammandrag, eller förteckning uppå vår ... Frälsares stamfäder. 1786. i: Samf:s Pro fide et christianismo arkiv, 21:4."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0236",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](764,50,920,112) L 45:6:5\n\n![text](116,106,732,221) M ö r k, Jacob Henrik (1714-1763) präst, förf.\n\n![text](119,273,994,394) Äreminne öfwer ... Christina Cronström ... den 10 Augusti 1758. - Fol. 10 bl. - Egenh. (?)"
+}

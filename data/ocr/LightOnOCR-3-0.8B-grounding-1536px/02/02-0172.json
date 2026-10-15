@@ -1,0 +1,16 @@
+{
+ "id": "02-0172",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](814,45,927,114) S.227\n\n![text](40,218,559,287) Animuccia, Paolo\n\n![text](44,338,357,397) 2 kompositioner\n\n![text](187,393,718,454) i: Collectio motettorum..."
+}

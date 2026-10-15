@@ -1,0 +1,16 @@
+{
+ "id": "13-0313",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,162,637,232) F e l t s t j e r n a , Jonas\n\n![text](38,276,957,400) Se: Fyrverkeri; Lärobok i fyrverkeri med ritningar av F- . 1746. -\n\n![text](261,448,937,516) = Engestr. C.XX.6.11. (avl.K.A.)"
+}

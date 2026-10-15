@@ -1,0 +1,16 @@
+{
+ "id": "34-0041",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  978
+ ],
+ "text": "![text](31,230,227,290) Oliva\n\n![text](29,333,770,398) Hs möjl. tillhörig klostret i Oliva.\n\n![text](94,411,381,471) Se: Biblia ...\n\n![text](827,404,977,477) A. 167."
+}

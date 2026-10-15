@@ -1,0 +1,16 @@
+{
+ "id": "41-0039",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](766,36,900,122) A 1043\n\n![text](31,242,607,307) S c h l a c h t e r, Wilhelm\n\n![text](29,354,977,531) Bidrag till motreformationens historia under Johan III:s regering. [Skriven på 1910-talet.] 1 pf. Fol."
+}

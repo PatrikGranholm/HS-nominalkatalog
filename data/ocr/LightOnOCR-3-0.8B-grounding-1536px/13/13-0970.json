@@ -1,0 +1,16 @@
+{
+ "id": "13-0970",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/970",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](529,82,836,144) Vp11e:1998/99:7\n\n![text](98,255,306,314) Fosse, Jan\n\n![text](100,369,224,424) Namnet\n\n![text](100,643,979,704) Pjäshäfte Stockholms Stadsteater. (Duplic.)"
+}

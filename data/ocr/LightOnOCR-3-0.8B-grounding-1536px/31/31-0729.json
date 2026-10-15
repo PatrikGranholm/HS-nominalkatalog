@@ -1,0 +1,16 @@
+{
+ "id": "31-0729",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,39,955,136) *A. 633.\n\n![text](28,271,601,448) Mormonläran i korthet framställd. 10 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0068",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](71,134,596,214) [ D a h l g r e n, släkten ]\n\n![text](111,347,320,404) Biographica\n\n![text](277,547,450,609) i: L 50:5"
+}

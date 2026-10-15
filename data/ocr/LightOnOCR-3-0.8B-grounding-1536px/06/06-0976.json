@@ -1,0 +1,16 @@
+{
+ "id": "06-0976",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/976",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](61,140,920,207) B å l d, Anders Andreae (1679-1751) kyrkoherde\n\n![text](63,254,922,370) Intyg för pigan Elisabet Palm, undertecknat av bl.a. A. Båld 1744\n\n![text](140,429,435,482) i: Autografsaml."
+}

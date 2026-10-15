@@ -1,0 +1,16 @@
+{
+ "id": "06-0433",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](790,48,937,112) A. 225.\n\n![text](40,166,468,222) Breviarium.\n\n![text](38,271,940,507) Handskrift från 1400-talet, urspr. tillhörig stormästaren för S:t Georgs riddarorden i Millstedt i Kärnten Johann Siebenhirther. - Perg. 1 Vol. 4:0.\n\n![text](80,610,436,677) Även MfH 287 (neg.)"
+}

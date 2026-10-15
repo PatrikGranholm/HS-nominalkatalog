@@ -1,0 +1,16 @@
+{
+ "id": "40-0417",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](796,22,968,101) H. t. 4.\n\n![header](718,115,972,239) $\\tilde{H}38:1$\n\n![text](25,248,664,316) Schantz, Carl Ludvig von\n\n![text](22,361,991,540) Den gamla och namkunniga Trolle-familiens genealogie genom ... Fr. Trolles sammansökning upprättad A:o 1729. Atl. fol."
+}

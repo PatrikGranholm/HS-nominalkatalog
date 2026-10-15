@@ -1,0 +1,16 @@
+{
+ "id": "37-0100",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](61,96,307,156) Quellen\n\n![text](60,207,691,267) Neue, zur Geschichte unserer Tage.\n\n![text](61,324,524,383) Ahnlund, Nils, excerpter.\n\n![text](118,434,305,494) i: L 69:81"
+}

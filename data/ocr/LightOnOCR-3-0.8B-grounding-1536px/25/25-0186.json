@@ -1,0 +1,16 @@
+{
+ "id": "25-0186",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](161,251,331,321) Kungsör.\n\n![text](159,359,551,434) F.h.6. avd.105,106.\n\n![text](161,474,511,547) F.m.18. n:o 9,10."
+}

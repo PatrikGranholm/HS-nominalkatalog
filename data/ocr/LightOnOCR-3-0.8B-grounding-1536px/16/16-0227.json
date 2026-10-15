@@ -1,0 +1,16 @@
+{
+ "id": "16-0227",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](16,189,362,267) + Gripsholm (Gripsholmsamlingen)\n\n![text](64,369,540,433) \"Gustaf Vasas triumftavlor\".\n\n![text](64,427,787,493) Se: Wendelius, J., Kopior ... 1722. S.61."
+}

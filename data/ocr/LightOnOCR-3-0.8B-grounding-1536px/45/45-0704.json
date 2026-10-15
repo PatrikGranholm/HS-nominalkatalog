@@ -1,0 +1,16 @@
+{
+ "id": "45-0704",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/704",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,247,475,315) St ure , Sten d.ä.\n\n![text](25,361,922,484) Gamble herr S- S-:s häradshöfdinge Bref a:o 1490. 4:o. Jämte andra gamla stadgar. Afskr.\n\n![text](188,525,596,599) Engestr. C.XVI.1.28.\n\n![text](711,798,881,875) 45 701"
+}

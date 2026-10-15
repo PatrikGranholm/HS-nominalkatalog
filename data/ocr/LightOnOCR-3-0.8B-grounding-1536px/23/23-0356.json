@@ -1,0 +1,16 @@
+{
+ "id": "23-0356",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](162,187,635,257) Kila socken, Söderm.län.\n\n![text](161,297,472,370) F.h.6. avd.106.\n\n![text](162,414,331,483) F.1.9:2."
+}

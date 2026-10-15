@@ -1,0 +1,16 @@
+{
+ "id": "34-0329",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](801,23,934,90) A. 110\n\n![title](28,136,711,202) Codex Oxenstierna\n\n![text](26,247,999,774) Saml. band innehållande bl.a. Sermo angelicus. sid. 1-89; Järteckens bok s.90-244; Apostlagärningar s.244-302, Nio kapitel ur H.Birgittas uppenbarelser s.303-326, Helga manna lefverne, Hel.Birg. lefverne s.469-498, Tre legender om H.Barbara, Juliana samt Silvester av Monteka och H.Birgitta, Tre legender om H.Clara, Franciscus, Blasius, Nikodemi evangelium. Perg. 8:o. 1400-t. 1 vol."
+}

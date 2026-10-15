@@ -1,0 +1,16 @@
+{
+ "id": "51-0130",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](794,23,946,101) M. 108.\n\n![text](18,254,334,324) Visingsö\n\n![text](18,364,999,490) Handlingar angående Visingsö. Fotografier, penn-teckningar m.m.\n\n![text](694,798,868,874) 621 LS"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0130",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](27,247,340,312) Memorial\n\n![text](27,357,966,486) Ödmjukt andeligit memorial. Dat. 20 nov. 1776. 7 bl. 4:o.\n\n![text](88,532,944,657) i: Samf:s Pro fide et christianismo arkiv, 20:3:19."
+}

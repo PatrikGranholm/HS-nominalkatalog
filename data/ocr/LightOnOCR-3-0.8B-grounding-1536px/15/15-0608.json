@@ -1,0 +1,16 @@
+{
+ "id": "15-0608",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](772,11,938,76) Vs. 122.\n\n![text](42,147,922,217) Glock, Johan ( ), primariekämär\n\n![text](42,261,918,381) Hvarjehanda samlingar af Primariekämnen - 646 s. Fol. I pärm."
+}

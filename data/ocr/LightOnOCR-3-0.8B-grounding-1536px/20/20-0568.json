@@ -1,0 +1,16 @@
+{
+ "id": "20-0568",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](203,200,490,267) Håtuna socken.\n\n![text](204,319,396,376) Runstenar\n\n![text](203,423,612,492) F.b.18. sid.263-279."
+}

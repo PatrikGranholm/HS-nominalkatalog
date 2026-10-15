@@ -1,0 +1,16 @@
+{
+ "id": "09-0255",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](37,172,312,237) Dalarna\n\n![text](38,279,997,451) Se: Tilas, D.: Saml. af arbetsplaner...rör. Svenska grufvor...förnämligast i Dalarna. - X. 310."
+}

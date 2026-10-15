@@ -1,0 +1,16 @@
+{
+ "id": "21-0140",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](738,15,898,90) B. 827 b.\n\n![text](44,207,475,267) I n s t r u k t i o n e r\n\n![text](43,382,724,450) I n s t r u k t i o n e r f ö r k o l l e g i e r n a 1720-1723.\n\n![text](40,831,179,906) 1948/44."
+}

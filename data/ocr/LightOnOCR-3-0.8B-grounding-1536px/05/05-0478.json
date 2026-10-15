@@ -1,0 +1,16 @@
+{
+ "id": "05-0478",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/478",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](768,68,959,148) * D. 759.\n\n![text](33,181,479,262) [Boëtius, Jacob]\n\n![text](37,303,961,429) Handlingar i högmåls-saken emot kyrkoherden i Mora Mag. J. Boëtius"
+}

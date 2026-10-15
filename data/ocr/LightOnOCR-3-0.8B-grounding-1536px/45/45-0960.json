@@ -1,0 +1,16 @@
+{
+ "id": "45-0960",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/960",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](198,257,385,324) Svartsjö.\n\n![text](197,367,361,431) Runsten.\n\n![text](194,474,524,548) F.b.18. sid.362.\n\n![text](707,801,881,880) 45 957"
+}

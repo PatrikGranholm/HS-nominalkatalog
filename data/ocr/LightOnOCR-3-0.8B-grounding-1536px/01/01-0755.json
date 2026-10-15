@@ -1,0 +1,16 @@
+{
+ "id": "01-0755",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/755",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](822,72,950,139) M.217.\n\n![text](48,236,445,301) Alstrin, Erik\n\n![text](48,351,893,475) Anteckningar under resor i Norra Tyskland 1706-1708. - Orig. 12:o. 131 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0490",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](201,242,611,309) Bro socken, Gotl. län.\n\n![text](201,351,488,424) F.1.9:3.bl.78."
+}

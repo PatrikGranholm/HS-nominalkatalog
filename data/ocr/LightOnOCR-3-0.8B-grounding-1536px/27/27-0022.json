@@ -1,0 +1,16 @@
+{
+ "id": "27-0022",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,16,922,98) *A. 826.\n\n![text](21,247,435,322) Larocque, I.\n\n![text](25,374,416,444) Orotio spiritualis."
+}

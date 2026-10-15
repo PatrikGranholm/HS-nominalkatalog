@@ -1,0 +1,16 @@
+{
+ "id": "47-0605",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](131,194,453,259) Tolferna\n\n![text](130,311,872,429) Se Samkväm för kvinnor från olika yrkes- områden.\n\n![page_number](705,806,877,880) 47 604"
+}

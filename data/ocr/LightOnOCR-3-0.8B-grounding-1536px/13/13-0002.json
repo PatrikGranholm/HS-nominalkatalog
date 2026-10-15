@@ -1,0 +1,16 @@
+{
+ "id": "13-0002",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](38,174,235,240) Faber\n\n![text](40,289,961,531) Sang till de nordiske Konger.- Se: Hedemann, W.C.: Blade udfoldede ved Studentermøtet i København 1862. - = Vu. 89."
+}

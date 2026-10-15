@@ -1,0 +1,16 @@
+{
+ "id": "09-0188",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](124,137,777,210) Dahlgren, Lotten (1851-1934)\n\n![text](129,317,283,374) Om mamma\n\n![text](368,484,542,545) i: L 50:8"
+}

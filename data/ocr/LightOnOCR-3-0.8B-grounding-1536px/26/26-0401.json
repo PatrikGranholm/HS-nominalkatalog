@@ -1,0 +1,16 @@
+{
+ "id": "26-0401",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](757,22,950,162) B. 96-97. B. 113.\n\n![text](25,246,427,434) Landslagen På Finska."
+}

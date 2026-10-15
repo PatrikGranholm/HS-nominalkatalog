@@ -1,0 +1,16 @@
+{
+ "id": "42-0055",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.8,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](816,53,937,120) D 1473\n\n![text](135,125,897,202) [Sigismund August av Polen]\n\n![text](133,244,746,309) Strzelba ij wschelaka Munitia ...\n\n![text](134,355,988,427) [=Förteckning på skjutgevär och ammunition...]\n\n![text](133,474,302,537) 1 vol 4:e"
+}

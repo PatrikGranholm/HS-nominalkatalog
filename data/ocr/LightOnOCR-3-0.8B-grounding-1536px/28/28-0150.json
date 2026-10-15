@@ -1,0 +1,16 @@
+{
+ "id": "28-0150",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.44,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](166,257,785,324) Lilla Malma socken, Söderm. län.\n\n![text](166,366,335,434) F.1.9:2."
+}

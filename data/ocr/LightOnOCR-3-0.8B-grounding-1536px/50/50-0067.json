@@ -1,0 +1,16 @@
+{
+ "id": "50-0067",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/67",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,232,722,302) Weigel, Christian Ehrenfried\n\n![text](22,343,987,472) En 1764 daterad anteckning av W. i den Richter- ska stamboken = I. r. 7 c.\n\n![page_number](699,801,872,881) 990 05"
+}

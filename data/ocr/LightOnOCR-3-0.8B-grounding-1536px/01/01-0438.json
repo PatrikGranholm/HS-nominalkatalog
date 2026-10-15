@@ -1,0 +1,16 @@
+{
+ "id": "01-0438",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,12,907,80) I.52.\n\n![text](50,181,885,299) [ Ahlborn, Lea, f. Lundgren, f. 1826. d. 1897. Gravör.]\n\n![text](48,356,884,481) Biografiska notiser om A. i: Mandelgren, N.M.: Samlingar om Svenska konstnärer."
+}

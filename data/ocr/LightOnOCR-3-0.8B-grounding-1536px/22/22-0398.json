@@ -1,0 +1,16 @@
+{
+ "id": "22-0398",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](29,206,548,274) Karl X Gustaf\n\n![text](29,321,826,384) Brev till Christoffer Ekeblad, 3, 1655.\n\n![text](172,433,927,501) i: Engestr.B.V.2.24.(nr 770,777,781)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0396",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.21,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,148,406,212) Hansson, Stig\n\n![text](81,258,566,327) Se Sylvain, Jules [pseud.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0083",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](790,42,940,116) X. 391.\n\n![text](46,175,336,242) Grau, Olof\n\n![text](43,292,979,481) En nyttig book, som innehåller så väl en god hushållning som hälsans i ackt tagande ...1749. Orig. 4:0."
+}

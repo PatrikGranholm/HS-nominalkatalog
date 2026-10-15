@@ -1,0 +1,16 @@
+{
+ "id": "28-0421",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](109,135,949,198) Lindfors, Julius af (1831-1903) affärsman\n\n![text](168,402,824,463) i: Mittag-Lefflersamlingen, L233"
+}

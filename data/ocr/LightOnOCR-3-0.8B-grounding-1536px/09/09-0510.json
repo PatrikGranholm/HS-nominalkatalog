@@ -1,0 +1,16 @@
+{
+ "id": "09-0510",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](697,39,864,101) Huseby 21\n\n![text](31,118,94,175) D e\n\n![text](31,222,820,292) sanctis. [Ryggtitel.] 270 fol. 1400-talet.\n\n![image](464,827,537,948) circular hole with vertical dark stripe"
+}

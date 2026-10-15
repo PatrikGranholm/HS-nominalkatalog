@@ -1,0 +1,16 @@
+{
+ "id": "34-0175",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.61,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](805,49,974,124) Vt. 115.\n\n![title](29,244,223,307) O r d e n\n\n![text](29,360,998,768) Sibylliske orden vid biskopsvalet i Härnösand den 13 Oktober 1830. 8:0. Innehåller satiriska versar över bl.a. Häggblad, Rogberg, Renström, Holmström, Franzén, Wallin, Berlin, Svedelius, Hagberg, Bredman, Ludvall, Norrman, Nensén, Backman, Eurén, Dillner, Dahlgren m.fl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0103",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](26,251,522,321) S v e d e r u s , Magnus\n\n![text](25,362,972,550) Lefnadsteckning af kyrkoherdens i Jernboås Dan. Godenius maka Ulrika Vilhelmina Toltonius ... 1847. Orig. 4:0.\n\n![page_number](705,803,875,878) 201 96"
+}

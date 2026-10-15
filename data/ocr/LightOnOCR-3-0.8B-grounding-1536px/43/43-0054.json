@@ -1,0 +1,16 @@
+{
+ "id": "43-0054",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.72,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](527,56,844,125) Vp 11e:1990/91:11\n\n![text](61,161,402,225) Smeds, Barbro\n\n![text](61,271,139,337) \"R\".\n\n![text](60,448,990,570) Pjäshäfte Stockholms Stadsteater spelåret 1990/91. [Duplic.]\n\n![page_number](700,806,872,883) 850 E7"
+}

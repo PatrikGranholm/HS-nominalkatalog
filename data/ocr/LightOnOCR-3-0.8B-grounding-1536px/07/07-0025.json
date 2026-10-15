@@ -1,0 +1,16 @@
+{
+ "id": "07-0025",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](91,134,481,206) [C a l k u n, Walter]\n\n![text](89,247,921,375) Anckarstierna, Samuel (1689-1767) kommendant, generalmajor\n\n![text](88,427,962,547) Resepass för Walter Calkun och Christian Wenger 1751\n\n![text](147,602,442,656) i: Autografsaml."
+}

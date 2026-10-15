@@ -1,0 +1,16 @@
+{
+ "id": "26-0311",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](22,242,585,319) Laghunda härad\n\n![text](24,360,987,427) Ärfeligen utan Condition bortgifne Gods uti...\n\n![text](24,422,418,488) L. ... härad. 1655.\n\n![text](250,527,659,599) Engestr. C.VII.1.18."
+}

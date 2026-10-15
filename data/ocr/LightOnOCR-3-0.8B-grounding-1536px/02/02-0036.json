@@ -1,0 +1,16 @@
+{
+ "id": "02-0036",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](85,144,999,258) Anckarsvär d, Michael Gustaf (1792-1878) överintendent\n\n![text](85,314,926,429) Intyg för betjänten Christian Wilhelm Helmcke 1831\n\n![text](142,487,439,543) i: Autografsaml."
+}

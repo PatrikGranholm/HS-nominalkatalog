@@ -1,0 +1,16 @@
+{
+ "id": "25-0263",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](868,10,970,84) B 627\n\n![title](20,249,425,314) Kyrkoordning\n\n![text](24,362,930,487) Ecclesiastique deputations project till nya kyrkoordningen 1731."
+}

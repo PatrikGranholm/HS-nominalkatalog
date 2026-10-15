@@ -1,0 +1,16 @@
+{
+ "id": "14-0501",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](22,135,881,207) F r ö s t, Per Axel (1802-1853) prost, sångare\n\n![text](27,240,715,307) Intyg för prosten Esaias Tegnér, 1829\n\n![text](81,359,380,417) i: Autografsaml."
+}

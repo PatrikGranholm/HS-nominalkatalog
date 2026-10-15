@@ -1,0 +1,16 @@
+{
+ "id": "37-0235",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](18,142,656,263) R a s c h, Lars Herman (1879- civ.-ing., konstslare\n\n![text](21,372,562,432) Konsten att samla konst. 1939\n\n![text](132,544,340,603) i: L 111:33"
+}

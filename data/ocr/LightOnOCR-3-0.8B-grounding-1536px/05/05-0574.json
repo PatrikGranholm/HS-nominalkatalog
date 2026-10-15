@@ -1,0 +1,16 @@
+{
+ "id": "05-0574",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/574",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,90,754,152) Bokhantverk, Föreningen för\n\n![text](44,204,587,264) Se Föreningen för Bokhantverk"
+}

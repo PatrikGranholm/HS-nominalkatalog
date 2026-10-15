@@ -1,0 +1,16 @@
+{
+ "id": "16-0444",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](26,227,319,292) Gustav I\n\n![text](25,343,991,590) Bref till ... Steen Eriksson munsterherre samt med Clemet skrifware ... angående des kongl. barns transporterande ifrån Örebro till Strömsholm ... 1540.\n\n![text](166,620,701,702) Engestr. B.IV.1.7.(nr 48)."
+}

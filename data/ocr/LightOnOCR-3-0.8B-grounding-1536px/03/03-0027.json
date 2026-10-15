@@ -1,0 +1,16 @@
+{
+ "id": "03-0027",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](684,35,972,101) Kempes autogr.\n\n![text](35,258,830,379) B a d i n, Adolf Ludvig Gustaf Albrecht (1747–1822) hovsekreterare\n\n![text](33,429,992,604) Ett Prochegte till en Förreskrift... för S.A.O. Ledarmoter. U.å. Fol. 2 beskr. bl. [samt] kvittens år 1812. 8:o. 1 bl."
+}

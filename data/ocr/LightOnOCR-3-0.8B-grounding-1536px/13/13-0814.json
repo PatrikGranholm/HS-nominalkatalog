@@ -1,0 +1,16 @@
+{
+ "id": "13-0814",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/814",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](38,166,397,232) Fornander\n\n![text](40,282,938,401) Handteckning i Konstnärs gillets album. - Se: Stockholm: Konstnärs gillet. = S. 49."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0230",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](131,192,464,269) Mönsterås kyrka.\n\n![text](134,311,685,379) Gravsten och inskriptioner.\n\n![text](133,419,440,490) F.b. 22. sid. 48."
+}

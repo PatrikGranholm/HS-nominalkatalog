@@ -1,0 +1,16 @@
+{
+ "id": "06-0793",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/793",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.15,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](592,46,896,113) Vp 11d:1980/81:4\n\n![text](109,152,999,227) Bulgakov, Michail (1891-1940), ry. förf.\n\n![text](109,272,988,574) Molière. En terra comoedia. Övers.: Jonny Eberstein. En bearb. för scenen, baserad på Michael Lessacs bearb. av Michail Bulgakovs pjäs \"Molière eller Hycklarnas förbund\", av Peter Luckhaus. [Del 1 och 2.]\n\n![text](111,664,968,734) Pjäshäfte Dramaten spelåret 1980/81. [Duplic.]\n\n![image](465,812,538,933) black circle with vertical white stripe"
+}

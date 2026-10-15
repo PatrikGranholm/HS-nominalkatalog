@@ -1,0 +1,16 @@
+{
+ "id": "06-0089",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.49,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](41,187,457,252) B r a n d e r , Erik\n\n![text](41,299,451,364) Se: Skjöldebrand, E."
+}

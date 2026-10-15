@@ -1,0 +1,16 @@
+{
+ "id": "50-0385",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](21,242,542,319) Westergötland\n\n![text](25,364,393,431) Se: Västergötland.\n\n![text](698,803,874,880) 50 384"
+}

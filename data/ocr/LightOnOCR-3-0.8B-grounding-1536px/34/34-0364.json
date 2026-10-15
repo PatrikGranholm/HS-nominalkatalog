@@ -1,0 +1,16 @@
+{
+ "id": "34-0364",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,244,707,318) Oxenstierna, A. G.\n\n![text](29,358,518,427) Se: Karl XV:s bibliotek.\n\n![list](740,351,992,483)\nU. 230:1-14, U. 229:1-13."
+}

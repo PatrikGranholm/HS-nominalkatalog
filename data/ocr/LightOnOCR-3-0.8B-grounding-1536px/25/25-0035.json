@@ -1,0 +1,16 @@
+{
+ "id": "25-0035",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](683,25,907,90) i:H.10c:49.\n\n![text](31,247,848,321) [K u l l b e r g, Karl Gustaf Cyprianus]\n\n![text](30,366,912,487) Gabriel Anreps, senare Gustaf Elgenstiernas myndling."
+}

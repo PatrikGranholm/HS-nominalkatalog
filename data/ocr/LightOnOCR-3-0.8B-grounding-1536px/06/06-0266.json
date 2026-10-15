@@ -1,0 +1,16 @@
+{
+ "id": "06-0266",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,121,838,242) [Bredberg, Erik Wilhelm (1789-1869)] justitieråd\n\n![text](42,296,997,470) \"Bredbergs papper\". Div. material rör. Erik Wilhelm Bredberg. [Avskr. utdrag.] Se: Wedberg, Birger, Fotosamlingar, teckningar..."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0200",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,247,364,316) P a t r a s , C\n\n![text](29,354,992,427) Se: Tobern, der Schwedische Fischer. Vp. 242."
+}

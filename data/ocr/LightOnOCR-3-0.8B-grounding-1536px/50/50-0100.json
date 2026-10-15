@@ -1,0 +1,16 @@
+{
+ "id": "50-0100",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.66,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,239,541,306) W e l l a n d e r , Johan\n\n![text](24,354,990,536) Relation om sin beskickning å Utile Dulcis vägnar till Vitterhetssällskapet i Upsala 12 Maj 1769. 4:0.4 bl.\n\n![text](87,584,985,707) Inlagd i: Utile Dulci, Allmänna protocoller 1768-69. Fol. Vo. 41.\n\n![text](703,804,876,880) 660 05"
+}

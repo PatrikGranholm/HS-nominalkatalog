@@ -1,0 +1,16 @@
+{
+ "id": "22-0608",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](72,108,742,183) [K a r l XV (1826-1872) sv. konung]\n\n![text](72,220,929,346) Afzelius, Johan Arvid von (1790-1845) generalkonsul\n\n![text](74,392,967,517) \"Sång i anledning af Hans Kongl. Höghet Arffurstens Carl Ludvig Eugenès födelse\", 1826"
+}

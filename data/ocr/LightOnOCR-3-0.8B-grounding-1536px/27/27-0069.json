@@ -1,0 +1,16 @@
+{
+ "id": "27-0069",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,249,572,319) Lau socken, Gotl. län.\n\n![text](162,362,451,434) F.1.9:3 bl.89."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0012",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](779,42,948,115) F. c. 5.\n\n![text](27,254,704,322) R he z e l i u s , Jonas Haquini\n\n![text](27,364,999,547) Monumenta R N K P + in Ölandia comitatu Regni Sveciæ Gotthiæquæ ... 1634. Koncept. Aflång 8:o. A A."
+}

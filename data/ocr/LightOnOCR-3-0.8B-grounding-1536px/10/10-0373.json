@@ -1,0 +1,16 @@
+{
+ "id": "10-0373",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](574,70,882,130) Vp11e:1996/97:8\n\n![text](72,179,357,232) DUNKLA DRIFTER\n\n![text](69,294,888,407) Karin Gidfors, Magdalena Johannesson och Johan Paulsen\n\n![text](68,524,922,640) Duplic. pjäshäfte, Stockholms Stadsteater. Se realkatalogen!"
+}

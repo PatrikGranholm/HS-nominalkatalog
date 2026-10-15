@@ -1,0 +1,16 @@
+{
+ "id": "01-0847",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/847",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](796,0,933,75) B. 429\n\n![text](24,231,483,302) A m W a l d t, Georg\n\n![text](25,340,911,472) Rättegångx-ordningh ... uttolkatt aff Erico Scrodero. 1 vol. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0404",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](50,134,569,201) [R e i c h e l, Christopher]\n\n![text](49,244,811,311) Dahlesköld, Carl Johan (1736-1809) lagman\n\n![text](48,364,886,529) Borgensförbindelse för ynglingarna Carl Johan Pihlgren, Carl Olof Bergström och Christopher Reichel 1802\n\n![text](105,592,401,645) i: Autografsaml."
+}

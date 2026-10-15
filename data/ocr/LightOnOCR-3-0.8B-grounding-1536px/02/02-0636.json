@@ -1,0 +1,16 @@
+{
+ "id": "02-0636",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](48,104,957,219) Aschaneus, Martinus Laurentii (1575-1641) antikvarie, fornorskare\n\n![text](51,277,533,341) \"Register opå thenna Book\"\n\n![text](106,397,402,454) i: Autografsaml."
+}

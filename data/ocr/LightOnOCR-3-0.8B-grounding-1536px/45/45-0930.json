@@ -1,0 +1,16 @@
+{
+ "id": "45-0930",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/930",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](28,240,522,307) S v a n s t r ö m , Nils\n\n![text](740,240,964,310) Theol. Adj.\n\n![text](28,347,661,420) Bref till C. F. Fallén 1796 (2)\n\n![text](131,461,987,537) i: Fallén, C.F. Bref till. 4. Ep. F. 1.\n\n![text](711,794,883,876) 226 5b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1119",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.86,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](829,22,979,94) A. 595.\n\n![text](35,159,280,219) B ö n b o k.\n\n![text](37,272,996,392) Nederländsk bönbok fr. 1500-talet. - 159 bl., 10 kpst. 8:o. Perg.-bd.\n\n![text](137,418,996,541) Innehåller bl.a. Birgittarevelationer, böner till Birgitta och den hel.Catharina."
+}

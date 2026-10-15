@@ -1,0 +1,16 @@
+{
+ "id": "35-0366",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](42,61,70,120) F\n\n![header](831,41,974,166) T 23 d: 1-2\n\n![text](33,255,851,330) P e r s o n n e, Nils Edvard (1850-1928)\n\n![text](33,367,238,436) Papper. 6.\n\n![text](31,481,808,544) Handlingar rörande Dramatiska teatern.\n\n![text](31,538,972,609) 1-2. 2 pf. Fol.\n\n![list](135,590,996,771)\n1. Inneh.bl.a.: kontrakt för skådespelare, pliktlängder, protokoll, repertoarlistor, rollbesättningar, utlåt.om pjäser.\n\n![list](137,765,714,834)\n2. Div.handlingar 1880-1907.\n\n![text](38,887,388,968) 1956/17 (1928/27)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0719",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/719",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](33,198,431,263) Hiärne, Urban\n\n![text](37,314,267,376) Hans lefnad\n\n![text](96,358,962,491) i: Celse nr.14: Berömmelige och lärde mäns minnen, s.227. - = I. 10."
+}

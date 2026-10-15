@@ -1,0 +1,16 @@
+{
+ "id": "20-0161",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](38,178,683,252) Holstein-Gottorp\n\n![text](40,298,944,474) Unvergreifl. Vorschlag auf welch.weise K.M:t das Haus Holstein-Gottorp retten könnte.- Fol.\n\n![text](162,471,612,532) = Engestr. C.XIV.1.14."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0648",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](53,122,952,293) D e l a G a r d i e, Jakob Gustaf (1768-1842) general, envoyé, överste- marskalk\n\n![text](55,350,319,407) Autograf, 1808\n\n![text](111,466,409,524) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0204",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](29,36,182,91) Barabbas\n\n![text](30,137,868,260) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](29,344,944,469) Papini, Giovanni, Barabbas. [Ms till ett föredrag på svenska]\n\n![text](177,546,997,663) i: L 120:1 Bil. till brev från G.Papini till Pär Lagerkvist\n\n![image](464,824,535,938) black circular stamp with vertical white line"
+}

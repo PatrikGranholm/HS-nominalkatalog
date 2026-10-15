@@ -1,0 +1,16 @@
+{
+ "id": "44-0450",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](149,202,355,264) Stockholm.\n\n![text](148,312,396,379) Klara kyrka.\n\n![text](146,427,517,493) Gravinskriptioner.\n\n![text](144,536,456,606) Föb.2. sid.8 r.\n\n![page_number](709,806,880,880) 44 447"
+}

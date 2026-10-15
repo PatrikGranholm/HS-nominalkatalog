@@ -1,0 +1,16 @@
+{
+ "id": "50-0030",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,240,622,307) Wedbo härad, Södra\n\n![text](22,357,999,774) Se: Allvin, J.: Anteckn. t. en beskrifn. öfver N. och Södra Wedbo ... härad. Fol. i: Lagergren, J.E.: Saml. till Smålands historia ... 8. Fol. M. 104. \" : Kinberg, S., Beskrifning öfwer antiquiteterne uti Södra Wedbo Härads Sochnar. Fol. i: Smålands Märkvärdigheter N:o 36. F.m.54.\n\n![text](700,801,872,877) 620 09"
+}

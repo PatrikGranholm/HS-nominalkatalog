@@ -1,0 +1,16 @@
+{
+ "id": "05-0418",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](809,43,957,120) Vp. 52.\n\n![text](40,173,353,237) Blotsven\n\n![text](42,274,957,414) eller Hedendomens fall. Sorgespel i 4 afdelningar. - Fol. 69 sid."
+}

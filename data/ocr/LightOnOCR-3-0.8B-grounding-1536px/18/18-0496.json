@@ -1,0 +1,16 @@
+{
+ "id": "18-0496",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](812,37,968,103) H. 11 a\n\n![text](44,147,622,216) Havemester, Eggert\n\n![text](44,257,944,384) Testamentarische [Disposition]. 1725.- Kopia. 1 Vol. 8:o. 11 skrivn. bl.\n\n![text](159,401,693,472) Ur A.U.Wertmüllers papper."
+}

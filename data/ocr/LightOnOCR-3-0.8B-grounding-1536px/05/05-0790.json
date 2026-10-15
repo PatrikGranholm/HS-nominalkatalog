@@ -1,0 +1,16 @@
+{
+ "id": "05-0790",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/790",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](24,217,220,294) Borgå\n\n![text](26,331,992,465) Adelens i Finland [anhållan] att Borgo måtte få igen utländska navigationen, 14 febr. 1649.\n\n![text](107,498,659,577) Engestr. B.I.2.11. (nr 44)."
+}

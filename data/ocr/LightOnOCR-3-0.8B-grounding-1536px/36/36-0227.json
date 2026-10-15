@@ -1,0 +1,16 @@
+{
+ "id": "36-0227",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,254,220,317) Polen\n\n![text](27,364,999,603) Ett holländskt bref till en Preussisk man angående det tillstundande Konungavalet uti Polen tillika med några dokumenter från den tiden. 4:0. Sv.öfvers.\n\n![text](234,649,662,717) Engestr. C.XIII.1.12."
+}

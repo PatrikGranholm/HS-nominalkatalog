@@ -1,0 +1,16 @@
+{
+ "id": "04-0731",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](44,191,359,264) Biskopar\n\n![text](46,309,938,548) Om det samtal som hölls i Stockholm år 1562 emellan samtelige Svea Rikes Biskopar. Förteckning på land, häraden och prestagäll i Upsala stift . - 4:0.\n\n![text](207,597,612,662) = Engestr. B.X.1.43."
+}

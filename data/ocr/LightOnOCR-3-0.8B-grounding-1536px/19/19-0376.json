@@ -1,0 +1,16 @@
+{
+ "id": "19-0376",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](748,22,921,87) Ih 46:E:3\n\n![text](114,103,862,247) H e m s t r ö m, Mathilda (Maud), (1893- f. von Engeström\n\n![text](114,303,824,444) Redogörelse för Verner von Heidenstams sjukdom."
+}

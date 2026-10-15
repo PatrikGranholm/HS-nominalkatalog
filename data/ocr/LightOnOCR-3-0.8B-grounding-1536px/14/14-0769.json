@@ -1,0 +1,16 @@
+{
+ "id": "14-0769",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/769",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](162,197,454,264) Förlösa kyrka.\n\n![text](162,310,492,377) Gravinskription.\n\n![text](162,417,472,488) F.b. 22. sid. 48."
+}

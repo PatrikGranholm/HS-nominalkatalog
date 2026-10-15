@@ -1,0 +1,16 @@
+{
+ "id": "05-0260",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](731,10,918,80) * D. 252.\n\n![text](41,181,875,302) Björnstjerna, Johan, (1729-97) Bibliotekarie\n\n![text](44,351,959,479) Samling af Svenska städers sigill. Beskrifne. - Orig. 4:0."
+}

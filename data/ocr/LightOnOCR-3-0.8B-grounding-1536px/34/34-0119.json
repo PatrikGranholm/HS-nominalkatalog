@@ -1,0 +1,16 @@
+{
+ "id": "34-0119",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](28,242,464,321) [Olsson, Håkan]\n\n![text](29,364,949,492) Se: Wijkström, F., Genealogiska utredningar. H. 31 a."
+}

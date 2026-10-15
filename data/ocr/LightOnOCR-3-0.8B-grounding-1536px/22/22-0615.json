@@ -1,0 +1,16 @@
+{
+ "id": "22-0615",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](679,29,890,94) L 38: 20: 2\n\n![text](88,133,830,210) [Karl XV (1826-1872) svensk konung]\n\n![text](88,256,571,318) Wahlström, Lydia, Karl XV."
+}

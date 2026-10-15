@@ -1,0 +1,16 @@
+{
+ "id": "26-0198",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](30,54,181,110) Barabbas\n\n![text](17,140,848,261) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](35,351,960,528) Gustafson, Alrik, Pär Lagerkvist. His latest novel \"Barabbas\", will be published in the US on oct. 5. 1951.\n\n![text](146,609,943,718) i: L 120:1 Bil. till brev från A. Gustafson till Pär Lagerkvist."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0080",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](600,55,903,127) Vp 11d:1972/73:2\n\n![text](84,175,385,287) B a l k e, Turid förf.\n\n![text](83,346,956,461) Myggbiten. Översättning och musik: Olle Adolphson. Bearbetning av ensemblen.\n\n![text](85,554,903,623) Pjäshäfte Dramaten spelåret 1972/73. [Dupl.]"
+}

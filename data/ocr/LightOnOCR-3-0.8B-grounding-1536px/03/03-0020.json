@@ -1,0 +1,16 @@
+{
+ "id": "03-0020",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](46,84,625,170) [B a c k m a n, Maths, båtsman]\n\n![text](44,204,957,325) Creutz, Carl Johan (1688-1757) major, vice landshövding\n\n![text](40,376,970,729) Specifikation på allt det skeppsfolk, som vistas på C.J. Creutz'fartyg 1730: skepparen Jost Ersson, styrman Erich Evers, båtsmännen Jöran Backman, Maths Backman, Maths Kijlgreen, Jacob Labberg, Erich Wijkman, Hindrich Ohlson, Hindrich Backman samt skeppsgossen Johan Joostson\n\n![text](96,776,394,839) i: Autografsaml."
+}

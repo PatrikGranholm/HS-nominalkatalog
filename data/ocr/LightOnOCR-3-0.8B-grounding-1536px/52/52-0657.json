@@ -1,0 +1,16 @@
+{
+ "id": "52-0657",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/657",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](28,146,681,210) 1 - kronainsamlingen\n\n![text](26,291,734,354) Se Svenska kvinnors 1-kronainsamlingen\n\n![page_number](698,812,870,890) 657 52"
+}

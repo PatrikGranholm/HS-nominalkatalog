@@ -1,0 +1,16 @@
+{
+ "id": "31-0747",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/747",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](29,254,261,319) M o t e t t\n\n![text](33,361,987,434) Se: Sångstämma i ... motetter ... S. 230."
+}

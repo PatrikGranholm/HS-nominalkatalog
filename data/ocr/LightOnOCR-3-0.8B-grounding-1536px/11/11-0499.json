@@ -1,0 +1,16 @@
+{
+ "id": "11-0499",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](609,51,932,111) Engestr. C.X.1.23\n\n![text](51,164,912,277) Ekeblad, Christopher Johansson, överste (1592-1664)\n\n![text](51,334,964,505) Kon. Gustav Adolfs krigsartiklar av den 14 juli 1626. Avskr. Därjämte teologiska anteckningar m.m., dels på tyska, dels på svenska. 1 vol. 4:0."
+}

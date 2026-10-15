@@ -1,0 +1,16 @@
+{
+ "id": "15-0706",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/706",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](0,0,809,650) STOP 15 G-Go"
+}

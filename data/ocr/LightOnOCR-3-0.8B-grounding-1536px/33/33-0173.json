@@ -1,0 +1,16 @@
+{
+ "id": "33-0173",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header_image](716,18,966,140) stamp \"M. 1436.\"\n\n![text](33,202,876,274) $\\text{M. 1436.}$\n\nN o r d e n m a r k, Sven, folkskollärare\n\n![text](35,366,999,560) Anteckningar om Åsele sockens äldre historia be rörande framförallt de kyrkliga förhållandena. 1 häfte, 8:0, 24 pag. sid.\n\n![footer](37,884,188,967) 1949/17"
+}

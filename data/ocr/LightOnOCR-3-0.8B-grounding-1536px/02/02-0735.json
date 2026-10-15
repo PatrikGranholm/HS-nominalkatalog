@@ -1,0 +1,16 @@
+{
+ "id": "02-0735",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/735",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](37,141,624,266) Asplund, Karl (1890-1978) förf., prof.\n\n![text](35,370,872,439) Manuskriptsamling [Se förteckning i realkat.]\n\n![text](132,547,391,606) i: L 111:18-31"
+}

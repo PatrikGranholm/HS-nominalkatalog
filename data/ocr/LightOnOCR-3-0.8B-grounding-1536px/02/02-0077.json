@@ -1,0 +1,16 @@
+{
+ "id": "02-0077",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](38,113,831,237) [A n d e r s s o n, Carl Ingvar (1899- riksarkivarie]\n\n![text](37,293,499,354) Ahnlund, Nils, excerpter.\n\n![text](92,407,301,468) i: L 69:111"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0040",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](66,85,796,198) G a h m P e r s s o n, Sigfrid Lorentz (1725-1794) tecknare, lärdomshist.\n\n![text](66,257,902,372) Brev till \"Högädle och Widtberömde herr Professor och Bibliothecarie\", 1 st., 1792\n\n![text](66,429,410,539) I: Autografsamlingen (Acc. 2002/115)"
+}

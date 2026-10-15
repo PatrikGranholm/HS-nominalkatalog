@@ -1,0 +1,16 @@
+{
+ "id": "13-0989",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/989",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](14,227,372,290) + Fourmont, E\n\n![text](58,401,583,461) Gramaire de la langue arabe ...\n\n![text](57,511,725,575) Se: Grammatik , Arabisk ... 1766. N.94."
+}

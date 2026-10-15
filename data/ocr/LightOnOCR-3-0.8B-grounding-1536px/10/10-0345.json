@@ -1,0 +1,16 @@
+{
+ "id": "10-0345",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](79,114,435,170) Du Four, Ph.S.\n\n![text](79,219,903,395) Se: Bellman, C.M., Underwisning lemnad af en fader åt sin son, som företager sig en lång resa ... .Översättning från franskan.\n\n![text](690,447,810,516) Vf 38g"
+}

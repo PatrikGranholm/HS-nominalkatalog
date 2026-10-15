@@ -1,0 +1,16 @@
+{
+ "id": "21-0522",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](714,38,883,112) L 2:1-40\n\n![text](38,235,937,311) Johanson, Klara Elisabeth (1875-1948)\n\n![text](40,351,996,702) Samling av brev till och från Klara Johanson samt till Ellen Kleman, dagböcker, anteckningsböcker, excerpter och förstudier till skilda arbeten, till Fredrika Bremers Brev, 1-4, m.m. 39 pf, 2 kapslar, ett antal anteckn.-böcker. Fol., 4:0 & 8:0."
+}

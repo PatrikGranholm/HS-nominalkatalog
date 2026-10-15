@@ -1,0 +1,16 @@
+{
+ "id": "24-0449",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](778,52,881,123) U 405\n\n![text](62,131,694,204) [K r i s t i n a , sv. drottning]\n\n![text](61,250,930,371) Se: Leiden. Bibliotheek der Rijks-universiteit. Catalogus ..."
+}

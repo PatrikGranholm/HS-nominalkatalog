@@ -1,0 +1,16 @@
+{
+ "id": "09-0627",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.82,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](42,188,822,257) De la Gardie, Brigitta Sophia\n\n![text](42,304,962,483) Se: Oeuvres mêlées, contenant diverses pieces en prose et en vers, fait á Sthlm 1743 .- 4:o régal.\n\n![text](207,533,635,597) = Engestr. C.VII.1.5."
+}

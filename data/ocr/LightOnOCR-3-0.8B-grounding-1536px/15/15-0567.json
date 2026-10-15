@@ -1,0 +1,16 @@
+{
+ "id": "15-0567",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](792,18,941,96) Vs. 98.\n\n![text](42,137,742,215) G j ö r w e l l , Carl Christopher\n\n![text](33,254,879,327) Minnes-bok, upplagd 1799. - 8:o. 310 s."
+}

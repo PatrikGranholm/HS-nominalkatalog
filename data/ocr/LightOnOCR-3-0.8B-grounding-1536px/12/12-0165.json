@@ -1,0 +1,16 @@
+{
+ "id": "12-0165",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](581,39,916,116) i: V.s. 142:2:57\n\n![text](46,284,894,469) E n b o m, Pehr Ulrik (1759-c.1810) skald Wis a [i annan version: Drickes Visa]."
+}

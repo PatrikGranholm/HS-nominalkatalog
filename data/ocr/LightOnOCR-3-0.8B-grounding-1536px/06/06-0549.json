@@ -1,0 +1,16 @@
+{
+ "id": "06-0549",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.68,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](42,159,498,224) Cod. Broemann\n\n![text](46,267,248,683) 33= A.948, 44= A.94, 49= B.119, 50= D.427, 53= B.710, 55= A.95, 55b A.96,\n\n![text](403,261,635,751) 58= A.97, 166= B.120, 188= A.99, 194= A.98, 195= A.106, 196= A.96a 30= M.10 a. 23= C 105 190= A 106"
+}

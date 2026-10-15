@@ -1,0 +1,16 @@
+{
+ "id": "33-0061",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](722,21,948,98) i: Vt. 128.\n\n![text](29,241,527,322) [N o r d e m a n , Olov]\n\n![text](29,354,439,431) Verser till N. 1683."
+}

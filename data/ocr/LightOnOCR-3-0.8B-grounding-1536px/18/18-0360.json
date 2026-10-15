@@ -1,0 +1,16 @@
+{
+ "id": "18-0360",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](38,133,724,199) [H a n i n g, Jakob, skeppstimmerman]\n\n![text](36,244,966,359) Cederstolpe, Hans (1679-1753) generalkrig skommissarie\n\n![text](34,418,981,700) Reseintyg för följande skeppstimmermän: Erik Ekman, Jon Gerfinn, Olof Olofsson, Lars Hindricksson, Anders Frik, Jakob Haning, Pär Håkansson, Anders Bonde, Lars Ström, Christian Mårtensson, Hans Jacobsson 1725\n\n![text](91,760,387,813) i: Autografsaml."
+}

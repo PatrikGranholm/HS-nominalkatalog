@@ -1,0 +1,16 @@
+{
+ "id": "46-0405",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,247,585,312) Söderfors bruk\n\n![text](25,361,964,489) Se: Ekstrand, C.H.: Resan t. Dannemora grufva 1823. M. 176.\n\n![text](709,801,881,876) 46 403"
+}

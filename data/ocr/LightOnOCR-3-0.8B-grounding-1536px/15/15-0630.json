@@ -1,0 +1,16 @@
+{
+ "id": "15-0630",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](44,182,274,247) Goës, C\n\n![text](44,299,881,419) Sonate pour la Harpe. - Se: Musikstycken för harpa. = S. 187."
+}

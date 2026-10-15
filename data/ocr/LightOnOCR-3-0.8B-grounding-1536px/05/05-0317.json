@@ -1,0 +1,16 @@
+{
+ "id": "05-0317",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](46,84,714,159) [Blanka (-1363) drottning]\n\n![text](44,206,545,267) Magnus Eriksson och Blanka.\n\n![text](46,321,507,378) Ahnlund, Nils, excerpter.\n\n![text](101,431,604,491) i: L 69:86a:Magnus Eriksson"
+}

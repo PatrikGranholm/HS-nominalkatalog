@@ -1,0 +1,16 @@
+{
+ "id": "21-0509",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,187,609,254) Johansson, J L\n\n![text](51,303,988,481) Triumph-Marsch. Tillägnad H.K.H. Prins August. För hornmusik. - i: Musikstycken, Smärre... - = S. 221."
+}

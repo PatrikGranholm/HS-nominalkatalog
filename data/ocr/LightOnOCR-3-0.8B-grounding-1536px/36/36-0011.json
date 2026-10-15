@@ -1,0 +1,16 @@
+{
+ "id": "36-0011",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,239,994,314) [Phalen, järnkramhandlare]\n\n![text](27,350,598,427) Tal öfver Ph - . 21/11 1855.\n\n![text](107,461,999,542) i: Ekström, K.P., Minnesord ... 4:o. I. 19."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0371",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](26,171,361,239) Guido de Columna\n\n![text](26,282,442,354) Se: Historia Trojana\n\n![text](781,264,942,346) D. 3a"
+}

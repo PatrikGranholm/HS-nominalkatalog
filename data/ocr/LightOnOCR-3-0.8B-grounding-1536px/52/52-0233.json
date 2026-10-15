@@ -1,0 +1,16 @@
+{
+ "id": "52-0233",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](157,277,609,362) Åkerby socken, Ups.län.\n\n![text](157,398,405,472) F.h.2:35-38.\n\n![page_number](698,814,870,890) 52 233"
+}

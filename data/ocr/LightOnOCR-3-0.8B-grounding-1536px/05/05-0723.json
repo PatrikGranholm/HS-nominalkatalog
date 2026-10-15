@@ -1,0 +1,16 @@
+{
+ "id": "05-0723",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  983
+ ],
+ "text": "![header](685,15,974,79) Kempes autogr.\n\n![text](55,215,790,334) B o o m, Johan (Jan) van (1807–1872) tonsättare, prof.\n\n![text](55,377,950,487) Tonsatt dikt tillägnad Maria Christina Röhl. [Odat.] Tv.16:o. 1 bl."
+}

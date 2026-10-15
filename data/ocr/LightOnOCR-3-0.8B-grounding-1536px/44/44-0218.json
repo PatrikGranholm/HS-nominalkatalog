@@ -1,0 +1,16 @@
+{
+ "id": "44-0218",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,80,772,162) [S t i l l e, Åke (1913- ) fil. lic.]\n\n![text](30,205,491,267) Ahnlund, Nils, excerpter.\n\n![text](82,314,292,380) i: L 69:149\n\n![page_number](705,804,875,881) 44 216"
+}

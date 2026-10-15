@@ -1,0 +1,16 @@
+{
+ "id": "05-0707",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](703,30,875,94) L 96:30:3\n\n![text](44,112,842,183) [B o n n i e r, Tor (1883- )] förläggare\n\n![text](44,235,343,291) Siwertz, Sigfrid\n\n![text](44,347,713,406) Tal till 60-åringen Tor Bonnier 1943\n\n![text](45,465,160,522) 7 blad\n\n![text](44,581,233,637) Manuskript"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0549",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](11,130,775,212) Håkansson-Svennberg\n\n![text](12,277,990,354) Håkansson-Svennberg-turnéns repertoar 1902-1905.\n\n![text](14,368,280,440) l'häfte, fol.\n\n![text](251,416,438,540) $\\mathcal{F}. 31.$"
+}

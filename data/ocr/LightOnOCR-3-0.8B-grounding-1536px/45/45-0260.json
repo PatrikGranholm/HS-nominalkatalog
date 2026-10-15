@@ -1,0 +1,16 @@
+{
+ "id": "45-0260",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](62,62,362,181) STRINDBERG\n\n![header](592,36,1000,181) SgKB/kopie-sam\n\n![text](62,227,461,364) Kina och Japan.\n\n![text](68,372,490,540) Herr u. m. tillägg.\n\n![text](68,519,994,774) Kopia av orig salt av Rednis antikv. på antikvariets mässan nov. 1999\n\n![page_number](700,796,861,871) 45 258"
+}

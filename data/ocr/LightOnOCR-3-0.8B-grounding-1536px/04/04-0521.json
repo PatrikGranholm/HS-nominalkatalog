@@ -1,0 +1,16 @@
+{
+ "id": "04-0521",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](64,141,961,255) Beylon, Jean François (1717-1779) drottning Lovisa Ulrikas lektör\n\n![text](65,311,867,427) Kvitto på pengar emottagna av hovkamreraren Fridr. Zierman 1776\n\n![text](124,486,420,541) i: Autografsaml."
+}

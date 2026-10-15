@@ -1,0 +1,16 @@
+{
+ "id": "35-0262",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](764,27,931,103) i: K. 7.\n\n![text](25,247,607,314) Pedersen, Christiern\n\n![text](29,367,314,427) Dansk krönika."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0716",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/716",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](594,46,894,115) Vp 11e:1977/78:1\n\n![text](57,157,714,225) Aspenström, Werner (1918- )\n\n![text](57,279,189,337) Faster.\n\n![text](57,391,987,457) Pjäshäfte Stadsteatern spelåret 1977/78. [Duplic.]\n\n![image](468,840,539,958) black circle with vertical white line"
+}

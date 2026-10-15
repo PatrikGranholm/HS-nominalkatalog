@@ -1,0 +1,16 @@
+{
+ "id": "49-0200",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](31,35,834,156) Valentin, Karl Frithiof (1853–1918) tonsättare, musikhistoriker\n\n![text](33,211,851,352) **Visitkort utan text:** 31 st. från 35 avsändare i: L 112:5\n\n![text](34,414,849,552) **Inbjudningskort:** 13 st. från 10 avsändare i: L 112:6\n\n![text](33,613,922,755) **Räkningar och kvittenser:** 92 st. fr. 47 avsändare i: L 112:7\n\n![footer_image](462,827,533,946) black circular stamp with vertical gray stripe\n\n![footer](707,804,877,872) 922 6b"
+}

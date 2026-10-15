@@ -1,0 +1,16 @@
+{
+ "id": "47-0636",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](700,25,905,98) i: X. 213.\n\n![text](24,237,603,312) [T o l s t a d i u s , Eric]\n\n![text](24,357,992,594) Extract av protocollet hållet uti Stockholms stadz consistorio den 27 aug. 1734. [rörande mag. Tolstadius.] Den 12 jan. 1736. Anteckn. av G. Söderlind.\n\n![text](701,803,872,881) SE9 47"
+}

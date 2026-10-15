@@ -1,0 +1,16 @@
+{
+ "id": "36-0083",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.42,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](27,254,566,322) Piper, Fredric Magnus\n\n![text](27,362,785,435) Memorial ang. bl.a. pension åt honom.\n\n![text](92,481,911,602) i: Biogr. saml. rör. svenska konstnärer. i: I. 65 a."
+}

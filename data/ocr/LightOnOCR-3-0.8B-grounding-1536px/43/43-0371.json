@@ -1,0 +1,16 @@
+{
+ "id": "43-0371",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,240,998,320) S p e g e l , Hakvin, ärkebiskop, f.1645,d.1714\n\n![text](27,357,642,432) Regium Horologium. 4:o. Afskr.\n\n![text](168,472,538,548) Engestr. B.X.1.78.\n\n![text](707,801,877,879) 048 87"
+}

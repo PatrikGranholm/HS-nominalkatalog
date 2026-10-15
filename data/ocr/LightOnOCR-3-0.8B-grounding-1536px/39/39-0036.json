@@ -1,0 +1,16 @@
+{
+ "id": "39-0036",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,242,503,320) [R u d b e c k , Olaus]\n\n![text](25,362,638,430) Rudbeck - Örnhielmska tvisten.\n\n![text](86,444,435,511) Se: Örnhielmiana.\n\n![text](818,444,945,514) 0. 20."
+}

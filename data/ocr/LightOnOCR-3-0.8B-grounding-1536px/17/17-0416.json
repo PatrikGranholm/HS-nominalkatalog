@@ -1,0 +1,16 @@
+{
+ "id": "17-0416",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](819,27,931,107) N. 9.\n\n![text](44,181,541,257) Hageberg, Carl\n\n![text](44,294,844,379) Samlingar till ett Isländskt Lexicon. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0044",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](148,193,337,261) Vadstena.\n\n![text](148,302,457,379) F.m.30 bl.8,11.\n\n![text](712,796,887,872) Eb0 67"
+}

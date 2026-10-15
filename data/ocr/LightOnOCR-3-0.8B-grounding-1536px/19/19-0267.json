@@ -1,0 +1,16 @@
+{
+ "id": "19-0267",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,153,920,272) Helgeandsholmsmötets beslut\n\n![text](42,302,920,484) i: Landslag: Sweriges Landz- och Stadz-lag. Handskr. fr. sl. af 1500-t. Joen Skoughs ex. - 1 Vol. Fol. = B. 183."
+}

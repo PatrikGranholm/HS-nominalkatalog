@@ -1,0 +1,16 @@
+{
+ "id": "02-0322",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](87,142,964,212) Appelgren, Anders (1670-1716) överste\n\n![text](90,259,851,318) Intyg rörande rossmästare Petter Law 1698\n\n![text](146,374,442,430) i: Autografsaml."
+}

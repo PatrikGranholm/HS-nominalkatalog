@@ -1,0 +1,16 @@
+{
+ "id": "07-0151",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,132,992,252) Carlberg, Bengt Wilhelm (1696-1778) överste, stadsingenjör\n\n![text](40,309,601,369) Resepass för Jonas Flodin 1757\n\n![text](98,428,395,481) i: Autografaml."
+}

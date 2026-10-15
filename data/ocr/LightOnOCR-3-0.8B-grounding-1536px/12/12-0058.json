@@ -1,0 +1,16 @@
+{
+ "id": "12-0058",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](737,31,820,99) L 94\n\n![text](37,144,762,261) Elgström, Anna Lenah, g. Collijn förf:a (1884-1968)\n\n![text](37,316,911,605) 10.570 brev till och från Anna Lenah Elgström-Collijn/Gustaf Collijn. Övriga brev 214 st. Manuskript till tal, föredrag, tidningsartiklar och böcker. Fotografier, tidningsurklipp samt diverse. [Se förteckning i realkatalogen!]"
+}

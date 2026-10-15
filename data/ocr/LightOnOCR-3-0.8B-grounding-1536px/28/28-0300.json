@@ -1,0 +1,16 @@
+{
+ "id": "28-0300",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,240,507,309) Lindberg, Adolf\n\n![text](50,354,999,537) Se: Vi 3. [Loggbok för segelbåten Vi 3,1906-10, förd av bl.a.:] Georg Strandberg, Adolf Lindberg och Herman Rydin.\n\n![text](722,557,888,619) M.212 a."
+}

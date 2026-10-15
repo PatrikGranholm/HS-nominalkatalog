@@ -1,0 +1,16 @@
+{
+ "id": "07-0056",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,127,922,202) C a m é e n, Sveno Benedicti (1667-1729) biskop\n\n![text](43,244,862,308) Intyg för Giertru Nilsdotter Pettersson 1718\n\n![text](98,362,394,418) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0160",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](24,209,381,281) Gårdrätt\n\n![text](24,312,971,457) Konung Carl I then niondes gårdzätt. Äldre avskr.\n\n![text](107,487,659,569) Engestr. B.I.1.24. (nr 71)."
+}

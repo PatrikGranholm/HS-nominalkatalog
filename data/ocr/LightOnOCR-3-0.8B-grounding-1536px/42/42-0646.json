@@ -1,0 +1,16 @@
+{
+ "id": "42-0646",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/646",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](78,165,909,289) [S k y t t e, Jacob av Dudershof (1616-1654), president]\n\n![text](76,340,875,404) Adelstierna, Elias (1653-1726) hovkamrerare\n\n![text](75,460,988,638) Inlaga till Åbo hovrätt dat. 1701, ang. arv efter Skytte och hans hustru Anna Nilsdotter, f. Bielkenstierna\n\n![text](135,699,429,754) i: Autografsaml."
+}

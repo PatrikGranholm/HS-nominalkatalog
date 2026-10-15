@@ -1,0 +1,16 @@
+{
+ "id": "37-0341",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](766,27,953,106) $^{\\times}$ D. 1095.\n\n![text](27,249,587,317) Reformsällskap\n\n![text](28,364,953,484) Bref och handlingar rörande reformsällskapens historia 1844–65."
+}

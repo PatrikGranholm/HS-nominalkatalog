@@ -1,0 +1,16 @@
+{
+ "id": "01-0119",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](814,34,962,103) U. 176.\n\n![text](48,175,640,249) [Adelsmatrikel]\n\n![text](44,292,887,474) Matrikel öfver Svea rikes ridderskap och adel 1816. Tr. Interfol. ex. med tillägg af D.Nescher. Orig. 8:0."
+}

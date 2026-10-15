@@ -1,0 +1,16 @@
+{
+ "id": "03-0312",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,25,930,98) Vt.19\n\n![text](44,181,639,246) Beaumont, Pierre Paul\n\n![text](42,293,983,481) Eloge funèbre de la très illustre et vertueuse Princesse Ulrique Eleonore, Reine de Suède.... Orig. Dedik.till Carl XI. - Liten Fol."
+}

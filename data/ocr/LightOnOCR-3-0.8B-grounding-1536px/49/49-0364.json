@@ -1,0 +1,16 @@
+{
+ "id": "49-0364",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](20,237,562,317) [Wallin, Johan Olof]\n\n![text](24,351,999,424) Se: Verser vid biskopsvalen ... Vs. 122 a.\n\n![text](701,806,872,879) 68E 67"
+}

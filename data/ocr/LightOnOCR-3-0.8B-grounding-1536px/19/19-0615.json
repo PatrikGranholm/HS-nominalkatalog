@@ -1,0 +1,16 @@
+{
+ "id": "19-0615",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](37,185,716,265) [ H i s i n g s k ö l d , Johan ]\n\n![text](35,299,898,422) Se: Christiernin, H.af: Tal.1797. - 4:0. = I.h. 19."
+}

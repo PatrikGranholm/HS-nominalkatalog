@@ -1,0 +1,16 @@
+{
+ "id": "30-0516",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](11,144,812,272) [Maupassant, Guy Henri René Albert (1850-1893)]\n\n![text](7,379,960,498) Asplund, Karl, Guy de Maupassant. Radioföredrag den 6.7.43\n\n![text](120,606,327,665) i: L 111:29"
+}

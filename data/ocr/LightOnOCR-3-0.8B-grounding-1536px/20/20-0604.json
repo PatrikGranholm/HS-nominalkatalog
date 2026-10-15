@@ -1,0 +1,16 @@
+{
+ "id": "20-0604",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](77,124,624,239) H ä g g, Jacob (1839-1931) amiral, marinmålare\n\n![text](78,266,903,376) En segling i öppen båt rund Gotland sommaren 1910. Handskr. manuskr.\n\n![text](174,433,383,488) i: L 97:3:4"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0467",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.39,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,127,471,187) D a n t z a e i, Charles\n\n![text](39,240,379,303) Se Dançay, Charles"
+}

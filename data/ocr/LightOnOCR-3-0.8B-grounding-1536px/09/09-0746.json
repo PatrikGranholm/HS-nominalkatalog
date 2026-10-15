@@ -1,0 +1,16 @@
+{
+ "id": "09-0746",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/746",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.66,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](712,23,938,90) V.s. 139 a.\n\n![text](44,193,434,264) [D e l e e n , c. ]\n\n![text](40,309,959,430) Avskrifter av verser m.m. ur D:s samlingar. - Ett konv. 8:0.\n\n![text](162,448,739,567) [Jfr. Afzelius: Konventvisor = Samlaren 1923, s.235 ff. ]"
+}

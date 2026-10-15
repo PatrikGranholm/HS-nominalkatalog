@@ -1,0 +1,16 @@
+{
+ "id": "11-0176",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](209,235,701,305) Eggby socken, Skarab.län.\n\n![text](209,348,496,417) F.h.9. avd.39.\n\n![text](207,454,640,529) F.h.9. \" [II]:8,21."
+}

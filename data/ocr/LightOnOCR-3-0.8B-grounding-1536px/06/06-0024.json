@@ -1,0 +1,16 @@
+{
+ "id": "06-0024",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  921
+ ],
+ "text": "![header](755,2,923,64) L.38:5b.\n\n![text](40,244,779,317) [B r a h e, Elsa Elisabeth] (1632-89)\n\n![text](37,364,999,593) Hennes durchl:t furstinnan...fru Elsa Elisabeth Brahes räkning med dess H.H. broder... grefve Nicolaus Brahe för efterfölliande åhr[1646-50]. 1 ark fol."
+}

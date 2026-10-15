@@ -1,0 +1,16 @@
+{
+ "id": "51-0521",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,234,337,304) Västerås\n\n![text](24,348,961,484) Se: Odhelius, Vesterås och Munketorps kyrkors fornminnen. Nescher nr 210. F. m. 43.\n\n![text](694,801,864,872) 025 15"
+}

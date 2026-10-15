@@ -1,0 +1,16 @@
+{
+ "id": "39-0385",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](540,22,951,103) $\\text{B. 270, 271, 273, 274.}$\n\n![text](25,237,748,319) Rålamb, Åke, f.1651, d.1718.\n\n![text](29,362,933,494) Samlebok till Kungl. Swea hofrätts skyldige tjänst."
+}

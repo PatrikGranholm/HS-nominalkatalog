@@ -1,0 +1,16 @@
+{
+ "id": "47-0040",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](769,45,926,114) Vf 205:5\n\n![text](50,130,646,203) T e g n é r , Esaias (1782-1846)\n\n![text](51,252,977,312) Frithiofs saga. 1 vol. fol. Avskr. fr. 1800-talet.\n\n![page_number](705,801,875,874) 680 27"
+}

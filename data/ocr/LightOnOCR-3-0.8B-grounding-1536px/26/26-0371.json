@@ -1,0 +1,16 @@
+{
+ "id": "26-0371",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](34,83,537,146) \"Landshöving\"\n\n![text](35,197,496,259) Ahnlund, Nils, excerpter.\n\n![text](88,312,279,377) i: L 69:43"
+}

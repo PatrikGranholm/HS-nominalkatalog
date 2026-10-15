@@ -1,0 +1,16 @@
+{
+ "id": "07-0081",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,161,412,224) Cantilena.\n\n![text](42,272,898,391) En liten rheumatisk-dramatisk cantilena... Se: Schöldström, B. F."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0062",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](48,159,442,231) Camerarius\n\n![text](44,275,962,522) Catalogus collectorum a Camerariis seculis XVI & XVII manuscriptorum ad historiam Ecclesiaticam, Politicam nee non ad Philosophiam pertinentium. - Fol. Afskr.\n\n![text](164,571,592,636) = Engestr. C.IV.1.33."
+}

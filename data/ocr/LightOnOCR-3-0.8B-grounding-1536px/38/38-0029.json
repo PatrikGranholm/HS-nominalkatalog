@@ -1,0 +1,16 @@
+{
+ "id": "38-0029",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,19,929,96) I. 61.\n\n![text](28,247,564,314) Rhyzelius, Anders\n\n![text](27,359,951,540) Episcoposcopia Sviogothica ... D. 1-2. Linköping 1752. (Tryck). Interfol.ex. med tillägg af Warmholtz m.fl. Orig. 2 vol. 4:0."
+}

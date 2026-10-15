@@ -1,0 +1,16 @@
+{
+ "id": "03-0218",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](530,83,837,142) Vp11e:1998/99:3\n\n![text](101,250,388,309) Barlach, Peter\n\n![text](102,364,246,421) Snäckor\n\n![text](100,591,954,655) Pjäshäfte Stockholms Stadsteater (duplic.)\n\n![image](472,827,544,946) circular black stamp with vertical white line"
+}

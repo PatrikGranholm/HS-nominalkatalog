@@ -1,0 +1,16 @@
+{
+ "id": "02-0380",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,230,383,296) Arensburg\n\n![text](28,341,999,583) Se: Appelbom, J., Kort relation öfwer thet för- nämste som sig wid fästningen Arensburg til- dragit ... 8 mars 1710. Engestr.B.II.2.3. (nr 5)."
+}

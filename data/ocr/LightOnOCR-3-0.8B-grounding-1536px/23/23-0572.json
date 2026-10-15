@@ -1,0 +1,16 @@
+{
+ "id": "23-0572",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/572",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](820,27,911,95) A.10\n\n![title](24,239,707,317) [Klosterläsning] II\n\n![text](26,361,990,779) Innehållande bl.a.: Ritual enl. vilken påskljuven invigas bl.29-31; Eusebii levnadsteckning över S. Hieronymus, Augustinus d:o i brev till Cyrillus samt Cyrilli svar till Augustinus, bl. 31-100; Jesu barndom och växt bl.100-102, m.m. Vadstenahandskrift från början av 1500-t. Perg. en vol. folio."
+}

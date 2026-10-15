@@ -1,0 +1,16 @@
+{
+ "id": "31-0171",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](24,246,301,312) Menuett\n\n![text](27,348,987,484) Se: Contra- och Långdanser: Samling av ... 1785. S. 136."
+}

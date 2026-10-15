@@ -1,0 +1,16 @@
+{
+ "id": "28-0562",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](648,16,822,80) L 113:3:7\n\n![text](56,164,433,274) L i n k, Ruth översättare\n\n![text](55,333,947,448) Moberg, Vilhelm, Violation. A Paly in Four Acts. Translated by Ruth Link. 52 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0006",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](766,13,957,94) * D. 376.\n\n![text](38,164,350,237) G a d , Hemming\n\n![text](38,277,916,347) \" Oratio contra Danos\".- Öfversättn. Fol."
+}

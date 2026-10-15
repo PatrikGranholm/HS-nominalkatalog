@@ -1,0 +1,16 @@
+{
+ "id": "02-0437",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](44,204,479,282) [ A r i t m e t i k ]\n\n![text](44,314,938,387) Arithmetica. Utskrifven för Jacob Sperlingh.\n\n![text](290,429,781,497) Rålamb. saml. Fol. nr 86"
+}

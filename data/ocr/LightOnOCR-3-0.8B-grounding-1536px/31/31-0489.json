@@ -1,0 +1,16 @@
+{
+ "id": "31-0489",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](725,22,916,82) L 113:2:10\n\n![text](50,135,853,257) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](52,303,855,432) Under regementsmötet. [Överstruken rubrik:] Rasken gör regementsmötet. 9 bl.\n\n![text](54,464,241,515) Maskinskr."
+}

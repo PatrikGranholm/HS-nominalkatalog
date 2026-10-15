@@ -1,0 +1,16 @@
+{
+ "id": "19-0141",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](732,58,946,124) L.25:2:f 2\n\n![text](45,242,877,324) [H e d r é n, Magnus] (1777–1815) med.dr.\n\n![text](44,364,734,434) Bouppteckning efter Magnus Hedrén."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1175",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](783,112,890,181) U 388\n\n![text](83,257,756,319) B ö ö k , Fredrik, & B a n g , Kate\n\n![text](83,372,920,486) Förteckning över brev till Verner von Heidenstam i Övralids arkiv."
+}

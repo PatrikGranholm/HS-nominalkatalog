@@ -1,0 +1,16 @@
+{
+ "id": "13-0218",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](118,127,225,179) Farfa\n\n![text](116,292,835,587) Directorium pro reperiendis hymnis avsedd för bl.a. benediktinklostret i Farfa i: Huseby 3 [A]\n\n![image](453,837,524,954) black circular hole with vertical dark stripe"
+}

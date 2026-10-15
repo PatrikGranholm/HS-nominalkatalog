@@ -1,0 +1,16 @@
+{
+ "id": "41-0539",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![page_number](751,24,861,84) A 839\n\n![text](101,84,799,200) S e r v e t y R e v e s , Miguel (1509–1553)\n\n![text](429,244,861,311) spansk läkare, teolog\n\n![text](100,384,842,529) De trinitatis erroribus libri septem 1 vol. 4:0"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0337",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](610,31,921,161) NS 1984/78 Lamm [L 90]\n\n![text](58,144,531,198) Lamm, Greta & Martin\n\n![text](57,257,938,371) Greta och Martin Lamms papper rörande Nelly Sachs\n\n![text](58,429,857,486) Se förteckning i realkatalogen: L Sachs\n\n![image](474,827,546,946) black circular stamp with vertical gray line"
+}

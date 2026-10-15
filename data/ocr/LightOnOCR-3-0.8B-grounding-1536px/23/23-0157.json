@@ -1,0 +1,16 @@
+{
+ "id": "23-0157",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](166,217,455,279) Kedums socken.\n\n![text](166,331,494,397) Se; Norra Kedum."
+}

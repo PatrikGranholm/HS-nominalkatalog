@@ -1,0 +1,16 @@
+{
+ "id": "33-0111",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](744,76,927,154) $^{\\times}$ D. 1100.\n\n![text](27,248,539,312) Nordström, J. J.\n\n![text](27,362,912,483) Handlingar och uppsatser från det politiska verksamhetsområdet. Orig. Fol. 1 konv."
+}

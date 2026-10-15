@@ -1,0 +1,16 @@
+{
+ "id": "07-0304",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](724,10,949,77) A.987a (nr 7)\n\n![text](45,244,557,304) [ Cartesius, Renatus ]\n\n![text](40,417,931,537) Presterskapetz inlagor emot philosophiam Cartesii på riksdagen i Stockholm a:o 1686."
+}

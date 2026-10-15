@@ -1,0 +1,16 @@
+{
+ "id": "06-0362",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](696,22,901,91) i: B. 964.\n\n![text](40,167,475,237) Brenner, Elias\n\n![text](40,282,941,462) Assessoren Brenners bref till Professor Rudbeck om rikets uhråldrige mynt, Stockholm d. 10 martii 1685."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0273",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](34,167,225,229) Basel\n\n![text](34,279,425,343) Kyrkomötet i Basel.\n\n![text](34,393,874,514) Se: Bernhard av Clairvaux... - A. 206. \": Klosterregler... - A. 211."
+}

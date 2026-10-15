@@ -1,0 +1,16 @@
+{
+ "id": "18-0254",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,36,968,113) Vp. 132.\n\n![text](42,203,155,267) H a n\n\n![text](46,314,659,437) talar sanning mot sin vilja. - Se: Hübner, Paul"
+}

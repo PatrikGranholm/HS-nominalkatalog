@@ -1,0 +1,16 @@
+{
+ "id": "22-0605",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](798,13,948,87) Vf. 62.\n\n![text](48,209,280,275) Carl XV\n\n![text](47,318,987,496) Sr.Maj:t des Königs Karl XV ... Gedichte. Deutsch von Dr.F.L.Bömers (33 poem).1865.- 8:o. (Pärmtitel:\"Poesi\")."
+}

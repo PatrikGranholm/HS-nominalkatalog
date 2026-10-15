@@ -1,0 +1,16 @@
+{
+ "id": "21-0699",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/699",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](809,11,937,80) T. 15.\n\n![text](38,184,698,257) Josephson, Ludvig Oskar\n\n![text](38,296,938,470) Om Peter Fredrik Lindström och de Kgl. teatrarne. Två utskrifter + 1 fragm.- 1 Portf. Fol."
+}

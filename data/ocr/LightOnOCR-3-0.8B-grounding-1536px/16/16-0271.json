@@ -1,0 +1,16 @@
+{
+ "id": "16-0271",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](833,31,963,104) P. 70.\n\n![text](44,154,455,214) Grubbe, Samuel\n\n![text](43,264,948,498) Föreläsningar öfver Filosofiens historia. Sednare tidehvarfvet. Kristendomen. 2:a avdeln. till närvarande tid. Anteckn. efter G-s föreläsn., vårtermin 1814. - 4:0."
+}

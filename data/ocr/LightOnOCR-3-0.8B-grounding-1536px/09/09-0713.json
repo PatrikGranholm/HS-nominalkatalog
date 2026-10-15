@@ -1,0 +1,16 @@
+{
+ "id": "09-0713",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](61,122,994,198) D e l a n d, Jean Pierre (1763-1818) kammarmusiker\n\n![text](61,234,988,359) Dopintyg för Pierre Bautain, undertecknat av bl.a. Jean Pierre Deland, 1803\n\n![text](118,409,414,467) i: Autografsaml."
+}

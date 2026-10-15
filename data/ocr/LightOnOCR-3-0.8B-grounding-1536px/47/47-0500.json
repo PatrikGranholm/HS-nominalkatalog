@@ -1,0 +1,16 @@
+{
+ "id": "47-0500",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](668,29,881,102) X. 281a: 8\n\n![text](41,139,591,211) T i l a s, Daniel (1712-72)\n\n![text](39,250,998,598) Härjeådalens kenning til den del, som står under gränse tvist emellan begge höge riken, Sverige och Norrige, möjligast anförd vid gränse commissionens bivistande åren 1741 & 1742 af Daniel Tilas. Fol. 29 beskr. bl.= 1 vol. papphäft.\n\n![text](700,806,870,887) 66b 4b"
+}

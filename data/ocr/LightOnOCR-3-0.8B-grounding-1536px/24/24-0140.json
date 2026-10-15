@@ -1,0 +1,16 @@
+{
+ "id": "24-0140",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,240,946,317) \"Komafonstjärna...\" (aria)\n\n![text](27,362,924,484) Se: Musikstycken; Samling av... S.170. \" Sonate a Violino Solo Col Basso. S.177."
+}

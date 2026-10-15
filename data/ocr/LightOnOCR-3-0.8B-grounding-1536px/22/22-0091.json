@@ -1,0 +1,16 @@
+{
+ "id": "22-0091",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](166,254,675,317) Jäders socken, Söderm.län.\n\n![text](164,361,594,431) F.h.6. avd.92,93,106.\n\n![text](164,479,331,545) F.1.9:2.\n\n![text](164,592,331,661) F.1.5:2."
+}

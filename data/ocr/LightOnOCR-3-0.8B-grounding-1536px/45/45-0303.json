@@ -1,0 +1,16 @@
+{
+ "id": "45-0303",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](96,71,582,137) S t r i n d b e r g , August\n\n![text](96,200,411,256) Min Jubelfest - 89\n\n![text](96,281,207,341) tr.-ms\n\n![text](96,369,512,430) Kopia av ms i privat ägo\n\n![text](709,803,881,879) 45 301"
+}

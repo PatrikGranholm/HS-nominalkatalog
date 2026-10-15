@@ -1,0 +1,16 @@
+{
+ "id": "09-0776",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/776",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.2,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](41,46,322,118) [Derkert, Siri]\n\n![header](727,51,918,111) L 170:1-14\n\n![text](38,142,915,205) D e r k e r t Lybeck, Liv (1918-1938) konstn.\n\n![text](39,257,894,374) 207 brev till och från Liv Derkert. Dagböcker, oident. brev m.m.\n\n![text](41,427,655,491) [Se förteckning i realkatalogen!]\n\n![page_number](931,7,958,67) 3\n\n![image](462,825,534,944) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0150",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](46,172,579,244) Carlberg (släkten)\n\n![text](48,284,985,466) Om det Carlbergska släktalbumet, vilket ett par gånger efterfrågats på KB., se:Personhist. Tidskr. årg. 21 (1920), s. 37 ff.\n\n![text](50,461,949,582) Albumet äges av överingenjören Kugelberg i Stockholm."
+}

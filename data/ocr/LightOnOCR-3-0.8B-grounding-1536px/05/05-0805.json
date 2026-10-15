@@ -1,0 +1,16 @@
+{
+ "id": "05-0805",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/805",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](54,96,557,162) Boskapsskötssel\n\n![text](55,207,313,269) 1500-talet ff.\n\n![text](52,317,514,389) Ahnlund, Nils, excerpter.\n\n![text](108,434,278,498) i: L 69:3"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0747",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/747",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,137,668,206) Braendström, J J\n\n![text](50,251,999,376) Se: Neikter, J.F., Compendium artis criticae... P. 68."
+}

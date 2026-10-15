@@ -1,0 +1,16 @@
+{
+ "id": "33-0130",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](7,134,846,256) [N o r d s t r ö m, Karl Fredrik (1855-1923)] målare\n\n![text](6,371,681,433) Asplund, Karl, Karl Nordströms konst\n\n![text](155,544,364,601) i: L 111:22"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0625",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](725,43,931,115) Ep. L. 21.\n\n![text](14,235,788,321) [L i n n e l l , Elias Peter (f. 1813]\n\n![text](16,366,785,437) Bref till E- P- L- . 29 st. (1848-90)."
+}

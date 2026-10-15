@@ -1,0 +1,16 @@
+{
+ "id": "16-0175",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](30,128,999,199) [G r i e g, Johan Nordahl Brun (1902- no. förf.]\n\n![text](27,282,990,458) Hagen, Ellen, Om Nordahl Griegs vädjan till Sven Hedin: \"Tala klart mot rashat\" [Vid Olympiska spelen i Berlin 1936]\n\n![text](156,542,328,599) i: L 87:8"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0142",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](757,46,962,114) i: Vt.128.\n\n![text](46,181,562,247) Fredenstierna\n\n![text](46,293,679,361) Verser till någon med namnet. -"
+}

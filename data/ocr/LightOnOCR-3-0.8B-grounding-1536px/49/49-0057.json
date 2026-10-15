@@ -1,0 +1,16 @@
+{
+ "id": "49-0057",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](817,13,946,90) A. 62.\n\n![title](18,242,666,314) Vadstena kloster\n\n![text](19,354,985,482) Biskop Nicolaus 'av Linköping stadga för Vadstena kloster, utfärdad 1455. Perg. 1 vol. 4:0.\n\n![footer](700,806,872,881) 950 67"
+}

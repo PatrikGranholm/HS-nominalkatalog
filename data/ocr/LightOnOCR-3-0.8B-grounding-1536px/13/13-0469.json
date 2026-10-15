@@ -1,0 +1,16 @@
+{
+ "id": "13-0469",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/469",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.84,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](29,86,316,145) F i s k a r n a\n\n![text](30,201,218,256) Medeltida.\n\n![text](31,312,493,372) Ahnlund, Nils, excerpter.\n\n![text](86,426,276,489) i: L 69:39"
+}

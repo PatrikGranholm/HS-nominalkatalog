@@ -1,0 +1,16 @@
+{
+ "id": "18-0002",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](18,227,980,414) H a h n, Canutus, P a p k e, Christianus, & L i n n e r i u s, Jonas Skrivelse till k. m:t i katekesfrågan. 1680-t.?\n\n![text](99,461,609,531) Engestr. B.IV.1.6.(nr 5)."
+}

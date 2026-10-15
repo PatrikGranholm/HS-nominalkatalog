@@ -1,0 +1,16 @@
+{
+ "id": "09-0821",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/821",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.53,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](267,28,679,301) STOP\n\n![title](16,367,694,701) 9 D-De"
+}

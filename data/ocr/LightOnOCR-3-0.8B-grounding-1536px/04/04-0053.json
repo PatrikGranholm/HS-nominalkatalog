@@ -1,0 +1,16 @@
+{
+ "id": "04-0053",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,119,953,225) Bergencreutz, Lars Algerus (1753-1821) överste, myntmästare\n\n![text](44,284,918,397) Reseintyg för inspektoren Törnsten och för lärlingen Hjelm 1802\n\n![text](101,457,396,511) i: Autografsaml."
+}

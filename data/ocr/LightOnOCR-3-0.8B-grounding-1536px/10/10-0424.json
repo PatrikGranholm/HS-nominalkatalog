@@ -1,0 +1,16 @@
+{
+ "id": "10-0424",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](738,93,903,165) Vp. 192.\n\n![text](48,272,933,401) Duveyrier, A H J, dit Mélesville\n\n![text](50,454,976,714) De osynlige bröderne. Skådespel i 3 acter med stort spectacel. Öfvers. af A Backman. Fol. 88 s."
+}

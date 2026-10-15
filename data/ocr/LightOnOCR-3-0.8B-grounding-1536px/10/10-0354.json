@@ -1,0 +1,16 @@
+{
+ "id": "10-0354",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](48,162,827,224) D t k e r , Carl Gabriel, fältmarskalk\n\n![text](50,274,881,337) Verser öfver D-. = Rålamb. Fol.,nr.158."
+}

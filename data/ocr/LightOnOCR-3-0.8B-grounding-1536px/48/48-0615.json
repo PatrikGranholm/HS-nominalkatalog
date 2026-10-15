@@ -1,0 +1,16 @@
+{
+ "id": "48-0615",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,249,425,323) Upsala län\n\n![text](25,361,944,487) Se: Jordebok öfver Upsala län 1735. Engestr. C.XVII.1.10.\n\n![text](707,804,879,875) 48 614"
+}

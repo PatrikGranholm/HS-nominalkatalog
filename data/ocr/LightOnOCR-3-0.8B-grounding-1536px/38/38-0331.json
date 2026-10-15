@@ -1,0 +1,16 @@
+{
+ "id": "38-0331",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](799,25,948,94) M. 200.\n\n![text](26,249,583,316) Robsahm, Carl Magnus\n\n![text](25,363,967,487) Dagbok under resor i Westerbotten och Lappmarken. År 1797, 1798, 1799, 1800. Fol. 1 vol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0349",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,27,966,94) H. 44 a.\n\n![text](46,174,443,244) Genealogia\n\n![text](46,277,904,414) regum Sveciae a Gustavo I:mo (t.o.m. Carl XI:s barn). - 4:o. (Ryggtitel: Wasaätten)."
+}

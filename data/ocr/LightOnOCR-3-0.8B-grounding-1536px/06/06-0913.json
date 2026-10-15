@@ -1,0 +1,16 @@
+{
+ "id": "06-0913",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/913",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](31,154,350,213) Burlik, Wera\n\n![text](746,154,956,218) ry. student\n\n![text](31,270,562,327) Das Dohlenei. Av Wera Burlik.\n\n![text](177,388,403,447) i: L 41:85:2"
+}

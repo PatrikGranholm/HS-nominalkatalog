@@ -1,0 +1,16 @@
+{
+ "id": "04-0467",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,21,988,92) U. 29 b.\n\n![title](44,187,483,255) berättelser\n\n![text](44,307,964,485) avgivna av Lundstedtska utrikesstipendiater. Avlämnade enligt bestämmelserna för \"Förste bibliotekarien Lundstedts resestipendiefond.\""
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0386",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](44,92,367,148) Marknader\n\n![text](46,192,916,262) sommar och vinter, 1500-talet (utom Stockholm).\n\n![text](46,318,509,376) Ahnlund, Nils, excerpter.\n\n![text](101,431,274,494) i: L 69:5"
+}

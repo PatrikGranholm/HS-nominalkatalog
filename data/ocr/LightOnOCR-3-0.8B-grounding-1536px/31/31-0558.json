@@ -1,0 +1,16 @@
+{
+ "id": "31-0558",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](751,53,879,112) L 178a\n\n![text](79,110,694,167) [Molander, Harald (1858-1900)]\n\n![text](75,224,756,340) Molanderska släktarkivet: Tryck & småtryck.\n\n![text](76,341,711,397) Se förteckning i realkatalogen!"
+}

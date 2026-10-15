@@ -1,0 +1,16 @@
+{
+ "id": "28-0664",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](114,272,300,336) Litslena.\n\n![text](114,382,481,448) De Lillena kyrkio.\n\n![text](112,490,422,561) F.b.12. sid.48."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0382",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,11,864,80) X.4.\n\n![text](48,182,800,252) Afzelius, Per von (1753-1843)\n\n![text](48,300,883,423) Föreläsningar över barna sjukdomar. 1800. 1 Vol. 4:0. 1907/43."
+}

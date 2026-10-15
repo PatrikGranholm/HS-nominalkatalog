@@ -1,0 +1,16 @@
+{
+ "id": "07-0093",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](35,83,942,161) [C a r a f a, Carlo ( -1644) biskop av Aversa]\n\n![text](34,203,497,267) Ahnlund, Nils, excerpter.\n\n![text](89,319,297,383) i: L 69:113"
+}

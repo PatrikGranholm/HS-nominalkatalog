@@ -1,0 +1,16 @@
+{
+ "id": "06-0748",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/748",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](33,79,394,141) Brännerer\n\n![text](35,191,294,251) 1770-talet ff.\n\n![text](33,303,497,370) Ahnlund, Nils, excerpter.\n\n![text](88,419,278,484) i: L 69:39"
+}

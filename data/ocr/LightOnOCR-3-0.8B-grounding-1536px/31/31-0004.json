@@ -1,0 +1,16 @@
+{
+ "id": "31-0004",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](862,27,994,103) A. 13.\n\n![text](27,248,831,316) S t. M e c h t i l d s uppenbarelser\n\n![text](26,357,999,545) Liber spiritualis gratiæ. Övers. av Jöns Budde. Vadstenahandskrift från omkr. 1500. Papp. 1 vol. folio.\n\n![text](79,598,435,668) Även MfH 371 (Neg.)"
+}

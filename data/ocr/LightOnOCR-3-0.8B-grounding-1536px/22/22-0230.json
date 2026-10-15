@@ -1,0 +1,16 @@
+{
+ "id": "22-0230",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.04,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,209,903,287) Codex f.d. Kalmar = B. 172.\n\n![text](90,331,448,464) Även MfH 449 (neg.) \" 450 (pos.)"
+}

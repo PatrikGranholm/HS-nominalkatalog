@@ -1,0 +1,16 @@
+{
+ "id": "38-0561",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/561",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,27,948,104) U. 246.\n\n![title](28,242,875,321) Rosersbergs bibliotek\n\n![text](27,354,990,657) Förteckning uppå Boksamlingen vid Rosersbergs lustslott efter Böckernas nummer och uti den ordning de boksamlingen ökadt. Börjad och egenhändigt författad af dess ägare åhr 1880 [Carl XIII]. Orig. 1 vol. folio."
+}

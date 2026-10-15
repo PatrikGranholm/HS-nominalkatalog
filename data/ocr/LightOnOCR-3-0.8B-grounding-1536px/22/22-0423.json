@@ -1,0 +1,16 @@
+{
+ "id": "22-0423",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](40,204,273,269) Karl XI\n\n![text](40,322,782,387) Egenhändiga utkast till bataljplaner\n\n![text](161,381,981,625) i: Dahlberg, E.: Konungarne Gustaf II Adolf, Carl X Gustafs och Carl XI:s egenhändiga concepter och planer till deras bataljer. - = X. 852."
+}

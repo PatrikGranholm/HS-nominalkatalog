@@ -1,0 +1,16 @@
+{
+ "id": "47-0627",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](781,13,946,101) $^xA. 728.$\n\n![text](27,244,561,309) Tolstadius, Erik\n\n![text](25,359,968,540) En utförlig berättelse om det som predikades i Skeppsholmsförsamlingen på palmsöndagen 1734. [Rec. av T:s predikan]. I häfte 4:o.\n\n![footer](703,801,875,874) 929 47"
+}

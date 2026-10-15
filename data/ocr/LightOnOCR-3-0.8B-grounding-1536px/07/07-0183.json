@@ -1,0 +1,16 @@
+{
+ "id": "07-0183",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](62,224,512,296) Carlén, Johan Gabriel\n\n![text](63,406,955,523) Flora aganippica eller beskrifning på de växter, som träffas omkring Aganippens källa. Avskr. 8 bl, 8:o.\n\n![text](303,576,946,642) i Warburgs autografsaml. (B. 34: 143)."
+}

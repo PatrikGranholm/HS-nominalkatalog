@@ -1,0 +1,16 @@
+{
+ "id": "02-0124",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,81,890,152) [A n d r e ae, Ericus ( -1609) kyrkoherde]\n\n![text](55,198,517,260) Ahnlund, Nils, excerpter.\n\n![text](111,309,318,374) i: L 69:166"
+}

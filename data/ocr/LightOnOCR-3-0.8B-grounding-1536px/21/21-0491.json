@@ -1,0 +1,16 @@
+{
+ "id": "21-0491",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/491",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](740,11,933,99) * A. 612.\n\n![text](48,172,933,264) Johansen, Christian Fabrikör\n\n![text](46,287,988,424) Samlingar i theologiska ämnen (rörande Swedenborgs lära). - 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0042",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](39,179,354,245) Brahe, Per\n\n![text](40,296,964,419) Se: Ludwigsson, Rasmus.: En historia om gambla konung Gustaf...\n\n![list](568,407,757,474)\n* D. 480."
+}

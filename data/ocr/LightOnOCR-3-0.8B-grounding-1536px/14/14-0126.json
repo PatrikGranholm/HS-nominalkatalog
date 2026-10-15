@@ -1,0 +1,16 @@
+{
+ "id": "14-0126",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,28,946,96) S. 18.\n\n![text](51,160,748,222) F r e d e n h e i m , Carl Fredrik\n\n![text](51,270,962,394) Tal i Målare och Bildhuggare Academien. Orig. i renskrift och koncept 1795-1803. - Fol."
+}

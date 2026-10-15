@@ -1,0 +1,16 @@
+{
+ "id": "46-0349",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,206,674,271) Sätuna socken, Skarab.län.\n\n![text](161,317,451,387) F.h.9. avd.60.\n\n![page_number](707,801,881,881) 46 347"
+}

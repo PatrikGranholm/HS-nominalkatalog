@@ -1,0 +1,16 @@
+{
+ "id": "47-0406",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.39,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](722,25,931,78) L 195:14:4\n\n![text](3,125,907,238) T h u n m a n, Jakob Olof Magnus (1879–1944) skald, konstnär\n\n![text](1,298,885,358) Manuskript; tidningsurklipp, av och om O.T.\n\n![text](3,477,822,597) I: Lindström. R. & Rydell-Lindström, M., Efterlämnade papper\n\n![page_number](703,807,875,879) 405 47"
+}

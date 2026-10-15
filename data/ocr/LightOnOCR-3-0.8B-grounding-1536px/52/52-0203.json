@@ -1,0 +1,16 @@
+{
+ "id": "52-0203",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](29,127,559,202) Åhlinska skolan\n\n![text](29,301,587,372) Hagen, Ellen, Åhlinska skolan.\n\n![text](159,479,334,541) i: L 87:8\n\n![page_number](696,818,871,894) 52 203"
+}

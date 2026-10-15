@@ -1,0 +1,16 @@
+{
+ "id": "40-0352",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](164,259,944,384) Sankt Olovs socken, Sthlms län. (Sigtuna landsförs.).\n\n![text](161,427,531,501) F.h.3. bl.145,146."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0128",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](34,161,800,230) Falkengren, Per Christopher\n\n![text](38,271,896,405) Journal åren 1813 och 1814.- 8:0. 28 s. i: Falkengreniana.- Fol. = I.f. 3."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0329",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](740,33,922,99) i: Vu. 1.\n\n![title](25,254,505,314) Minnesverser\n\n![text](27,360,968,602) Versus super Concordanciam 4:or ewangelistarum et primo incipiunt versus super Mattheum. Bl. 87-95. ( hs. från medlet och senare hälften av 1400-t.)"
+}

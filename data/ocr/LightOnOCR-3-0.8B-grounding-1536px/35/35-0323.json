@@ -1,0 +1,16 @@
+{
+ "id": "35-0323",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](727,27,935,103) F. 1. 5:1.\n\n![text](29,244,672,310) Peringskiöld, Johan\n\n![text](30,354,998,481) Runstenar i Upland. 1684. 59 ritningar (numrerade blad) och 57 träsnitt. 4:0."
+}

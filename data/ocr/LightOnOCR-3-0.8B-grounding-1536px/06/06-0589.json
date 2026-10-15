@@ -1,0 +1,16 @@
+{
+ "id": "06-0589",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/589",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](94,124,404,180) Bromeen, Petter\n\n![text](95,237,505,290) Sköldebrev 20/2 1695\n\n![text](94,349,731,409) i: Sköldebrevssamlingen, skåp 1"
+}

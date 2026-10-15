@@ -1,0 +1,16 @@
+{
+ "id": "04-0574",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/574",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](725,22,953,96) A.987a (nr 3)\n\n![text](44,252,442,314) Bilberg, Johannes\n\n![text](46,426,961,545) En kort förklaring öfwer mitt votum och Facult. Theol. irreasonable skriftz grundelige förläggnin."
+}

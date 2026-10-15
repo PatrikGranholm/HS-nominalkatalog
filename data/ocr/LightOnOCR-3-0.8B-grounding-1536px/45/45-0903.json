@@ -1,0 +1,16 @@
+{
+ "id": "45-0903",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/903",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](803,27,951,106) x. 302.\n\n![text](25,244,951,324) S v a b , [Anton von ?] & Knutberg ,\n\n![text](25,364,990,490) Beskrifning om sättet at inbränna guld på glas. Fol. 4 bl. i papphäftn.\n\n![page_number](705,801,877,881) 006 57"
+}

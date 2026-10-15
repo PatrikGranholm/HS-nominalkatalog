@@ -1,0 +1,16 @@
+{
+ "id": "02-0516",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  890
+ ],
+ "text": "![text](46,122,294,187) Arnljot\n\n![text](47,237,507,301) Ahnlund, Nils, excerpter.\n\n![text](103,353,311,416) i: L 69:111"
+}

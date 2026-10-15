@@ -1,0 +1,16 @@
+{
+ "id": "03-0203",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](601,33,903,106) Vp 11d:1975/76:3\n\n![text](120,148,698,264) Bargum, Johan (1943- förf.\n\n![text](118,318,955,438) Hemma igen. (Baserad på novellen \"Hemkomsten\" av Runar Schildt.)\n\n![text](118,554,936,621) Pjäshäfte Dramaten spelåret 1975/76. [Dupl.]"
+}

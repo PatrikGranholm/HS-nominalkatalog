@@ -1,0 +1,16 @@
+{
+ "id": "24-0421",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,247,664,319) Kristina, sv. drottning\n\n![text](25,364,966,487) Brev till Johan Paulin Olivecrantz ang. drottningens domäner 17 jan. 1688.\n\n![text](190,536,757,605) Engestr. B.I.1.1. (N:o 125)."
+}

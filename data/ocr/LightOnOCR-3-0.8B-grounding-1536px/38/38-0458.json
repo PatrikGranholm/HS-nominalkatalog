@@ -1,0 +1,16 @@
+{
+ "id": "38-0458",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,255,379,321) Rosen, Johan\n\n![text](25,362,840,435) Kärnan af Nya församlingens lära. Afskr.\n\n![text](88,476,964,604) i: Johansen, Chr., Samlingar i theologiska ämnen. 8:o. A. 612."
+}

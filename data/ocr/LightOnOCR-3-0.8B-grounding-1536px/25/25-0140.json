@@ -1,0 +1,16 @@
+{
+ "id": "25-0140",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](761,19,909,99) U. 174.\n\n![text](27,242,711,314) Kungl. biblioteket\n\n![text](29,369,996,548) Förärringar til Kongl. Bibliotheket i Stockholm ifrån början af Hans Majt Konung Gustaf IV Adolps Regering.- Gåvobok. 1 vol. folio."
+}

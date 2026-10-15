@@ -1,0 +1,16 @@
+{
+ "id": "06-0092",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](38,192,411,261) B r a n d e r , L.\n\n![text](39,307,923,482) L. B:s berättelse om dess resa med skeppet Fortuna från Göteborg till West-Indien och tillbaka 1731 och 1732.\n\n![text](183,536,653,601) = Engestr. B.VIII.1.28."
+}

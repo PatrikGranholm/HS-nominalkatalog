@@ -1,0 +1,16 @@
+{
+ "id": "40-0149",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](75,108,946,222) S a l t y k o v - S h c h e d r i n statsbibl. i Leningrad\n\n![text](114,275,948,474) se: Katalog över svenska, danska och holländska handskrifter i S u c h t e l e n -saml. U 406"
+}

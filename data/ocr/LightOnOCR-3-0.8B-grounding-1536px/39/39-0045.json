@@ -1,0 +1,16 @@
+{
+ "id": "39-0045",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.06,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](25,241,524,311) Rudbeckia, Disa\n\n![text](27,357,381,421) Se: Curio, Henrik"
+}

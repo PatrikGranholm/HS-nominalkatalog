@@ -1,0 +1,16 @@
+{
+ "id": "52-0202",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](79,134,901,246) Å h l i n, Elof, Godtemplarorden Norrbottens distrikt, Luleå\n\n![text](79,302,841,364) Brev till Waldemar Hammenhög, 5 st., 1941\n\n![text](138,418,325,477) i: L 124:1\n\n![image](462,809,534,928) black circle with vertical white stripe\n\n![text](696,814,868,890) 202 25"
+}

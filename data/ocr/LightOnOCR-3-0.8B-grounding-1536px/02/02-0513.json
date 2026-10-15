@@ -1,0 +1,16 @@
+{
+ "id": "02-0513",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.53,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](37,91,490,154) Arnim, Bettina von\n\n![text](37,195,979,318) Autograf och dedikation: [Malla] Silfverstolpe von Ihrer Freundin Bettina.\n\n![text](76,317,893,379) i: Arnim, Bettina, Gespräche mit Daemonen.\n\n![text](118,370,321,436) Berl. 1852.\n\n![text](418,372,488,448) $\\mathcal{L} \\mathcal{U}$\n\n![text](429,431,483,525) Ty."
+}

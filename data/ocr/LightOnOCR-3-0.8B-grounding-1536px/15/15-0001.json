@@ -1,0 +1,16 @@
+{
+ "id": "15-0001",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.98,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](253,21,750,348) START\n\n![text](16,367,840,670) 15 G - Go"
+}

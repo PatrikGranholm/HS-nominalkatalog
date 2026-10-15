@@ -1,0 +1,16 @@
+{
+ "id": "25-0010",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](56,129,816,198) [Kuhmitscheff, kaptenlöjtnant]\n\n![text](53,241,999,363) De la Gardie, Ulrik Gustaf (1727-1809) hovmarskalk, landshövding\n\n![text](53,418,968,532) Förpassning för kaptenlöjtnanten Kuhmitscheff och fältskären Gardemeister, 1790\n\n![text](112,592,409,647) i: Autografsaml."
+}

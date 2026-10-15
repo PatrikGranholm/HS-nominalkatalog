@@ -1,0 +1,16 @@
+{
+ "id": "39-0031",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](16,237,596,327) [R u d b e c k , Olaus d.ä.]\n\n![text](26,361,966,487) Se: Böcker, L., Bref till O- R-. Engestr. B. VIII.2.9."
+}

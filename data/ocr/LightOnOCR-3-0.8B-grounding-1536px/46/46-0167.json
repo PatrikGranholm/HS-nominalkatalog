@@ -1,0 +1,16 @@
+{
+ "id": "46-0167",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/167",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](40,93,694,155) Svensk ar och tysk ar\n\n![text](43,203,374,266) i Stockholm. 1654.\n\n![text](43,318,503,380) Ahnlund, Nils, excerpter.\n\n![text](98,429,285,491) i: L 69:85\n\n![text](700,803,871,884) 46 165"
+}

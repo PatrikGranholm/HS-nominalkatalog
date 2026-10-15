@@ -1,0 +1,16 @@
+{
+ "id": "52-0549",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](161,247,792,329) Österfärnebo socken, Gävleb.län.\n\n![text](159,362,429,437) F.h.5. avd.8.\n\n![text](159,477,326,552) F.1.9:5.\n\n![page_number](692,818,864,898) 549 75"
+}

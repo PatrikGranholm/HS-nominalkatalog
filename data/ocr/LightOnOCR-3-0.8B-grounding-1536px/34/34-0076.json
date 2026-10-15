@@ -1,0 +1,16 @@
+{
+ "id": "34-0076",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,77,929,160) $\\times$ D. 697.\n\n![text](25,247,546,317) O l j e q v i s t , Johan\n\n![text](25,362,999,540) Historia Caroli Gustavi potentissimi svecorum.. regis. Ad venerandum D $^{\\text{N}}$ parentem ... Oxonia Ang- lorum transmissa."
+}

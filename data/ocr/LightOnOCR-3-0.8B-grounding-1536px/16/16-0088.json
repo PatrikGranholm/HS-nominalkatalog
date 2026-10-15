@@ -1,0 +1,16 @@
+{
+ "id": "16-0088",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,166,960,289) [Gravander, Lars Fredric] (1778-1815) läkare\n\n![text](38,311,981,433) Lyckönskan till L- F- G- då han utnämndes till provincialläkare i Dalarna. Av J.O.Wallin.\n\n![text](80,483,980,604) i: Wallin, J.O., Latinska dikter i översättning ... m.m. V. f. 221 a."
+}

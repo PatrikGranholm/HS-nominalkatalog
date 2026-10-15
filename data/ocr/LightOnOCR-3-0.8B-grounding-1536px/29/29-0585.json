@@ -1,0 +1,16 @@
+{
+ "id": "29-0585",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](12,235,962,314) [L ö n n m a r k minuthandlande]\n\n![text](12,351,481,427) Tal öfver L-. 3/6 1855.\n\n![text](94,461,994,540) i: Ekström, K.P., Minnesord ... 4:0. I. 19."
+}

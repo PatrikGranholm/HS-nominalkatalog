@@ -1,0 +1,16 @@
+{
+ "id": "48-0408",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](61,110,546,181) [ U l i c h, Robert m.fl.]\n\n![text](58,258,623,319) Redogörelse för släkten Ulich\n\n![text](61,403,286,463) i: L 88:16:5\n\n![page_number](698,802,872,881) 48 407"
+}

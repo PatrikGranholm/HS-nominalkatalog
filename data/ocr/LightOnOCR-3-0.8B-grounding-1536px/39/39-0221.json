@@ -1,0 +1,16 @@
+{
+ "id": "39-0221",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,243,429,314) Rydelius, A\n\n![text](29,350,968,427) Se: Iverus, J. Trenne akad. coll. $^x$A. 443."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0322",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](625,48,948,124) Vp 11d:1965/66:43\n\n![text](68,161,679,284) Beckett, Samuel (1906-1989) irl. förf.\n\n![text](69,341,947,458) I väntan på Godot. Översättning: Lill-Inger och Göran O. Eriksson.\n\n![text](70,513,892,581) Pjäshäfte Dramaten spelåret 1965/66. [Dupl.]\n\n![image](466,814,537,935) black circular icon with vertical white line"
+}

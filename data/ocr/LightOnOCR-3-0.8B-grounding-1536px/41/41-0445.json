@@ -1,0 +1,16 @@
+{
+ "id": "41-0445",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](639,17,929,84) Kempes autogr.\n\n![text](51,242,911,366) S e h l s t e d t, Elias (1808-1874) tullförvaltare, skald\n\n![text](48,414,999,480) Dikt till professor Erik Drake. 1851. 8:o. 1 bl."
+}

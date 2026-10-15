@@ -1,0 +1,16 @@
+{
+ "id": "31-0074",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.89,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](62,179,464,266) Mélesville\n\n![text](168,336,575,409) Se: Duveyrier, A.H.J."
+}

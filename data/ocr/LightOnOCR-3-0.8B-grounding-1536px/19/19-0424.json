@@ -1,0 +1,16 @@
+{
+ "id": "19-0424",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.49,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](42,177,438,252) [ H e r a l d i k ]\n\n![text](42,293,987,419) Se: Samling av avskrifter av svenska och franska poemer ... - = Vs. 33."
+}

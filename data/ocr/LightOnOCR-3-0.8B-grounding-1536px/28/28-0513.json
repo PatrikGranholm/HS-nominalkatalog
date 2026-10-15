@@ -1,0 +1,16 @@
+{
+ "id": "28-0513",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,121,882,197) [L i n d r o t h, Zachris, plåtlagaregesäll]\n\n![text](48,234,990,357) Creutz, Johan (1651-1726) överstelöjtnant, riksråd, pres. i Åbo hovrätt\n\n![text](48,409,864,529) Anhållan om resepass för plåtlagaregesällen Zachris Lindroth 1724\n\n![text](103,582,400,642) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0343",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](22,237,788,319) L e n n g r e n , Anna Maria [övers]\n\n![text](25,357,290,424) Se: \"Arsène\".\n\n![list](859,347,1000,424)\nS. 161."
+}

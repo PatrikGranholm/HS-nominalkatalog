@@ -1,0 +1,16 @@
+{
+ "id": "01-0501",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](553,84,851,150) Vp 11d:1981/82:1\n\n![text](88,187,944,266) A j t m a t o v, Čingiz (1928- ), ry. förf.\n\n![text](88,361,990,487) DEN VITA ÅNGBÅTEN. Dramatiserad av Lennart Johnson efter T Ajtmatov's roman med samma namn.\n\n![text](94,652,949,721) Pjäshäfte Dramaten spelåret 1981/82. [Duplic.]\n\n![image](457,811,528,936) black circular stamp with vertical white stripe"
+}

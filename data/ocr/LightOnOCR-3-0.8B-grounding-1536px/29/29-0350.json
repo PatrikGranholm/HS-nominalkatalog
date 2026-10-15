@@ -1,0 +1,16 @@
+{
+ "id": "29-0350",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](794,12,968,109) $\\mathcal{B}. 454.$\n\n![text](27,248,442,321) Lundius, Carl\n\n![text](27,364,950,490) Processus judiciarius prælectionibus publicis exhibitus."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0157",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](751,29,940,106) * B. 330.\n\n![text](46,161,418,232) Cojet, Julius\n\n![text](44,277,981,522) Påminnelser till Bygginga balken och hamnordningen samt åtskilliga påminnelser ang. Giffmala och Erfda balker tillika med en Processus judicialis ab anno 1643."
+}

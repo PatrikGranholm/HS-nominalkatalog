@@ -1,0 +1,16 @@
+{
+ "id": "45-0409",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](722,48,951,161) L 178:24:39 Fol\n\n![text](108,159,723,221) Strindberg, August (1849-1912)\n\n![text](108,274,965,391) TILL DAMASKUS I-III. Bearb. Dramaten 1957. Läsøx.\n\n![text](112,447,456,508) (Duplic. pjäsøx.)\n\n![text](698,803,870,881) 407 5b"
+}

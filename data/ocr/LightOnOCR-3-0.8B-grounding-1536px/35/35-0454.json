@@ -1,0 +1,16 @@
+{
+ "id": "35-0454",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/454",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,254,955,319) Petri, Laurentius, Nericius, ärkebiskop\n\n![text](32,369,994,543) Causa quare ego Laurentius et ceteri episcopi non possumus consentire in conjugia consobrinarum. m.m. 8. Afskr.\n\n![text](174,596,541,660) Engestr. B.X.1.51."
+}

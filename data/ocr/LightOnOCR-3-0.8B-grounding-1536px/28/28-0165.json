@@ -1,0 +1,16 @@
+{
+ "id": "28-0165",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](708,94,916,151) L 130:11-12\n\n![text](135,202,788,266) Lilljehorn, släkten\n\n![text](135,348,838,468) Brev, biografika och div. släktpapper. [Se realkat.]"
+}

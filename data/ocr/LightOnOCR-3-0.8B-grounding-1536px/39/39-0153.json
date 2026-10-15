@@ -1,0 +1,16 @@
+{
+ "id": "39-0153",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,251,301,316) Runstaf\n\n![text](25,357,999,429) Runstafvens utydelse. Från slutet af 1700-talet.\n\n![text](211,472,598,540) Rålamb. 8:o N:o 27."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0458",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.97,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](31,129,931,237) Gezelius, Johan (1721-1804) lagman, adlad Olivecreutz\n\n![text](35,296,448,352) Se: Olivecreutz, Johan"
+}

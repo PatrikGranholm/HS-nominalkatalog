@@ -1,0 +1,16 @@
+{
+ "id": "06-0174",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,137,944,247) Braun, Wilhelm August Detlof von (1813-1860) skald\n\n![text](61,310,409,367) \"Epitafium\". Egenh.\n\n![text](57,419,929,594) Se: Braun, W.: \"Bön\"-\"Gåta\"-\"Epitafium. Till att rista på min egen grafsten\"-\"Wid Bonifacii hemkomst från långresan\"."
+}

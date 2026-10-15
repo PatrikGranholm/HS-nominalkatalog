@@ -1,0 +1,16 @@
+{
+ "id": "12-0437",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,90,957,211) [Erik den helige (-1160) svensk konung]\n\n![text](42,264,544,325) S:t Erik. Tunbergs uppsats.\n\n![text](42,381,506,441) Ahnlund, Nils, excerpter.\n\n![text](100,494,307,554) i: L 69:114"
+}

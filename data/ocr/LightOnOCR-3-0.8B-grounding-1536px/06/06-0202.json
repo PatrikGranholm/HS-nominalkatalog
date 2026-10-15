@@ -1,0 +1,16 @@
+{
+ "id": "06-0202",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](53,109,911,217) Braunerhjelm, Ferdinand (1799-1870) överhovstallmästare\n\n![text](55,274,877,331) Resetillstånd för Herman Schützercrantz 1824\n\n![text](113,391,411,444) i: Autografsaml."
+}

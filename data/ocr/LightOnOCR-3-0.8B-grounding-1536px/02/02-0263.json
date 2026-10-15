@@ -1,0 +1,16 @@
+{
+ "id": "02-0263",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](51,90,674,159) Anteckningsböcker\n\n![text](109,201,850,320) Ahnlund, N., Excerpter och anteckningar. 1 portf.\n\n![text](662,317,818,384) L 69:193"
+}

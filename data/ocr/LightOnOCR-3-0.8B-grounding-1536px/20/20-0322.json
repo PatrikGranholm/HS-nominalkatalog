@@ -1,0 +1,16 @@
+{
+ "id": "20-0322",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,219,481,284) Hrafns saga\n\n![text](68,334,864,401) Se: Gunnlaugs saga ormstungu ok Hrafns"
+}

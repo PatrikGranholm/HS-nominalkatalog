@@ -1,0 +1,16 @@
+{
+ "id": "31-0053",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](759,19,927,94) $\\times$ D. 206.\n\n![text](25,242,607,311) Meinander, K F\n\n![text](26,359,974,484) Förteckning på min samling av svenska mynt och skådepennningar. 76 s. Fol. Hfrb."
+}

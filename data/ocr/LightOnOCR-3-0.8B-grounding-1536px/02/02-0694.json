@@ -1,0 +1,16 @@
+{
+ "id": "02-0694",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/694",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](835,36,945,104) M.73.\n\n![text](41,207,398,271) Askersund\n\n![text](40,319,946,438) Samlingar rörande Askersund. Från.... början af 1700-talet. Renskrift. Fol. 17 sid."
+}

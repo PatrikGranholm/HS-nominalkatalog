@@ -1,0 +1,16 @@
+{
+ "id": "03-0313",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](816,68,905,142) I.4.\n\n![text](42,217,641,291) Bechstadius, Carl N\n\n![text](40,331,959,507) Then adelige och lärde Svenske siöman, Stockholm 1734. Tr. Med tillägg och anteckningar. - 4:0."
+}

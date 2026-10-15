@@ -1,0 +1,16 @@
+{
+ "id": "21-0215",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](41,213,475,281) Isthmen, Jacob\n\n![text](41,327,455,391) Se: Reenhielm, Jacob"
+}

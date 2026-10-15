@@ -1,0 +1,16 @@
+{
+ "id": "03-0849",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/849",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](751,44,918,114) A,912 a.\n\n![title](39,195,396,270) Beretning\n\n![text](39,309,953,548) Kort Beretning om alle Trondhiemska Biskoper efter Reformationen fra 1546 til 1824. (Innehåller även 1:e biskopen i Tromsö stift). - Avskrift från 1800-talet. 4:0. 28 s."
+}

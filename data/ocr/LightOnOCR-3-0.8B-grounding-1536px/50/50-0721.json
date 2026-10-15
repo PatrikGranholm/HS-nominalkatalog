@@ -1,0 +1,16 @@
+{
+ "id": "50-0721",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](62,134,753,262) Carl Wilhelm Ludvig (1884-1965) prins\n\n![text](62,344,905,404) Dikt i Alices Trolles gästbok, 1940, bl. 153r\n\n![text](121,518,289,578) i: L 92:1\n\n![text](705,800,878,874) 022 05"
+}

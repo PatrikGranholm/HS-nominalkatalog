@@ -1,0 +1,16 @@
+{
+ "id": "04-0533",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](61,127,901,244) B i b e r g, Nils Fredrik (1776-1827) prof. i filosofi, rektor\n\n![text](62,298,877,412) Resepass för medicophil. stud. Johan Fredr. Svedéen 1817\n\n![text](120,471,416,527) i: Autografsaml."
+}

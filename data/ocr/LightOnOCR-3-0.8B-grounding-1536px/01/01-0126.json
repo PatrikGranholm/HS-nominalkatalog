@@ -1,0 +1,16 @@
+{
+ "id": "01-0126",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](835,29,962,96) B.796.\n\n![text](44,179,718,254) A d e l s p r i v i l e g i e r .\n\n![text](44,292,961,484) Samling af Privilegier utfärdade för grefvar, friherrar och adel från år 1569 t.o.m. år 1613. 4:0."
+}

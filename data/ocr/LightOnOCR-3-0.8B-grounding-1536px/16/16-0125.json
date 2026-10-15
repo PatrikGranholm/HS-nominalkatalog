@@ -1,0 +1,16 @@
+{
+ "id": "16-0125",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](790,19,938,88) A. 145.\n\n![text](41,141,475,207) Gregorius I\n\n![text](40,257,977,550) Homiliarum in Ezechielem lib.II. Innehåller även: 1) Isidorus, Sentententiarum libri tres; 2) Liber Amalarii de rebus et de ordine romanae ecclesiae. - Hs. från 1100-t. - Perg. 1 Vol. Fol."
+}

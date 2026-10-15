@@ -1,0 +1,16 @@
+{
+ "id": "04-0419",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](768,13,977,84) * D.365 a.\n\n![text](37,191,654,257) Bersenius, Laurentius\n\n![text](37,301,955,427) Kort inledning till fädernäslandets historia. Calmar den 10 november 1786."
+}

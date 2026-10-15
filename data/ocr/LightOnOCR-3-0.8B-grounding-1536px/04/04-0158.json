@@ -1,0 +1,16 @@
+{
+ "id": "04-0158",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,240,385,307) Bergkvara\n\n![text](27,351,950,478) Borgrättsprotokoller från Kronoberg och Bergkvara.\n\n![text](69,521,951,647) i: Hyltén-Cavallius, G.O., Ur Smålands domböcker. Fol. V.s.7:2:5."
+}

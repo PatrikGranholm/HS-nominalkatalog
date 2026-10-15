@@ -1,0 +1,16 @@
+{
+ "id": "19-0432",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,193,918,476) Herder, Johann Gottfried von Wilhelms vålnad. [Öfvers. af C.N.Humble.] - i: Humble,C.N.: Öfversättningar. - 4:0. = Vö. 27."
+}

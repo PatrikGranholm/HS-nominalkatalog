@@ -1,0 +1,16 @@
+{
+ "id": "42-0220",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](707,38,878,102) L 96:30:6\n\n![text](56,124,762,237) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](57,301,851,411) Karakteristik över John Landquist. Med anteckningen \"Titel införes i korrekturet\".\n\n![text](57,504,371,557) 9 blad maskinskr."
+}

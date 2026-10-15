@@ -1,0 +1,16 @@
+{
+ "id": "16-0437",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](28,33,74,104) 2.\n\n![title](31,144,325,207) Gustav I\n\n![text](31,257,996,607) Swar till biskop Hans Brasks bref och beskyl- ningar, dat. sedhan 1528. [Jämte:] Till bisper- ne och ordinarios här i rjket att the ... kal- le presterskapet tillhope, och them um thenne farlige tijds lägenheter tillkennagifwe ... 17 maj [1559].\n\n![text](135,648,642,716) Engestr. B.I.1.2. (nr 2)."
+}

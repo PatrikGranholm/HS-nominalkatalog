@@ -1,0 +1,16 @@
+{
+ "id": "05-0322",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,177,372,254) [B l e k i n g ]\n\n![text](42,296,348,361) Resa i B- 1825.\n\n![text](122,350,999,419) Se: Fallén, C. F.: Blekingeresan 1825. - 4:o."
+}

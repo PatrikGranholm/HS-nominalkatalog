@@ -1,0 +1,16 @@
+{
+ "id": "01-0553",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](27,224,550,299) Aldur-händing\n\n![text](29,341,968,527) Se: Prytz, Cl.J., Aldur-händing ... kort beskrifning om de forna giöthers tijdaräckning ... i: Rålamb. saml. Fol. nr 7."
+}

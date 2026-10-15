@@ -1,0 +1,16 @@
+{
+ "id": "48-0359",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](53,132,874,219) [U g g l a, Carl Johan (1783-1851) löjtnant]\n\n![text](51,247,746,322) Brakel, Carl Adolf (1774-1861) kapten\n\n![text](52,366,798,440) Intyg för löjtnant Carl Johan Uggl a 1847\n\n![text](108,482,405,541) i: Autografsaml.\n\n![image](457,806,537,929) circular stamp with vertical black and gray lines\n\n![text](701,806,872,881) 858 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0282",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,27,948,107) K. 55.\n\n![text](27,239,870,322) R y t t e r , Poul Pederssen 1663-1728\n\n![text](27,357,987,668) Dissertatio Vta de Historicis Danicis, quam disquisitioni publicæ submittit Paulus Ryterus cum defendente Christiano Andreae. [Köpenhamn] in Auditorio Collegii Regii VIII Febr. A° 1719. 12:o, pappbd.\n\n![image](461,833,533,952) black circle with vertical white line inside"
+}

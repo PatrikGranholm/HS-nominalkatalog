@@ -1,0 +1,16 @@
+{
+ "id": "08-0490",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](31,111,792,179) Cronholm, Börje (1913- prof.\n\n![text](31,224,162,281) Dikter.\n\n![text](157,338,792,401) = Erik Lindegrens papper L 105:985"
+}

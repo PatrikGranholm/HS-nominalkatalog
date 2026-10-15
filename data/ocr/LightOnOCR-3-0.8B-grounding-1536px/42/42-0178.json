@@ -1,0 +1,16 @@
+{
+ "id": "42-0178",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](844,29,946,122) R 43\n\n![text](57,237,937,311) Simonsson, Ivar Ludvig (1891–1925)\n\n![text](58,352,812,424) Samlingar om Bellman m.m. 1 pf. 4:0."
+}

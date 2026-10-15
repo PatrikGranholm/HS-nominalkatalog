@@ -1,0 +1,16 @@
+{
+ "id": "03-0254",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](140,137,905,267) [ Barr è s, August Maurice (1862-1923) Fr. förf. ]\n\n![text](141,434,816,556) E k, Emy. Excerpter och anteckningar i: L 147:6"
+}

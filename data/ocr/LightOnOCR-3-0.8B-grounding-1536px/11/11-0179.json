@@ -1,0 +1,16 @@
+{
+ "id": "11-0179",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](800,27,946,94) I.e. 3.\n\n![text](50,162,983,296) [ Eggers, Jacob von, (1704-73), Frih., Öfverstelöjtnant].\n\n![text](47,303,994,486) Handlingar rörande J.von E-s under hans vistelse i utländsk tjänst 1751-66, med egenhändiga anteckningar af honom. - Orig. Fol."
+}

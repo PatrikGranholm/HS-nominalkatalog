@@ -1,0 +1,16 @@
+{
+ "id": "06-1030",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1030",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](35,27,918,127) 2. V.f.56 b.\n\n![text](40,257,835,327) Bäckström, Per Johan Edvard ...\n\n![list](83,364,331,429)\n3. Dramatik.\n\n![list](83,421,637,496)\n4. Brev och diverse papper.\n\n![footer](38,836,192,911) 1960/27"
+}

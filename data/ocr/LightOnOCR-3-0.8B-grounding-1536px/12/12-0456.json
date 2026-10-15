@@ -1,0 +1,16 @@
+{
+ "id": "12-0456",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,166,294,230) Erik XIV\n\n![text](42,277,877,404) Bref ur fängelset till hertig Johan, dat. Svartsjö slott 26 aug.1567.- 4:0.\n\n![text](207,448,755,516) = Engestr. B.I.1.2. (Nr.44)"
+}

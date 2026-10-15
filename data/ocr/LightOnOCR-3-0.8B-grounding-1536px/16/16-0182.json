@@ -1,0 +1,16 @@
+{
+ "id": "16-0182",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](49,161,664,224) Grimm, Friedrich Melchior\n\n![text](49,271,966,450) Brev till Lovisa Ulrica 1766,1770,1771. - i: Brev till Lovisa Ulrika. = D. 934, D. 934 a."
+}

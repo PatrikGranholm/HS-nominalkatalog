@@ -1,0 +1,16 @@
+{
+ "id": "32-0248",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](642,25,888,101) i: V.s. 143.\n\n![title](29,248,405,314) M ö r n e r , Axel\n\n![text](31,361,974,597) Verser skrifna och dedicerade tillika med en målad kopp, föreställande Fredric den II och Carl XII som spela schack hos Oden, af general A- M- till general Ulfsparre."
+}

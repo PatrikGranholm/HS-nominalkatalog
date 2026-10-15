@@ -1,0 +1,16 @@
+{
+ "id": "42-0447",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,240,544,307) Skara fögderi\n\n![text](27,354,953,478) Special jordebok med specifikation på hemmantalet i S- fögderi. 1789. Fol.\n\n![text](170,531,538,594) Engestr. C.IX.1.5."
+}

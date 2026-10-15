@@ -1,0 +1,16 @@
+{
+ "id": "50-0549",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,22,944,98) $\\mathcal{D}. 621.$\n\n![text](25,244,542,307) Widekindi, Johan\n\n![text](24,354,999,649) Påminnelser vid Konung Gustaf II Adolps historia, inlemnade till kgl. Kansliet i mars månad år 1692. Trenne särskilda afhandlingar uppsatte af Claud. Örnielm, S. Leijonmarck och Johan Pering[sköld].\n\n![page_number](707,804,879,877) 548 05"
+}

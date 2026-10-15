@@ -1,0 +1,16 @@
+{
+ "id": "02-0659",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/659",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](774,23,940,90) I.a. 29.\n\n![text](36,207,894,331) A s c h l i n g , Carl Fredric (1751-1820) Amiral, Landshöfding .\n\n![text](37,375,917,495) Biographie, skrifven 1817, med tillägg till 1820. - Afskrift. Fol."
+}

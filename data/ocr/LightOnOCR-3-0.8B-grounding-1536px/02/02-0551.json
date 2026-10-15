@@ -1,0 +1,16 @@
+{
+ "id": "02-0551",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/551",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](790,42,900,115) P.20.\n\n![text](44,217,557,282) Arrhenius, Jacob\n\n![text](44,331,917,452) Brev i angelägenheter ang. Upsala academie, i : Örnhielmiana."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0492",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,232,501,316) Örnen, Skepp\n\n![text](24,351,999,538) Se: Brun, Hans: [Journal ... under Grönlandsresan 1606]. Smnb.m. Karl Knutssons historia. K. 29.\n\n![page_number](692,818,864,894) 76b 75"
+}

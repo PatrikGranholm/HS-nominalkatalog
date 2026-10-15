@@ -1,0 +1,16 @@
+{
+ "id": "25-0303",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](803,25,972,101) Vp. 191.\n\n![text](27,247,587,315) Kärleksprofvet\n\n![text](29,366,999,497) Det oskyldiga kärleksprofvet. (Comedie i en akt) 4:0. 16 s. Koncept."
+}

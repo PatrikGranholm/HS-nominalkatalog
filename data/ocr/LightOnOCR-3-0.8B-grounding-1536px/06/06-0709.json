@@ -1,0 +1,16 @@
+{
+ "id": "06-0709",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,44,940,101) F d 10 c\n\n![text](48,165,404,219) Bruno, Giordano\n\n![text](48,272,938,447) Iordani Bruni Nolani De monade numero et figura liber consequens quinque de minimo magno et mensura ... Francofurti 1591. 8:o\n\n![text](46,498,953,730) Med Stiernhielms namnteckning från ungdomen, G. Lilia, på titelbladet jämte marginalanteckningar. Anteckningar av G. Benzelstierna 1743 på pärmens insida.\n\n![image](463,811,535,931) black circular stamp with vertical white line"
+}

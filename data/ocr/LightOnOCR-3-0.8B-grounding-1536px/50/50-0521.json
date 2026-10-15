@@ -1,0 +1,16 @@
+{
+ "id": "50-0521",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.39,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](62,106,571,168) Wicklander, Lorens\n\n![text](63,218,424,277) Se: Wikland, Lorens\n\n![page_number](701,806,873,883) 50 520"
+}

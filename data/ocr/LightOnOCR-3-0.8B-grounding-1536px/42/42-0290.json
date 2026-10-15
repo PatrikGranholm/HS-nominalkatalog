@@ -1,0 +1,16 @@
+{
+ "id": "42-0290",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](116,100,866,220) Sjöberg, Sven Erik Alf (1903- regissör\n\n![text](117,271,692,338) Se: Pleijel, Agneta. Kollontaj.\n\n![text](654,504,957,570) Vp 11d:1978/79:8"
+}

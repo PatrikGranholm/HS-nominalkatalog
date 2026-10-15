@@ -1,0 +1,16 @@
+{
+ "id": "51-0299",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](21,240,295,312) Wrangel\n\n![text](24,354,968,477) Se: Horn, Ad. & Wrangel; Vid O.v. Dalins grav. i: Vs. 44.\n\n![text](698,801,870,877) 862 LS"
+}

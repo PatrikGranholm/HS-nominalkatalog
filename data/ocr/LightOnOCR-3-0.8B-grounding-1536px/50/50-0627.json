@@ -1,0 +1,16 @@
+{
+ "id": "50-0627",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](740,23,909,99) I. h. 3.\n\n![text](24,244,583,312) Wieselgren, Peter\n\n![text](24,354,994,481) Johan Hall (1793- ), Hofpredikant. En minnesteckning ... 1827. Afskr. m.m. 4:0.\n\n![page_number](694,806,866,881) 529 05"
+}

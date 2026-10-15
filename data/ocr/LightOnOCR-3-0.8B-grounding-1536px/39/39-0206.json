@@ -1,0 +1,16 @@
+{
+ "id": "39-0206",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](48,168,868,248) [R y d be r g, Abraham Viktor (1828-1895) ]\n\n![text](85,288,924,412) Se: Mittag-Leffler, G., Mina minnen av Viktor Rydberg. U.å. 4:0.\n\n![text](159,407,903,469) i: Mittag-Leffler, G., Papper. Dagböcker.\n\n![text](807,467,999,537) L 62:50/85"
+}

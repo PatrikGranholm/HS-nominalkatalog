@@ -1,0 +1,16 @@
+{
+ "id": "09-0595",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/595",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,184,711,264) [De la Brache, Helga]\n\n![text](50,303,955,437) Handlingar ang. Helga de la Brache. [Maskinskr.]\n\n![text](92,475,933,603) = Söderberg, V., V. Söderbergs papper ... 3:g. D. 142 f: 3 g."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0219",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,147,398,220) Carling, O\n\n![text](42,257,924,387) Se: Gorthe, J.W.v.: Götz af Berlichkeiten med jernhanden. Dram. - Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0056",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](811,48,957,113) Va. 15.\n\n![text](38,161,574,225) Diogenes Laërtius\n\n![text](39,273,979,514) Vitae, in Latinum translatae ab Ambrosio, Monacho Camaldulensi. Hs. ifrån år 1448, skriven av Petrus Ursuleus. - Sparfvenfeldt nr.10."
+}

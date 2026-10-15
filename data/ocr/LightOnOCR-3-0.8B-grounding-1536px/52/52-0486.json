@@ -1,0 +1,16 @@
+{
+ "id": "52-0486",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,242,949,318) [Ö r n , Nicolaus, svensk lapp]\n\n![text](22,366,267,427) Hans lefnad.\n\n![text](64,477,961,604) i: Celse nr 12, Lärde och berömmelige mäns minnen, sid. 55. I. 9.\n\n![page_number](694,814,868,890) 98b 25"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0114",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](26,252,300,316) Lifland\n\n![text](26,363,784,429) Handlingar rörande Livlands historia.\n\n![text](233,478,662,544) Rålamb. Fol. N:o 150."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0231",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.17,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](29,244,448,317) M ö n t i r , Jörgen\n\n![text](31,363,364,431) Se: Kock, Jörgen"
+}

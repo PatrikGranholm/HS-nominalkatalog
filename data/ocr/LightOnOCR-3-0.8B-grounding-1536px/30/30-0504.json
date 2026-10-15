@@ -1,0 +1,16 @@
+{
+ "id": "30-0504",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](26,254,425,314) Matthison\n\n![text](31,370,214,428) Adelaide.\n\n![text](29,424,638,488) Se: Beethoven, L.v., Adelaide. S. 159."
+}

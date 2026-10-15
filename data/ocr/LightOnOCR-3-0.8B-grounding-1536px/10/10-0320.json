@@ -1,0 +1,16 @@
+{
+ "id": "10-0320",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](39,116,934,220) D ü b e n, Henrik Jakob (1733-1805) envoyé, hovmarskalk\n\n![text](40,281,951,409) Anhållan om resepass för sig, kammartjänaren Servais och betjänten Peter Moberg, 1776\n\n![text](96,463,392,517) i: Autografaml."
+}

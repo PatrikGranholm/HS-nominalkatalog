@@ -1,0 +1,16 @@
+{
+ "id": "41-0600",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](588,92,909,159) Vp 11d:1979/80:12\n\n![text](66,257,851,327) Shakespeare, William (1564-1616)\n\n![text](67,431,996,554) Lika för lika. Övers.: Carl August Hagberg. Översättningen rev. av Donya Feuer och Ulla Åberg.\n\n![text](68,718,928,790) Pjäshäfte Dramaten spelåret 1979/80. [Duplic.]"
+}

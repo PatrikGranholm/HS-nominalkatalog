@@ -1,0 +1,16 @@
+{
+ "id": "50-0527",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](50,97,449,161) W i c l i f f e, John\n\n![text](52,207,449,272) Se: W y c l i f, John\n\n![page_number](701,801,875,883) 50 526"
+}

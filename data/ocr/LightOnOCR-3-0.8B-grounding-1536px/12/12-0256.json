@@ -1,0 +1,16 @@
+{
+ "id": "12-0256",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](800,38,947,106) I.v. 4.\n\n![text](46,175,625,247) E n g e s t r ö m , Lars von\n\n![text](46,281,950,464) Anteckningar rörande hofjunkaren Göran Otto Wallencreutz (1747-1805). Med karrikatyr. - Orig. 4:0."
+}

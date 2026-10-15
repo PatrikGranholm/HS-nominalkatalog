@@ -1,0 +1,16 @@
+{
+ "id": "24-0010",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](25,192,585,261) Knorring, Oscar von\n\n![text](26,301,907,372) \"Marche Funèbre\". Dat Köpenhamn i Aug 1849.\n\n![text](29,367,418,424) Fr. Carl XV:s bibl.\n\n![text](130,424,926,484) i: Musikstycken; Smärre... S.221."
+}

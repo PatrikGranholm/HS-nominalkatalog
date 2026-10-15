@@ -1,0 +1,16 @@
+{
+ "id": "34-0417",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](824,25,975,105) Vs. 38.\n\n![text](29,245,955,492) Oxenstjerna, Johan, (-1733), Grefve, Författare Anteckningsbok \"Tome 2 de ce que j'ai tiré dehors de divers autheurs\" ... Orig. 4:0."
+}

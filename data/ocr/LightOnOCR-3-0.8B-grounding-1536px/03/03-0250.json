@@ -1,0 +1,16 @@
+{
+ "id": "03-0250",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header_image](825,3,946,161) handwritten annotation \"J.g.l.\"\n\n![header](53,222,403,280) J.g.l.\n\nB a r r, Knut August\n\n![text](54,386,999,502) Uppsatser rörande Nils Herman Quiding (1808-86), rådman i Malmö och socialistisk teoretiker.\n\n![list](53,500,968,683)\n1. Samhällsreformatorn från Malmö, Nils Nilsson arbetskarl. N.H. Quiding och hans \"Slutlikvid med Sveriges lag\".\n\n![list](86,683,450,744)\n2. Smärre uppsatser.\n\n![text](54,790,193,858) 1949/18."
+}

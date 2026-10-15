@@ -1,0 +1,16 @@
+{
+ "id": "31-0638",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/638",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](555,77,955,149) Vp 11d:1999/2000: 10\n\n![text](210,247,512,311) Molière, J.B.P.\n\n![text](208,359,900,480) Tartuffe eller Bedragaren. Övers.: Hans Alfredson\n\n![text](206,590,940,706) Duplic. pjäsmanus, Stockholms Stads- teater"
+}

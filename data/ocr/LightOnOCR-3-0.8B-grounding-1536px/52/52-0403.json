@@ -1,0 +1,16 @@
+{
+ "id": "52-0403",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](737,22,964,101) i: B. 937.\n\n![text](21,232,421,306) Ö deshemman\n\n![text](21,352,980,481) Riksens ständers betänkande til Kongl. Majt. angående ödeshemman. Stockholm d. 22 nov. 1734.\n\n![footer](694,818,866,891) E0b ZS"
+}

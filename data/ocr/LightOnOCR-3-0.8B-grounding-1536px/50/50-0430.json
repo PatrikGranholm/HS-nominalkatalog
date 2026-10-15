@@ -1,0 +1,16 @@
+{
+ "id": "50-0430",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](840,13,967,86) X. 10.\n\n![text](24,241,725,307) Westring, Pehr Christopher\n\n![text](24,354,948,477) Rapportert inlemnade till K. Sundhetskollegium under en utrikes resa 1822-24. Orig.\n\n![text](705,801,877,872) 62b 05"
+}

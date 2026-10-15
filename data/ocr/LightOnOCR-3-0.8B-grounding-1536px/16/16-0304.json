@@ -1,0 +1,16 @@
+{
+ "id": "16-0304",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](37,176,994,294) Gråberg af Hemsö, Jacob, generalkonsul f.1776, d.1847.\n\n![text](37,324,964,448) Förteckning på J-G-s af H-Orientaliska Bibliothek uti Tanger år 1819. - 4:0.\n\n![text](203,493,653,558) = Engestr. C.XVI.1.16."
+}

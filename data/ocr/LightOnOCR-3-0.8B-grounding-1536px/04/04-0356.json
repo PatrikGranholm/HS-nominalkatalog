@@ -1,0 +1,16 @@
+{
+ "id": "04-0356",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,202,520,269) Bergvall, Marie\n\n![text](48,317,375,379) Vid en väns död.\n\n![text](211,370,930,546) i: Samlingar ifrån den Gustavianska skaldeperioden. (s.189) Vs. 75."
+}

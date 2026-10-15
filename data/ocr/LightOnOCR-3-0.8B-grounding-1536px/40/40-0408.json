@@ -1,0 +1,16 @@
+{
+ "id": "40-0408",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,108,998,182) [S c h a i j, Peter (1613-1673) rådman, arrendator]\n\n![text](53,222,868,289) Clerk, Richard d.y. (1604-1668) vice amiral\n\n![text](51,337,962,505) Skrivelse till arrendator Peter Schaij ang. de av amiralitetskollegium fastställda priserna på spik 1660\n\n![text](107,564,403,622) i: Autografsaml."
+}

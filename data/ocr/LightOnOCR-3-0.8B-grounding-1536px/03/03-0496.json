@@ -1,0 +1,16 @@
+{
+ "id": "03-0496",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](57,279,608,346) Bellman, Carl Michael\n\n![text](61,449,930,516) Se: Kempensköld, Daniel, Brev från C. M. B.\n\n![text](825,561,935,627) Vf 18"
+}

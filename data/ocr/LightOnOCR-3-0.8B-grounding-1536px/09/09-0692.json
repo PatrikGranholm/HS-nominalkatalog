@@ -1,0 +1,16 @@
+{
+ "id": "09-0692",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/692",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](788,10,957,79) I.d. 14.\n\n![text](35,187,655,260) De la Gardie, Pontus\n\n![text](37,296,964,429) Notes sur P- D- , Mousselens et la famille de Fournas. -"
+}

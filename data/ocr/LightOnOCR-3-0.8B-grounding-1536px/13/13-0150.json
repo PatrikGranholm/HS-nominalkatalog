@@ -1,0 +1,16 @@
+{
+ "id": "13-0150",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](794,12,942,86) I.f. 6.\n\n![text](40,164,579,234) Fallén, Carl Fredrik\n\n![text](41,284,984,412) Biografiska anteckningar. Egenhändig autobiografi. - Fol."
+}

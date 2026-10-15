@@ -1,0 +1,16 @@
+{
+ "id": "04-0401",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](687,37,894,103) i: Ep. L 31\n\n![text](58,206,859,326) [B e r n e r, Emma Ellen Elisabet Belfrage (1863-1955)] lärarinna\n\n![text](57,385,353,442) Biographica m.m."
+}

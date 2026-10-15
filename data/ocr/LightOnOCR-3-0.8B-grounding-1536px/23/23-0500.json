@@ -1,0 +1,16 @@
+{
+ "id": "23-0500",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](818,22,954,101) D. 927\n\n![text](25,245,339,306) Klercker\n\n![text](24,361,931,484) Klerckers journal 1757–62. (de öfriga banden inköpta 1854 i dec.) Orig."
+}

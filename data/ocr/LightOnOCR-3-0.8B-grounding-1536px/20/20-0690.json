@@ -1,0 +1,16 @@
+{
+ "id": "20-0690",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/690",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![page_number](805,21,908,87) Vr 57\n\n![text](68,101,644,222) Högberg, Olof (1855-1932) författare\n\n![text](68,248,920,370) Den stora vreden. D. 1-3. 1906. Manuskript med anteckningar och korrigeringar."
+}

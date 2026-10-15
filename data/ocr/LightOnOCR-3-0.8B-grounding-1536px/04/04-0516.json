@@ -1,0 +1,16 @@
+{
+ "id": "04-0516",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](733,24,901,101) * B.928.\n\n![text](38,214,438,287) Bewilling\n\n![text](40,332,717,399) Swea Rikes Ständers, för år 1816."
+}

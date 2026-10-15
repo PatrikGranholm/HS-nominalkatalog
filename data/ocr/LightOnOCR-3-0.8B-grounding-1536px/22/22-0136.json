@@ -1,0 +1,16 @@
+{
+ "id": "22-0136",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](753,24,920,99) Vf. 128.\n\n![text](44,216,372,282) J ä r t a , Hans\n\n![text](40,330,961,461) Försök at, i et gifwet fall, förlika speculation och erfarenhet.- 1 h. Fol. Orig."
+}

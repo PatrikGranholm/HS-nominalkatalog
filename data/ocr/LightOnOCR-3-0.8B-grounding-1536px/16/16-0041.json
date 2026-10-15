@@ -1,0 +1,16 @@
+{
+ "id": "16-0041",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](831,0,981,137) N. 94.\n\n![header](51,195,348,254) Grammatik\n\n![text](51,309,999,430) Arabisk grammatik. Anteckningar, daterade Uppsala okt. 1766, efter Fourmont, E., Gramaire de la langue arabe...\n\n![image](462,816,537,941) circular hole with vertical line through center"
+}

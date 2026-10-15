@@ -1,0 +1,16 @@
+{
+ "id": "07-0053",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](64,120,938,191) C a m é e n, Erland von (1670-1729) kommerserad\n\n![text](64,230,218,287) Autograf\n\n![text](120,346,417,406) i: Autografsaml."
+}

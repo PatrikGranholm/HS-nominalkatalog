@@ -1,0 +1,16 @@
+{
+ "id": "35-0263",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](578,74,879,142) Vp 11d:1982/83:9\n\n![text](96,153,637,222) Pedersen, O. (pseud.)\n\n![text](97,244,502,307) Den sällsamma flykten.\n\n![text](96,331,947,396) Pjäshäfte Dramaten spelåret 1982/83. (Duplic.)"
+}

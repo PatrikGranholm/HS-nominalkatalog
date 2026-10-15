@@ -1,0 +1,16 @@
+{
+ "id": "42-0152",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](161,258,609,330) Silte socken, Gotl. län.\n\n![text](159,367,488,445) F.h.8. avd.43 b."
+}

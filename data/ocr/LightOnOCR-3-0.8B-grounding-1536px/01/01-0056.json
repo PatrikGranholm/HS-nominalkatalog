@@ -1,13 +1,16 @@
 {
  "id": "01-0056",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/56",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 1093.98,
+ "temperature": 0.0,
+ "seconds": 3.89,
  "image_size": [
   1536,
   911
  ],
- "text": "![title](33,224,123,287) Acta\n\n![text](33,326,569,398) [Acta eruditorum Lipsiens.]\n\n![text](33,388,937,571) Se: Förtekning på afhandlingar, som finnas i A- e- L- af svenskar och om Sverige och svenskar. = Engestr. C.V.1.35"
+ "text": "![title](33,224,124,287) Acta\n\n![text](33,327,569,399) [Acta eruditorum Lipsiens.]\n\n![text](33,388,937,572) Se: Förtekning på afhandlingar, som finnas i A- e- L- af svenskar och om Sverige och svenskar. = Engestr. C.V.1.35"
 }

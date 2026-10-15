@@ -1,0 +1,16 @@
+{
+ "id": "01-0442",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](591,49,891,118) Vp 11e:1972/73:1\n\n![text](54,160,579,229) Ahlfors, Bengt (1937- )\n\n![text](56,279,981,340) Jorden runt på 80 dagar. Efter Jules Vernes roman.\n\n![text](54,392,983,460) Pjäshäfte Stadsteatern spelåret 1972/73. [Duplic.]"
+}

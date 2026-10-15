@@ -1,0 +1,16 @@
+{
+ "id": "38-0054",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](127,152,758,281) [R i b b i n g, Sigurd (1816-1899) prof.]\n\n![text](125,357,999,481) Se: Geijer, E.G., \"Ringa gåfvan tag med vänskap opp ...\". ...\n\n![image](464,809,537,936) circular hole with vertical black stripe"
+}

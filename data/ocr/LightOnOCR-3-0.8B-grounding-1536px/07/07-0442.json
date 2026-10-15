@@ -1,0 +1,16 @@
+{
+ "id": "07-0442",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](812,27,942,103) U. 14.\n\n![text](38,183,477,257) Cederhamn, P\n\n![text](40,301,964,425) Catalogus orationum Svecorum aliorumque intra et extra Patriam..."
+}

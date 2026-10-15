@@ -1,0 +1,16 @@
+{
+ "id": "50-0538",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/538",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](803,23,942,109) U 49 d\n\n![text](51,234,527,306) Widgren, Gustaf\n\n![text](52,347,933,474) Om musikalier för flöjt. 1871. Egenh. 1 bd. Tillägnad P.I.Sellin.\n\n![text](709,798,881,877) 285 05"
+}

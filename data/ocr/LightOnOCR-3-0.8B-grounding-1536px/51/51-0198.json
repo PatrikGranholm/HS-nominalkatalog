@@ -1,0 +1,16 @@
+{
+ "id": "51-0198",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](20,233,685,311) Vogler, Georg Joseph, abbé\n\n![text](23,353,329,418) Se: \"Eremiten\".\n\n![text](798,341,946,423) S. 143.\n\n![text](698,794,870,871) 261 LS"
+}

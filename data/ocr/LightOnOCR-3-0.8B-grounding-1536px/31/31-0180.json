@@ -1,0 +1,16 @@
+{
+ "id": "31-0180",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](34,227,692,291) M e r l o centralarkivet, Timrå\n\n![text](95,344,812,405) Se: Cellulosa aktiebolaget, Svenska"
+}

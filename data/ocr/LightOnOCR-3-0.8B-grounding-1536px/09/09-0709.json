@@ -1,0 +1,16 @@
+{
+ "id": "09-0709",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,103,948,224) [D e l a G r a n g e, Erik (1647-1721) löjtnant]\n\n![text](51,270,872,333) Fleming, Johan Casimir (1660-1714) kammarråd\n\n![text](51,384,946,500) Kvitto på pengar, tillställda löjtnanten Erik De la Grange, 1692\n\n![text](110,561,405,615) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0326",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](21,246,520,312) Wrede, Henrik Jacob\n\n![text](21,352,638,431) Ödmiukt memorial, 4 juli 1727.\n\n![text](124,471,677,541) Engestr. B.II.2.20.(N:o 9).\n\n![page_number](694,806,866,875) 528 LS"
+}

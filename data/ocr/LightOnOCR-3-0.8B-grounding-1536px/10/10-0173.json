@@ -1,0 +1,16 @@
+{
+ "id": "10-0173",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](564,53,896,113) Vp 11e:1993/94:5\n\n![text](111,160,996,224) D o s t o j e v s k i j, Fjodor (1821-1881)\n\n![text](111,270,955,448) FÖRBEREDELSE TILL SJÄLVMORD. En profan gudstjänst. Textbearbetning & idé Etienne Glaser. (Unga Klara).\n\n![text](111,506,891,618) Duplic. pjäsexemplar Stockholms Stads- teater spelåret 1993/94"
+}

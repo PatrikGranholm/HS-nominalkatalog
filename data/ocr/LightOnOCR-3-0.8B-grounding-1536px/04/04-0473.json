@@ -1,0 +1,16 @@
+{
+ "id": "04-0473",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](798,56,944,127) I.e. 9.\n\n![text](46,156,581,225) Beskow, Bernhard von\n\n![text](44,272,962,571) Anmärkningar vid C.A.Ehrensvärds omdömen i skön konst, föranledda af hans Italienska resa. - Orig. prisskrift. - Ehrensvärds leverne. Orig.; - 100 anmärkningar vid Ehrensvärds Italienska resa. Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0157",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](42,166,692,234) Runstafwens beskrifning.\n\n![text](44,286,212,341) Avskrift.\n\n![text](97,397,235,464) L 70:64"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0554",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/554",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](748,25,955,87) i Depos. 70.\n\n![title](53,225,381,284) Gustaf III\n\n![text](53,396,974,511) Gustaf Adolps ädelmod. - Renskrift med förf:s egenhändiga rättelser och ändringar.\n\n![text](51,564,924,685) Tillstånd av depositor, Greve Louis Sparre, för begagnande."
+}

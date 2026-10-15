@@ -1,0 +1,16 @@
+{
+ "id": "20-0147",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](22,231,648,302) Holmsten Jonsson\n\n![text](24,334,990,481) Herr Holmsten Jonssons testamente åhr 1440 näs- ta söndagen efter tjugunde dag juhl.\n\n![text](210,514,720,597) Engestr. B.IV.1.7.(nr 1)."
+}

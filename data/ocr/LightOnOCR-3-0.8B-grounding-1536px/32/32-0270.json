@@ -1,0 +1,16 @@
+{
+ "id": "32-0270",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](74,84,879,229) Mörner, Bror John Gustaf (1867-1957) greve, direktör\n\n![text](151,346,211,393) se:\n\n![text](74,511,657,569) Mörner, Bror John Gustaf\n\n![image](465,806,537,931) black circular stamp with vertical white line"
+}

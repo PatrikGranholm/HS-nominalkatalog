@@ -1,0 +1,16 @@
+{
+ "id": "39-0006",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](26,242,425,311) Rubens, Peter\n\n![text+](700,237,870,314) [övers.]\n\n![text](27,354,966,427) Se: Mahmud Aga., Om de sjukdomar ... X. 58."
+}

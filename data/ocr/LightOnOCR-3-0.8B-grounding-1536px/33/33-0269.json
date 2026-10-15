@@ -1,0 +1,16 @@
+{
+ "id": "33-0269",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/269",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](779,84,927,158) D. 539.\n\n![text](28,249,525,316) N o r m a n n , Heinrich\n\n![text](29,355,968,484) Schwedische Reyse ... so gethan ... (15)61 ... 1 vol. lit. fol. Brunt skbd."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0653",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/653",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](600,40,953,106) Vp 11e:1999/00:16\n\n![text](87,151,868,217) S t r ö m b e r g , Ragnar (1950- )\n\n![text](90,220,337,270) GETINGSOMMAR\n\n![text](88,371,990,436) Pjäshäfte (duplic.), Stockholms Stadsteater.\n\n![text](88,431,521,492) Se även Realkatalogen\n\n![page_number](707,801,881,876) 059 57"
+}

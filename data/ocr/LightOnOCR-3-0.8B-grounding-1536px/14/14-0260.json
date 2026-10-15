@@ -1,0 +1,16 @@
+{
+ "id": "14-0260",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](772,27,985,109) * A.662 b.\n\n![text](38,162,720,231) Freywaldt, Johan Michael\n\n![text](39,271,961,454) Nox obsura et lux secura ... Sermin in der teutschen Kirche der königl. Schw. Residentz- stadt Stockholm ...\n\n![image](462,827,535,946) black circle with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0118",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,244,585,312) Melsted, Henning von\n\n![text](27,361,762,422) Donationen. Svar till Per Hallström.\n\n![text](68,440,968,512) Se: Melsted, H.v., Abrakadabra. V.f. 15⁴ a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0284",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/284",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.24,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](738,41,911,101) i: L 87:8\n\n![text](20,137,964,209) [Lagerlöf, Selma Ottilia Lovisa (1858-1940)]\n\n![text](17,288,999,756) Selma Lagerlöfs-festen i Uppsala nov. 1908. Anförande av Ellen Hagen; fotos m.m. - Selma Lagerlöfs 70-årsdag. De första Gösta Berlings-tablåerna. Ett minne från S. L:s 50-årsdag den 20 nov. 1908. - Selma Lagerlöf - medborgarinna. Av Ellen Hagen. 100-årsminnet av S. L:s födelse. - Hyltén-Cavallius, Ragnar, En Uppsalafest för Selma Lagerlöf [Bidrag till Festskrift tillägnad Ellen Hagen på 80-årsdagen d. 15/9 1953]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0489",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![page_number](788,39,900,111) Vt.91\n\n![text](42,224,388,289) Arndtson,\n\n![text](42,326,896,400) Skaldeqväde på Konungens födelsedag, 1782.\n\n![text](125,397,251,460) - 4:0."
+}

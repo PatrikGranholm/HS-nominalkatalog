@@ -1,0 +1,16 @@
+{
+ "id": "23-0550",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,301,637,371) Klinte socken, Gotl.län.\n\n![text](162,407,514,487) F.h.8. avd.41,45."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0234",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](581,66,887,137) Vp 11d:1990/91:6\n\n![text](64,187,718,362) Barnes, Peter & Feydeau, Georges (1862–1921)\n\n![text](66,404,916,526) I nöd och lust. (Scenes from a marriage.) Övers.: Meta Velander & Ingvar Kjellson, 1990.\n\n![text](65,629,920,698) Pjäshäfte Dramaten spelåret 1990/91. [Duplic.]\n\n![image](461,831,533,949) black circular icon with vertical white stripe"
+}

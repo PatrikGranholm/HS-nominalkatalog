@@ -1,0 +1,16 @@
+{
+ "id": "31-0140",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](51,214,718,284) [ Mengel, Paul Fritz (1813–1889) ]\n\n![text](53,394,664,452) Schönbeck, H. O., Anteckningar om M.\n\n![text](270,501,646,566) I: I. 68:2, bl. 6–16."
+}

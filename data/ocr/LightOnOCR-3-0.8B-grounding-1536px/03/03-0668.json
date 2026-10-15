@@ -1,0 +1,16 @@
+{
+ "id": "03-0668",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/668",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,127,961,251) [Benzelius, Jakob (1683-1747) teol.prof., ärkebiskop]\n\n![text](50,301,927,416) Döbeln, Johan Jacob (1674-1743) läkare, prof. i med.\n\n![text](50,474,889,594) Kvitto på prof. Jacob Benzelius prenumeration till Lunds akademi, 1730\n\n![text](107,653,403,707) i: Autografsaml."
+}

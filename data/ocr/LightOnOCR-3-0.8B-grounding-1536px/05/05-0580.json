@@ -1,0 +1,16 @@
+{
+ "id": "05-0580",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](37,179,718,244) Boklund, Johan Christoffer\n\n![text](38,296,772,472) Handteckn. i Konstnärs gillets album. Se: Stockholm: Konstnärs gillet. - S. 49."
+}

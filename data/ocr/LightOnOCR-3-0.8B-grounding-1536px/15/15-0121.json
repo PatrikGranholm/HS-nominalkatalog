@@ -1,0 +1,16 @@
+{
+ "id": "15-0121",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](611,98,912,167) Vp 11d:1979/80:5\n\n![text](71,206,796,273) G a r p e, Margareta (1944- ), förf.\n\n![text](70,379,664,441) Barnet eller Sally och friheten.\n\n![text](68,664,928,737) Pjäshäfte Dramaten spelåret 1979/80. [Duplic.]\n\n![image](466,811,537,933) black circular stamp with vertical white line"
+}

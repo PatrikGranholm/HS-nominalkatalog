@@ -1,0 +1,16 @@
+{
+ "id": "01-0436",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](796,24,923,91) I. 52.\n\n![text](44,177,944,318) [ Ahlborn, Carl, tyskfödd ornamentsbildhuggare.]\n\n![text](42,357,983,487) Biografiska notiser om A. i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Skulptörer."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0470",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,29,953,101) B. 100 e.\n\n![text](25,244,996,427) Petri, Laurentius, i Elmeboda [kyrkoherde i Elmeboda, kanonikus i Wäxiö] Av honom skriven hs."
+}

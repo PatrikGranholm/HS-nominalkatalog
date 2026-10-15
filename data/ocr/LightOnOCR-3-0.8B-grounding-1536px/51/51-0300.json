@@ -1,0 +1,16 @@
+{
+ "id": "51-0300",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.53,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](740,6,968,70) L.20:4:1-4.\n\n![text](29,224,844,352) Wrangel, Fredrik Ulrik (1760-1853) generalmajor\n\n![text](30,398,987,466) Biographica, dagboksanteckningar och brev. 1-4.\n\n![list](67,457,985,690)\n1. Fullmakter m.m. 1772-1853.\n2. Dagboksanteckningar under riksdagen. 1789.\n3. Kart skisser. 1823.\n4. Brev från J.Chr. Toll, 1807-17.\n\n![image](460,807,531,931) circular stamp with black center and two vertical white lines\n\n![text](704,803,875,875) 667 LS"
+}

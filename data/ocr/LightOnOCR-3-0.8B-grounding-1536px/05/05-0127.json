@@ -1,0 +1,16 @@
+{
+ "id": "05-0127",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.83,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](766,36,940,98) Ib 77:1-2\n\n![text](44,146,716,266) Björck, Wilhelm (1888-1975) gen.-dir. och chef för statskontoret\n\n![text](44,379,160,433) Minnen\n\n![text](42,548,805,661) Kopia av orig. i prof. Gunnar Biörcks ägo utförd i oktober 1972\n\n![text](42,827,285,894) Acc. 1972/117"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0456",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](142,301,348,367) Stockholm.\n\n![text](140,414,959,488) Donationsbrev till Franziskanermunkarne.\n\n![text](139,524,529,596) F.b.6. sid.219-220.\n\n![page_number](770,796,946,872) 44 453"
+}

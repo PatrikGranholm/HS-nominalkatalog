@@ -1,0 +1,16 @@
+{
+ "id": "13-0813",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/813",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](834,31,981,101) 0. 1 a.\n\n![title](39,168,477,234) F o r m u l ä r b o k\n\n![text](40,282,938,457) Curiale- och brevställare samt Cantzlistyls- bok. - 4:0., perg.-omsl. ur medeltida handskrift."
+}

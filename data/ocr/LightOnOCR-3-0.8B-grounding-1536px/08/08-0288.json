@@ -1,0 +1,16 @@
+{
+ "id": "08-0288",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](64,42,776,184) Sällskapet Concordia Norra Latin\n\n![text](62,300,772,477) Brev till Stig Carlson, 7 st., 1962-65 i: Ep. C 9"
+}

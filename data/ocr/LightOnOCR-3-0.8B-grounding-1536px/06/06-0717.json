@@ -1,0 +1,16 @@
+{
+ "id": "06-0717",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](88,103,400,160) Bruse, Carl von\n\n![text](89,214,500,269) Sköldebrev 20/6 1716\n\n![text](88,326,727,386) i: SKöldebrevssamlingen, skåp 1"
+}

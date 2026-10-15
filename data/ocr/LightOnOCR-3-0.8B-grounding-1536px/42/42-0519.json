@@ -1,0 +1,16 @@
+{
+ "id": "42-0519",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,234,849,313) Skjöldebrand, Eric (Brander)\n\n![text](25,351,641,424) Det ewiga liwet. Psalm (1765).\n\n![text](111,468,988,594) i: Skjöldebrand, E., Habor och Signild. Fol. Vp. 129."
+}

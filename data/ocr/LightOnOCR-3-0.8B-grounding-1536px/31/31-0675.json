@@ -1,0 +1,16 @@
+{
+ "id": "31-0675",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/675",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,249,346,322) Monsigny\n\n![text](31,359,298,429) Se: \"Arsène\".\n\n![text](803,351,950,429) s. 161."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0221",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](164,241,741,317) Kvillinge socken, Österg.län.\n\n![text](164,352,455,427) F.h.7. avd.24.\n\n![text](166,471,333,541) F.1.9:3."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0115",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](148,261,675,327) Svenarums socken, Jönk.län.\n\n![text](144,364,412,441) F.h.8. avd.9.\n\n![text](144,476,412,556) F.1.9:4 s.52.\n\n![text](705,804,877,883) 46 114"
+}

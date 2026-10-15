@@ -1,0 +1,16 @@
+{
+ "id": "11-0327",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](816,23,984,139) L 194:5: 1-2\n\n![text](23,110,796,171) [E h r e n s t r a h l, David Klöcker]\n\n![text](15,221,979,415) Nisser, Wilhelm, La vedute veneziane di David Klöcker Ehrenstrahl. 1 h, fol. maskinskr. 2 ex. 6 s."
+}

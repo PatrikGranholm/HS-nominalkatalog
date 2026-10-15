@@ -1,0 +1,16 @@
+{
+ "id": "24-0335",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,18,968,106) $^{xB.}311.$\n\n![text](24,248,664,319) K r e ü g e r., Johan Christian\n\n![text](26,369,720,440) Om de svenska gårdsrätterna. Orig."
+}

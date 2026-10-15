@@ -1,0 +1,16 @@
+{
+ "id": "04-0051",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,175,894,299) [ Bergener eutz , Johan Rogberg, (1747-1829)\n\n![text](40,314,974,436) En anteckning om B. af L.v.Engeström. - 3 sid. 8:o, i en tryckt bok.\n\n![text](185,509,611,572) = Engestr. Osign. 53."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0232",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](64,113,864,232) L il l i e r o t, Eva Sofia f. Olivecrantz (670-1733)\n\n![text](64,273,551,331) Se: Olivecrantz, Eva Sofia"
+}

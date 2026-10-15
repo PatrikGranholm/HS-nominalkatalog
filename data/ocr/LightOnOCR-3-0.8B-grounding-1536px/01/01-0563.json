@@ -1,0 +1,16 @@
+{
+ "id": "01-0563",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](781,31,907,98) S.105.\n\n![text](33,194,585,269) [ Alexander I ]\n\n![text](31,307,948,491) Procession funèbre qui doit avoir lieu lors de la translation du corps de feu l'Empereur Alexander I.\n\n![text](170,479,927,548) En 925 cm. lång pappersremsa, rullad."
+}

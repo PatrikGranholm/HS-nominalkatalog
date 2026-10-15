@@ -1,0 +1,16 @@
+{
+ "id": "06-0467",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](59,127,877,244) Brinkman, Carl Gustaf von (1764-1847) diplomat, skriftställare\n\n![text](61,302,198,364) Räkning\n\n![text](119,418,414,472) i: Autografsaml."
+}

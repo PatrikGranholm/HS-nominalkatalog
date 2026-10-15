@@ -1,0 +1,16 @@
+{
+ "id": "15-0008",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](42,164,395,236) G a d d , Hemming\n\n![text](43,286,272,345) Hans lefnad\n\n![text](103,341,962,466) i: Celse nr.12: Lärde och berömmelige mäns minnen, sid.71.- = I. 9."
+}

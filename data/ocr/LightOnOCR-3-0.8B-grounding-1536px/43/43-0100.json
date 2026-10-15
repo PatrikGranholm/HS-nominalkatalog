@@ -1,0 +1,16 @@
+{
+ "id": "43-0100",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](25,242,440,317) \"Småstadens\"\n\n![text](27,358,253,424) Se: Picard.\n\n![text](761,351,968,424) i: Vp. 11.\n\n![text](709,796,881,872) 660 43"
+}

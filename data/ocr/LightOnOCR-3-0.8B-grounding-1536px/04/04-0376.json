@@ -1,0 +1,16 @@
+{
+ "id": "04-0376",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,213,351,290) [ Berlin ]\n\n![text](38,333,875,466) Se: Börstel: Journal de voyage...1711-14. M.228.\n\n![text](57,474,794,603) \": Cronholm,A.: Handlingar, 2. I.c.17."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0698",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/698",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,16,941,87) A. 74.\n\n![text](41,181,390,251) Birgitta.\n\n![text](42,296,988,424) Utdrag av Birgittas uppenbarelser i holländsk övers. Handskrift fr. 1500-t. - 1 Vol. 12:o."
+}

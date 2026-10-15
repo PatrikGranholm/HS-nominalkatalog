@@ -1,0 +1,16 @@
+{
+ "id": "48-0381",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/381",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,232,587,309) [U h l f e l d t , Corfitz]\n\n![text](29,354,438,421) Om Corfvitz Ullfelt.\n\n![text](168,460,704,537) Engestr. B.IV.1.4.(N:o 4).\n\n![text](705,801,875,877) 08E 87"
+}

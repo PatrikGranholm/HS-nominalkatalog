@@ -1,0 +1,16 @@
+{
+ "id": "33-0541",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/541",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](157,188,711,261) Näshulta socken, Söderm.län.\n\n![text](157,301,468,375) F.h.6. avd.106.\n\n![text](159,422,327,489) F.1.9:2.\n\n![text](159,530,509,603) F.1.5:6 bl.36,37."
+}

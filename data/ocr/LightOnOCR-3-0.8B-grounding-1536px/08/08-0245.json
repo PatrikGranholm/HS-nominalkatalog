@@ -1,0 +1,16 @@
+{
+ "id": "08-0245",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](694,47,921,115) * B.764-65.\n\n![text](46,181,579,247) Colling, Lars Johan\n\n![text](46,287,965,477) Thet swänska Jus Publicum, af Sweriges Rikes Lag och Stadgar, utarbetadt och Publica föreläst.\n\n![text](269,488,637,549) ———— ett å:o Collegium."
+}

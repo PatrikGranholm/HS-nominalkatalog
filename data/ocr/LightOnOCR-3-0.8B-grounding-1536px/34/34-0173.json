@@ -1,0 +1,16 @@
+{
+ "id": "34-0173",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](738,60,987,137) B. 516: 1-3.\n\n![title](25,248,546,317) # Orda-register\n\n![text](26,361,992,779) Orda-register uppå de bref, resolutioner och förordningar, som angående Bärgslagerne i gemen i detta wärcket införde finnes.[En förteckning på konstord och termini technici som förekomma i bergsvetenskapen; hör troligen till Register öfver allehanda justitiæ- och oeconomia måhl ... B.515:1-9]."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "29-0069",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,246,892,314) Lohe-Burensköld, Fale Henrik\n\n![text](29,362,559,427) Se: Burensköld, F.H.Lohe-."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0393",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/393",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](688,18,935,91) i: V.s. 143.\n\n![text](31,219,694,287) Hummerhielm, Carolina\n\n![text](35,333,896,464) [Verser av C. H-.] \"Stilla oskuld, i ditt skygd ... \" -"
+}

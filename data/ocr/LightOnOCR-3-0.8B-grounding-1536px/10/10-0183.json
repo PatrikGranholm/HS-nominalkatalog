@@ -1,0 +1,16 @@
+{
+ "id": "10-0183",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](47,167,620,242) [Douglas, Hippolite]\n\n![text](46,287,983,354) Se: Oxenstierna, Greta.: Gref Douglas historia.\n\n![text](188,404,615,470) = Rålamb. Fol., nr. 50."
+}

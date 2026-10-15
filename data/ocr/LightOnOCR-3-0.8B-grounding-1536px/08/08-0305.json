@@ -1,0 +1,16 @@
+{
+ "id": "08-0305",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.35,
+ "image_size": [
+  1536,
+  1044
+ ],
+ "text": "![text](64,96,718,160) [Conradsson, Carl, soldat]\n\n![text](64,179,866,286) Beck-Friis, Johan (1729-1796) generalmajor, landshövding\n\n![text](66,333,983,438) Anhållan om resepass för soldaten Carl Conradsson 1753\n\n![text](124,484,421,534) i: Autografsaml."
+}

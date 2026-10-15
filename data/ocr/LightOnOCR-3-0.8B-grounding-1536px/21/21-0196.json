@@ -1,0 +1,16 @@
+{
+ "id": "21-0196",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](771,33,960,106) D. 100 e.\n\n![text](41,191,611,264) Isidorus av Sevilla.\n\n![text](38,313,900,439) Beati Isidori liber chronicorum ab exordio Mundi ... = cod. Sparfw. 11. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0114",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,296,924,572) Ingelstad, Ö. Torsås socken, Kronob. län. F.h. 13 n:o 10 c. (Inglingehögen, plan- scher)."
+}

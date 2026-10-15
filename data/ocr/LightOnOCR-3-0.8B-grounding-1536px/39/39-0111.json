@@ -1,0 +1,16 @@
+{
+ "id": "39-0111",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](818,22,968,98) M. 289.\n\n![text](25,237,805,312) Rundsten, Johan ( -1764)\n\n![text](26,357,992,601) Skeppsjournal förd ombord å Ostindiska Compagniets skepp Prins Carl under expeditionen till China 1763-1764; jämte Rulla öfver besättningen ... Orig. 4:0."
+}

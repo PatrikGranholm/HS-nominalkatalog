@@ -1,0 +1,16 @@
+{
+ "id": "03-0624",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](751,48,918,118) * D.307.\n\n![text](40,227,654,293) Benzelius, Eric d.y.\n\n![text](42,341,924,467) Collegium i Svenska historien intill konung Gustaf I:s tid.[1720]."
+}

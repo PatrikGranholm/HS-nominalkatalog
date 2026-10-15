@@ -1,0 +1,16 @@
+{
+ "id": "11-0570",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,175,475,242) Ekeblad, Johan\n\n![text](41,290,816,359) Bref, anteckningar m.m. - Fol. Orig.\n\n![text](205,404,634,472) = Engestr. C.VI.1.16."
+}

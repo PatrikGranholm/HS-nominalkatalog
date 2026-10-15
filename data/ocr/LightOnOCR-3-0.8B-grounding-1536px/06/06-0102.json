@@ -1,0 +1,16 @@
+{
+ "id": "06-0102",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,179,896,307) [B r a n d t , Anna Elis., f.1810, d.1881, målarinna ]\n\n![text](40,343,879,575) Biografiska uppgifter om B- i: Mandelgren,N.M.: Samlingar om Svenska konstnärer. Målare. I. 52."
+}

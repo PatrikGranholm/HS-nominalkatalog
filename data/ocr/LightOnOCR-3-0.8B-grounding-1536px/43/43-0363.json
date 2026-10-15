@@ -1,0 +1,16 @@
+{
+ "id": "43-0363",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](785,25,950,111) A. 710.\n\n![text](25,251,443,322) Spiegel, Haquin\n\n![text](23,362,885,487) Predikan ... på 16 sönd. efter Trinitatis. 1 vol. folio.\n\n![text](709,798,881,872) 43 362"
+}

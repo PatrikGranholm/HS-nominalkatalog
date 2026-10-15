@@ -1,0 +1,16 @@
+{
+ "id": "37-0216",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](833,23,949,82) X. 121\n\n![text](72,84,932,193) R a n z o c h, Maria, g. Löfgren andra hustru till Simon Löfgren\n\n![text](72,248,946,367) Memorial Book, dat. 1682. 20.2. Dagboksant. 1 vol., 60 bl., sid. 68–121 paginerade. 8:0 tv.\n\n![page_number](74,787,192,860) 1982/3"
+}

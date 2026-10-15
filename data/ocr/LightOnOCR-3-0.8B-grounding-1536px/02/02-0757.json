@@ -1,0 +1,16 @@
+{
+ "id": "02-0757",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/757",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](580,74,880,142) Vp 11d:1976/77:1\n\n![text](119,251,531,362) A t h a y d e, Roberto förf.\n\n![text](119,419,899,539) Fröken Margarida. (Apareceu a Margarida.) Översättning från tyskan: Anders Carlberg.\n\n![text](120,618,937,684) Pjäshäfte Dramaten spelåret 1976/77. [Dupl.]\n\n![image](465,811,536,931) black circular stamp with vertical white line"
+}

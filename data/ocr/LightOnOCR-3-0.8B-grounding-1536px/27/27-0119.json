@@ -1,0 +1,16 @@
+{
+ "id": "27-0119",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header_image](750,19,962,162) stamp \"J. l. 26.\"\n\n![text](33,242,955,311) Lavin, Joseph, kyrkoberde, f. 1724, d. 1782\n\n![text](34,415,966,588) Anteckningar i interfolierat ex. av Historisk almanack för skottåret 1752. Sthlm 1751.1 vol. 12:0."
+}

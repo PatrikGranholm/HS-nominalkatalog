@@ -1,0 +1,16 @@
+{
+ "id": "32-0413",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.93,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](779,22,927,102) I. 176.\n\n![text](28,244,482,312) Nescher, Daniel\n\n![text](31,361,930,484) Se: Adelsmatrikel. Matrikel öfver Svea rikes ridderskap ... 1816."
+}

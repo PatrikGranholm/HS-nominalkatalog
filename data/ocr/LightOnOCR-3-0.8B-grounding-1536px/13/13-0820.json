@@ -1,0 +1,16 @@
+{
+ "id": "13-0820",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/820",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](53,164,892,292) [ Fornander, Anders, bildhuggare m.m.\n\n![text](51,301,931,481) Biografiska notiser om F- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. = I. 52:1."
+}

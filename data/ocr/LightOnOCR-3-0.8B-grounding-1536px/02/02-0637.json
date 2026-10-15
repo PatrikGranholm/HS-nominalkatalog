@@ -1,0 +1,16 @@
+{
+ "id": "02-0637",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/637",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.85,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](774,10,944,80) F.b. 19.\n\n![text](40,183,579,366) Aschaneus, Martin Runekladd, hållen 1632."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0440",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](214,254,704,321) Getinge socken, Hall. län.\n\n![text](211,361,622,434) F.1.9:4. [II] bl.47."
+}

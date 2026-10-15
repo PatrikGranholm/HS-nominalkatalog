@@ -1,0 +1,16 @@
+{
+ "id": "24-0221",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](16,124,48,188) K\n\n![text](24,195,219,264) C o p i a\n\n![text](26,307,970,494) eines Briefes den ein berühmter Munch aus Rom an einem Provincial in Teutschland geschrieben ... avskr. d. 31 juli 1702.\n\n![text](230,531,779,606) Engestr. B.II.2.2.(N:o 68)."
+}

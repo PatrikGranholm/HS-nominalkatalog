@@ -1,0 +1,16 @@
+{
+ "id": "36-0053",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](800,27,950,102) A. 702.\n\n![text](26,254,342,318) P i h l , Johan\n\n![text](27,369,999,547) Svea rijkes grufveliga mörcker under hedendomen, uprunna ljus vid christendomens införande ... 1 vol. folio."
+}

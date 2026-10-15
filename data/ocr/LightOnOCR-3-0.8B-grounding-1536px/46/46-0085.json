@@ -1,0 +1,16 @@
+{
+ "id": "46-0085",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](20,252,664,322) Swedenborgianism\n\n![text](22,367,985,497) Se: Nya sekten, n- s- kateches. Engestr. B.X. 1.77.\n\n![page_number](703,798,875,875) 46 084"
+}

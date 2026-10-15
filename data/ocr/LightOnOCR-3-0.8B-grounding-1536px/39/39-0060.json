@@ -1,0 +1,16 @@
+{
+ "id": "39-0060",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,241,842,316) Rudebeck, Carl, f.1667, d.1709.\n\n![text](28,362,746,429) Se: Rudebeck, Olof & Rudebeck, Carl"
+}

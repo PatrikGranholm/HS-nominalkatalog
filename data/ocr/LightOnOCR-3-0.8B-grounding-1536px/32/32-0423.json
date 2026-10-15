@@ -1,0 +1,16 @@
+{
+ "id": "32-0423",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](46,217,657,291) [Netherwood, släkten]\n\n![text](44,336,988,461) Se: Netherwood, A., [Anteckningar om medlemmar av släkten N-].\n\n![text](714,476,859,540) L.24:4."
+}

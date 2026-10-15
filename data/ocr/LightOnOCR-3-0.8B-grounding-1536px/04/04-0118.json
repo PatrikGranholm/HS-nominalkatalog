@@ -1,0 +1,16 @@
+{
+ "id": "04-0118",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](81,134,598,202) [B e r g h, Olaph Jacobsson]\n\n![text](78,250,898,364) Appelbom, Anders (1652-1721) amiral, pres. i amiralitetsrätten\n\n![text](79,424,731,484) Intyg för Oloph Jacobsson Berg 1706\n\n![text](137,545,432,598) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0019",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](42,120,470,187) [G r a e c, de, kapten]\n\n![text](40,227,914,352) Fersen, Fabian von (1626-1677) generalguvernör, generalfältmarskalk\n\n![text](41,400,991,584) Kvitto på pengar levererade av ränte- och proviantmästaren Matthias Grelsson till kapten de Graec, 1673\n\n![text](100,635,397,691) i: Autografsaml."
+}

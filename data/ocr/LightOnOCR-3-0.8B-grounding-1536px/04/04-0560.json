@@ -1,0 +1,16 @@
+{
+ "id": "04-0560",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](38,198,512,264) B i e v r e , Markis de\n\n![text](40,312,925,496) \"Förföraren\". Komedie i fem akter. Övers. - i: Samling av teaterpjäser i öfversättning.\n\n![text](505,486,653,554) Vp. 11."
+}

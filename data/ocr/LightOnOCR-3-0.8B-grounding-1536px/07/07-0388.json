@@ -1,0 +1,16 @@
+{
+ "id": "07-0388",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](51,133,968,245) Cederbaum, Johan (1673-1751) major, adlad Cederstråle\n\n![text](51,303,465,362) Se: Cederstråle, Johan"
+}

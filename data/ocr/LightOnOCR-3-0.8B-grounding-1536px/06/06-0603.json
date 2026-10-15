@@ -1,0 +1,16 @@
+{
+ "id": "06-0603",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,135,974,251) B r o m e l l, Magnus von (1679-1731) prof. i anatomi, arkiater\n\n![text](44,306,948,431) Reseintyg för badaregesällen Johan Ernest Sommer 1710\n\n![text](103,486,398,540) i: Autografaml."
+}

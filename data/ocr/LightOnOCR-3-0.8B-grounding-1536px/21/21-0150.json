@@ -1,0 +1,16 @@
+{
+ "id": "21-0150",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](707,39,914,98) L 54:53:1-2\n\n![text](44,152,896,266) I n t e r n a t i o n e l l a kvinnoförbundet för fred och frihet\n\n![text](24,354,950,472) Mötesprotokoll och handlingar rör. Fred och Frihet (IKFF)"
+}

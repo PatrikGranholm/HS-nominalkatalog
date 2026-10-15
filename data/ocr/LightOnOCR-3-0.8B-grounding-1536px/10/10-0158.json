@@ -1,0 +1,16 @@
+{
+ "id": "10-0158",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](122,132,735,203) [D o r n r o s, Andreas, musiker]\n\n![text](120,251,885,313) Adlerstam, Magnus (1717-1803) kommerserad\n\n![text](121,369,938,426) Intyg rörande musikern Andreas Dornros, 1752\n\n![text](176,483,472,535) i: Autografsaml."
+}

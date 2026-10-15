@@ -1,0 +1,16 @@
+{
+ "id": "40-0107",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](779,25,951,101) H. r. 3.\n\n![text](29,244,301,311) S a l a n , N\n\n![text](28,354,907,477) Genealogia Rudbeckiorum ... 1729, 30. 1 bl. atl. fol."
+}

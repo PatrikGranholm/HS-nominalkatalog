@@ -1,0 +1,16 @@
+{
+ "id": "02-0631",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](796,42,942,109) F.b.13.\n\n![text](42,212,598,274) Aschaneus, Martin\n\n![text](40,327,926,503) Miscellanea, mäst trykta Saker. Samlingar rörande krigs-händelserna i Tyskland 1631-1639."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0097",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](777,3,966,84) * B. 301.\n\n![text](43,176,453,246) Bjurbäck, O,\n\n![text](42,289,985,467) Quid juris.(ryggtitel). Anteckningar excerpter och citerer, egenhändigt af biskop O.Biurbäck."
+}

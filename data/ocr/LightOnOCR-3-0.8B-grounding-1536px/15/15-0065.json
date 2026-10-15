@@ -1,0 +1,16 @@
+{
+ "id": "15-0065",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](40,148,835,234) \"Le Galant Philosophe\".\n\n![text](42,272,918,518) comedie en 3 actes.- Smnb.med; d'Argens,Marquis: Les caractères et les embarras de la cour.- = Vu. 45."
+}

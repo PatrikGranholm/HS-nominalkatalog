@@ -1,0 +1,16 @@
+{
+ "id": "10-0197",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,174,379,241) Drake, Erik\n\n![text](46,292,879,357) Se: Folkmelodier, Svenska = S.163."
+}

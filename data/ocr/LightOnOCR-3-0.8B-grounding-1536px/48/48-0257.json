@@ -1,0 +1,16 @@
+{
+ "id": "48-0257",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](768,6,946,106) D. 615.\n\n![text](24,247,540,319) Typotius, Jacobus\n\n![text](23,359,948,483) Historiska berättelse om Sverige, försvänskad af A. Buræus.\n\n![page_number](700,801,872,879) 957 8b"
+}

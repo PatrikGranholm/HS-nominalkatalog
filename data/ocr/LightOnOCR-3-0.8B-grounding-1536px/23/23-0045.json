@@ -1,0 +1,16 @@
+{
+ "id": "23-0045",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](816,17,968,90) M. 124.\n\n![title](46,188,401,252) Karlshamn\n\n![text](46,302,987,479) Carlshamns stads stambok och uträkning över så väl mål, qvadrat och alnetal, som och öfver tomtören [1720]. Samtida afskrift. - Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0001",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](274,10,742,324) START\n\n![text](27,361,792,635) 26 L - Lan"
+}

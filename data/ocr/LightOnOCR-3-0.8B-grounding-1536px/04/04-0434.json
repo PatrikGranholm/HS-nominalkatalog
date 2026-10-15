@@ -1,0 +1,16 @@
+{
+ "id": "04-0434",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](685,31,976,99) Kempes autogr.\n\n![text](37,250,811,372) Berwald, Franz Adolf (1796–1868) tonsättare\n\n![text](37,424,994,488) Minnesblad med noter, dat. jan.1847. 8:0.1 bl."
+}

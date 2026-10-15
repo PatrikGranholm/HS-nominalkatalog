@@ -1,0 +1,16 @@
+{
+ "id": "14-0307",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](711,0,879,66) L.38:7.\n\n![text](38,226,824,296) Fries, Ellen (1855-1900) lärarinna\n\n![text](40,344,924,466) [Excerpter hörande till Ellen Fries' arbete om Erik Oxenstierna]."
+}

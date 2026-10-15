@@ -1,0 +1,16 @@
+{
+ "id": "08-0248",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.48,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](751,16,962,106) * B.374 c.\n\n![text](41,168,577,357) C o l l i n g , Lars Johan Jus privatum particulare."
+}

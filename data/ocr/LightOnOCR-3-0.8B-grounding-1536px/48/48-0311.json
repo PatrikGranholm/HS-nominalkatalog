@@ -1,0 +1,16 @@
+{
+ "id": "48-0311",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](796,12,928,96) N. 69.\n\n![text](22,244,392,311) Törner, Fab.\n\n![text](20,357,924,427) Methodus informandi puerum in Latina lingua.\n\n![text](709,803,881,879) 48 310"
+}

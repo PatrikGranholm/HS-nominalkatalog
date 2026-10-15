@@ -1,0 +1,16 @@
+{
+ "id": "23-0502",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](679,31,933,103) Ep. K. 6:1-6\n\n![text](27,247,748,309) Klercker, Carl Nathanael af\n\n![text](25,359,992,593) Brev till och från generalen frih. C- N- af K-. Orig. & koncept jämte varjehanda handl. och aktstycken till K:s biografi och samtidens historia. 6 bd fol."
+}

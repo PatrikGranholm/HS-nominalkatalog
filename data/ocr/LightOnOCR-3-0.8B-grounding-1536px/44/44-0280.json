@@ -1,0 +1,16 @@
+{
+ "id": "44-0280",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](833,48,940,119) F d 6\n\n![text](40,107,784,175) S ti e r n h i e l m, Georg (1598-1672)\n\n![text](42,227,318,279) Runae Sveticae.\n\n![text](41,281,712,342) Ryggtitel: \"Utkast och anteckningar\"\n\n![page_number](698,801,870,881) 822 bb"
+}

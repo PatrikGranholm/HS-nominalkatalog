@@ -1,0 +1,16 @@
+{
+ "id": "35-0516",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,252,935,324) Petrus Ursuleus (avskrivare)\n\n![text](29,370,972,444) Se: Diogenis Laertii Vita ... Va. 15."
+}

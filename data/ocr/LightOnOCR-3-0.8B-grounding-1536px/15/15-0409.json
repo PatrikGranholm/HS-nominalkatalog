@@ -1,0 +1,16 @@
+{
+ "id": "15-0409",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](790,27,983,102) H.g. 1 a.\n\n![text](42,168,455,235) Gerle, Släkten\n\n![text](40,272,924,400) Handlingar rörande släkten Gerle samlade av Thorsten Gerle.- 1 Konvolut. Fol.\n\n![text](45,677,188,751) 1940/6."
+}

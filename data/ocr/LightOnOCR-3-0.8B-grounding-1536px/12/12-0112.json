@@ -1,0 +1,16 @@
+{
+ "id": "12-0112",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](811,19,918,91) A. 3.\n\n![text](40,162,988,284) Elseby Gjordzdotter, Nunna i Vadstena kloster.\n\n![text](42,307,898,376) På hennes försorg skrevs Klosterläsning. -"
+}

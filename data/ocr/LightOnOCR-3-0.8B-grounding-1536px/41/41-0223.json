@@ -1,0 +1,16 @@
+{
+ "id": "41-0223",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,252,648,321) Schröderheim, Elis\n\n![text](27,362,990,607) Campio-Almanacha för året 1787 utgifven af Cosmographiska sällskapet. Tryckt med skrifna anteckningar. Schröderheims skämt med Olof Malmgren. 16.\n\n![text](212,652,638,719) Engestr. C.XIII.1.23."
+}

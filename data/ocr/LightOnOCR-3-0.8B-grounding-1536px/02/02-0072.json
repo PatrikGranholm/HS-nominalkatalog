@@ -1,0 +1,16 @@
+{
+ "id": "02-0072",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](729,29,898,92) V.f.3:31\n\n![text](37,204,574,274) Andersson, Gustaf\n\n![text](38,309,957,561) Anteckningar i och för oppositionen på C.J.L. Almquists bägge i Lund 1838 ventilerade avhandlingar. Två häften 8:0, inlagda i ett konvolut in kvarto\n\n![image](467,827,539,948) black circle with vertical white line inside"
+}

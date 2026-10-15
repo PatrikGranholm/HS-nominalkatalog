@@ -1,0 +1,16 @@
+{
+ "id": "33-0309",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](659,87,904,155) i: M. 37: 2.\n\n![title](25,247,425,319) Norrköping\n\n![text](27,364,966,600) Relation över messingsbruket, som är beläget uti Norkiöpings stad, Riksens högl. ständers Banco tilhörigt. (Orig. eller afskr. från med- let av 1700-talet.)"
+}

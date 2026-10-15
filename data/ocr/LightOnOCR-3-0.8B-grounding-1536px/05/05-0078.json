@@ -1,0 +1,16 @@
+{
+ "id": "05-0078",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,110,848,185) B j e r k é n, Gustaf af (1729-1799) kapten\n\n![text](47,229,514,293) Anhållan om resepass 1757\n\n![text](105,346,402,405) i: Autografsaml."
+}

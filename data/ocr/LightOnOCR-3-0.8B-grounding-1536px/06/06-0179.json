@@ -1,0 +1,16 @@
+{
+ "id": "06-0179",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](53,136,948,244) Braun, Wilhelm August Detlof von (1813-1860) skald\n\n![text](55,303,932,421) \"Ha, Lexa! nu är du då andligt uthunnen!\" Egenhändig dikt. 2 s.\n\n![text](112,481,408,535) i: Autografsaml.\n\n![page_number](55,840,170,914) 1941/2"
+}

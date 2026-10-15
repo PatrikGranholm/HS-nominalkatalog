@@ -1,0 +1,16 @@
+{
+ "id": "08-0347",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/347",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,133,887,251) Corvin, Axel Einar (1889- ) fil.lic., bibliotekarie\n\n![text](53,300,465,372) Dichter und Erinnerung\n\n![text](51,417,887,540) Se: Corvin, Axel Einar: Zwei Gedichte an eine helvetische Geliebte"
+}

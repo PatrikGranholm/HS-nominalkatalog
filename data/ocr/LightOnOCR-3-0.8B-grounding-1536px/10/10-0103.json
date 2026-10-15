@@ -1,0 +1,16 @@
+{
+ "id": "10-0103",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](57,107,927,224) Djurklou, Nils (1686-1758) landshövding, generalmajor\n\n![text](59,270,946,391) Anhållan om resepass för vagnmakaränkan Rettich, 1753\n\n![text](116,447,412,501) i: Autografsaml."
+}

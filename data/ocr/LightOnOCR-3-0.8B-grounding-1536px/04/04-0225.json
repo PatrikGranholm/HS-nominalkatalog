@@ -1,0 +1,16 @@
+{
+ "id": "04-0225",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](675,74,833,140) S 78 c 6\n\n![text](85,182,848,300) Bergman, Holger Herman (1909- ) konstnär\n\n![text](84,357,994,477) Den stora boken. Abstraler. Målningar i blandteknik. 1 vol. 1974-1975."
+}

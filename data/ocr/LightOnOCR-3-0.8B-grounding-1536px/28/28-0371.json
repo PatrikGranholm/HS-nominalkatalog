@@ -1,0 +1,16 @@
+{
+ "id": "28-0371",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.65,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,103,742,220) Lindeberg, Anders (1789-1849) författare\n\n![text](55,250,875,367) Se: Kotzebue, August Friedrich Ferdinand von Silfverbröllop. Övers. 1889."
+}

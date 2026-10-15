@@ -1,0 +1,16 @@
+{
+ "id": "08-0217",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](727,42,955,103) U 387:26:1-2\n\n![text](27,234,857,348) C o l l i j n, Isak Gustaf Alfred (1875-1949) riksbibliotekarie\n\n![text](27,440,994,551) Regesta typographica et libraria svecana. Samlade av Isak Collijn."
+}

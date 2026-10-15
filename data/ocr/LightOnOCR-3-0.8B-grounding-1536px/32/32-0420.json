@@ -1,0 +1,16 @@
+{
+ "id": "32-0420",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,111,811,176) [N e s t i u s, Mathias Albert, kanslist]\n\n![text](49,224,979,345) Barck, Nils Anton Augustin (1760-1822) statssekr., pres. i Wismarkska tribunalet, guvernör\n\n![text](49,401,812,459) Resepass till Mathias Albert Nestius 1799\n\n![text](107,519,404,572) i: Autografsaml."
+}

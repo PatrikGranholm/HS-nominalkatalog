@@ -1,0 +1,16 @@
+{
+ "id": "39-0277",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,244,340,314) Ryssland\n\n![text](27,358,985,538) Se: Berch, C.R.: Reseanteckningar 1735. M.222. \" : Börstel: Journal de voyage. M.228. \" : De Bedoire, J.: Resa M.219."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0225",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](91,125,562,183) Adlermarck, Carl Magnus\n\n![text](90,231,890,294) Transport å friherrevärdighet. 5/3 1764\n\n![text](90,351,640,467) i: Samlingen av sköldebrev, Sköldebrevsskåp 1."
+}

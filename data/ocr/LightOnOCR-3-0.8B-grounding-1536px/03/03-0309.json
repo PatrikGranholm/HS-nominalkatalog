@@ -1,0 +1,16 @@
+{
+ "id": "03-0309",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](596,67,900,132) Vp 11d:1992/93:3\n\n![text](57,175,914,292) Beaumarchais, P.A.C. de (1732-1799) fr. förf.\n\n![text](57,407,856,466) FIGAROS BRÖLLOP. Övers.: Göran O. Eriksson.\n\n![text](59,575,914,641) [Pjäshäfte Dramaten spelåret 1992/93. Duplic.]"
+}

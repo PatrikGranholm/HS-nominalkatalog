@@ -1,0 +1,16 @@
+{
+ "id": "04-0509",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](212,311,724,375) Bettna socken, Söderm. län.\n\n![text](211,419,581,490) F.h.6 avd.35. 106.\n\n![text](212,516,377,584) F.1.9:2.\n\n![text](209,614,642,691) F.1. 5:5 bl.14,15,27.\n\n![text](211,714,498,786) F.1.5:6 bl.19."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0602",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](20,244,298,319) Uppsala\n\n![text](25,357,985,481) Se: Busser, H.B.: Utkast t. beskrifning ... M. 61.\n\n![text](707,804,877,881) L09 87"
+}

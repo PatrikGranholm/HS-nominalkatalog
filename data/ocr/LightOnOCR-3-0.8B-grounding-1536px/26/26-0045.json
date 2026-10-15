@@ -1,0 +1,16 @@
+{
+ "id": "26-0045",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](675,19,968,106) Ep. L. 4a:1-6.\n\n![text](11,232,838,329) [Lagerberg, Adam Magnus Emanuel]\n\n![text](25,369,974,497) Brev till kammarherre A- M- E- L- från skilda personer. 6 pf. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0432",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,144,655,215) [ Erik Emundsson ]\n\n![text](38,262,979,407) Se: Benzelstjerna, G.: Vindiciae Erici Emundi.- = Engstr. B.III.1.36,37.\n\n![text](59,440,853,578) \": Benzelstjerna, G.: Om kon. E- E- . - = Engestr. B.III.1.37,38."
+}

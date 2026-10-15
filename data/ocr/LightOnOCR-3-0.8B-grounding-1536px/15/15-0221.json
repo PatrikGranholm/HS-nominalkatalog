@@ -1,0 +1,16 @@
+{
+ "id": "15-0221",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](101,143,770,266) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](104,314,605,377) \"Inifrån de rätta anor ...\"\n\n![text](100,457,977,579) Se: Geijer, E.G., \"Ringa gåfvan tag med vänskap opp ...\""
+}

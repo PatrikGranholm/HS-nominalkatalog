@@ -1,0 +1,16 @@
+{
+ "id": "52-0046",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](772,5,946,99) D. 663.\n\n![text](22,241,599,306) Zaczowiec, Paulinus\n\n![text](20,356,905,481) Historia Suecica de Obsidione et traditione Olmucij a:o 1642 ...\n\n![page_number](694,812,868,887) 970 75"
+}

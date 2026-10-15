@@ -1,0 +1,16 @@
+{
+ "id": "45-0624",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,251,378,317) S t r ä n g n ä s\n\n![text](25,367,210,431) domkyrka.\n\n![text](87,477,987,600) Se: Hallman, Lars, Kort beskrifning ... Afskr. Nescher nr 197 in 4:o. F.m.45.\n\n![text](703,803,874,880) 229 57"
+}

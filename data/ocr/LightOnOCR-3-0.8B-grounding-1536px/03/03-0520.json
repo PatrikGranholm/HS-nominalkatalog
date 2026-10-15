@@ -1,0 +1,16 @@
+{
+ "id": "03-0520",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![title](12,142,670,205) Bellmanssällskapet\n\n![text](12,312,944,432) Asplund, Karl, Tal vid Bellmanssällskapets sammankomst [vid 150-årsminnet av Bellmans död] 1945\n\n![text](125,543,334,601) i: L 111:29"
+}

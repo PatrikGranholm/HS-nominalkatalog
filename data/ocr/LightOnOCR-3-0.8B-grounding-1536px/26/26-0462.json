@@ -1,0 +1,16 @@
+{
+ "id": "26-0462",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](820,48,950,131) B. 42.\n\n![title](24,222,427,291) Landslagen\n\n![text](27,343,972,522) Kristoffers landslag med Söderm. lag:s kyrkobalk. - Skriven i början av 1500-t. 194 bl. - Söderml. XXIV, K.11. XVIII."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0601",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](35,135,944,312) Fleming, Lars (1621-1699) pres. i Dorpats hovrätt, t.f. pres. i kommerskoll. överkrigskammarpres.\n\n![text](40,367,190,422) Autograf\n\n![text](94,481,389,537) i: Autografsaml."
+}

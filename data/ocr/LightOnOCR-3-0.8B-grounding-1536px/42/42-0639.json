@@ -1,0 +1,16 @@
+{
+ "id": "42-0639",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](818,17,950,103) N. 65.\n\n![text](27,244,422,311) S k y t t e , Bengt\n\n![text](27,357,842,480) \"Sol linguarum præcipuarum subsolarium\". Egenhändigt koncept."
+}

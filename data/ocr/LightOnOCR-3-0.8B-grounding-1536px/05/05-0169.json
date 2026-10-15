@@ -1,0 +1,16 @@
+{
+ "id": "05-0169",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/169",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](637,31,940,101) Vp 11e:1978/79:3\n\n![text](61,140,883,259) Bjørneboe, Jens Ingvald (1920- ) no. förf.\n\n![text](62,316,322,374) Dr Semmelweis.\n\n![text](61,429,988,553) Pjäshäfte Stockholms Stadsteater spelåret 1978/79. [Duplic.]"
+}

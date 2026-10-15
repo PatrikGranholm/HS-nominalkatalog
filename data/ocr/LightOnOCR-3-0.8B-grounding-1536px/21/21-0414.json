@@ -1,0 +1,16 @@
+{
+ "id": "21-0414",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,211,319,281) Johan III\n\n![text](27,311,974,450) Kon. Johan till kon. Sigismund 30 jan. 1588, om förrädiska stämplingar.\n\n![text](170,487,661,567) Engestr. B.I.1.11. (29)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0407",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.82,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](744,5,898,82) S. 133\n\n![text](725,84,985,214) S. alen. 7/7 1926 finns 5/3 2009\n\n![text](29,225,953,351) A g r e l l, Johan, kapellmästare i Nürnberg, d. 1767.\n\n![text](33,351,972,413) Concerto ex F.-dur a cembalo solo. 1 vol. Fol.\n\n![text](24,701,250,767) Även MfH 227"
+}

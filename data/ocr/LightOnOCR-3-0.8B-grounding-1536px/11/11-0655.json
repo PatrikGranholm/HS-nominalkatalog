@@ -1,0 +1,16 @@
+{
+ "id": "11-0655",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/655",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,168,998,250) [ E k e r o t h , Staffan, Historiemålare.]\n\n![text](42,288,980,479) Uppgifter om E- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

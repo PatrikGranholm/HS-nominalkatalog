@@ -1,0 +1,16 @@
+{
+ "id": "02-0503",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,112,970,177) Arne11, Lars (1689-1742) kyrkoherde, teol.dr.\n\n![text](42,227,600,289) Resepass für Sara Ledwitz 1731\n\n![text](100,347,397,402) i: Autografsaml."
+}

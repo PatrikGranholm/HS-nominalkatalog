@@ -1,0 +1,16 @@
+{
+ "id": "17-0344",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,157,476,224) Hadorph, Johan\n\n![text](40,271,938,448) De cultu deorum ... några Puncter manu H-ii. Se: Peringskiöld,Monumenta ... Register, s.4, saknad 1843."
+}

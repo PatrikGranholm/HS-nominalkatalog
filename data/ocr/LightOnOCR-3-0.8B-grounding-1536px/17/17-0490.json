@@ -1,0 +1,16 @@
+{
+ "id": "17-0490",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](740,13,966,86) i: Vt. 128.\n\n![text](44,148,744,219) H a g s t r ö m , J. E. notarie\n\n![text](46,261,619,327) Verser vid hans graf.1824. -"
+}

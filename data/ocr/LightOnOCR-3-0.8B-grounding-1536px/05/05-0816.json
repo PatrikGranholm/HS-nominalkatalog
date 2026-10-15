@@ -1,0 +1,16 @@
+{
+ "id": "05-0816",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/816",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](833,69,962,140) P. 31.\n\n![text](40,183,722,252) B o s t r ö m , Christopher Jacob\n\n![text](40,299,918,421) Statslära. Sammandragen av Sigurd Ribbing. Skriven af J.A.Ahlstrand. - 4:0."
+}

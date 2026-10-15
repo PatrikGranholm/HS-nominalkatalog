@@ -1,0 +1,16 @@
+{
+ "id": "51-0007",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,249,749,321) Vimmerby gamla stadssigill\n\n![text](25,364,992,548) Se: Sunonis, O., Relation om Vimmerby stad ... i: Ransakningar om Antiquiteterna 2. N:o 5. F. 1. 9.\n\n![text](694,803,868,877) 900 LS"
+}

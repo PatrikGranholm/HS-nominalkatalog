@@ -1,0 +1,16 @@
+{
+ "id": "33-0056",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](722,74,972,161) i: V.s. 143.\n\n![text](25,244,427,431) Nordberg, P [Verser av N-.]"
+}

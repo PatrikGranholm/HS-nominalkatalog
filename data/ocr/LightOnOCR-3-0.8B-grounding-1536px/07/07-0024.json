@@ -1,0 +1,16 @@
+{
+ "id": "07-0024",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](770,54,890,123) Ic 21\n\n![text](33,135,881,257) Calissendorf, Rolf (1887-1974) verkst. dir.\n\n![text](33,342,238,404) Hågkomster.\n\n![text](33,716,167,795) 1967/82"
+}

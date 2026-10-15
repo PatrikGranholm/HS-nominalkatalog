@@ -1,0 +1,16 @@
+{
+ "id": "20-0319",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,220,300,284) H o v s t a t\n\n![text](25,329,679,399) Hovfolk från K. Johan III:s tid.\n\n![text](46,440,577,517) Engestr. B.I.1.10.(nr 30)."
+}

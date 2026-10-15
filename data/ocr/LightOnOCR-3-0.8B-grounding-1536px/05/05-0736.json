@@ -1,0 +1,16 @@
+{
+ "id": "05-0736",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/736",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  996
+ ],
+ "text": "![header](774,27,942,94) I.b. 57.\n\n![text](42,171,901,246) [B o r g , E G lektor ]\n\n![text](40,280,674,346) Acta biografica. - Orig. Fol."
+}

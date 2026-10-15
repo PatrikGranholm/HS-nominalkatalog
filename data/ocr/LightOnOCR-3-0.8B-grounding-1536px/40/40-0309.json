@@ -1,0 +1,16 @@
+{
+ "id": "40-0309",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](49,31,922,125) 4. L 8 a - q\n\n![text](53,206,567,277) S a n d e r, Nils Fredrik\n\n![text](52,321,461,391) Efterlämnade papper.\n\n![text](52,429,977,614) 13(n). Francesco Piranesi. Tr.-ms.[Utg.1880.] - Översikt av Piranesis brev till Reuterholm.\n\n![text](52,601,970,741) 14(o). Minne af Carl Fredrik von Breda. Utg. 1896.\n\n![text](52,722,987,857) 15(p). Anteckningar om de antika vaserna i Nationalmuseum."
+}

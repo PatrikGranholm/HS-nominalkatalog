@@ -1,0 +1,16 @@
+{
+ "id": "20-0139",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](742,31,914,101) Dep. 270\n\n![text](21,131,655,193) Holmensen, Egil (1919-1990)\n\n![text](20,227,988,342) Efterlämnade papper. Se provisorisk förteckning i realkatalogen."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0109",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.75,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](209,242,741,311) Bjurums socken, Skarab.län.\n\n![text](207,348,476,423) F.h.9 avd.58."
+}

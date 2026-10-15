@@ -1,0 +1,16 @@
+{
+ "id": "10-0028",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,161,722,240) Diessart, Jean Baptiste\n\n![text](38,277,346,344) Biograf. handl.\n\n![text](120,340,961,411) i: Eichhorn: Künsthist.saml.3. = I. 15."
+}

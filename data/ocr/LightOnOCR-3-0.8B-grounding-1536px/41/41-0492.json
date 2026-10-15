@@ -1,0 +1,16 @@
+{
+ "id": "41-0492",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,253,380,314) Sentiment\n\n![text](27,364,992,544) eines getreuen und wohlgesinneten ... Patrioten Simplicissimi zur Wahrnung seiner Brüdern ... ausgegeben ... 1700.\n\n![text](187,577,740,657) Engestr. B.II.2.2.(N:o 48)."
+}

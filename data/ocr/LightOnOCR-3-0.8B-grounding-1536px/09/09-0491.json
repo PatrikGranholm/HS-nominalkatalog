@@ -1,0 +1,16 @@
+{
+ "id": "09-0491",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/491",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](42,185,520,249) D a r e l l i , Isak af\n\n![text](42,299,948,424) Se: Voltaire: Alzir eller Amerikanerne. Tra- gedi. - 8:0. = Vp. 28."
+}

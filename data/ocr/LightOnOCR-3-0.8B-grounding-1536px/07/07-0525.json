@@ -1,0 +1,16 @@
+{
+ "id": "07-0525",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](33,135,957,246) Cederström, Carl (1706-1793) hovrättsråd, landshövding\n\n![text](33,304,961,424) Resepass för Brita Håkansdotter Kiöhling och Cajså Åhman 1775\n\n![text](90,479,385,534) i: Autografsaml."
+}

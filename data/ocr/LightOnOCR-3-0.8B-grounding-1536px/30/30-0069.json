@@ -1,0 +1,16 @@
+{
+ "id": "30-0069",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,252,506,327) M a g s j u k d o m a r\n\n![text](27,362,992,437) Se: Morbi abdominis ... sl. af 1700-t. X. 75."
+}

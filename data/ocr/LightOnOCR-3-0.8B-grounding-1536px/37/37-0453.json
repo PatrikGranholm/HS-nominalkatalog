@@ -1,0 +1,16 @@
+{
+ "id": "37-0453",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](28,251,464,319) R e n s e l , Clement\n\n![text](31,367,459,431) Se: Rentzel, Clemens."
+}

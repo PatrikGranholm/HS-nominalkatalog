@@ -1,0 +1,16 @@
+{
+ "id": "18-0326",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.26,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](812,18,940,94) T. 10.\n\n![text](38,157,437,224) H a n d l i n g a r\n\n![text](42,267,918,389) rörande teatern, ur Svea Hovrätts arkiv. - Fol."
+}

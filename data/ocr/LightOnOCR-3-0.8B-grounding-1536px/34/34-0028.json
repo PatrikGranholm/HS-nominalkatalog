@@ -1,0 +1,16 @@
+{
+ "id": "34-0028",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](27,254,482,319) O l a v i , Benedictus\n\n![text](29,369,742,488) Se: Gylta, Göran, Nativitetsbok ... i: Rålamb. 4:o. N:o 91."
+}

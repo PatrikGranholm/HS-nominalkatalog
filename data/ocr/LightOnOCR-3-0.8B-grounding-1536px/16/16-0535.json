@@ -1,0 +1,16 @@
+{
+ "id": "16-0535",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](814,26,962,104) Vp. 49.\n\n![text](44,168,374,233) Gustaf III\n\n![text](41,282,925,465) \"Birger Jarl.\" Drame. Representée pour la première fois au Theatre de la Cour le 8 Juillet 1774 ...\n\n![text](122,463,754,526) Drottningholms Bibl. Kat.Nr.54."
+}

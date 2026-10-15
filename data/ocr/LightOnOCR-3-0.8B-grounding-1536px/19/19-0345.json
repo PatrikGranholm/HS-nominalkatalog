@@ -1,0 +1,16 @@
+{
+ "id": "19-0345",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,187,481,257) Helsingborg\n\n![text](44,297,677,370) Handlingar. - Fol. Afskrifter.\n\n![text](146,414,557,484) = Engestr. B.IX.1.8."
+}

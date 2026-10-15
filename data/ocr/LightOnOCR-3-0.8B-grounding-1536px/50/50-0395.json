@@ -1,0 +1,16 @@
+{
+ "id": "50-0395",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.03,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](22,241,379,307) Westervik\n\n![text](24,356,310,419) Se: Västervik.\n\n![text](700,803,873,879) 50 394"
+}

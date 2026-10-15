@@ -1,0 +1,16 @@
+{
+ "id": "09-0569",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/569",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](77,184,817,306) [D e G e e r, Jean Jacques (1714-1781)] kanonikus\n\n![text](76,364,929,481) Alexander Funcks granskning av Jean Jacques de Geers affärer.\n\n![text](133,542,335,601) i: L 70:5:1"
+}

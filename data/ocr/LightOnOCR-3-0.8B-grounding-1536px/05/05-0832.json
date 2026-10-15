@@ -1,0 +1,16 @@
+{
+ "id": "05-0832",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/832",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,29,928,102) B. 503.\n\n![text](46,196,481,262) B o t i n , Anders af\n\n![text](46,311,944,383) Beskrifning om svenska hemmen och jordagods."
+}

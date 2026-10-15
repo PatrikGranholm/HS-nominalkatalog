@@ -1,0 +1,16 @@
+{
+ "id": "20-0740",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/740",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](161,252,650,314) Hömbs socken, Skarab.län.\n\n![text](161,360,448,428) F.h.9. avd.81.\n\n![text](159,474,550,547) F.h.9. \" [II]:32."
+}

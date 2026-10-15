@@ -1,0 +1,16 @@
+{
+ "id": "01-0107",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](75,137,931,257) Adelhielm, Abraham (1681-1737) kammar-revisionsråd\n\n![text](77,316,504,372) 2 autografer med sigill\n\n![text](135,434,429,487) i: Autografsaml."
+}

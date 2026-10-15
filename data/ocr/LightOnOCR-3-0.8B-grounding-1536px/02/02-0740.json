@@ -1,0 +1,16 @@
+{
+ "id": "02-0740",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/740",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,137,612,211) A s p l u n d, Karl (1890-1978) förf., prof.\n\n![text](30,307,476,379) Snoilsky. [Skoluppsats?]\n\n![text](141,487,350,549) i: L 111:23"
+}

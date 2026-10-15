@@ -1,0 +1,16 @@
+{
+ "id": "36-0015",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.59,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,239,711,319) Philalethes [Pseud.]\n\n![text](31,364,296,429) Se: Funck, E."
+}

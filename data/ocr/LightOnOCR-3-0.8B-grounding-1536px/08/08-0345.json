@@ -1,0 +1,16 @@
+{
+ "id": "08-0345",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.43,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](753,53,920,121) D. 1218.\n\n![text](44,174,516,242) C o r r e r , Francesco\n\n![text](42,285,920,472) Dispaci scritti da F- C- provveditor general da Mar, al senato di Venezia 1724-1728. - 1 Vol.\n\n![text](792,518,956,592) 1907/86."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0066",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,179,392,254) [ Juridik ]\n\n![text](40,292,898,368) Collegium juridicum et historicum .- 4:0.\n\n![text](181,412,633,481) = Engestr. C.XVI.1.19."
+}

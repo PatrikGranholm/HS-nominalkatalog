@@ -1,0 +1,16 @@
+{
+ "id": "05-0030",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.23,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](40,56,333,127) 2 . fr. föreg.\n\n![text](53,225,311,292) (Bielke, Nils)\n\n![text](44,341,964,524) Förmaning och underrättelse som... N- B- gif- vit sina söner när han dem sände till Frank- rike. - Fol. 10 bl.\n\n![text](531,519,698,585) I.b. 36.\n\n![image](466,830,538,948) black circle with vertical line inside"
+}

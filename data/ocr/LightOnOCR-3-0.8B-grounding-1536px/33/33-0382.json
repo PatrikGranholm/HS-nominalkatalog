@@ -1,0 +1,16 @@
+{
+ "id": "33-0382",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](802,92,948,164) A. 170.\n\n![text](27,254,629,324) N y a t e s t a m e n t e t\n\n![text](29,362,927,490) Text på latin. Hs från 1400-t. Papper 1 vol. folio."
+}

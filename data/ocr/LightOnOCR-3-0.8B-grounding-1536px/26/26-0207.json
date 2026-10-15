@@ -1,0 +1,16 @@
+{
+ "id": "26-0207",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](25,43,143,101) Dikter\n\n![text](19,147,818,262) Lagerkvist, Pär Fabian (1891-1974) förf.\n\n![text](20,377,985,436) Aftonland. Ty. övers. ur Aftonland av Friedrich Ege.\n\n![text](113,550,970,664) i: L 120:1 Bil. till brev från F. Ege till Pär Lagerkvist."
+}

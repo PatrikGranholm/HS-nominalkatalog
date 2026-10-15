@@ -1,0 +1,16 @@
+{
+ "id": "04-0528",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](40,206,560,279) # Bibelrevision\n\n![text](41,324,960,683) Relation om svenske bibliens tvenne Revisio- ner, som the stormächtigste konungar k.Carl IX och k.Gustaf Adolph... hafva anställa låtit. Undert. Riddarstierna. Stockholm 8 maii 1693. 4:0. Afskrift. = Engestr. C.XVII.1.7."
+}

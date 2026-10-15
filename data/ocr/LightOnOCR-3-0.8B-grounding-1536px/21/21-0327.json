@@ -1,0 +1,16 @@
+{
+ "id": "21-0327",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.3,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](27,45,968,113) 2. V.r.50:1-15.\n\n![text](50,243,423,303) J a n s o n Gustaf\n\n![text](50,357,640,421) Samling av romanmanuskript...\n\n![text](112,415,600,477) 4. På godt och ondt.\n\n![text](111,475,377,533) 5:a-b. Faran.\n\n![text](112,527,579,590) 6. Hjärtats frihet.\n\n![text](112,588,560,646) 7:a-b. I all enkelhet.\n\n![text](112,643,459,703) 8. I mörkret."
+}

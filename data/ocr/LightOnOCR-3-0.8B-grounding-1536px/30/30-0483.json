@@ -1,0 +1,16 @@
+{
+ "id": "30-0483",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,251,300,319) Matinée\n\n![text](27,357,968,492) L'heureuse matinée. En un acte. 4:c. Se: Suremain, Ch.J.B. Vp. 275."
+}

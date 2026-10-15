@@ -1,0 +1,16 @@
+{
+ "id": "28-0710",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/710",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,242,874,314) Lifregemente till Häst\n\n![text](29,354,948,427) Adresslista 1768. Personlista, boställslista.\n\n![text](314,466,725,542) Rålamb. 4:o.N:o 185."
+}

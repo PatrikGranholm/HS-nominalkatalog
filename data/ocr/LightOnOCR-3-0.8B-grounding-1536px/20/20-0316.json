@@ -1,0 +1,16 @@
+{
+ "id": "20-0316",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](22,227,424,297) # Hovordning\n\n![text](24,329,964,467) Konung Carl I then nijendes hoffordningh. Äldre avskr.\n\n![text](146,497,698,581) Engestr. B.I.1.24. (nr 72).\n\n![text](31,622,322,700) [Annan avskr.]\n\n![text](151,744,702,819) Engestr. B.I.1.25. (nr 20)."
+}

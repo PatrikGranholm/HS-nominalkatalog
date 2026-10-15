@@ -1,0 +1,16 @@
+{
+ "id": "08-0501",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](788,39,948,111) H c 2 a\n\n![text](37,237,937,362) Cronquist, Axel (1873- civiling., förf.\n\n![text](38,411,855,481) Släkten Cronquist. 1 konv.med 4 bl. Fol."
+}

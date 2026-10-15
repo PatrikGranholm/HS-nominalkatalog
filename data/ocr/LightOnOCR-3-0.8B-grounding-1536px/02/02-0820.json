@@ -1,0 +1,16 @@
+{
+ "id": "02-0820",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/820",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](68,144,946,325) Attorps, Gösta (1899- ), Gierow, Karl Ragnar (1904- ), & Sylvain, Jules (1900-70)\n\n![text](70,376,999,492) Två hjärtan och ett pärlhalsband, operett i tre akter.\n\n![text](162,550,387,610) i L 107:24:1"
+}

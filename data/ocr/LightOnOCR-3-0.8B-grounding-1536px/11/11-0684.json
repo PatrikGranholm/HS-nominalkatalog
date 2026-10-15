@@ -1,0 +1,16 @@
+{
+ "id": "11-0684",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/684",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](772,64,961,118) L 214:1-9\n\n![text](98,172,812,284) Ekman, Carl Gustaf (1872-1945) statsminister\n\n![text](96,341,959,684) C G Ekmans efterlämnade papper. Tillägg. Brev till och från Ekman, koncept, anteckningar, tal, räkenskaper, biographica, handlingar rörande E:s avgång, samt foton, tryck och tidningsurklipp. [se förteckning i realkat.]"
+}

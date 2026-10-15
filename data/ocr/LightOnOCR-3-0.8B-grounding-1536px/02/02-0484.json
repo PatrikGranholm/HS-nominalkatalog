@@ -1,0 +1,16 @@
+{
+ "id": "02-0484",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](57,117,192,171) A r m i\n\n![text](55,216,990,344) di famiglie Pistoiesi. 1581. [Innehåller 440 vapen för familjer i Pistoia.] (8), 220 s. tv. 8:0\n\n![text](94,396,798,458) i: Arvid Berghmans heraldiska samling.\n\n![text](794,507,897,572) Y 109\n\n![text](72,759,264,827) acc. 78/38"
+}

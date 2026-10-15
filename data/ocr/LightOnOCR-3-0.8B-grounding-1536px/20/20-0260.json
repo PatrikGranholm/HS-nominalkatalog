@@ -1,0 +1,16 @@
+{
+ "id": "20-0260",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,10,931,90) $\\sim$ B. 950\n\n![header](803,120,929,202) $\\sim$ B. 951\n\n![title](27,227,464,289) # Hovartiklar\n\n![text](27,337,984,579) Hof-artiklar som af den stormäktigste konung och herre herr Carl XI ... åhr 1687 den 16 dec. förnyade och stadgade äro med dertillhörige rättegångs process och instructioner."
+}

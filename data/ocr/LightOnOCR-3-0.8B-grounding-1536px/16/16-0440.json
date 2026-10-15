@@ -1,0 +1,16 @@
+{
+ "id": "16-0440",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](24,229,319,294) Gustav I\n\n![text](25,333,990,588) Swar till doctor Peder Galle och capitulares i Ubsala domcapitel om clerkerijts privilegier &.&., som Gallen sagdt vara af konungarne stadfäste att ewärdeligen blifwa. 1526.\n\n![text](166,618,680,706) Engestr. B.IV.1.7.(nr 6)."
+}

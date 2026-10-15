@@ -1,0 +1,16 @@
+{
+ "id": "30-0345",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](862,33,972,106) A. 2.\n\n![text](27,252,751,327) Margith Nilsdotter\n\n![text](29,367,994,554) Nunna fr. 1510, abedissa 1548-1553 i Vadstena, bekostade utför. av Alanus de Rupe, Jungfru Marie psaltare."
+}

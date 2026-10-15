@@ -1,0 +1,16 @@
+{
+ "id": "13-0728",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/728",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](29,112,243,174) F o g d a r\n\n![text](32,221,622,283) i Stockholm 1448 - omkring 1560.\n\n![text](33,341,493,400) Ahnlund, Nils, excerpter.\n\n![text](87,454,275,518) i: L 69:39"
+}

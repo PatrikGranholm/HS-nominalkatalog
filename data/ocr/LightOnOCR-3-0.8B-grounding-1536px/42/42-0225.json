@@ -1,0 +1,16 @@
+{
+ "id": "42-0225",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](667,42,800,107) L 96:21\n\n![text](53,150,762,266) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](55,293,318,350) 1 ex. av boken\n\n![text](51,375,931,507) Litten herre i grå kostym. Novel [Tr. 1955]\n\n![text](51,524,833,586) Med ändringar i marginal och på lösa blad."
+}

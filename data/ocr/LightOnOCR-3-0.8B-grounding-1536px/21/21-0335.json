@@ -1,0 +1,16 @@
+{
+ "id": "21-0335",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](750,19,918,87) X. 1005.\n\n![text](44,200,437,264) Jansson, Jan\n\n![text](40,314,961,559) Anteckningsbok förd av J- vid Torsåker 1845, upptagande dels redogörelser för dagsverken m.m. dels även besvärjelser mot skada av husdjur.-"
+}

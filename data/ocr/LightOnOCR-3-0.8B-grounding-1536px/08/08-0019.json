@@ -1,0 +1,16 @@
+{
+ "id": "08-0019",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,154,433,227) Cicero, M. T.\n\n![text](42,271,876,346) Gespräch von den Stücken der Rednerkunst.\n\n![text](181,384,612,457) = Rålamb. 4:0., nr. 92."
+}

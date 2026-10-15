@@ -1,0 +1,16 @@
+{
+ "id": "09-0209",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](107,148,940,212) Dahlgren, Ulrika Magdalena (1818-1900)\n\n![text](109,288,940,352) Om Anna-Lisa Geijer; utdrag ur brev 1847-1861\n\n![text](385,490,556,553) i: L 50:9"
+}

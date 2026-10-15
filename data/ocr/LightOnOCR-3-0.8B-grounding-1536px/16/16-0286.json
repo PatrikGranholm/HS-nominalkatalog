@@ -1,0 +1,16 @@
+{
+ "id": "16-0286",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,103,981,227) G r u n d e l, Margareta Beata f. de Besche (1667-1749)\n\n![text](53,271,612,327) Se: De Besche, Margareta Beata"
+}

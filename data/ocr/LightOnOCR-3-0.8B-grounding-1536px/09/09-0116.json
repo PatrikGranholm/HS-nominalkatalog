@@ -1,0 +1,16 @@
+{
+ "id": "09-0116",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](725,23,954,86) M 171 a 1-39\n\n![text](99,132,857,246) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](98,303,999,599) 8818 brev till och från Erik W. Dahlgren. Manuskript, excerpter, anteckningar, räkenskaper, lånesedlar, biographica, biografier, tidningsurklipp och recensioner. [Se förteckning i realkatalogen!]"
+}

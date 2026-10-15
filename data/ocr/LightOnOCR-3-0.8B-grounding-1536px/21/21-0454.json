@@ -1,0 +1,16 @@
+{
+ "id": "21-0454",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/454",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](774,24,921,92) D. 500.\n\n![text](48,172,944,241) [ Johannes, Ordinarius i Stockholm ]\n\n![text](42,290,965,471) En kårtt underrättelse om stormächtige Herres och Förstes Gustav Ericssons ... härliga aflidande. Afskr. - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0366",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](742,51,918,123) $\\mathfrak{U}$ 386: 11\n\n![text](118,227,825,351) Sjögren, Carl Arthur (1874–1951) bokkonstnär\n\n![text](121,412,766,471) Räkningar, fakturor och kvittenser."
+}

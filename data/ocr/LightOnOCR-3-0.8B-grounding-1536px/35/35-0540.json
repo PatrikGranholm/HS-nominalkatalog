@@ -1,0 +1,16 @@
+{
+ "id": "35-0540",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](648,23,940,90) Kempes autogr.\n\n![text](33,252,905,376) Pettersson, Per Johan Wilhelm (1819–1854) skådespelare, dansör\n\n![text](35,427,943,549) Balett-Personalen uti Kungs-Lena-Färden d.28 dec.1846. [Personförteckning.]"
+}

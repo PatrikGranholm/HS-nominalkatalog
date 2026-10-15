@@ -1,0 +1,16 @@
+{
+ "id": "01-0086",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](694,25,844,92) V.f.l a\n\n![text](25,207,783,287) A.d.e l b o r g, Eva Ottilia, f. 1855\n\n![text](25,330,924,463) Från Gagnä-mäns Näs. Orig.-ms., fol. i pappportf."
+}

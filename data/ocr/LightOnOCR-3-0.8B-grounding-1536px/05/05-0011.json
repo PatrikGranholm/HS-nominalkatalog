@@ -1,0 +1,16 @@
+{
+ "id": "05-0011",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](41,112,968,222) B i e l k e, Carl Gustaf (1683-1754) generalmajor, landshövding, pres. i statskontoret\n\n![text](43,279,953,394) Skrivelse till kungl. Statskontoret ang. 1728 och förra årens obetalda anordningar 1729\n\n![text](100,456,397,509) i: Autografsaml."
+}

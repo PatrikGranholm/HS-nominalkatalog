@@ -1,0 +1,16 @@
+{
+ "id": "16-0479",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](31,199,607,267) Gustaf II Adolf\n\n![text](31,311,826,377) Brev till Christoffer Ekeblad, 1, 1629.\n\n![text](135,423,744,491) i: Engestr. B.V.2.16. (nr 11)."
+}

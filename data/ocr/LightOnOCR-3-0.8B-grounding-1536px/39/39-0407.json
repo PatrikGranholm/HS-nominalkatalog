@@ -1,0 +1,16 @@
+{
+ "id": "39-0407",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](24,244,590,319) Rättegångsbalk\n\n![text](26,360,935,490) [Kongl. rättens project till påminnelser vid processordningen]. 1709.\n\n![text](170,530,722,602) Engestr. B.II.2.1.(N:o 76)."
+}

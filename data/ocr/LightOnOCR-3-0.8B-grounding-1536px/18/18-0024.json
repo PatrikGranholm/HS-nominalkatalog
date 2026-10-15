@@ -1,0 +1,16 @@
+{
+ "id": "18-0024",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](798,58,951,124) L.18:14\n\n![text](44,221,943,517) H a l l, Johan Wilhelm ( -1880) kronolänsman J.W.Halls papper. Fullmakter, bouppteckning, räkenskaper m.m."
+}

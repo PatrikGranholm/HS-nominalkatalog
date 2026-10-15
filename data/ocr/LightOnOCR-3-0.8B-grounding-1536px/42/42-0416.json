@@ -1,0 +1,16 @@
+{
+ "id": "42-0416",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,29,933,92) H s 15\n\n![text](26,142,635,207) [S j ö s t e d t, Truls, släkten]\n\n![text](24,287,987,463) Utredning om släkten Truls Sjöstedt. Utgiven med årlig utbyggnad fr. o. m. 1950 av Sjöstedtska släktföreningen.\n\n![text](25,714,155,789) 1965/25"
+}

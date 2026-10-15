@@ -1,0 +1,16 @@
+{
+ "id": "44-0060",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](52,90,227,148) S t e i n\n\n![text](52,200,791,261) Stockholmtyskarna, excerpt. och kritik.\n\n![text](53,316,515,376) Ahnlund, Nils, excerpter.\n\n![text](109,429,298,490) i: L 69:48\n\n![page_number](704,803,876,881) 650 44"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0362",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](207,206,533,274) Gudhems kloster.\n\n![text](205,312,555,390) F.h.9. avd.54-56.\n\n![text](206,424,657,502) F.h.9. \" [II]:33-35.\n\n![text](207,534,740,614) F.h.13.n:o 14 a (plansch)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0312",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,202,798,269) Hovmanstorps socken, Kronob.län.\n\n![text](162,306,333,381) F.1.9:4."
+}

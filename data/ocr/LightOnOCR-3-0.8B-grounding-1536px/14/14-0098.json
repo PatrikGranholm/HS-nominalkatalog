@@ -1,0 +1,16 @@
+{
+ "id": "14-0098",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,148,674,214) Frankrike : Bibliotek.\n\n![text](44,259,987,389) Se: Lalanne, L. & Bordier, H.: Dictionnaires des pieces autographes. = U. 106."
+}

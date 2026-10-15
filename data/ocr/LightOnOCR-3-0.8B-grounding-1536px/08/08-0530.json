@@ -1,0 +1,16 @@
+{
+ "id": "08-0530",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](58,117,951,232) Cronstedt, Carl Olof (1756-1820) kommandant\n\n![text](57,284,635,354) Kvitto på betalat brännvin 1786\n\n![text](112,402,409,462) i: Autografsaml."
+}

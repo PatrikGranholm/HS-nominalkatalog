@@ -1,0 +1,16 @@
+{
+ "id": "24-0115",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](600,24,906,96) Vp 11e:1986/87:5\n\n![text](62,142,366,204) Kokko, Yrjö\n\n![text](63,256,825,318) Se: Bergman, Silvia. JORDEN OCH VINGARNA."
+}

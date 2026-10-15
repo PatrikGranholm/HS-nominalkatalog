@@ -1,0 +1,16 @@
+{
+ "id": "21-0287",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/287",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](704,64,876,129) I j 12:34\n\n![text](94,174,870,290) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](94,350,914,464) Anteckningar om \"Theol. Författare. Joh. von Müller, England.\" 2 s."
+}

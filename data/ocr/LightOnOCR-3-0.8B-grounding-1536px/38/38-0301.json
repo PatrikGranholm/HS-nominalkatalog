@@ -1,0 +1,16 @@
+{
+ "id": "38-0301",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](25,267,666,344) [R i s t e l 1 , Adolf Fredrik]\n\n![text](26,384,999,627) Antekningar, rättelser o. tillägg [af v. Engeström, Liljegren] till Ristells Anecdoter om k. Gustaf III:s hof; i ett interfol. ex. af den sv. tryckta öfvers. 4:o.\n\n![text](149,680,536,759) Engestr. B.II.2.41."
+}

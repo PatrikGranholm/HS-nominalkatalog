@@ -1,0 +1,16 @@
+{
+ "id": "39-0259",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,252,216,321) \"R y n o\"\n\n![text](27,364,661,430) Se: Brendler, E., Brendleriana.\n\n![text](822,357,966,431) S. 152."
+}

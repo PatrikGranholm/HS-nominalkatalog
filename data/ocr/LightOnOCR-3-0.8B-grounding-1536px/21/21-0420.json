@@ -1,0 +1,16 @@
+{
+ "id": "21-0420",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.09,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](55,197,336,256) Johan III\n\n![text](55,367,964,541) Brev till Elisabeth, Gustaf Vasas dotter och grevinna av Mecklenburg. - Avskr., 1700-t. Avskr. åtföljes av en \"Pro memoria\" med biografiska uppgifter.\n\n![text](276,588,637,656) I: V.s.33 a (nr 30)."
+}

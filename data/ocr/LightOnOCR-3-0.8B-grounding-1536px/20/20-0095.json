@@ -1,0 +1,16 @@
+{
+ "id": "20-0095",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](714,27,866,87) Biografi\n\n![text](101,138,607,255) Holmberg, Johan Eric kyrkoherde\n\n![text](101,311,918,484) Fullmakt på kapellanslägenheten i Nacka och Erstavik kapellförsamlingar, dat. 4/10 1824, utfärdad av biskop Johan Adam Tingstadius"
+}

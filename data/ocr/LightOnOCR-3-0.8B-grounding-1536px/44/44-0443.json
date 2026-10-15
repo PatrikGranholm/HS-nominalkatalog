@@ -1,0 +1,16 @@
+{
+ "id": "44-0443",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](822,25,953,106) 0. 31.\n\n![text](25,254,381,314) Stockholm\n\n![text](24,364,974,484) Bildningscirkeln. Handlingar rörande denna och dess verksamhet. En portf. fol.\n\n![page_number](707,806,879,880) 44 440"
+}

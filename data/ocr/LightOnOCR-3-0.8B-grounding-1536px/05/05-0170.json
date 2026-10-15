@@ -1,0 +1,16 @@
+{
+ "id": "05-0170",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](800,44,945,112) I.b.45.\n\n![text](44,187,857,316) Björkners, Zacharias ( -1809), kyrkoherde i Öved.\n\n![text](46,341,965,479) Dagbok. (Bidrag till Hernhutismens historia i Sverige). - Orig. 8:0."
+}

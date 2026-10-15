@@ -1,0 +1,16 @@
+{
+ "id": "50-0667",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.43,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](764,27,933,92) H. v. 2.\n\n![text](25,132,992,251) Wijkström, Nicolas, f.1753, d.1800, handelsman i Döderhultsvik.\n\n![text](27,247,999,918) Spele Memorial- & copie Bok till min allra käraste. Anno 1750.- På fotografisk väg framställde Kopia efter originalet i konsul G.L.Wijkströms (Oskarshamn) ägo, dock endast av släktanteckningarna. Den äldre Wijkströms anteckningar ha fullföljts av sonen Nils Wijkström (f.1761, d.1837). Parallellt med den fotografiska kopian finnes införd en av majoren Filip Wijkström verkställd \"Tolkning\" av texten, av denne häröra även anteckn. om de befryndade släkterna Sundberg, Reen, Fordenberg, Engenfelt och Sabelström."
+}

@@ -1,13 +1,16 @@
 {
  "id": "02-0630",
  "canvas": "https://digitalt.kb.se/dark-17804839/canvas/630",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 57.19,
+ "temperature": 0.0,
+ "seconds": 3.6,
  "image_size": [
   1536,
   908
  ],
- "text": "![header](790,17,937,81) F.b.21.\n\n![text](37,181,572,245) Aschaneus, Martin\n\n![text](35,287,996,521) Memorialbok. Af ringa würde, innehåller fragment af en gammal Svensk Chrönika ; några trykta blad af then gamle Sw.Rjm Chrönika och sidst Frelse-bref för Magnus Tosteson, dat.1407."
+ "text": "![header](790,17,937,81) F.b.21.\n\n![text](37,181,572,244) Aschaneus, Martin\n\n![text](35,287,996,521) Memorialbok. Af ringa würde, innehåller fragment af en gammal Svensk Chrönika ; några trykta blad af then gamle Sw.Rjm Chrönika och sidst Frelse-bref för Magnus Tosteson, dat.1407."
 }

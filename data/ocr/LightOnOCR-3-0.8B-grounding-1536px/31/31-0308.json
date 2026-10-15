@@ -1,0 +1,16 @@
+{
+ "id": "31-0308",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](51,111,846,233) M i l l e s, Olga f. Granner(1874-1967) konstnär\n\n![text](48,284,929,470) Olga Milles samling. Se förteckning i Real- katalogen: Carl och Olga Milles samling, i Specialläsesalens expedition"
+}

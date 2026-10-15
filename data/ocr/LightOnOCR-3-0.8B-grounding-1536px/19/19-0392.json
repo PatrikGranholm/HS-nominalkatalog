@@ -1,0 +1,16 @@
+{
+ "id": "19-0392",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.76,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,187,961,252) Henricsonius, Jonas, Meldorpianus\n\n![text](37,301,691,366) Se: Hinrichsson, Jon, af Meldorp."
+}

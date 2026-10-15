@@ -1,0 +1,16 @@
+{
+ "id": "01-0272",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](774,31,992,101) Ep.K. 2 b.\n\n![text](44,164,962,287) Adlersparre, Carin Sophie, f. Leijonhufvud (Esselde)\n\n![text](44,322,840,387) Brev från A- till Ellen Key 1873-92. -"
+}

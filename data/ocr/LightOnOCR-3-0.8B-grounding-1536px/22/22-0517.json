@@ -1,0 +1,16 @@
+{
+ "id": "22-0517",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](72,86,261,157) [Karl XII]\n\n![text](72,205,943,319) Protokoll från kistöppnandet 1746, undertecknat av Härleman, Ekeblad och Höpken.\n\n![text](662,364,797,427) i: S 33"
+}

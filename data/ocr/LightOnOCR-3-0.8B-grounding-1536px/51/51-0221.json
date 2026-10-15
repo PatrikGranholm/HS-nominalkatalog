@@ -1,0 +1,16 @@
+{
+ "id": "51-0221",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![header](601,31,922,101) Vp 11e:1979/80:12\n\n![text](46,147,350,212) Wolff, Egon\n\n![text](50,264,677,324) Inkräktarna. Övers.: Sun Axelsson.\n\n![text](47,372,977,445) Pjäshäfte Stadsteatern spelåret 1979/80. [Duplic.]\n\n![text](696,796,868,872) 022 LS"
+}

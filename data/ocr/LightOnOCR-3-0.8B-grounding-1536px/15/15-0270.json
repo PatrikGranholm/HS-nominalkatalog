@@ -1,0 +1,16 @@
+{
+ "id": "15-0270",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](48,137,642,214) [ Ge i j e r , Erik Gustaf ]\n\n![text](45,254,981,329) Se: Verser vid biskopsvalen ... = Vs. 122 a."
+}

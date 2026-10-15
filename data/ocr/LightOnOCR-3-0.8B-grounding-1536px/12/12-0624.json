@@ -1,0 +1,16 @@
+{
+ "id": "12-0624",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,224,502,292) E s t e n b e r g, Carl\n\n![text](27,333,992,464) Ödmiukaste memorial [ang. det pågående kriget], 18 och 27 nov. 1760.\n\n![text](150,511,783,583) Engestr. B.II.2.32. (nr 15-16)."
+}

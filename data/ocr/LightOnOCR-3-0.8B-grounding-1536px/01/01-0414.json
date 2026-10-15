@@ -1,0 +1,16 @@
+{
+ "id": "01-0414",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,234,985,344) Agriconia, Maria Månsdotter (ej adlad)\n\n![text](56,361,485,427) Memorial- och Dagbok.\n\n![text](120,462,303,540) i: I Å:1."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0425",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.81,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](42,102,363,163) S t o c k h o l m\n\n![text](42,209,950,336) 1523-1592, 1593-1632, 1632-1660, 1660-1721, 1719-1772, 1772-1809, 1809 ff.\n\n![text](42,386,503,453) Ahnlund, Nils, excerpter.\n\n![text](94,500,285,566) L 69:11-17\n\n![text](707,803,878,877) 44 422"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0649",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/649",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](683,31,802,94) L 42:7\n\n![text](94,196,914,316) Brulin, Johan Olof Herman (1875-1960) arkivråd, historiker\n\n![text](94,369,951,490) Räkningar (huvuds. hotellräkningar), 1906-1938 & odat."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0207",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](24,213,788,284) Fredrik IV, konung av Danmark\n\n![text](22,327,972,518) Konung Friderich den 4:des i Dannemarck patent och declaration till samptel. Sweriges inbygg- iare, 10 juli 1719.\n\n![text](166,557,819,631) Engestr. B.II.2.14.(nr 20 & 30)."
+}

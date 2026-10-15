@@ -1,0 +1,16 @@
+{
+ "id": "19-0060",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](812,29,959,98) Vu. 89.\n\n![text](40,177,557,241) Hedemann, W C\n\n![text](40,290,964,592) Blade, udfoldede ved Studentermøtet i Kjöbenhavn 1862. Innehåller utsikter av platser i Köpenhamn och dess omgivningar samt poemer av av G. Rode, Faber och W.C.Hedemann.-Renskrift av H.- Blått klotband, 8:0."
+}

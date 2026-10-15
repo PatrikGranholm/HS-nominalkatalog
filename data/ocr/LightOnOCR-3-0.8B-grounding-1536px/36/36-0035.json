@@ -1,0 +1,16 @@
+{
+ "id": "36-0035",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](24,251,625,319) Piccardini, Valerio\n\n![text](27,357,742,433) Scritti di cavalleria. Sedes. 1614.\n\n![text](190,477,647,551) Engestr. Osign. N:o 79\n\n![text](27,587,585,666) [Äldre: Engestr. B.II.2.35]"
+}

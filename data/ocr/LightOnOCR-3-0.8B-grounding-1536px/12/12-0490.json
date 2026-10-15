@@ -1,0 +1,16 @@
+{
+ "id": "12-0490",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](25,200,324,281) [E r i k XIV]\n\n![text](25,318,992,509) Se: Hund, D.H., Konungh Erichz then 14:des crö- nicka uppå rijm ... Engestr. B.I.1.6. Annan avskr.: Engestr. B.I.1.9."
+}

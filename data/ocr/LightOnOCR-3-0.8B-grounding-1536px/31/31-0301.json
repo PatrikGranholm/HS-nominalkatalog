@@ -1,0 +1,16 @@
+{
+ "id": "31-0301",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](594,64,898,135) Vp 11e:1985/86:5\n\n![text](38,174,801,245) Miller, Athur (1915- ) am. förf.\n\n![text](42,347,857,409) Utsikt från en bro. Övers.: Birgitta Hammar.\n\n![text](42,511,968,641) Päshäfte Stockholms Stadsteater spelåret 1985/86. [Duplic.]\n\n![image](461,831,533,948) circular black stamp with vertical white stripe"
+}

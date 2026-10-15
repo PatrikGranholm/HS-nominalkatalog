@@ -1,0 +1,16 @@
+{
+ "id": "06-1125",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](792,30,961,99) A. 91 a.\n\n![title](38,170,231,233) Böner\n\n![text](40,279,964,701) betraktelser m.m. på tyska(?), innehållande bl.a.en relevation av den heliga Birgitta (bl.1-32) \"Hier beghint die passie ons beeren Ihesu Christi alsoe hy hast die selve openbaerde Seyde sinte Brigitten\". Från slutet av 1400- el. början av 1500-talet. - Papp. 1 Vol. 12:o."
+}

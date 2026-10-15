@@ -1,0 +1,16 @@
+{
+ "id": "01-0509",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](759,15,948,90) * D.854.\n\n![title](46,239,445,307) Akt ycken\n\n![text](46,357,992,599) och bref rörande underhandlingarne om Sveriges förbund med Frankrike 1735-36. - Afskrifter af diplomatiska skrifvelser m.m. på franska, med svenska öfversättningar."
+}

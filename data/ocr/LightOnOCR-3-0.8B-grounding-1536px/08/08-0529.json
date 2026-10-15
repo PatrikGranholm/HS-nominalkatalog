@@ -1,0 +1,16 @@
+{
+ "id": "08-0529",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](53,137,946,251) Cronstedt, Carl Olof (1756-1820) kommandant\n\n![text](51,306,945,424) Kejsarens samtycke till en kommittés stiftande i Helsingfors\n\n![text](109,481,405,539) i: Autografsaml."
+}

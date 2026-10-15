@@ -1,0 +1,16 @@
+{
+ "id": "44-0390",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,108,361,163) Stockholm\n\n![text](43,217,411,272) Stockholms historia.\n\n![text](42,331,503,391) Ahnlund, Nils, excerpter.\n\n![text](96,444,285,505) i: L 69:26\n\n![page_number](718,787,890,872) 44 387"
+}

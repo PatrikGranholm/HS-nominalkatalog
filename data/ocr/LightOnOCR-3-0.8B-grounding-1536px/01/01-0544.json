@@ -1,0 +1,16 @@
+{
+ "id": "01-0544",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](759,27,968,198) Autogr. Sv. Saml. Böcker\n\n![text](22,144,195,200) Album\n\n![text](22,251,952,373) innehållande autografer. Skänkta till K.B. 1869-76 av kammarherre A.F. Lilienstolpe. 3 vol."
+}

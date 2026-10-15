@@ -1,0 +1,16 @@
+{
+ "id": "15-0424",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](103,140,959,264) G e r t t e n, Berndt Wilhelm von (1656-1710) kapten\n\n![text](101,314,887,379) Kvitto på pengar från Berendt Mörner, 1701\n\n![text](235,464,531,519) i: Autografsaml.\n\n![text](38,727,159,809) 1913/21"
+}

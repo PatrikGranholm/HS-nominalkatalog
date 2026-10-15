@@ -1,0 +1,16 @@
+{
+ "id": "03-0610",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](807,46,916,127) U.35.\n\n![text](38,237,651,302) Benzelius, Eric, d.y.\n\n![text](40,348,955,591) Anteckningar till Schefferus Svecia literata. Afskrift af originalet i Linköpings stiftsbi- bliotek, utförd af J.A.Stechau på uppdrag af Gjörwell. - 4:o. Hffr.bd, röd skinnrygg."
+}

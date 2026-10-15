@@ -1,0 +1,16 @@
+{
+ "id": "15-0125",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](738,17,857,99) Vp 291\n\n![text](57,131,674,202) Garpe, Margareta (1944- )\n\n![text](58,247,853,309) \"TILL JULIA\". Övers.: Elisabeth Tham. 1988.\n\n![text](55,412,988,485) Päshäfte Nationaltheatret i Oslo. 1992. [Duplic.]\n\n![image](462,829,536,946) black circular stamp with vertical white stripe"
+}

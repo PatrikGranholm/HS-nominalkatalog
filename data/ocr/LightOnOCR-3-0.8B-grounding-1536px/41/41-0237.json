@@ -1,0 +1,16 @@
+{
+ "id": "41-0237",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](28,254,685,319) Schröderheim, J. U.\n\n![text](27,360,992,437) Se: Predikningar, 26 sammanhaftade ... $^{\\times}$ A.642."
+}

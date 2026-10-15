@@ -1,0 +1,16 @@
+{
+ "id": "04-0111",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,108,942,230) Berggren, Jacob (1790-1868) legations- predikant, prost, reseskildrare\n\n![text](54,274,925,454) Claras dag den 12 Aug. 1818. \"Klar gick Morgon- stjernan fram...\" Dikt i manuskript till Peter Adam Wallmark\n\n![text](112,511,407,568) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0690",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/690",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,247,545,316) Skåne, antikviteter\n\n![text](29,359,988,430) Se: Hilfeling, C.G.G., Resor 1. F. m. 57:1."
+}

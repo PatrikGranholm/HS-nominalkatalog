@@ -1,0 +1,16 @@
+{
+ "id": "52-0640",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](157,230,512,309) Övergrans socken.\n\n![text](157,354,366,414) Runstenar.\n\n![text](156,458,569,530) F.b.18. sid.219–222.\n\n![text](694,816,868,892) 52 640"
+}

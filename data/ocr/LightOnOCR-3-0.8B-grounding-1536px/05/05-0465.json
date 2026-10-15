@@ -1,0 +1,16 @@
+{
+ "id": "05-0465",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/465",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](577,44,885,102) Vp11e:1995/96:3\n\n![text](105,90,534,146) Boer, Lodewijk de\n\n![text](106,197,901,368) ANGELO & ROSANNA. Efter UNCAPITANO MORO av Giambattista Giraldi Cintio. Övers.: från nederländskan av Per Holmer.\n\n![text](105,424,819,487) Duplic. pjäsex. [Se Realkatalogen!]"
+}

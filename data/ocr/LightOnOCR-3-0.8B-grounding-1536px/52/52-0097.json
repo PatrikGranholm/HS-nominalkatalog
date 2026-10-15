@@ -1,0 +1,16 @@
+{
+ "id": "52-0097",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](761,19,999,94) i: Vt. 128.\n\n![text](25,235,973,314) [Z e t t e r s t e d t, professor]\n\n![text](27,355,396,419) Verser till honom.\n\n![page_number](696,817,868,891) 460 25"
+}

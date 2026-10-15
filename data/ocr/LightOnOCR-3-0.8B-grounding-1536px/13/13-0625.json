@@ -1,0 +1,16 @@
+{
+ "id": "13-0625",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,124,746,191) Flinck, Magnus (1758-1814) lagman\n\n![text](36,240,966,357) Resepass för slaktaregesällen Weström 1785, under-tecknat av Magnus Flinck.\n\n![text](92,416,388,470) i: Autografsaml."
+}

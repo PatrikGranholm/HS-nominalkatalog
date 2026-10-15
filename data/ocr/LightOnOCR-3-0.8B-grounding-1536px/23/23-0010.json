@@ -1,0 +1,16 @@
+{
+ "id": "23-0010",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![page_number](767,53,870,122) L 135\n\n![text](64,133,919,201) Karlfeldt, Erik Axel (1864–1931) förf.\n\n![text](68,251,901,311) 1.493 brev till och från Erik Axel Karlfeldt.\n\n![text](66,334,623,399) Övriga brev 10 st. Manuskript.\n\n![text](68,417,661,486) (Se förteckning i realkatalogen)"
+}

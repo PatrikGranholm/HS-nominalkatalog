@@ -1,0 +1,16 @@
+{
+ "id": "03-0036",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](64,114,937,217) B a g e r, Haquin (1711-1782) nationalekonomisk förf., handlande\n\n![text](64,277,972,505) Inlaga till och utdrag ur protokollet vid Malmö rådhusrätt 1762 rörande H. Bagers process med magistraten i Malmö med anledning av dennes resor på söndagarna\n\n![text](122,564,415,618) i: Autografsaml."
+}

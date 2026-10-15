@@ -1,0 +1,16 @@
+{
+ "id": "37-0454",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/454",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](800,31,950,107) Vt. 93.\n\n![text](27,254,544,317) R e n s t r ö m , Abraham\n\n![text](27,364,994,488) På H.K.H. Kronprinsens födelsedag d. 1 November 1786, tal hållit för Jämtl. Med. Nation. 4:0."
+}

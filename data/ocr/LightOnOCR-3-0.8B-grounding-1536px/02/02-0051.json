@@ -1,0 +1,16 @@
+{
+ "id": "02-0051",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](48,237,938,341) [A n d e r s e n, Hans Christian(1805-1875)]\n\n![text](100,366,834,434) Se: Beskow, Bernhard von, Brev, 1865.\n\n![text](592,487,916,605) i: Autografsaml. Beskow, B. v."
+}

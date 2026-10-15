@@ -1,0 +1,16 @@
+{
+ "id": "04-0147",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](757,27,938,106) i: X.378.\n\n![text](40,207,594,272) Bergius, Peter Jonas\n\n![text](41,321,937,446) Yttrande vid Vetenskapsakademiens berättelse ang. bränvinsämnen...1775. - Orig."
+}

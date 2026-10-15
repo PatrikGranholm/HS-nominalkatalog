@@ -1,0 +1,16 @@
+{
+ "id": "33-0072",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](703,93,990,160) i: x. 215:1-2.\n\n![text](25,253,685,319) Nordencrantz, Anders\n\n![text](27,360,972,664) Anmärkningar vid de Eftertänkelige Påminnelser och Klagomål, hwilka Herr Hof-Marskalken Jennings vågat hos Riksens Ständer förete ... Stockholm, tryckt uti gamla Kongl. Tryckeriet 1772."
+}

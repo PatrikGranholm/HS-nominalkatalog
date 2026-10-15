@@ -1,0 +1,16 @@
+{
+ "id": "02-0569",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/569",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,191,796,262) Artillerireglemente\n\n![text](40,311,370,374) Fredrik I:s A.-\n\n![text](244,418,833,487) i: Rålamb. saml. Fol. nr.72."
+}

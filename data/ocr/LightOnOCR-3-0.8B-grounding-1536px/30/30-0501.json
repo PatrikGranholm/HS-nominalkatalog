@@ -1,0 +1,16 @@
+{
+ "id": "30-0501",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](788,33,925,96) L 65:10\n\n![text](44,142,979,211) Matthias, Lisa (1894-1982) journalist\n\n![text](48,264,992,497) Kurt Tucholskys Lottchen schaltet sich ein. Beiträge zur Biographie des Autors der Sommergeschichte \"Schloss Gripsholm\". Manuskript till RIAS radioföredrag, Berlin 1958."
+}

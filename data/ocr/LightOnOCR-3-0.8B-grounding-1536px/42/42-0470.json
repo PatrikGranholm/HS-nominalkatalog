@@ -1,0 +1,16 @@
+{
+ "id": "42-0470",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,304,948,377) Skarstedt, C W Prof.\n\n![text](25,419,927,494) Brev till prosten H.O.Schönbeck, 5, 1861-94,\n\n![text](144,501,996,614) i Ep. S. 11: 4. [pf nr 4, Kuvert nr 17]"
+}

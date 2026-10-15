@@ -1,0 +1,16 @@
+{
+ "id": "05-0336",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](79,148,642,206) B l i b e r g, Peter Andersson\n\n![text](79,257,899,376) Kvitto på bokex. för 72 kr., betalat av boktryckaren Joh. Laur. Horrn 1738\n\n![text](139,447,435,501) i: Autografsaml."
+}

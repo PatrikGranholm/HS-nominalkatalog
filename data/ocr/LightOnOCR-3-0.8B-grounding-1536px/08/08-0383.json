@@ -1,0 +1,16 @@
+{
+ "id": "08-0383",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  950
+ ],
+ "text": "![text](46,115,918,231) C r e u t z, Carl Johan (1688-1757) major, vice landshövding\n\n![text](45,276,916,347) Resepass för skepparen Sebastian Badendich 1743\n\n![text](101,387,398,445) i: Autografsaml."
+}

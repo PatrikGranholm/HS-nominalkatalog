@@ -1,0 +1,16 @@
+{
+ "id": "18-0206",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,187,642,252) Hammarsköld, Hedda\n\n![text](42,301,962,427) Se: Dahlgren, C.F.: Brev till fröken Hedda H-. 1829-42.- = Ep.D. 3."
+}

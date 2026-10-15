@@ -1,0 +1,16 @@
+{
+ "id": "06-0655",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/655",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](812,48,942,119) K. 29.\n\n![text](42,166,334,229) Brun, Hans\n\n![text](43,276,946,454) [Journal förd å skeppet Örnen af dess befäl-hafvare H- B- under Grönlandsresan 1606]. Renskr. af förf.(?). - 4:0. 6 sid."
+}

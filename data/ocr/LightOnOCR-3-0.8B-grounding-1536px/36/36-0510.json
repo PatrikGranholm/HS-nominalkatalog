@@ -1,0 +1,16 @@
+{
+ "id": "36-0510",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](748,13,914,99) A. 912.\n\n![text](29,242,431,311) Protocola\n\n![text](31,358,972,424) der Königl. Oberconsistorii. 1 tunnt konvolut."
+}

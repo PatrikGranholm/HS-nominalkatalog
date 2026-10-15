@@ -1,0 +1,16 @@
+{
+ "id": "24-0016",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](112,230,261,302) Knutby.\n\n![text](111,344,439,411) Om Knutby kyrka.\n\n![text](111,454,419,527) F.b.12. sid.23."
+}

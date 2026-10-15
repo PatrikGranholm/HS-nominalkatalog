@@ -1,0 +1,16 @@
+{
+ "id": "19-0454",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/454",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.61,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](794,25,962,99) Vt. 125.\n\n![text](44,187,357,252) Hermelin\n\n![text](46,302,758,367) Grafskrift öfver ... G.O.Stenbock.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0107",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](785,42,937,110) M. 286.\n\n![text](37,179,348,247) \" F r e d e n \"\n\n![text](37,287,919,421) Skeppsjournal, förd ombord på Ostind.Komp:s skepp Freden ..."
+}

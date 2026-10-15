@@ -1,0 +1,16 @@
+{
+ "id": "45-0700",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,215,429,282) S t u r e, Släkten\n\n![text](116,329,564,397) Se: Danderyds anvapen.\n\n![text](629,381,893,458) i: L 43:17:1.\n\n![text](718,796,890,877) 45 697"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0393",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/393",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](801,17,972,102) $\\text{D. 703.}$\n\n![text](22,247,461,321) Ulfeld, Korfits\n\n![text](22,348,992,434) Bref till konung Carl X Gustaf 1657. 4 koncept.\n\n![text](703,806,877,879) Z6E 8b"
+}

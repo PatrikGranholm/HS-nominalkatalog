@@ -1,0 +1,16 @@
+{
+ "id": "02-0173",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,212,544,284) Anjala: Regina skola\n\n![text](27,328,961,511) Se: Wrede, R.G., Angående skolan i Anjala ... i: Samf:s Pro fide et christianismo arkiv, 3:2:29.\n\n![text](46,557,757,687) \": Dens., Regina skolas stadgar ... ibid. 3:5:4."
+}

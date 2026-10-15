@@ -1,0 +1,16 @@
+{
+ "id": "01-0634",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/634",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,212,507,287) Al m b e r g, Magnus M\n\n![text](746,206,914,284) (Övers.)\n\n![text](31,328,977,401) Se: Nordborg, O., Gnomonomica ... x. 278"
+}

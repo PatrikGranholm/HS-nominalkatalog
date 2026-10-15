@@ -1,0 +1,16 @@
+{
+ "id": "52-0083",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,247,258,311) Z e n n e r\n\n![text](24,354,577,427) Se: Musikstycken för harpa.\n\n![list](801,352,950,434)\nS. 187.\n\n![text](696,814,870,891) 880 75"
+}

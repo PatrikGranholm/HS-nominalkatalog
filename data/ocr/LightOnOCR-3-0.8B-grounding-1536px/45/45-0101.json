@@ -1,0 +1,16 @@
+{
+ "id": "45-0101",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](751,6,997,79) I.s.61:3a-g.\n\n![text](40,230,938,297) S t r i n d b e r g, Johan August(1849-1912)\n\n![text](38,347,999,641) Brev från Aug.Strindberg till hans advokat John Dondorff 1911-12 rörande förmyndarfrågor m.m., dödsattester, testamentsavskrifter och brev vid författarens frånfälle, samt handlingar vid hans dotters Greta Strindberg-Philps död 1912.\n\n![footer](38,889,188,962) 1962/60\n\n![text](701,806,871,882) 001 57"
+}

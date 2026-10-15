@@ -1,0 +1,16 @@
+{
+ "id": "52-0441",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](22,240,542,317) Ö j e r s t e d t , Johan\n\n![text](24,361,906,487) Tacksägelse öfver Sophia Albertinas födelse 1753.\n\n![text](187,524,593,591) Rålamb. 4:o N:o 182.\n\n![footer](700,816,871,888) 52 441"
+}

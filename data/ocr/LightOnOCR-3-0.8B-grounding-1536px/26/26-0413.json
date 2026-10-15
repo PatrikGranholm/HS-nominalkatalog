@@ -1,0 +1,16 @@
+{
+ "id": "26-0413",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](818,31,944,97) B. 11.\n\n![title](25,254,425,322) Landslagen\n\n![text](26,377,983,562) Magnus Erikssons landslag; Uppl. kyrkobalk.- Skriven under senare hälften av 1300-t. 103 bl. perg. 4:o. - Schlyter, M.E.11.VIII."
+}

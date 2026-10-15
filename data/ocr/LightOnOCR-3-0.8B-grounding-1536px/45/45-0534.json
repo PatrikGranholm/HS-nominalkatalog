@@ -1,0 +1,16 @@
+{
+ "id": "45-0534",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/534",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](775,43,951,119) SgA:6,1-6\n\n![text](52,145,594,222) [S t r i n d b e r g, August]\n\n![text](50,266,855,383) Papper som står i samband med processen mot Giftas.\n\n![page_number](705,806,877,881) 45 532"
+}

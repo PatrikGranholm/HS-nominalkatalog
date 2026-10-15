@@ -1,0 +1,16 @@
+{
+ "id": "47-0719",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/719",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](164,192,738,264) Torsåkers socken, Söderm.län.\n\n![text](162,306,473,376) F.h.6. avd.106.\n\n![text](162,418,331,491) F.1.9:2.\n\n![text](712,801,885,876) 47 719"
+}

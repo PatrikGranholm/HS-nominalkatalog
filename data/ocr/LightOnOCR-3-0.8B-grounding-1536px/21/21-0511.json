@@ -1,0 +1,16 @@
+{
+ "id": "21-0511",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,45,964,117) L 2:15-16\n\n![text](53,244,957,316) Johanson, Klara Elisabeth (1875-1948)\n\n![text](54,362,937,428) Brev till skilda personer. 2 pf. 4:0 & 8:0.\n\n![text](95,477,953,597) L 2:15. Skilda brevmottagare. 251 st.brev, 1890-1948.\n\n![text](179,587,953,713) 16. Brev till Lotten Dahlgren. 87 st., 1897-1916."
+}

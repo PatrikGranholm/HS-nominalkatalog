@@ -1,0 +1,16 @@
+{
+ "id": "41-0432",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.79,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![header](761,61,890,127) Iu 2 k\n\n![text](68,229,990,354) Segerholm, Lars (d.1763) pietistisk lärare\n\n![text](69,409,989,819) Ett troget Guds Wittnes och rättskaffens Jesu Christi stridsmans, Laurentii Ulstadii Märkwärda lefnadslopp... Öfwers.från Tyskan. Nordische Sammlungen, Altona 1755. Salomons Konungsliga Höga Wisa, utur det hebraeiska språket framgifven för Guds frihets sanna älskare... 1 bd."
+}

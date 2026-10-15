@@ -1,0 +1,16 @@
+{
+ "id": "20-0180",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](851,58,938,122) Va 2\n\n![text](94,123,822,181) Horatius Flaccus, Quintus\n\n![text](96,208,711,265) De arte poetica ad Pisones liber.\n\n![text](96,264,914,379) Se: Aristoteles, Aristotelis Ethicorum Libri X etc."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0380",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](774,53,918,119) I.e. 4.\n\n![text](44,165,274,227) D am m a s\n\n![text](42,277,962,461) Beitrag zur Biographie des [ in Schweden] im Jahr 1813 verstorbenen Capellmeisters Joachim Eggert. - 4:0."
+}

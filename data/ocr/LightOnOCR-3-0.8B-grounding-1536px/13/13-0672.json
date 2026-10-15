@@ -1,0 +1,16 @@
+{
+ "id": "13-0672",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/672",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](46,152,401,227) [Florens]\n\n![text](46,262,866,340) Se: Dahlbeck, E.: Bref - = M. 235."
+}

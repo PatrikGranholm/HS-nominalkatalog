@@ -1,0 +1,16 @@
+{
+ "id": "43-0129",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](783,80,940,145) Vf 185:5\n\n![text](48,160,679,229) Snoilsky, Carl (1841-1903)\n\n![text](50,274,957,395) Ord, afsjungna vid aftäckningen af Carl X Gustafs stod i Malmö, 1896.\n\n![text](720,794,894,872) 821 87"
+}

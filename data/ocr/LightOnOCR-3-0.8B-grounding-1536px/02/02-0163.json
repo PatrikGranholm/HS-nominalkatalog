@@ -1,0 +1,16 @@
+{
+ "id": "02-0163",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](694,24,922,90) i: Vt.128:1\n\n![text](38,197,998,267) Angerstein, Johan Gustaf, brukspatron.\n\n![text](38,311,814,376) Minnesverser 1756 öfver.. 4 sid. 4:0."
+}

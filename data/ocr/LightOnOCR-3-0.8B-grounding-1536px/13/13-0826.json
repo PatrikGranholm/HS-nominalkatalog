@@ -1,0 +1,16 @@
+{
+ "id": "13-0826",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/826",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](819,36,966,109) I. 124.\n\n![text](40,183,398,250) Fornell, L\n\n![text](40,294,964,419) Rulla på Kongl. Amiralitetets militaire corpsen 1793. - Orig. 4:0."
+}

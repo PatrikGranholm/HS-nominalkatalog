@@ -1,0 +1,16 @@
+{
+ "id": "14-0355",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](703,29,929,92) Acc. 1984/74\n\n![text](75,146,502,198) Frumerie, Astrid & Karl\n\n![text](74,254,540,312) Brevsamling & Biographica\n\n![text](112,366,794,424) Se provisorisk förteckning i realkat.\n\n![text](788,444,855,517) [L]\n\n![text](738,536,890,591) Frumerie"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0202",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](64,114,585,187) [M ö l l e r, Anton, målare]\n\n![text](64,224,959,293) Cöln, David von (omkr. 1696-1763) porträttmålare\n\n![text](64,342,738,407) Intyg för målaren Anton Möller, 1750\n\n![text](121,463,418,518) i: Autografaml."
+}

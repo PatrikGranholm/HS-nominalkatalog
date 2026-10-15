@@ -1,0 +1,16 @@
+{
+ "id": "22-0005",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](40,164,311,231) Judarne\n\n![text](38,277,977,531) Se: Trenne, trovärdige Relationer. ... Then andra om thet Straff, hwart slägte ibland Judarne i synnerhet måste lida. ... = X. 215:1 (s.56-58)."
+}

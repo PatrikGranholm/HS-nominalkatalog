@@ -1,0 +1,16 @@
+{
+ "id": "40-0175",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](770,37,889,99) J 10:9\n\n![text](124,207,942,324) Samvä m för kvinnor från olika yrkesområden (\"Tolfterna\")\n\n![text](127,381,902,434) Jubileumsskrift för samvämet \"Tolfterna\"."
+}

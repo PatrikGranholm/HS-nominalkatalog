@@ -1,0 +1,16 @@
+{
+ "id": "37-0436",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](805,19,972,100) *D. 641.\n\n![title](31,250,400,316) Remarques\n\n![text](29,361,999,539) pour servir à l'Histoire de Gustave Adolphe, roi de Suède, faites à la clôture de la Diète de Suède, l'an 1766."
+}

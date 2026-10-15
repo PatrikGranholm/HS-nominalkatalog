@@ -1,0 +1,16 @@
+{
+ "id": "50-0225",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,244,294,311) Vernamo\n\n![text](22,357,288,424) Se: Värnamo.\n\n![text](707,801,881,875) 50 224"
+}

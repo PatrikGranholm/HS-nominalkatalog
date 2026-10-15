@@ -1,0 +1,16 @@
+{
+ "id": "34-0192",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](25,31,72,100) 2.\n\n![text](25,140,342,211) O r d s p r å k\n\n![text](29,257,999,379) Se: Mackintosh, G., Collection of Gaelic pro- verbs ... Swedish by K. Strömbäck. Vs.13.\n\n![text](27,374,1000,434) \" : Strömbäck, K., Scotch-Swedish proverbs...Vs.14\n\n![text](27,431,990,548) \" : Oxenstierna, J., Anteckningsbok (s.201-232) Vs.38.\n\n![text](27,542,932,664) \" : Brenner, E., Några af Finska...översatte ordspråk. Rålamb. fol. N:o 82.\n\n![text](27,661,968,783) \" : Bernhard; Kloka råd, mest i ordspråksform, på latin och franska ... i: Vu. 23."
+}

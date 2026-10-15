@@ -1,0 +1,16 @@
+{
+ "id": "07-0320",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,172,311,245) Cassel,\n\n![text](492,182,783,252) tulltjänsteman\n\n![text](44,288,801,366) Se: Mänskligheten... i: Vs. 144:1."
+}

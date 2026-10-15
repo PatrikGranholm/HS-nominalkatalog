@@ -1,0 +1,16 @@
+{
+ "id": "43-0374",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,251,444,324) Spiegel, Haqvin\n\n![text](27,364,456,430) Korte Rim m.m. Afskr.\n\n![text](148,469,537,546) Rålamb. 4:0 N:o 96.\n\n![page_number](707,796,881,876) 43 373"
+}

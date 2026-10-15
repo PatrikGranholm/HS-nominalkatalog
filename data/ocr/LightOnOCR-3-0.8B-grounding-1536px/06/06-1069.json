@@ -1,0 +1,16 @@
+{
+ "id": "06-1069",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1069",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](64,136,959,264) Böcker, Hugo Herman (1778-1823) överläkare, prof. i med.\n\n![text](66,311,534,381) Anhållan om resepass 1823\n\n![text](122,431,419,490) i: Autografsaml."
+}

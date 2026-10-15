@@ -1,0 +1,16 @@
+{
+ "id": "28-0445",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](64,100,860,175) [L i n d g r e n, Eric Gustaf, kronojägare]\n\n![text](61,213,953,327) Bunge, Mårten (1764-1815) kansliråd, överhovjägmästare\n\n![text](61,387,842,503) Anhållan om resepass för kronojägaren Eric Gustaf Lindgren\n\n![text](118,562,413,618) i: Autografsaml."
+}

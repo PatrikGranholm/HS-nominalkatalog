@@ -1,0 +1,16 @@
+{
+ "id": "07-0706",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/706",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](34,163,651,225) Chastellain, Pierre\n\n![text](35,277,427,340) Le temps reconnue.\n\n![text](155,330,940,451) i: Poèmes diverses. (Hs.från början av 1600-talet). - Vu. 23."
+}

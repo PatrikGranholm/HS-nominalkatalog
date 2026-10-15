@@ -1,0 +1,16 @@
+{
+ "id": "10-0297",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/297",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,175,461,242) D ü b e n , And. von\n\n![text](48,292,216,354) Biografi\n\n![text](129,347,966,411) i: Eichhorn: Konsthist.saml.6. = I. 15."
+}

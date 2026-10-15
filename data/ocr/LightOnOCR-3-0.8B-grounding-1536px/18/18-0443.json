@@ -1,0 +1,16 @@
+{
+ "id": "18-0443",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](675,33,912,111) X. 281a: 45\n\n![text](41,141,951,274) Hartman, Carl Johan (1790-1849) läkare botanist\n\n![text](41,283,971,527) Beskrifning på Åreskute fjäll i Jemtland, vid en resa år 1813 af [utan namn] ingifne till Kgl. W:s Acad. Fol. 5 bl. & 1 bil.-bl.: Åreskutans höjd [av annan hand].\n\n![text](83,567,980,705) [Preliminär version av berättelsen i Vetenskapsakademiens Handlingar 1814, s. 57-115]."
+}

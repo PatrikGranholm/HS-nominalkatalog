@@ -1,0 +1,16 @@
+{
+ "id": "01-0176",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](27,222,890,287) Adlerbeth, Jacob Fredrik, assessor\n\n![text](27,341,970,462) Anmärkning öfver weckoskriften Dageligt allehanda N:o 195, d. 1. sept. 1769. Fol.\n\n![text](66,499,655,574) i: Engestr. B.IV.1.6.(nr 42)."
+}

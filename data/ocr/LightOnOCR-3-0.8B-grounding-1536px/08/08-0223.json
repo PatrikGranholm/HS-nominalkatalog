@@ -1,0 +1,16 @@
+{
+ "id": "08-0223",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,202,867,324) C o l l i j n, Isak Gustaf Alfred (1875-1949) riksbibliotekarie\n\n![text](35,406,945,646) Se: Negruzzi, J., Prosa och poesi. [Dikt] (översättning från rumänskan af I[sak] C[ollijn] 2 bl. 8:o i: U 387:58"
+}

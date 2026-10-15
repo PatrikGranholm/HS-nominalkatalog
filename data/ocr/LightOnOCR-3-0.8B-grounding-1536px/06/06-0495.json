@@ -1,0 +1,16 @@
+{
+ "id": "06-0495",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.25,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](43,152,921,212) Broberg, Thekla Dorothea Lovisa, f. Krook\n\n![text](78,296,902,359) Se Wadström, Thekla, f. Krook, g. 1: Broberg"
+}

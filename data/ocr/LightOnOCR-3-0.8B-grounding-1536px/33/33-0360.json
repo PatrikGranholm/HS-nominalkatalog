@@ -1,0 +1,16 @@
+{
+ "id": "33-0360",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](581,42,907,114) Vp 11e:1986/87:10\n\n![text](62,164,385,222) Nowra, Louis\n\n![text](64,268,753,337) GULDÅLDERN. Övers.: Thomas Warburton.\n\n![text](62,387,994,516) Pjäshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]"
+}

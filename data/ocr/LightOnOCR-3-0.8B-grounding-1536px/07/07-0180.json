@@ -1,0 +1,16 @@
+{
+ "id": "07-0180",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.91,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](35,73,953,152) [C a r l é n, Emilie Flygare- (1807-1892), förf.]\n\n![text](34,195,503,261) Warburg, Karl (1852-1918)\n\n![text](34,257,988,317) Föreläsningar vid Göteborgs högskola år 1888 & 1892\n\n![text](349,364,782,494) i: R 34:152:1-2 (1889) 177 (1892)"
+}

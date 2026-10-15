@@ -1,0 +1,16 @@
+{
+ "id": "31-0667",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](798,18,929,99) U. 73.\n\n![text](30,240,261,316) [Momma]\n\n![text](29,354,974,542) Räkningar från bok- och Järnhandelshuset Momma å bokförare och bokhandlare i Stockholm 1652 - 1654. 1 konvol. 4:0."
+}

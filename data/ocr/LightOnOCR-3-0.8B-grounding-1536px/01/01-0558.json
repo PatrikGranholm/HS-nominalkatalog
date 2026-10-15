@@ -1,0 +1,16 @@
+{
+ "id": "01-0558",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](820,38,931,108) X.44.\n\n![text](31,212,487,279) A lenius, Anders\n\n![text](31,327,915,568) Scarificatio membranae internae palpebrarum 1787. 1 konv. Fol. Avskrift. Med en not af doktor Ander Magnus Wåhlin."
+}

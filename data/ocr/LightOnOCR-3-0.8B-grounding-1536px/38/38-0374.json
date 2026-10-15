@@ -1,0 +1,16 @@
+{
+ "id": "38-0374",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](820,13,970,96) Vt. 80.\n\n![text](27,250,224,316) R o l i n\n\n![text](30,357,925,491) Tal på konung Gustaf III:s födelsedag. 1772. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0263",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](161,262,674,332) Ryssby socken, Kronob.län.\n\n![text](161,371,451,447) F.h.8. avd.25.\n\n![text](161,484,330,557) F.1.9:4."
+}

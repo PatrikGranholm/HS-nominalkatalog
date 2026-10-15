@@ -1,0 +1,16 @@
+{
+ "id": "18-0379",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/379",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,22,970,94) D. 3 a.\n\n![text](44,183,500,249) Hansson, Daniel\n\n![text](46,297,966,421) Historia Troiana, eller Trojaborgs Chrönika. Handskr. från 1500-talet, 161 bl. 4:0."
+}

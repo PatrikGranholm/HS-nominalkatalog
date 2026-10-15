@@ -1,0 +1,16 @@
+{
+ "id": "04-0330",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](77,182,564,354) Bergstrand, Bosse & Nilsson, Christina\n\n![text](77,404,917,524) Klumpen. Lekteater för barn mellan 3 och 8 år av Bosse Bergstrand och Christina Nilsson.\n\n![text](652,600,954,669) Vp 11e:1974/75:5\n\n![text](74,736,970,807) Pjäshäfte Stadsteatern spelåret 1974/75. [Dupl.]\n\n![image](466,816,537,930) black circle with vertical gray line"
+}

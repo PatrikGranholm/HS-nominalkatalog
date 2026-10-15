@@ -1,0 +1,16 @@
+{
+ "id": "06-0198",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](766,32,936,101) U. 49 c.\n\n![text](38,182,386,246) Braune, Fr.\n\n![text](37,290,914,477) Anteckningar om abbreviations-signaturer i svensk litteratur. Sthlm 1893. Interfol.ex. med ant:r och tillägg av C.M.Carlander."
+}

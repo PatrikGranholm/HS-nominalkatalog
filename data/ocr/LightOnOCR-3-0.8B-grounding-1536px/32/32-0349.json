@@ -1,0 +1,16 @@
+{
+ "id": "32-0349",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,272,646,343) Naumann, Johan Gottlieb\n\n![text](27,366,377,431) \"Cora och Alonzo\"\n\n![text](27,436,988,507) Se: Sångstycken ur Operor ... s. 169."
+}

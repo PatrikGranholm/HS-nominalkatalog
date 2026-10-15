@@ -1,0 +1,16 @@
+{
+ "id": "24-0570",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,29,950,109) U. 313.\n\n![text](24,249,544,314) Krutmejer, David\n\n![text](27,366,999,491) Förteckning på David Krutmejers samling af böcker rörande konsterna. 1 vol. folio."
+}

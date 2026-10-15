@@ -1,0 +1,16 @@
+{
+ "id": "13-0744",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/744",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,27,967,101) U. 311.\n\n![text](48,177,640,247) Fogelviks bibliotek.\n\n![text](47,293,963,416) Horn, Adam.: Catalogue öfver mine musicalier, börjad år 1772. - 1 Vol. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0215",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](768,22,923,94) * D.268\n\n![text](37,203,435,270) Anne - O r d e n\n\n![text](38,312,861,440) Articulbuch des Schleswig-Holsteinischen Annen-Ordens, 1735. - Fol. Orig."
+}

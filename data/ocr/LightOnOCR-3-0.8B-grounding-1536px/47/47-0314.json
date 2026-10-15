@@ -1,0 +1,16 @@
+{
+ "id": "47-0314",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](777,25,966,98) A. 223 a.\n\n![text](24,244,664,312) Thomas ab Aquino\n\n![text](22,357,999,538) De regimine principum. Därjämte Egidius Romanus, De regimine principum. Handskrift från 1400-talet. Papper 1 vol. folio.\n\n![text](698,801,870,879) $\\mathcal{E}\\mathcal{L}\\mathcal{E} \\quad \\mathcal{L}\\mathcal{b}$"
+}

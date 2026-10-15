@@ -1,0 +1,16 @@
+{
+ "id": "40-0217",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](28,254,303,322) # Samling\n\n![text](29,367,914,488) En samling af hwarjehanda mäst diplomatiska handlingar.\n\n![text](109,527,994,711) Se: Handlingar, Åtskilliga mäst diplomatiska mellan 1568 och 1639. Engestr. B. IV.1.20."
+}

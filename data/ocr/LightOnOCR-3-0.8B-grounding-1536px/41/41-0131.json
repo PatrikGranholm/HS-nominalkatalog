@@ -1,0 +1,16 @@
+{
+ "id": "41-0131",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](696,46,906,106) I s 11:2:24\n\n![text](46,157,940,274) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](47,302,996,416) Några allmänna betraktelser föranledda af forn- nordiskt byggnadssätt. S:s inträdestal i K.V.H.A.A.\n\n![text](48,416,311,478) Tryckt (1877)\n\n![list](47,474,831,532)\nK. Vitterh. Hist. o. Ant. Ak. Handl Del 28"
+}

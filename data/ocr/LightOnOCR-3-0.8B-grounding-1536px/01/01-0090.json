@@ -1,0 +1,16 @@
+{
+ "id": "01-0090",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](72,135,925,252) A d e l c r a n t z, Carl Fredrik (1716-1796), överintendent\n\n![text](75,311,948,428) Intyg rörande hovmålaren Erik Hallblad och hovmålaren Johan W. Wångberg 1792\n\n![text](133,489,427,544) i: Autografsaml."
+}

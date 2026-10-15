@@ -1,0 +1,16 @@
+{
+ "id": "21-0048",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](812,16,962,96) Vp. 23.\n\n![text](44,181,661,252) I f f l a n d , August Wilhelm\n\n![text](42,290,942,424) Advokaterne. Skådespel i fem acter. Öfvers. af C.J.E. - 8:0. Orig."
+}

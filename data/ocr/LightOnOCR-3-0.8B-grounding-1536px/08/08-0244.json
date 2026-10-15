@@ -1,0 +1,16 @@
+{
+ "id": "08-0244",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](53,160,972,282) C o l l i n g , Lars Johan, professor, f.1714, d.1786.\n\n![text](54,279,994,402) Jus gentium . Föreläsningar öfver romerska lagtermer. Uppt. af C.Adam von Knorring.-4:0.\n\n![text](198,443,627,509) = Engestr. B.X.1.13."
+}

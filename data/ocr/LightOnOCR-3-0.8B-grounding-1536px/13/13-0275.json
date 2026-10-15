@@ -1,0 +1,16 @@
+{
+ "id": "13-0275",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,25,924,96) M. 238.\n\n![text](44,157,598,224) F e h r m a n , Carl Gustaf\n\n![text](42,270,996,521) Resejournal i Frankrike och Italien 1774-78. Utdrag; jämte utdrag ur F-s bref under resan till fadren Daniel Fehrman. Afskr. af Stechau. 4:0. 43 s."
+}

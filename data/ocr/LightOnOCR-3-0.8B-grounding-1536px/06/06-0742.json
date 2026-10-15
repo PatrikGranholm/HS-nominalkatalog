@@ -1,0 +1,16 @@
+{
+ "id": "06-0742",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/742",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](40,140,945,212) [Brändström, Elsa, g. Ulich (1888-1948)]\n\n![text](38,290,946,462) Leche Löfgren, Mia, Tal till Elsa Brändström d. 4 apr. 1945 vid ett möte i Konserthuset anordnad av Fred och Frihet och Rädda barnen.\n\n![text](185,550,411,609) i: L 54:43:4"
+}

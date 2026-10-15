@@ -1,0 +1,16 @@
+{
+ "id": "07-0210",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,137,938,256) Carlheim, Volmar (1664-efter 1700) kronofogde, bankokommissarie\n\n![text](44,314,251,372) Kvitto 1692\n\n![text](101,429,397,484) i: Autografsaml."
+}

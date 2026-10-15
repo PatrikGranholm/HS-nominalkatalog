@@ -1,0 +1,16 @@
+{
+ "id": "03-0215",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](725,29,947,95) i:H.10c:34.\n\n![text](51,247,811,322) [B a r k m a n, Jacob] rådman\n\n![text](48,371,950,553) Köpebrev mellan rådmannen Jacob Barkmans arvingar, säljare och köpmannen Ludert Bertils, Stockholm 31 maj 1671. Tv.fol. perg."
+}

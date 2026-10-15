@@ -1,0 +1,16 @@
+{
+ "id": "03-0344",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,123,861,186) Beckman, Johan (1809-1872) boktryckare\n\n![text](42,241,935,414) Bevis, att J. Beckman ansvarar för boktryckeri-konstförvanten O. F. Bergmans kronoutskylder för 1849\n\n![text](100,472,396,526) i: Autografsaml."
+}

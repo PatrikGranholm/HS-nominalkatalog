@@ -1,0 +1,16 @@
+{
+ "id": "42-0238",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/238",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](724,53,898,121) L 96:10:4\n\n![text](52,136,762,254) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](53,312,300,371) Selams\n\n![text](53,396,968,518) kap. I:IV Peter Gårdvaren [tr.1920] kap. I: V Fruktan samt sammanfattning av Selams\n\n![text](52,574,244,632) Manuskript"
+}

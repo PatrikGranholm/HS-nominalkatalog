@@ -1,0 +1,16 @@
+{
+ "id": "19-0332",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](670,31,880,102) L 28: 15 b\n\n![text](53,219,916,297) Hellström, Erik Gustaf (1882–1953)\n\n![text](54,340,921,590) Ung man gör visit. Komedi. Handskrivna och maskinskrivna ms i flera versioner. [Växl. titlar: Ung man med portfölj, resp.: Hans portfölj.] (Se realkat.)"
+}

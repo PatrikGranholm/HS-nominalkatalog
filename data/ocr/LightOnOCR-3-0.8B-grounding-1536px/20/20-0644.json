@@ -1,0 +1,16 @@
+{
+ "id": "20-0644",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/644",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,224,481,295) Helsingland\n\n![text](44,337,944,409) Se: Hilfeling, C.G.G.: Resor 7. = F.m. 57."
+}

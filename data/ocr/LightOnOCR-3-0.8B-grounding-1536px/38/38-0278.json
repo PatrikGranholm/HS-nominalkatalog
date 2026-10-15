@@ -1,0 +1,16 @@
+{
+ "id": "38-0278",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/278",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,252,498,316) \"R i o b r ö d e r n a\"\n\n![text](29,362,983,488) Se: \"Läderlappen\" ... Aftontidning i ett glatt studentsällskap \"Riobröderna\" ... Vf. 147."
+}

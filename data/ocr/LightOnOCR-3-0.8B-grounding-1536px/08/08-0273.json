@@ -1,0 +1,16 @@
+{
+ "id": "08-0273",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](833,29,941,99) N. 4.\n\n![text](40,177,535,241) Columbus, Samuel\n\n![text](40,294,920,411) En swänsk ordeskötsel.- Afskrift från 1700-talet af Rector Hollén i Avesta."
+}

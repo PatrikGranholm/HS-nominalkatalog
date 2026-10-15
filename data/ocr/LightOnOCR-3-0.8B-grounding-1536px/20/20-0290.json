@@ -1,0 +1,16 @@
+{
+ "id": "20-0290",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](790,13,938,84) A. 107.\n\n![text](40,197,355,262) Homilier\n\n![text](42,299,898,381) på latin och svenska. - Papp. 4:0. 1 Vol."
+}

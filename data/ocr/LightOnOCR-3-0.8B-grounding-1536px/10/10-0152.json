@@ -1,0 +1,16 @@
+{
+ "id": "10-0152",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](753,15,957,83) i: Vt.128.\n\n![text](42,161,699,230) Donndorff, Johan August\n\n![text](46,277,453,341) Vid hans död 1806. -"
+}

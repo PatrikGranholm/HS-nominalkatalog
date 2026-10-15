@@ -1,0 +1,16 @@
+{
+ "id": "31-0320",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.14,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](818,33,961,101) X 860 a\n\n![text](44,235,771,299) Mineuri-manuscriptes\n\n![text](48,350,507,414) [Ryggtitel] 124 vikta bl.\n\n![text](44,526,999,872) Innehåller akvarellerade illustrationer av verktyg för fortifikations trupper samt av befästningsverk, bl. a. Fort de Belle-Croix i Metz på 1730-talet, jämte förklarande text på franska. - Utförda i samband med Louis de Cormontaigne’s (1695-1752) berömda arbeten från 1740-talet\n\n![text](46,896,271,964) acc. 1960/17"
+}

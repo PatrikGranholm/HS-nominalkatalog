@@ -1,0 +1,16 @@
+{
+ "id": "08-0174",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](772,44,938,113) 0. 44 a.\n\n![text](41,168,883,234) C o l l e c t i o   q u a e s t i o n u m\n\n![text](41,284,981,411) (Samling av examensfrågor från examen vid Hernösands gymnasium 1814)."
+}

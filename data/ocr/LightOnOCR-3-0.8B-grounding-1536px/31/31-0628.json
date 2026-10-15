@@ -1,0 +1,16 @@
+{
+ "id": "31-0628",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](822,22,992,101) Vp. 169.\n\n![text](26,244,972,481) M o l i è r e , Jean Baptiste Poquelin, dit Marcus Wimmerberg. Comedie i 3 acter. (Lovisas roll.) Imit. af A.F.Ristell. 4:0."
+}

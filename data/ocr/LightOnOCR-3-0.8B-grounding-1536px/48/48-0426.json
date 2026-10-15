@@ -1,0 +1,16 @@
+{
+ "id": "48-0426",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](20,240,481,314) U l l s t é n , Magnus Prost\n\n![text](22,352,598,427) Bref till C. F. Fallén 1782.\n\n![text](107,471,990,544) i: Fallén, C.F., Bref till. 3. Ep. F. 1.\n\n![text](701,803,874,880) 425 87"
+}

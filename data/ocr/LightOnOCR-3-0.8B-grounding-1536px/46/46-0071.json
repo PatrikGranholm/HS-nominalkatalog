@@ -1,0 +1,16 @@
+{
+ "id": "46-0071",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/71",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](735,27,987,112) A. 600, 613.\n\n![text](25,254,620,322) S wedenborg, Emanuel\n\n![text](25,367,984,490) Om (det) nya Jerusalem. och dess himmelska lära. Två ex. folio och 8:o.\n\n![page_number](701,801,872,884) 020 96"
+}

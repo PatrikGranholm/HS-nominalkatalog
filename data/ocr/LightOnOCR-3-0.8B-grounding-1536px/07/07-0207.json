@@ -1,0 +1,16 @@
+{
+ "id": "07-0207",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.48,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](861,33,911,101) 1.\n\n![text](89,87,890,220) [Carleson, Eduard Henrik (1820-1884) justiteråd]\n\n![text](85,259,981,373) Berg, Carl Johan (1819-1905) justitieråd, statsråd\n\n![text](79,431,974,766) Personer från justitiestats expeditionen, som önskar närvara vid Oscar I:s begravning 1859: Carl Johan Berg, expeditionchef, Henric Carlheim-Gyllensköld, expeditionsekr., Eduard Carleson, t.f. byråchef, Carl Lamberg, arkivarie,\n\n![image](465,811,536,928) black circle with vertical white line\n\n![text](670,827,825,909) [Forts.]"
+}

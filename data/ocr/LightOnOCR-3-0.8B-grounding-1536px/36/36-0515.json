@@ -1,0 +1,16 @@
+{
+ "id": "36-0515",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,135,833,207) [P r o u s t, Marcel (1871-1922)] fr. förf.\n\n![text](40,290,985,414) Leche Löfgren, Mia, Marcel Proust \"avslöjad\". Föredrag.\n\n![text](188,435,414,492) i: L 54:43:5"
+}

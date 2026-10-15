@@ -1,0 +1,16 @@
+{
+ "id": "09-0472",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](53,92,522,152) Dardanellerna\n\n![text](55,203,333,267) och sundfrågan.\n\n![text](55,319,516,379) Ahnlund, Nils, excerpter.\n\n![text](111,431,298,494) i: L 69:67"
+}

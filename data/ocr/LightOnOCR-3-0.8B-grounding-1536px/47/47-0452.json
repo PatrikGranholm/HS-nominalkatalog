@@ -1,0 +1,16 @@
+{
+ "id": "47-0452",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](814,12,946,101) A. 42.\n\n![title](21,247,295,314) Tidebok\n\n![text](20,357,988,486) Johanne Nielsdotters tidebok på latin och danska. Perg. handskr. 1 vol. 8:o.\n\n![text](707,803,876,875) 47 451"
+}

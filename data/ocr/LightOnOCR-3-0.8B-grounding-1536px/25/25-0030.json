@@ -1,0 +1,16 @@
+{
+ "id": "25-0030",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](703,18,951,92) i: V.s. 143.\n\n![text](29,221,648,404) Kullberg, Carl Anders Friheten. Egenh. - 1 bl. Fol."
+}

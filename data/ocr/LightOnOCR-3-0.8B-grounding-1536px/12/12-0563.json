@@ -1,0 +1,16 @@
+{
+ "id": "12-0563",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,113,883,231) E s b e r g, Erik (1699-1769) bergsråd, adlad Bergenschöld\n\n![text](48,288,459,349) Se: Bergenschöld, Erik"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0052",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](780,15,948,82) Vf. 110.\n\n![text](45,151,931,272) Hallencreutz, Sten Engelbert, exp.-sekret., f.1787, d.18\n\n![text](46,324,951,448) Poemata Latina, cum eorum interpretatione in lingu. Suecanam.- 1 Portf."
+}

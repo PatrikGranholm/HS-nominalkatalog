@@ -1,0 +1,16 @@
+{
+ "id": "30-0078",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](54,241,327,302) Maistre\n\n![text](54,354,381,418) Maistre of game.\n\n![text](57,464,988,531) Se: Edward, 2nd Duke of York, Maistre of game.\n\n![text](761,572,888,640) X.443."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0146",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](80,162,817,236) [Banér, Svante (1797-1847) friherre]\n\n![text](77,344,967,459) Papper rör. F.A. Funcks förmynderskap för Svante Banér.\n\n![text](134,517,301,576) L 70:51:1"
+}

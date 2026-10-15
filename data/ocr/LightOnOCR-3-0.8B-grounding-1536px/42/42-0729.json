@@ -1,0 +1,16 @@
+{
+ "id": "42-0729",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.29,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,241,424,311) S k ö n s k r i f t\n\n![text](24,348,375,431) s. 27 a-b, s. 28."
+}

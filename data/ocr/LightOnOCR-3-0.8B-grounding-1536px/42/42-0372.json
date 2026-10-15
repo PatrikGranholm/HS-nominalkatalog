@@ -1,0 +1,16 @@
+{
+ "id": "42-0372",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](594,22,985,187) SgKB:2002/61pf\n\n![text](68,152,526,261) ARTHUR SJÖGREN\n\n![text](64,298,820,657) Original till omslaget till STRINDBERG: J Hafsbandet 3:e uvel. 1908"
+}

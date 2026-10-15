@@ -1,0 +1,16 @@
+{
+ "id": "42-0016",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](761,23,988,94) i: Vt. 128.\n\n![text](25,242,931,319) [S i d r e n , Jonas, professor]\n\n![text](28,360,903,427) Tacksägelse vid hans död af Professor Dahl."
+}

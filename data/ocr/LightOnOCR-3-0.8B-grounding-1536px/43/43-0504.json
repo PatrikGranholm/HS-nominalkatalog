@@ -1,0 +1,16 @@
+{
+ "id": "43-0504",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,25,925,110) B. 581.\n\n![text](26,250,666,321) Stadsprivilegier\n\n![text](26,362,928,496) Samling av strödda handlingar rörande stadsprivilegier. 4:0.\n\n![text](712,794,884,874) 43 503"
+}

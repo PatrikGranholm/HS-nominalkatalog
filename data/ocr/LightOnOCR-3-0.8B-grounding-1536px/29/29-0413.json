@@ -1,0 +1,16 @@
+{
+ "id": "29-0413",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](792,18,968,112) $\\times$ D. 334.\n\n![text](26,252,359,316) Luth, Petrus\n\n![text](27,362,985,487) Annontationes ofver Svenska historien ... saml. af J. Lars Godhenius, Skara 1781. 8:o."
+}

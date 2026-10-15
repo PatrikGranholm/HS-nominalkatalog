@@ -1,0 +1,16 @@
+{
+ "id": "38-0525",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](779,25,945,92) Vt. 101.\n\n![text](27,244,665,311) Rosenheim, Wilhelm von\n\n![text](27,352,989,483) Klagosång på konung Gustaf III:s helga åminnel- sedag den 6 Junii 1792. Orig. 4:0."
+}

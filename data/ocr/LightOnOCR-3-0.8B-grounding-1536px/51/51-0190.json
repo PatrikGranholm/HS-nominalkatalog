@@ -1,0 +1,16 @@
+{
+ "id": "51-0190",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](114,159,730,227) A.B. W i v e f i l m, Stockholm\n\n![text](114,277,931,338) Brev till Waldemar Hammenhög, 7 st., 1940-42\n\n![text](170,392,356,452) i: L 124:1\n\n![text](696,801,866,874) 68L LS"
+}

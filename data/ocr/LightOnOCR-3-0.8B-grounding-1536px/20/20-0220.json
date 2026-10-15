@@ -1,0 +1,16 @@
+{
+ "id": "20-0220",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,177,922,302) Horn, Christer, af Åminne, kanslråd, friherre\n\n![text](40,333,983,457) Se: Locke, J.: Betänkande ang. penninginteres- sets minskande och handeln.- = B. 912 a."
+}

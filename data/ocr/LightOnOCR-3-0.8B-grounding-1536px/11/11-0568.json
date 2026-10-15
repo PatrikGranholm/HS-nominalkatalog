@@ -1,0 +1,16 @@
+{
+ "id": "11-0568",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](34,194,872,264) [E k e b l a d, Johan Andersson, d. 1608]\n\n![text](33,307,896,431) Se: Karl IX, Brev till J- A- E-, 1570-1606 i: Engestr. B.IV.2.13.(nr 1)."
+}

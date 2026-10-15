@@ -1,0 +1,16 @@
+{
+ "id": "16-0489",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](25,216,566,292) Gustav II Adolf\n\n![text](25,322,988,459) Litteræ ad [Jan] Rutgersium, aug. 1624. Ex cod. Fiholmensi T. III.\n\n![text](130,496,661,575) Engestr. B.I.2.2. (nr 39)."
+}

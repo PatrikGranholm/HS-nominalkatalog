@@ -1,0 +1,16 @@
+{
+ "id": "04-0577",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](38,181,474,254) Bilberg, Johan\n\n![text](31,298,957,427) Till konungen ingifvet utlåtande om Nic. Tib-laei bok: Mysteria Prophetica.\n\n![text](181,422,935,542) i: Strödda litteraturhistoriska handlingar och uppsatser.\n\n![text](707,535,835,601) R. 28."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0400",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](790,57,901,119) L 175\n\n![text](79,142,779,212) Tante [S c h ö n m e y r, Jeannette]\n\n![text](79,318,487,379) Efterlämnade papper.\n\n![text](81,404,698,462) Se förteckning i realkatalogen\n\n![text](83,484,677,548) \"Övriga arkivbildare\" Pärm 13"
+}

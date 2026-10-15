@@ -1,0 +1,16 @@
+{
+ "id": "02-0221",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](794,62,905,122) L 175\n\n![text](81,152,595,292) A n n e r s t e d t, Hilda f. Bergman (1860- )\n\n![text](82,401,490,462) Efterlämnade papper.\n\n![text](83,487,701,630) Se förteckning i realkatalogen \"Övriga arkivbildare\" Pärm 13"
+}

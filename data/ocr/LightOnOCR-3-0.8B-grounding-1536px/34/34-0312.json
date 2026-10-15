@@ -1,0 +1,16 @@
+{
+ "id": "34-0312",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](155,206,727,270) Ottravads socken, Skarab.län.\n\n![text](154,312,442,383) F.h.9. avd.82."
+}

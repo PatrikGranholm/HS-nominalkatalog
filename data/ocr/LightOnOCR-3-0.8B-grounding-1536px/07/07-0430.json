@@ -1,0 +1,16 @@
+{
+ "id": "07-0430",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](20,129,877,250) Cedergren, Per Wilhelm (1823-1896) marinålare\n\n![text](18,303,920,418) En Februari Gubbes Monolog med tanke på sjöförsvaret, 1 bl.\n\n![text](80,471,247,528) i: Vf 65"
+}

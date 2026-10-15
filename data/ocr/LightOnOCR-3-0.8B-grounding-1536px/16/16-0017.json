@@ -1,0 +1,16 @@
+{
+ "id": "16-0017",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,162,357,229) Graduale\n\n![text](48,277,961,347) Svecicum [sive svecanum]. Lübeck 1493.- Fol.\n\n![text](288,392,879,462) Sv. saml. Ligg.-Fol. 82 a 5.\n\n![text](588,474,787,633) F 1700 Fol. 256"
+}

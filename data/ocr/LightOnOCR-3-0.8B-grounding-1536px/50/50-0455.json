@@ -1,0 +1,16 @@
+{
+ "id": "50-0455",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,18,922,94) A. 577.\n\n![text](22,242,498,311) Wetterdahl, J\n\n![text+](796,244,907,306) Prost\n\n![text](22,352,968,478) Ett ex. av Sions sånger. 1787, vari ägaren utsatt författarnamnen.\n\n![text](701,804,872,880) bSb 09"
+}

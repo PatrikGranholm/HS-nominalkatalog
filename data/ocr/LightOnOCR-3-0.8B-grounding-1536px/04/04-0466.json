@@ -1,0 +1,16 @@
+{
+ "id": "04-0466",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](25,224,425,287) # Berättelse\n\n![text](25,337,998,635) Enn sandferdig berättelse på några skrifter som stå på en runesten emellan Norge och Jemt-teland, som giffva till kenne, huru ther will med tiden tillgå här wttj Suerige ... [Stenen i grönan dal.]\n\n![text](211,690,740,762) Engestr. B.III.1.5.(nr 8)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1090",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1090",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.39,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](760,5,921,78) A. 632 a.\n\n![text](64,221,341,277) Böhme, Jacob\n\n![text](61,387,985,804) Psychologia [.] vera eller fyratio frågor om själen... författade af doctor Balthasar Walther ... ock ... besvarade genom den uplysta tyska theosophen Jacob Böhm år 1620. Hvarjemte vid änden är bifogat Det omvända ögat om själen och hennes bild. Ifrån tyskan öfversatt år 1785. Copierad af S. Lindlöf 1789. - 1 vol., 8:o.\n\n![image](456,840,527,958) black circular stamp with vertical line"
+}

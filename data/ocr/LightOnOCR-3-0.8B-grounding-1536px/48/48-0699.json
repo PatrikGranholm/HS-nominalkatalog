@@ -1,0 +1,16 @@
+{
+ "id": "48-0699",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/699",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](818,13,969,94) Vo. 42.\n\n![text](18,244,459,314) U t i l e D u l c i\n\n![text](20,357,970,481) Tal, hållet vid en festlig sammankomst i Utile Dulci. 1 vol. 4:0, kartonerad.\n\n![page_number](709,798,881,872) 869 8b"
+}

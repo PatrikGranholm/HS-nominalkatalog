@@ -1,0 +1,16 @@
+{
+ "id": "05-0157",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,179,435,254) Björklund,\n\n![text](41,297,901,420) Se: Josephson, L.: Biografier över teaterfolk."
+}

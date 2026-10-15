@@ -1,0 +1,16 @@
+{
+ "id": "03-0601",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](62,137,920,255) Benzelius, Erik d.ä. (1632-1709) ärkebiskop\n\n![text](64,311,944,544) Quod felix faustumque esse subeat Deus. Studia semestria illust. comitis Gustavi Adolphi De la Gardie ab anni 1662 exortio ad finem Junij continuanda si... 4 s.\n\n![text](124,604,419,660) i: Autografsaml."
+}

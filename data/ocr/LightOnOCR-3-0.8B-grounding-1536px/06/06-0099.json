@@ -1,0 +1,16 @@
+{
+ "id": "06-0099",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,231,516,354) [B r a n d i s, Matthaeus] boktryckare\n\n![text](35,439,996,556) Se: Collijn, I., Samlingar till Lübecks boktryckeri- historia [Jfr. realkat.]\n\n![text](622,580,811,642) U 387:42:5"
+}

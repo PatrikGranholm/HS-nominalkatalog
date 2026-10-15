@@ -1,0 +1,16 @@
+{
+ "id": "30-0332",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](88,71,522,140) Marcks von Würtemberg\n\n![text](90,190,905,250) se Realkatalogen: Heraldik (efter D 299)"
+}

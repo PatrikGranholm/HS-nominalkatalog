@@ -1,0 +1,16 @@
+{
+ "id": "34-0361",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](14,244,640,324) [Oxenstierna, Axel]\n\n![text](16,367,959,493) Se: Rudbeck, O., Sorg- och klagesång öfwer A. Oxenstierna ... 1654. S. 252."
+}

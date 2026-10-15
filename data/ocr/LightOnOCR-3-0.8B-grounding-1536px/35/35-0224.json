@@ -1,0 +1,16 @@
+{
+ "id": "35-0224",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,244,898,316) Paulinus Gothus, Laurentius\n\n![text](30,358,564,427) Dissertationes. Fol. Orig.\n\n![text](172,466,583,541) Engestr. C. IV.1.44."
+}

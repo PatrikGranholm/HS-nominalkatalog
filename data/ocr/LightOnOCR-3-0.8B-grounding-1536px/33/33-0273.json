@@ -1,0 +1,16 @@
+{
+ "id": "33-0273",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](570,29,875,99) Vp 11e:1984/85:6\n\n![text](51,149,430,206) N o r m a n , Marsha\n\n![text](53,259,776,319) Go'natt, Mor. Övers.: Gunilla Anderman.\n\n![text](51,374,981,497) Pjäshäfte Stockholms Stadsteater spelåret 1984/85. [Duplic.]"
+}

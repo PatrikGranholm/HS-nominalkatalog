@@ -1,0 +1,16 @@
+{
+ "id": "01-0499",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](824,72,949,135) Vu.44.\n\n![text](46,227,235,293) A j a x ,\n\n![text](48,344,947,525) tragedie, mise en musique par M.Bertin..... representee ... á Stockholm le 9 avril 1724. ( endast texten)\n\n![text](192,577,681,640) Gripsholms Bibl. nr 223."
+}

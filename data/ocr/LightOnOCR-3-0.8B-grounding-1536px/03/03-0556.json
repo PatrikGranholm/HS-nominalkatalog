@@ -1,0 +1,16 @@
+{
+ "id": "03-0556",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/556",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](69,134,554,204) [Bengtsson, Lasse]\n\n![text](67,237,901,364) Banér, Peder (Pär) (1588-1644) rikskanslråd, lagman\n\n![text](64,416,887,537) Kvitto på av Lasse Bengtsson mottagna pengar 1614\n\n![text](125,593,421,649) i: Autografsaml."
+}

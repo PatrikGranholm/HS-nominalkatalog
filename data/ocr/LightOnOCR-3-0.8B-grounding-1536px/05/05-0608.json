@@ -1,0 +1,16 @@
+{
+ "id": "05-0608",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,118,914,250) [B o l t e n s t e r n, Joakim Ernst (1687-1763) major]\n\n![text](24,292,929,415) Ehrenstrahl Frans Joachim (1670-1735) statssekr., landshövding\n\n![text](22,469,876,539) Reseintyg fär Joakim Ernst Boltenstierna, 1708\n\n![text](77,586,372,643) i: Autografsaml."
+}

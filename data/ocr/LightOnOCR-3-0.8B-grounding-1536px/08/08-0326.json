@@ -1,0 +1,16 @@
+{
+ "id": "08-0326",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,224,323,297) Copia, -or\n\n![text](109,337,302,406) Se: Kopia"
+}

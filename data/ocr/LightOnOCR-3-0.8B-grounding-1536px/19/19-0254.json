@@ -1,0 +1,16 @@
+{
+ "id": "19-0254",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](108,151,666,212) H e l a n d, Eva von, f. Uggl\n\n![text](111,319,392,379) Bouppteckningar\n\n![text](425,466,609,525) i: L 50:11"
+}

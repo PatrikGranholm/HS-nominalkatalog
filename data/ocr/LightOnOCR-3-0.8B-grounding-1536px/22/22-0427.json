@@ -1,0 +1,16 @@
+{
+ "id": "22-0427",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](24,211,257,279) Karl XI\n\n![text](27,321,988,509) Copia utaf det ... bref, som konung Carl den XI med egen hand hafwer skrifwit till ... Bengt Oxenstierna, 27 juni 1687.\n\n![text](190,546,719,622) Engestr. B.II.1.7.(nr 22)."
+}

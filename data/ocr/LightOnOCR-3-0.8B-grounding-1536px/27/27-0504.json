@@ -1,0 +1,16 @@
+{
+ "id": "27-0504",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,30,964,99) V.f. 137 a.\n\n![text](24,254,500,317) Levertin, Oscar\n\n![text](27,367,990,544) Dikter i koncept och utskrift, litterära utkast och skizzer, biografiska handlingar m.m. till största delen egenh. En portf. folio."
+}

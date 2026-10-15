@@ -1,0 +1,16 @@
+{
+ "id": "32-0049",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](720,33,925,103) Ep. M. 10.\n\n![text](26,251,646,317) Munktell, Johan Henrik\n\n![text](27,357,990,601) Brev från honom till hans fader bergsrådet J.J. Munktell på Grycksbo bruk i Dalarna, skrivna under en resa till Tyskland och Frankrike förestagen under åren 1829-30."
+}

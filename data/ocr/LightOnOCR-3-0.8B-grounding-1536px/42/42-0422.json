@@ -1,0 +1,16 @@
+{
+ "id": "42-0422",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](51,251,581,327) [S j ö s t r ö m, släkten]\n\n![text](51,374,933,490) Se: Hellbom, A., Släkterna för Sjöström och Selander...\n\n![text](559,511,703,576) i:H.36."
+}

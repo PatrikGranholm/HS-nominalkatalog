@@ -1,0 +1,16 @@
+{
+ "id": "41-0514",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.91,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](796,64,951,129) L 93:1:4\n\n![text](92,171,780,240) S e r g e l, Johan Tobias (1740-1814)\n\n![text](94,287,987,457) Arfskiftes Handlingar uti framl:ne Hofintenden och Riddaren Johan Tobias Sergells Sterbhus.\n\n![text](94,456,950,515) Testamenten, 2 st. egenhändiga, dat. 15.6.1812\n\n![text](95,518,745,572) Bouppteckningar o.d. efter J. T. S.\n\n![text](94,572,877,741) Betjänten Lars Renströms och hushållerskan Christina Stenbergs utkvitteringar av arv efter J. T. S."
+}

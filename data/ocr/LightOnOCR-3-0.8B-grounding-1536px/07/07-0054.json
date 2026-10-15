@@ -1,0 +1,16 @@
+{
+ "id": "07-0054",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](68,118,946,204) C a m é e n, Erland von (1670-1729) kommerseråd\n\n![text](69,227,759,307) Intyg för notarien Bengt Hofsten 1716\n\n![text](124,346,422,409) i: Autografsaml."
+}

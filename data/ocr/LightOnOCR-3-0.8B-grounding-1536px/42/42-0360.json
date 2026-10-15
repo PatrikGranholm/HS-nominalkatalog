@@ -1,0 +1,16 @@
+{
+ "id": "42-0360",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](757,54,918,128) U 386: 4\n\n![text](111,227,819,346) Sjögren, Carl Arthur (1874–1951) bokkonstnär\n\n![text](112,397,891,513) Anteckningar rörande exlibris, silhuetter, personhistoria, Stockholmiana och diverse."
+}

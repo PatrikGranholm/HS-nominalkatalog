@@ -1,0 +1,16 @@
+{
+ "id": "02-0823",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/823",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](557,67,857,135) Vp 11e:1964/65:1\n\n![text](57,154,564,215) Audiberti, Jacques\n\n![text](57,264,818,328) GLAPION - EFFEKTEN. Övers.: Stig Ahlgren.\n\n![text](57,355,435,409) Bearb.: Sten Lonnert\n\n![text](56,464,988,527) Pjäshäfte Stadsteatern spelåret 1964/65. [Duplic.]"
+}

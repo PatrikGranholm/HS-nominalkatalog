@@ -1,0 +1,16 @@
+{
+ "id": "05-0561",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/561",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](683,11,971,74) Kempes autogr.\n\n![text](35,224,890,300) [B o J o n s s o n (Grip) ] ( -1386)\n\n![text](32,344,969,472) Ägobyteshandling mellan B-J-G- och riddaren Pether Porse.1377. 8:o.1 bl.perg.[21,5x23,5cm]"
+}

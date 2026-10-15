@@ -1,0 +1,16 @@
+{
+ "id": "22-0581",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](746,19,954,94) * D. 1086.\n\n![text](37,178,512,242) Carl XIV Johan\n\n![text](37,287,937,536) Vingt et huit lettres d.S.A.R. Mgr le Prince Royal Charles Jean au Rigs Statholder Comte Charles de Mörner de 1816.- Cinquante & sept lettres ... de 1818. -"
+}

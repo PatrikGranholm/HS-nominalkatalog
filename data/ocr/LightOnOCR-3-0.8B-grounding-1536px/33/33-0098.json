@@ -1,0 +1,16 @@
+{
+ "id": "33-0098",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](78,114,808,181) Om Nordskens beskaffenhet\n\n![text](78,341,361,398) Se Gissler Nils\n\n![text](77,452,435,517) i X 503h sid. 53-69"
+}

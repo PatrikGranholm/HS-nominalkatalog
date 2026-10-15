@@ -1,0 +1,16 @@
+{
+ "id": "06-1064",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1064",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](53,137,888,205) [B ä r t l i n g, Johan Rudolph, kommissarie]\n\n![text](50,252,946,369) Berch, Anders d.ä. (1711-1774) prof. i national-ekonomi, akademiräntmästare\n\n![text](50,427,946,548) Resepass för kommissarien Johan Rudolph Bärtling 1734\n\n![text](109,603,405,657) i: Autografsaml."
+}

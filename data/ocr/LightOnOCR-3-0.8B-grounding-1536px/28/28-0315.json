@@ -1,0 +1,16 @@
+{
+ "id": "28-0315",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](57,118,968,182) [L i n d b e r g, Per August (1890-1944)regissör]\n\n![text](54,344,731,458) E k, Emy, Excerpter och anteckningar i: L 147:86"
+}

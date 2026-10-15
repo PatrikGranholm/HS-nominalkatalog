@@ -1,0 +1,16 @@
+{
+ "id": "40-0349",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](161,207,774,290) S:t Nicolai socken, Söderm. län.\n\n![text](162,337,328,404) F.1.9:2."
+}

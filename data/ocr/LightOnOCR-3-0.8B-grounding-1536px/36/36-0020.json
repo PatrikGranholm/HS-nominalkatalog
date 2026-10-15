@@ -1,0 +1,16 @@
+{
+ "id": "36-0020",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](742,22,968,94) i: Vt. 128.\n\n![text](27,246,850,321) [P h i l i p s s o n , Regina Cederborg]\n\n![text](27,360,598,428) Verser vid hennes graf 1717."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0473",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](803,33,968,113) xA. 939.\n\n![text](27,255,481,317) Resta, Sebastiano\n\n![text](27,366,988,545) Supplemento alla prima parte de libro intitolato il Corregio in Roma. [Uppgifter om Birgitas hus i Rom.]"
+}

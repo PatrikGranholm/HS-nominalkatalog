@@ -1,0 +1,16 @@
+{
+ "id": "44-0509",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.9,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](166,257,370,319) Stockholm.\n\n![text](166,369,431,434) Skeppsholmen.\n\n![text](162,474,631,549) F.m.18 n:o 1, lavering.\n\n![page_number](709,801,881,880) 44 506"
+}

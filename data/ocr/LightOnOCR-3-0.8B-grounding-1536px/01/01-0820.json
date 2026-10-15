@@ -1,0 +1,16 @@
+{
+ "id": "01-0820",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/820",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](61,114,974,230) Aminøf, Johan Gabriel (1767-1828) general-major\n\n![text](62,282,900,346) Anhållan om resepass för Johan O. Lodéen 1813\n\n![text](120,403,417,458) i: Autografsaml."
+}

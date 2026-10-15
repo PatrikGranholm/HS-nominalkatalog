@@ -1,0 +1,16 @@
+{
+ "id": "14-0698",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/698",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](811,15,962,92) U. 373.\n\n![text](37,168,679,244) Fägerstjerna, Håkan\n\n![text](38,281,983,407) Register ... öfver ... H.F-S Böcker ... 1693.- Fol. 22 bl."
+}

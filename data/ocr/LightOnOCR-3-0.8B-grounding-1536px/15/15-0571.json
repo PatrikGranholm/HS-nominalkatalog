@@ -1,0 +1,16 @@
+{
+ "id": "15-0571",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](792,31,938,101) I.s. 6.\n\n![text](42,161,575,224) G j ö r v e l l , Carl C:n\n\n![text](40,274,959,456) Samlingar till biografi öfver Johannes Schefferus, använda vid utarbetandet af Fants i Uppfostringssällskapet belönta minne.- 4:o."
+}

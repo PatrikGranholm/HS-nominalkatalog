@@ -1,0 +1,16 @@
+{
+ "id": "42-0563",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.13,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](103,96,508,214) Skog, Helge skådesp.\n\n![text](306,212,334,267) &\n\n![text](103,269,387,387) Falk, Peder skådesp.\n\n![text](105,436,818,497) Se: Falk, Peder i: Vp11e:1995/96:7"
+}

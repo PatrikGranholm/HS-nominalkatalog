@@ -1,0 +1,16 @@
+{
+ "id": "16-0276",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](851,46,981,116) P. 45.\n\n![text](40,154,692,219) Grubbe, Samuel (1786-1853)\n\n![text](40,269,990,387) Propaedeutik till den theoretiska philosophien. Anteckningar från 1820-talet af C.H.Ekstrand.-"
+}

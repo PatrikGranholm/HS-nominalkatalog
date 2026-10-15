@@ -1,0 +1,16 @@
+{
+ "id": "03-0089",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](44,230,437,296) Bandrosen.\n\n![text](46,340,740,407) Den blå bandrosen. Försök i 1 akt.\n\n![text](148,409,440,468) Se: Palin, Lina"
+}

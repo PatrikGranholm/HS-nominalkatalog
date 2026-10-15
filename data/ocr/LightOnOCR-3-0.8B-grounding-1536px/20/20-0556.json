@@ -1,0 +1,16 @@
+{
+ "id": "20-0556",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/556",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](35,179,672,248) H å r d h , Axel , stallmästare\n\n![text](37,287,998,361) Verser öfver H- ,d.1704 af B.R. [Bror Rålamb ?]\n\n![text](179,389,631,455) = Rålamb. Fol.,nr 158."
+}

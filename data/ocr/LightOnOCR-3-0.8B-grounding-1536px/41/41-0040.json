@@ -1,0 +1,16 @@
+{
+ "id": "41-0040",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,107,958,229) S c h l a c k o u, Anna Catharina g. Wachschlager ( 1724)\n\n![text](46,276,643,337) Se: Wachschlager, Anna Catharina"
+}

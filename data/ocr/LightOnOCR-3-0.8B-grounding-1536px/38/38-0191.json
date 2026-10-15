@@ -1,0 +1,16 @@
+{
+ "id": "38-0191",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](51,94,634,160) Riksdagshistoria\n\n![text](54,207,517,269) Ahnlund, Nils, excerpter.\n\n![text](111,319,318,381) i: L 69:100"
+}

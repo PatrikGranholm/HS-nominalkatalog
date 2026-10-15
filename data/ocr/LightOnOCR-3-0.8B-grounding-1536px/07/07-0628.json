@@ -1,0 +1,16 @@
+{
+ "id": "07-0628",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](51,148,979,261) C e l s i n g, Gustaf (1723-1789) pres. i kommers- koll.\n\n![text](49,312,534,381) Fragment av skrivelse 1784\n\n![text](105,431,400,488) i: Autografsaml."
+}

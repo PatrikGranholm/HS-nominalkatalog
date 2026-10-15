@@ -1,0 +1,16 @@
+{
+ "id": "46-0306",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](731,29,868,90) U 372 h\n\n![text](85,137,830,196) S ä b y l u n d, de Frietzckys bibliotek\n\n![text](84,247,922,422) Katalog över Claes de Frietzckys bibliotek på Säbylund, upprättad av Eugène Lewenhaupt (omkr 1900)\n\n![page_number](707,803,878,879) 46 304"
+}

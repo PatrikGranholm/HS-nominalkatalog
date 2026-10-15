@@ -1,0 +1,16 @@
+{
+ "id": "07-0108",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](44,150,942,272) [C a r d o n , Johan Elis, f.1802,d.1878, litograf o. tecknare.]\n\n![text](42,289,905,521) Notiser om C- i: Mandelgren, N. M.: Samlingar om Svenska konstnärer. Målare. I. 52."
+}

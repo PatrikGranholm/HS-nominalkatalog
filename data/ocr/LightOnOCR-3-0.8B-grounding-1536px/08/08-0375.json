@@ -1,0 +1,16 @@
+{
+ "id": "08-0375",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/375",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](12,144,408,202) Craufurd, Ruth\n\n![text+](720,141,940,206) (Brightwood)\n\n![text](12,284,585,344) Barabbas. A short one act play.\n\n![text](160,427,922,544) i: L 120:1 Bil. till brev från Ruth Craufurd till Pär Lagerkvist."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0066",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,242,711,307) Richer de Louvain\n\n![text](31,354,379,423) Två odat. poemer.\n\n![text](114,469,999,598) i: Brev till drottning Lovisa Ulrika. D. 934, D. 934 a."
+}

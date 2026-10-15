@@ -1,0 +1,16 @@
+{
+ "id": "04-0650",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/650",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](64,112,739,176) Birger: Hugo (1854-1887) målare\n\n![text](64,222,868,340) \"Fernissfrukosten hos Ledoyen\". Egenhändigt manuskript. 2 s. 4:0\n\n![text](124,401,420,455) i: Autografsaml."
+}

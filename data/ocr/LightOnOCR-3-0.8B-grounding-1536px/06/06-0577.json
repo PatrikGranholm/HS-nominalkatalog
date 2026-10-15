@@ -1,0 +1,16 @@
+{
+ "id": "06-0577",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](31,122,944,251) [Broman, Erland (1704-1757) pres. i kommerskoll.]\n\n![text](31,298,757,368) Creutz, Jacob Ernst (1727-1778) överste\n\n![text](28,414,942,535) Kvitto på pengar, betalade av pres. Erland Broman 1749\n\n![text](84,588,382,646) i: Autografsaml."
+}

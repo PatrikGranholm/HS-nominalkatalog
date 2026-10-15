@@ -1,0 +1,16 @@
+{
+ "id": "23-0079",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,202,518,269) Karlsten, Arvid\n\n![text](42,317,996,384) Se: Brynolphi, Arv.: Anteckningsbok.- = I.b.71."
+}

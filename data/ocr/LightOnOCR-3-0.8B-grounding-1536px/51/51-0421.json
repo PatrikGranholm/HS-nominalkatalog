@@ -1,0 +1,16 @@
+{
+ "id": "51-0421",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](85,304,382,369) Wä g n e r, Elin\n\n![text](87,424,309,480) Födelsedagen.\n\n![text](122,521,929,705) Tryckmanus, Svenska Dagbladet. Maskinskrift med egenhändiga rättelser och tillägg, i: Autografsamlingen.\n\n![text](698,801,868,874) 51 420"
+}

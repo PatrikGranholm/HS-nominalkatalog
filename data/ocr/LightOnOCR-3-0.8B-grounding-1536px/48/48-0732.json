@@ -1,0 +1,16 @@
+{
+ "id": "48-0732",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/732",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](780,16,942,96) $^{\\text{x}}$ D. 822.\n\n![title](19,246,214,317) U t t o g\n\n![text](22,358,999,712) Kort uttog af det Cancellie Diario eller Journal, som åhr 1715 blef hållit uppå Amirals Skeppet Giötha Leijon under påstående Siööexpedition med K. M $^{\\text{ts}}$ Öhrlogz Flotta och under Commando af den då tillförordnade Ammiral en Cheff Claes Sparre.\n\n![text](707,806,877,877) $\\text{LCL} \\quad 87$"
+}

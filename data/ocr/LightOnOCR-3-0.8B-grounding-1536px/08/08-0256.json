@@ -1,0 +1,16 @@
+{
+ "id": "08-0256",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](772,13,959,87) * B. 451.\n\n![text](42,152,799,222) Colling, Lars Johan & Wall\n\n![text](40,267,938,451) Föreläsningar över rättegångsbalken av L. J. Colling item av adjunkten doctor Wall,1765.- Uppt. av Jonas Hult."
+}

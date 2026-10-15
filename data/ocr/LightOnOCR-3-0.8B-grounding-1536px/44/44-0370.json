@@ -1,0 +1,16 @@
+{
+ "id": "44-0370",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](818,18,950,98) M. 80.\n\n![text](27,247,988,490) Stockenström, Carl Reinh. Polhem von (1818-90) Anteckningar angående St. Kopparbergs bergslag. 4:0.\n\n![text](701,802,870,876) 44 367"
+}

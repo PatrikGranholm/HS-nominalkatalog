@@ -1,0 +1,16 @@
+{
+ "id": "10-0121",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](58,118,932,297) D o h n a, Carl August (1691-1744) generalmajor Reseintyg för drängen Andreas Casner, 1714\n\n![text](116,342,412,400) i: Autografsaml."
+}

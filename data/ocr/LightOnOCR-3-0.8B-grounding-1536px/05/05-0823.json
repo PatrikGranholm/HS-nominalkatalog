@@ -1,0 +1,16 @@
+{
+ "id": "05-0823",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/823",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.3,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](72,171,468,233) Boström, Ingrid\n\n![text](74,286,988,458) Se: Berg, Gudrun & Boström, Ingrid. Kollektiv arbete. Zigenare. Förf. av Gudrun Berg och Ingrid Boström m.fl.\n\n![text](648,509,968,576) Vp 11d:1968/69:98\n\n![text](76,594,898,662) Pjäshäfte Dramaten spelåret 1968/69. [Dupl.]\n\n![image](468,809,538,928) black circular stamp with vertical white line"
+}

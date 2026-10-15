@@ -1,0 +1,16 @@
+{
+ "id": "05-0770",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/770",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  999
+ ],
+ "text": "![text](38,99,300,157) Borgare,\n\n![text](40,201,483,255) Adlade, i bokstavsföljd.\n\n![text](40,307,501,360) Ahnlund, Nils, excerpter.\n\n![text](93,407,266,464) i: L 69:6"
+}

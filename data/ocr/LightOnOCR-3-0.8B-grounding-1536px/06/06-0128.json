@@ -1,0 +1,16 @@
+{
+ "id": "06-0128",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](57,140,857,254) B r a n t i n g, Georg (1887-1965) advokat, politiker\n\n![text](59,310,953,429) Påminnelsekort från Stockholms högskolas bibliotek\n\n![text](118,486,414,540) i: Autografsaml."
+}

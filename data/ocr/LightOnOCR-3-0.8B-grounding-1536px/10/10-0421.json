@@ -1,0 +1,16 @@
+{
+ "id": "10-0421",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](35,157,353,215) Duval, Sven\n\n![text](33,267,404,328) Elsa. En sångarsaga.\n\n![text](109,382,334,443) i: L 41:85:2"
+}

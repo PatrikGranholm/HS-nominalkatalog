@@ -1,0 +1,16 @@
+{
+ "id": "44-0490",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,252,383,314) Stockholm\n\n![text](29,367,335,425) Nationalmuseum.\n\n![text](88,474,992,594) Se: Fredenheim, C.F., Beskrivning över statuer m.m. i Kongl. Museum. S. 19.\n\n![text](712,800,883,874) 44 487"
+}

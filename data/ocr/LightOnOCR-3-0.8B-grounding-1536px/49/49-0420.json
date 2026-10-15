@@ -1,0 +1,16 @@
+{
+ "id": "49-0420",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](640,12,854,84) X. 281a: 4\n\n![text](33,127,937,204) Wallvijk, Johan von (1710-76) riksråd\n\n![text](35,243,994,543) Till Hans Kongl. Maj:t underdåstigst ang. innevarande års brist i staten till 18 t[unno]rguld och dess uppfyllande. [Utredning av statskontoret]. Dat. 31 aug. 1764. [Jämte bil.] Fol. 34 bl.\n\n![page_number](705,796,876,870) 5bb 6b"
+}

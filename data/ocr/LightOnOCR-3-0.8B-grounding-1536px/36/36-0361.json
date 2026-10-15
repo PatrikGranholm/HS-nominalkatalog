@@ -1,0 +1,16 @@
+{
+ "id": "36-0361",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](787,15,951,101) *A. 482.\n\n![text](25,246,607,318) Pontoppidan, Eric\n\n![text](27,351,968,429) Den gamla Frågan: Om dansa är synd. 4:0. 56 s."
+}

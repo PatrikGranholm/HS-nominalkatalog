@@ -1,0 +1,16 @@
+{
+ "id": "09-0134",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](740,62,916,124) M 171 a 2\n\n![text](79,197,839,319) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](82,377,955,555) Voyages français à destination de la mer du Sud avant Bougainville (1695-1749). Handskrift dat. 1905. Beträffande inledningen se: M 171 a 4."
+}

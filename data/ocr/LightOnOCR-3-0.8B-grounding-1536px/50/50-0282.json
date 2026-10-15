@@ -1,0 +1,16 @@
+{
+ "id": "50-0282",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](777,27,924,93) M. 210.\n\n![text](25,244,706,309) Wertmüller, Adolf Ulrik\n\n![text](25,357,971,481) Journal om resan från Stockholm til Hamburg år 1799. 8:o. 5 skrivna bl. 1 vol.\n\n![text](703,806,875,880) L8Z 05"
+}

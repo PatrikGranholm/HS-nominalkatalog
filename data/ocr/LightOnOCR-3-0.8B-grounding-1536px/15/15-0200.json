@@ -1,0 +1,16 @@
+{
+ "id": "15-0200",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](770,29,940,102) Ep.G. 3.\n\n![text](40,179,659,246) Geijer, Carl Emanuel von\n\n![text](38,294,985,475) Brev till C- E- von G- från skilda korrespondenter, samt ett brev från G- till sonen Bror Bengt Gustaf von G- . - 1 Vol. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0911",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/911",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![page_number](779,25,909,101) Ep.10.\n\n![text](43,227,443,287) Avskrifter\n\n![text](43,341,864,404) Avskrifter av brev till skilda personer."
+}

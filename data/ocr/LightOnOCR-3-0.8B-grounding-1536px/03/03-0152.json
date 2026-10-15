@@ -1,0 +1,16 @@
+{
+ "id": "03-0152",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](211,317,744,384) Bankeryds socken, Jönk. län.\n\n![text](211,424,459,496) F.1.9:4 s.7."
+}

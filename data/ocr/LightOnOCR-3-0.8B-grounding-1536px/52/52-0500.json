@@ -1,0 +1,16 @@
+{
+ "id": "52-0500",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](818,27,945,96) 0. 20.\n\n![title](21,237,764,311) Örnhielm, Claudius Arrhenius\n\n![text](23,356,966,650) Innehåller en stor mängd originale bref, concepter och andra handlingar, rörande tvisten emellan Consistorium Academicum i Upsala, samt boktryckaren Henrik Curio och dess fullmäktig Olof Rudbeck, angående trycket.\n\n![page_number](694,812,866,887) 005 75"
+}

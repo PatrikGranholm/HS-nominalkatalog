@@ -1,0 +1,16 @@
+{
+ "id": "38-0242",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](29,247,428,312) Rimkrönika\n\n![text](31,357,948,550) Se: Stycken av gamla prosaiska och av lilla rimkrönikan, avskr. från 1600-talet. *D. 455."
+}

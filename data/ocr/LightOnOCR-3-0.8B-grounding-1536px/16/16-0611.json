@@ -1,0 +1,16 @@
+{
+ "id": "16-0611",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,176,622,249) Gustaf IV Adolf\n\n![text](41,290,983,536) Koncept till frivillig tron-afsägelse.- Orig. odat., jämte anteckningar af grefve H.A.v.Fersen. - = Engestr. Osign.13."
+}

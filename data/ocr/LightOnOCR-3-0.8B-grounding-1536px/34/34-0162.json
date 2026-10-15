@@ -1,0 +1,16 @@
+{
+ "id": "34-0162",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](164,247,677,324) Oppeby socken, Österg. län.\n\n![text](164,357,454,434) F.h.8. avd.34."
+}

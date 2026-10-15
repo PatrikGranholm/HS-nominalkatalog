@@ -1,0 +1,16 @@
+{
+ "id": "31-0014",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](27,249,344,319) Medelpad\n\n![text](30,359,977,429) [Statistisk beskrifning, troligen af år 1738.]\n\n![text](31,426,481,485) Afskrift. Fol. 17 sid.\n\n![text](114,531,999,654) i: Tilas, D., Topogr. saml. öf. Sverige. Fol. M. 22."
+}

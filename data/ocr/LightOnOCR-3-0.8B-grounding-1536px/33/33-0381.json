@@ -1,0 +1,16 @@
+{
+ "id": "33-0381",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/381",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](818,77,968,157) A. 786.\n\n![text](25,244,627,312) Nya testamentet\n\n![text](25,352,944,483) på estniska språket. Cod. Chart. lit. 4:0. 744 p. Svart skinnbd, Karl XII:s namnchiffer."
+}

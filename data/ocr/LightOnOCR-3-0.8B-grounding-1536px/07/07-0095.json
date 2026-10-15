@@ -1,0 +1,16 @@
+{
+ "id": "07-0095",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](594,35,883,101) Kempes autogr.\n\n![text](46,255,761,327) Carl 1, Carl von (1764–1821)\n\n![text](44,401,999,689) Efterlysning. 1799. 4:o. 1 bl. – Intyg för kocken Pierre Bichard. 1818. 8:o. 1 bl. – Fragment av förslag till exercisreglemente [1802–03] & 1808. Fol. 3 bl. – Resepass för mamsell Louise Geist. 1820. 8:o. 1 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0700",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](759,51,905,122) I. j. 1.\n\n![text](44,215,983,335) Benzelsjerna, Gustaf (1687-1746) bibliotekarie.\n\n![text](45,393,967,514) Anteckningar rörande ärkebiskop Jacob Ulfsson (Örnfot). - Orig. 4:0."
+}

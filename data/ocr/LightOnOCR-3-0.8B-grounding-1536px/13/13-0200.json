@@ -1,0 +1,16 @@
+{
+ "id": "13-0200",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](31,212,306,279) F a m i l i a\n\n![text](31,327,929,446) Gustaviana. Handlingar och anteckningar rör. Wasätten. Fol. Mest avskr.\n\n![text](154,494,500,564) Engestr. B.I.1.1."
+}

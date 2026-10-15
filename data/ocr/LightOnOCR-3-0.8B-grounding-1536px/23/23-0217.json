@@ -1,0 +1,16 @@
+{
+ "id": "23-0217",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](29,202,794,282) Kempensköld, Daniel, major\n\n![text](33,322,955,490) Bref till K- från C.M.Bellman.- i: Bellman, C.M.: Sju bref 1792-94.- 4:0. = Vf. 18."
+}

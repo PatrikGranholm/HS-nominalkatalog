@@ -1,0 +1,16 @@
+{
+ "id": "07-0271",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,31,962,107) X . 817.\n\n![text](42,187,580,261) Carlsund, A G\n\n![text](38,304,962,554) Berättelse till H.K.H.Kronprinsen om den Urikes resa, som varit uppdragen undertecknad. (för studium av förbättringar i Sjöförsvarets materiel). - Orig. 1827. 1 Vol. Liten Fol."
+}

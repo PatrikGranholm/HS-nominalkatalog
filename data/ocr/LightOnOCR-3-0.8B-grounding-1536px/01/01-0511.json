@@ -1,0 +1,16 @@
+{
+ "id": "01-0511",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](70,114,927,231) A l a n d e r, Christiern (1660-1704) eloquentie prof.\n\n![text](72,279,740,341) Autografer, 3 st., 1698-1700 & odat.\n\n![text](131,398,425,454) i: Autografsaml."
+}

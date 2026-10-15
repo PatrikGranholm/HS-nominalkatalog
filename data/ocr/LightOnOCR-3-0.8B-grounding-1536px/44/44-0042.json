@@ -1,0 +1,16 @@
+{
+ "id": "44-0042",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,241,581,309) S t e d i n g k , Eugen von\n\n![text](27,357,270,415) Verser av S.\n\n![text](68,468,999,587) i: Akademiska studier (tillfällighetsvers m.m. från Juvenalorden) i: V.o. 21 a.\n\n![text](707,804,875,875) 44 041"
+}

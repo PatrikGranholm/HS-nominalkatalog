@@ -1,0 +1,16 @@
+{
+ "id": "25-0336",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](720,25,946,94) i: X. 215:1\n\n![text](25,249,603,318) Königsmark, Aurora\n\n![text](25,372,968,550) Fröken Aurora Königsmarks wers, som hon gjorde uti konung Carl den XII:s tält, då Swenska Arméen stod i Polen. (sid. 147)"
+}

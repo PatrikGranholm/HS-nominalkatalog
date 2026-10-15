@@ -1,0 +1,16 @@
+{
+ "id": "38-0011",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](720,11,835,102) F.c. 7.\n\n![text](53,227,597,284) R h e z e l i u s, Jonas Haqvini\n\n![text](52,399,937,684) Fasti uplandenses eller afrijtning af een hoop rijm- stafwar uthi Attunda landh eller Rodanom i Uplandh, hwilkas stora åthsilligheet är ett wisst teckn till deras stora ålders häfd och långlige bruk här i Uplandh. - [Avskr.] - 1 h., fol., i portf.\n\n![image](462,814,536,974) stamp with black circle and vertical white line"
+}

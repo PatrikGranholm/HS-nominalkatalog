@@ -1,0 +1,16 @@
+{
+ "id": "10-0352",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](37,122,932,192) D u f v a, Lars Andr. ( -1693) kontraktsprost\n\n![text](38,232,728,303) Intyg för soldaten Matz Månsson, 1677\n\n![text](93,350,391,408) i: Autografsaml."
+}

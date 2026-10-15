@@ -1,0 +1,16 @@
+{
+ "id": "18-0213",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](811,27,955,92) I.h. 7.\n\n![text](38,177,674,239) Hammarsköld, Lorenzo\n\n![text](38,292,953,527) Anteckningsbok af år 1817 rörande hans verksamhet såsom boktryckare-societetens notarie, jämte utdrag ur filosofiska arbeten. - 1 Vol. Fol."
+}

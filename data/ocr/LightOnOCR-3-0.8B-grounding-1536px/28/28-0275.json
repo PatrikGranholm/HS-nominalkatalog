@@ -1,0 +1,16 @@
+{
+ "id": "28-0275",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](805,48,999,122) Ep. L 15b\n\n![text](48,244,890,316) L i n d, Jenny, g.Goldschmidt (1820-1887)\n\n![text](48,357,936,536) Brev till Julie Salis-Schwabe, 60 st., 1849-1874 & odat.jämte 7 st., 1852-1879 från Otto Goldschmidt."
+}

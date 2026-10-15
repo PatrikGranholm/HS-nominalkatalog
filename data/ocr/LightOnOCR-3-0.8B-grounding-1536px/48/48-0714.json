@@ -1,0 +1,16 @@
+{
+ "id": "48-0714",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](75,111,657,172) $\\mathfrak{U}$ trikesutskottet\n\n![text](75,217,989,400) Anderson Axel Ivar (1891- ), fil.dr, chefred. Anteckningar från sammanträden i utrikesutskottet 1938-1948.\n\n![text](190,427,397,485) i: L 91:2-3\n\n![image](468,802,540,923) black circle with two vertical white stripes\n\n![text](703,800,874,871) $\\mathfrak{E}L2 \\quad 8b$"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0206",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](742,39,929,109) R.46:1-2.\n\n![text](52,241,935,359) Heidenstam, Carl Gustaf Verner von (1859-1940)\n\n![text](53,412,955,525) Svenskarna och deras höfdingar. Korrektur av V.von H- med flera. Pf. 1-2.\n\n![list](88,532,742,759)\n1. Heidenstams rättelseex.\n2. Fridtjuv Bergs rättelseex. Alfred dalins rättelseex. Carl Hallendorffs rättelseex."
+}

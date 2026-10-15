@@ -1,0 +1,16 @@
+{
+ "id": "09-0027",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,127,490,184) Fil. mag. Torsten Dahl\n\n![text](44,243,909,421) Förvaring: 22 rullar mikrofilm av norska tidningar. 1 rulle mikrofilm av handskrifter. 9/5 1952.\n\n![text](231,474,636,527) Förvaras i filmkällaren."
+}

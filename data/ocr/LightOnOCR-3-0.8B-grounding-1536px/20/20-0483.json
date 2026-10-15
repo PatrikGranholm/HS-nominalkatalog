@@ -1,0 +1,16 @@
+{
+ "id": "20-0483",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](740,45,966,110) i: L.26:2e.\n\n![text](44,239,987,364) Hyltén - Cavallius, Carl Erngisel (1817-1853) apotekare\n\n![text](44,415,903,590) Berättelse om några iakttagelser rörande kautschuks löslighet; Kongelf i nov. 1844; [undert.:] C.H.C-s. 4:o. 2 bl."
+}

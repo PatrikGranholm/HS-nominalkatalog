@@ -1,0 +1,16 @@
+{
+ "id": "51-0040",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,241,399,307) Winter, Olof\n\n![text](25,353,985,481) Se: Ödman, Samuel : Paraphras öfver epistlarne i Nya testamentet. 1 vol. fol. A. 422.\n\n![text](701,796,874,869) 680 LS"
+}

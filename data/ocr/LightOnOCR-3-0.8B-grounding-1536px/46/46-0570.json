@@ -1,0 +1,16 @@
+{
+ "id": "46-0570",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,114,412,181) [T a s k i e, Simon]\n\n![text](38,224,803,287) Blomcreutz, Didrik (1686-1751) kommendant\n\n![text](39,341,542,401) Intyg för Simon Taskie 1725\n\n![text](96,457,392,511) i: Autografsaml.\n\n![page_number](705,806,876,883) 895 97"
+}

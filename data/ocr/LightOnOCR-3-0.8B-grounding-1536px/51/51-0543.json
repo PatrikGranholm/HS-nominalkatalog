@@ -1,0 +1,16 @@
+{
+ "id": "51-0543",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,192,424,261) Westindien\n\n![text](26,306,922,435) Se: Brander, L.: Berättelse om dess resa ... 1731, 32. Engestr. B.VIII.1.28.\n\n![text](703,797,877,879) 51 542"
+}

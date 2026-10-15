@@ -1,0 +1,16 @@
+{
+ "id": "29-0629",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](42,142,983,264) [Löwenhielm, Harriet Augusta Dorotea (1887-1918)] förf:a, konstn:a\n\n![text](40,347,998,522) Brev från Kurt Jungstedt till Gudrun Torell, f. Sandgren, 1 st., 1950 rör. Harriet Löwenhielms konstnärskap.\n\n![text](133,600,631,667) i: Ep. J 12:10 (Torell, G.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0379",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/379",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,237,485,312) [Rålamb, Gustaf]\n\n![text](29,351,911,427) Se: Askers kyrka ... Rålamb. 4:o N:o 155."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0063",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,209,480,275) Z e d r i t z , Henrik\n\n![text](25,327,237,390) Biografica\n\n![text](89,434,964,502) i: Eichhorn, Konsthist. saml. 9. I. 15.\n\n![text](694,816,866,891) C90 ZS"
+}

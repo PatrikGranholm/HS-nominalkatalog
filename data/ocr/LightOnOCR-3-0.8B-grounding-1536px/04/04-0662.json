@@ -1,0 +1,16 @@
+{
+ "id": "04-0662",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](750,3,920,84) * A. 80.\n\n![text](41,162,862,343) Birgitta Andersdotter Bönbok."
+}

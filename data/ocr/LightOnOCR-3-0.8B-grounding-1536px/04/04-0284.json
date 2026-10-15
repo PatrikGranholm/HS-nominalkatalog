@@ -1,0 +1,16 @@
+{
+ "id": "04-0284",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/284",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](509,0,799,90) Finns i RA.\n\n![text](42,197,799,274) \" Bergshammarsboken \"\n\n![text](41,313,901,441) ( Vapenbok m. målade bilder, beskr. i Autografsällskapets tidsk., bd 2).\n\n![text](159,431,982,608) Finnes ej på KB utan antagl. fortfarande på Bergshammar i Sachska släktens ägo. Numera väl på Riksarkivet ?"
+}

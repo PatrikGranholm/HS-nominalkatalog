@@ -1,0 +1,16 @@
+{
+ "id": "15-0449",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](725,15,970,90) A.987a (nr 33)\n\n![text](46,251,983,314) Gezelius, Johannes d. y. (1647-1718)\n\n![text](46,429,901,540) Brevis discussio observatorum ad novum catechismum holmensem."
+}

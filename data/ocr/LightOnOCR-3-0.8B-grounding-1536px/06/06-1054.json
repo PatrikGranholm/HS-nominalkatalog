@@ -1,0 +1,16 @@
+{
+ "id": "06-1054",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1054",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](200,262,650,329) Bälinge härad, Ups. län.\n\n![text](200,368,448,441) F.h.2:6,7,8."
+}

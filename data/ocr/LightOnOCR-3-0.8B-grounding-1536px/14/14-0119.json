@@ -1,0 +1,16 @@
+{
+ "id": "14-0119",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](711,27,959,101) Ep.F. 7:1-6.\n\n![text](40,153,944,219) Fredenheim, Carl Fredrik Mennander\n\n![text](40,264,938,389) Brevväxling 1771-1800. - Orig. och koncept. 6 Vol. Fol., 4:0, 8:0."
+}

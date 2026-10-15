@@ -1,0 +1,16 @@
+{
+ "id": "14-0707",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.89,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](33,147,636,218) Fältstjerna, Jonas\n\n![text](35,264,406,331) Se: Feltstjerna, J."
+}

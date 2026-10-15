@@ -1,0 +1,16 @@
+{
+ "id": "32-0265",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](822,18,972,101) X. 808.\n\n![text](25,244,464,312) Mörner, C O\n\n![text](27,362,994,484) Journal öfver Canonslups-Esquadrens Siö-Expedition år 1801. Orig. 4:0."
+}

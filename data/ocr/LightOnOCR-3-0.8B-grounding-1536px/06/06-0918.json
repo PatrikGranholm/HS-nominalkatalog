@@ -1,0 +1,16 @@
+{
+ "id": "06-0918",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/918",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](37,112,877,224) Burman, Johan Fredrik Constantin (Conny) (1931-1912) teckningslärare\n\n![text](39,275,713,335) Släktförteckning över släkten Burman\n\n![text](95,390,393,445) i: Autografsaml."
+}

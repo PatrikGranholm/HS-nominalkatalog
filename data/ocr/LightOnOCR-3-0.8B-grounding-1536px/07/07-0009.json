@@ -1,0 +1,16 @@
+{
+ "id": "07-0009",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](777,18,907,94) Va. 6.\n\n![text](46,137,582,204) Caesar, Cajus Julius\n\n![text](45,249,679,372) De Bello Gallico. - Perg. Fol. (Sparfwenfeldt nr.5)"
+}

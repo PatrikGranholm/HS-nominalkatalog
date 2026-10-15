@@ -1,0 +1,16 @@
+{
+ "id": "07-0624",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.62,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](42,142,946,279) Celsing, Gustaf (e.o.envoyé vid ottemanska porten).\n\n![text](41,283,985,469) Utdrag ur C:s den 18 april 1761 dagtecknade skrivelse om svenska levantinska handelns upphjälpande. Avskr.\n\n![text](101,464,986,592) i: Hebbe, Chr.: Oförgripeliga tankar rör.den sv.levantinska handelns uphjälpande .\n\n![text](587,582,738,643) X. 954."
+}

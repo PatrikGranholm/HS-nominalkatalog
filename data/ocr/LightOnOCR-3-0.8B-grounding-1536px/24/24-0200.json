@@ -1,0 +1,16 @@
+{
+ "id": "24-0200",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,204,464,275) Konungabrev\n\n![text](27,324,947,447) Copiebok af kongl. resolutioner under Carl XI och Carl XII. Fol.\n\n![text](188,498,575,567) Engestr. B.IV.1.27."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0015",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,143,599,210) Cicerо, Marcus Tullius\n\n![text](44,257,473,321) Filosofiska skrifter.\n\n![text](81,316,997,437) Se: Melander, S. E.: Övers. ...av romerska författare. Vol. 10-14. = Vö. 16:10-14."
+}

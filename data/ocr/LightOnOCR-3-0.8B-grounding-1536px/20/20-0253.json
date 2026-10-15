@@ -1,0 +1,16 @@
+{
+ "id": "20-0253",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,258,635,322) Hova socken, Skarab.län.\n\n![text](162,369,433,440) F.h.9. avd.3."
+}

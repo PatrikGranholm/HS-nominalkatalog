@@ -1,0 +1,16 @@
+{
+ "id": "42-0253",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](657,60,827,124) L 96:30:1\n\n![text](60,143,770,259) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](62,316,716,382) [Doktorspromotion i Stockholm 1947]\n\n![text](61,407,620,462) Tal till Stockholms studenter.\n\n![text](62,524,397,579) 3 blad maskinskr."
+}

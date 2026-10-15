@@ -1,0 +1,16 @@
+{
+ "id": "17-0264",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](46,148,627,229) Götheborgs järnväg\n\n![text](48,269,887,396) Se: Export: Utskeppning af järn...från... Göteborgs ...metall-våg.- = X. 986."
+}

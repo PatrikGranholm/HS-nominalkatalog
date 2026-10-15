@@ -1,0 +1,16 @@
+{
+ "id": "37-0256",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](803,25,950,96) A. 900.\n\n![title](27,187,709,257) Raymundus Yswardi\n\n![text](29,306,999,654) Skrivelse rörande en avfällig minoriterbroder vid namn Conrad, utfärdad av R. Y. sakristan i Avignon, uppsatt av den kejserlige notarien Henrik \"dictus Jude\" från Würzburg och daterad 2 juni 1351. Patentfolio, pergament med vidhängande vaxsigill i gult och rött snöre."
+}

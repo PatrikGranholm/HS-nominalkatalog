@@ -1,0 +1,16 @@
+{
+ "id": "38-0511",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,241,603,311) Rosenhane, Schering\n\n![text](27,354,881,420) Oeconomibok. Oafslutad. Afskr. 1 vol. fol.\n\n![text](231,464,638,534) Rålamb. Fol. N:o 28."
+}

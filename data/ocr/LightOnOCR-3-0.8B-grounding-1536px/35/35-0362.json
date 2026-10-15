@@ -1,0 +1,16 @@
+{
+ "id": "35-0362",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.45,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](72,33,105,96) B\n\n![header](785,43,924,125) H 25 p\n\n![text](72,274,898,357) P e r s o n n e, Nils Edvard (1850-1928)\n\n![text](72,392,280,457) Papper. 2.\n\n![text](72,500,957,568) Släktpapper. A-C. 1 pf. Fol.\n\n![text](116,557,874,630) A. Rörande släkten Personne. 6 konv.\n\n![text](116,618,874,684) B. Rörande släkten Dumrath. 6 konv.\n\n![text](116,689,877,761) C. Rörande släkten Wahlberg. 6 konv.\n\n![text](66,886,422,971) 1956/17 (1928/27)"
+}

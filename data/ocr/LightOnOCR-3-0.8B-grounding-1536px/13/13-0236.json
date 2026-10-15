@@ -1,0 +1,16 @@
+{
+ "id": "13-0236",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,166,350,233) Fauchet,\n\n![text](701,160,839,230) (âgare)\n\n![text](44,262,981,325) Se: Louis roi de France et Thibauz d'Arabie... = Vu. 14.\n\n![text](64,383,946,500) \": Alexandre de Bernay: Le roman d'Athis et de Prophilias. = Vu. 16.\n\n![text](66,519,944,581) \": Ballades et poemes diverses. = Vu. 22."
+}

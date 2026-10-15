@@ -1,0 +1,16 @@
+{
+ "id": "40-0468",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](777,19,944,94) F. e. 6.\n\n![text](27,247,643,309) S c h e f f e r u s , Johannes\n\n![text](26,361,966,476) Observationes & Collectiones variæ in Antiqui- tatibus Sveo Gothicis."
+}

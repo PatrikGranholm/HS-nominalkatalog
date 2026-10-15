@@ -1,0 +1,16 @@
+{
+ "id": "48-0049",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](742,25,968,101) i: B. 520.\n\n![text](27,248,524,317) Triewald, Mårten\n\n![text](27,362,911,488) Konsten at lefwa under watn. 2:a Opl. Sthlm 1741. Plägning till ...\n\n![text](712,803,883,875) 860 87"
+}

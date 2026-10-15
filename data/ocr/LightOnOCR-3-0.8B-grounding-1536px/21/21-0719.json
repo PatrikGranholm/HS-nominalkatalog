@@ -1,0 +1,16 @@
+{
+ "id": "21-0719",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/719",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,168,785,245) [ Josephson, Ludvig Oskar ]\n\n![text](46,287,946,475) Se: Jolin, J.: Ung-Hanses dotter. Operatext. - = Vp. 253. Ur L. Josephsons papper."
+}

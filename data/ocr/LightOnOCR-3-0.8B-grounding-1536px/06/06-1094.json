@@ -1,0 +1,16 @@
+{
+ "id": "06-1094",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1094",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](38,207,328,279) [B ö h m e n ]\n\n![text](37,324,992,506) Instruction und Ordnung für unsere königliche Boheimbische Hoffkantzley.1700-talet (dat.1719, 1749, 1753.) - Fol.\n\n![text](200,553,629,618) = Engestr. C.XIV.1.1."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0228",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](164,248,675,318) Malsta socken, Sthlms län.\n\n![text](162,356,472,429) F.h.3.bl.66,67."
+}

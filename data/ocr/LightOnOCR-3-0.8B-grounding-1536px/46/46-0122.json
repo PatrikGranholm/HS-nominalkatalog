@@ -1,0 +1,16 @@
+{
+ "id": "46-0122",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,240,501,309) S v e n o J a c o b i\n\n![text](27,350,968,484) Se: Jacobi, Sveno [Liber Svenonis Jacobi sca- rensis.] I. j. l a.\n\n![page_number](707,801,877,875) 46 121"
+}

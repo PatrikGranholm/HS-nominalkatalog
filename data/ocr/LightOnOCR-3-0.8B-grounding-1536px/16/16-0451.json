@@ -1,0 +1,16 @@
+{
+ "id": "16-0451",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,224,340,290) Gustav I\n\n![text](26,336,972,524) Herr Gustaf Erikssons ... tahl till Mohra sockenmän i Dahlarne ang. kg. Christiern och the danske. 1520.\n\n![text](146,557,659,640) Engestr. B.IV.1.7.(nr 4)."
+}

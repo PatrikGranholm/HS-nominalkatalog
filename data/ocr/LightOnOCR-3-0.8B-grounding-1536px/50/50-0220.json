@@ -1,0 +1,16 @@
+{
+ "id": "50-0220",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,101,664,161) Verkstadsindustrie\n\n![text](48,209,512,277) Ahnlund, Nils, excerpter.\n\n![text](103,328,293,394) i: L 69:49\n\n![text](703,803,875,880) 6LZ 05"
+}

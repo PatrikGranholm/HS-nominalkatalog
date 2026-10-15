@@ -1,0 +1,16 @@
+{
+ "id": "02-0647",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/647",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](694,33,944,101) i: Vt.128:1\n\n![text](38,201,611,267) Aschanius, Imanuel.\n\n![text](41,311,877,383) Öfver I. A-i saliga hemfärd 1757. - 4:0."
+}

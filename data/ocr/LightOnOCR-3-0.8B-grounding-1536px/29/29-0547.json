@@ -1,0 +1,16 @@
+{
+ "id": "29-0547",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](779,16,951,110) $^x$A. 692.\n\n![text](25,247,564,314) Læstadius, Petrus\n\n![text](25,363,292,428) Predikningar."
+}

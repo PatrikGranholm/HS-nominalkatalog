@@ -1,0 +1,16 @@
+{
+ "id": "03-0776",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/776",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,90,855,204) Benzestierna, Lars (1735-1808) referendarie\n\n![text](57,264,263,321) Kvitto 1781\n\n![text](114,381,412,436) i: Autografsaml."
+}

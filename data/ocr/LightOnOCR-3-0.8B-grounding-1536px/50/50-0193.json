@@ -1,0 +1,16 @@
+{
+ "id": "50-0193",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/193",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](801,18,942,98) N. 31.\n\n![text](20,247,475,318) Verelius, Olof\n\n![text](24,364,633,429) Index Lingvæ Veteris Scandicae.\n\n![text](712,800,883,872) 50 192"
+}

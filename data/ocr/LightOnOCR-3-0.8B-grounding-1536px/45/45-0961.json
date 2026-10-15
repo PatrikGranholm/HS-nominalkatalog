@@ -1,0 +1,16 @@
+{
+ "id": "45-0961",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/961",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](157,262,346,331) Svartsjö.\n\n![text](157,375,564,440) Se: Färentuna härad.\n\n![text](707,801,880,880) 45 958"
+}

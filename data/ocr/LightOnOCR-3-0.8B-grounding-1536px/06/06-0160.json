@@ -1,0 +1,16 @@
+{
+ "id": "06-0160",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,183,392,248) Braun, Jakob\n\n![text](38,287,942,417) Bref om Stipendium Bielkanum; dat.6 jan.Anno 1703. -\n\n![text](120,454,716,532) = Engestr. B.IV.1.6. (nr 32)."
+}

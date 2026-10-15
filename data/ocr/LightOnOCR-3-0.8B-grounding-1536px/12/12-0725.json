@@ -1,0 +1,16 @@
+{
+ "id": "12-0725",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](585,46,889,115) Vp 11e:1968/69:5\n\n![text](64,133,314,194) E y e n , Tom\n\n![text](63,242,979,310) Vita Horan. (The White Whore and The Bit Player.)\n\n![text](65,303,363,360) Övers.: Pi Lind.\n\n![text](64,413,998,479) Pjäshäfte Stadsteatern spelåret 1968/69. [Duplic.]\n\n![image](456,834,529,952) black circular stamp with vertical white line"
+}

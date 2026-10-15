@@ -1,0 +1,16 @@
+{
+ "id": "42-0237",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](700,58,892,127) L 96:31:14\n\n![text](54,132,794,257) [Siwertz, Per Sigfrid (1882-1970)] författare\n\n![text](51,311,901,433) Rootzén, Kajsa (1904- ), skriftställarinna, musikkritiker\n\n![text](51,460,938,526) Bergsonianismen i Sigfrid Siwertz diktning.1929.\n\n![text](51,574,402,631) 24 blad maskinskr."
+}

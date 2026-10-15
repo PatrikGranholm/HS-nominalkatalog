@@ -1,0 +1,16 @@
+{
+ "id": "10-0222",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](812,25,962,93) X. 275.\n\n![text](43,162,374,224) Dress, Otto\n\n![text](42,279,994,517) Beskrifningh om deth som Ståhl och en Extra- ordinarie god Järntillwärkningh, till angeläg- na Järn Instrumenter angår... 1687.- Avskrift. Bd. 4:0."
+}

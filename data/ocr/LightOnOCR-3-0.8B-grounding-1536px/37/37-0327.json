@@ -1,0 +1,16 @@
+{
+ "id": "37-0327",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,234,829,307) [Reenstierna, Abraham Momma]\n\n![text](25,348,970,595) Se: [Strodder, J.], Kongl. maij:ts resolution ... uppå ... Johan Strodders klagan emoth A- R-, 12 okt. 1683. Engestr.B.II.1.2.(N:o 28)."
+}

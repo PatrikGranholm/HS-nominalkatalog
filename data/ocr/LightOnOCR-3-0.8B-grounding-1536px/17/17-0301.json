@@ -1,0 +1,16 @@
+{
+ "id": "17-0301",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,181,722,247) Götiska förbundet\n\n![text](42,296,922,481) Se: Ugglä, Göran Gustaf: Anförande, uppläst inför det Göthiska förbundet, å dess stämma den 30 maj 1811.- i:= Vo. 49."
+}

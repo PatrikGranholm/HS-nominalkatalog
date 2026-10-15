@@ -1,0 +1,16 @@
+{
+ "id": "31-0417",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](883,29,972,106) R 56\n\n![text](96,108,777,237) [Møberg, Carl Artur Vilhelm (1898-1973) författare]\n\n![text](92,290,946,461) Debatt om översättningen av Mobergs utvandrar-romaner på engelska, initierad av Börje Håkansson.\n\n![text](94,519,800,579) 9 brev + 4 bilagor från 3 brevskrivare"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0201",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](686,12,977,80) Kempes autogr.\n\n![text](33,232,831,301) Tessin, Nicodemus d.y. (1654–1728)\n\n![text](35,347,999,471) Betyg för gesällen Jacobi, 11 aug.1696. Tv.:8:0 1 bl.\n\n![page_number](701,804,874,884) 002 47"
+}

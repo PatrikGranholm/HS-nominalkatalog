@@ -1,0 +1,16 @@
+{
+ "id": "38-0180",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,244,526,324) Riksdagen 1800\n\n![text](27,362,974,493) Protokoll i målen mot riddarhusmedlämmarna vid riksdagen 1800. Afskr.\n\n![text](192,532,601,605) Rålamb. 4:o N:o 170."
+}

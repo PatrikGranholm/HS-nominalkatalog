@@ -1,0 +1,16 @@
+{
+ "id": "44-0164",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,241,666,306) Stenhammarsboken\n\n![text](28,356,990,479) Se: Kræmer, A.R.v., Stenhammarsboken. Andra delen 1886 ... M. 70.\n\n![text](711,796,883,876) 44 162"
+}

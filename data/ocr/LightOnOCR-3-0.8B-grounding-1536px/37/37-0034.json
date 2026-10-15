@@ -1,0 +1,16 @@
+{
+ "id": "37-0034",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/34",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](798,15,953,99) Vu. 48.\n\n![text](25,247,294,317) \"P s i c h é\"\n\n![text](24,357,914,487) Drame liriques en trois actes. Composé pour le Théâtre de Reinsberg. 1'an 1771. 4:0."
+}

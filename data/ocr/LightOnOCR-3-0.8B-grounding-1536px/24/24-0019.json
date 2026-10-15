@@ -1,0 +1,16 @@
+{
+ "id": "24-0019",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](731,112,900,176) i: Vo 49\n\n![text](57,259,886,326) S : t Knuts g il l e t i L u n d\n\n![text](57,377,984,554) Anteckningar hörande till historien om S:t K- på dess begäran samlade af en lagets broder N. H. Sjöborg. 4:0. 12 s."
+}

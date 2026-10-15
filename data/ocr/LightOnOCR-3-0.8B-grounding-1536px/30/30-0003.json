@@ -1,0 +1,16 @@
+{
+ "id": "30-0003",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.77,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![header](511,87,842,151) Vp 11d:1997/98:9\n\n![text](103,204,616,266) M c D o n a g h , Martin\n\n![text](104,316,901,432) Krymplingen på Inishman. Övers.: Magnus Hedlund.\n\n![text](104,490,940,611) Duplic. pjäshäfte. Dramaten. Se realkatalogen!\n\n![image](474,824,547,948) circular black stamp with vertical white line"
+}

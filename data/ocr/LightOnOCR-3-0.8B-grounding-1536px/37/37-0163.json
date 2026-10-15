@@ -1,0 +1,16 @@
+{
+ "id": "37-0163",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](52,87,302,154) Ragunda\n\n![text](53,201,516,267) Ahnlund, Nils, excerpter.\n\n![text](109,311,298,379) i: L 69:60"
+}

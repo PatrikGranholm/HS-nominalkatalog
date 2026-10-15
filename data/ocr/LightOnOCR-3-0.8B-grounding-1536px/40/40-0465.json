@@ -1,0 +1,16 @@
+{
+ "id": "40-0465",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/465",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](22,252,555,321) Schefferus, Joh.\n\n![text](24,367,519,436) Sciographia Juris Naturæ\n\n![text](83,474,983,545) i: Samlingar av föreläsningsanteckn: 2.7.67.\n\n![text](801,546,905,612) B 399"
+}

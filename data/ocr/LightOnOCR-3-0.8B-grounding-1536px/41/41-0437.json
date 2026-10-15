@@ -1,0 +1,16 @@
+{
+ "id": "41-0437",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](24,248,340,319) Segheler\n\n![text](25,364,272,429) De segheler.\n\n![text](105,442,864,521) Se blad 107 r - blad 108 v i Vu. 73.\n\n![text](40,662,396,793) Även MfH 141 (pos.) \" 142 (neg.)"
+}

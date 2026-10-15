@@ -1,0 +1,16 @@
+{
+ "id": "24-0409",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,244,662,312) Kristina, sv. drottning\n\n![text](25,356,998,541) Brev 23 april 1653 till \"Reverendissimi et cel- sissimi principes ... sacri Romani imperij elec- tores\".\n\n![text](168,584,738,656) Engestr. B.I.l.l. (N:o 113)."
+}

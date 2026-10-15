@@ -1,0 +1,16 @@
+{
+ "id": "12-0309",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](35,167,473,234) Engman, Mathias\n\n![text](37,279,509,344) Se: Styckereglemente...\n\n![text](281,351,694,417) = Engestr. C.XX.8.6.\n\n![text](285,457,814,525) (avl. till Krigsarkivet.)"
+}

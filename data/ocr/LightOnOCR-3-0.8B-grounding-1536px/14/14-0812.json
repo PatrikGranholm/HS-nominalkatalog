@@ -1,0 +1,16 @@
+{
+ "id": "14-0812",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/812",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](738,36,968,106) U. 147:1-2.\n\n![text](46,177,485,251) Förteckning\n\n![text](48,294,953,416) öfver K.Bibliotekets samling af svensk musik till 1884.- 2 bd. Fol."
+}

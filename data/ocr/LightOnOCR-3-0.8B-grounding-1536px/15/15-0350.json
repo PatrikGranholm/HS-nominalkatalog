@@ -1,0 +1,16 @@
+{
+ "id": "15-0350",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,17,922,84) H. 36.\n\n![title](46,168,483,239) Genealogica\n\n![text](44,280,944,466) Genealogica varia. Samling af strödda genealogier, affattade af N.R.Brocman, M.v.Celse m.fl.- Orig. och afskr. Fol."
+}

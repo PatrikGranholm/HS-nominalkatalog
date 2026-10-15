@@ -1,0 +1,16 @@
+{
+ "id": "25-0299",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](648,36,905,123) V.p. 11 b 28\n\n![text](61,227,296,292) Kärlek\n\n![text](62,394,633,459) Titians första kärlek. Pjes.\n\n![text](64,464,962,554) 1870-talet. 8:0."
+}

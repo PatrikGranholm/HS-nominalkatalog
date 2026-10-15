@@ -1,0 +1,16 @@
+{
+ "id": "08-0089",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](31,132,925,200) C l o, Jacob (1621-1700) sekr., underståthållare\n\n![text](31,244,555,309) Resepass för Hans Berg, 1696\n\n![text](88,364,385,421) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0306",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,169,570,234) Ehrensteen, Edv.\n\n![text](42,280,940,405) Vita regis Caroli Gustavi, recitata circa funeracionem. -\n\n![text](206,433,634,495) = Rålamb. Fol., nr. 87."
+}

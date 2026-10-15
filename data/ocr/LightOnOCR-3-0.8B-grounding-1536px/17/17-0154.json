@@ -1,0 +1,16 @@
+{
+ "id": "17-0154",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/154",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](29,202,329,269) Gårdrätt\n\n![text](31,376,394,441) Erik XIV:s gådrätt.\n\n![text](253,487,666,556) I: B. 140, fol. 133-139.\n\n![text](251,601,700,671) Jfr: B. 130, fol. 135-142."
+}

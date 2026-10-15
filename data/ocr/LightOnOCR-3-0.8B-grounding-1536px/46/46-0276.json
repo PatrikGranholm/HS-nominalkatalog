@@ -1,0 +1,16 @@
+{
+ "id": "46-0276",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](158,229,648,306) Sånga socken, Sthlms län.\n\n![text](155,344,503,418) F.h.3 bl.236-239.\n\n![page_number](714,796,887,878) 46 274"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0177",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/177",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](27,112,914,183) [R u t s t r ö m, Anders Carl (1721-1772) präst]\n\n![text](27,231,487,292) Ahnlund, Nils, excerpter.\n\n![text](80,344,288,406) i: L 69:148"
+}

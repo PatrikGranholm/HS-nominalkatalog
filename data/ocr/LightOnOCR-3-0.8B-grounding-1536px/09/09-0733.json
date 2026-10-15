@@ -1,0 +1,16 @@
+{
+ "id": "09-0733",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/733",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](567,56,869,125) Vp 11d:1982/83:2\n\n![text](47,138,999,284) D e l b l a n c , Sven (1931- ), fil. dr, docent förf.\n\n![text](50,314,477,374) Senecas död. Sorgespel.\n\n![text](48,476,942,544) Pjäshäfte Dramaten spelåret 1982/83:2. (Duplic.)\n\n![image](464,827,535,946) black circle with vertical gray line inside"
+}

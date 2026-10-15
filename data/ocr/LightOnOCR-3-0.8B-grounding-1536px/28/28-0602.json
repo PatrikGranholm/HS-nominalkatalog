@@ -1,0 +1,16 @@
+{
+ "id": "28-0602",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](59,127,346,180) Linné, Carl von\n\n![text](83,273,875,385) Ett litet kort Memorial att probera atskillige Malmarter\n\n![text](83,526,977,705) i: X 508:3 Annotationer och föreläsningar i Mineralogien, s. 106-110 (Manuscripta Mennandriana)"
+}

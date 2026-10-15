@@ -1,0 +1,16 @@
+{
+ "id": "12-0303",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](36,161,311,227) England\n\n![text](37,269,942,460) Se:[ Handel], Handlingar hör. till historien om Englands handel med Sverige (1695,96). = Engestr. C.X.1.9.\n\n![text](57,479,938,671) \": [ Handel], Anmärkningar vid Stora-Britanniens handel och sjöfart... = Engestr. C.X.1.13."
+}

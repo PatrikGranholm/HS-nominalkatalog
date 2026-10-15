@@ -1,0 +1,16 @@
+{
+ "id": "32-0521",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,240,987,476) N i e r o t h , Carl, greve, generalguvernör i Finland, d. 1712. N:s dagbok i fyra voll. förvaras i Finlands Statsarkiv i Helsingfors."
+}

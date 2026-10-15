@@ -1,0 +1,16 @@
+{
+ "id": "35-0401",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](630,29,918,100) N. 100: 3 g-h.\n\n![text](37,166,862,239) P e r s s o n, Per (1857–1929) professor\n\n![text](39,279,961,460) Anteckningar [av Einar Löfstedt] till prof. P. Perssons föreläsningar över Terentii Eunuchus. Uppsala 1898."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0420",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,244,425,324) Prag (stiftet)\n\n![text](31,364,951,431) Se: Missale ... A. 177."
+}

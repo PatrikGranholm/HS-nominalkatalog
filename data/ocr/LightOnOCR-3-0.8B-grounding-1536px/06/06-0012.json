@@ -1,0 +1,16 @@
+{
+ "id": "06-0012",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](55,114,856,180) B r a h e, Abraham (1669-1728) generalmajor\n\n![text](57,227,301,287) Autograf 1722\n\n![text](114,345,410,400) i: Autografsaml."
+}

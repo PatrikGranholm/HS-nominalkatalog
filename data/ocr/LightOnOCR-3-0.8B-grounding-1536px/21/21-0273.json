@@ -1,0 +1,16 @@
+{
+ "id": "21-0273",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](696,68,868,130) I j 12:20\n\n![text](88,172,860,290) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](88,354,919,470) \"Annotering till min allmanach för Stockholms resan 1830\", 11 maj - 31 aug. 1830. 12 s."
+}

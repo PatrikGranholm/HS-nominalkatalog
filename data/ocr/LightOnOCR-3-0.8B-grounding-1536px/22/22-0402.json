@@ -1,0 +1,16 @@
+{
+ "id": "22-0402",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,162,519,231) Carl X Gustaf\n\n![text](40,277,998,461) König C. G. Reisebeschr., worin S.K.Mt. was tägl. passiert selbst in Lat.Spr. annotiret . Deutsche Uebers. v. Guthermuth. - Fol. [Afskr.)\n\n![text](205,483,612,548) = Engestr. B.I.2.26."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0525",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![title](40,177,577,245) De Besche, Wilhelm\n\n![text](40,293,961,534) Se: Bergius, J. & De Besche, W.: Beskrifning till chartan öfver en del af bye och allmänningskogarne uti ... Fellingsbro ... 1709 och 1731. - = M. 75."
+}

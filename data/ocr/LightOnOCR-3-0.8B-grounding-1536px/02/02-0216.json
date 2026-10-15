@@ -1,0 +1,16 @@
+{
+ "id": "02-0216",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](177,314,770,381) Annerstads socken, Kronob.län.\n\n![text](172,421,344,497) F.1.9:4."
+}

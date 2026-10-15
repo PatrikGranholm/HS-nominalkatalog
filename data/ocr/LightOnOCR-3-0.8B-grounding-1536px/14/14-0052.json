@@ -1,0 +1,16 @@
+{
+ "id": "14-0052",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](833,36,944,114) N. 6.\n\n![text](40,166,439,234) Fragmentum\n\n![text](43,282,655,351) Glossarii Linguae Scandicae. -"
+}

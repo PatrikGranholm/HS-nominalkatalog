@@ -1,0 +1,16 @@
+{
+ "id": "05-0489",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](212,199,642,264) Boge socken, Gotl. län.\n\n![text](212,311,499,380) F.1.9:3.bl.77."
+}

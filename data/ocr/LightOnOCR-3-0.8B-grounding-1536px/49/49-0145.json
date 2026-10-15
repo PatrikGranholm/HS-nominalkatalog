@@ -1,0 +1,16 @@
+{
+ "id": "49-0145",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](74,111,340,172) Wahlström, Ida\n\n![text](73,225,284,281) Hushållsbok\n\n![text](761,54,919,127) 1976/150\n\n![text](703,806,877,883) E43 67"
+}

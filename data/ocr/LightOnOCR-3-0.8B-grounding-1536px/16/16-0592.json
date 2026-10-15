@@ -1,0 +1,16 @@
+{
+ "id": "16-0592",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](775,22,922,96) U. 213.\n\n![text](44,200,655,272) Gustaf III:s bibliotek.\n\n![text](42,318,943,501) Catalogus Bibliothecae serenissimi principis Sueciae Gustavi (III). Auctore Johanni Björnstjerna. - 1 Vol. Fol."
+}

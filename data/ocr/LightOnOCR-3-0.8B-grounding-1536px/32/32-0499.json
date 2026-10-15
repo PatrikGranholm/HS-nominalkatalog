@@ -1,0 +1,16 @@
+{
+ "id": "32-0499",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](842,31,951,111) A. 7.\n\n![text](29,254,670,320) Nicolaus de Lyra\n\n![text](29,367,927,493) Commentarii in Apocolypsin. Cap. 1-23. Perg. 1 vol. folio."
+}

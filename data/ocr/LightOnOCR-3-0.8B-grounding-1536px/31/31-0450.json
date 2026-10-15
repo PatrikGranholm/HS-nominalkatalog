@@ -1,0 +1,16 @@
+{
+ "id": "31-0450",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](731,13,904,79) L 113:2:5\n\n![text](51,134,850,257) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](55,313,646,374) Karl-Johans midsommarnatt. 8 bl.\n\n![text](56,409,242,461) Maskinskr."
+}

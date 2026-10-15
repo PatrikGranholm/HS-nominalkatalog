@@ -1,0 +1,16 @@
+{
+ "id": "07-0776",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/776",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](31,197,999,321) [Christoffersson, Erik, av Forstenasläkten, d. före1619]\n\n![text](31,369,911,493) Se: Karl IX, Brev till E- Ch-, 3 jan. 1595. i: Engestr. B.IV.2.13.(nr 16)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0719",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/719",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](50,174,562,248) [ Birgitta ], Vita\n\n![text](48,292,885,416) Se: Bartolomeo, di Francesco Chanbini: La uita di s: Brigida...\n\n![text](651,407,800,472) A. 963."
+}

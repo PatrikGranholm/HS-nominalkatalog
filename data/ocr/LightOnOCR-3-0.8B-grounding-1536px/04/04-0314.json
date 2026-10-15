@@ -1,0 +1,16 @@
+{
+ "id": "04-0314",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,212,681,284) Bergsprivilegium\n\n![text](42,329,148,396) 1649.\n\n![text](227,384,777,454) i: Rålamb. s. 4:0, nr.163."
+}

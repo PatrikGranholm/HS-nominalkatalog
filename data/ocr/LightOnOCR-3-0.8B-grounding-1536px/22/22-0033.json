@@ -1,0 +1,16 @@
+{
+ "id": "22-0033",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](53,83,711,150) Jul - och nyårsseder\n\n![text](57,197,519,257) i Stockholm m. fl. orter.\n\n![text](56,314,518,375) Ahnlund, Nils, excerpter.\n\n![text](112,428,300,490) i: L 69:50"
+}

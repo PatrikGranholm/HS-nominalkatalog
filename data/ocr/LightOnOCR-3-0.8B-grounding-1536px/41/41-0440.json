@@ -1,0 +1,16 @@
+{
+ "id": "41-0440",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,247,587,324) Seglationsrätt\n\n![text](29,367,335,432) Se: Stapelrätt."
+}

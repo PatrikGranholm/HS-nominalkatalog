@@ -1,0 +1,16 @@
+{
+ "id": "06-0423",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](668,84,907,162) Huseby 6 [A]\n\n![text](120,149,653,201) Breviarium och sacerdotale\n\n![text](119,262,488,317) Frankrike, ca 1250\n\n![text](118,376,981,490) Skriven för ngn församlingskyrka i trakten av Poitiers. Bönerna är på fornfranska."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0772",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/772",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.92,
+ "image_size": [
+  1536,
+  992
+ ],
+ "text": "![text](57,61,344,118) Borgarna\n\n![text](59,161,522,218) Ahnlund, Nils, excerpter.\n\n![text](114,260,304,321) i: L 69:95"
+}

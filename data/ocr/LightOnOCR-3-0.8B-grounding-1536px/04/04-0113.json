@@ -1,0 +1,16 @@
+{
+ "id": "04-0113",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,140,740,207) [B e r g g r e n, Maria, hushållerska]\n\n![text](36,251,928,314) Ehrengranat, Claes Adam (1781-1842) stallmästare\n\n![text](37,369,853,487) Anhållan om resepass för hushållerskan Maria Berggren, 1828\n\n![text](93,546,388,599) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0060",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](198,287,851,354) Hallingebergs socken, Kalmar län.\n\n![text](198,397,485,468) F.h.8. avd.33.\n\n![text](198,506,363,578) F.1.9:4."
+}

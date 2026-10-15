@@ -1,0 +1,16 @@
+{
+ "id": "21-0478",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/478",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](135,127,391,177) Johannes Herolt\n\n![text](131,234,985,350) Promtuarium exemplorum, De miraculis beate Mariae, Tabula promtuarii\n\n![text](131,400,378,474) i Huseby 21 [A]"
+}

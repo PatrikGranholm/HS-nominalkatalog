@@ -1,0 +1,16 @@
+{
+ "id": "06-0619",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](748,19,918,99) Vp. 206.\n\n![text](37,180,616,249) Broocman, Carl Ulric\n\n![text](37,288,959,422) Svagt men välment försök til Prologue vid H. K. Mt Gustaf Adolps biläger. - 4:0, 10 s."
+}

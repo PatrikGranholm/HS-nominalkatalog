@@ -1,0 +1,16 @@
+{
+ "id": "16-0164",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](794,18,942,96) I.g. 8.\n\n![text](44,151,722,219) Grewesmühlen, C A\n\n![text](44,266,942,389) Grevesmöhliana. Rättegångshandlingar 1808-09 rörande Öfverdirektören C- A- G- .- 4:0."
+}

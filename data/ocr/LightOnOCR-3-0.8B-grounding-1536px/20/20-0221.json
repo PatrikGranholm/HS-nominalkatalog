@@ -1,0 +1,16 @@
+{
+ "id": "20-0221",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,164,966,292) [H o r n af Åminne, Christer, friherre överste, 1672-1746]\n\n![text](48,312,968,557) [Acta biographica. 4 st.].- i: Horn af Åminne: Acta biographica rör. friherrar och grevar av ätten Horn af Åminne.- = I.h. 25:2:4."
+}

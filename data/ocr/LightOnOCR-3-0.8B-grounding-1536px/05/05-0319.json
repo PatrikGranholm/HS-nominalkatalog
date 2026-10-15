@@ -1,0 +1,16 @@
+{
+ "id": "05-0319",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](594,18,827,94) V.p. 11 b 9\n\n![text](64,237,866,318) Blavet, Emile & Carré, Fabrice\n\n![text](66,414,879,479) Resan till Kaukasus. Komedi i tre akter.\n\n![text](66,494,494,568) Öfvers. frå franskan.\n\n![text](66,583,291,648) 1880-talet.\n\n![text](899,579,985,650) Fol."
+}

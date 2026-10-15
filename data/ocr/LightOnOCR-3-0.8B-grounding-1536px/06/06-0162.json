@@ -1,0 +1,16 @@
+{
+ "id": "06-0162",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](58,124,875,235) Braun, Laurentius (1657-1729) med.prof., arkiater, adlad Braunersköld\n\n![text](59,295,580,350) Se: Braunersköld, Laurentius"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0096",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  981
+ ],
+ "text": "![header](829,14,940,81) S.219\n\n![title](22,229,507,292) Musikstycken\n\n![text](27,332,999,503) (marscher, danser, sång) av icke namngivna svenska kompositörer eller med underlagda svenska ord.\n\n![text](85,492,935,661) 14 särskilda stycken från Karstens papper \" Carl XV \" Prins August."
+}

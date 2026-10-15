@@ -1,0 +1,16 @@
+{
+ "id": "44-0550",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](38,145,641,206) Stockholm Lyceum\n\n![text](38,314,999,484) Forsstrand, C. W., Brev till Magnus Lagerberg, 5 st, 1912-19 & bil.: Sthlms Lyceum. Vårterminen 1854. Första klassen\n\n![text](206,598,414,660) i: L 106:19\n\n![image](455,806,527,927) black circular stamp with vertical line\n\n![text](705,801,875,874) 44 547"
+}

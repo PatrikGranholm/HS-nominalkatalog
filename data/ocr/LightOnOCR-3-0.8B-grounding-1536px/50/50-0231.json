@@ -1,0 +1,16 @@
+{
+ "id": "50-0231",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](53,101,650,172) [Werner, Jacob, handelsman]\n\n![text](50,211,819,284) Adlerbaum, Hans (1675-1735) häradshövding\n\n![text](50,333,929,508) Utdrag ur protokollet vid tinget i Wåla härad i mål mellan överjägmästaren Anders Schönberg och handelsmannen Jacob Werner\n\n![text](107,568,403,623) i: Autografsaml.\n\n![image](462,797,534,931) circular stamp with vertical black stripe\n\n![text](705,802,875,872) 082 09"
+}

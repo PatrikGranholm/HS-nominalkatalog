@@ -1,0 +1,16 @@
+{
+ "id": "20-0778",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/778",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,179,472,242) Höf v i t s m ä n .\n\n![text](42,279,881,412) Om höffvesmän. - Fol. ( I ett ex. af 01. Petris Krönika.) -\n\n![text](207,449,638,519) = Engestr. B.III.1.4."
+}

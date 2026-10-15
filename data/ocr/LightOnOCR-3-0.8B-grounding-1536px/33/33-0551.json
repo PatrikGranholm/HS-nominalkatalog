@@ -1,0 +1,16 @@
+{
+ "id": "33-0551",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/551",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,96,598,160) N ö t e b o r g s f r e d e n\n\n![text](58,209,519,270) Ahnlund, Nils, excerpter.\n\n![text](112,319,302,383) i: L 69:68"
+}

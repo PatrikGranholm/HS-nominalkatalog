@@ -1,0 +1,16 @@
+{
+ "id": "17-0357",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,177,475,244) H a d o r p h , Johan\n\n![text](44,284,959,472) Om Skenninge stad och dess monumenter.- Orig. i: Peringskiöld, J.: Monum. Sveo-Goth. 7, 83. = F.h. 7."
+}

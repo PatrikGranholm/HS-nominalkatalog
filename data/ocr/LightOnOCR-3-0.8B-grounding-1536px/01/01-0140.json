@@ -1,0 +1,16 @@
+{
+ "id": "01-0140",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.98,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](76,96,933,224) [A d e l s w ä r d, Georg Nicolaus (1810-1878) diplomat]\n\n![text](74,272,914,337) Adelswärd, Erik Reinhold (1778-1840) statsråd\n\n![text](74,391,892,450) Meddelande ang. G.N. Adelswärds adress 1812.\n\n![text](133,510,428,563) i: Autografsaml."
+}

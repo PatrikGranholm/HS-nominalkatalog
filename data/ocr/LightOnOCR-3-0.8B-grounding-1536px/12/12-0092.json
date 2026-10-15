@@ -1,0 +1,16 @@
+{
+ "id": "12-0092",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](762,42,899,106) L 51:21\n\n![text](26,236,825,356) Elmquist, Gustaf Henning (1871-1933) ämbetsman, socialpolitiker\n\n![text](28,411,900,526) Anteckningsböcker samt almanackor 1886-1913 och kassaböcker 1890-1898, delvis stenograferade."
+}

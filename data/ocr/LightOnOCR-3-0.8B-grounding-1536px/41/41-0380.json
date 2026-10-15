@@ -1,0 +1,16 @@
+{
+ "id": "41-0380",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,224,765,290) S c h ö n b e c k, Henrik Olof (1810-1896)\n\n![text](51,397,955,524) Hamiltonska sagan. Af Anti-Marcellus. [Tr. i Ur dagens krönika 1886 juni/juli.]\n\n![text](272,566,698,633) I: I. 68:1, bl. 165-180."
+}

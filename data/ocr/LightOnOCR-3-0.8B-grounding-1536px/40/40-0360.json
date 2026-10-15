@@ -1,0 +1,16 @@
+{
+ "id": "40-0360",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](779,18,927,106) S. 245.\n\n![text](27,252,380,319) Sanne, Wiggo\n\n![text](27,364,970,545) Tre Romanser ... tillegnede D.D.M.M. Kong Carl XV og Dronning Luise ... Kjöbenhavn, 23 Dec. 1864. 1 hft 4:0. Vitt vattrat pappersomslag."
+}

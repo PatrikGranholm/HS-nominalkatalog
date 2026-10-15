@@ -1,0 +1,16 @@
+{
+ "id": "01-0194",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](88,93,946,217) Adlercreutz, Margareta Beata, f. von Engeström (1770-1855)\n\n![text](92,274,279,337) 1 autograf\n\n![text](148,387,444,448) i: Autografaml."
+}

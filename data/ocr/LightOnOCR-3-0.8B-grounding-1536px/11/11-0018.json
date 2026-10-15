@@ -1,0 +1,16 @@
+{
+ "id": "11-0018",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](812,42,960,109) B. 627.\n\n![text](24,155,994,227) Ecklesiastikdeputationen.\n\n![text](44,271,964,519) Ecclesiastique deputations project till nya kyrkoordningen 1731. Orig.- Tr.1736: Kyrkioordning til Riksens högl. standers öfverseende... - Fol."
+}

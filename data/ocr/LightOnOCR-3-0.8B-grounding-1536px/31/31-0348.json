@@ -1,0 +1,16 @@
+{
+ "id": "31-0348",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](820,19,969,101) A. 176.\n\n![title](26,251,300,314) Missale\n\n![text](27,354,992,605) i utskrift från 1400-t. för någon kyrka i stiftet Passau. Med anteckning \"Das puech ist meyn Simon Poth hab ich Kawfft von Hern Valthisar Agonsperger ...\" Perg. 1 vol. 4:0."
+}

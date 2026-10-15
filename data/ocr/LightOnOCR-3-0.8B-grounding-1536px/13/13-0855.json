@@ -1,0 +1,16 @@
+{
+ "id": "13-0855",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/855",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](812,25,940,90) M. 14.\n\n![text](42,148,516,212) F o r s e l l , Carl af\n\n![text](41,264,960,507) Topographie för Oscar, arfprins till Sverige. Texten på franska, teckningarna delvis utförda af prinsen.- Orig. 1811-12. 4:o. 38 sid. b.i Röd marocq."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0163",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](557,21,894,106) i: V.s. 142:2:57\n\n![text](29,217,518,290) E n(e)b o m, Pehr Ulrik.\n\n![text](28,334,932,457) Försök till en parodi öfver Det slutande århundradet etc."
+}

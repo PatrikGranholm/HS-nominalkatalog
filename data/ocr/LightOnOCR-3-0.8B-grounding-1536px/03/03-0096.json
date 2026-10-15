@@ -1,0 +1,16 @@
+{
+ "id": "03-0096",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](38,242,372,311) Banér, Anna\n\n![text](40,358,938,481) Erik Gustaffson Stenbock för Magdalena Sture ifrån Hörningsholm.- Afskrift.\n\n![text](205,530,733,594) i: Rålamb. s. 4:0, nr.133."
+}

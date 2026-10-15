@@ -1,0 +1,16 @@
+{
+ "id": "44-0100",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,247,990,372) [S t e n b o c k , Fredrika Charlotta, f. Forsberg]\n\n![text](27,367,944,487) Handlingar rörande Grefvinnan F- C- S-. Orig. och afskr. Fol.\n\n![page_number](701,806,872,883) 660 44"
+}

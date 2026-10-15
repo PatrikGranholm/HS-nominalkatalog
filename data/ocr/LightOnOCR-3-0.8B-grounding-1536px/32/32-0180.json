@@ -1,0 +1,16 @@
+{
+ "id": "32-0180",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](683,18,950,92) i: Vs. 144:1.\n\n![text](29,241,603,309) \"Menskligheten\"\n\n![text](29,352,927,482) Dikt, skriven i början av 1800-t., möjligen av en tulltjänsteman Cassell. 7 sidor folio."
+}

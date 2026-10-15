@@ -1,0 +1,16 @@
+{
+ "id": "12-0143",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](32,144,188,202) E n, Eva\n\n![text](500,144,894,198) banvaktsdotter, Boden\n\n![text](34,282,631,347) Janus. [Diktsamling. Maskinskr.]\n\n![text](127,430,911,543) i: L 120:1 Bil. till brev från Eva En till Pär Lagerkvist."
+}

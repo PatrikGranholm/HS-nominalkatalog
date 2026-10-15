@@ -1,0 +1,16 @@
+{
+ "id": "18-0108",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](33,158,714,221) Hambraeus, Jonas Larsson\n\n![text](35,274,266,335) Hans lefnad\n\n![text](117,327,874,451) i: Celse nr.14: Berömmelige och lärde mäns minnen, s.67.- = I. 10."
+}

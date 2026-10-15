@@ -1,0 +1,16 @@
+{
+ "id": "21-0418",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](29,224,341,292) Johan III\n\n![text](29,324,946,514) Brev dat. Upsala 19 aug. 1588 ang upplåtelse av mark m.m. för Ingemund i Wäderstad; utskr. av Erasmus Ludovici.\n\n![text](151,554,683,631) Engestr. B.I.1.1. (nr 27)."
+}

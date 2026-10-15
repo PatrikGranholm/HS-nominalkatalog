@@ -1,0 +1,16 @@
+{
+ "id": "37-0127",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,134,977,248) R a b b e, Nils Abraham (1763-1864) överste, över-lotsdir., adlad Bruncrona\n\n![text](47,307,551,364) Se: Bruncrona, Nils Abraham"
+}

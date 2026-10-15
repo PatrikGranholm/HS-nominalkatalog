@@ -1,0 +1,16 @@
+{
+ "id": "30-0233",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.47,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](603,72,954,130) Vp 11e:1999/00:10\n\n![text](87,181,440,240) M a m e t , David\n\n![text](87,293,950,468) SPEED-THE-PLOW. Övers.: Maria Morberg. Bearb. för Backstage, 1999: Jacob Hirdwall och Sissela Lindblom.\n\n![text](87,527,948,590) Pjäshäfte (Duplic.) Stockholms Stadsteater\n\n![text](85,631,517,705) Se även Realkatalogen"
+}

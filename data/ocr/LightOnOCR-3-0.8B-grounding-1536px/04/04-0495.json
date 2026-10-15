@@ -1,0 +1,16 @@
+{
+ "id": "04-0495",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](71,131,962,217) [ Besk o w, Fritz Arthur, e. o. hofpredikant]\n\n![text](111,354,319,411) Biographica\n\n![text](277,548,449,611) i: L 50:5"
+}

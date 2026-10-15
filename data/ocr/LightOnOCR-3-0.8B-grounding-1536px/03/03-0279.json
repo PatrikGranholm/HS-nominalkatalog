@@ -1,0 +1,16 @@
+{
+ "id": "03-0279",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/279",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,225,405,287) Bassewitz\n\n![text](48,337,846,407) Se: Magnaeus, A.: De Codicis Argentei...\n\n![text](709,417,824,486) R. 23"
+}

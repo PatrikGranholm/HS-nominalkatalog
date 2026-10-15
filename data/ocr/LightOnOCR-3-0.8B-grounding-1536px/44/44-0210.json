@@ -1,0 +1,16 @@
+{
+ "id": "44-0210",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](159,184,725,250) Stigtomta socken, Söderm.län.\n\n![text](157,292,442,362) F.h.6. avd.30.\n\n![text](156,404,321,472) F.1.9:2.\n\n![text](156,514,501,587) F.1.5:5 bl.18,19.\n\n![text](156,628,442,699) F.1.5:6 bl.23.\n\n![page_number](714,800,885,879) 44 208"
+}

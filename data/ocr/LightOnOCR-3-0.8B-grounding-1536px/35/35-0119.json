@@ -1,0 +1,16 @@
+{
+ "id": "35-0119",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](803,18,954,102) x. 879.\n\n![text](25,242,385,314) P a n c h é e n\n\n![text](28,361,949,481) Ernstfyrwärkerij beskrifning, afskrifwen af Gustaf Adolph Hiärne, åhr 1737. 4:o. Skinnbd."
+}

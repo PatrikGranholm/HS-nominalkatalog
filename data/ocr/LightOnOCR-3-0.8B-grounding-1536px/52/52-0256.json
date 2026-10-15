@@ -1,0 +1,16 @@
+{
+ "id": "52-0256",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,234,666,317) Åkers Styckebruk\n\n![text](24,348,664,428) Beskrivning av Åkers Styckebruk\n\n![text](64,464,840,542) i: Westberg, B.G., Pingstresan (1817).\n\n![text](814,527,964,597) M. 211.\n\n![text](696,814,868,893) 952 75"
+}

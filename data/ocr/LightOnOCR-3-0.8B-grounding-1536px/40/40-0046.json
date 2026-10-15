@@ -1,0 +1,16 @@
+{
+ "id": "40-0046",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](825,27,972,103) A. 136.\n\n![text](27,252,588,318) Sacramentarium\n\n![text](27,358,977,491) Liber sacramentorum. Perg. hs. 4:0 1 vol. från omkr. 860 för klostret Saint-Amand.\n\n![text](25,593,251,658) Även MfH 143"
+}

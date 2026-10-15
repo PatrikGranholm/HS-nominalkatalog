@@ -1,0 +1,16 @@
+{
+ "id": "09-0425",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](73,144,907,296) Danielson, Magdalena Malin Ulrika, f. Lalin (1820-1844)\n\n![text](73,375,338,436) En dagbok 1842\n\n![text](277,581,448,642) i: L 50:5"
+}

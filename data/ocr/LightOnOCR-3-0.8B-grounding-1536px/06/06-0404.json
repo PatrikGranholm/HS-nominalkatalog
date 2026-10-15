@@ -1,0 +1,16 @@
+{
+ "id": "06-0404",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](35,181,204,247) B r e v.\n\n![text](37,294,775,364) Andeliga bref 1751, 1752. - 4:0.\n\n![text](159,419,589,484) = Engestr. B.X.1.101."
+}

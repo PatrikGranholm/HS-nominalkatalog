@@ -1,0 +1,16 @@
+{
+ "id": "24-0467",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.94,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](798,33,948,107) U. 205.\n\n![text](27,247,871,320) [Kristina, drottning av Sverige.]\n\n![text](26,374,972,668) Katalog öfver Drottning Christinas af Sverige brefvexling, som förvaras i 15 bd i Bibliothèque de l'école de medecine i Montpellier, författad af f.d. svenske konsuln i nämnda stad W.I.S.Westzynthius. 1 vol. folio.\n\n![image](465,827,538,948) black circle with vertical white line"
+}

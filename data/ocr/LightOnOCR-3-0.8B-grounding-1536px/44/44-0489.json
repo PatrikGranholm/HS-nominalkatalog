@@ -1,0 +1,16 @@
+{
+ "id": "44-0489",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](696,74,941,139) i: L.13:3b:1\n\n![text](42,272,861,335) Stockholm, Musikaliska akademien\n\n![text](40,387,961,507) Tal vid invigningen af Musikaliska akademiens byggnad d. 2 mars 1878. 8:o. 8 bl.\n\n![page_number](718,800,887,872) 44 486"
+}

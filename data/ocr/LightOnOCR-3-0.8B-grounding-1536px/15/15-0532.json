@@ -1,0 +1,16 @@
+{
+ "id": "15-0532",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](833,36,963,111) R. 13.\n\n![text](47,157,744,229) G j ö r w e l l , Carl Christoffer\n\n![text](46,272,918,396) Anmärkningar uti Svänska Lärdoms Historien. 1755. - 4:0."
+}

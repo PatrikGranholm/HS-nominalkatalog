@@ -1,0 +1,16 @@
+{
+ "id": "06-0903",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/903",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](38,117,916,227) B u r e u s, Nils (1625-1681) prof. jur., stads- president, adlad Burensköld\n\n![text](40,282,414,339) Se: Burensköld, Nils"
+}

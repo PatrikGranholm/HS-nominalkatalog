@@ -1,0 +1,16 @@
+{
+ "id": "49-0437",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](155,196,709,264) Valtorps socken, Skarab.län.\n\n![text](155,307,444,379) F.h.9. avd.72.\n\n![text](154,418,544,493) F.h.9 \" [II]:42.\n\n![page_number](703,803,874,880) 49 462"
+}

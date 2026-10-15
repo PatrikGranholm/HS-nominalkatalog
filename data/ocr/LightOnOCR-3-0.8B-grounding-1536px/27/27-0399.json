@@ -1,0 +1,16 @@
+{
+ "id": "27-0399",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,244,740,427) Leopold, Carl Gustaf af Skaldebref till Corinna. 8:o. 4 bl.\n\n![text](89,470,964,542) i: Leopoldiana (Westbergs saml) Vf. 135."
+}

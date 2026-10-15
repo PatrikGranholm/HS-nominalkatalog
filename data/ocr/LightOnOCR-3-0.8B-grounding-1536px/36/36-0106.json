@@ -1,0 +1,16 @@
+{
+ "id": "36-0106",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](26,254,344,321) Piscator\n\n![text](31,369,377,434) Se: Dansmelodier.\n\n![list](824,356,970,437)\nS. 173."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0737",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/737",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](59,119,898,240) Brändström, Elsa, g. Ulich (1888-1948) sjuksköterska\n\n![text](58,347,918,407) Dagböcker från Ryssland och Sibirien 1914-1920\n\n![text](61,487,370,547) i: L 88:15:1-4+5\n\n![image](457,809,529,927) black circle with vertical white stripe"
+}

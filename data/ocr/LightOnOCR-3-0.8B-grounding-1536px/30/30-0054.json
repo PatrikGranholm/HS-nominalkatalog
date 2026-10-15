@@ -1,0 +1,16 @@
+{
+ "id": "30-0054",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](48,197,522,271) Magnus Ladulås\n\n![text](50,374,953,444) Konungs Magni Ladulås breef till Hällsingeland 1289.\n\n![text](271,493,580,556) I: D. 151, s. 21."
+}

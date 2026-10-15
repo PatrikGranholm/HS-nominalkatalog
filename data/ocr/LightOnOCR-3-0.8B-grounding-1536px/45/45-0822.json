@@ -1,0 +1,16 @@
+{
+ "id": "45-0822",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/822",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](153,227,646,305) Sunds socken, Österg.län.\n\n![text](153,337,403,414) F.1.9:4 s.4.\n\n![text](709,797,879,874) 45 819"
+}

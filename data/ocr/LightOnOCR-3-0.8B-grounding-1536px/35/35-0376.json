@@ -1,0 +1,16 @@
+{
+ "id": "35-0376",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](33,145,868,264) P e r s s o n, Daniel, i Tällberg (1850-1918) lantbrukare, politiker\n\n![text](33,348,350,406) Mot självsvåldet.\n\n![text](109,490,354,550) i: LA 1: F 14"
+}

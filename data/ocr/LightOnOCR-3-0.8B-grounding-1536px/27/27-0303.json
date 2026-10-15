@@ -1,0 +1,16 @@
+{
+ "id": "27-0303",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](694,25,968,106) F. 1. 4. (b.)\n\n![text](24,192,805,260) Leiz, och Brenner, Elias\n\n![text](24,314,962,611) Grafstenar ifrån Upsala, Waksala, Ehrentuna m. fl. Gråmunkeholm, Linköping, Wreta, Skenninge, Wadstena, Alfvastra, Warnhem, Skara, Huseby, Medelplana, Klefva, Linderfua, Ugglum. Ritade åren 1669 och 1670."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0605",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](755,51,944,132) * D. 204.\n\n![text](43,157,497,233) Bromell, Magnus\n\n![text](44,271,755,349) Thesaurus nummorum Sveo-gothicorum."
+}

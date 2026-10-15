@@ -1,0 +1,16 @@
+{
+ "id": "39-0117",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,247,646,314) Runeberg, Johan Ludvig\n\n![text](28,367,151,422) Hanna.\n\n![text](67,443,999,620) Se: Söderström, C.E.A., Hanna. Poema Runebergianum Latino carmine refinxit C.E.A.S-m. Vö. 21.\n\n![text](66,609,990,730) \" : Söderström, C.E.A., Några dikter ... samt Hanna.- i latinsk övers. Avskrift. Vö.22."
+}

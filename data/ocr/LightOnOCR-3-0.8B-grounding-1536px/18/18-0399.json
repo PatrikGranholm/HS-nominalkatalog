@@ -1,0 +1,16 @@
+{
+ "id": "18-0399",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](32,87,317,142) H a n t v e r k\n\n![text](33,201,257,254) Hantverkare.\n\n![text](33,312,496,372) Ahnlund, Nils, excerpter.\n\n![text](88,427,278,488) i: L 69:40"
+}

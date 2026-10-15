@@ -1,0 +1,16 @@
+{
+ "id": "45-0484",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](30,40,238,188) [STRINDBERG]\n\n![header](562,22,924,137) i: SgKB doss 2\n\n![text](50,187,998,697) Hannan: Ms titartikel i AT²²/ 1912 samt trevåkning Spångberg/Hannan rörande styrennan Spångberg fretagit. Kopia / orig i Oslo UB\n\n![page_number](700,796,879,875) 45 482"
+}

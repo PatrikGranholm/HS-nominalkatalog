@@ -1,0 +1,16 @@
+{
+ "id": "12-0475",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/475",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,19,74,92) 1.\n\n![text](25,217,322,295) [E r i k XIV]\n\n![text](25,337,994,464) Riksens råd betänkande om konung Eric. Stockholm d. 9 Martii A:o 1575.\n\n![text](87,503,619,577) Engestr. B.I.1.2. (nr 58)."
+}

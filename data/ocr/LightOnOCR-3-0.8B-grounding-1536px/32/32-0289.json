@@ -1,0 +1,16 @@
+{
+ "id": "32-0289",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,252,224,314) N a i m a\n\n![text](29,363,479,427) Dramatiserad sagodikt.\n\n![text](31,427,399,488) Se: Sätherberg, H.\n\n![text](803,407,970,484) Vp. 180."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0109",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](118,158,857,274) Berggren, Carl Edward (1876-1961) konstnär\n\n![text](118,391,991,452) Akvarell i Alice Trolles gästbok, 1920, bl. 66r\n\n![text](174,562,342,622) i: L 92:1"
+}

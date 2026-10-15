@@ -1,0 +1,16 @@
+{
+ "id": "02-0613",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](740,46,922,110) i: F.b.6.\n\n![text](44,214,703,281) Aschaneus, Martinus L:i\n\n![text](46,328,923,449) Collectanea de antiquitatibus. 1 Vol. 4:o. Ant.Arte. F.b.5."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0247",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](211,256,677,319) Dala socken. Skarab.län.\n\n![text](209,363,556,433) F.h.9. avd.62-64.\n\n![text](209,478,596,551) F.h.9. \" [II]:32.\n\n![text](208,592,494,662) F.1.9:3 bl.62."
+}

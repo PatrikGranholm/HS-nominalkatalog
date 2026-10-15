@@ -1,0 +1,16 @@
+{
+ "id": "49-0240",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](135,142,362,202) Wall, Ove\n\n![text](137,257,955,317) Jönsson, Reidar & Wall, Ove. Emilia, Emilia!\n\n![text](138,350,885,419) Pjäshäfte Stadsteatern spelåret 1976/77.\n\n![text](140,414,311,481) [Duplic.]\n\n![text](561,452,866,521) Vp 11e:1976/77:5\n\n![image](461,821,533,938) black circular stamp with vertical gray line\n\n![text](704,801,876,871) 997 67"
+}

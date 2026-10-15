@@ -1,0 +1,16 @@
+{
+ "id": "38-0208",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](26,249,629,314) Riksens Ständer\n\n![text](27,360,953,484) Se: Benzelius, E. d.y., Diarium für Riksdagen 1734. D:o 1738. Engestr. B.VII.1.12,13.\n\n![text](27,479,892,603) \" : Benzelius, G., Journal under Riksdagen 1742, 43. Engestr. B.VII.1.14."
+}

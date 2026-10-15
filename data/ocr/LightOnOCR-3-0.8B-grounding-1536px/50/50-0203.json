@@ -1,0 +1,16 @@
+{
+ "id": "50-0203",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](20,242,477,312) Verelius, Olof\n\n![text](20,357,988,546) Satyricon, quod mendis graphicis exstantioribus pur gatum, lemmatibus in margine adjectis, usui privato accommodavi, mense aug. A:o 1719. 4.\n\n![text](187,587,572,655) Engestr. C.VI.1.12.\n\n![text](703,801,874,876) 202 05"
+}

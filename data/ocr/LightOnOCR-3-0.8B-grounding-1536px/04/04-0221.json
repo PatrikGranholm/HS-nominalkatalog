@@ -1,0 +1,16 @@
+{
+ "id": "04-0221",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.03,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](61,144,996,284) $\\left[ \\text{B e r g m a n, Hjalmar Fredrik Elgérus (1883-1931)} \\right]$ förf.\n\n![text](76,344,878,460) Pleijel, Agneta. Brunnsliv. Skådespel efter Hjalmar Bergmans roman \"Herr von Hancken\".\n\n![text](649,564,951,637) Vp 11e:1975/76:7\n\n![text](74,687,999,757) Pjäshäfte Stadsteatern spelåret 1975/76. [Duplic.]\n\n![image](464,814,535,933) black circular stamp with vertical white stripe"
+}

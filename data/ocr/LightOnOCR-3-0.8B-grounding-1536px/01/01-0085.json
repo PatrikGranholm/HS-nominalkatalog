@@ -1,0 +1,16 @@
+{
+ "id": "01-0085",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](59,72,801,141) A d e l b o r g, Eva Ottilia (1855-1936)\n\n![text](227,212,654,330) Akvarell (tapetmönster) i: L 60:1"
+}

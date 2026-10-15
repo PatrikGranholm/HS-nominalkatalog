@@ -1,0 +1,16 @@
+{
+ "id": "40-0103",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.82,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](50,195,428,257) Sala silvergruva\n\n![text](50,307,925,374) Funck, Alexander (1716-1797) friherre, bergsråd\n\n![text](50,417,908,544) \"Salberget.\" [Anteckningar om Sala silvergruva 1740, m.m.] 1 pf. 8:0.\n\n![text](104,598,240,660) L 70:15"
+}

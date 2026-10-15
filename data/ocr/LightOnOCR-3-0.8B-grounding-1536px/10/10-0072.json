@@ -1,0 +1,16 @@
+{
+ "id": "10-0072",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](792,11,961,84) * A.446.\n\n![text](37,180,577,251) D i p p e l , Johan Conrad\n\n![text](40,296,938,367) Jesu Christi evangelii klara sken... Fol."
+}

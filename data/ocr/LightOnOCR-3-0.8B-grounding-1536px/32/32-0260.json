@@ -1,0 +1,16 @@
+{
+ "id": "32-0260",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](722,34,929,106) Ep. M. 12.\n\n![text](16,239,637,327) [M ö r n e r , Carl, till Tuna]\n\n![text](25,364,722,434) Brev till C- M- 1636-51. 1 bd fol."
+}

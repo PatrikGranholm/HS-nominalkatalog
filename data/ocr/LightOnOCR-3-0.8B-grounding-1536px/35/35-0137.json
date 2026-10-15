@@ -1,0 +1,16 @@
+{
+ "id": "35-0137",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](809,19,972,102) *A. 416.\n\n![text](26,257,342,319) Parafras\n\n![text](27,364,990,492) av 1-11 kap. av Johannes evang. C.Deleens hand. 12:0."
+}

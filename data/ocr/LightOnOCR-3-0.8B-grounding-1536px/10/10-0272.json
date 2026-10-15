@@ -1,0 +1,16 @@
+{
+ "id": "10-0272",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](649,22,951,91) Vp 11e:1989/90:2\n\n![text](55,137,450,196) Drucker, Michael\n\n![text](56,252,297,307) LARS OCH OVE.\n\n![text](54,363,983,487) Pjäshäfte Stockholms Stadsteater spelåret 1989/90. [Duplic.]"
+}

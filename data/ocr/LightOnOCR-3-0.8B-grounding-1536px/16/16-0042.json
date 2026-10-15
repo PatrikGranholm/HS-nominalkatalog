@@ -1,0 +1,16 @@
+{
+ "id": "16-0042",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](181,197,469,269) Gran. (Uppland)\n\n![text](181,313,588,372) Om namnets härkomst.\n\n![text](181,421,507,487) F.b.12. sid. 86."
+}

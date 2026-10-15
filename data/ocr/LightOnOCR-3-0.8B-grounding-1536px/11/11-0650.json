@@ -1,0 +1,16 @@
+{
+ "id": "11-0650",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/650",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](35,135,742,200) E k e r m a n, Peter (1697-1783) prof.\n\n![text](35,246,963,368) Rekommendationsintyg för stud. Bogislaus Hornborg, 1758\n\n![text](92,424,390,479) i: Autografsaml."
+}

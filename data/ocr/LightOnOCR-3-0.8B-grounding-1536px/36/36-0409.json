@@ -1,0 +1,16 @@
+{
+ "id": "36-0409",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.34,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](820,24,970,103) Vu. 86.\n\n![text](22,249,444,314) P o u c h , L J\n\n![text](24,364,972,597) Proverbium Danicorum ex communis sermonis usu & familiaribus amicorum colloquiiis selectorum, in centurias (22) redactorum Syllage, collecta a Ludovico Pouchio. 1661. 1662. 4:o.\n\n![text](22,642,211,712) Molb. 64."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0318",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,227,425,296) Handlingar\n\n![text](27,341,992,464) rörande konungarnes af pfalziska huset regering [Karl X Gustaf & Karl XI]. 4:0. Avskr.\n\n![text](130,511,492,579) Engestr. B.I.2.23."
+}

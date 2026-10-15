@@ -1,0 +1,16 @@
+{
+ "id": "28-0701",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](46,77,322,143) Livland\n\n![text](48,189,933,424) Se: Handlingar, Strödda, till Livlands historia. D 1464 \" Menius, F., Memorial till regeringen... D 85 b\n\n![image](465,822,538,950) circular black stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0324",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](846,82,948,148) Ib 79\n\n![text](31,156,945,279) Bergstedt, Fredrika Elisabeth (1855-1948) g. Gottlieb\n\n![text](34,331,930,456) Dagbok från uppväxtåren 1869-72. Maskinskr. renskrift [duplic.]. 258 s."
+}

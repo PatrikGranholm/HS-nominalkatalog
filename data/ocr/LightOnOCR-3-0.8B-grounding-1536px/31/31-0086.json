@@ -1,0 +1,16 @@
+{
+ "id": "31-0086",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,19,927,103) M. 254.\n\n![text](27,247,586,314) Mellin, Gustaf Henrik\n\n![text](29,357,932,545) Anteckningar från en resa i Danmark och Holstein 1844; med anteckningar om personer med namnet Brandt. Orig. 8:0."
+}

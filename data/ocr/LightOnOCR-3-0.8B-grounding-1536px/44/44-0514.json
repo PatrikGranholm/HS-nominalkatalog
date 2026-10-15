@@ -1,0 +1,16 @@
+{
+ "id": "44-0514",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,247,383,311) Stockholm\n\n![list](27,363,253,426)\nK. Slottet.\n\n![text](88,471,999,596) Se: Schützercrantz, A.U., Några anteckningar om byggnaden av Sthlms slott. S. 34.\n\n![text](724,800,894,877) 44 571"
+}

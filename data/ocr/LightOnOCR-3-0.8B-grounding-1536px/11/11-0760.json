@@ -1,0 +1,16 @@
+{
+ "id": "11-0760",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/760",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](812,31,961,96) M. 176.\n\n![text](38,176,979,303) Ekstrand, Carl Henrik (1803-66, Fil.Dr. Brukspatron.)\n\n![text](40,312,985,551) Resan till Dannemora grufva, Forsmarks, Löfsta och Söderfors bruk 5-9 Juli 1823. Jämte rese-anteckningar från Upland och Vestmanland. - Orig. 4:0."
+}

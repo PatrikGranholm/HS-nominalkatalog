@@ -1,0 +1,16 @@
+{
+ "id": "01-0180",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](35,227,590,292) Adlercreutz, Carl\n\n![text](35,337,999,469) Se: Handlingar, Autentiska, rörande svenska regeringsförändringar 1809. D. 1048"
+}

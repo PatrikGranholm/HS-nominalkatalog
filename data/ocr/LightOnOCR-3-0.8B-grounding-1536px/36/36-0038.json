@@ -1,0 +1,16 @@
+{
+ "id": "36-0038",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/38",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,247,749,313) Piccolomini, Enea Silvia\n\n![text](27,367,272,428) Se: Pius II."
+}

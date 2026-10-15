@@ -1,0 +1,16 @@
+{
+ "id": "01-0403",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,42,974,106) X.376 a:1-2\n\n![text](46,177,748,247) A grarförbund, Sveriges\n\n![text](44,291,971,476) Handlingar rör. Sveriges Agrarförbund, sedermera Sveriges landmannaförbund, såsom protokoll vid årsmöten m.m. 2 pf. i Fol."
+}

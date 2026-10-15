@@ -1,0 +1,16 @@
+{
+ "id": "22-0414",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,167,544,244) Carl X Gustaf\n\n![text](46,273,950,474) Se: Dahlberg, E.: Memor. om C.X.G. historia 1660.- = Engestr. B.IV.1.6."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0371",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](28,247,444,312) P e r s o n n e , N.\n\n![text](31,357,997,429) Se: Molière, J.B.P., Misantropen. Vp. 154a."
+}

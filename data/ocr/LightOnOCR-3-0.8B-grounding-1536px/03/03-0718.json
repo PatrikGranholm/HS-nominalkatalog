@@ -1,0 +1,16 @@
+{
+ "id": "03-0718",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/718",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,203,740,274) Benzelsjerna, Gustaf\n\n![text](40,314,998,387) Historisk afhandling om konung Eric den Helige.\n\n![list](81,370,348,444)\n- Orig. 4:0.\n\n![text](204,488,650,554) = Engestr. B.III.1.39."
+}

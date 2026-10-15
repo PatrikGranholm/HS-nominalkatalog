@@ -1,0 +1,16 @@
+{
+ "id": "30-0044",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](25,254,481,319) Magnus, Johannes\n\n![text](27,366,990,487) Extract aff then Latineske Johannis Gothi Chroniko. Fol. (I ett ex. af Laur. Petris krönika).\n\n![text](251,539,640,605) Engestr. B.III.1.9."
+}

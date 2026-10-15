@@ -1,0 +1,16 @@
+{
+ "id": "23-0559",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](53,145,318,204) K l o o, Ester\n\n![text](53,257,590,317) En dikt sänd till Josef Oliv.\n\n![text](72,371,298,436) i: Ep. 9 6:1"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0407",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](37,131,854,209) C r e u t z, Jacob Ernst (1727-1778) överste\n\n![text](34,240,911,362) Kvitto på pengar, betalade av pres. Erland Broman 1749\n\n![text](90,417,387,478) i: Autografsaml."
+}

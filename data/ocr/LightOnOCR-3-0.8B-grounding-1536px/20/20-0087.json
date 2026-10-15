@@ -1,0 +1,16 @@
+{
+ "id": "20-0087",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/87",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.62,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](724,13,968,84) A.987a (nr 35)\n\n![text](42,255,304,313) Holm, Petrus\n\n![text+](572,245,964,312) teol. prof. (1634–1688)\n\n![text](44,417,950,604) Wppå dhen swänske cattechismun utgången Stockholm åhr 1686 wälmente påminnelser efter Kongl. Maytts nådige befalning."
+}

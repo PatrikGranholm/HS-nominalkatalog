@@ -1,0 +1,16 @@
+{
+ "id": "03-0315",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](34,171,756,247) B e c k , Regitza,g.m. Jörgen Bille\n\n![text](40,297,411,357) Verser öfver henne\n\n![text](160,402,633,474) = Engestr. B.VIII.2.15.\n\n![text](798,446,940,521) (f.783)"
+}

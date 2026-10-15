@@ -1,0 +1,16 @@
+{
+ "id": "11-0315",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.49,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](46,146,840,217) [ Ehrenstjerna , Theophilus]\n\n![text](44,262,959,444) Se:[Ehrenstjerna]: Sköldebref i: Gahm Persson,S.L.: Egenhänd. afskr. af handl.l.Nr.32. = I. 30."
+}

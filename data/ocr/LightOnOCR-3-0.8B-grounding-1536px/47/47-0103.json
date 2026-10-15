@@ -1,0 +1,16 @@
+{
+ "id": "47-0103",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![page_number](857,66,942,129) Va 2\n\n![text](100,122,767,185) Terentius Afer, Publius,\n\n![text](101,211,472,264) Andria och Eunuchus.\n\n![text](100,266,918,381) Se: Aristoteles, Aristotelis Ethicorum Libri X etc.\n\n![text](704,801,875,876) 47 102"
+}

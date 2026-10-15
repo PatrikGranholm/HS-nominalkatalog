@@ -1,0 +1,16 @@
+{
+ "id": "07-0325",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](31,136,808,205) Cassel, Karl Gustav (1866-1945) prof.\n\n![text](31,259,924,381) Summary of recommendations in regard to monetary policy. By Gustav Cassel. London 1921.\n\n![text](124,427,738,496) i: Ep. C 1 a (Blackett, B., Bil.)"
+}

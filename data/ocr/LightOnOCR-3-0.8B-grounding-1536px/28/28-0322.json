@@ -1,0 +1,16 @@
+{
+ "id": "28-0322",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](31,171,829,285) Lindblad, Adolf Fredrik (1801-1878) tonsättare\n\n![text](35,318,501,377) Självbiografi, egenhändig\n\n![text](103,392,226,466) L 48:6"
+}

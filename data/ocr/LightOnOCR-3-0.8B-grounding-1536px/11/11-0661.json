@@ -1,0 +1,16 @@
+{
+ "id": "11-0661",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/661",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](58,183,379,244) E k g r e n, Erik\n\n![text](538,185,896,298) sjukgymnast, massör Leksand o. Tällberg\n\n![text](59,324,944,387) Ljus. Några små Tällbergsfunderingar. Till Prof.\n\n![text](59,409,910,478) G.Mittag-Leffler 16/3 1912. 12 bl.& omsl. Fol.\n\n![text](188,525,377,587) i: L 62:56"
+}

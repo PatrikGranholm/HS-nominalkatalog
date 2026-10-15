@@ -1,0 +1,16 @@
+{
+ "id": "03-0540",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](137,141,903,267) [ Benedic t s s o n, Viktorie Marie (Algren Ernst) (1850-1888) förf. ]\n\n![text](135,437,809,552) E k, Emy. Excerpter och anteckningar i: L 147:8"
+}

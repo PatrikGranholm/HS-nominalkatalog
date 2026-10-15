@@ -1,0 +1,16 @@
+{
+ "id": "13-0758",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/758",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,187,924,261) \"Folke Birgersson\" (Opera)\n\n![text](40,299,968,431) Se: D'Alayrac.: Sång-Partitur ... till Operan ... = S. 146."
+}

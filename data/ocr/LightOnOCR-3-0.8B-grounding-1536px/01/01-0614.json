@@ -1,0 +1,16 @@
+{
+ "id": "01-0614",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](55,227,183,287) A l l t\n\n![text](55,342,928,464) Alt hvad man här i världen ser/ är fåfängt och för- gängeligheten gifvit:/ ...\n\n![text](275,515,668,581) I: V.s.33 a (nr 27 d)."
+}

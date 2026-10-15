@@ -1,0 +1,16 @@
+{
+ "id": "29-0096",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](11,227,538,292) + Loosström, A H\n\n![text](51,341,851,406) Se: Nordling, E.V., Föreläsningar i konkursrätt.\n\n![text](794,288,953,370) B.417a:1-2."
+}

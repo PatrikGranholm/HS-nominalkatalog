@@ -1,0 +1,16 @@
+{
+ "id": "30-0413",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,247,427,313) Martin, Elias\n\n![text](29,361,259,428) En aquarell\n\n![text](90,474,968,544) 1: Bellman, C.M., Fiskarstugan. Vf. 21."
+}

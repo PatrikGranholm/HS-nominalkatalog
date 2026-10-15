@@ -1,0 +1,16 @@
+{
+ "id": "05-0815",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/815",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](811,70,940,140) P. 29.\n\n![text](38,182,719,247) B o s t r ö m , Christopher Jacob\n\n![text](39,297,962,417) Om den speculativa Philosophen Hr.Johan Jacob Borelius i Calmar. - Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0847",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/847",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](51,167,927,300) [B u r e , Johan Gustaf, f.1722, d.1756, målare.]\n\n![text](47,307,950,440) Notis om B- i: Mandelgren,N.M.: Samlingar om Svenska konstnärer. Målare. - I. 52."
+}

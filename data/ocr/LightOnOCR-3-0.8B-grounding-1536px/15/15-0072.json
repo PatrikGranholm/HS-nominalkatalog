@@ -1,0 +1,16 @@
+{
+ "id": "15-0072",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](108,133,391,190) G a l l e, Erik\n\n![text](105,244,758,306) Kvitto på pengar levererade i skatt\n\n![text](200,363,494,418) i: Autografsaml."
+}

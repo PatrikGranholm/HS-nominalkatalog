@@ -1,0 +1,16 @@
+{
+ "id": "24-0028",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](718,19,925,101) I.193.194.\n\n![text](23,192,441,257) Knös, Carl Johan\n\n![text](26,295,974,431) Register till Sven Lagerbrings Svea rikes historia. Fjerde del. Afskr. af Stechau. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0860",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/860",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  970
+ ],
+ "text": "![header](753,51,968,112) M 171 a 2,4\n\n![text](83,161,922,298) [Bougainville, Louis Antoine de (1729-1811) fransk krigare, upptäcktsresande]\n\n![text](92,347,999,456) Dahlgren, Erik W., Voyages français à destination de la mer du Sud avant Bougainville (1695-1749)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0522",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](140,192,694,262) Vickleby socken, Kalmar län.\n\n![text](140,301,430,376) F.h.8. avd.39.\n\n![text](705,801,877,877) 50 521"
+}

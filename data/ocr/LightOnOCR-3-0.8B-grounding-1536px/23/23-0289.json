@@ -1,0 +1,16 @@
+{
+ "id": "23-0289",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](722,34,856,102) L 54:35\n\n![text](26,141,781,214) [K e y, Ellen Karolina Sofia (1849-1926)]\n\n![text](25,287,912,411) Leche Löfgren, Mia, Manuskript om Ellen Key. [Se förteckn. i realkat.]"
+}

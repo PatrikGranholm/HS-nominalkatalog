@@ -1,0 +1,16 @@
+{
+ "id": "30-0244",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](781,31,950,109) I. m. 3.\n\n![text](31,244,790,321) [M a n d e r s t r ö m , Christoffer]\n\n![text](29,364,966,490) Handlingar rör. frih. Christoffer Manderström. Fol. 1 pf."
+}

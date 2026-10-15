@@ -1,0 +1,16 @@
+{
+ "id": "33-0044",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](720,46,970,128) B. 617: 1-4.\n\n![text](27,220,546,290) Nordberg, Jöran A\n\n![text](27,334,968,576) Kirkio Balker i Swerike eller alla Kongl.Bref, Resolutioner, Mandater, Förklaringar, Stadgar och Riksdagsbesluter, så ock Cleri Comitialis utgifna betänkande."
+}

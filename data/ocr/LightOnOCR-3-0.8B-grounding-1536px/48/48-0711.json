@@ -1,0 +1,16 @@
+{
+ "id": "48-0711",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](70,103,579,165) Utrikespolitik\n\n![text](71,213,426,272) Svensk. 1620-talet.\n\n![text](71,330,535,391) Ahnlund, Nils, excerpter.\n\n![text](128,442,317,507) i: L 69:85\n\n![text](701,804,872,879) 48 710"
+}

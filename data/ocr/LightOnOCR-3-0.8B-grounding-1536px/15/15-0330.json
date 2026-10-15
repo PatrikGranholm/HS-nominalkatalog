@@ -1,0 +1,16 @@
+{
+ "id": "15-0330",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](98,132,999,248) Gellerstedt, Albert Theodor (1836-1914), skald, arkitekt, prof.\n\n![text](98,302,765,366) Stens visor. Manuskript. (Tr. 1871.)\n\n![text](211,451,503,504) i: Autografsaml."
+}

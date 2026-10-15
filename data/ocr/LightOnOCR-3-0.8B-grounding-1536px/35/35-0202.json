@@ -1,0 +1,16 @@
+{
+ "id": "35-0202",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.1,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](697,62,851,124) L 45:6:6\n\n![text](67,172,963,635) Patriotisk Uppmuntring till Alla redliga, kloka och Opartiska Swänska Män at Icke höra, tro eller tåla de Råd och Påfund, som wantyda och wilja kullkasta wälfattade Steg, syftande till Riksens allmänna Tjenst i Sverige Widdessa Tiders omständighet nödtvungit utgifwne af en i döden sitt Kjära Fädernesland Wälönskande Tjenare 1729. - 4:o. 25 bl. -\n\n![text](125,635,754,690) Avskr. av Gustaf Johan Funck 1786."
+}

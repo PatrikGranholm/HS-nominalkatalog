@@ -1,0 +1,16 @@
+{
+ "id": "30-0111",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,164,939,282) M a l m b e r g, Bertil Frans Harald (1889-1958) förf.\n\n![text](44,337,922,459) Dikter i tysk översättning. 35 bl. [Genomslagskopia.]\n\n![text](96,510,268,572) L 74:13:5"
+}

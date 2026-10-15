@@ -1,0 +1,16 @@
+{
+ "id": "20-0625",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](757,54,894,118) L 47:23\n\n![text](57,135,907,311) Haeggström, Ivar Reinhold Abraham (1838-1918), boktryckare, bokförläggare\n\n![text](59,367,927,481) Rättegångshandlingar i målet mellan Ivar Haeggström och författaren Axel Lundegård."
+}

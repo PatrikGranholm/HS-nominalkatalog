@@ -1,0 +1,16 @@
+{
+ "id": "35-0214",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](29,251,507,317) Pauli, Christopher\n\n![text](33,362,994,433) Se: Hamrén, O., Manufacturspegel ... X. 292."
+}

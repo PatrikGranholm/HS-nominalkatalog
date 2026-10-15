@@ -1,0 +1,16 @@
+{
+ "id": "11-0341",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](692,31,981,106) * B.352 d:1-2.\n\n![text](40,140,800,214) Ehrenstråle, David Nehrman\n\n![text](42,253,941,389) Föreläsningar över giftermåls-, ärvda-, utsöknings- och rättegångsbalkarna. -"
+}

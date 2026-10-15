@@ -1,0 +1,16 @@
+{
+ "id": "52-0150",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,106,662,222) Z u h r , Hugo Gunnar (1895- ) konstnär\n\n![text](42,274,903,397) Teckning (parklandskap) i Olof Aschbergs gästbok 17.4.1933\n\n![text](99,447,491,514) i: Ia 27 a (fol. 70v)\n\n![text](694,811,866,884) 051 25"
+}

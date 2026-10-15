@@ -1,0 +1,16 @@
+{
+ "id": "24-0003",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](31,236,346,303) Knapadel\n\n![text](31,351,996,531) Frälsebref för den af Carl IX uppbådade Knapadeln. Jämte det för denna adel gemensamma vapnet. Avskr.\n\n![text](194,524,664,595) i: Rålamb. 4:o n:o 133."
+}

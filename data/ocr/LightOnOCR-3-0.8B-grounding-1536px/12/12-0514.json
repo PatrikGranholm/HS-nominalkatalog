@@ -1,0 +1,16 @@
+{
+ "id": "12-0514",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](559,48,862,117) Vp 11e:1977/78:5\n\n![text](57,158,766,342) Eriksson, Göran O. (1929–1993) & Lyth, Ragnar\n\n![text](57,397,355,456) Drottningjakten.\n\n![text](57,506,990,571) Pjäshäfte Stadsteatern spelåret 1977/78. [Duplic.]"
+}

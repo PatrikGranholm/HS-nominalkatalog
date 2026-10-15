@@ -1,0 +1,16 @@
+{
+ "id": "13-0191",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](40,159,496,240) [ Falu gruva ]\n\n![text](38,276,924,412) Se: Swab, A.: Berättelse om Fahlu grufva och Avesta bruk. - = X. 301.\n\n![text](57,409,966,546) \": Sweder, B.: Tankar om Falu grugas ålder och tillväxt... - = X. 328.\n\n![text](57,546,961,733) \": Cletcher, Th.: Reseberättelse... öfver resor till Fahlu bergslag 1696. - = X. 321."
+}

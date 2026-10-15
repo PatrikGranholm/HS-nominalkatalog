@@ -1,0 +1,16 @@
+{
+ "id": "36-0063",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,254,260,324) Pilpai\n\n![text](29,374,172,436) Fabler.\n\n![text](68,444,970,571) Se: Mouton, C., Den indianske philosophen Pilpai Bramins ... fabler. Vr. 35."
+}

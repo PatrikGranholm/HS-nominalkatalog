@@ -1,0 +1,16 @@
+{
+ "id": "50-0366",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](81,132,608,199) Wester, Willie, Santos\n\n![text](81,240,852,321) Brev till Waldemar Hammenhög, 2 st., 1934\n\n![text](138,355,327,418) i: L 124:1\n\n![footer](705,800,880,875) 998 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0020",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](22,207,629,287) Vindragare skrå\n\n![text](25,327,312,397) Se: Skråväsen.\n\n![list](798,319,951,401)\nB. 594.\n\n![text](694,804,868,879) 610 LS"
+}

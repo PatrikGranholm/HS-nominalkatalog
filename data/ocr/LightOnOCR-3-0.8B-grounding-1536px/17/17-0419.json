@@ -1,0 +1,16 @@
+{
+ "id": "17-0419",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](709,24,898,99) * D. 255.\n\n![text](38,157,557,232) H a g e l b e r g , Olof\n\n![text](41,271,896,337) Palatium equestre Livonicum. - Orig. Fol."
+}

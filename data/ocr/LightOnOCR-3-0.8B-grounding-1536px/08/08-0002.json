@@ -1,0 +1,16 @@
+{
+ "id": "08-0002",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](20,154,522,214) Cicero, Marcus Tullius\n\n![text](21,269,410,327) Academicorum liber I.\n\n![text](21,384,556,446) i: Cicero, De legibus. Va 12."
+}

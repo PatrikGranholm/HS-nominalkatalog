@@ -1,0 +1,16 @@
+{
+ "id": "44-0476",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/476",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.78,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](44,227,840,294) Stockholm; Kungl. modellkammare\n\n![text](104,347,732,406) Se: Stockholm: Tekniska museet.\n\n![page_number](703,806,872,881) 44 473"
+}

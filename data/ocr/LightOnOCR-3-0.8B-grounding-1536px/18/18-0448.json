@@ -1,0 +1,16 @@
+{
+ "id": "18-0448",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](525,67,851,132) Strindbergssaml.\n\n![text](31,285,592,349) Hartmann, Eduard von\n\n![text](32,396,972,627) Verldsprocessens väsen eller det omedvetnas filosofi. Öfvers.af A.Stuxberg. 1-2. 1877-78. Exemplar med egenhändiga anteckningar av Aug. Strindberg. 1 bd. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0242",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](798,31,948,103) M. 199.\n\n![text](27,258,278,321) Oscar I\n\n![text](25,366,931,490) Reseskizzer från en resa mellan Tullgarn och Stockholm ... 1841. Afskr. 4:0. 4 sid."
+}

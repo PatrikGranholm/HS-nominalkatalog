@@ -1,0 +1,16 @@
+{
+ "id": "38-0312",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,24,948,113) *A. 533.\n\n![text](26,254,257,321) Ritual\n\n![text](28,359,904,437) för Mosaiska gudstjänsten i Stockholm 1819."
+}

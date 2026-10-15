@@ -1,0 +1,16 @@
+{
+ "id": "36-0369",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](41,107,622,172) P o r s l i n s f a b r i k e r\n\n![text](44,220,504,282) Ahnlund, Nils, excerpter.\n\n![text](98,334,287,397) i: L 69:45"
+}

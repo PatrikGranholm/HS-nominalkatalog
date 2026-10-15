@@ -1,0 +1,16 @@
+{
+ "id": "12-0442",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,190,598,261) S:t Eriks legend\n\n![text](40,303,999,484) på gammal Svenska, afskr. af ett gammalt manuscript i dr.Christinas samlingar i Vaticanska bibl. i Rom (af Sv.Lidman).- Fol.(Ny clothrygg)\n\n![text](181,531,633,600) = Engestr. B.III.1.40."
+}

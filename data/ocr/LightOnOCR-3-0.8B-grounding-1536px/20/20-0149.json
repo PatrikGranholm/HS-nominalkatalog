@@ -1,0 +1,16 @@
+{
+ "id": "20-0149",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](775,0,968,76) Ep.H. 13.\n\n![text](42,163,644,237) Holmström, Hans Olof\n\n![text](46,277,988,349) 184 brev till H- O- H- , 1826-55.- 1 Vol. 4:0."
+}

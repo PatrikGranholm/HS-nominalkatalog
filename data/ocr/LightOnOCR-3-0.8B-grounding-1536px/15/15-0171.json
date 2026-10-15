@@ -1,0 +1,16 @@
+{
+ "id": "15-0171",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](39,90,471,155) Gedde, Christopher\n\n![header](725,93,846,153) M 277a\n\n![text](38,206,950,437) Fotokopior av egenhändigt förd brevkopiebok under resa i Tyskland, Österrike, Italien, Frankrike, Nederländerna, Norge, Danmark 1650-55."
+}

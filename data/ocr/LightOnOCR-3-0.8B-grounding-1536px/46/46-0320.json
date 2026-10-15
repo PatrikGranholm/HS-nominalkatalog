@@ -1,0 +1,16 @@
+{
+ "id": "46-0320",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](109,104,496,159) Sällskapet Kråkorna\n\n![text](109,190,333,241) bildat 1892\n\n![text](107,274,999,412) Protokoll, räkenskaper, medlemsförteckningar, skrivelser och brev.\n\n![text](108,499,822,557) Se förteckning i REALKATALOGEN J 18\n\n![text](707,806,875,877) 818 97"
+}

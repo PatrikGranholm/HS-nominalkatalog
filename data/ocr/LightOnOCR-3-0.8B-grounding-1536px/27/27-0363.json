@@ -1,0 +1,16 @@
+{
+ "id": "27-0363",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,259,344,329) Leo papa\n\n![text](28,374,199,433) Homilier\n\n![text](27,419,988,493) Se: Augustinus, De spiritu et anima ... A.213."
+}

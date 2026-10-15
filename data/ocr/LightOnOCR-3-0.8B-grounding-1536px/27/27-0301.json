@@ -1,0 +1,16 @@
+{
+ "id": "27-0301",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](29,221,428,287) Leitselius\n\n![text](33,339,235,394) \"Minuetto\"\n\n![text](134,451,953,574) i: Musikstycken; Saml. av ... fr. slutet av 1700-t. S. 170."
+}

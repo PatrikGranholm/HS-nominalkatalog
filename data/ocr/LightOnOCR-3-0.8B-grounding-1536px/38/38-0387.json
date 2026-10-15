@@ -1,0 +1,16 @@
+{
+ "id": "38-0387",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](822,44,924,114) A 799\n\n![text](51,133,151,189) R o m\n\n![text](54,247,388,297) Vatikanbiblioteket\n\n![text](51,357,934,533) Codex Palatinus graecus 405: Theodoros Balsamon, Commentarii in Canones ecclesiasticos. [Graece. Ex officina Andreae Darmarii 1582.]\n\n![text](51,585,677,646) Sedan 1600-talet (före 1695) i KB."
+}

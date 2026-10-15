@@ -1,0 +1,16 @@
+{
+ "id": "52-0673",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/673",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](25,25,959,94) 2. J 12:1-9\n\n![text](27,172,831,245) 1881 års män, Föreningen\n\n![text](27,318,509,385) Protokoll (med bilagor)...\n\n![list](64,407,329,471)\n7. 1946 - 1955\n\n![list](64,464,329,525)\n8. 1956 - 1966\n\n![list](64,511,848,579)\n9. Porträtt och biografier, tr. Sthlm 1922\n\n![footer](24,817,160,898) 1966/87\n\n![page_number](703,807,875,887) 679 75"
+}

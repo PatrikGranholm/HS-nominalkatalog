@@ -1,0 +1,16 @@
+{
+ "id": "20-0315",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](681,33,966,152) i: B. 165 b., blad 173.ff.\n\n![text](44,187,442,255) H o v o r d n i n g\n\n![text](44,299,866,369) Erik XIV:s hovordning av 19 nov. 1560. -"
+}

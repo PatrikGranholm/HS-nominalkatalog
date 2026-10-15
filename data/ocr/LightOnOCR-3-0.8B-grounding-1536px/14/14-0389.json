@@ -1,0 +1,16 @@
+{
+ "id": "14-0389",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](742,52,914,113) L 73:2-12\n\n![text](40,79,564,142) Främre Orienten\n\n![text](42,190,542,257) Johnsson, Karin (1889-1968)\n\n![text](41,309,932,425) Diverse manuskript, huvudsakligen rörande Främre Orienten.\n\n![text](41,481,614,544) Se förteckning i realkatalogen."
+}

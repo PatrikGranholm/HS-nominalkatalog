@@ -1,0 +1,16 @@
+{
+ "id": "49-0045",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,246,335,309) V ad st e n a\n\n![text](16,346,944,480) Biskopsbref ang. Vadstena. 1412. 2 blad. 4:o. Afskr.\n\n![text](142,521,964,592) i: Brocmans samlingar. 6. M. 10.\n\n![text](701,804,875,881) bb0 6b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0111",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.85,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](46,164,398,244) [ Hamburg ]\n\n![text](43,282,966,467) Se: Traciger, A.: Der Stadt Hamburg Chronica.- = Engestr. C.XII.1.6."
+}

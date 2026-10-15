@@ -1,0 +1,16 @@
+{
+ "id": "46-0328",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,101,548,166) Säteribildning\n\n![text](42,214,411,271) i Stockholmstrakten.\n\n![text](42,331,502,391) Ahnlund, Nils, excerpter.\n\n![text](96,442,268,506) i: L 69:6\n\n![page_number](706,803,878,881) 46 326"
+}

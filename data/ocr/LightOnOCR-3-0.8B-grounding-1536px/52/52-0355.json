@@ -1,0 +1,16 @@
+{
+ "id": "52-0355",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](161,212,690,284) Älvkarleby socken, Ups.län.\n\n![text](161,327,446,398) F.h.2:108,109.\n\n![text](698,811,870,888) 355 75"
+}

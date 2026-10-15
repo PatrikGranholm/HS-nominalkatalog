@@ -1,0 +1,16 @@
+{
+ "id": "27-0041",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,37,931,116) I. 170.\n\n![text](25,246,464,319) Larsson, Johan\n\n![text](25,352,927,481) Ätt och säten upå Riddarhuset\" - 1635. Orig. 4:0."
+}

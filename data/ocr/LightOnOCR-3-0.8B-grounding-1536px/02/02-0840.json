@@ -1,0 +1,16 @@
+{
+ "id": "02-0840",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/840",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,205,441,274) Augustinus\n\n![text](46,326,231,386) Homilier.\n\n![text](146,374,966,441) Se: Augustinus, De spiritu et anima....\n\n![text](716,424,844,488) A.213."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0086",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](122,151,983,267) B a n c k, Carl (1655-1737) kommerserad, adlad Adlerstedt\n\n![text](122,321,496,383) Se: Adlerstedt, Carl"
+}

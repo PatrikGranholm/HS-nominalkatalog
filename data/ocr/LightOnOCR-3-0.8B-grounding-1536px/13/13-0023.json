@@ -1,0 +1,16 @@
+{
+ "id": "13-0023",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](821,38,930,96) U 407\n\n![text](29,142,964,207) [F a g e r v i k s bibliotek i västra Nyland]\n\n![text](26,254,988,426) Almquist, Carl Jonas Love, Catalog öfver Fagerviks bibliothek (i västra Nyland). Upsatt år 1815."
+}

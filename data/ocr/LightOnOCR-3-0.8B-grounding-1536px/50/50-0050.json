@@ -1,0 +1,16 @@
+{
+ "id": "50-0050",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,158,768,229) V e g e h o l m (Strövelstorp, Krist.)\n\n![text](100,277,920,397) Se: Ehrenborg, Johan Daniel, Gårdshandlingar rör. egendomar ...\n\n![text](102,454,364,516) i: L 70:52:3:6\n\n![text](700,802,872,879) 670 09"
+}

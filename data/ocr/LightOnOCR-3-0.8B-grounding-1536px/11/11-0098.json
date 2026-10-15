@@ -1,0 +1,16 @@
+{
+ "id": "11-0098",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,171,580,240) Edenberg, Matthias\n\n![text](44,287,968,412) Litteräre ungdomsöfningar. (Anteckningar vid läsande af latinske m.fl. förf.) - Orig. 8:0.\n\n![text](187,461,594,524) = Engestr. B.VI.1.2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0617",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](640,66,795,135) Vp 11h:2\n\n![text](83,209,590,270) C u l l e m a r k , Gunilla\n\n![text](81,379,999,454) Flyg, Anton! Flyg! Pjäs. [Duplic. pjäshäfte.)\n\n![image](457,833,530,953) black circular stamp with vertical white line"
+}

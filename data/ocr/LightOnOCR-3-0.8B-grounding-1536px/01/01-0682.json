@@ -1,0 +1,16 @@
+{
+ "id": "01-0682",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/682",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](788,33,948,103) U. 339.\n\n![text](48,207,742,279) A l m q v i s t , Carl Jonas Love,\n\n![text](48,321,969,446) Katalogen öfver biblioteket på Sundsör. Upprättad år 1819. C.J.L.A.\n\n![text](822,424,974,498) 1925/13"
+}

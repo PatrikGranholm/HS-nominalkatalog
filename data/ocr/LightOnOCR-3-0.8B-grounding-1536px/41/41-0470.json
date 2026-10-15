@@ -1,0 +1,16 @@
+{
+ "id": "41-0470",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](22,248,334,317) Selitzki\n\n![text](23,361,314,431) Se: Kotošickin"
+}

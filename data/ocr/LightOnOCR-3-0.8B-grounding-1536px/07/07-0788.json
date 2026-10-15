@@ -1,0 +1,16 @@
+{
+ "id": "07-0788",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/788",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](748,27,957,101) * A.792 b.\n\n![text](35,176,737,250) Chrysostomus, Johannes\n\n![text](37,284,997,362) Chrysostomi fragmenta homiliarum. - Fol.148 bl."
+}

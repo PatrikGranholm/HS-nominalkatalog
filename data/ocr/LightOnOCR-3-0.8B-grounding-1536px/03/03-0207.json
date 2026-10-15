@@ -1,0 +1,16 @@
+{
+ "id": "03-0207",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](31,199,555,272) Barjaud, J B\n\n![text](33,312,977,502) Poemer. Öfvers. af C.N.Humble,1824. i: Humble,C.N.: Öfversättningar.. -4:o. Vö 27."
+}

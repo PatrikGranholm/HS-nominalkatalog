@@ -1,0 +1,16 @@
+{
+ "id": "12-0306",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.05,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](55,127,932,250) [E n g l u n d, Eric (1791-1837) fil.kand., med dr., läkare]\n\n![text](53,303,888,421) Döbeln, Johan Wilhelm von (1785-1846) läkare, med. prof.\n\n![text](53,479,892,595) Anhållan om resepass för med.- fil.cand. Eric Englund, 1820\n\n![text](111,653,407,707) i: Autografsaml.\n\n![image](470,814,542,936) black circular stamp with vertical gray line"
+}

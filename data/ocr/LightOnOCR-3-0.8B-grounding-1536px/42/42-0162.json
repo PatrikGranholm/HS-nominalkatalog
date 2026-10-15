@@ -1,0 +1,16 @@
+{
+ "id": "42-0162",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](25,274,911,354) [S i m m i n g s k ö l d , Johan (1748-96)]\n\n![text](27,394,999,466) Se: Engeström, L.v.: Anteckningar. I. s. 26."
+}

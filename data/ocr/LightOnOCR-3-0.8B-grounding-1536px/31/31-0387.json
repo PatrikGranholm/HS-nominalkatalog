@@ -1,0 +1,16 @@
+{
+ "id": "31-0387",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.83,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](166,188,598,261) Mo socken, Skarab.län.\n\n![text](164,297,456,374) F.h.9. avd.23."
+}

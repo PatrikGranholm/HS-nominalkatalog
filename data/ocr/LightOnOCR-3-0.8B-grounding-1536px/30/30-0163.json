@@ -1,0 +1,16 @@
+{
+ "id": "30-0163",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](794,53,962,123) I. m. 1.\n\n![text](12,244,961,376) [M a l m q v i s t , Alexander M. (1796-1854), Artist]\n\n![text](17,377,753,446) Handlingar rörande ... M. Orig. Fol."
+}

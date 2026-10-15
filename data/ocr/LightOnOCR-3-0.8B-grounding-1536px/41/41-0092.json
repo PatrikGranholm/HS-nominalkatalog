@@ -1,0 +1,16 @@
+{
+ "id": "41-0092",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](103,157,606,279) [S c h o e l kammartjänare]\n\n![text](104,322,938,557) Se: Gertten, Hans Christoffer von ( -1719) hovkvartermästare Hos Hedvig Sofia, hertiginna av Hollstein, betienta som warda defrayerade, nämligen ...\n\n![image](464,806,537,929) black circular mark on white background"
+}

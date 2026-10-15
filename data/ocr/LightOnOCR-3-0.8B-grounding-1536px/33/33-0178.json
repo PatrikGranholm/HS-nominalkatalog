@@ -1,0 +1,16 @@
+{
+ "id": "33-0178",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](588,63,867,129) Vp 11d:2000/01;9\n\n![text](62,132,391,182) Nordenskiöld, Jonna\n\n![text](61,243,237,301) Pälsänglar\n\n![text](62,404,846,526) (Duplic. pjäsmanus, Dramaten spelåret 2000/01. Se realkatalogen)"
+}

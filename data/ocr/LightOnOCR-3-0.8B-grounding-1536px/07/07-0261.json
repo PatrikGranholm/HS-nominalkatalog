@@ -1,0 +1,16 @@
+{
+ "id": "07-0261",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](831,12,929,94) X. 7\n\n![text](38,161,901,394) Carlsten, Anders Johan (1782- Morbi. Föreläsningsanteckningar år 1800. - 1 Vol. 4:o."
+}

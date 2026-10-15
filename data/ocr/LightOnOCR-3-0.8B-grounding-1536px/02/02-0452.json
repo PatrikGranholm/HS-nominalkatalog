@@ -1,0 +1,16 @@
+{
+ "id": "02-0452",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](44,213,456,289) [ Armenien ]\n\n![text](44,333,957,457) se : Moyses Grammaticus, De origine nationis A ...i.\n\n![text](266,502,657,568) = Engestr. 0sign.36"
+}

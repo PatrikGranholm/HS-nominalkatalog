@@ -1,0 +1,16 @@
+{
+ "id": "06-0137",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](751,51,944,121) Ep. B 26:7\n\n![text](69,132,866,259) [ B r a n t i n g, Karl Hjalmar (1860-1925) politiker, publicist ]\n\n![text](67,311,981,431) Biografica. (Dödsattest, studentbetyg, statsrådsfullmakt)\n\n![text](64,440,894,504) (Kopior av original i Arbetarrörelsens arkiv)"
+}

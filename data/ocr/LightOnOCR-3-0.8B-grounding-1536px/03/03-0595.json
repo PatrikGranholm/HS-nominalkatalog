@@ -1,0 +1,16 @@
+{
+ "id": "03-0595",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/595",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,196,635,262) BenzeIius, Erik d.ä.\n\n![text](41,311,958,430) Bref till M.G. de la Gardie 2 okt.1674.- 4:o. - Afskrift.\n\n![text](225,481,653,548) = Engestr. C.IV.1.36."
+}

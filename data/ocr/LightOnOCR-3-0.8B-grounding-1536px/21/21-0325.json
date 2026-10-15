@@ -1,0 +1,16 @@
+{
+ "id": "21-0325",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](14,111,375,168) Jansson, Bror\n\n![text](14,214,999,284) Abilds kyrka. [Särtr. ur Hallands Nyheter 13.3.1959.]\n\n![text](70,340,279,397) i: L 81:7:2"
+}

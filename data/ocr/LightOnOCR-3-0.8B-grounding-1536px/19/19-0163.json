@@ -1,0 +1,16 @@
+{
+ "id": "19-0163",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](792,10,944,80) M. 184.\n\n![text](38,172,781,244) Hegewisch, Diedrich Herrman\n\n![text](44,286,918,418) Resa till Stockholm år 1794. Öfvers. från Tyskan. Renskrift af Stechau.- 4:0. 63 s."
+}

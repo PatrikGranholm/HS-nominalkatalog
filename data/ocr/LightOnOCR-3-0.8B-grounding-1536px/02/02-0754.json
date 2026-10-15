@@ -1,0 +1,16 @@
+{
+ "id": "02-0754",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/754",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,207,503,287) [A s v e r u s, Petrus]\n\n![text](25,326,948,457) Kungl. brev till konsistorium i Skara 15 juni 1685 ang. en viss P- A-.\n\n![text](209,488,761,571) Engestr. B.II.1.12.(nr 49).\n\n![text](29,578,322,651) [Annan avskr.]\n\n![text](212,671,744,742) Engestr. B.II.1.23.(nr 5)."
+}

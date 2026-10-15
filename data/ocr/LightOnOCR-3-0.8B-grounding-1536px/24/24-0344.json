@@ -1,0 +1,16 @@
+{
+ "id": "24-0344",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](40,6,296,70) STOCKHOLM\n\n![header](748,13,933,110) $\\mathcal{U}.86.$\n\n![title](35,224,512,291) **Krigsarkivet**\n\n![text](36,397,977,572) Realkatalog över i krigsarkivet förvarade, för aflmänheten tillgängliga arkiv och samlingar. Den 26 oktober 1946. 1 häfte, Fol.\n\n![image](464,822,538,944) black circle with vertical gray line inside"
+}

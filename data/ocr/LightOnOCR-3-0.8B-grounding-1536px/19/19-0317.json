@@ -1,0 +1,16 @@
+{
+ "id": "19-0317",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](735,27,949,99) P. 51 a:1-2\n\n![text](25,204,762,271) Hellström, Carl Frans August\n\n![text](26,314,959,496) Om boströmianen Carl Yngve Sahlin. – Om relationsbegreppet. Jämförelsen. Relationen. 2 pf. stor 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0215",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](598,51,896,118) SgA:Börjesson 11\n\n![text](62,168,566,233) S t r i n d b e r g, August\n\n![text](62,284,507,345) Gustaf Adolf. Orig.-ms.\n\n![page_number](705,801,877,881) 45 213"
+}

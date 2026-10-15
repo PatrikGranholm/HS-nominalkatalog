@@ -1,0 +1,16 @@
+{
+ "id": "20-0056",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](5,192,564,277) [Holgersson, Carl]\n\n![text](24,303,996,435) Se: Gylta, G., Bref ... om den skada Sverige ... utstådh hafwer. Engestr.B.I.1.2.(nr 16)."
+}

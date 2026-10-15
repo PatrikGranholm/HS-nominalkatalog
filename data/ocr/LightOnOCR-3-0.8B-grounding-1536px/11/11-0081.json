@@ -1,0 +1,16 @@
+{
+ "id": "11-0081",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,149,799,222) [E d é n, Nils (1871-1945)] statsminister\n\n![text](38,302,722,362) Leche Löfgren, Mia, Föredrag om N. E.\n\n![text](185,450,412,508) i: L 54:43:4"
+}

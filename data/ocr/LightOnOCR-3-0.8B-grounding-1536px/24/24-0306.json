@@ -1,0 +1,16 @@
+{
+ "id": "24-0306",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.71,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![page_number](19,33,48,92) 2\n\n![text](40,142,874,217) [K r a m e r, släkten, svenska grenen] forts.\n\n![text](72,312,999,384) 6 Kramer, Georg Hieronymus (1791-1862) grosshand\n\n![text](72,402,999,524) 7 Kramer, Cornelius Wilhelm Leonhard (1793-1862) kronofogde, assesor\n\n![text](72,797,209,872) 1973/37\n\n![image](466,806,538,935) circular stamp with vertical black line"
+}

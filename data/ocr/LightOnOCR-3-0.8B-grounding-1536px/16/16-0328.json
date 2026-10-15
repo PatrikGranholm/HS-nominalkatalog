@@ -1,0 +1,16 @@
+{
+ "id": "16-0328",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,118,650,196) [G r ö n b e r g, major squadron]\n\n![text](35,229,949,309) Fleming, Gustaf Adolf (1781-1848) generaladjutant\n\n![text](35,344,891,464) Anhållan om resepass för majoren squadron Carl Grönberg, 1828\n\n![text](90,522,387,580) i: Autografsaml."
+}

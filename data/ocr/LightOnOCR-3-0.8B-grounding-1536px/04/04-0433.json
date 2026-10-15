@@ -1,0 +1,16 @@
+{
+ "id": "04-0433",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](792,31,918,99) S.205.\n\n![text](38,206,472,267) Berwald, Franz\n\n![text](38,317,959,606) Originalpartitur af musiken till Industri-Expositionens invigningsfest den 15 Juni 1866. Orden av O[scar Fredrik]. Komponerad och H.M.Konungen underdåligt tillägnad af B. - 1 Vol. Fol."
+}

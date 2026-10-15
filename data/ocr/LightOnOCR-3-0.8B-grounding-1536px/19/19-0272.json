@@ -1,0 +1,16 @@
+{
+ "id": "19-0272",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](33,145,551,224) Helgesson, Povel\n\n![text](36,264,424,331) Se: Eliesen, Povel."
+}

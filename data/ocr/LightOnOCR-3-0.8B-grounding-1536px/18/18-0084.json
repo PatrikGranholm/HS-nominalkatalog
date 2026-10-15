@@ -1,0 +1,16 @@
+{
+ "id": "18-0084",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.72,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](737,47,946,111) i: L.16:4c\n\n![text](40,240,940,372) Hallström, Per [August Leonard] (1866–1960) förf.\n\n![text](42,418,981,555) Dansen öfver lag. [Novell]. – U.å. Fol. 15 bl. Egenh.\n\n![text](186,587,903,667) [1895; omtr.i Ungdomsnoveller 1923]"
+}

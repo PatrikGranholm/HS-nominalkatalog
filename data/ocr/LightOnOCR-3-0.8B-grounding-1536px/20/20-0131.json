@@ -1,0 +1,16 @@
+{
+ "id": "20-0131",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,168,625,231) Holmlöfska släkten\n\n![text](48,282,968,461) Se: Anteckningar, Biografiska, ... över Bergstrandska... Holmlöfska ... släkterna.- i: = H. 36."
+}

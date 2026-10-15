@@ -1,0 +1,16 @@
+{
+ "id": "37-0434",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](740,25,928,103) A. 514 a.\n\n![title](27,251,630,318) Religionsfrihet\n\n![text](27,361,992,657) Kort theologiskt utlåtande, öfwer den frågan om det i något måtto skulle löpa emot Gudz ord och den Evangeliska läran, at här uti Sverige låta inkomma allehanda nyttige handtwärckare af främmande religion ..."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0319",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,244,624,314) Wesling, Johan Hinrich\n\n![text](25,354,909,484) Bördsbrev utfärdat av borgmästare och råd i Reval 1674. Pergament (30 64 cm), sigill.\n\n![text](598,529,781,593) Ligg. fol.\n\n![text](707,804,877,877) 8LE 09"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0473",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](751,41,896,107) I.a 20.\n\n![text](42,210,656,281) Armfelt, Gustaf Mauritz\n\n![text](39,317,938,507) Mémoire justificatif du general baron d'A-. Dat. Naples le 16 mars 1794 ; jämte : Supplement.... Examen de son procès. - Fol.\n\n![text](142,545,960,737) Ann. Mémoire tr. i öfvers. uti : \"Gömdt är icke glömd\", h. 8. Suppl. ej tr.\n\n![image](466,830,538,948) black circular stamp with vertical white line"
+}

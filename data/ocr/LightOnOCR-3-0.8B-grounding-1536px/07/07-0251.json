@@ -1,0 +1,16 @@
+{
+ "id": "07-0251",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](57,117,874,230) [Carlson, Herrman Immanuel (1814-1891) läkare]\n\n![text](56,285,819,350) Carlander, Christoffer (1759-1848) läkare\n\n![text](55,403,948,518) Anhållan om resepass för medico-filosofie kandiderna Algot Carlander och Emanuel Carlson 1835\n\n![text](112,577,407,630) i: Autografsaml."
+}

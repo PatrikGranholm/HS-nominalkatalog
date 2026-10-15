@@ -1,0 +1,16 @@
+{
+ "id": "22-0456",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,178,775,250) [ Carl XI:s strumpebandsorden ]\n\n![text](40,297,958,419) Ambassaden till England 1698 för återlämnande af C.XI:s str.- Afskr.\n\n![text](205,470,650,534) = Rålamb. 4:o.,nr.142."
+}

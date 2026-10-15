@@ -1,0 +1,16 @@
+{
+ "id": "29-0059",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](164,256,716,322) Locknevi socken, Kalmar län.\n\n![text](164,364,452,440) F.h.8. avd.33."
+}

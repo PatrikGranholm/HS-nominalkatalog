@@ -1,0 +1,16 @@
+{
+ "id": "14-0208",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,162,642,224) Fredrik IV av Danmark\n\n![text](42,274,981,394) Se: Verzeichnis von Münzen und Medaillen ... = K. 82."
+}

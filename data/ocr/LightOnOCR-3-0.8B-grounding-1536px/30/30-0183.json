@@ -1,0 +1,16 @@
+{
+ "id": "30-0183",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](798,42,931,106) L 6:3i\n\n![text](46,244,988,374) Malmsten, Pehr Henric (1811–1883) med. prof.\n\n![text](47,418,998,652) Skålen för Norge, dess land och folk utbringad 5 nov.1864 vid festmiddag i Stockholms stadsfullmäktige med anl. av 50-årsminnet av svensk-norska unionens ingående. 4 bl. fol."
+}

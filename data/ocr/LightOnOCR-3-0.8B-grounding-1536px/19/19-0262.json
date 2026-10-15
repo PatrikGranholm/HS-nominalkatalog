@@ -1,0 +1,16 @@
+{
+ "id": "19-0262",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](40,127,618,193) \"Helg och Socken\"\n\n![text](39,245,929,360) Materialet till kapitlet med detta namn i Stockholms stads historia.\n\n![text](40,418,500,477) Ahnlund, Nils, excerpter.\n\n![text](94,531,283,592) i: L 69:26"
+}

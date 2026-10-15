@@ -1,0 +1,16 @@
+{
+ "id": "07-0644",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/644",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.37,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](48,106,868,222) Celsius, Olof d.y. (1716-1794) prof. i hist., biskop\n\n![text](47,277,941,516) Meddelande till statskontoret om konsistoriums översändande av förteckning på den Charta Sigillatae Recognition, som vid ecklesiastikbefordringar i Lunds stift blivit deponerad 1784\n\n![text](107,570,405,629) i: Autografsaml."
+}

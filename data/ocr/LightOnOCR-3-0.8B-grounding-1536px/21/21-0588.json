@@ -1,0 +1,16 @@
+{
+ "id": "21-0588",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.57,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](709,51,886,119) L 73:1-39\n\n![text](46,132,903,317) Johnsson, Karin (1889-1968), förf:a, & Johnsson, Harald (1886-1936), förf.\n\n![text](44,368,993,490) Efterlämnade papper. Brev, manuskript, anteckningar och utkast samt tidningsurklipp.\n\n![text](44,542,618,604) Se förteckning i realkatalogen."
+}

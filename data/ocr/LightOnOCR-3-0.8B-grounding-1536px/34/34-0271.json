@@ -1,0 +1,16 @@
+{
+ "id": "34-0271",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](564,57,914,120) Vp 11d:1994/95:10\n\n![text](72,167,505,341) Osten, Suzanne (1944- ) & Lysander, Per\n\n![text](72,452,688,512) Se: Lysander, Per. Medeas barn\n\n![text](73,624,603,685) [Duplic. pjäsex. Dramaten]"
+}

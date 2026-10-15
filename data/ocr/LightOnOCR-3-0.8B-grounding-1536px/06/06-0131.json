@@ -1,0 +1,16 @@
+{
+ "id": "06-0131",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](744,41,955,108) Ep. B 26:10\n\n![text](61,122,996,247) [ B r a n t i n g, Emerentia (Emma) Maria Charlott f. af Georgii (1821-1880) ]\n\n![text](60,301,999,474) Tillkännagivanden, jordfästningsprogram, gravskrift etc. rörande Emma Branting (Kopior av original i Arbetarrörelsens arkiv)"
+}

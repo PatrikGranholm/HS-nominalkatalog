@@ -1,0 +1,16 @@
+{
+ "id": "01-0696",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/696",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](777,27,909,94) Vf.3:2\n\n![text](46,179,766,367) A l m q v i s t , Carl Jonas Ludvig Till min dotter Jaquette. - 8:0."
+}

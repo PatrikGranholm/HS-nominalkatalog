@@ -1,0 +1,16 @@
+{
+ "id": "46-0417",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,75,727,205) Söderhjem, Alma (1870-1949) professor\n\n![text](38,246,428,318) 1 dikt (Algots visa).\n\n![text](93,367,300,428) i: Ep. R 10\n\n![page_number](699,803,872,884) 46 415"
+}

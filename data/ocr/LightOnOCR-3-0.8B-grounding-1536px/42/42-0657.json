@@ -1,0 +1,16 @@
+{
+ "id": "42-0657",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/657",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](27,259,426,326) S k y t t e , Johan\n\n![text](27,369,975,489) Oratio in inanguratione professionis Skyttianæ m.m. Afskr.\n\n![text](212,531,601,603) Rålamb. 4:o N:o 34."
+}

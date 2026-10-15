@@ -1,0 +1,16 @@
+{
+ "id": "05-0652",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/652",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](770,19,918,90) B. 961.\n\n![text](37,167,977,287) B o n d e , Gustaf , riksskattmästare, f.1620 d.1667.\n\n![text](37,305,962,434) Brev angående kopparmyntet etc. av den 17 maj 1664. - 4:o, 104 pag.sidor."
+}

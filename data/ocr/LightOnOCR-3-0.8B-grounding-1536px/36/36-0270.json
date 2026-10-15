@@ -1,0 +1,16 @@
+{
+ "id": "36-0270",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](822,18,950,96) X. 62.\n\n![text](23,247,396,314) Polhem, Chr.\n\n![text](24,357,932,484) Naturens mening i de ting, som vår helsa och lifslängd angå. Orig.-konc. l h. fol."
+}

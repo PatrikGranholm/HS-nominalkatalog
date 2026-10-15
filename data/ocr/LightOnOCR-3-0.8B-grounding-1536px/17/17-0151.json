@@ -1,0 +1,16 @@
+{
+ "id": "17-0151",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.54,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](725,16,951,84) i: B.190 b.\n\n![text](52,244,405,309) Gårdrätt\n\n![text](49,357,999,481) Konung Erickz gårdz retter aff Pomeren. s. 358-366."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0325",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](54,135,985,211) [Hackzell, Matthias (1714-1765) lantmätare]\n\n![text](51,255,985,376) Faggot, Jacob (1699-1777) överdir. för Lantmäteri-kontoret, ekon.-pol. förf.\n\n![text](52,433,891,547) Anhållan om resepass för lantmätaren Matthias Hackzell, 1742\n\n![text](111,609,407,661) i: Autografsaml.\n\n![image](463,812,535,930) black circle with vertical gray line inside"
+}

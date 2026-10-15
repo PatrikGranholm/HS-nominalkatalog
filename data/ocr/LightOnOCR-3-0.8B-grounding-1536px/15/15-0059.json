@@ -1,0 +1,16 @@
+{
+ "id": "15-0059",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](44,127,924,212) [ G a h m P e r s s o n , Sigfrid Lorens ]\n\n![text](42,251,942,440) Se: Wieselgren, H.: Anteckningar ur G-s biografska samlingar i Upsala Universitets bibliotek.- Fol. = U. 17."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0205",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](24,250,625,317) Riksens Ständer\n\n![text](24,356,951,488) Riksdagshandlingar 1634–1789. 2 vol. Fol. Afskrifter.\n\n![text](209,529,659,604) Engestr. B.VIII.1.4,5."
+}

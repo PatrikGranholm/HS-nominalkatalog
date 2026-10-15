@@ -1,0 +1,16 @@
+{
+ "id": "18-0498",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](677,64,853,128) M 171 a 4\n\n![text](73,205,248,260) Hawaii\n\n![text](72,316,969,548) Dahlgren, Erik W., Svenska manuskriptet till \"Were the Hawaiian Islands visited by the Spaniards before their discovery by Captain Cook in 1778?\""
+}

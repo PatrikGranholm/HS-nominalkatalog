@@ -1,0 +1,16 @@
+{
+ "id": "38-0282",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](164,257,655,329) Ripsa socken, Söderm.län.\n\n![text](164,367,474,438) F.h.6. avd.106.\n\n![text](164,481,331,551) F.1.9:2."
+}

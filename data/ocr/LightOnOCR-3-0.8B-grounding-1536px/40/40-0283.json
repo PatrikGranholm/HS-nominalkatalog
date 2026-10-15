@@ -1,0 +1,16 @@
+{
+ "id": "40-0283",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](627,22,914,87) Kempes autogr.\n\n![text](57,240,896,359) Sandberg, Johan Gustaf (1782–1854) målare\n\n![text](57,412,790,474) Polisanmälan 21 maj 1824. 8:0. 1 bl."
+}

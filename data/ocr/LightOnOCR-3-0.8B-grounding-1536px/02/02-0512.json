@@ -1,0 +1,16 @@
+{
+ "id": "02-0512",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](41,139,969,267) [A r n h e i m, Selma (1890- banktjm, verksam i div. hjälporg.]\n\n![text](38,374,931,498) H a g e n, Ellen, Selma Arnheim 70 år d. 26 aug. [1960]\n\n![text](187,606,360,666) i: L 87:8"
+}

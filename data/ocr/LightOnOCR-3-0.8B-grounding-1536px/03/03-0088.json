@@ -1,0 +1,16 @@
+{
+ "id": "03-0088",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![page_number](816,34,948,117) Vp.40.\n\n![text](44,209,440,282) \"Banditen\"\n\n![text](44,327,720,394) Komedie i två akter. - Fol. 51 s."
+}

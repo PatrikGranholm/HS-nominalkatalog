@@ -1,0 +1,16 @@
+{
+ "id": "03-0747",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/747",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,212,728,284) Benzelsjerna, Gustaf\n\n![text](50,327,925,446) Utdrag ur B:s samtal med dess broder E.Benzelius 1733.\n\n![text](170,444,924,567) i: Benzelius, E. d.y.: Excerptae ex E. Benzelii praelectionibus 1712-13.\n\n![text](190,612,596,677) = Engestr. C.V.1.27."
+}

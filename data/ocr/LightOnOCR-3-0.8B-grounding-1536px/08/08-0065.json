@@ -1,0 +1,16 @@
+{
+ "id": "08-0065",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,31,927,98) I.b. 31.\n\n![text](51,172,443,237) C l e m e t , Hesso\n\n![text](50,284,990,584) Jordh-boken [å] godtz såm frw Anna Clemetzdotter [Bielke, f. Hogenskild] till Åkeröö aeger vndher trij sätthe gårdar i Finlandh: Nynes, Wijcks gårdh och Lahis gårdh. 1561. - Orig. 4:0. Fragment."
+}

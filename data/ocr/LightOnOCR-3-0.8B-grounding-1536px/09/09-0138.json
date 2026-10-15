@@ -1,0 +1,16 @@
+{
+ "id": "09-0138",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](707,54,975,122) M 171 a 12:1-9\n\n![text](81,190,844,314) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](84,374,769,434) Diverse anteckningar i geografi m. m."
+}

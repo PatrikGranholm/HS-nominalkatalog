@@ -1,0 +1,16 @@
+{
+ "id": "49-0513",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](157,224,666,292) Varola socken, Skarab.län.\n\n![text](153,330,444,404) F.h.9. avd.48.\n\n![page_number](705,803,877,883) 49 537"
+}

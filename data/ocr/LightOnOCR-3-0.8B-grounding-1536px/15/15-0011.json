@@ -1,0 +1,16 @@
+{
+ "id": "15-0011",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](703,29,907,101) i: X. 378.\n\n![text](51,161,483,230) G a d d , Pehr Adrian\n\n![text](49,272,946,409) Yttrande vid Vetenskapsakademiens berättelse ang. bränvinsämnen ... 1775. - Orig."
+}

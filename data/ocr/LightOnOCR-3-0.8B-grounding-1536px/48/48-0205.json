@@ -1,0 +1,16 @@
+{
+ "id": "48-0205",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](153,257,625,327) Tuna socken, Kalmar län.\n\n![text](151,364,322,444) F.1.9:4.\n\n![text](718,796,894,880) 48 204"
+}

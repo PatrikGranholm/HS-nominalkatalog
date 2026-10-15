@@ -1,0 +1,16 @@
+{
+ "id": "30-0016",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,239,725,314) Madsen, Mogens (1527-1611)\n\n![text](25,359,999,542) Magni Matthiae Regum Daniae series, vna cum notatione succincta temporum ... 1 vol. 4:o, perg. bd. K. 19.\n\n![text](250,555,985,684) Annan avskr. 1 vol., 4:o, perg.bd. K. 24."
+}

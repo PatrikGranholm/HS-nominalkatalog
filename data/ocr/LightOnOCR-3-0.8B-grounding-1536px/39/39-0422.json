@@ -1,0 +1,16 @@
+{
+ "id": "39-0422",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,241,751,316) Rödings boksamling\n\n![text](27,354,990,484) Se: Förteckning å ... Rödings ... boksamlingar. Engestr. C.VI.1.7."
+}

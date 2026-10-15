@@ -1,0 +1,16 @@
+{
+ "id": "01-0480",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](677,33,969,103) Kempes autogr.\n\n![text](42,254,931,379) Ahlstrand, Johan Erik (1814- ) snushandlare, \"skaldekonungen\"\n\n![text](40,427,987,602) Sorg Runa öfver Salig aflidne Fru von Acken. Af Skalde-konungen J.E.Ahlstrand. Stockh.1878. 8:0. 3 bl. & omsl."
+}

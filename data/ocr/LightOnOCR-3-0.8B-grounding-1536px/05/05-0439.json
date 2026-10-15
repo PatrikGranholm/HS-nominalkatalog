@@ -1,0 +1,16 @@
+{
+ "id": "05-0439",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](38,172,746,245) Bobergs härad, Östergötland.\n\n![text](38,289,896,527) Bref ang. \"landzsyn\". 1471. - 1 bl. 4:0. - Afskrift. i: Brocmans samlingar.6. M. 10:6."
+}

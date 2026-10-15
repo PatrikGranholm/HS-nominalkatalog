@@ -1,0 +1,16 @@
+{
+ "id": "45-0176",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](587,1,997,147) i: SgKB:2000/80(b)\n\n![title](51,61,388,207) STRINDBERG\n\n![text](54,239,650,362) [ett oantagligt anbud]\n\n![text](62,332,972,727) Ms tillställt AT som 73/4 1911 publicerade ett osignerat referat av Sgs ms under ovanstående titel. Detta är vifogåt ms.\n\n![page_number](694,800,875,879) 45 174"
+}

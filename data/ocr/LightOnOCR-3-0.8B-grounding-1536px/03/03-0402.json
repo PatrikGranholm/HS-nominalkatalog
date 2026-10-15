@@ -1,0 +1,16 @@
+{
+ "id": "03-0402",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](85,124,890,292) B e l l, George Kennedy Allen (1883-1958) eng teolog, biskop av Chichester\n\n![text](87,348,944,411) Ivar Andersons papper, 2 st. cirkulärbrev, 1943\n\n![text](144,464,318,525) i: L 91:2"
+}

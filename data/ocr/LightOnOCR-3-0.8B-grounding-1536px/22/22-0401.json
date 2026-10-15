@@ -1,0 +1,16 @@
+{
+ "id": "22-0401",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](737,22,925,99) * D. 687.\n\n![text](50,171,424,237) Carl X Gustaf\n\n![text](48,281,903,466) König C. G. Reisebeschreibung, von 1638, biss 1640 ... ins Deutsche übersetzt. 1689. von C.F.Guthermuth.-"
+}

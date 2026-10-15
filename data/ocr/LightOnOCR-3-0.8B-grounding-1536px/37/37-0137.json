@@ -1,0 +1,16 @@
+{
+ "id": "37-0137",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](803,27,951,101) B. 505.\n\n![text](28,247,790,312) R a b e n i u s , Olof Mathias Teodor\n\n![text](28,363,953,487) Föreläsningar öfver Sveriges förvaltningsrätt [1868]."
+}

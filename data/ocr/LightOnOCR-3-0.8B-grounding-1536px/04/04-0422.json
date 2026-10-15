@@ -1,0 +1,16 @@
+{
+ "id": "04-0422",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](37,197,394,262) Berthlier\n\n![text](39,311,980,431) Om brännmaterialiers och varm lufts användande i masugnar.\n\n![text](203,423,938,538) i: Föreläsningar, Diverse, i Philipstads Bergsskola 1849.\n\n![text](707,531,837,596) X.269."
+}

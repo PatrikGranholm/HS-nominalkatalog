@@ -1,0 +1,16 @@
+{
+ "id": "05-0509",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](43,172,535,252) [B o h l i n , Abraham ]\n\n![text](42,282,718,364) Se: [Lindh,N. M.- Bohlin,Abraham]"
+}

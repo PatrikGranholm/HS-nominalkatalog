@@ -1,0 +1,16 @@
+{
+ "id": "31-0730",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](21,34,70,106) 1.\n\n![text](25,252,562,327) [M o r n a y , Charles de]\n\n![text](24,372,969,554) Kort relation om Caroli de Mornais förrädel:e uppsåt emot konung Johan den tredje och eljest om hans förrättningar.\n\n![text](209,590,759,668) Engestr. B.I.1.11.(N:o 45)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0210",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](719,88,855,154) L 96:26\n\n![text](50,172,758,289) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](49,347,833,414) Dagboken. Komedi i 3 akter [Tr. ?]\n\n![text](51,491,205,553) 169 blad\n\n![text](49,610,239,666) Manuskript"
+}

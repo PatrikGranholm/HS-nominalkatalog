@@ -1,0 +1,16 @@
+{
+ "id": "23-0462",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](800,22,933,95) Vt. 59\n\n![text](25,187,481,257) Klein, Carl Ernst\n\n![text](25,302,987,484) Die von denen Tugenden gemachte wahrhafte Abbildung einer vollkommenen Königin. Am Ulricae Eleonorae Namensfeste A:o 1738 d. 4 Julij. 4:o."
+}

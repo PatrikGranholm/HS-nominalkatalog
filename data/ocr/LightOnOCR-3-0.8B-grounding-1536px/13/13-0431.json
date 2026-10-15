@@ -1,0 +1,16 @@
+{
+ "id": "13-0431",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](772,56,990,137) D 461: 1-4\n\n![text](77,102,353,173) Finland\n\n![text](76,187,671,271) Finska handlingar, 1427-1700."
+}

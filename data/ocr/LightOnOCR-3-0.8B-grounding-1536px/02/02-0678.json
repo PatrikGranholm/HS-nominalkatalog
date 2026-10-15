@@ -1,0 +1,16 @@
+{
+ "id": "02-0678",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/678",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](733,44,979,112) i: Vt.128:1.\n\n![text](38,211,698,277) A s k e l ö f , Johan Kristoffer\n\n![text](38,327,853,394) Verser öfver A. med 2 teckningar. - 4:0."
+}

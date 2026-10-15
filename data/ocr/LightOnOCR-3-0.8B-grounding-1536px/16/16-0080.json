@@ -1,0 +1,16 @@
+{
+ "id": "16-0080",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,106,579,222) G r a t e , Eric (1896- ) konstnär\n\n![text](53,274,985,398) Roméo et Juliette. Teckning i Olof Aschbergs gästbok 31.5.1931.\n\n![text](111,448,501,515) i: Ia 27 a (fol. 53r)"
+}

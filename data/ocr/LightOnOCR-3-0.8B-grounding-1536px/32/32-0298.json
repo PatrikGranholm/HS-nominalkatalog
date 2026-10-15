@@ -1,0 +1,16 @@
+{
+ "id": "32-0298",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](601,54,906,125) Vp 11e:1963/64:5\n\n![text](80,167,458,339) Napier, Alan & Claude\n\n![text](81,394,881,455) Se: Bergman, Hjalmar. Farmor och vår Herre."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0051",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](37,70,722,148) [B i e l k e, Sten, d.y. (1624-1684)]\n\n![text](36,186,828,258) Sten Bielke till Axel Oxenstierna. 1633-34.\n\n![text](35,303,496,370) Ahnlund, Nils, excerpter.\n\n![text](90,418,297,478) i: L 69:112"
+}

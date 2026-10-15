@@ -1,0 +1,16 @@
+{
+ "id": "41-0424",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,133,434,202) [S e d e l i u s, fru]\n\n![text](24,240,840,305) Ehrensvärd, Fredrik (1719-1807) generalmajor\n\n![text](24,357,618,418) Reseintyg för fru Sedelius, 1789\n\n![text](79,474,375,530) i: Autografsaml."
+}

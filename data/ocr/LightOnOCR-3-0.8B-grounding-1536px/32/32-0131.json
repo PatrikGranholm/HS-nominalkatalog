@@ -1,0 +1,16 @@
+{
+ "id": "32-0131",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](679,25,948,101) B. 555: 1-15.\n\n![text](24,241,546,314) Myntordningar\n\n![text](25,348,948,427) Svenska myntordningar [saml. af Bromellerna].\n\n![text](24,414,112,487) 4:0."
+}

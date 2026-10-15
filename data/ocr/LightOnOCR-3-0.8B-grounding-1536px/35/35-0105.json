@@ -1,0 +1,16 @@
+{
+ "id": "35-0105",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](830,54,979,117) V.t.128\n\n![text](49,249,977,372) Palmsvärd, Johan (Jan) Erik Nibelius, adl. (1745–1821) justitieråd\n\n![text](51,419,980,603) [Bröllopsvers] vid Herr Assessoren Eric Nibelii och Mademöiselle Christina Bagges bröllop d.23 oct.1788."
+}

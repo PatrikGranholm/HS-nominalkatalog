@@ -1,0 +1,16 @@
+{
+ "id": "06-1063",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1063",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](711,22,938,96) i: H. 38:1.\n\n![text](40,177,618,259) [Bärtilsson, Lars]\n\n![text](38,294,835,418) Assessoren Lars Bärtilssons genealogie. - 1 bl. Pat.-fol."
+}

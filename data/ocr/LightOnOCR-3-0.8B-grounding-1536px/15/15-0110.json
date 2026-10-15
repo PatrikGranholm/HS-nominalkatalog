@@ -1,0 +1,16 @@
+{
+ "id": "15-0110",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](477,56,870,131) Vp 11d:1999/2000:15\n\n![text](276,232,809,303) Gardell, Jonas (1963- )\n\n![text](279,416,465,472) Sheherzad\n\n![text](279,576,877,704) Duplic. pjäsmanus, Stockholms Stadsteater\n\n![image](475,830,546,948) black circular stamp with vertical gray stripe"
+}

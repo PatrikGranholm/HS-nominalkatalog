@@ -1,0 +1,16 @@
+{
+ "id": "23-0548",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/548",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](800,27,988,94) I. k. 10.\n\n![text](24,240,950,369) [K l i n t , Otto Gustaf Samuel af (1815-78) Öfverste]\n\n![text](27,372,442,436) Betyg och fullmakter"
+}

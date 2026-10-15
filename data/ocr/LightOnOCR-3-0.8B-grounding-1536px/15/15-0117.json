@@ -1,0 +1,16 @@
+{
+ "id": "15-0117",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](124,197,233,266) Garn.\n\n![text](122,309,988,607) Om reparation av navigations- och båtleden från Garnsbroo och Saltsjön till Skepp-tuna. 1635.\n\n![text](120,651,429,721) F.b.5. sid.123."
+}

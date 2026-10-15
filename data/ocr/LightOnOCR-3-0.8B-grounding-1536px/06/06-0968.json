@@ -1,0 +1,16 @@
+{
+ "id": "06-0968",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/968",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](54,113,896,227) B y s t r ö m, Johan Niklas (1783-1848) bildhuggare\n\n![text](55,272,859,392) Anhållan om resepass för bildhuggaren Jaque Lundberg 1840\n\n![text](114,452,410,503) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0274",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](785,43,934,107) X. 803.\n\n![text](40,157,537,222) Carl sund, O E\n\n![text](37,265,977,574) Bref och skrivelser från Chefen för Motala mekaniska verkstad O.E.C. till B.von Platen, Axel Adlersparre och C.A.Manderström samt K. Förvaltningen av Sjöärendena rör. nybyggnader vid flottan,1865-1870. - Orig. och avskrifter."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0619",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](755,12,942,84) i: P.60.\n\n![text](25,187,296,252) A l m , Johan\n\n![text](27,301,962,480) se : Benzelius, E., I.N.I. Hacne sequentia annotata sunt in praelect. Historiae eccles. E.Benzelii...."
+}

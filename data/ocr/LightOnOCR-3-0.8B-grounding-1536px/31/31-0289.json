@@ -1,0 +1,16 @@
+{
+ "id": "31-0289",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](50,87,514,161) [M i l c h, Werner (1903- )]\n\n![text](50,207,511,267) Ahnlund, Nils, excerpter.\n\n![text](105,318,313,381) i: L 69:128"
+}

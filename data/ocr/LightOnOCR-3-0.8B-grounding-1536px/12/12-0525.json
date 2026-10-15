@@ -1,0 +1,16 @@
+{
+ "id": "12-0525",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,19,940,90) D. 1206.\n\n![text](39,163,598,231) Erizzo, Nicoló Andrea\n\n![text](40,281,960,461) Dispacci al senato di Venezia di N- E- ambasciator appresso il re di Francia 1694-1697.- Afskr. Orig.-reg. 1 Vol. Fol."
+}

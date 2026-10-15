@@ -1,0 +1,16 @@
+{
+ "id": "02-0733",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/733",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](18,143,600,214) A s p l u n d, Karl (1890-1978)\n\n![text](762,148,987,212) förf., prof.\n\n![text](19,321,284,381) Egron Lundgren\n\n![text](112,490,396,547) i: L 111:27:1-2"
+}

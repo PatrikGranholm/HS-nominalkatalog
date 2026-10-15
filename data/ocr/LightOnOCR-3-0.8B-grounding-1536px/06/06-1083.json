@@ -1,0 +1,16 @@
+{
+ "id": "06-1083",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1083",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](48,181,712,250) Boeclerus, Johan Henrik\n\n![text](49,296,990,421) Litterae ad Schefferum. - 4:o. Afskr. af G. Benzelstierna. Orig. på Uppsala Bibliotek.\n\n![text](214,474,644,539) = Engestr. C.IV.1.37."
+}

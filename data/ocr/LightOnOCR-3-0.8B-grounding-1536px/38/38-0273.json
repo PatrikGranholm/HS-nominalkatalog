@@ -1,0 +1,16 @@
+{
+ "id": "38-0273",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](714,19,940,99) i: Vt. 128.\n\n![text](22,244,460,325) [R i n m a n , Claus]\n\n![text](24,364,533,434) Verser vid hans död 1735."
+}

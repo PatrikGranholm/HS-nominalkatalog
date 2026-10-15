@@ -1,0 +1,16 @@
+{
+ "id": "27-0091",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](670,11,999,75) efter A.247:Dresden\n\n![text](27,244,709,309) Laurentius Odonis\n\n![text](27,357,948,477) Liber Laurentii Odonis. Fotostatkopia av Cod. Dresd. Sächs. Landesbibl. A. 182. 1 vol. 4:0."
+}

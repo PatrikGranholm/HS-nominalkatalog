@@ -1,0 +1,16 @@
+{
+ "id": "13-0610",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](33,124,927,192) Fleming, Otto (1697-1778) överste, riksråd\n\n![text](36,236,297,295) Autograf, 1727\n\n![text](90,352,386,408) i: Autografsaml."
+}

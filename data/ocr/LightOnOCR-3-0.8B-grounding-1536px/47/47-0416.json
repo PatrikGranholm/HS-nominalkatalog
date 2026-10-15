@@ -1,0 +1,16 @@
+{
+ "id": "47-0416",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](92,125,970,242) Thyssen, Mårten ( -1657) amiral, adlad Ankarhielm\n\n![text](91,294,504,361) Se: Ankarhielm, Mårten\n\n![text](707,803,878,879) 47 415"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0122",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](759,29,905,96) I.b. 1.\n\n![text](44,196,761,267) Banér, Gustaf Carl (1652-1697)\n\n![text](46,314,911,559) Phraseologia Phaedri. M.m. (Anteckningsbok vid latinska, aritmetiska m.fl. lektioner \"praeceptore Diderico de Stade\") Stockholm 1667. - 4:0."
+}

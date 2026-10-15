@@ -1,0 +1,16 @@
+{
+ "id": "06-0418",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](731,13,937,84) * D. 1038.\n\n![title](38,187,190,250) B r e f\n\n![text](40,297,963,600) Ryske bref, tagne af en Courier efter krigets utbrott. (Wallmarks handstil). För tryckning rättad handskrift, original till den tryckta upplagan, hvars titel är densamma. - Stockholm 1808."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0513",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](798,31,962,101) I.e. 13.\n\n![text](42,163,938,439) Ekeblad, Claes Johansson (1669-1737), Grefve, Riksråd Själfbiografiska anteckningar 1669-94. - Orig. 16:0."
+}

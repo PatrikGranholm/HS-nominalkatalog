@@ -1,0 +1,16 @@
+{
+ "id": "05-0719",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/719",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  984
+ ],
+ "text": "![text](44,114,535,225) B o o , Bertil (1924- ) sångare\n\n![text](44,276,440,336) Autograf, 1 st., 1946\n\n![text](101,384,379,438) i:Autografsaml."
+}

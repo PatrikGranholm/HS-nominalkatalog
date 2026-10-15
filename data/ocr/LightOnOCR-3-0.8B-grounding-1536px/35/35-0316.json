@@ -1,0 +1,16 @@
+{
+ "id": "35-0316",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,250,670,319) Peringskiöld, Johan\n\n![text](31,364,955,488) Om Salistad herrar och ägare. Afskr. med rät- telser och tillägg af D.Tilas. 4:o. 14 sid.\n\n![text](112,527,972,655) i: Tilas, D., Svenska topogr. saml. 4:o.2. M. 23:2."
+}

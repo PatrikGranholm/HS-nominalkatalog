@@ -1,0 +1,16 @@
+{
+ "id": "23-0501",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](768,25,977,102) x.805:1-2.\n\n![text](25,182,727,262) Klercker, Carl Natanaël af\n\n![text](31,306,997,427) Anteckningar om Svenska Flottan. 1 vol, fol. och 1 vol. 4:0"
+}

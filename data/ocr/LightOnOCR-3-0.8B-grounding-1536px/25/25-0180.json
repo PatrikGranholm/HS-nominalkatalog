@@ -1,0 +1,16 @@
+{
+ "id": "25-0180",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](164,242,719,312) Kungs-Husby socken, Ups. län.\n\n![text](162,351,412,421) F.h.4: VIII."
+}

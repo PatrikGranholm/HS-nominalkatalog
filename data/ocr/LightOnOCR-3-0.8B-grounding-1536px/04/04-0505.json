@@ -1,0 +1,16 @@
+{
+ "id": "04-0505",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](91,91,218,145) Bethun\n\n![text](90,204,907,264) se Realkatalogen: Heraldik (efter D 299)"
+}

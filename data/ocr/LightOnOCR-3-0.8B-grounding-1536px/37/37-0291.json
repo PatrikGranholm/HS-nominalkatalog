@@ -1,0 +1,16 @@
+{
+ "id": "37-0291",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](838,43,968,117) P. 60.\n\n![header](29,135,566,199) Rechenberg, Adam\n\n![text](30,250,994,770) \"Annontationes circa Adami Rechenbergi Lineamenta Philosophiæ civilis, a ... Dno Justo, Lectore Historiarum et Ethices in Gymnasio Gevaliense ...\" 8:o. På titelbladet: M.A.Stålberg, 16 sept. 1749. Senare delen av volymen har separat titelblad med inskrift: I.N.J.Hacne sequentia annotata sunt in prælect. Historiæ eccles. Er. Benzelii a ... Joh. Alm habitis Gevaliæ die XX Febr. 1750. M. A. Stålberg."
+}

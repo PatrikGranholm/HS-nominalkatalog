@@ -1,0 +1,16 @@
+{
+ "id": "52-0291",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](157,222,270,309) Åmål.\n\n![text](155,344,588,421) F.h.9. avd. [II]:104.\n\n![text](694,814,866,894) 52 291"
+}

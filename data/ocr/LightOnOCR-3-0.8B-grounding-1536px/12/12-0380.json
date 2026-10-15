@@ -1,0 +1,16 @@
+{
+ "id": "12-0380",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](209,251,701,321) Enåsa socken, Skarab.län.\n\n![text](211,361,498,433) F.h.9. avd.66."
+}

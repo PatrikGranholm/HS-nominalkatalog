@@ -1,0 +1,16 @@
+{
+ "id": "20-0265",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,195,785,262) Hof - C a l e n d e r 1780-1781.\n\n![text](50,311,766,377) Se: Gustaf III.- = * D. 967:1-2."
+}

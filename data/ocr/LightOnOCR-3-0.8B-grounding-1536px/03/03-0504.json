@@ -1,0 +1,16 @@
+{
+ "id": "03-0504",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,106,914,181) [Bellman, Carl Michael (1740-1795) skald]\n\n![text](42,221,933,344) Cronhamn, Jöns (Johan) Peter (1803-1875) tonsättare, musikkritiker, sekr. i Musikal. Akademien\n\n![text](38,394,970,580) \"Hwem är, som ej vår broder minns.\" Chor ur Bacchi Tempel med text av Carl Michael Bellman. Originalmelodin arr. 4-stämmigt.\n\n![text](96,631,393,689) i: Autografsaml."
+}

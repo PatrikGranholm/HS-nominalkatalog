@@ -1,0 +1,16 @@
+{
+ "id": "09-0809",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/809",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](807,57,946,122) H d 3:1\n\n![text](85,137,796,254) Deurell, Sven (1883-1965) expeditionsföreståndare\n\n![text](85,307,981,540) Släkten Deurell från Dörby socken i Småland. Utarbetad 1951-1955 av Sven Deurell. Släktgren 2 kompletterad 1960 av Styrbjörn Deurell. [Fotostatkop.]\n\n![text](87,700,224,775) 1967/80"
+}

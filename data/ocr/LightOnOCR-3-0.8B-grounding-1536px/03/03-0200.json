@@ -1,0 +1,16 @@
+{
+ "id": "03-0200",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,113,944,222) B a r f o d, Johan Christopher Georg (1753-1829) personhistoriker\n\n![text](56,281,929,398) (Berättelse om) Konungariket Norge, uppsatt på befallning av Gustaf III 1790. 4:0. 20 s.\n\n![text](112,459,407,512) i: Autografsaml."
+}

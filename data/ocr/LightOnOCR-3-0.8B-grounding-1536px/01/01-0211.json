@@ -1,0 +1,16 @@
+{
+ "id": "01-0211",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](66,130,880,244) Adlerfelt, Per (1680-1743), riksråd, kanslråd\n\n![text](67,303,866,419) Anhållan om resepass för pigan Maja Gertrud Christiansdotter, 1714\n\n![text](124,479,418,533) i: Autografsaml."
+}

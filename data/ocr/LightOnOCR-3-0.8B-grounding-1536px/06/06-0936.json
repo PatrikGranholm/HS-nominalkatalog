@@ -1,0 +1,16 @@
+{
+ "id": "06-0936",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/936",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![page_number](794,49,899,124) U 377\n\n![text](72,106,452,177) B u s s o , Joh. (?)\n\n![text](72,206,935,285) Catalogus Bibliothecae Nicolsburgensis A° 1646\n\n![text](77,337,281,393) 1 vol. fol.\n\n![text](137,470,494,646) Även MfH 314 (neg.) 379 (neg.) 380 (pos.)"
+}

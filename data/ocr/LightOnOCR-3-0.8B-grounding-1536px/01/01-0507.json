@@ -1,0 +1,16 @@
+{
+ "id": "01-0507",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](29,212,224,276) A k t e r\n\n![text](30,322,990,388) Acter hörande till konung Fredrik I:s historia.\n\n![text](68,427,754,507) Se: Fredrik I. Acter ... ∨ D. 875"
+}

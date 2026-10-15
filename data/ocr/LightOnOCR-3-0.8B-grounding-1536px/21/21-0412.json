@@ -1,0 +1,16 @@
+{
+ "id": "21-0412",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.64,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](24,214,337,282) Johan III\n\n![text](24,322,999,684) Copia af ... Johans bref på ... hertigh Carls furstendöme [9 maj 1569]; som och ... på Waatsboo och Wåla [var. Waala; Valla? Val?] härad etc [29 aug. 1571]. Sammalunda ... hertigh Carls stadhifestelsesbref på konungh Johans regering [26 jan. 1569].\n\n![text](229,737,761,814) Engestr. B.I.l.l. (nr 18).\n\n![image](464,830,537,946) black circular stamp with vertical white stripe"
+}

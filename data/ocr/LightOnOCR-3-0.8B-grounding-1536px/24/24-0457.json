@@ -1,0 +1,16 @@
+{
+ "id": "24-0457",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](798,22,948,96) U. 204.\n\n![text](11,240,829,317) [Kristina, drottning av Sverige]\n\n![text](26,371,998,607) Catalogue des manuscrits de Christine Alexandra, Reine de Suède. Ces manuscrits se trouverent dans la bibliothèque de l'École de médecin à Montpellier.- Montpellier. 1869."
+}

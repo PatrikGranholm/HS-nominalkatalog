@@ -1,0 +1,16 @@
+{
+ "id": "16-0358",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](37,145,877,227) \"Gubben i Bergsbygden\"\n\n![text](37,254,980,396) Se: D'Alayrac.: Sång-partitur ... till Come- dien \"Gubben i bergsbygden\" ... = S. 147."
+}

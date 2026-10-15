@@ -1,0 +1,16 @@
+{
+ "id": "09-0622",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,131,987,314) D e l a G a r d i e, Axel Julius (1637-1710) fältmarskalkslöjtnant, riksråd, generalguvernör\n\n![text](38,360,987,431) Resepass för ryttmästare Andreas Ludwig Rosen, 1699\n\n![text](94,476,392,534) i: Autografsaml."
+}

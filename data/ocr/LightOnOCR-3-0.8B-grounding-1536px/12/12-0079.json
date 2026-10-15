@@ -1,0 +1,16 @@
+{
+ "id": "12-0079",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![text](80,137,404,199) E l k a n, Sophie\n\n![text](81,249,368,312) Tidningsurklipp\n\n![text](81,358,273,416) i: L 84:12"
+}

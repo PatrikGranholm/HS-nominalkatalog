@@ -1,0 +1,16 @@
+{
+ "id": "42-0471",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,27,948,106) U. 39.\n\n![text](27,246,542,311) Skarstedt, Ernst\n\n![text](25,357,999,487) Anteckningar om den Svensk-Amerikanska tidningspressen. 1886. 1 h. 4:0."
+}

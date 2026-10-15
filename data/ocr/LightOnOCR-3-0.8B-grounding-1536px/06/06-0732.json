@@ -1,0 +1,16 @@
+{
+ "id": "06-0732",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/732",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](38,162,475,230) Bråvalla hed\n\n![text](40,277,914,507) Se: Rudebeck, Petter; Relation huruledes... Carl XII smörielse dag är firad... i: Tilas, Sv.topografiska saml. 5. M. 23:5."
+}

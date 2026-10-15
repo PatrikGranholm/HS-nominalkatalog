@@ -1,0 +1,16 @@
+{
+ "id": "31-0111",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](762,33,948,106) I. m. 17.\n\n![text](25,244,999,372) M e l l s t r ö m , Katarina Henrietta, f.Lilje-dahl (180.-57)\n\n![text](27,362,999,485) Dagboksanteckningar 1848-50, 52-57; Verser m.m.; Bref till sonen Gustaf M- . Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0811",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/811",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](53,111,950,234) B u n g e, Carl (1734-1816) kammarråd, landshövding\n\n![text](55,284,932,405) Intyg för stallmästaren Carl Friedrich von Festen 1752\n\n![text](112,463,411,517) i: Autografsaml."
+}

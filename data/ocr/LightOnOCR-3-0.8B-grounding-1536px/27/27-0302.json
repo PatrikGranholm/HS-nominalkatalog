@@ -1,0 +1,16 @@
+{
+ "id": "27-0302",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](20,251,350,319) Leitz, Joh.\n\n![text](22,354,992,487) Se: Brenner, E., Linköpings Dom-Kyrka ... 1670. / \" : \" , Grafstenar. F.1.4b. $\\sqrt{}$ F.m.30.\n\n![image](464,831,535,948) black circular stamp with vertical line"
+}

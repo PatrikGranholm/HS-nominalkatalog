@@ -1,0 +1,16 @@
+{
+ "id": "04-0282",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](62,116,568,187) Bergschild, Clas\n\n![text](61,226,880,347) Kvitto på pengar levererade till kapten Carl Didron 1669\n\n![text](117,401,414,464) i: Autografsaml."
+}

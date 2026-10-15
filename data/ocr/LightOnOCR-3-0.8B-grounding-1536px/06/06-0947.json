@@ -1,0 +1,16 @@
+{
+ "id": "06-0947",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/947",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](746,29,931,91) H.10c:31.\n\n![text](50,250,850,372) Bygdén, Anders Leonard (1844–1925) överbibl:e\n\n![text](50,429,992,547) Utdrag ur norrländska kyrkböcker angående adelssläkter... sammanställda av Artur Bygdén."
+}

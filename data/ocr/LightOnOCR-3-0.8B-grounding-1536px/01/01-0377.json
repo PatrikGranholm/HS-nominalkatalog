@@ -1,0 +1,16 @@
+{
+ "id": "01-0377",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](707,66,918,130) L 135:0:1-2\n\n![text](75,142,822,264) A f z e l i u s , Nils Arvid (1894-1970) 1:e bibl:ie\n\n![text](74,313,600,387) Se: [KARLFELDT, ERIK AXEL]"
+}

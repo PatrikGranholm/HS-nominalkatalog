@@ -1,0 +1,16 @@
+{
+ "id": "24-0239",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](798,27,944,101) S. 119.\n\n![title](27,247,342,314) Koralbok\n\n![text](30,367,966,492) för Svenska Psalmboken af 1695; satt för enkel sångstämma. 1 vol. avl. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0263",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](738,27,927,101) M. 196 a.\n\n![text](26,242,688,317) [Leijonhufvud, Knut]\n\n![text](27,371,950,491) Omtalas i Christina Charlotta Mörners Resebe- skrifning öfver en Resa ... 1790."
+}

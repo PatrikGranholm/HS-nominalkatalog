@@ -1,0 +1,16 @@
+{
+ "id": "06-0322",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](585,25,817,141) Biographica Bremer, F.\n\n![text](38,158,734,234) [Bremer, Fredrika] (1801–65)\n\n![text](38,274,999,462) Brev från Margaret Howitt till hennes föräldrar den 21 jan. 1864 om Fredrika Bremer, i avskrift av hennes själv. (1). 5 bl.\n\n![footer](38,835,191,916) 1958/44"
+}

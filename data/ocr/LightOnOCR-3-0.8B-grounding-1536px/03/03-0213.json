@@ -1,0 +1,16 @@
+{
+ "id": "03-0213",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](59,81,487,155) [B a r k l i n, Hedvig]\n\n![text](57,199,912,317) Boije, Otto Ernst (1719-1781) krigsråd, landshövding\n\n![text](56,374,985,715) Anhållan om resepass för linnevävaren Joh. Rudolph Hermanner, hans hustru Christina Söderman, lärogossen Olof Wingenberg, Greta Weckman, gossarna Gabr. Liljegren, Esaias Lindström, Johan Brodin, Johan Norman och flickorna Hedvig Barklin, Greta Linbom och Lisa Almgren 1762\n\n![text](114,774,409,828) i: Autografsaml.\n\n![image](462,811,533,931) black circle with vertical gray stripe"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0376",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](732,34,941,101) i: L.16:4c\n\n![text](38,225,874,355) Söderberg, Hjalmar [Emil Fredrik] (1869–1941) förf.\n\n![text](36,395,999,529) En ovädersång. [Satir mot C.D.af Wirsén].– U.å Fol. 2 hopsyddaremsor. – Egenh.\n\n![page_number](705,806,877,883) 374 9b"
+}

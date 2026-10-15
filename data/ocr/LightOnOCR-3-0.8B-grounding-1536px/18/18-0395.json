@@ -1,0 +1,16 @@
+{
+ "id": "18-0395",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](53,114,446,187) [Hansson, Pähr]\n\n![text](53,224,907,347) Clerck, Hans H:son (1639-1711) amiralitetsråd, landshövding, pres. i Göta hovrätt\n\n![text](53,398,614,463) Resepass för Pähr Hansson 1709\n\n![text](111,517,408,576) i: Autogrefsaml."
+}

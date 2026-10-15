@@ -1,0 +1,16 @@
+{
+ "id": "50-0141",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](155,198,628,269) Vendels socken, Ups.län.\n\n![text](156,306,426,377) F.h.2:98-101.\n\n![text](712,801,886,877) 50 140"
+}

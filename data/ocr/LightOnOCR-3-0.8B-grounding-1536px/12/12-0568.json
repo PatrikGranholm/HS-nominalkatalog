@@ -1,0 +1,16 @@
+{
+ "id": "12-0568",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](55,127,971,237) Eschilli, Nicolaus (1588-1650) superintendent\n\n![text](57,296,730,358) Kvitto på mottaget kyrkotionde, 1630\n\n![text](114,416,412,472) i: Autografsaml."
+}

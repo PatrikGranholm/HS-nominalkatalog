@@ -1,0 +1,16 @@
+{
+ "id": "13-0792",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/792",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,165,394,227) Folkvisor\n\n![text](40,271,959,397) \"Mytiska sånger och folkvisor\" = äldre benämning på nuvarande V.s. 20."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0405",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](764,12,874,83) K. 3.\n\n![text](38,181,529,250) Danica. Varia I.\n\n![text](38,296,900,587) 6): Collectanea chronologica ex Calendario Martini Petrei... - 7): Chronologia danica inchoata a Nic.Petrae, de ducta per Conr. Aslacum ad a.1648, cont. ab Olao Wormio - Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0500",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](57,133,916,204) F r ö s t, Per Axel (1802-1853) prost, sångare\n\n![text](61,274,786,339) Intyg för klockaren C.G. Stremple, 1849\n\n![text](119,392,416,451) i: Autografsaml."
+}

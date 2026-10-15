@@ -1,0 +1,16 @@
+{
+ "id": "42-0258",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](735,62,903,125) L 96:21:1\n\n![text](34,127,736,254) S i w e r t z, Per Sigfrid (1882-1970) författare\n\n![text](32,297,955,387) T r å d a r i e n v ä v. Novellroman. [Tr.1957]\n\n![text](35,421,185,479) 503 blad\n\n![text](31,507,235,567) Manuskript."
+}

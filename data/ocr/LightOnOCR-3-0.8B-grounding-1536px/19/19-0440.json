@@ -1,0 +1,16 @@
+{
+ "id": "19-0440",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.97,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](104,120,603,242) Herlingen, Aaron Wolf\n\n![text](106,229,864,351) Se: Skön- eller konstskrift S. 276"
+}

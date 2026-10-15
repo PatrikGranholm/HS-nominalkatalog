@@ -1,0 +1,16 @@
+{
+ "id": "42-0038",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/38",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](772,27,942,110) $\\times$ D. 576.\n\n![title](24,247,378,317) Sigismund\n\n![text](24,367,987,599) Sanfärdigt svar och berättelse ... emot de o- grundade förevithelser som Hert. Carl ... fals- keligen ... föregifver ... [tryckt] Anno 1617. Afskrift från 1600-talet."
+}

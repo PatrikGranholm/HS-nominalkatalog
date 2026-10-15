@@ -1,0 +1,16 @@
+{
+ "id": "05-0899",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/899",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](805,64,927,129) I b 75\n\n![text](53,142,814,212) [B o y e, Karin Maria (1900-1941) förf:a]\n\n![text](52,264,946,327) Hoff, Johan, Tal hållet vid Karin Boyes bår 1941"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0839",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/839",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](87,148,979,277) Amelius, Jonas Johannis (1653-1710) regementspredikant, komminister\n\n![text](87,312,958,394) Tillägnan av bok till Eric Johannes Schult 1687\n\n![text](142,434,437,491) i: Autografsaml."
+}

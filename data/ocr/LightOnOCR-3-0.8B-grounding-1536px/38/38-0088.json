@@ -1,0 +1,16 @@
+{
+ "id": "38-0088",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,252,564,316) R i d d e l i u s , Petrus\n\n![text](27,364,934,491) Kyrkoherden i Lefwene P- R- berättelse om en jordbävning därst. 22 maj 1749.\n\n![text](150,530,722,603) Engestr. B.II.2.18.(N:o 78)."
+}

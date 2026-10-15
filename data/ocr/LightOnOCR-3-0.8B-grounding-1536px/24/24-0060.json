@@ -1,0 +1,16 @@
+{
+ "id": "24-0060",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](94,154,801,221) Koch, Martin (1882-1940) författare\n\n![text](96,272,888,331) Gamla historier från Orust och Tjörn. 10 s.\n\n![text](189,387,359,448) i: L 64:4"
+}

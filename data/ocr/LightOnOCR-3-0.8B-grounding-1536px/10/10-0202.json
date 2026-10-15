@@ -1,0 +1,16 @@
+{
+ "id": "10-0202",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](57,138,999,249) Drakenhielm, Wilhelm (1624-1676) general-tullförvaltare, kammarråd\n\n![text](59,306,212,366) Autograf\n\n![text](114,421,412,476) i: Autografsaml."
+}

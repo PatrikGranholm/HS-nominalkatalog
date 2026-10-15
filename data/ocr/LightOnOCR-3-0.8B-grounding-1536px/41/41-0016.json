@@ -1,0 +1,16 @@
+{
+ "id": "41-0016",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](519,108,814,168) Vp 11d:2000/01:15\n\n![text](62,226,458,279) Schiller, Friedrich von\n\n![text](59,318,746,377) Maria Stuart. Övers.; Britt G. Hallqvist\n\n![text](61,489,842,607) (Duplic. pjäsmanus, Dramaten spelåret 2000/01. Se realkatalogen)"
+}

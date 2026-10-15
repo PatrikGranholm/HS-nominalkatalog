@@ -1,0 +1,16 @@
+{
+ "id": "48-0641",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/641",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,237,987,421) Uppsala universitet, Academ. bok.tryckeriet. Se: Örnhielmiana. 0. 20.\n\n![text](705,804,875,880) 48 640"
+}

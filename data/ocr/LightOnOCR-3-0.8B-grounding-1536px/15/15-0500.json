@@ -1,0 +1,16 @@
+{
+ "id": "15-0500",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](66,249,438,317) Gillet, Henri\n\n![text](148,421,925,542) Se: Nicolaie, L.F. & Gillet, H., Timothei böter. 1870-talet.\n\n![text](635,531,901,606) V.p. 11 b 30."
+}

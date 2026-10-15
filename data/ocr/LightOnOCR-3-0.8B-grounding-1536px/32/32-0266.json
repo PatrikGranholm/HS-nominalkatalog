@@ -1,0 +1,16 @@
+{
+ "id": "32-0266",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](29,237,711,314) [M ö r n e r , Carl (1755-1821)]\n\n![text](30,354,990,427) Se: Engeström, L.v.: Anteckningar. I. m. 28."
+}

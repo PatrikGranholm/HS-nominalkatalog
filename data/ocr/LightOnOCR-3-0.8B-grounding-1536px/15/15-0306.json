@@ -1,0 +1,16 @@
+{
+ "id": "15-0306",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.21,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](755,27,985,96) M. 243:1-2.\n\n![text](46,164,461,232) Geisler, Erik\n\n![text](44,280,998,467) Anteckningar samt journal under resor i Norge, England och Skotland Jan.-Nov. 1772.- Orig. 2 Vol. 12:o.,51 bl. & 8:o,37 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0089",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](12,242,714,324) [L a u r e n t i u s , Laurentius ]\n\n![text](11,369,256,431) Hans lefnad.\n\n![text](92,476,977,598) i: Celse N:o 12: Lärde och berömmelige mäns minnen, sid. 29. I. 9."
+}

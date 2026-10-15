@@ -1,0 +1,16 @@
+{
+ "id": "10-0188",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](116,139,939,267) [ D r a c h m a n n, Holger Hendrich Herhodt (1846-1908) Da. förf. ]\n\n![text](112,421,790,545) E k, Emy. Excerpter och anteckningar i: L 147:26"
+}

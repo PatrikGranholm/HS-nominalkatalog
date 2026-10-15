@@ -1,0 +1,16 @@
+{
+ "id": "51-0103",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](16,0,257,82) 1700-1800-t.\n\n![header](779,19,945,87) V.s.165.\n\n![text](47,255,276,317) Visbok\n\n![text](46,362,991,541) [Visbok innehållande avskrifter av dikter från 1790-talet och början av 1800-talet. Defekt]. 8:0. s.(3-4), 5-204.\n\n![text](48,819,331,944) kat.19/3 1962. Ej acc.\n\n![text](696,804,869,881) 201 LS"
+}

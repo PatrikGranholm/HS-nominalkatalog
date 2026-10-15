@@ -1,0 +1,16 @@
+{
+ "id": "30-0303",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,123,952,198) Mannerskantz, Nils (1738-1809) general\n\n![text](40,231,949,354) Brev från överste Johan August Ehrensvärd, 1 st., 1791\n\n![text](98,409,394,464) i: Autografsaml."
+}

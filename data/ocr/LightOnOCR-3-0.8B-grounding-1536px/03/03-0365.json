@@ -1,0 +1,16 @@
+{
+ "id": "03-0365",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.82,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,224,905,345) Beechius, Joh. (kyrkøherde i Bro i Roslagen)\n\n![text](42,392,942,469) Se: Mäss- och Koralbok... 1620,1646.- S,110."
+}

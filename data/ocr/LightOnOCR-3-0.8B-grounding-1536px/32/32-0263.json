@@ -1,0 +1,16 @@
+{
+ "id": "32-0263",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.61,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](775,25,972,107) D. 1071.\n\n![text](29,251,507,318) Mörner, C O\n\n![text](29,364,994,488) Strödda bidrag till konung Carl XIV Johans historia, från friherre C.O.Mörners papper."
+}

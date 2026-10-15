@@ -1,0 +1,16 @@
+{
+ "id": "42-0701",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,195,674,262) Skåning härad, Skaraborgs län\n\n![text](52,366,755,437) Jordeboksutdrag från förra h. av 1600-t.,\n\n![text](272,484,872,554) I: Isl. papp. 4:o nr 72, bl. 164."
+}

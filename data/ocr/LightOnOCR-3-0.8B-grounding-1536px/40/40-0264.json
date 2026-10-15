@@ -1,0 +1,16 @@
+{
+ "id": "40-0264",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](57,125,672,194) [S a m s i n g, Gustaf, löjtnant]\n\n![text](55,234,880,300) Bure, Jacob (16 -1709) lagman, landshövding\n\n![text](55,352,822,412) Resepass för löjtnant Gustaf Samsing 1705\n\n![text](114,470,411,524) i: Autografsaml."
+}

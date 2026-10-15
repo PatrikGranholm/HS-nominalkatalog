@@ -1,0 +1,16 @@
+{
+ "id": "32-0256",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](111,114,729,232) Mörner, Birger (1867-1930) författare\n\n![text](112,279,878,351) Manuskript till Vårnattsdansen vid Medevi\n\n![text](114,400,898,524) i L 92:7 invid särtryck ur En bok om Östergötland, vid slutet av boken."
+}

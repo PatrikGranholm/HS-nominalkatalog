@@ -1,0 +1,16 @@
+{
+ "id": "08-0087",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/87",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](814,33,961,101) H.a. 1.\n\n![text](46,179,461,247) Cleve, J Fr\n\n![text](46,291,964,467) Stamtafia öfver ätten Alopaeus och den dermed befryndade finska ätten Cleve.1848. - Atl.fol. Vikt i 4:o."
+}

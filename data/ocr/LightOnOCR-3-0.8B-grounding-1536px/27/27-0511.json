@@ -1,0 +1,16 @@
+{
+ "id": "27-0511",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](61,106,918,181) [L e v e r t i n, Oscar Ivar (1862–1906) förf.]\n\n![text](57,334,734,454) E k, Emy, Excerpter och anteckningar i: L 147:83–85"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0147",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,130,969,201) Carlander, Christoffer (1759-1848) läkare\n\n![text](55,240,505,297) Fragment av räkning 1828\n\n![text](112,357,409,412) i: Autografsaml."
+}

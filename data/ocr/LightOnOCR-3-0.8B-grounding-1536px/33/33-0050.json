@@ -1,0 +1,16 @@
+{
+ "id": "33-0050",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](766,77,929,157) $\\times$ D. 823.\n\n![text](29,248,504,314) Nordberg, Jöran\n\n![text](31,364,996,649) Se: Carl XII, En kort inledning till Swea Rikes Historia, under Konung Carl den XII:s Regering.- Anekdoter eller Noter till Kyrkoherden Doctor Jöran Nordbergs Historia om Kon. Carl den XII."
+}

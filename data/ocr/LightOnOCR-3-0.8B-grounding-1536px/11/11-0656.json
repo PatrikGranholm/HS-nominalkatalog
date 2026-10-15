@@ -1,0 +1,16 @@
+{
+ "id": "11-0656",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/656",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,154,875,282) [ E k e r o t, Stefan, f.1715, d.1796, porträttmålare.]\n\n![text](40,312,996,487) Biografiska notiser om E- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. = I. 52."
+}

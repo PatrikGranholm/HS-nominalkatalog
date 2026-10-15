@@ -1,0 +1,16 @@
+{
+ "id": "49-0231",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,18,946,96) Vo. 44.\n\n![title](25,248,340,311) Walhalla\n\n![text](27,359,948,536) Stadgar, protokoll och matrikel för Student-sällskapet W- i Upsala, 1843 aug.-okt. 1 kon-volut. Fol.\n\n![footer](698,804,868,881) 957 67"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0378",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/378",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,254,999,384) Envallsson, Carl Magnus (1756–1806) [Övers.]\n\n![text](50,431,999,554) Se: Sedaine, M.J., Nu är Hin lös... R.32:31."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0126",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](49,116,446,177) Trondeklint\n\n![text](49,230,512,292) Ahnlund, Nils, excerpter.\n\n![text](105,342,294,407) i: L 69:60\n\n![text](709,799,882,874) 48 125"
+}

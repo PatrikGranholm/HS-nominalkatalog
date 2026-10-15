@@ -1,0 +1,16 @@
+{
+ "id": "50-0340",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](64,118,864,244) [Westberg, Anders Gustaf (1790-1864) expeditionsekr.]\n\n![text](63,292,937,364) Danckwardt, Magnus Georg (1788-1861) statssekr.\n\n![text](64,411,954,521) Intyg för protokollsekr. Anders Gustaf Westberg, 1828\n\n![text](121,585,416,642) i: Autografsaml.\n\n![text](703,802,875,875) 688 09"
+}

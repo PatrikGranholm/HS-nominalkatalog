@@ -1,0 +1,16 @@
+{
+ "id": "06-1002",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1002",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](712,52,885,115) L.18:11e\n\n![text](44,247,999,371) Bååth, Albert Ulrik (1853-1912) vetenskapsman, skald\n\n![text](46,421,999,544) [Slutet av en dikt, samt] Nyårsafton på skånska slätten. - 8:0 (4)s. - Egenh."
+}

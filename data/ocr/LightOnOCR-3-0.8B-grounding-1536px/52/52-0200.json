@@ -1,0 +1,16 @@
+{
+ "id": "52-0200",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](614,26,934,91) Vp 11e:1982/83:11\n\n![text](57,106,881,176) Åh, vilket härligt krig!\n\n![text](59,227,954,344) Charles Chilton, Joan Littlewood & Theatre Workshop. Övers.: Uno \"Myggan\" Ericson.\n\n![text](57,398,987,519) Päshäfte Stockholms Stadsteater spelåret 1982/83. [Duplic.]\n\n![page_number](692,812,866,887) 00Z 25"
+}

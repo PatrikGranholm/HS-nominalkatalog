@@ -1,0 +1,16 @@
+{
+ "id": "04-0722",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,166,760,240) Birgittiner-handskrifter\n\n![text](48,284,492,344) i främmande bibliotek.\n\n![text](105,341,961,516) Se: U. 50 b. (Harald Wieselgren, Ant. om sv. hss i utl.bibliotek.)"
+}

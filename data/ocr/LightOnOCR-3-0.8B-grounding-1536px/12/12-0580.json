@@ -1,0 +1,16 @@
+{
+ "id": "12-0580",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.6,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,139,757,211) \"Esplunda - handskriften .\"\n\n![text](38,253,980,560) Viktig handskrift av Upplandslagen, förvarad på Esplunda bland de Mörnerska samlingarna. Var inlånad till K. Biblioteket 1929/30, varvid en nu i K.B. bevarad fotostatkopia av densamma togs. -\n\n![image](465,830,537,948) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0358",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,224,519,290) Bergsväsende\n\n![text](42,334,799,401) Handlingar rörande b. - Avskrift.\n\n![text](210,447,740,512) i: Rålamb. s. 4:0, nr.163."
+}

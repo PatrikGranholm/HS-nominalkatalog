@@ -1,0 +1,16 @@
+{
+ "id": "06-0620",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](755,54,922,128) Vp. 126.\n\n![text](46,174,440,240) Brooke, Henry\n\n![text](47,283,987,466) Gustavus Vasa frälsaren af sit fädernesland, en tragedia translaterad af engelskan skrifven af Henrich Brooke esq. - 4:0. 125 sid."
+}

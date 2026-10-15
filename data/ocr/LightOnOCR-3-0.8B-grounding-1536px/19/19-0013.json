@@ -1,0 +1,16 @@
+{
+ "id": "19-0013",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 9.29,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](46,66,333,127) # Hebraica\n\n![text](48,176,901,318) Se: Riedel, Katalog över Kungliga bibliotekets orientaliska handskrifter, samt realkatalogen:\n\n![text](48,344,884,404) A 533 Ritual för mos. gudstjänst i Sthlm 1819\n\n![text](48,431,483,488) A 780 fragment, Nehemia\n\n![text](46,507,999,622) S 27b flerspråkig mikroografi (Megilot=fem av biblens böcker)\n\n![text](46,594,464,660) U 375 fragment Mahzor\n\n![text](46,677,183,742) U 376 \"\n\n![text](46,764,463,829) X 94 \" Talmud\n\n![text](677,858,791,922) forts."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0003",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](41,124,787,187) L a a b a n, Ilmar (1921- förf.\n\n![text](43,242,174,299) Dikter.\n\n![text](79,354,733,414) = Erik Lindegrens papper L 105:1003"
+}

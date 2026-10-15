@@ -1,0 +1,16 @@
+{
+ "id": "42-0113",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,246,803,317) Silverstolpe, Axel Gabriel\n\n![text](27,366,394,431) Den snåle prästen.\n\n![text](109,477,985,545) i: Vitterhetsstycken. M.S. Vs. 128."
+}

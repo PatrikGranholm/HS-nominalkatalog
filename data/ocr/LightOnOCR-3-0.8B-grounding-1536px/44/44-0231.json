@@ -1,0 +1,16 @@
+{
+ "id": "44-0231",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](27,247,383,321) S t j e r n e l d\n\n![text](28,357,990,431) Se: Samlingar rörande Seraphimerorden. $^{\\text{D}}$ 261.\n\n![text](712,800,885,876) 44 229"
+}

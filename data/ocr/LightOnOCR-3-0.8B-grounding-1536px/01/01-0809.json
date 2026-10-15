@@ -1,0 +1,16 @@
+{
+ "id": "01-0809",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/809",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](80,114,916,222) A m i l l o n, Adolf Anders Johan (1795-1864) överste, guvernör\n\n![text](80,281,900,399) Fullmakt för löjtnant Sten Leijonhufvud till lagtima riksdagen 1854\n\n![text](138,457,434,511) i: Autografsaml."
+}

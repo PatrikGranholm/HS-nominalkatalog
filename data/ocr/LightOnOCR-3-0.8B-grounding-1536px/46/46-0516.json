@@ -1,0 +1,16 @@
+{
+ "id": "46-0516",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](683,33,837,98) Huseby 3\n\n![text](35,124,246,179) Tabula\n\n![text](35,232,887,347) utilis pro reperiendis hymnis, antiphonis et caeteris rubricis festorum omnium. 48 bl. 8:o.\n\n![text](690,804,863,890) 46 514"
+}

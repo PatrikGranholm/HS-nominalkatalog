@@ -1,0 +1,16 @@
+{
+ "id": "42-0713",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](722,13,970,96) i: A. 134 b.\n\n![text](103,195,133,247) ä\n\n![text](29,248,381,315) S k e n n i n g e\n\n![text](29,362,953,483) Anders, kannegjutare i Skenninge, omtalas som föremål för själamässor."
+}

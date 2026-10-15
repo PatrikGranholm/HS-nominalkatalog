@@ -1,0 +1,16 @@
+{
+ "id": "02-0251",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,49,944,111) i: H.36\n\n![title](40,219,518,289) Anteckningar\n\n![text](41,331,999,511) Biografiska anteckningar jämte genealogiska tabeller över Bergstrandska, Wikströmska, Holmlöfska, Wessingska, Folkjernska släkterna."
+}

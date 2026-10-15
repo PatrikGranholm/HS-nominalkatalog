@@ -1,0 +1,16 @@
+{
+ "id": "27-0413",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,244,646,314) Leopold, Carl Gustaf af\n\n![text](27,354,994,484) Till Fru B.C.O$^{xx}$ (\"Min Tante\"). Inc.: \" Ett bref från en poët -\". 6 bl. 4:o. Orig.\n\n![text](131,527,988,599) i: Leopoldiana (Westbergs saml.) Vf.135."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0673",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/673",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](89,68,296,125) Hästhufvud\n\n![text](88,182,904,244) se Realkatalogen: Heraldik (efter D 299)"
+}

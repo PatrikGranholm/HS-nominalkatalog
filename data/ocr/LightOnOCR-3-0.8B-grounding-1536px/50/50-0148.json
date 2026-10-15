@@ -1,0 +1,16 @@
+{
+ "id": "50-0148",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](20,248,538,319) Venedig: San Marco\n\n![text](24,367,348,429) Se: Konstkamrar.\n\n![text](816,357,924,436) S. 5.\n\n![text](705,803,875,877) 50 147"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "29-0123",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,22,951,101) x D. 946.\n\n![title](29,247,551,314) Lovisa Ulrica\n\n![text](31,357,957,542) 183 Originalbref från drottning Lovisa Ulrica af Sverige 1729-57 till hennes broder, prins August Wilhelm af Preussen."
+}

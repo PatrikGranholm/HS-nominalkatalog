@@ -1,0 +1,16 @@
+{
+ "id": "22-0223",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](46,190,481,259) Kallstenius\n\n![text](44,307,866,424) Masmästeri, med anmärkningar af notarien Fahlström.-\n\n![text](107,424,927,551) i: Föreläsningar, Diverse, i Philipstads Bergsskola 1849.- Fol. = X. 269."
+}

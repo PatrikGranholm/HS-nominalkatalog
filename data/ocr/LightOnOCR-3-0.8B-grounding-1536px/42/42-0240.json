@@ -1,0 +1,16 @@
+{
+ "id": "42-0240",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](672,57,864,123) L 96:30:10\n\n![text](44,144,749,259) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](45,322,821,377) Slocum, Joshua, Ensam seglare jorden runt.\n\n![text](45,410,544,462) Företal av Sigfrid Siwertz.\n\n![text](46,526,179,578) 20 blad\n\n![text](44,641,234,694) Manuskript"
+}

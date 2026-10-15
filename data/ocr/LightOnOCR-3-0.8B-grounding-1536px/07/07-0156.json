@@ -1,0 +1,16 @@
+{
+ "id": "07-0156",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](780,31,970,102) Vf. 64 a.\n\n![text](49,202,587,274) Carlberg, C J\n\n![text](49,318,970,436) Strödda dikter, poetiska översättningar m.m.- 1 konv. 4:0."
+}

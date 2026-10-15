@@ -1,0 +1,16 @@
+{
+ "id": "40-0423",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,12,946,99) H. 40.\n\n![text](25,246,779,426) S c h a n t z , Gustaf Ludvig von Kongl. Gustavianska ätten. Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0264",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,19,948,112) U. 34.\n\n![text](24,247,990,375) Manderström, Christoffer Rutger Ludvig\n\n![text](25,366,944,429) Remarques bibliographiques, anecdotiques etc.\n\n![text](27,425,720,486) Fruit de mes lectures. 8:o. 1 vol."
+}

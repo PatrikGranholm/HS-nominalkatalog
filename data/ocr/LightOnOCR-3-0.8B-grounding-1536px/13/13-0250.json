@@ -1,0 +1,16 @@
+{
+ "id": "13-0250",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](34,132,982,247) F a x e, Wilhelm (1767-1854) prof. i teol., biskop, prokansler\n\n![text](35,304,946,477) Utdrag ur protokollet hållet i Lunds domkap. 1797 ang. befordringsrätt för stud. Thomas Zacharias Fuchs, 1797\n\n![text](91,537,387,591) i: Autografsaml."
+}

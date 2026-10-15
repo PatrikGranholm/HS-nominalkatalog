@@ -1,0 +1,16 @@
+{
+ "id": "08-0206",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](660,22,870,86) U 387:57-70\n\n![text](37,246,866,364) C o l l i j n, Isak Gustaf Alfred (1875-1949) riksbibliotekarie\n\n![text](36,447,738,512) Biographica. [Se förteckn. i realkat.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0351",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/351",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,244,977,314) Maria Elisabeth, Pfalzgrevinna\n\n![text](31,354,992,429) Se: Lånehandlingar ... från 1670-1699. x.429."
+}

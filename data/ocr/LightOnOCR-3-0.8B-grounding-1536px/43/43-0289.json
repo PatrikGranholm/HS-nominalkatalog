@@ -1,0 +1,16 @@
+{
+ "id": "43-0289",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,101,468,179) [S p a r r e, släkten]\n\n![text](53,222,818,293) Wrede-Sparreska handlingar. Åkeröarkivet.\n\n![text](110,341,279,394) L 82:2:11\n\n![page_number](705,806,877,884) 88Z 37"
+}

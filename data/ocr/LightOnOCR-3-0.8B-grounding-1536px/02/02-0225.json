@@ -1,0 +1,16 @@
+{
+ "id": "02-0225",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](798,48,930,116) B. 501\n\n![title](40,224,522,287) # Annotations\n\n![text](42,341,944,569) Annotations ad jurisprudentiam oeconomicam. Caput 1. Om lagfarenhetens åtskilliga foerdehlningar. 4:o. [1740-50-talet] På permens insida Peter Olof Osander."
+}

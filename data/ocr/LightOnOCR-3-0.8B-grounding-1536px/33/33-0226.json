@@ -1,0 +1,16 @@
+{
+ "id": "33-0226",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,249,218,319) Norge\n\n![text](27,352,969,487) Se: [Danmark], Catalogus Regum Daniæ et Norvegiæ 1614. Engestr. C.XII.1.8."
+}

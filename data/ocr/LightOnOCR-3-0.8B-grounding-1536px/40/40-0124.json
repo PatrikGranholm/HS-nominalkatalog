@@ -1,0 +1,16 @@
+{
+ "id": "40-0124",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.56,
+ "image_size": [
+  1536,
+  976
+ ],
+ "text": "![text](61,112,690,173) [S a l m e l i n, Matthias, stud.]\n\n![text](59,216,873,327) Björklund, Isaac (1686-1740) prof. i österl. språk o. teol., kyrkoherde\n\n![text](60,377,765,432) Intyg för stud. Matthias Salmolin 1738\n\n![text](117,487,412,536) i: Autografsaml."
+}

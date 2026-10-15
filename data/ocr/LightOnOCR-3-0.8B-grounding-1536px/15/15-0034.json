@@ -1,0 +1,16 @@
+{
+ "id": "15-0034",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/34",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](755,23,983,99) i: Vt. 128.\n\n![text](40,161,925,235) G a h m , Petter, salpetersjuderinspektor\n\n![text](40,277,572,342) Verser vid hans död 1742.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0206",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](794,42,924,115) K. 70.\n\n![text](42,177,644,252) Fredrik IV av Danmark\n\n![text](40,292,983,484) \" Beskrivelse över Friderici Quarti Udenlandsreise som Kronprintz.1692.\" ( Med Langebeks Haand). På tyska. - Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0841",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/841",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.82,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header_image](879,33,941,114) handwritten annotation \"[A]\" in blue ink\n\n![header](704,33,944,112) Huseby 1 [A]\n\n![text](22,151,380,209) Augustinus\n\n![text](22,262,951,381) Regula de vita canonicorum edita a beato Augustino episcopo. 1300-1400-talet. 9 fol.\n\n![image](466,827,537,946) black circular hole with vertical white line through center"
+}

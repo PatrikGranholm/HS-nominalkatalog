@@ -1,0 +1,16 @@
+{
+ "id": "25-0054",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](162,241,648,312) Kumla socken, Österg.län.\n\n![text](162,357,429,428) F.m.30 bl.32.\n\n![text](162,472,468,539) F.h.7. avd.107.\n\n![text](162,584,468,648) F.h.6. avd.110."
+}

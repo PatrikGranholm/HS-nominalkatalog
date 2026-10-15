@@ -1,0 +1,16 @@
+{
+ "id": "07-0382",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,157,512,231) Cecilia af Wasa.\n\n![text](41,276,961,403) Se: Burenstam, C.: Historiska handlingar hufvudsakligen ur utländska arkiv."
+}

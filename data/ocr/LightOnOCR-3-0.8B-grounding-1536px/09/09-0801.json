@@ -1,0 +1,16 @@
+{
+ "id": "09-0801",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/801",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](594,96,896,157) Vp 11d:1982/83:3\n\n![text](96,216,687,271) D e s s a u, Frederik, da. förf.\n\n![text](242,304,270,357) &\n\n![text](94,377,932,501) L i n d b l o m , Gunnel M. f. Löfgren (1931-regissör\n\n![text](96,527,988,675) Välkommen nya liv. Ett spel om Anton Tjechov för sju skådespelare.\n\n![text](98,712,953,784) Pjäshäfte Dramaten spelåret 1982/83. (Duplic.)\n\n![image](464,829,535,946) black circle with vertical white line"
+}

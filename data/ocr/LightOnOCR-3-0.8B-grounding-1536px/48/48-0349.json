@@ -1,0 +1,16 @@
+{
+ "id": "48-0349",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,234,711,314) Uddevalla järnväg\n\n![text](24,349,970,429) Se: Export; Utskeppning af järn ... x. 986.\n\n![page_number](709,796,883,872) 48 348"
+}

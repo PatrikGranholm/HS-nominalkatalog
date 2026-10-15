@@ -1,0 +1,16 @@
+{
+ "id": "18-0004",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](64,122,601,194) [H a h n, Joh. Ludv., jägare]\n\n![text](61,236,951,359) Bennet Jakob Rutger (1762-1816) överstelöjtnant, vice landshövding, kammarherre\n\n![text](61,411,857,524) Anhållan om resepass för jägaren Joh. Ludv. Hahn 1800\n\n![text](119,587,414,642) i: Autografsaml."
+}

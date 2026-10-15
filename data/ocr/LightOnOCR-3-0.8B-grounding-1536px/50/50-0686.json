@@ -1,0 +1,16 @@
+{
+ "id": "50-0686",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,237,866,304) \"Vikstad-handskriften\"\n\n![text](25,348,870,479) Av Prof. Nat. Beckman införd benämning på nuvarande B. 152.\n\n![page_number](699,803,874,879) 589 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0224",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](783,27,970,95) I. m. 20.\n\n![text](29,237,587,314) [Messenius, Johan]\n\n![text](28,355,951,479) Handlingar ur Kungl. Archivum angående Doktor J- M- . 25 st. afskrifter. Fol."
+}

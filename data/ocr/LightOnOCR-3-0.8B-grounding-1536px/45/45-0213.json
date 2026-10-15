@@ -1,0 +1,16 @@
+{
+ "id": "45-0213",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](31,25,290,132) STRINDBERG\n\n![header](651,0,946,147) SGB 2004/3\n\n![text](96,237,355,352) Gustaf III\n\n![text](27,424,872,724) TRYCK AV STRINDBERGS DRAMA MED ETT FLERTAL ANTECKNINGAR AV STRINDBERGS HAND.\n\n![text](694,807,864,894) 45 271"
+}

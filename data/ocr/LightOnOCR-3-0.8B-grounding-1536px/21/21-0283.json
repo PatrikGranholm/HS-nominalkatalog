@@ -1,0 +1,16 @@
+{
+ "id": "21-0283",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](687,54,861,120) I j 12:30\n\n![text](79,166,838,231) Jacobsson, Niclas von (1758-1837)\n\n![text](79,284,972,461) Anteckningar om \"Religion, Planck, Wallmark, Öfverste Horn.\" [Sista anteckningen dat. 25 mars 1834.] 4 s."
+}

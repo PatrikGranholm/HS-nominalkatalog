@@ -1,0 +1,16 @@
+{
+ "id": "38-0442",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](783,66,920,127) L 122:7\n\n![text](58,172,804,292) Rosander, Erik Harald (1869-1936) kyrkoherde\n\n![text](61,348,826,464) Analytisk exposé af Swedenborgs religiösa världsåskådning."
+}

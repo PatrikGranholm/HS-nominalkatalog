@@ -1,0 +1,16 @@
+{
+ "id": "42-0420",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](681,11,972,282) [L] Acc. 2009/71\n\n![text](118,200,583,372) SJÖSTRÖM, Fritz"
+}

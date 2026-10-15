@@ -1,0 +1,16 @@
+{
+ "id": "21-0028",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](633,36,938,103) Vp 11e:1990/91:6\n\n![text](58,146,616,210) I b s e n , Henrik (1828-1906)\n\n![text](57,260,688,322) VILDANDEN. Övers.: Arne Törnqvist.\n\n![text](57,377,985,498) Pjäshäfte Stockholms Stadsteater spelåret 1990/91. [Duplic.]"
+}

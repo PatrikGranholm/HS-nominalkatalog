@@ -1,0 +1,16 @@
+{
+ "id": "08-0312",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,127,614,201) [C o n s t a t i n o p e l ]\n\n![text](40,247,592,311) Se: Eneman, M.: Bref, 1711; -\n\n![text](262,356,711,421) = Rålamb. Fol. nr. 149."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0792",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/792",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,112,833,214) Benzestierna, Olof (1678-1726) assessor\n\n![text](39,282,946,453) Infordran av yttrande från baron Gustaf Adam Taube, över vilket friherrinnan Catharina Wallenstedt har vid vite att yttra sig 1718\n\n![text](96,514,390,567) i: Autografsaml."
+}

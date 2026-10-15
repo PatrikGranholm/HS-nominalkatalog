@@ -1,0 +1,16 @@
+{
+ "id": "05-0243",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](681,74,890,145) V.p 11 b:1\n\n![text](64,162,666,232) Björnson, Björnstjerne\n\n![text](64,301,999,431) Ett handelshus. Skådespel i fyra akter. Öfvers af Louise Stjernström. 1870-talet.\n\n![text](861,472,949,542) Fol."
+}

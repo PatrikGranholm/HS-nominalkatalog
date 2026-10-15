@@ -1,0 +1,16 @@
+{
+ "id": "24-0511",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](820,16,968,92) Vt. 64.\n\n![text](26,249,314,314) K r o k , And.\n\n![text](27,364,992,547) Wid Deras Kongl. Maijstäters, ... Adolph Friedrichs och ... Lovisa Ulricas höga kröningsfest ... d. 26 November 1751."
+}

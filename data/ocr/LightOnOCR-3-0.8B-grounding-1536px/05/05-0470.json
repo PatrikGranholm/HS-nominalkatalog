@@ -1,0 +1,16 @@
+{
+ "id": "05-0470",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](838,13,948,90) R. 3.\n\n![text](46,187,540,252) Boethius, Daniel\n\n![text](47,296,999,474) Anotationer af Prof. Boethii publique föreläsningar i äldre och nyare lärdomshistorien. 1791. - 4:0.\n\n![text](111,473,619,532) Anteckn. av J. F. Iverus.\n\n![image](467,826,540,944) black circle with vertical gray line inside"
+}

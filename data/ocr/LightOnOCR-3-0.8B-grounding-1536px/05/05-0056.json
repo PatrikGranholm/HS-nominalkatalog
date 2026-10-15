@@ -1,0 +1,16 @@
+{
+ "id": "05-0056",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,112,972,222) B i e l k e, Ture Gabriel (1684-1763) generalmajor, riksråd\n\n![text](30,287,183,347) Autograf\n\n![text](86,398,382,456) i: Autografsaml."
+}

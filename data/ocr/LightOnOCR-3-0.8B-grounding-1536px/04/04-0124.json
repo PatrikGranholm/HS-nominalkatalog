@@ -1,0 +1,16 @@
+{
+ "id": "04-0124",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.61,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](50,107,855,183) [B e r g h m a n, Gustaf Arvid] heraldiker\n\n![text](50,227,943,399) Bevis utfärdat av Riksheraldikerämbetet angående Gustaf Arvid Berghmans vapen. Grönt skinnbd med gulddekor. Fol. I kapsel. 3 cm.\n\n![text](125,454,828,514) i: Arvid Berghmans heraldiska samling.\n\n![text](842,511,944,573) Y 115\n\n![text](50,674,275,737) Acc. 1982/96\n\n![image](462,830,534,948) black circle with vertical gray line inside"
+}

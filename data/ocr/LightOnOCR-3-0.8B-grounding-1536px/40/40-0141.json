@@ -1,0 +1,16 @@
+{
+ "id": "40-0141",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](742,27,948,101) i: U. 373.\n\n![title](25,247,667,312) S a l s h u l t - a r k i v e t\n\n![text](27,359,972,540) Förteckning öfver den i familjearkivet å Stålhammarska egendomen S. befintliga samling bref till Sophia St., född Drake. Fol. 1 blad."
+}

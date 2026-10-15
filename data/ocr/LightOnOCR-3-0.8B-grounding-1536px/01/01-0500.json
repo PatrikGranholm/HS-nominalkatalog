@@ -1,0 +1,16 @@
+{
+ "id": "01-0500",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](542,41,842,112) Vp 11d:1974/75:1\n\n![text](114,146,990,227) A j t m a t o v, Čingiz (1928- ) ry. förf.\n\n![text](375,224,406,274) &\n\n![text](114,274,769,337) M u c h a m e d z j a n o v, Kaltaj\n\n![text](118,388,955,507) Bestigningen av Fujijama. Drama. Övers.: Lars Erik Blomqvist.\n\n![text](112,627,951,694) Pjäshäfte. Dramaten spelåret 1974/75. [Dupl.]\n\n![image](463,824,534,942) black circular stamp with vertical white line"
+}

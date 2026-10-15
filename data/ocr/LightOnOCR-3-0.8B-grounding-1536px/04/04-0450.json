@@ -1,0 +1,16 @@
+{
+ "id": "04-0450",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](57,111,975,221) Berzelius, Jöns Jacob (1779-1848) prof. i medicin o. farmakologi, kemist\n\n![text](60,274,954,341) Intyg för pharm.kand. Olof Gottfrid Elfberg 1827\n\n![text](116,394,414,450) i: Autografsaml."
+}

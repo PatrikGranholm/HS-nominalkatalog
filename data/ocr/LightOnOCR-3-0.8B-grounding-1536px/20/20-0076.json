@@ -1,0 +1,16 @@
+{
+ "id": "20-0076",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](166,178,598,256) Holms socken, Ups. län.\n\n![text](166,287,416,362) F.h.4: XXVI."
+}

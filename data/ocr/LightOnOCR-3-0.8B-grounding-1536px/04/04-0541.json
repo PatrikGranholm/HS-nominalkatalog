@@ -1,0 +1,16 @@
+{
+ "id": "04-0541",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/541",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](772,33,878,106) A 776\n\n![text](38,112,249,172) Biblia\n\n![text](39,229,501,287) ... tr. i Lyon 1521. Fol.\n\n![text](37,285,945,397) Med anteckningar som förut felaktigt attribuerats till Martin Luther."
+}

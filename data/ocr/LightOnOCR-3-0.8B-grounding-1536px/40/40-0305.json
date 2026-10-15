@@ -1,0 +1,16 @@
+{
+ "id": "40-0305",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](627,74,834,139) I s 11:5:57\n\n![text](52,175,907,303) S a n d e r, Nils Fredrik (1828-1900) skald, konsthistoriker, ämbetsman\n\n![text](50,352,964,479) Sommar i vintern. Pastoral tillegnad fader F.W.Scholander och hans fru den 24 Februari 1879."
+}

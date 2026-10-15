@@ -1,0 +1,16 @@
+{
+ "id": "24-0575",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/575",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](859,17,950,101) S.8.\n\n![text](24,239,584,319) [K r u t m e j e r , David]\n\n![text](25,369,801,441) Förteckning på gravyrer, tillhöriga K."
+}

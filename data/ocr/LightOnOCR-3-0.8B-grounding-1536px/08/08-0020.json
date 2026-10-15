@@ -1,0 +1,16 @@
+{
+ "id": "08-0020",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,132,509,194) C im b r i s h a m n .\n\n![text](40,249,862,424) Läroverkskataloger 1884-1905, spr.term. i: Läroverkskataloger insända af rektorerna. - I. 132."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0472",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.98,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](794,29,985,91) P. 16:1-4\n\n![text](40,49,88,127) 1.\n\n![text](44,187,537,254) Boethius, Daniel\n\n![text](43,302,985,479) Föreläsnings-kollegier, hållna öfver Professor Boethii föreläsningar 1794,-96,-97 af A. J. Åkerstein.\n\n![list](142,474,998,606)\n1): \"Utdrag af Prof. Boethii förel. uti Philosophia Moralis 1794, Wärtermin\".-4:o.\n\n![list](142,610,985,766)\n2): Utdrag...uti Philosophia Moralis Wärtermin 1796. - 4:o. (Forts.)"
+}

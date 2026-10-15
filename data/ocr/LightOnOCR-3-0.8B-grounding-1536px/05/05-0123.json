@@ -1,0 +1,16 @@
+{
+ "id": "05-0123",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](66,119,994,224) Björck, Ernst Daniel (1838-1868) komminister, skald\n\n![text](70,287,666,347) \"En målning\" dikt av E.D. Björck\n\n![text](68,399,925,576) Se: Björck, Ernst Daniel, Brev till \"Hedersvän och Broder\" 1 st., odat samt bil.: Dikten \"En målning\""
+}

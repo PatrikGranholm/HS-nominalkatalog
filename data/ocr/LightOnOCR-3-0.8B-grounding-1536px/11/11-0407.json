@@ -1,0 +1,16 @@
+{
+ "id": "11-0407",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,140,783,219) Ehrensvärd, C 4\n\n![text](43,264,961,444) Promemoria til k.Gustaf III vid dess resa til Italien. - 4;0. (Aflemnades aldrig, enl. auktors annot.) -\n\n![text](226,497,653,561) = Engestr. B.II.2.38."
+}

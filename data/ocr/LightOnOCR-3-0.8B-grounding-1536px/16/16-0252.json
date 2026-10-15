@@ -1,0 +1,16 @@
+{
+ "id": "16-0252",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,172,459,243) G r o t i u s , Hugo\n\n![text](46,287,861,412) Se: Philosophorum Sententiae De Fato ... [Övers.] - = P. 80."
+}

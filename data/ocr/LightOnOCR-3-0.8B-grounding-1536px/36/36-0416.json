@@ -1,0 +1,16 @@
+{
+ "id": "36-0416",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.72,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](761,22,931,99) $\\times$ D. 906.\n\n![text](27,252,464,316) P o y n t z , Stephen\n\n![text](27,363,975,484) Dispatches and letters from S. Poyntz, engelsk minister i Stockholm, 1724–1725. Afskrifter."
+}

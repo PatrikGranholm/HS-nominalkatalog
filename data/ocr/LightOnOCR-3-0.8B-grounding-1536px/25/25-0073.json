@@ -1,0 +1,16 @@
+{
+ "id": "25-0073",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](798,27,988,92) U. III a.\n\n![text](22,248,722,322) Kungl. biblioteket.\n\n![text](27,367,999,546) Förteckning över Bibliotekarier vid Kungl. biblioteket, börjande med J. Thomæ Bureus och slutande med Pehr Malmström."
+}

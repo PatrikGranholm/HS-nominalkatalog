@@ -1,0 +1,16 @@
+{
+ "id": "18-0504",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,197,557,267) Hazelius, J A\n\n![text](40,312,957,440) Se: Unge, O.S.v.,: Brev till J.A.H- och C.J.L. Almquist 1820-22. = Ep.U. 1."
+}

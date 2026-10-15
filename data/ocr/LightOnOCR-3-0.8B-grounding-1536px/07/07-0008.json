@@ -1,0 +1,16 @@
+{
+ "id": "07-0008",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,159,517,224) Caesar, C. Julius\n\n![text](42,273,551,341) Anteckningar om C:s krig.\n\n![text](101,334,924,507) Se: Melander, S. E., Övers...av romerska författare. - Vol. 38-39. Vö. 16:38-39."
+}

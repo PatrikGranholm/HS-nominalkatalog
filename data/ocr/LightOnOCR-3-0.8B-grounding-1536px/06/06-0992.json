@@ -1,0 +1,16 @@
+{
+ "id": "06-0992",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/992",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](60,140,921,204) B å å t, Carl Gabriel (1650-1698) landshövding\n\n![text](61,241,809,300) Påminnelse om betalning till kronan 1678\n\n![text](120,360,417,414) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0534",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/534",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](748,18,940,109) * D. 970.\n\n![text](41,167,578,243) G j ö r w e l l , C C\n\n![text](41,284,614,352) Svea rikes annaler 1772-86.-"
+}

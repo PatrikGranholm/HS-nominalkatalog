@@ -1,0 +1,16 @@
+{
+ "id": "12-0117",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](777,16,958,87) F.e. 21.\n\n![text](41,166,354,231) Elvius, P\n\n![text](40,284,942,464) Underwisning om Run eller krim-stafwen, huru man den rätt förstå och bruka skal. Utgifven i Upsala A:o 1715. - Afskrift."
+}

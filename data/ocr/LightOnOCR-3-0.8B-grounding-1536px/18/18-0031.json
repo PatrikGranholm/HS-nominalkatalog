@@ -1,0 +1,16 @@
+{
+ "id": "18-0031",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](209,232,780,297) Hallaryds socken, Kronob.län.\n\n![text](209,337,376,411) F.1.9:4."
+}

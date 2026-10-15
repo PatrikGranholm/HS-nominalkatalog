@@ -1,0 +1,16 @@
+{
+ "id": "02-0145",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![page_number](835,29,948,96) Vs.45\n\n![text](59,232,452,297) Anekdoter.\n\n![text](60,337,966,417) Samling upptecknad på 1700-talet. - 1 h. 4:0"
+}

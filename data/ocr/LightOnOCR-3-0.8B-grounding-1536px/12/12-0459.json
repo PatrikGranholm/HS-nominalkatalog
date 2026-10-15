@@ -1,0 +1,16 @@
+{
+ "id": "12-0459",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/459",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,209,279,274) Erik XIV\n\n![text](27,324,992,506) Dagbok af konung Erik XIV. Egenhändigt på latin förf. för åhr 1567 och på svenska öfwersatt af Tengberg 1799. 4:o. 8 bl.\n\n![text](190,554,537,622) Engestr. B.I.1.5."
+}

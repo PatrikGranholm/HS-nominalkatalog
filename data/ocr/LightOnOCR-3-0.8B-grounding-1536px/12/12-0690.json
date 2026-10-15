@@ -1,0 +1,16 @@
+{
+ "id": "12-0690",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/690",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](727,24,848,101) Vp 294\n\n![text](41,133,364,199) Euripides\n\n![text](40,248,468,311) MEDEA. TV-teatern 1963.\n\n![text](40,415,416,487) Pjäshäfte. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0046",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](30,130,994,197) B e r g e l, Sture (1923- fil. lic., lektor\n\n![text](30,241,698,309) Den gamla visan om 40-talet. [Korr.]\n\n![text](49,361,681,421) = Erik Lindegrens papper L 105:973"
+}

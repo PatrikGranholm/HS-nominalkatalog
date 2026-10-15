@@ -1,0 +1,16 @@
+{
+ "id": "09-0731",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](649,46,953,120) Vp 11d:1978/79:2\n\n![text](113,160,637,275) D e l b l a n c, Sven (1931- förf.\n\n![text](115,337,429,391) Den arme Richard.\n\n![text](114,501,970,570) Pjäshäfte Dramaten spelåret 1978/79. [Duplic.]\n\n![image](464,811,537,936) black circular stamp with vertical white line"
+}

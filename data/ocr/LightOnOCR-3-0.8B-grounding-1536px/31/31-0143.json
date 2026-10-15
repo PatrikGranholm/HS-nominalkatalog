@@ -1,0 +1,16 @@
+{
+ "id": "31-0143",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](796,11,949,101) X. 403.\n\n![text](24,239,907,314) M e n i l , Pierre Romain (maître d'hotel)\n\n![text](26,357,950,487) Fransysk Kok och Hushålls Bok. Dedié ä Lovise Ulrice Essen. 4:0."
+}

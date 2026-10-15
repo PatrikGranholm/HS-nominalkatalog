@@ -1,0 +1,16 @@
+{
+ "id": "38-0103",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](798,18,950,108) x. 908.\n\n![text](24,240,607,312) Rid - och Häst - bok"
+}

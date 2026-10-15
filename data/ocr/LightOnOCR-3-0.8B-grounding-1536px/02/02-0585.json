@@ -1,0 +1,16 @@
+{
+ "id": "02-0585",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](70,121,994,301) Arwidsson, Adolph Ivar (1791-1858) bibliotekarie, doc. i historia, skriftställare\n\n![text](72,348,227,406) Autograf\n\n![text](129,464,424,524) i: Autografsaml."
+}

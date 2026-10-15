@@ -1,0 +1,16 @@
+{
+ "id": "28-0127",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.76,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](34,113,483,175) L i l i a, Georgius Olai\n\n![text](34,225,449,288) Se: Stiernhielm, Georg"
+}

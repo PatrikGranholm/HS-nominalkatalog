@@ -1,0 +1,16 @@
+{
+ "id": "33-0505",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](761,92,930,152) H. n. 2.\n\n![text](26,240,988,485) Nyström, Ludvig Roland (1837- ) Hofintendent Slägtregister för slägten Nyström (från Skåne). Med stamtafla och verifikationer. Orig. Fol."
+}

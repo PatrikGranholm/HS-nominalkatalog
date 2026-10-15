@@ -1,0 +1,16 @@
+{
+ "id": "34-0379",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/379",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](764,27,953,103) *A. 1015.\n\n![text](27,249,629,315) Oxenstierna, Bengt\n\n![text](27,364,999,544) Kongl. rådet, akademikanslern, greve Bengt Oxenstiernas tal i Upps. domkyrka vid teol. doktorspromotionen under jubelfesten 3 mars 1693."
+}

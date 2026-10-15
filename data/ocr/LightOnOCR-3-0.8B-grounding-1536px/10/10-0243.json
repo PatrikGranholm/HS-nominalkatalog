@@ -1,0 +1,16 @@
+{
+ "id": "10-0243",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](38,146,637,217) D rossander, Andreas\n\n![text](41,254,959,446) In Synopsin physicam Hoffwenii observationes extemporales ex praelectione privata A. Dros-sandri collectae. 1684.-\n\n![text](124,427,959,504) i: Collegia physica et medica. = X.503."
+}

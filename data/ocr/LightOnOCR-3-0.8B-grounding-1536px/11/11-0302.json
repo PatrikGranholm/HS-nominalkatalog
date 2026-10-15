@@ -1,0 +1,16 @@
+{
+ "id": "11-0302",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,236,807,300) Ehrensteen, Edvard Philipsson\n\n![text](26,350,950,536) Ett oförgripeligit upsats af de avantager och desavantager som warande siste alliancen med Engelland hafwa yppadt sig.\n\n![text](209,574,738,648) Engestr. B.IV.2.9.(nr 21)."
+}

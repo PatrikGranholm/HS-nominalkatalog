@@ -1,0 +1,16 @@
+{
+ "id": "08-0210",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](798,15,954,80) U 387:28\n\n![text](44,224,874,289) C o l l i j n, Isak Gustaf Alfred (1875-1949)\n\n![text](44,372,964,428) Katalog över inkunablerna i Lunds univ.-bibliotek."
+}

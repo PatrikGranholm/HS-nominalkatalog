@@ -1,0 +1,16 @@
+{
+ "id": "05-0485",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/485",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](792,48,939,113) B. 315.\n\n![text](40,219,638,282) Boethius, Jacob Edvard\n\n![text](40,336,937,399) Föreläsningar uti svenska laghistorien, 1839."
+}

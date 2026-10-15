@@ -1,0 +1,16 @@
+{
+ "id": "08-0313",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](848,32,961,112) 0. 3.\n\n![text](37,154,598,224) Constitutioner\n\n![text](35,269,488,335) Upsala Universitets..."
+}

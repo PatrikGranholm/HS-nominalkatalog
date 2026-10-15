@@ -1,0 +1,16 @@
+{
+ "id": "23-0301",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](502,41,914,101) Ellen Keys saml. 70-75\n\n![text](94,202,951,324) K e y, Carl Fredrik Edvin Emil (1822-1892) godsägare, politiker\n\n![text](94,377,909,607) 52 brev till och från Emil Key. Verser, tal, minnesbok och tidningsurklipp. [Se förteckning i realkatalogen. Ellen Keys samling = L 41]."
+}

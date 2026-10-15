@@ -1,0 +1,16 @@
+{
+ "id": "19-0308",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,177,403,242) Hellman, J\n\n![text](48,289,970,531) \"I ungdomens dar den vise man\". (Sammanskri- vet med stycken av Vogler och Ström.). Från Oscar I:s bibl. - i: Musikstycken, Smärre ... = S. 221."
+}

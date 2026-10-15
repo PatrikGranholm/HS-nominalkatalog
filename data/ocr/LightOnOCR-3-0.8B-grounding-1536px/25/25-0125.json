@@ -1,0 +1,16 @@
+{
+ "id": "25-0125",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](799,31,948,103) U. 161.\n\n![title](27,251,710,319) Kungl. biblioteket\n\n![text](28,377,992,621) Bagge, Albin: Läroverksprogram och kataloger. Nyköping 1883. Exemplar med av B. Lundstedt införda beteckningar, huruvida anförde arbeten finnas i Kungl. Biblioteket. 1 vol. 4:0."
+}

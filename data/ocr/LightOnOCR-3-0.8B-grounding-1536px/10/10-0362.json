@@ -1,0 +1,16 @@
+{
+ "id": "10-0362",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](64,169,826,236) Dumas, Alexander (1803-70) fra. förf.\n\n![text](68,286,459,343) \"De tre musketörerna\"\n\n![text](65,401,999,513) Se: Molander, Harald: tryckt tidskrift över Alexander Dumas d.ä.: \"De tre musketörerna\""
+}

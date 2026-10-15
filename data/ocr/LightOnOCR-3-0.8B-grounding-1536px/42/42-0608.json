@@ -1,0 +1,16 @@
+{
+ "id": "42-0608",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](803,16,953,92) B. 601.\n\n![text](29,240,385,307) Skråväsen\n\n![text](25,347,929,476) Murmästarnes Skrå 1487, med tilläggspunkter, stadfästade af magistraten 1601."
+}

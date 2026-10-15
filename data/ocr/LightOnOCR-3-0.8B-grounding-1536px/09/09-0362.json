@@ -1,0 +1,16 @@
+{
+ "id": "09-0362",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,171,618,237) D a l s härad, Östergötland\n\n![text](44,284,959,467) Bref från Hakon Ivarsson i Kalfvestad.1437. - 1 blad, 4:o. Afskrift. i: Broemans samlingar.6. = M. 10:6."
+}

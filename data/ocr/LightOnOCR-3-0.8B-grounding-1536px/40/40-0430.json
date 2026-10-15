@@ -1,0 +1,16 @@
+{
+ "id": "40-0430",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](31,181,683,327) [S c h a r p , Lotten f. Stenberg (1838-1908)]\n\n![text](50,377,755,441) Papper rörande Lotten Scharps stärbhus\n\n![text](176,461,427,526) i: Ep. C 8:16"
+}

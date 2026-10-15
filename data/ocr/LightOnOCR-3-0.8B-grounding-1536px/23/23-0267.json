@@ -1,0 +1,16 @@
+{
+ "id": "23-0267",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](542,31,938,95) Ellen Keys saml. 68:2\n\n![text](79,195,940,379) K e y, Ellen Karolina Sofia (1849-1926) förf:a Manuskript av Ellen Key om Karl XII, 1 st."
+}

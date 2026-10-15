@@ -1,0 +1,16 @@
+{
+ "id": "33-0215",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](488,56,874,129) Vp 11d:1999/2000:11\n\n![text](268,229,741,299) Norén, Lars (1944- )\n\n![text](270,354,538,416) Skuggpojkarna\n\n![text](272,629,868,754) Duplic. pjäsmanus, Stockholms Stadsteater\n\n![image](474,830,546,948) black circular stamp with vertical white line"
+}

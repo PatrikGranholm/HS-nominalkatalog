@@ -1,0 +1,16 @@
+{
+ "id": "25-0099",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](817,31,966,107) U. 133.\n\n![title](22,247,707,317) Kungl. biblioteket\n\n![text](26,374,984,671) Förteckning öfver Handskrifter uti skåpen E130: 1-31:4. i Kungl. biblioteket. Upprättad av Lorenzo Hammarsköld, upptar omkr. 200 handskrifter, uppställda utan realindelning i nedersta galleriet (E)."
+}

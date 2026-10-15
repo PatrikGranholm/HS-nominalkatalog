@@ -1,0 +1,16 @@
+{
+ "id": "42-0196",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](27,247,340,317) S i n i u s , N\n\n![text](29,362,1000,490) Se: Rosén, J., Vestigia veterum poetarum Latino- rum ... R. 19."
+}

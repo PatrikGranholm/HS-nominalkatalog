@@ -1,0 +1,16 @@
+{
+ "id": "28-0549",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  950
+ ],
+ "text": "![text](42,114,916,168) Lindö säteri, Runtuna socken, Södermanland\n\n![text](42,221,619,274) Handlingar rörande Lindö säteri\n\n![text](227,330,399,388) i: L 92:4"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0457",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](133,101,546,155) Johannes Baptista Donius\n\n![text](131,207,407,276) se Huseby 28 [A]"
+}

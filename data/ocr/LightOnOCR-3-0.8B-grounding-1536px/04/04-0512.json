@@ -1,0 +1,16 @@
+{
+ "id": "04-0512",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.98,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](757,0,999,75) A.987a (nr 40)\n\n![title](44,249,375,307) Betänkande\n\n![text](44,414,996,714) [Prästerskapets betänkande] uti warande comitiis 1634... uppå denna wichtige frågan: Om en christen med godt samwet kan begiera ... at öppna sina dödas grifter ... förmenandes ig derigenom någon tröst och hugnat at hafwa, uti sin hiertans stora sorg och bedröfwelse?\n\n![image](464,801,534,929) black circular stamp with vertical black stripe"
+}

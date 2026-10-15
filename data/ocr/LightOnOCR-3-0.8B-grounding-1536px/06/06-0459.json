@@ -1,0 +1,16 @@
+{
+ "id": "06-0459",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/459",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](62,237,618,295) Brinkman, Carl Gustaf von\n\n![text](62,404,999,531) Dikt till fru Waldén (\"Blomsterkransen - till fru W.\"), 1847,\n\n![text](305,577,951,642) i Warburgs autografsaml. (R. 34: 143)."
+}

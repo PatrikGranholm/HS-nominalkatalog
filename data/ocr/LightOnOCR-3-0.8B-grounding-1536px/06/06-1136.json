@@ -1,0 +1,16 @@
+{
+ "id": "06-1136",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](814,48,973,118) R 34:164\n\n![text](16,142,856,230) [Börjesson, Johan (1790-1866), förf.]\n\n![text](31,269,501,337) Warburg, Karl (1852-1918)\n\n![text](31,331,818,397) Föreläsning vid Göteborgs högskola år 1890"
+}

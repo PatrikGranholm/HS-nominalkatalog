@@ -1,0 +1,16 @@
+{
+ "id": "02-0604",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](42,222,276,287) Arvika\n\n![text](46,327,863,510) Läroverkskataloger 1879-87, spr. term. i : Läroverkskataloger insända af rektorerna."
+}

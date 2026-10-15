@@ -1,0 +1,16 @@
+{
+ "id": "18-0303",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](770,29,918,96) B. 535.\n\n![text](39,181,438,250) H a n d l i n g a r\n\n![text](40,293,882,419) Handlingar angående skattläggningsmetoden för Skaraborgs län.- 4:0."
+}

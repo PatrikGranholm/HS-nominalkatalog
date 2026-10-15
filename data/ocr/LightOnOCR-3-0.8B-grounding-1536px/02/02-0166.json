@@ -1,0 +1,16 @@
+{
+ "id": "02-0166",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](764,12,940,94) x. 948:2\n\n![text](31,207,488,277) Angerstein, Reinhold R\n\n![text](29,318,999,450) Om handeln på Cadix. Om handeln på Lissabon. Om handeln på Ancona. 4:0."
+}

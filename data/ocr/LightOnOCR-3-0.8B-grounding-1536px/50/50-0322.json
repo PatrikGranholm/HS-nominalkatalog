@@ -1,0 +1,16 @@
+{
+ "id": "50-0322",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](21,244,500,311) Wessel, Bernardus\n\n![text](25,357,451,422) Se: Bernardus Wessel.\n\n![text](700,801,871,879) 50 321"
+}

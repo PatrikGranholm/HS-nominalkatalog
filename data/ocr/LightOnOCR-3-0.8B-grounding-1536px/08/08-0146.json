@@ -1,0 +1,16 @@
+{
+ "id": "08-0146",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](53,127,944,248) C o i j e t, Gustaf Vilhelm (1678-1730) general-major, vice landshövding\n\n![text](53,294,296,356) Autograf 1717\n\n![text](109,409,405,468) i: Autografsaml."
+}

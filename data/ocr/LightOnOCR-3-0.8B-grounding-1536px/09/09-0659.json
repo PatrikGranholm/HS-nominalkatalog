@@ -1,0 +1,16 @@
+{
+ "id": "09-0659",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/659",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](798,21,962,90) I.d. 13.\n\n![text](44,207,955,381) [De la Gardie, Magnus Gabriel, (1622-86), Grefve, Rikskanslär.]\n\n![text](42,406,983,766) Handlingar rörande rikskanslären M- G- D-, samlade och delvis skrifna af G.Benzelstierna: Kort och enfallig remonstration; Vindiciae veritatis; Vidlyking millum...M. G. D- og Baldurs en goda; Svar till hertigen af Beueren som utmanat D- på duell, m.m. - Afskr. 4:o."
+}

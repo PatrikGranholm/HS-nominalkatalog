@@ -1,0 +1,16 @@
+{
+ "id": "12-0612",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](55,108,466,183) [von Essen, Siri]\n\n![text](71,223,413,280) Diverse biografica\n\n![text](148,334,519,396) i: SgKB: SMIRNOFF, 3."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0295",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](574,40,879,110) Vp 11e:1988/89:5\n\n![text](57,152,638,220) Göthe, Staffan (1944- )\n\n![text](56,272,411,332) En uppstoppad hund.\n\n![text](55,381,985,440) Pjäshäfte Stockholms Stadsteater spelåret 1988/89.\n\n![text](56,440,229,507) [Duplic.]"
+}

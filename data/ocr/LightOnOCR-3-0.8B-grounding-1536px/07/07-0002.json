@@ -1,0 +1,16 @@
+{
+ "id": "07-0002",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 15.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](40,98,943,162) C-handskrifter som inordnats bland Islandica\n\n![table](37,188,983,822) <table>\n  <tr>\n    <td>C.1= Isl.perg. fol.10</td>\n    <td>C.12= Isl.papp.4:0 67</td>\n  </tr>\n  <tr>\n    <td>C.2= \" \" 4:0 25</td>\n    <td>C.13= Isl. \" 4:0 68</td>\n  </tr>\n  <tr>\n    <td>C.3= \" \" 4:0 26</td>\n    <td>C.14= \" perg.fol.11</td>\n  </tr>\n  <tr>\n    <td>C.4= \" \" 4:0 27</td>\n    <td>C.15= \" \" 4:0 28</td>\n  </tr>\n  <tr>\n    <td>C.5= \" \" 8:0 6</td>\n    <td>C.16= \" \" \" 29</td>\n  </tr>\n  <tr>\n    <td>C.6= \" \" \" 7</td>\n    <td>C.17= \" \" \" 30</td>\n  </tr>\n  <tr>\n    <td>C.7= \" \" \" 8</td>\n    <td>C.18= \" \" \" 31</td>\n  </tr>\n  <tr>\n    <td>C.8= \" \" \" 9</td>\n    <td>C.19= \" \" \" 32</td>\n  </tr>\n  <tr>\n    <td>C.9= \" papp. fol.112</td>\n    <td>C.20= \" \" \" 33</td>\n  </tr>\n  <tr>\n    <td>C.10= \" \" 4:0 65</td>\n    <td>C.21= \" \" \" 34</td>\n  </tr>\n  <tr>\n    <td>C.11= \" \" \" 66</td>\n    <td>C.22= \" \" \" 35.</td>\n  </tr>\n</table>"
+}

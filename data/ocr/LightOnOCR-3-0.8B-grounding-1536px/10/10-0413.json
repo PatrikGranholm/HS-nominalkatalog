@@ -1,0 +1,16 @@
+{
+ "id": "10-0413",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,154,458,224) D u v a l l , Gustaf\n\n![text](42,266,985,344) Se: Lånehandlingar...från 1670-1699. = X.429."
+}

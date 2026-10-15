@@ -1,0 +1,16 @@
+{
+ "id": "45-0714",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](20,234,600,311) [Sturlason, Snorre]\n\n![text](22,357,999,481) Se: Benzelstjerna, G., Om Snorre Sturleson och konungasagorna. Engestr. B.III.2.3.(N:o 4).\n\n![text](705,804,874,880) 45 711"
+}

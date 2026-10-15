@@ -1,0 +1,16 @@
+{
+ "id": "37-0226",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,24,949,103) $\\times$ D. 979.\n\n![text](26,248,688,327) Rappolt, Bengt och Thomas\n\n![text](26,366,992,551) Utdrag ur bröderna kaptenerna Bengt och Thomas Rappolts brefvexling sinsemellan och med hemma-varande anförvandter under kriget 1789-90."
+}

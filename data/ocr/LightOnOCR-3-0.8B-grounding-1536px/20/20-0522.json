@@ -1,0 +1,16 @@
+{
+ "id": "20-0522",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,187,698,267) Hypolyte och Julie.\n\n![text](42,298,922,379) Se: Aulnoy, Marie Catherine d' = Vr. 17."
+}

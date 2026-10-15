@@ -1,0 +1,16 @@
+{
+ "id": "42-0247",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](744,29,877,107) M. 9 b\n\n![text](37,166,974,292) Siwertz, [Per] Sigfrid (1882- ) författare\n\n![text](37,312,972,490) Stränder och människor. - Maskinskrivet tryckmanuskript för Svenska turistföreningens årsskrift 1958. - 9 bl.\n\n![footer](35,831,185,912) 1958/14"
+}

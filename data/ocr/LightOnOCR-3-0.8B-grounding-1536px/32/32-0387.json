@@ -1,0 +1,16 @@
+{
+ "id": "32-0387",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](11,66,831,199) [ Neovius, Theodor Fabian (1833-1886)] lektor\n\n![text](48,247,257,306) Biographica\n\n![text](102,413,291,474) i: L 89:19"
+}

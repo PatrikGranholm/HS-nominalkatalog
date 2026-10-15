@@ -1,0 +1,16 @@
+{
+ "id": "06-0730",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](40,183,414,261) [B r å w a l l a ]\n\n![text](40,288,924,541) Se: Rudebeck, P., Brawalla moderplatz uti Cronebergs lähn. Gahm Persson, S.L., Samlingar om Småland och Öland.1.Nr.7. - M. 102."
+}

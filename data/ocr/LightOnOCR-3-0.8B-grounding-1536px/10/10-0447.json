@@ -1,0 +1,16 @@
+{
+ "id": "10-0447",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](550,27,981,97) Överl. till Krigsark.\n\n![text](40,157,620,222) D ö b e l n , Georg Carl von\n\n![text](43,272,292,331) Verser öfver\n\n![text](103,328,979,390) i: G.v.Döeln.: Anteckningar, anföranden..."
+}

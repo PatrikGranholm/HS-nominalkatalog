@@ -1,0 +1,16 @@
+{
+ "id": "01-0516",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](835,71,925,140) A.2.\n\n![text](40,240,594,306) Alanus de Rupe.\n\n![text](42,350,944,540) Jungfru Marie psaltare. Vadstenahandskrift från 1534. Svensk övers. av [Johannes Mathaei ?]. Perg. 1 Vol. Fol."
+}

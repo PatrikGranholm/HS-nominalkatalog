@@ -1,0 +1,16 @@
+{
+ "id": "04-0080",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,128,968,312) Bergenstråhle, Claes Gabriel (1787-1864) generaladjutant, landshövding\n\n![text](55,353,896,424) Ledighetsintyg för betjänten Gust. Helin 1830\n\n![text](112,469,411,529) i: Autografsaml."
+}

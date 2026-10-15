@@ -1,0 +1,16 @@
+{
+ "id": "38-0484",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](606,13,896,80) Kempes autogr.\n\n![text](31,232,814,361) Rosenblad, Mathias (1758–1847) just.-statsminister\n\n![text](30,403,958,528) Note [ang.boktr. fru Fought, 12 jan.1807].8:o. 1 bl."
+}

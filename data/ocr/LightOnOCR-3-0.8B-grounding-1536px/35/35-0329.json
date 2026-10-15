@@ -1,0 +1,16 @@
+{
+ "id": "35-0329",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](803,24,935,102) H. 39.\n\n![text](26,242,670,310) Peringskiöld, Johan\n\n![text](29,355,911,480) Ättartal för Svea och Götha konunga-hus ... 1725. Orig. Fol."
+}

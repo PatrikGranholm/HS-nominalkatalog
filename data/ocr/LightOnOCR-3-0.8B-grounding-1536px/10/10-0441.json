@@ -1,0 +1,16 @@
+{
+ "id": "10-0441",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](212,251,742,322) Dädesjö socken, Kronob.län.\n\n![text](211,357,498,433) F.h.8. avd.34."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0461",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,148,766,209) Cronhielm, Pauline, g. Westdahl\n\n![text](76,324,714,381) Se Westdahl, Pauline, f. Cronhielm"
+}

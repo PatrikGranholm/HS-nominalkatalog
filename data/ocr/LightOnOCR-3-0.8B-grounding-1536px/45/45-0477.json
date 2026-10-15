@@ -1,0 +1,16 @@
+{
+ "id": "45-0477",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](566,14,790,74) SgK Bdoss.: 1\n\n![text](116,87,670,161) S t r i n d b e r g, August\n\n![text](116,174,750,356) Deutsche Malerzeitung die Mappe nr 37 och nr 38, 1907 bockar gjorda av Stringberg\n\n![page_number](701,803,875,881) 45 475"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0300",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](761,25,994,90) R 34:160:1-2\n\n![text](40,116,766,202) [S j ö b e r g, Erik (1794-1828), förf.]\n\n![text](38,240,504,307) Warburg, Karl (1852-1918)\n\n![text](37,300,857,372) Föreläsningar vid Göteborgs högskola år 1889"
+}

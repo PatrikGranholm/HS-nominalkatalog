@@ -1,0 +1,16 @@
+{
+ "id": "36-0041",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](720,29,966,101) Vu. 27: 1-5.\n\n![title](20,247,259,316) Pièces\n\n![text](24,364,951,601) en vers et en prose, critiques et satiriques sur le gouvernement de la France, pour servir à l'histoire du temps. V Tomes. Drottningholms Bibl. Kat. N. 48."
+}

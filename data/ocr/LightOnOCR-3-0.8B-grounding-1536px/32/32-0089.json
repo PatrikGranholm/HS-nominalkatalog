@@ -1,0 +1,16 @@
+{
+ "id": "32-0089",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](38,109,397,167) Musiklivet\n\n![text](41,221,227,281) 1620-t. f.\n\n![text](40,339,499,398) Ahnlund, Nils, excerpter.\n\n![text](94,451,284,514) i: L 69:44"
+}

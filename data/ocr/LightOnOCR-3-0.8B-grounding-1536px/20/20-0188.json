@@ -1,0 +1,16 @@
+{
+ "id": "20-0188",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](775,24,922,92) U. 311.\n\n![text](42,181,718,247) Horn, Adam (f.1717, d.1778).\n\n![text](44,294,909,416) Catalogue öfver mine musicalier, börjad år 1772.- 1 Vol. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0675",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/675",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,15,964,102) Ib 68:2-3\n\n![text](63,127,924,206) Brunius, Carl Georg (1792–1869)\n\n![text](66,247,922,321) Anteckningar rörande byggnadsuppdrag. 1–2."
+}

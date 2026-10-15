@@ -1,0 +1,16 @@
+{
+ "id": "51-0255",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](740,18,929,94) I. v. 28.\n\n![text](22,237,501,307) Wolters, Abraham\n\n![text](24,351,722,422) Resealbum 1696-98. Orig. Tv. 12:0.\n\n![text](701,801,875,877) 51 254"
+}

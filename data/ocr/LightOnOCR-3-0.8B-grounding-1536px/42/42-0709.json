@@ -1,0 +1,16 @@
+{
+ "id": "42-0709",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](150,252,962,324) Skäldinge (Skyllinge) socken, Söderm.län.\n\n![text](149,361,516,434) F.h.6. avd.40,106.\n\n![text](149,479,314,548) F.1.9:2.\n\n![text](148,590,535,666) F.1.5:5 bl.6,7,8,9."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0740",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/740",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](32,224,935,349) [B r ä n d s t r ö m, Elsa, g. Ulich (1888-1948)] filantrop\n\n![text](31,406,975,636) Se: Björkman-Goldschmidt, Elsa, Brev till Mia Leche Löfgren, 15 st., 1940-62 & odat. samt bilagor bl.a. en artikel om Elsa Brändström skriven av en amerikanska.\n\n![text](437,637,607,694) i: L 54:7\n\n![image](465,827,537,943) black circle with vertical gray line inside"
+}

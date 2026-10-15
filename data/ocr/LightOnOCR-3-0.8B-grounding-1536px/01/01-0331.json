@@ -1,0 +1,16 @@
+{
+ "id": "01-0331",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,217,727,293) [Adolf Johan, pfalzgreve]\n\n![text](27,333,985,521) Til hertig Adolph Johan at han intet [kan] eller bör undandraga sig Sweriges jurisdiction... 6 febr. 1685.\n\n![text](353,507,883,575) Engestr. B.II.1.6.(nr 92).\n\n![text](12,620,300,692) [Annan avskr.]\n\n![text](353,745,905,819) Engestr. B.II.1.12.(nr 42)."
+}

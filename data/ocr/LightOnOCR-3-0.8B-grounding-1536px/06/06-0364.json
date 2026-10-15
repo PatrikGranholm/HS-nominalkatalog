@@ -1,0 +1,16 @@
+{
+ "id": "06-0364",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](738,29,926,102) F.1. 4 b.\n\n![text](46,189,481,254) Brenner, Elias\n\n![text](48,303,985,427) Grafstenar ritade af Leiz och Brenner,1669-70. - 374 bl., 4:0. Orig."
+}

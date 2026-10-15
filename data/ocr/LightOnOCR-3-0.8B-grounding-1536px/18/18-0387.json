@@ -1,0 +1,16 @@
+{
+ "id": "18-0387",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](781,29,990,98) V.f.113 a.\n\n![text](46,197,464,267) Hansson, Ola\n\n![text](47,306,968,431) Ur min dagbok. I, V-XI, XIII-XVII. Egenhänd. manuskr. -"
+}

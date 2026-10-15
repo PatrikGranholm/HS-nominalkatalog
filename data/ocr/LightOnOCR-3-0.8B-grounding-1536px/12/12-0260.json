@@ -1,0 +1,16 @@
+{
+ "id": "12-0260",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](783,39,951,111) I.s. 31.\n\n![text](46,162,629,240) E n g e s t r ö m , Lars von\n\n![text](44,277,907,418) Anteckningar rörande rikskanslären grefve Fredrik Sparre (1731-1803). - Orig. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0676",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/676",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](755,10,961,75) i: Vt.128.\n\n![text](44,177,698,244) Go ther , Abraham , notarie\n\n![text](42,292,948,417) Verser vid hans bröllop 1751 med Anna Magdalena Strangh.-"
+}

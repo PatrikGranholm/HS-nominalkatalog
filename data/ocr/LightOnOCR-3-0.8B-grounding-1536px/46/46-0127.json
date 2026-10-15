@@ -1,0 +1,16 @@
+{
+ "id": "46-0127",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](670,61,879,124) X 220:1-21\n\n![title](57,252,674,314) Svensk tidskrift\n\n![text](56,361,959,656) Svensk tidskrift. Utg. af Eli F. Heckscher och Gösta Bagge. Årg. 1 (1911)-20 (1930) & Systematisk innehållsförteckning 1911-1922. (E.F. Heckschers exemplar med upplysn.om författarskapet till anonyma artiklar.) 21 bd.\n\n![text](703,807,874,881) 921 9b"
+}

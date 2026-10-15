@@ -1,0 +1,16 @@
+{
+ "id": "11-0178",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](25,202,444,292) Eggeby (Uppl.)\n\n![text](27,318,974,510) Se: [Deppen, S.v.], Drottning Kristinas stadfästelse 24 okt. 1646 ... på ... åtta gårdar i Eggeby ... Engestr. B.I.1.1.(nr 95)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0367",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/367",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](781,13,951,106) $\\times A. 741.$\n\n![text](22,242,399,312) U g g l a , Petrus\n\n![text](22,354,974,536) Arma och usle syndares aldrasäkraste och bästa hemvist ... predikan på tredje dag jul 1736. 1 vol. 4:0.\n\n![footer](705,804,875,874) 998 87"
+}

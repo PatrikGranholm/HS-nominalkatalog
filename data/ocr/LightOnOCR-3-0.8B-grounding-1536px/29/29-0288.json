@@ -1,0 +1,16 @@
+{
+ "id": "29-0288",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,241,675,306) Lundby socken, Skarab.län.\n\n![text](164,354,512,418) Se: Norra Lundby."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0449",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](155,225,687,294) Värings socken, Skarab.län.\n\n![text](153,337,444,411) F.h.9. avd.30.\n\n![page_number](696,801,866,881) 51 448"
+}

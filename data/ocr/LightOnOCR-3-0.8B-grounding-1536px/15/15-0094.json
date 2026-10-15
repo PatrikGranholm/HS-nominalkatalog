@@ -1,0 +1,16 @@
+{
+ "id": "15-0094",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/94",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](707,25,883,102) U. 372 d\n\n![text](38,196,981,322) Garantiföreningen för svenska bokhandlare\n\n![text](37,369,920,505) Förteckning över föreningen arkiv. 29 bl. i lösbladspärm. 4:0. – Maskinskrift.\n\n![footer](36,854,188,936) 1958/45"
+}

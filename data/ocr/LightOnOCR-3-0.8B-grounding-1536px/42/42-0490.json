@@ -1,0 +1,16 @@
+{
+ "id": "42-0490",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](47,90,409,154) Skeppsbron\n\n![text](50,199,200,262) 1560-ff.\n\n![text](48,317,511,381) Ahnlund, Nils, excerpter.\n\n![text](104,431,274,494) i: L 69:1"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0245",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.77,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](814,0,914,84) Vu 36\n\n![text](29,127,512,184) Voltaire, François de\n\n![text](30,230,544,301) Oeuvres mêlées. Nouv. éd. rev.\n\n![text](29,300,137,364) T.1-5.\n\n![text](31,359,237,416) Geneve 1742.\n\n![text](917,348,975,411) 12.\n\n![text](102,468,838,584) [Dedikationsexemplar till Lovisa Ulrika med förf:s egenhändiga rättelser och tillägg.]\n\n![text](23,636,842,716) Egenh. ändr. även MfH 298 (neg.), 299 (pos.)\n\n![text](700,801,875,874) bbz LS"
+}

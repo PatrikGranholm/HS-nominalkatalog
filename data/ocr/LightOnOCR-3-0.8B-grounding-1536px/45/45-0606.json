@@ -1,0 +1,16 @@
+{
+ "id": "45-0606",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](783,27,950,109) $\\times$ D. 779.\n\n![text](27,251,448,319) S t r å l e , G H\n\n![text](27,366,931,490) Utkast till en skildring af Magnus Stenbocks fälttåg 1712 och 1713.\n\n![text](703,806,874,881) 604 57"
+}

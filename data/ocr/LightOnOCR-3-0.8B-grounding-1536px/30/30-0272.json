@@ -1,0 +1,16 @@
+{
+ "id": "30-0272",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](642,29,853,93) L 38: 20: 3\n\n![text](53,132,964,262) [Manderström, Christoffer Rutger Ludvig (1806–1873) politiker]\n\n![text](51,310,607,371) Wahlström, Lydia, Manderström."
+}

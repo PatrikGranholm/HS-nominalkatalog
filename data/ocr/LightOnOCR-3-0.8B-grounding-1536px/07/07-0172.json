@@ -1,0 +1,16 @@
+{
+ "id": "07-0172",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](46,127,603,195) Carleman, C G V\n\n![text](46,244,816,314) Handteckning i KonstnärsGillets album.\n\n![text](101,304,964,372) Se: Stockholm: KonstnärsGillet. - S. 49."
+}

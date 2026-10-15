@@ -1,0 +1,16 @@
+{
+ "id": "04-0550",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](703,22,931,87) U 387:46:1-7\n\n![text](43,227,750,284) Bibliotekskongresser\n\n![text](42,366,725,429) Världskongressen 1929. Rom - Venedig."
+}

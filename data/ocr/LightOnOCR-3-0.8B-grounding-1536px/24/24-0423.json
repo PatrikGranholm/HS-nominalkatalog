@@ -1,0 +1,16 @@
+{
+ "id": "24-0423",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.78,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,254,646,322) Kristina, sv. drottning\n\n![text](28,363,885,435) Brev till Bengt Oxenstierna 19 sept. 1680.\n\n![text](190,479,762,548) Engestr. B.I.1.1. (N:o 121)."
+}

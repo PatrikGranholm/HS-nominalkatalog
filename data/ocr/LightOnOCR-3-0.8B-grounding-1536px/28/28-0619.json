@@ -1,0 +1,16 @@
+{
+ "id": "28-0619",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](19,122,525,193) [L i n n é, Carl von, d.ä.]\n\n![text](24,227,744,301) \"Linné\", dikt av Edvard Fredin [odat.].\n\n![text](76,347,369,405) i: Ep. H 16 a:5"
+}

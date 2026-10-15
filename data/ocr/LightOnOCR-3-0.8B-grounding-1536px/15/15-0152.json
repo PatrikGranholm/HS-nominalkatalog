@@ -1,0 +1,16 @@
+{
+ "id": "15-0152",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](657,15,991,250) SGRB:2002/62 pt\n\n![text](73,82,483,217) PAUL GAUGUIN\n\n![text](70,277,949,767) Vente de Tableaux et Dessins par Paul Gauguin [...]. Hôtel des Ventes [...]. 1895"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0098",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](777,33,924,101) S. 2 a.\n\n![text](25,246,999,316) Silverkammaren på Stockholms slott\n\n![text](27,364,948,600) Inventarium över silverkammaren på Stockholms slott, uppsatt troligen år 1607 av prinsessan Sofia, g.m. hertigen av Sachsen-Lauenburg. Ett ark fol., inl. i konvolut."
+}

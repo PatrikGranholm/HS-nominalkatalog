@@ -1,0 +1,16 @@
+{
+ "id": "03-0709",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](24,232,703,304) Benzelsjerna, Gustaf\n\n![text](25,341,992,590) Blandade [Omsl.: Hwarjehanda mäst historiska] anteckningar til svenska historien. 4:o. [Innehåller uteslutande excerpter och smärre notiser, ordnade i vissa grupper.]\n\n![text](148,627,553,704) Engestr. B.III.2.18."
+}

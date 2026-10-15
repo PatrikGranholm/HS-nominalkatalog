@@ -1,0 +1,16 @@
+{
+ "id": "04-0098",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,224,540,290) Bergeström, Hans\n\n![text](25,336,920,463) [Biographie öfver Samuel Johansson Alander, död 1772]. 5 bl. fol.\n\n![text](66,511,920,630) i: Samf:s Pro fide et christianismo arkiv, 18:4:24.\n\n![text](62,679,966,884) [i omarb. form: Lector Samuel Alnanders lef- werne ... i: Tidningar utg. i Lund 1773, nr 13-15.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0625",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](33,82,938,209) [Karl Knutsson (1408 el. 1409 - 1470) svensk konung]\n\n![text](33,202,494,264) Ahnlund, Nils, excerpter.\n\n![text](88,317,295,381) i: L 69:119"
+}

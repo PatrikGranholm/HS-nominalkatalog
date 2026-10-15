@@ -1,0 +1,16 @@
+{
+ "id": "20-0417",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](107,166,400,236) Husaby-Ärnevi.\n\n![text](131,279,558,348) Se: Vidbo sid. 121-151."
+}

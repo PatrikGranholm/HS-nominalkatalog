@@ -1,0 +1,16 @@
+{
+ "id": "33-0185",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](722,72,972,154) i: V.s. 143.\n\n![text](25,252,383,319) Nordfors\n\n![text](25,354,628,432) [Verser av N-.] Vid en graf.-"
+}

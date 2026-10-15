@@ -1,0 +1,16 @@
+{
+ "id": "35-0331",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](30,247,674,317) Peringskiöld, Johan\n\n![text](34,362,953,486) Se: Hadorph & P., Collectanea Epitaphiorum. F. 1. 6."
+}

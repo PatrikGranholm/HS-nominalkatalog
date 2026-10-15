@@ -1,0 +1,16 @@
+{
+ "id": "05-0600",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.66,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](48,110,405,192) [Bolijn, Nils]\n\n![text](46,227,994,345) Buddenbrock, Henrik Magnus von (1685-1743) general-löjtnant\n\n![text](41,402,992,642) Resepass för skepparen Erich Uddman, skepparen Nils Elingius, borgaren Nils Bolijn, Anders Bruggman, Hans Hindersson och Johan Hansson, undertecknat av H.M. von Buddenbrock 1721\n\n![text](96,688,393,750) i: Autografsaml."
+}

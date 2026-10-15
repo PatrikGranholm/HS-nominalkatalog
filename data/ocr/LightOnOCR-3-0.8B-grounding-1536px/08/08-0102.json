@@ -1,0 +1,16 @@
+{
+ "id": "08-0102",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](770,45,957,115) i: S. 27.\n\n![text](38,174,270,241) C o c h i n\n\n![text](37,274,812,357) Extrait des ouvrages [imprimés] de C-."
+}

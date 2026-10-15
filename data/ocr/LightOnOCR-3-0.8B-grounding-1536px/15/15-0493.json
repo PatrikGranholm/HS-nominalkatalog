@@ -1,0 +1,16 @@
+{
+ "id": "15-0493",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/493",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](212,254,783,322) Gillberga söcken, Söderm.län.\n\n![text](212,364,518,431) F.h.6. avd.106.\n\n![text](211,477,377,545) F.1.9:2.\n\n![text](211,586,518,660) F.1.5:6. bl.42."
+}

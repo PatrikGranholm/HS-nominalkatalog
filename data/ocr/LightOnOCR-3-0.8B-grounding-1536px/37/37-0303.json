@@ -1,0 +1,16 @@
+{
+ "id": "37-0303",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.98,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](48,128,568,196) [R e d e k e n, CGV, kapten]\n\n![text](46,241,997,307) Beck-Friis, Corfitz Ludvig (1724-1798) generalmajor\n\n![text](46,356,939,531) \"Uträkning på 3:e Quartalets Inquartering wid Kongl. Lifgardet och Herr Capitaine CGV Redekens Compagnie\", 1748\n\n![text](103,588,399,642) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0221",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,248,444,313) N o r e u s , Olavus\n\n![text](31,356,988,484) Se: Acrel, J.G.: Dissertatio de catarrho. 1797. X. 40."
+}

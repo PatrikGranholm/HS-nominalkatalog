@@ -1,0 +1,16 @@
+{
+ "id": "02-0519",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](768,41,938,113) * A.438.\n\n![text](22,217,496,282) Arnold, Gottfried\n\n![text](22,327,874,452) Några utdrag af Gottfried Arnolds tractat, kallad villo- och afvägar. 8:0. 619 s."
+}

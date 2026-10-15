@@ -1,0 +1,16 @@
+{
+ "id": "16-0531",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.34,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](748,6,998,84) * D.969:1-6.\n\n![title](42,187,374,252) Gustaf III\n\n![text](40,303,938,604) Historisk Almanach, Hof-Calender samt Stockholms Stads Calender 1782, 1783, 1786, 1788, 1792 (Civil och krigscalender 1792), delvis interfolierade och försedda med egenhändiga anteckningar af konung Gustaf III. -\n\n![image](462,838,533,958) circular stamp with vertical black and white stripes"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0010",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](588,47,891,116) Vp 11d:1987/88:3\n\n![text](67,154,704,230) Dagerman, Stig (1923–1954)\n\n![text](70,277,316,334) Den dödsdömde\n\n![text](70,729,906,799) Pjäshäfte Dramaten spelåret 1987/88 [Duplic.]"
+}

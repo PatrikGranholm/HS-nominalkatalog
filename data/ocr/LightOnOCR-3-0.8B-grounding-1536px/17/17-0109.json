@@ -1,0 +1,16 @@
+{
+ "id": "17-0109",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,157,907,275) Gyllenstierna, Görvel Abrams-dotter.\n\n![text](48,307,357,371) Se: Ulfstand. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0083",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.2,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](11,165,862,239) # Nordiska Sjuårskrigen\n\n![text](12,282,999,517) En sand och warhafttig Historia om den langvarende Krig og feyde som sig begiffuit haffuer oc bestandit i mange aar emellom Danmark och Sverrige. Folio. K. 2.\n\n![text](12,512,994,631) En Historie af Syvaarskrigen imellem Danmark og Sverrige, paa Tydk. Folio. K. 8.\n\n![text](12,627,979,870) Vera & brevis expositio causarum quibus Ser. Princeps Fredericus II ad propulsandam Suecia Regis Erici vim atque injuriam juste & necessario fuit adductus. K.17."
+}

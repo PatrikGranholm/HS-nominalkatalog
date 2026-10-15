@@ -1,0 +1,16 @@
+{
+ "id": "07-0446",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](810,27,957,94) I.c. 5.\n\n![text](37,168,955,284) Cederhielm, Carl Gustaf (1694-1740) kammarherre\n\n![text](35,317,998,500) Berättelse om den förtreteliga händelsen jag råkat uti med herr Dahlin. Dat. Paris d.15 April 1740. Afskrift. - 4:0."
+}

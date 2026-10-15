@@ -1,0 +1,16 @@
+{
+ "id": "16-0324",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](814,27,964,103) Vo. 18.\n\n![text](40,157,511,229) Gröna Rutan.\n\n![text](39,274,918,403) Handlingar rörande sälskapet G- R- . - Fol. 1 bl."
+}

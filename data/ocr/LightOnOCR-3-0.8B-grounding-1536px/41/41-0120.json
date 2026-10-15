@@ -1,0 +1,16 @@
+{
+ "id": "41-0120",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](698,57,907,119) I s 11:2:25\n\n![text](64,128,961,262) S c h o l a n d e r, F redrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](68,318,940,434) Konstakademien i Stockholm för femtio år sedan. 4 bl. fol."
+}

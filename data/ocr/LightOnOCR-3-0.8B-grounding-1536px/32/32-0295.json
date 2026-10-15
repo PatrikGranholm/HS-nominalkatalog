@@ -1,0 +1,16 @@
+{
+ "id": "32-0295",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,222,781,293) Namnlösa sällskapet\n\n![text](44,339,877,414) Se: Gödecke, P.A., Efterlämnade papper... [Jfr. realkat.]\n\n![text](507,457,716,524) L.18:4g-i."
+}

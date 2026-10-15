@@ -1,0 +1,16 @@
+{
+ "id": "33-0080",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](766,11,957,71) L 55:42-43\n\n![text](27,125,753,182) N o r d i s k a folkhögskolan i Genève\n\n![text](27,240,992,413) Div. oregistr. brev & anteckningar; ms till artikel Nordiska folkhögskolan i Genève; protokoll (i: Kers- tin Hesselgrens efterlämnade papper)"
+}

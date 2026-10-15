@@ -1,0 +1,16 @@
+{
+ "id": "13-0433",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](54,94,303,154) Finland\n\n![text](56,207,279,267) Reseentryck.\n\n![text](56,321,518,381) Ahnlund, Nils, excerpter.\n\n![text](112,433,301,495) i: L 69:67"
+}

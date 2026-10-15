@@ -1,0 +1,16 @@
+{
+ "id": "31-0155",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](757,33,946,109) Ep. M. 7.\n\n![text](27,252,686,318) M e n n a n d e r , Carl Fredrik\n\n![text](28,364,969,488) Register till C.F. Mennanders och C.F. Fredenheims brevväxlingar."
+}

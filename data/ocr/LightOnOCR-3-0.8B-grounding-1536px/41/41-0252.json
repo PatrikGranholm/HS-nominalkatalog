@@ -1,0 +1,16 @@
+{
+ "id": "41-0252",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](783,19,992,94) 1: Vt.128.\n\n![text](25,237,977,317) [S c h u l l s t r ö m , Anna Rosina Wastring]\n\n![text](25,352,600,431) Verser vid hennes graf 1734."
+}

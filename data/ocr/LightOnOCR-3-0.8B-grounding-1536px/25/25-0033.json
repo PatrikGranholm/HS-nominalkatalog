@@ -1,0 +1,16 @@
+{
+ "id": "25-0033",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](762,31,987,92) i:H.10c:49.\n\n![text](49,251,762,324) [K u l l b e r g, Herman Engelbert]\n\n![text](47,368,964,490) Rörande lögnaren och skojaren H- E- K- , för vilken jag varit tillförordnad förmyndare...\n\n![image](467,811,540,935) black circular stamp with vertical white line"
+}

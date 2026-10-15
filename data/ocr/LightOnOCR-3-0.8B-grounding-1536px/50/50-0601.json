@@ -1,0 +1,16 @@
+{
+ "id": "50-0601",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](37,164,208,227) Wien,\n\n![text](38,251,949,311) hjälpaktion för barnen efter första världskriget.\n\n![text](38,367,770,428) Div. papper i Ellen von Platens samling\n\n![text](132,481,394,542) i: Ep. P 10:21\n\n![footer](703,804,876,880) 665 05"
+}

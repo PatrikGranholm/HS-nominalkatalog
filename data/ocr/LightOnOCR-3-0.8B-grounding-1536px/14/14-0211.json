@@ -1,0 +1,16 @@
+{
+ "id": "14-0211",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](759,51,948,124) * D.1023.\n\n![text](48,168,644,240) [ Fredrik Adolf ]\n\n![text](46,284,969,417) Personalier öfver H. K. H. hertigen af Östergötland Fredrik Adolf, jemte hans ättartal.-"
+}

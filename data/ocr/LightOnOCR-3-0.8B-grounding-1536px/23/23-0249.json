@@ -1,0 +1,16 @@
+{
+ "id": "23-0249",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](705,33,931,93) L 41:80:1-13\n\n![text](27,141,746,215) K e y, Ellen Karolina Sofia (1849-1926)\n\n![text](28,260,927,384) Almanackor och anteckningsböcker m.m. 1903, 1908, 1916, 1918-21, 1925-26."
+}

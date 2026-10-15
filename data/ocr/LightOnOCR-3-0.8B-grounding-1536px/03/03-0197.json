@@ -1,0 +1,16 @@
+{
+ "id": "03-0197",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](772,52,922,125) H.u. 1.\n\n![text](40,199,516,272) Barfod, J C\n\n![text](38,318,955,558) Anmärkningar vid det af Danska genealogiska och heraldiska sälskapet utgifna Lexicon öfver adeliga familier uti Danmark och Norrige. - Orig. Fol."
+}

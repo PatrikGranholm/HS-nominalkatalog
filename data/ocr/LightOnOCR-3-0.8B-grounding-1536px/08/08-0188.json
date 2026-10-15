@@ -1,0 +1,16 @@
+{
+ "id": "08-0188",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](831,24,962,106) P. 77.\n\n![text](42,147,398,220) Collegium\n\n![text](44,266,329,333) Philosophicum.\n\n![text](124,322,755,387) Schürer v. Waldheim Kat.Nr.95."
+}

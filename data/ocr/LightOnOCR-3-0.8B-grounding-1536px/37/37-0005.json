@@ -1,0 +1,16 @@
+{
+ "id": "37-0005",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](27,254,429,319) Psalmboken\n\n![text](29,363,968,548) Se: Tankar om psalmboken förbättring. 1776. i: Samf:s Pro fide et christianismo arkiv, 18:3:9."
+}

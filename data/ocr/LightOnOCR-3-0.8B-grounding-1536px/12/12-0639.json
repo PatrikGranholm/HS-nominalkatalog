@@ -1,0 +1,16 @@
+{
+ "id": "12-0639",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](118,79,399,137) E s t e r s bok\n\n![text](118,190,362,254) 2 st. fragment\n\n![text](117,361,261,424) Dep. 308"
+}

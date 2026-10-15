@@ -1,0 +1,16 @@
+{
+ "id": "07-0160",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](42,139,898,206) Carlberg, Johan ( -1865) byggmästare\n\n![text](42,252,899,376) Anhållan om resepass för sig, hustru och dräng 1832\n\n![text](99,428,396,484) i: Autografsaml."
+}

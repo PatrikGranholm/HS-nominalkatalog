@@ -1,0 +1,16 @@
+{
+ "id": "15-0343",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,118,911,242) [G e m n i c h, Abraham ( -1711) handelsman, kommissarie]\n\n![text](40,292,953,361) Blomhjelm, Jöran (1635-1714) fortifikationskamrer\n\n![text](41,413,818,472) Intyg för kommissarie Abraham Gennich 1695\n\n![text](96,531,394,584) i: Autografsaml."
+}

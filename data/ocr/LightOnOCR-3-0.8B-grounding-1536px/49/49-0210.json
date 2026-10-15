@@ -1,0 +1,16 @@
+{
+ "id": "49-0210",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,64,867,181) Valentin, Karl Frithiof (1853-1918) tonsättare, musikhistoriker\n\n![text](29,296,906,520) Tidningsurklipp, omfattande recensioner, musik- uppsatser m.m., i svenska och utländska tidningar, med annan författare än KV\n\n![text](344,582,570,640) I L 112:13 b\n\n![image](462,826,533,943) black circle with vertical gray stripe\n\n![text](700,801,870,875) SEZ 6b"
+}

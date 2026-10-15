@@ -1,0 +1,16 @@
+{
+ "id": "13-0756",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/756",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,171,351,237) Folkdans\n\n![text](39,282,837,354) Se: Musikkaleidoskop. - = S. 139."
+}

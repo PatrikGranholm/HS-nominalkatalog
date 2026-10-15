@@ -1,0 +1,16 @@
+{
+ "id": "08-0330",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.11,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![title](38,139,557,224) [Coquelin aîné]\n\n![text](38,257,858,381) Se: Josephson, L.O.: Tal(på franska) till Coquelin aîné. = Vf. 126."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0121",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](749,33,947,204) U. 156. Låneexp.\n\n![text](24,254,707,324) Kungl. biblioteket\n\n![text](25,384,950,564) Förteckning över Kongl. Bibliotekets samling av Franska theaterstycken. Upprättad af S. A. Hollander. 1 vol. folio."
+}

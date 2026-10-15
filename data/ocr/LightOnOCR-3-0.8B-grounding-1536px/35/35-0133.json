@@ -1,0 +1,16 @@
+{
+ "id": "35-0133",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/133",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](764,13,940,91) Depos. 45.\n\n![text](50,212,911,282) Papyrus graecus holmiensis\n\n![text](55,384,700,450) Deponerad av Vitterhetsakademien 1927."
+}

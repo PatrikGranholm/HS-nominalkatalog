@@ -1,0 +1,16 @@
+{
+ "id": "46-0459",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/459",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,242,647,311) Södermark, Olof Johan\n\n![text](27,350,598,424) Bref till C. F. Geijer 1646.\n\n![text](111,467,987,541) i: Eichhorn, Konsthist. saml. 5. I. 15.\n\n![page_number](705,804,877,883) 457 97"
+}

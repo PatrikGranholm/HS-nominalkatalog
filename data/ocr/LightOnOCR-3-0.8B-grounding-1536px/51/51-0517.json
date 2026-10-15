@@ -1,0 +1,16 @@
+{
+ "id": "51-0517",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](155,240,711,312) Västeråkers socken, Ups. län.\n\n![text](156,354,446,427) F.h. 2:269-279.\n\n![text](696,804,870,882) 51 516"
+}

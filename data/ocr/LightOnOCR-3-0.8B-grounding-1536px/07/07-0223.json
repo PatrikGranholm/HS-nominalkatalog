@@ -1,0 +1,16 @@
+{
+ "id": "07-0223",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,112,800,179) [Carlquist, Caisa, kammarjungfru]\n\n![text](40,227,766,289) Estenberg, Carl (1728-1815) hovrättsråd\n\n![text](40,344,948,578) Anhållan om resepass för sig, hustrun Christina Reiss, svågern Christian Ernst Reiss, kammarjungfrun Caisa Carlquist och drängen Anders Felzberg, 1764\n\n![text](96,634,392,687) i: Autografsaml."
+}

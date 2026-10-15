@@ -1,0 +1,16 @@
+{
+ "id": "12-0266",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,27,942,103) I.h. 5.\n\n![text](38,166,616,234) Engeström, Lars von\n\n![text](37,277,962,409) Biografiska anteckningar rörande medlemmar af grefliga ätten Hamilton. - Orig."
+}

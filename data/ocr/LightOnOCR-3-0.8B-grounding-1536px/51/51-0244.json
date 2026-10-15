@@ -1,0 +1,16 @@
+{
+ "id": "51-0244",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.98,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![header](844,3,983,79) Vu 36 a\n\n![text](25,125,509,182) Voltaire, François de\n\n![text](27,240,337,299) Oeuvres. Nouv. éd.\n\n![text](27,302,133,362) T.1-9.\n\n![text](29,362,285,417) Dresde 1748-50.\n\n![text](932,347,974,407) 8.\n\n![text](98,466,837,585) [Dedikationsexemplar till Lovisa Ulrika med förf:s egenhändiga rättelser och tillägg.]\n\n![text](24,642,344,699) Egenh. ändr. även\n\n![text](22,693,509,762) MfH 298 (neg.), 299 (pos.)\n\n![text](692,803,866,878) EbZ LS"
+}

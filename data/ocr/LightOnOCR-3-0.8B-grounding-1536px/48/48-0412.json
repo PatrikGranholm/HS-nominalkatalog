@@ -1,0 +1,16 @@
+{
+ "id": "48-0412",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](146,202,719,269) Ullervads socken, Skarab.län.\n\n![text](144,316,435,383) F.h.9. avd.10.\n\n![text](144,424,536,497) F.h.9. \" [II]:12.\n\n![page_number](831,801,883,874) 48 471"
+}

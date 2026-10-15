@@ -1,0 +1,16 @@
+{
+ "id": "51-0550",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](53,231,488,294) Västmanland\n\n![text](52,346,977,467) Se: Karlsson, K.H., Ur K.H.Karlssons samlingar...6-13.\n\n![text](400,464,646,527) X.210a:6-13.\n\n![text](696,802,870,877) 549 LG"
+}

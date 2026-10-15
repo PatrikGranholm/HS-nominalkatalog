@@ -1,0 +1,16 @@
+{
+ "id": "23-0106",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](148,235,459,299) Kastlösa kyrka.\n\n![text](150,348,335,409) Gravsten.\n\n![text](148,454,457,523) F.b. 22 sid. 42."
+}

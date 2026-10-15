@@ -1,0 +1,16 @@
+{
+ "id": "04-0043",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](27,11,931,82) 2. L.35:1-7.\n\n![text](50,242,545,307) Bergegren, Hinke\n\n![text](49,369,642,437) Ur Hinke Bergegrens papper...\n\n![list](88,451,979,581)\n6. Föredrag. [Om Guy de Maupassant, sociala och politiska frågor m.m.]\n\n![list](88,569,583,638)\n7. Diverse anteckningar.\n\n![footer](47,853,196,927) 1962/27"
+}

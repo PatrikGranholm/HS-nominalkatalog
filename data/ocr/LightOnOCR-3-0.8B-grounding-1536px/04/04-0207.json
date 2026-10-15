@@ -1,0 +1,16 @@
+{
+ "id": "04-0207",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](527,42,829,111) Vp 11d:1984/85:2\n\n![text](48,127,808,196) Bergman, Hjalmar (1883–1931) förf.\n\n![text](49,303,698,363) Ett experiment. Komedi i tre akter.\n\n![text](48,464,902,534) Pjäshäfte Dramaten spelåret 1984/85. [Duplic.]"
+}

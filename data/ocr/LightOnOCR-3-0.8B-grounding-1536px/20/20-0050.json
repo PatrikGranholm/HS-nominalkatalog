@@ -1,0 +1,16 @@
+{
+ "id": "20-0050",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](812,23,962,101) Vp. 37.\n\n![text](39,169,496,237) Holberg, Ludvig\n\n![text](41,280,983,461) Artaxerxes eller den segrande oskulden. Skådespel i 3 öppningar. Öfvers. [af C.F.Lutkie]. - Fol. 37 s. (G.III:s häbibl.Nr.119.)"
+}

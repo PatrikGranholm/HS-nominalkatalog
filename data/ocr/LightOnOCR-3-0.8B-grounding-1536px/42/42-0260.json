@@ -1,0 +1,16 @@
+{
+ "id": "42-0260",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](738,42,873,110) L 96:31\n\n![text](51,148,757,267) S i w e r t z, Per Sigfrid (1882-1970) författare\n\n![text](52,326,627,387) Ungdomsanteckningar dikter m.m.\n\n![text](50,439,612,503) Se förteckning i realkatalogen"
+}

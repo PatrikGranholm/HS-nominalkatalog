@@ -1,0 +1,16 @@
+{
+ "id": "06-0388",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](792,58,957,127) I.b. 63.\n\n![text](41,170,490,241) [Brenner, Behr]\n\n![text](38,280,940,522) Anteckningar om P- B- , som afrättades d.4 Juli 1720. Hans sista tal och flere otryckta handlingar. Utg. af P.A.Sondén. Afskr. af J.G.Collin. - 4:0."
+}

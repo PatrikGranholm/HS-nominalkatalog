@@ -1,0 +1,16 @@
+{
+ "id": "38-0414",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](719,50,875,118) L 76:4-7\n\n![text](35,146,783,210) Roos, Anna Maria (1862-1938), förf:a\n\n![text](70,264,892,466) Diverse manuskript och korrektur bl.a. till skolböckerna \"I Önnemo\" och \"Sörgården\""
+}

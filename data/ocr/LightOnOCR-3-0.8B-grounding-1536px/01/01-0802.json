@@ -1,0 +1,16 @@
+{
+ "id": "01-0802",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/802",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.44,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](29,234,382,297) Ambrosius\n\n![text](27,344,914,476) Se: Diogenes Laertii Vita translata ab A-. Va. 15"
+}

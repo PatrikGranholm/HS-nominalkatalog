@@ -1,0 +1,16 @@
+{
+ "id": "42-0670",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/670",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](164,251,292,324) Skåne.\n\n![text](162,366,977,551) F.h.9. avd. [II]:107a,118,119,120g,120h, 120i,120:1."
+}

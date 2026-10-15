@@ -1,0 +1,16 @@
+{
+ "id": "07-0113",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.82,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](39,136,576,210) C a r d o n , Oscar Birger\n\n![text](40,252,979,322) Se: Schultz, J. G.: Visa...1859. - Vf. 181."
+}

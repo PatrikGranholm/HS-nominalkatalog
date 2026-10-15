@@ -1,0 +1,16 @@
+{
+ "id": "30-0022",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,247,833,322) Magasins-direktionen\n\n![text](29,364,949,436) Se: Askelöf, J.C., Papper. 3. I.a. 30:3."
+}

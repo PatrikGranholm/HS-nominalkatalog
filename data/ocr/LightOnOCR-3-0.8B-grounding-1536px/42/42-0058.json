@@ -1,0 +1,16 @@
+{
+ "id": "42-0058",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](772,16,961,101) x. 958 a.\n\n![text](25,244,822,430) S i g m u n d t von Haldermansteten Schuldtbuech. 1531 - 1534. Fol. 1 vol."
+}

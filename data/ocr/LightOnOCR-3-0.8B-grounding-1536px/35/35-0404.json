@@ -1,0 +1,16 @@
+{
+ "id": "35-0404",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](572,43,875,115) Vp 11e:1983/84:7\n\n![text](55,151,876,224) P e r s o n , Sven Hugo (1948- ) fil.dr\n\n![text](57,267,316,333) Skottårsrevyn.\n\n![text](55,498,981,622) Pjäshäfte Stockholms Stadsteater spelåret 1983/84. [Duplic.]"
+}

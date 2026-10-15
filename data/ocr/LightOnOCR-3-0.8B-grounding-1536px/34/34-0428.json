@@ -1,0 +1,16 @@
+{
+ "id": "34-0428",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](803,31,972,106) Vf. 171.\n\n![text](27,252,788,317) Oxenstierna, Johan Gabriel\n\n![text](27,364,975,485) Recueil de vers Français. 1 h.8:o. 52 sid. Af-skrift."
+}

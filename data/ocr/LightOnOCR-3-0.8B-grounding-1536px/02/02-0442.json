@@ -1,0 +1,16 @@
+{
+ "id": "02-0442",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](40,109,358,171) Arkeologi\n\n![text](42,224,390,279) Stockholmstraktens.\n\n![text](41,341,501,399) Ahnlund, Nils, excerpter.\n\n![text](95,454,285,516) i: L 69:48"
+}

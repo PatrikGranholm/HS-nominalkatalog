@@ -1,0 +1,16 @@
+{
+ "id": "01-0714",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](18,92,988,167) [A l m q u i s t, Carl Jonas Love (1793-1866), förf.\n\n![text](17,211,486,274) Warburg, Karl (1852-1918)\n\n![text](17,272,897,388) Föreläsningar vid Göteborgs högskola år 1888-89 samt tidn,-urklipp & recensioner\n\n![text](409,444,858,572) i: R 34:146:1-16 (1888) 150 (1889)"
+}

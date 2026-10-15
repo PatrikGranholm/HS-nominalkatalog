@@ -1,0 +1,16 @@
+{
+ "id": "02-0446",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,225,766,306) [A r l b e r g, Fritz, skådespelare]\n\n![text](27,340,909,417) Se: Ekecrantz, Th., Fritz Arlberg. I.a.18a"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0464",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/464",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](774,15,946,92) * D.540.\n\n![title](41,166,295,230) Erik XIV\n\n![text](41,281,964,458) Strödda handlingar och uppsatser rörande konung Erik XIV:s historia. Afskrifter, till en del samtida. -"
+}

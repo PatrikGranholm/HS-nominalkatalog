@@ -1,0 +1,16 @@
+{
+ "id": "22-0212",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,222,722,295) \" Kalifen i Bagdad \"\n\n![text](42,338,981,529) Ur \"Califen i Bagdad\". - i: Musikstycken: Samlingar av musikstycken. = S. 184."
+}

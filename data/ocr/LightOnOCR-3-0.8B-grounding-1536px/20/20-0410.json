@@ -1,0 +1,16 @@
+{
+ "id": "20-0410",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](814,33,961,101) S. 166.\n\n![text](41,172,800,240) H ur l e b u s c h , Conrad Frideric\n\n![text](41,287,997,474) Festeggiamento Musicale per il di natile di Sua Real Maesta Ulrica Eleonora ... in Stockholm alli 23 di Gennare 1725. - 1 Vol.Avl.-4:o."
+}

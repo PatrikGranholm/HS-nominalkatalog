@@ -1,0 +1,16 @@
+{
+ "id": "49-0001",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.38,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![title](22,0,931,707) START 49 Va-Vax\n\n![text](709,801,881,877) 000 49"
+}

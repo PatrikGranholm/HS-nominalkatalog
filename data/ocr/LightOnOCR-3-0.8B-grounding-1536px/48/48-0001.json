@@ -1,0 +1,16 @@
+{
+ "id": "48-0001",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](0,0,1000,740) START 48 Tr-Uv\n\n![text](701,801,875,877) 000 48"
+}

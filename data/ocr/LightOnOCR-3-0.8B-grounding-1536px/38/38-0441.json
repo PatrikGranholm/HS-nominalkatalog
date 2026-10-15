@@ -1,0 +1,16 @@
+{
+ "id": "38-0441",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 9.35,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](766,60,939,117) L 122:1-7\n\n![text](24,140,994,201) R o s a n d e r, Erik Harald (1869-1936), kyrkoherde\n\n![text](25,230,935,346) Brev, tidningsurklipp, tryck, biographica och manuskript ur Erik Rosanders efterlämnade papper.\n\n![list](61,372,214,426)\n1. Brev.\n\n![list](26,429,860,487)\n2-3. Tidningsurklipp om och av Erik Rosander.\n\n![list](26,487,804,544)\n4-5. Böcker dedicerade till Erik Rosander.\n\n![list](61,542,342,603)\n6. Biographica.\n\n![list](61,601,324,660)\n7. Manuskript.\n\n![text](25,707,159,777) 1975/85"
+}

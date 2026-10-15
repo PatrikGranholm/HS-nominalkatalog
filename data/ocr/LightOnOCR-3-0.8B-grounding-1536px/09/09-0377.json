@@ -1,0 +1,16 @@
+{
+ "id": "09-0377",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](5,218,575,301) + Dalupproret 1743\n\n![text](56,392,925,524) Se: Lagercrantz, C.O., Tal hållit til allmogen ... 1743. (I: V.s.33 a.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0835",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/835",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](62,111,644,172) Augustinerordens\n\n![text](62,214,787,280) klosterregel (på italienska). C:a 1500.\n\n![text](120,333,255,391) i: A 72"
+}

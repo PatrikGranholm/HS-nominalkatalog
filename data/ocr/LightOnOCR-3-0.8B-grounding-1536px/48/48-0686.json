@@ -1,0 +1,16 @@
+{
+ "id": "48-0686",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](151,199,644,271) Uråsa socken, Kronob.län.\n\n![text](150,311,440,387) F.h.8. avd.23.\n\n![page_number](705,801,877,875) 589 87"
+}

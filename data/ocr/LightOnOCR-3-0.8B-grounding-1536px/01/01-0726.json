@@ -1,0 +1,16 @@
+{
+ "id": "01-0726",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/726",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](92,161,984,297) A l m q u i s t, Jonas Ulrik (1778-1823) consistorii notarie, teol.prof.\n\n![text](92,333,946,446) Intyg för Curt Fredrik Meinanader över godkänd examen, 1807\n\n![text](146,500,441,562) i: Autografsaml."
+}

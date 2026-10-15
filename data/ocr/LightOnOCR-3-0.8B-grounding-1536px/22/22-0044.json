@@ -1,0 +1,16 @@
+{
+ "id": "22-0044",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,201,594,274) Jungmarker, M. C.\n\n![text](40,318,814,449) Beskrivning över Habo pastorat. - Finnes i: Skara Stiftsbibliotek."
+}

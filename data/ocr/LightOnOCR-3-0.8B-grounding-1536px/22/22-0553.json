@@ -1,0 +1,16 @@
+{
+ "id": "22-0553",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,184,316,249) Carl XIII\n\n![text](44,296,475,361) Testamente. Afskr. -\n\n![text](185,407,637,474) = Rålamb. Fol., nr. 204."
+}

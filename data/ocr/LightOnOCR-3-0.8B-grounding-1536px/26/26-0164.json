@@ -1,0 +1,16 @@
+{
+ "id": "26-0164",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](606,11,779,72) L 95:2:19\n\n![text](48,149,738,269) Lagerkvist, Pär (1891-1974) författare\n\n![text](49,327,718,383) Gäst hos verkligheten. Sthlm 1942.\n\n![text](47,441,555,494) Med ded. till Moa Martinson\n\n![image](470,807,543,931) circular black stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0144",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/144",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,39,705,230) Fredga, Karin (1884-1972)\n\n![text](87,227,551,381) Dipl Dalcrozelare\n\n![text](748,0,998,143) L 243:1-29"
+}

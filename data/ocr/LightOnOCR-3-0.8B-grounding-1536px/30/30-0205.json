@@ -1,0 +1,16 @@
+{
+ "id": "30-0205",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](692,74,811,141) U. 193\n\n![text](96,181,843,303) Malmström, Pehr (1758–1834) Chef för Kungl. Bibl.\n\n![text](99,357,883,531) Plan till den Nya Förordningen af Kongl. Bibliotheket i Stockholm, På allernådigste Befallning wärkstäld År 1796.\n\n![text](639,580,844,640) Fol. 10 bl.\n\n![text](101,744,310,815) acc.1982/68"
+}

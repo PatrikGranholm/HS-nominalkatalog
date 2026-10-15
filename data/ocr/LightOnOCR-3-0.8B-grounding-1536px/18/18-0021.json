@@ -1,0 +1,16 @@
+{
+ "id": "18-0021",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](104,142,922,207) H a l l, Astrid Mary-Ann (Djursholm)\n\n![text](105,257,907,315) Manuskript om boktryckare Cristophe Plantin\n\n![text](235,367,701,432) i: R 58:1 (brevsamlingen)"
+}

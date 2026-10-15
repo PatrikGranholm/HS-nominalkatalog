@@ -1,0 +1,16 @@
+{
+ "id": "06-0540",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](711,51,940,116) M. 10:1-12.\n\n![text](42,157,481,224) Broeman, N R\n\n![text](124,272,816,344) Historiskt-topografiska samlingar.\n\n![text](42,357,878,771) 1-2. Ex repertorio Dipl.Dan.Dni Langebek. 3. Skilda delar av Sverige. 4. Norrköping. 5. Jönköping, m.m. 6. Östergötland i allmänhet... 7. Skåne, Halland och Blekinge. 8. Skånska orter...\n\n![image](468,837,540,954) black circle with vertical white line inside"
+}

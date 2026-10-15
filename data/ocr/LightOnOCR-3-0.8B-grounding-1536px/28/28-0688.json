@@ -1,0 +1,16 @@
+{
+ "id": "28-0688",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/688",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](796,15,948,101) B. 645.\n\n![text](25,249,403,321) L i v i j n , Clas\n\n![text](25,361,970,484) Plan till ett arbete rörande Svenska Försvars- verket."
+}

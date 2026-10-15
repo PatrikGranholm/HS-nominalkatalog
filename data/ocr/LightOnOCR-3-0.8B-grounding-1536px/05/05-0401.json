@@ -1,0 +1,16 @@
+{
+ "id": "05-0401",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,113,992,175) Blomcreutz, Didrik (1686-1751) kommendant\n\n![text](57,227,914,340) Anhållan om resepass för sämsmakaren Lourentz Holst 1728\n\n![text](114,401,411,454) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0075",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](38,143,609,224) [ F a l c k , Pehr (1701-82)\n\n![text](37,259,770,337) Se:[Falkenstedt]: Släktanteckningar."
+}

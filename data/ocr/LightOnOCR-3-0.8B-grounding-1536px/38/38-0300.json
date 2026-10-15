@@ -1,0 +1,16 @@
+{
+ "id": "38-0300",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,244,962,309) R i s t e l l s Anekdoter till G III:s hist.\n\n![text](26,361,968,651) Ett i litt. omtalat ex. av detta arb., försett med ant. och tillägg av överstelöjtn. G. A. Wärnhielm, har använts av Carlander och B. Schöldström. (Jfr Pers.hist.tidskr. 1906. s. 107). Var det nu finnes är icke bekant."
+}

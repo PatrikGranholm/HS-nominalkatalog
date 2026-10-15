@@ -1,0 +1,16 @@
+{
+ "id": "39-0145",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](712,33,883,106) F m 70 b\n\n![text](57,212,494,275) Runkalender\n\n![text](57,324,919,502) Förut i Barberinska biblioteket, numera i Biblioteca Vaticana. 1 bd (m.uppklistrade fotografier). 4:0 (11 x 30 cm.)."
+}

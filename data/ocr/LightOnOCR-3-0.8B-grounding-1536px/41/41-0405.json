@@ -1,0 +1,16 @@
+{
+ "id": "41-0405",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,17,970,106) *D. 456.\n\n![text](27,254,584,322) Schönström, Peter\n\n![text](27,363,971,490) En kort anledning till swänska historiens förbättrande. Åhr 1741."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0677",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/677",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](131,135,492,190) Montaldo Roero d'Asti\n\n![text](133,247,596,303) Rättsprotokoll fr. Piemonte\n\n![text](746,125,941,189) Til- lat. 8\n\n![text](757,282,970,370) [B 739-82]"
+}

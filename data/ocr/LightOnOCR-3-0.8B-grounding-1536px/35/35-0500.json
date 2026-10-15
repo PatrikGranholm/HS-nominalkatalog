@@ -1,0 +1,16 @@
+{
+ "id": "35-0500",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](803,27,950,94) A. 171.\n\n![title](24,248,629,314) Petrus Comestor\n\n![text](24,360,994,542) Historia scholastica jämte Prologus epistolaris till biskop Vilhelm av Sens och Præfatio. Hs från 1400-talet. Papp. 1 vol. folio."
+}

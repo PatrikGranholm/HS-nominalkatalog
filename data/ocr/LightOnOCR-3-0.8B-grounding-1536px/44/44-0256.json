@@ -1,0 +1,16 @@
+{
+ "id": "44-0256",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](783,33,955,107) F. d. 6.\n\n![header](796,113,956,174) F d 6a-d\n\n![text](25,133,629,207) Stjernhielm, Georg\n\n![text](27,249,994,544) Collectanea ad Runam Svethicam. [At stort Convolut.] Hwaruti också ligga Collectanea ad Lexicon Sveo-Gothicum, Virgula divina, cujus ope Lingva Vetus Gothica ex orco in Lucem revocature.\n\n![text](27,540,974,657) Stiernhjelts och åtskilliga hans wänners Nativiteter.\n\n![text](27,654,579,717) Några philosophiska utkast.\n\n![page_number](696,804,870,888) 44 254"
+}

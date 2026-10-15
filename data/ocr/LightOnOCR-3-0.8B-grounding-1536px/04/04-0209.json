@@ -1,0 +1,16 @@
+{
+ "id": "04-0209",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](597,61,918,133) Vp 11d:1964/65:23\n\n![text](77,172,712,292) Bergman, Hjalmar (1883-1931) förf.\n\n![text](77,344,451,406) Hans nåds mätresse.\n\n![text](83,517,902,584) Pjäshäfte Dramaten spelåret 1964/65. [Dupl.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0492",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](696,29,985,103) * D. 595; 596.\n\n![text](46,197,542,266) Gustaf Adolph\n\n![text](46,311,864,438) Copia af Kon. Gustaf Adolps egenhändigt uppsatte historia. -\n\n![text](246,454,598,519) ———— Annat exemplar. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0111",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](28,247,524,316) S t e n b o c k , Magnus\n\n![text](27,357,990,539) Extract af protocollet hållit på Stockholms rådhuus, närwarande ... M- S- och samtel. borgmästare och rådh anno 1712. [med S-s tal m.m.]\n\n![text](212,582,761,655) Engestr. B.II.2.3.(N:o 24).\n\n![text](711,806,881,877) 44 110"
+}

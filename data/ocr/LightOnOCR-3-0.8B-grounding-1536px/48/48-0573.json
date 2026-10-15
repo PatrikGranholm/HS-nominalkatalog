@@ -1,0 +1,16 @@
+{
+ "id": "48-0573",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](25,237,303,314) U p p l a n d\n\n![text](29,348,1000,484) Se: Ekstrand, C.H.: Resan till Dannemora grufva. 1823. M. 176.\n\n![text](707,806,881,881) 725 8b"
+}

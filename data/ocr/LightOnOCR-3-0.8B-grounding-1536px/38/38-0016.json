@@ -1,0 +1,16 @@
+{
+ "id": "38-0016",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](833,41,970,116) Fc 6 a\n\n![text](40,140,776,204) Rheszelius, Johan Håkansson\n\n![text](38,296,982,611) Monumenta uplandica. Fotografier efter negativ i Antikvarisk-Topografiska Arkivet jämte hänvisningar till litteratur, där handskriften citeras."
+}

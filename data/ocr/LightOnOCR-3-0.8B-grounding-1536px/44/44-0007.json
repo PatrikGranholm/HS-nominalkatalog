@@ -1,0 +1,16 @@
+{
+ "id": "44-0007",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](637,27,960,98) Vp 11e:1990/91:13\n\n![text](62,142,441,320) S t a r k , Ulf & H ö g l u n d , Anna\n\n![text](64,372,750,431) JAGUAREN. Dramaturgi: Torbjörn Hjelm.\n\n![text](62,481,991,607) Pjäshäfte Stockholms Stadsteater spelåret 1990/91. [Duplic.]\n\n![page_number](698,803,870,881) 900 bb"
+}

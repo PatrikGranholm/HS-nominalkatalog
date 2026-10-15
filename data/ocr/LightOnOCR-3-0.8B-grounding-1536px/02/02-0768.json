@@ -1,13 +1,16 @@
 {
  "id": "02-0768",
  "canvas": "https://digitalt.kb.se/dark-17804839/canvas/768",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 20.58,
+ "temperature": 0.0,
+ "seconds": 3.3,
  "image_size": [
   1536,
   914
  ],
- "text": "![text](40,107,974,279) A t t e r b o m, Per Daniel Amadeus (1790-1855) prof. i logik, metafysik, estetik skald, litteraturhistoriker\n\n![text](44,338,713,404) Diverse anteckningar på tyska. 1 bl.\n\n![text](101,461,398,516) i: Autografsaml."
+ "text": "![text](40,107,974,278) A t t e r b o m, Per Daniel Amadeus (1790-1855) prof. i logik, metafysik, estetik skald, litteraturhistoriker\n\n![text](44,339,713,403) Diverse anteckningar på tyska. 1 bl.\n\n![text](101,460,398,516) i: Autografsaml."
 }

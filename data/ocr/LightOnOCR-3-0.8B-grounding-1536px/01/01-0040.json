@@ -1,13 +1,16 @@
 {
  "id": "01-0040",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/40",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 75.59,
+ "temperature": 0.0,
+ "seconds": 5.64,
  "image_size": [
   1536,
   911
  ],
- "text": "![header](696,24,925,95) Acc. 1982/73\n\n![text](107,162,429,224) Acke, J $\\underline{A}$ G\n\n![text](106,274,242,338) Samling\n\n![text](161,390,842,448) Se provisorisk förteckning i realkat.\n\n![text](762,488,833,576) [L]\n\n![text](748,617,941,681) Acke, J $\\underline{A}$ G\n\n![image](470,784,542,924) circular hole with vertical line through center"
+ "text": "![header](696,22,925,94) Acc. 1982/73\n\n![text](107,161,429,224) Acke, J $\\underline{A}$ G\n\n![text](106,272,242,337) Samling\n\n![text](161,389,842,449) Se provisorisk förteckning i realkat.\n\n![text](764,489,831,576) [L]\n\n![text](748,616,941,681) Acke, J $\\underline{A}$ G\n\n![image](470,782,542,924) circular stamp with vertical line and white border"
 }

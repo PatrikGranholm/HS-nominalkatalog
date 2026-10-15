@@ -1,0 +1,16 @@
+{
+ "id": "17-0187",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](48,148,483,215) G e s t r i k l a n d\n\n![text](49,261,948,331) i: Tilas: Sockneskrifvare.2. - = M. 25:2."
+}

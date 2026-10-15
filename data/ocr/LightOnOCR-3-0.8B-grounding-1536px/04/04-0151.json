@@ -1,0 +1,16 @@
+{
+ "id": "04-0151",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](750,31,916,101) A.624 a.\n\n![text](39,187,618,261) Bergklint, C F\n\n![text](40,304,979,431) Läro-Bok för Barn och Begynnare af Nya Församlingen. - 1 Vol. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0760",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/760",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,240,731,319) [W i l l m a n , Per Anders Johan]\n\n![text](27,359,992,484) Se: Josephson, L., Biografier öfver teaterfolk. I.43.\n\n![text](699,806,874,883) 652 05"
+}

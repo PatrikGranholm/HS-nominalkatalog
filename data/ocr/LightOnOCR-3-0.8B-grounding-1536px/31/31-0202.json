@@ -1,0 +1,16 @@
+{
+ "id": "31-0202",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](26,252,546,319) Messenius, Johan\n\n![text](29,359,975,488) Chronicon Episcoporum per Sueciam ... Afskrift efter tryck. Samt Svebili rättelser.\n\n![text](234,527,624,595) Rålamb. 8:o N:o 13."
+}

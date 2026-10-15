@@ -1,0 +1,16 @@
+{
+ "id": "14-0010",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](731,29,999,96) Vf. 103:1-23.\n\n![text](38,172,616,242) Franzén, Frans Mikael\n\n![text](38,287,959,407) Skrifter. ( Grafströmska samlingen) 1-23. - 4:o o. Fol. Mest Orig."
+}

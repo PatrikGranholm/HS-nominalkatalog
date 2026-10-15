@@ -1,0 +1,16 @@
+{
+ "id": "15-0665",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/665",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](24,210,726,289) [Goodricke, John Holyoaks]\n\n![text](25,334,990,515) Til Hans kongl. maij:tt ang:de chevalier Godrik Stockholm okt. 1763. [Koncept med ändringar av Clas Ekeblads hand]\n\n![text](148,556,698,633) Engestr. B.II.2.30.(nr 94)."
+}

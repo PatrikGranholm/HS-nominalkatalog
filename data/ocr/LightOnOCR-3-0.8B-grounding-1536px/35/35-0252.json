@@ -1,0 +1,16 @@
+{
+ "id": "35-0252",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](57,81,580,156) [Peder Karlsson]\n\n![text](57,197,521,264) Ahnlund, Nils, excerpter.\n\n![text](112,309,321,376) i: L 69:130"
+}

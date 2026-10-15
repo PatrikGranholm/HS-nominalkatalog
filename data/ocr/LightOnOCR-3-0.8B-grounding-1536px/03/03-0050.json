@@ -1,0 +1,16 @@
+{
+ "id": "03-0050",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](83,90,738,156) B a g g e, Jakob (1502-1577) amiral\n\n![text](83,187,834,257) Lista på pengar lånade åt svenska kronan\n\n![text](144,297,440,354) i: Autografsaml."
+}

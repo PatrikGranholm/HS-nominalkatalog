@@ -1,0 +1,16 @@
+{
+ "id": "14-0811",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/811",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.82,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](855,47,963,116) U 156\n\n![header](807,120,974,207) $\\text{Lüneexp}$\n\n![text](61,137,462,200) Förteckning\n\n![text](66,250,880,365) över Kungl. bibliotekets samling av franska teaterstycken. Upprättad av S. A. Hollander."
+}

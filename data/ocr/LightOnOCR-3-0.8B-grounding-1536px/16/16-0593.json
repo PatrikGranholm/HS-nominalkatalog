@@ -1,0 +1,16 @@
+{
+ "id": "16-0593",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](803,47,951,115) U. 214.\n\n![text](45,174,654,240) Gustaf III:s bibliotek.\n\n![text](42,289,985,650) Förteckning på högst salig hans May:ts Konung Gustaf den 3:dies Boksamling, som war upställd uti Konungens rum på Kongl.Slottet här i Staden och sedermera blifvit flyttad til Stora Kongl. Bibliothequet. (Af Anders Wilde.)- 1 Vol. Fol."
+}

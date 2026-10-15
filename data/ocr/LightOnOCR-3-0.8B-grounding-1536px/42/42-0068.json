@@ -1,0 +1,16 @@
+{
+ "id": "42-0068",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.67,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](184,314,350,381) Sigtuna.\n\n![text](184,430,448,487) Gravskrifter.\n\n![text](181,536,833,605) F.b.14. J.Messenius.Collectanea."
+}

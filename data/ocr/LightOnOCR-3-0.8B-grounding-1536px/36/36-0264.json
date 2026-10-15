@@ -1,0 +1,16 @@
+{
+ "id": "36-0264",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](720,18,909,103) I. p. 24.\n\n![text](24,251,544,322) Polhem, Christoffer\n\n![text](25,361,990,434) Lefvernesbeskrifning författad 1733. Fol.1 vol."
+}

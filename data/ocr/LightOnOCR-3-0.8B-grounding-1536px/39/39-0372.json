@@ -1,0 +1,16 @@
+{
+ "id": "39-0372",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,238,483,314) [Rålamb, Gustaf]\n\n![text](27,362,275,429) Myntsamling.\n\n![text](27,431,999,506) Se: Mynt, Catalog ... Rålamb. Fol. N:o 144,183."
+}

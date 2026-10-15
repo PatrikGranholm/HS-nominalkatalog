@@ -1,0 +1,16 @@
+{
+ "id": "32-0312",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](452,77,800,146) Vp 11d:1998/99:10\n\n![text](126,177,395,241) Nashman, Adam\n\n![text](122,290,999,433) Celestina av Adam Nashman efter Fernando de Rojas pjäs. Övers.: Einar Heckscher.\n\n![text](121,465,999,601) Duplic.: pjäsmanuskript, Dramaten, spelåret 1998-1999. Se realkatalogen"
+}

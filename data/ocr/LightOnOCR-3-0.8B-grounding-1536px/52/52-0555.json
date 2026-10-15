@@ -1,0 +1,16 @@
+{
+ "id": "52-0555",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/555",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](18,242,537,321) Östergren, G. A.\n\n![text](20,361,961,484) Se: Handlingar ang. rätten att trycka musikalier. U. 79 a.\n\n![page_number](688,812,862,889) SSS 25"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0106",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](51,184,734,305) E d f e l t, Bo Johannes (1904-1997) förf.\n\n![text](55,362,685,419) \"Albumblad.\" Dikt i två versioner.\n\n![text](109,477,927,598) Se: Edfelt, Johannes, Brev till Bertil Malmberg...\n\n![text](183,648,355,709) i: L 74:2"
+}

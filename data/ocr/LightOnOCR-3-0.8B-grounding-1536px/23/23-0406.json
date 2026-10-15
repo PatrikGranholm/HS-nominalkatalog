@@ -1,0 +1,16 @@
+{
+ "id": "23-0406",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,93,888,259) $\\mathcal{K}$ [K j e l l b e r g , Carl Gustaf (1804-1877) tullinspektor ]\n\n![text](68,322,907,471) Biographica (boupptecknings- och arvsskiftes-handlingar)\n\n![text](127,554,293,612) i: L 85:1\n\n![image](467,802,538,928) black circular stamp with vertical white line"
+}

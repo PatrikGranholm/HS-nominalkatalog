@@ -1,0 +1,16 @@
+{
+ "id": "16-0524",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](6,210,591,281) + [ Gustaf II Adolf ]\n\n![text](55,390,957,573) Se: Wendelius, J., Pro memoria, som fölljande dagen efter K. Gustaf Adolps graf öpnades ... ingafs. (I: V.s.33 a.)"
+}

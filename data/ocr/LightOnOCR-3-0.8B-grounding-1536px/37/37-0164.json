@@ -1,0 +1,16 @@
+{
+ "id": "37-0164",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](148,260,656,329) Ragunda socken, Jämtl. län.\n\n![text](146,369,312,444) F.1.9:5."
+}

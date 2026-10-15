@@ -1,0 +1,16 @@
+{
+ "id": "06-0904",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/904",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,137,990,212) [B u r e u s, Olaus (1578-1655) läkare, ämbetsman,]\n\n![text](62,255,678,321) Bielke, Erik ( -1638) friherre\n\n![text](62,369,787,431) Skuldförbindelse till Olaus Bureus 1623"
+}

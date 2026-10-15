@@ -1,0 +1,16 @@
+{
+ "id": "33-0604",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.39,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](29,234,898,324) [O d h e l i u s , Margareta f. Laurelius]\n\n![text](29,354,951,503) Se: Benzelius, E., d.ä.: Personalia öfver ... I. o. 3."
+}

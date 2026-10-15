@@ -1,0 +1,16 @@
+{
+ "id": "08-0249",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](796,15,944,90) B. 370.\n\n![text](48,167,581,244) C o l l i n g , Lars Johan\n\n![text](46,283,966,416) 1: Jus privatum particulare, föreläst af Lars Johan Colling.\n\n![text](47,406,904,529) 2: Jus oeconomicum, föreläst af Lars Johan Colling.-1766.\n\n![image](464,829,537,948) black circular stamp with vertical line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0400",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,257,342,318) Romanser\n\n![text](29,364,968,491) Se: Sångstycken ur operor och romanser ... S. 179."
+}

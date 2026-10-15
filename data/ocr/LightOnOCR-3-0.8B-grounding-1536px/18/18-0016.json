@@ -1,0 +1,16 @@
+{
+ "id": "18-0016",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](37,127,433,192) H a l e n i u s, Lars\n\n![text](37,242,432,304) Se: Hallencreuz, Lars"
+}

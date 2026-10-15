@@ -1,0 +1,16 @@
+{
+ "id": "50-0655",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/655",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](22,251,401,319) W i j b o m , Lars\n\n![text](22,366,957,486) Regler och puncter uti bergzbrukz byggnad och handtering. Afskr.\n\n![text](187,527,599,599) Rålamb. 4:o N:o 134.\n\n![footer](698,804,874,881) CS9 09"
+}

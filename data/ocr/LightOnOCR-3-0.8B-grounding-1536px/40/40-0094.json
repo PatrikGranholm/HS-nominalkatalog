@@ -1,0 +1,16 @@
+{
+ "id": "40-0094",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/94",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,23,930,98) A. 906.\n\n![title](29,242,692,311) S. Germain-de-Pres\n\n![text](29,357,996,540) Originaldokument angående stridigheter uppkomna i klostret S.Germain-de-Pres. Dat. 14 april 1535. Fol. Perg."
+}

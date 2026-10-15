@@ -1,0 +1,16 @@
+{
+ "id": "22-0116",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,57,929,124) L 119:30\n\n![text](54,172,466,232) J ä r f ä l l a kommun\n\n![text](53,282,703,403) Petander, Karl Timoteus (1883-1974) folkhögskolerektor\n\n![text](53,460,960,519) Papper rörande Järfälla kommun och dess historia.\n\n![text](59,796,196,872) 1975/34"
+}

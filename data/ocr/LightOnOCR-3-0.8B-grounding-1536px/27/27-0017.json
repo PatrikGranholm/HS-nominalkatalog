@@ -1,0 +1,16 @@
+{
+ "id": "27-0017",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](742,51,948,133) i: M. 37:4.\n\n![text](24,282,464,351) Lapptrumman\n\n![text](25,398,933,531) Beskrifning om lapptrumman. 8 sidor. m. av- bildning; fr. 1700-t."
+}

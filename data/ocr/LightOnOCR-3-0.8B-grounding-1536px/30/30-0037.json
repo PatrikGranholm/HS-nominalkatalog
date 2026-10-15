@@ -1,0 +1,16 @@
+{
+ "id": "30-0037",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/37",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](781,27,922,112) N 56 d\n\n![text](50,234,733,305) Magni, Nicolaus, Lincopensis\n\n![text](51,350,952,471) Latinsk grammatik, ordlista och läsestycken. Från 1500-talets mitt. Fragment. 26 bl.i pf."
+}

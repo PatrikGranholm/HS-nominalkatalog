@@ -1,0 +1,16 @@
+{
+ "id": "01-0161",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](68,123,997,244) Adlerbeth, Gudmund (1687-1753) hovrättsråd vice president\n\n![text](69,301,496,358) 2 autografer med sigill\n\n![text](126,417,420,471) i: Autografaml."
+}

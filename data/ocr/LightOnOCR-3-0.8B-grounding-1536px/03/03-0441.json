@@ -1,0 +1,16 @@
+{
+ "id": "03-0441",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](764,71,905,136) Vf 26 c\n\n![text](79,154,807,272) Bellman, Carl Michael (1740-1795) skald\n\n![text](79,337,825,402) Fragment av Ep. 62. Kopia av orig. 2 bl."
+}

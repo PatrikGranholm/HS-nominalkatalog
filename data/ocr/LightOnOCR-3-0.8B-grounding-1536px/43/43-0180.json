@@ -1,0 +1,16 @@
+{
+ "id": "43-0180",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.13,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](164,261,670,327) Solberga socken, Jönk. län.\n\n![text](164,376,550,441) Se: Norra Solberga.\n\n![page_number](714,801,885,879) 43 179"
+}

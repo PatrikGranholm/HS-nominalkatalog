@@ -1,0 +1,16 @@
+{
+ "id": "04-0612",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,183,961,314) [B i l l e , Anders, Dansk Riksmarsk, f.1600, d.1657.]\n\n![text](41,359,982,482) Se: Olivecrantz, J.P.: In laudes defuncti Regni Dan.Mareschalli D:ni And. Billi.\n\n![text](204,533,672,597) = Engestr. B.VIII.1.20."
+}

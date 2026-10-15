@@ -1,0 +1,16 @@
+{
+ "id": "04-0729",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](31,142,206,199) B i r k a\n\n![text](34,258,309,314) och Birkatiden.\n\n![text](31,372,494,434) Ahnlund, Nils, excerpter.\n\n![text](87,486,275,547) i: L 69:32"
+}

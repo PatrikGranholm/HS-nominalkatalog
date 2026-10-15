@@ -1,0 +1,16 @@
+{
+ "id": "30-0015",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](820,31,950,109) K. 80.\n\n![text](27,257,585,321) Madsen, Andreas Peter\n\n![text](28,372,992,550) Afbildninger af Oldsager fra Steen og Bronzealderen, fundne i Danmark. Tilegnet Deres Majestæt Carl XV. Folio."
+}

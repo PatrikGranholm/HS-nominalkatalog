@@ -1,0 +1,16 @@
+{
+ "id": "03-0742",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/742",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](21,203,699,279) Benzelsjerna, Gustaf\n\n![text](24,326,835,391) Om Snorre Sturleson och konungasagaorna.\n\n![text](144,429,674,512) Engestr. B.III.2.3.(nr 4)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0667",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](155,251,603,327) Skå socken, Sthlms län.\n\n![text](153,361,501,440) F.h.3 bl.240-243."
+}

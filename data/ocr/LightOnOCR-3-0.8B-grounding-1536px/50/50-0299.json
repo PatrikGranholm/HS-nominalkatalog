@@ -1,0 +1,16 @@
+{
+ "id": "50-0299",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](777,27,931,109) M. 274.\n\n![text](22,242,996,427) Wertmüller, Johan Ulrik, f.1711, d.1780 Anteckningsbok. Dat. 1733. 8:o.\n\n![text](707,806,879,877) 862 05"
+}

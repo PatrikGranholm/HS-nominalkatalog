@@ -1,0 +1,16 @@
+{
+ "id": "33-0433",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](161,193,689,258) Nykyrka socken, Söderm.län.\n\n![text](160,303,447,371) F.h.6. avd.29.\n\n![text](160,416,327,484) F.1.9:2.\n\n![text](159,530,507,601) F.1.5:5 bl.16,17.\n\n![text](160,644,447,712) F.1.5:6 bl.22."
+}

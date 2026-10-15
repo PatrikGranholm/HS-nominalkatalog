@@ -1,0 +1,16 @@
+{
+ "id": "46-0135",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/135",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](35,137,640,196) Svenska akademien\n\n![text](35,311,784,369) Svenska akademiens tävlingsskrifter 1906\n\n![text](146,479,356,536) i: L 106:68\n\n![text](703,801,877,879) 46 134"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0186",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.53,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](57,111,929,204) [B a r c k, Ulrik (1718-1772) överste, riksråd]\n\n![text](54,228,999,316) Beck-Friis, Corfitz Ludvig (1724-1798) generalmajor\n\n![text](51,344,964,521) Kvitto på den arbetslön, som kapten Ulrik Barck har utbetalt till baron Mörner med underskrift av CL Beck-Friis 1749\n\n![text](107,571,403,634) i: Autografsaml."
+}

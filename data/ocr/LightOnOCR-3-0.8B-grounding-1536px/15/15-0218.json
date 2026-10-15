@@ -1,0 +1,16 @@
+{
+ "id": "15-0218",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](105,136,773,259) Geijer, Erik Gustaf (1783-1647) skald, prof.\n\n![text](108,311,703,372) \"Hvad dig året har i sinnet ...\"\n\n![text](122,427,980,548) Se: Geijer, E.G., \"Ringa gåfvan tag med vänskap opp ...\""
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0480",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,33,927,101) A. 207.\n\n![text](49,168,624,232) Johannes Merkelinus\n\n![text](46,282,969,404) Exposiciones epistolarum dominicalium. Handskrift från 1400-talet. - Perg. 1 Vol. Fol."
+}

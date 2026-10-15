@@ -1,0 +1,16 @@
+{
+ "id": "32-0326",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,232,851,317) [N a t t o c h D a g , Åke Axelsson]\n\n![text](27,344,994,481) Se: Almanacks-anteckningar 1663 af en hos Å- A- N- o.D- anställd person. I. x. 3."
+}

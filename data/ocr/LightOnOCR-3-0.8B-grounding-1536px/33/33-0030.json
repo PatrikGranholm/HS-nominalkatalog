@@ -1,0 +1,16 @@
+{
+ "id": "33-0030",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](727,56,937,127) Vp 297 Fol.\n\n![text](40,141,475,202) Nordahl - Rolfsen\n\n![text](41,256,272,318) Pjäsf ragment"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0218",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](42,51,362,110) Det eviga leendet\n\n![text](42,181,879,302) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](41,392,916,509) Wallis, Robert, Prelude and introduction to Pär Lagerkvist’s book \"The eternal smile\". 1954.\n\n![text](191,590,934,703) i: L 120:1 Bil. till brev från R. Wallis till Pär Lagerkvist\n\n![image](464,824,534,941) black circle with vertical gray line"
+}

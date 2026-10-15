@@ -1,0 +1,16 @@
+{
+ "id": "21-0080",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](44,181,555,260) [\"I l l e r i m\", skepp ]\n\n![text](42,287,942,426) Se: Askelöf, J.M.: Dagbok under en resa till Marocco med Illerim 1779-80.- = M. 296."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0460",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](703,15,909,94) i: *D. 944.\n\n![text](27,244,427,311) Lehusen, C\n\n![text](27,357,999,487) Om spannmålsprisen, om penningar ... dec. 1759. 12 bl."
+}

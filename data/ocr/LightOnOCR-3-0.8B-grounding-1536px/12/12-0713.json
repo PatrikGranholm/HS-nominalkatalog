@@ -1,0 +1,16 @@
+{
+ "id": "12-0713",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](127,99,254,159) Exemplar\n\n![text](129,207,424,271) Tyskland 1400-tal\n\n![text](127,312,393,387) i Huseby 21 [A]"
+}

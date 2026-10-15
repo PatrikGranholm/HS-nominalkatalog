@@ -1,0 +1,16 @@
+{
+ "id": "10-0223",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.09,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](841,48,907,113) Q 2\n\n![text](62,128,957,252) Dreyer, Carl Theodor (1889-1968), da. filmregissör\n\n![text](264,247,294,303) &\n\n![text](61,299,994,418) Söderberg, Hjalmar Emil Fredrik (1869-1941 förf.\n\n![text](62,474,995,598) Gertrud. Skuespil af Hjalmar Söderberg, bearbejdet for film af Carl Th. Dreyer. [Duplic.]\n\n![image](466,811,538,938) black circular stamp with vertical white line"
+}

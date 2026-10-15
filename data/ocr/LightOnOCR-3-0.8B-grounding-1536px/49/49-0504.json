@@ -1,0 +1,16 @@
+{
+ "id": "49-0504",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,247,377,311) Warmholtz\n\n![text](24,359,981,483) Se: Berch, C.R., Sveriges historia ... Afskr. af W-. Fol. D. 313.\n\n![text](703,801,872,879) 829 67"
+}

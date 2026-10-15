@@ -1,0 +1,16 @@
+{
+ "id": "02-0728",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/728",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](112,174,961,319) A s p l u n d, Karl (1890-1978) fil.dr., konsthistoriker, förf.\n\n![text](112,402,929,462) Dikt i Alice Trolles gästbok, 1934, bl. 138r\n\n![text](168,572,337,633) i: L 92:1"
+}

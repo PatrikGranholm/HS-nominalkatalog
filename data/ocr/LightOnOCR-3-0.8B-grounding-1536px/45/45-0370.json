@@ -1,0 +1,16 @@
+{
+ "id": "45-0370",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](65,71,377,187) STRINDBERG\n\n![header](659,29,1000,150) S9KB;2000/7:2a-b\n\n![text](61,239,894,372) Shakespeare's Macbeth, Othello [...].\n\n![text](64,377,538,497) 2 st krr.-ex. 1909\n\n![text](56,562,392,684) (SS5D oSV64)\n\n![text](707,801,880,881) 45 368"
+}

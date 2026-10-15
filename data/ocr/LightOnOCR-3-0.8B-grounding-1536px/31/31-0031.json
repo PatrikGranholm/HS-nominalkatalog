@@ -1,0 +1,16 @@
+{
+ "id": "31-0031",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](744,62,898,122) L 58:1-5\n\n![text](26,170,987,289) Meijer, Christoffer Bernhard Israel (1848-1925) förf., lexikograf\n\n![text](28,347,933,521) 473 brev, 2 vykort, 1 telegram & 9 visitkort till och från Bernhard Meijer. [Se förteckning i realkatalogen!]"
+}

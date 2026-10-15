@@ -1,0 +1,16 @@
+{
+ "id": "14-0708",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/708",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](49,98,940,222) [Fältström, Carl Albin (1809-1885) veterinär]\n\n![text](48,266,918,337) Billing, Johan Samuel (1795-1851) läkare, prof.\n\n![text](48,382,883,498) Anhållan om resepass för veterinär Carl Albin Feltström 1831\n\n![text](105,558,400,614) i: Autografsaml."
+}

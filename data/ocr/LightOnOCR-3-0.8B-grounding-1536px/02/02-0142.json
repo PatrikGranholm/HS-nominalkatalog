@@ -1,0 +1,16 @@
+{
+ "id": "02-0142",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](38,197,742,272) [ Anecdotes de Suede ]\n\n![text](38,312,919,490) Skrapa öfver Anecdote de Suede. Afskrift i: Rålamb. saml. Fol. nr,41."
+}

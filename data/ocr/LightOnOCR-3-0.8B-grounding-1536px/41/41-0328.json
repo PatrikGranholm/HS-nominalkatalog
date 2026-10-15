@@ -1,0 +1,16 @@
+{
+ "id": "41-0328",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](761,23,990,96) i: Vt. 128.\n\n![text](27,244,768,318) [S c h w e r i n , Martina Törngren]\n\n![text](29,366,396,426) Verser till henne."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0180",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header_image](829,18,935,117) stamp \"B. 91.\"\n\n![title](37,207,405,264) B. 91.\n\nOrdinantier\n\n![text](37,375,979,606) Fordna swenska konungars ordinantier. 4:0, perg.-bd. Inneh. bl. a.: Gårdsrätter (Karl Knutsson, Gustaf Vasa, Erik XIV), Hampna rätten, The gambla ord i lagen, Om domare embetet."
+}

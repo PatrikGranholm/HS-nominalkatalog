@@ -1,0 +1,16 @@
+{
+ "id": "38-0277",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.45,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](161,224,655,387) Rinna socken, Österg.län. F.m.30 bl.17."
+}

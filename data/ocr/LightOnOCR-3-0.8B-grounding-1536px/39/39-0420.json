@@ -1,0 +1,16 @@
+{
+ "id": "39-0420",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](28,253,931,318) Röding, Jacob, commissarie\n\n![text](29,364,912,487) Förteckning på J-R:s bok- och manuskriptsamling. Fol.\n\n![text](192,536,559,602) Engestr. C.VI.1.7."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0550",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](829,39,916,108) Sh 7\n\n![text](14,138,725,257) Nilsson, Bo Birger Sandor (1937- tonsättare\n\n![text](14,340,999,690) Madonna. Portrait de ma mère pour soprano et piano solo, récitant choeur mixte et grand orchestre comprenant un groupe d'improvisation avec équipement électrique. Poeme de Gunnar Ekelöf. - Prélude - Carrillon de la vierge- Improvisation nypnagogique - Final. [Text (endast)]\n\n![footer_image](468,821,538,938) black circular stamp with vertical white line\n\n![footer](16,850,266,923) Acc. 1976/138"
+}

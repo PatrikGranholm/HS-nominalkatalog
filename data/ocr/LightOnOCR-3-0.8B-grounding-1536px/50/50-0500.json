@@ -1,0 +1,16 @@
+{
+ "id": "50-0500",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](92,81,767,140) Viardot fransk musikerfamilj\n\n![text](90,244,999,392) Särtryck ur \"Zeitschrift für slavische Philologie\" med artikel av A. Zviguilsky om bl.a. familjen V.\n\n![text](94,506,299,560) i L 112:2 b\n\n![image](462,827,535,944) black circular stamp with vertical white line\n\n![text](707,806,880,880) 66b 05"
+}

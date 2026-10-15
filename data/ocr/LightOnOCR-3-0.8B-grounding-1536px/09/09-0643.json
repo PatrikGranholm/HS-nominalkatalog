@@ -1,0 +1,16 @@
+{
+ "id": "09-0643",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,176,701,256) [De la Gardie, Jacob]\n\n![text](44,297,939,481) Se:[Göteborg] Instruction... Peringsköld, J.: Monumenta Sveo-Gothorum, 9,100. = F.h. 9."
+}

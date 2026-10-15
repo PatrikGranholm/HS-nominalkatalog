@@ -1,0 +1,16 @@
+{
+ "id": "31-0316",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.82,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,207,548,287) M i l o w, [Emma] Cecilia\n\n![text](29,317,500,394) Dagböcker 1916–1944/45. 1–29. 4:0 & 8:0.\n\n![text](640,27,907,102) I m 31: 1–29.\n\n![text](746,202,970,281) (1856–1946)"
+}

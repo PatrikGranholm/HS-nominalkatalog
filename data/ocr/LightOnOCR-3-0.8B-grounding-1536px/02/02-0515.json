@@ -1,0 +1,16 @@
+{
+ "id": "02-0515",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,234,812,302) Arnliot Gellina. Pseud.\n\n![text](19,351,712,417) Se : Sturzen-Becker, Oskar Patrick."
+}

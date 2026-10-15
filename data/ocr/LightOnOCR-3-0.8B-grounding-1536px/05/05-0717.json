@@ -1,0 +1,16 @@
+{
+ "id": "05-0717",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  978
+ ],
+ "text": "![header](24,197,440,267) B o n s d o r f f, P\n\n![header](775,191,948,264) [Övers.]\n\n![text](27,307,966,421) Se: Chemnitz, M., Utdrag ifrån ... M. C-ii af-handling om ... den Hel. nattwarden ... 1773.\n\n![text](105,466,961,584) i: Samf:s Pro fide et christianismo arkiv, 18:3:4."
+}

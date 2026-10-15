@@ -1,0 +1,16 @@
+{
+ "id": "50-0748",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/748",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](112,124,507,193) Willgren, Olof\n\n![text](113,239,542,306) Se: Berling, Christian.\n\n![text](590,614,894,690) Vp 11d:1977/78:3\n\n![text](703,801,875,880) 747 05"
+}

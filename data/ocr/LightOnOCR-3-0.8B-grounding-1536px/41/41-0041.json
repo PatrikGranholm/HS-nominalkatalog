@@ -1,0 +1,16 @@
+{
+ "id": "41-0041",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](26,235,564,311) [Schlegel, August]\n\n![text](27,352,891,475) Anteckningar af Wallmark och ett bref från Brinckman. 4:0.\n\n![text](231,524,700,592) Engestr. Osign. N:o 73."
+}

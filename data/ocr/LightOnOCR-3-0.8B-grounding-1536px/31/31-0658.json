@@ -1,0 +1,16 @@
+{
+ "id": "31-0658",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/658",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](711,54,939,109) L 178:24:13\n\n![text](53,164,892,276) Molnár, Franz (eg. Neumann) ungersk förf. (1878-1952)\n\n![text](54,335,975,507) EN KOMEDI PÅ SLOTTET. En anekdot i tre akter. Övers. från tyskan av Carlo Keil-Möller. Oscarsteatern 1928/29. Regiex.\n\n![text](58,563,403,623) (Duplic. pjäsex.)"
+}

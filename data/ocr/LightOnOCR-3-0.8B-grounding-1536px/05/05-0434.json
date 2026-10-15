@@ -1,0 +1,16 @@
+{
+ "id": "05-0434",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](724,74,895,136) L 57:1-40\n\n![text](40,181,835,292) B o b e r g , Gustaf Ferdinand (1860-1946) arkitekt\n\n![text](38,327,986,618) Ferdinand Bobergs papper: brev till och från Ferdinand Boberg, dagböcker, recensioner, fotografier, tidn.- urklipp, biographica m.m; brev till och från Anna Boberg, dagböcker, verser, biographica m.m. [Se innehålls- och brevförteckning i realkatalogen]"
+}

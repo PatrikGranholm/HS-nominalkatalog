@@ -1,0 +1,16 @@
+{
+ "id": "31-0608",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](85,86,783,146) M o l a n d e r , Olof (1892-1966)\n\n![text](88,203,500,260) Se: Molander, Harald\n\n![text](170,317,458,372) i: L 178:1-100"
+}

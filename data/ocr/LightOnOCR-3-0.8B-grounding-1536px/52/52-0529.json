@@ -1,0 +1,16 @@
+{
+ "id": "52-0529",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,196,753,270) Ösby socken, Vallantuna härad.\n\n![text](162,309,488,381) Se: Össeby-Garn.\n\n![page_number](696,812,868,891) 629 79"
+}

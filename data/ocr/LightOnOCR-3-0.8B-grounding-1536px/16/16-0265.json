@@ -1,0 +1,16 @@
+{
+ "id": "16-0265",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](9,204,405,282) [G r u b b e, Lars]\n\n![text](29,321,992,509) Memorial för secretarien af staten ... L- G- datum Stockholm d. 29 Aprilis A:o 1641. Registr- ratur pag. 389, pars 1.\n\n![text](131,544,661,621) Engestr. B.I.1.1. (nr 82)."
+}

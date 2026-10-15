@@ -1,0 +1,16 @@
+{
+ "id": "34-0429",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](827,52,957,132) Vp. 5.\n\n![title](29,251,792,316) Oxenstierna, Johan Gabriel\n\n![text](29,362,998,771) Mythologische Scene zur Feier der Rückkunft des Königs aus Russland aufgeführt bey Sr K. Hoheit dem Herzoge von Südermannland den 12 Jan. 1801. Aus dem Schwedischen übersetzt [von Georg Wil- lamow, Legations-Secretär]. 4:o. 17 s. (Till- sammans med det tryckta orig.: Mythologisk sce- ne ... Sth. 1801.)"
+}

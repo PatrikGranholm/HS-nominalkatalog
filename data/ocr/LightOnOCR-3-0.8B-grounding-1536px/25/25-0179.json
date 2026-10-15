@@ -1,0 +1,16 @@
+{
+ "id": "25-0179",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](33,224,472,294) Kungs - Husby\n\n![text](35,335,957,464) Se: Gödecke, P.A., En bilderstrid. [Jfr.realkat.]\n\n![text](744,447,914,518) L.18:5g."
+}

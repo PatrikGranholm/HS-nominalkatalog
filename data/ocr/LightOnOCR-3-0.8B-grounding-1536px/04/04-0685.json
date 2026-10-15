@@ -1,0 +1,16 @@
+{
+ "id": "04-0685",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/685",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,49,939,117) A. 70 a.\n\n![text](41,193,370,262) Birgitta.\n\n![text](42,306,979,482) Revelationes. Lib.1-4. Hs urspr. tillhörig kartusianerklostret i Buchheim. - Papp. 1 Vol. Fol."
+}

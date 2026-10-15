@@ -1,0 +1,16 @@
+{
+ "id": "33-0058",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,245,607,311) Nordblom, Johan Erik\n\n![text](29,361,640,421) \"Nattviolen\", ord av Atterbom.\n\n![text](112,472,966,597) i: Sångstycken med acc. för Piano Forte. S. 183."
+}

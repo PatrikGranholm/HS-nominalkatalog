@@ -1,0 +1,16 @@
+{
+ "id": "07-0651",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/651",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.49,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](38,175,509,247) \"Cendrillon\".\n\n![text](35,291,896,476) Stycken ur \"Cendrillon\".- i: Sångstycken m.acc.för Piano Forte. S. 183."
+}

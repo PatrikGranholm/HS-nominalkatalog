@@ -1,0 +1,16 @@
+{
+ "id": "07-0044",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](790,23,939,92) B. 368.\n\n![text](42,112,439,175) Calonius, M\n\n![text](41,221,940,347) Föreläsningar öfver svenska tvistemålslagfarenheten, hållne i Åbo höstterminen år 1802."
+}

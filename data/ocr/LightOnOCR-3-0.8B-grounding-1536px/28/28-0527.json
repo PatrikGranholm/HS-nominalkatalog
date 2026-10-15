@@ -1,0 +1,16 @@
+{
+ "id": "28-0527",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,244,562,318) [L i n d s k ö l d , Erik]\n\n![text](27,364,999,487) Se: Rålamb, Cl., Kort memorial ... ang. ... Broor Andersson. Engestr. B.II.1.9.(N:o 66).\n\n![image](462,836,533,954) page number 1 in a circle"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0468",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](27,244,755,324) Stockholm s järnväg\n\n![text](27,359,996,657) Se: Stämpelbok med S:s jernvåg ... 1768. x.308. \" : \" ... 1795 x.307. \" : \" ... 1838 x.309. \" : Export; Utskeppning af järn ... från Stockholms ... metall väg. x.986.\n\n![page_number](711,795,881,874) 44 465"
+}

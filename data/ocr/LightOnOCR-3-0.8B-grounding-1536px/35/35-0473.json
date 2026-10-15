@@ -1,0 +1,16 @@
+{
+ "id": "35-0473",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,29,957,114) $\\times$ D. 441.\n\n![text](30,256,387,319) Petri, Olaus\n\n![text](31,368,998,556) Olaf Pederssons ... Diarium angående regeringen uti Sverige under de tre nordiska rikens förening."
+}

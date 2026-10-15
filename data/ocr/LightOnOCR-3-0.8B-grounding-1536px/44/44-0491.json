@@ -1,0 +1,16 @@
+{
+ "id": "44-0491",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/491",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](161,227,366,287) Stockholm.\n\n![text](159,337,448,401) Nicolai kyrka.\n\n![text](160,452,531,516) Gravinskriptioner.\n\n![text](159,564,468,631) F.b.2. sid.9 r.\n\n![page_number](707,799,879,875) 44 488"
+}

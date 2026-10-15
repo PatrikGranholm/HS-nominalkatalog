@@ -1,0 +1,16 @@
+{
+ "id": "04-0544",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](41,190,311,261) Biblia.\n\n![text](41,306,924,488) Se: Utläggnning och övers. på svenska av Den heliga skrift. - Vadstenahs. från 1526. Perg. 1 Vol. Fol.\n\n![text](629,501,737,564) A. 1.\n\n![text](116,650,916,794) Även MfH 138 (pos.), 140 (neg.), 387 (pos.) \" 429 (pos.)"
+}

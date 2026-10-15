@@ -1,0 +1,16 @@
+{
+ "id": "31-0150",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,247,670,314) Mennander, Carl Fredrik\n\n![text](29,364,968,427) Annotationer och föreläsningar i Mineralogien.\n\n![text](28,424,135,491) Orig.\n\n![text](70,477,953,601) Se: Mennander, C.F., Manuscripta Mennandriana. 3. X. 508:3."
+}

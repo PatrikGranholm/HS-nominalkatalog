@@ -1,0 +1,16 @@
+{
+ "id": "09-0352",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](46,103,925,224) Dalman, Lars (1680-1752) generalauditör, amiralitetskammarråd, landshövding\n\n![text](48,272,201,330) Autograf\n\n![text](104,388,401,445) i: Autografsaml."
+}

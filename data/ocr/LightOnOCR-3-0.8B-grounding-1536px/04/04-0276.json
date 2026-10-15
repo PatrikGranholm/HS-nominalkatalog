@@ -1,0 +1,16 @@
+{
+ "id": "04-0276",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](37,66,68,125) 4 .\n\n![text](46,205,401,271) Bergsbruk\n\n![text](47,314,885,437) Se: Hjort, J.: Beskrifn. över bergverken i Sachsen, 1768.- X.453.\n\n![text](68,447,905,571) \": Liwijn. Relation öfver Väs manne Lands Järn Bergslager...1656.- X.297.\n\n![text](68,581,964,651) \": Metallbruk, Sveriges... 1777.- X.306:1-2.\n\n![text](796,672,957,741) (Forts.)"
+}

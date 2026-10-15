@@ -1,0 +1,16 @@
+{
+ "id": "13-0285",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/285",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,166,483,240) [ Feif , C. ]\n\n![text](50,287,948,404) Rekommendation för Polhammar till C. Feif. - Afskrift.\n\n![text](151,405,971,527) i: Polhem,Chr.: Blandade skrifter av och om P-. = X. 265:2."
+}

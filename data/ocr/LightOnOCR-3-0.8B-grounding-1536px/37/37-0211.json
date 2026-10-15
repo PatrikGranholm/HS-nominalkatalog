@@ -1,0 +1,16 @@
+{
+ "id": "37-0211",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,33,911,106) M. 71.\n\n![text](29,252,361,314) R a n i e , Hans\n\n![text](29,359,988,548) Tynnelsöö konungsgårdh: tillijka medh alla dher på öhn liggande wilkor och härligheter ... geometrice affrijtadhe åhr 1687. Fol. 20 bl."
+}

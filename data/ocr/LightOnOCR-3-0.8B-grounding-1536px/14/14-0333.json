@@ -1,0 +1,16 @@
+{
+ "id": "14-0333",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,29,941,95) S. 123.\n\n![text](44,181,579,250) Frigelius, Petrus\n\n![text](46,297,718,362) Choralbok. 1768. - 12:o. 0bl.\n\n![text](103,372,905,550) Denna koralbok, som omfattar melodierna till alla gamla psalmboken psalmer, är satt för tvänne stämmor. -"
+}

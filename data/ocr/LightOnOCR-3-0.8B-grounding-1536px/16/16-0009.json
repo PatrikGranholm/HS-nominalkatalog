@@ -1,0 +1,16 @@
+{
+ "id": "16-0009",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](751,31,940,107) * A.1008.\n\n![text](44,177,437,240) Gradin, Arvid\n\n![text](42,291,959,413) Magister Arvid Gradins ingifne skrifter uti Stockholms stads consistorio åren 1748-1749.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0336",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](829,33,979,106) Vu. 11.\n\n![text](29,251,448,316) Perini, Giulio\n\n![text](29,361,980,487) Discorso per l'apertura della nuova Reale academia Fiorentina, 1783. Liten 4:0. Röd maroc."
+}

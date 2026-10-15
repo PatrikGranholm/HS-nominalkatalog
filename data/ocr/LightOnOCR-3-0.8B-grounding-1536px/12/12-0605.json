@@ -1,0 +1,16 @@
+{
+ "id": "12-0605",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,137,999,264) Essen, Reinhold Wilhelm von (1669-1732) general-major, landshövding\n\n![text](42,307,933,384) Reseintyg för lantfiskalen Jacob Holmsteen, 1720\n\n![text](97,424,393,482) i: Autografsaml."
+}

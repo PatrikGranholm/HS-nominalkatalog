@@ -1,0 +1,16 @@
+{
+ "id": "21-0270",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](692,67,865,132) I j 12:17\n\n![text](81,175,859,291) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](82,354,827,466) Uttalande 28 aug. 1810 av överdirektören Afzelius om dåvarande kronprinsen. 2 s."
+}

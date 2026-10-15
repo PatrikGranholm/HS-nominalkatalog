@@ -1,0 +1,16 @@
+{
+ "id": "29-0256",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,252,481,321) Lund, Chr Mosis\n\n![text](27,364,457,437) Se: Rhyzelius, A. ...\n\n![text](759,356,927,437) × A. 642."
+}

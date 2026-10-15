@@ -1,0 +1,16 @@
+{
+ "id": "13-0612",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](31,106,924,177) Fleming, Otto (1697-1778) överste, riksråd\n\n![text](35,225,629,290) Intyg för Carl Götherhielm, 1743\n\n![text](89,344,386,402) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0552",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/552",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](781,61,913,122) H.d.1a\n\n![text](59,254,572,330) [ D e G e e r, släkten ]\n\n![text](59,374,998,666) Ätten De Geer. Stantaflor öfver samtliga dess grenar från äldsta till närvarande tid. Uppsala, tr.1920. Med handskrivna rättelser och tillägg samt inklistrade tidningsurklipp.\n\n![text](58,854,207,924) 1958/41"
+}

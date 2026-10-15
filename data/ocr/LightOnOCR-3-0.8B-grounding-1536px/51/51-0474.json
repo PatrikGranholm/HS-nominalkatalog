@@ -1,0 +1,16 @@
+{
+ "id": "51-0474",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](746,31,979,94) Vf 233 m 1-5\n\n![text](101,141,751,257) Värnlund, Rudolf (1900-1945) förf.\n\n![text](101,318,860,493) Manuskript, utkast och uppsatser, dagbok, anteckningsböcker m. m. [Se förteckning i realkatalogen!]\n\n![text](698,802,870,875) $\\mathbf{E} \\mathbf{L} \\mathbf{b} \\quad \\mathbf{L} \\mathbf{S}$"
+}

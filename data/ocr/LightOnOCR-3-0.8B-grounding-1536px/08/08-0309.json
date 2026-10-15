@@ -1,0 +1,16 @@
+{
+ "id": "08-0309",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](41,153,518,217) Consistorium\n\n![text](41,264,964,390) Acta Consistorii in comitiis publicis Holmiae habitis a:o 1660 27 sept.-29 nov. - 4:0.\n\n![text](162,436,572,501) = Engestr. B.X.1.58."
+}

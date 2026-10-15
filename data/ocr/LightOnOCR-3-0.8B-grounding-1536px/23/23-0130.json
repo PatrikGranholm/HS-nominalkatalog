@@ -1,0 +1,16 @@
+{
+ "id": "23-0130",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](757,6,999,74) A.987a (nr 25)\n\n![text](44,237,509,306) [ Katekesen 1686 ]\n\n![text](42,411,951,657) Undertechnades oförgripelige tancar öfwer spörsmaßl som Catechismus Lutheri är förklarat med, tryckt och utgången för åhr 1686 som föllier ... [Undertecknare saknas.]"
+}

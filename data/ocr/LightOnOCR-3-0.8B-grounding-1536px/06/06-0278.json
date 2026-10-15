@@ -1,0 +1,16 @@
+{
+ "id": "06-0278",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/278",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](761,7,972,83) Vt. 128:1.\n\n![text](48,166,522,242) Brehman, högare\n\n![text](48,281,661,357) Verser vid hans graf. - Fol."
+}

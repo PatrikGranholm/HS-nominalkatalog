@@ -1,0 +1,16 @@
+{
+ "id": "05-0430",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](666,33,954,104) Kempes autogr.\n\n![text](57,244,588,370) Blåman, G W(?) artist\n\n![text](55,417,949,537) Resepass för Carl Bitterbergh, 13 sept.1698. Tv.8:o. 1 bl."
+}

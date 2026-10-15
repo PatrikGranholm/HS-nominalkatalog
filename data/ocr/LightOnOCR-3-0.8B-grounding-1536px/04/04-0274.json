@@ -1,0 +1,16 @@
+{
+ "id": "04-0274",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](44,53,109,115) 2 .\n\n![text](45,192,399,257) Bergsbruk\n\n![text](45,304,896,486) Se: Bergshandtering. Några grunddrag till hist. om bergshandteringen i Sverige . 1833. X.290.\n\n![text](66,498,938,677) \": Basilius Valentinus: Büchlein von berckwerck.... X.272.\n\n![text](722,671,881,738) (Forts.)\n\n![image](464,824,537,944) black circular stamp with vertical line"
+}

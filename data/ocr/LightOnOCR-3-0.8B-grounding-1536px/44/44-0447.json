@@ -1,0 +1,16 @@
+{
+ "id": "44-0447",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,248,381,312) Stockholm\n\n![text](28,366,351,432) Byggnadsordning.\n\n![text](66,444,988,571) Se: Yttrande över byggnadsnämndens förslag... 1883. S. 40.\n\n![text](718,787,894,874) 44 444"
+}

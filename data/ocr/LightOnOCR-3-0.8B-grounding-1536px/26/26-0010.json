@@ -1,0 +1,16 @@
+{
+ "id": "26-0010",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,246,933,312) Laboratorium mechanicum\n\n![text](27,361,994,488) Se: Polhem, Chr., Afskrifter af handlingar, in-lagor... Fol. I.p. 26."
+}

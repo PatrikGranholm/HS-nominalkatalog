@@ -1,0 +1,16 @@
+{
+ "id": "32-0037",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/37",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](779,10,931,99) A. 454.\n\n![text](26,248,361,312) C/ M u n k , Petrus\n\n![text](29,359,994,717) Annotationes qvædam circa prælectiones P- M- de theologia dogmatica vel theologia Völdikiana ... a N.Blohm, Lundæ 1775. 4:o. Smnb.m.Fröling, M.S., Collegium institutiones theologiae naturalis Baumeisterii... 1775."
+}

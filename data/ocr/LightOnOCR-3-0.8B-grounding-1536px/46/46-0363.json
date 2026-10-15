@@ -1,0 +1,16 @@
+{
+ "id": "46-0363",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](731,24,922,87) U 387:62 a\n\n![text](31,135,825,251) Söderberg, Johan Edvard (1849-1928) aktuarie\n\n![text](31,338,937,457) Släktregister tillegnadt Pehr Adolf Collijn den 4 september 1890. Utarbetadt af Edv. Söderberg.\n\n![text](705,804,874,879) L9E 9b"
+}

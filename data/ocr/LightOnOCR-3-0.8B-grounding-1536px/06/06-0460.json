@@ -1,0 +1,16 @@
+{
+ "id": "06-0460",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,183,729,252) Brinkman, Carl Gustaf von\n\n![text](48,295,905,425) Diktens öar. Till Leopold. - 10 bl., 4:o. Orig.\n\n![text](150,411,801,533) i: Leopoldiana (Westbergs saml.) Vf. 135."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0582",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/582",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![list](11,213,148,276)\n+ Ar v\n\n![text](55,383,888,450) Se: Sparre, E., Än en annan rättelse om arffall.\n\n![text](51,494,380,567) I : D. 151, s. 46."
+}

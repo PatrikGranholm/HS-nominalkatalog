@@ -1,0 +1,16 @@
+{
+ "id": "05-0099",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.29,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](800,31,929,101) P. 21.\n\n![text](46,184,500,251) Bjurbäck, Olof\n\n![text](29,299,963,594) \"Philosophiska Undersökningar öfver den mänskliga Frihetens väsende... af F.W.J.Schelling (Öfvers.) Eller Schelling, vederlagd af sig själv; jämte några öfversättarens anmärkningar\". - Fol.\n\n![text](166,613,946,794) Förra delen av handskriften är skriven av E.G.Geijer som gymnasist... senare hälften är egenhändigt av B."
+}

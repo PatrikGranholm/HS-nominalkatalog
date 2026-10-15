@@ -1,0 +1,16 @@
+{
+ "id": "43-0031",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](68,87,389,145) Slottslän\n\n![list](72,201,292,257)\n- hövitsmän.\n\n![text](70,315,531,375) Ahnlund, Nils, excerpter.\n\n![text](127,428,314,489) i: L 69:82\n\n![text](711,804,880,879) 43 029"
+}

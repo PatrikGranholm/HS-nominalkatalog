@@ -1,0 +1,16 @@
+{
+ "id": "46-0542",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](57,112,748,181) \"Talis Qualis\" - Manuskript\n\n![text](74,224,765,292) Gåva av Paul Strandberg, 4 sid., 1892\n\n![text](130,343,395,403) i: Biographica\n\n![page_number](709,801,881,877) 46 540"
+}

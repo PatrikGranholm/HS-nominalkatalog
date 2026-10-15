@@ -1,0 +1,16 @@
+{
+ "id": "22-0072",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](796,22,891,96) N.98\n\n![text](46,157,844,254) Juslenius, Daniel (1676-1752)\n\n![text](47,334,992,522) Lexicon fennico-latinum Juslenii. [Kompendium av J:s Suomaleisen sana-lugum coetus... Fenni-ci lexici tentamen... . Sthlm 1745.]\n\n![page_number](50,861,200,941) 1911/43"
+}

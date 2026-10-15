@@ -1,0 +1,16 @@
+{
+ "id": "22-0511",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](26,209,322,289) [Karl XII]\n\n![text](25,336,929,461) In regis ac juvenis Caroli XII ... victoriam Narvemsem ... 1700 compositam [m.m.]\n\n![text](207,500,740,573) Engestr. B.II.2.2.(nr 47)."
+}

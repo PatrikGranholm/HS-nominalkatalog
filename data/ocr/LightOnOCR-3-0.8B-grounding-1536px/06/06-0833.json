@@ -1,0 +1,16 @@
+{
+ "id": "06-0833",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/833",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.68,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](49,145,496,224) [B u r d h, Hans, dräng]\n\n![text](46,260,960,341) Bildstein, Christoffer Conrad (1672-1752) överste\n\n![text](42,375,977,671) Anhållan om resepass för sig själv, sin maka Eva Elisabet Uggl a och två barn, Mad. Emarentzia Forsten, pigan Lisa Strömborg, drängarna Hindrich och Hans Burdh, fältväbeln Anders Malm och sergeanten von Schildten 1744\n\n![text](100,722,396,781) i: Autografsaml."
+}

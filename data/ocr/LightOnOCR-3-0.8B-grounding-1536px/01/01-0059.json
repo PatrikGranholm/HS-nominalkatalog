@@ -1,13 +1,16 @@
 {
  "id": "01-0059",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/59",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 17.69,
+ "temperature": 0.0,
+ "seconds": 3.58,
  "image_size": [
   1536,
   910
  ],
- "text": "![text](47,211,527,282) Acta publica\n\n![text](49,325,661,392) Avskrifter från 1726 och 1739.\n\n![text](192,437,742,507) Rålams Saml. 4:0, nr. 159."
+ "text": "![text](46,209,527,282) Acta publica\n\n![text](48,324,661,391) Avskrifter från 1726 och 1739.\n\n![text](192,436,742,506) Rålams Saml. 4:0, nr. 159."
 }

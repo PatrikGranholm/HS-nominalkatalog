@@ -1,0 +1,16 @@
+{
+ "id": "36-0441",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](785,41,929,106) A. 202.\n\n![title](26,244,670,317) Predikosamling II\n\n![text](27,357,988,594) Handskrift från 1400-talet, innehållande predikningar m.m. vid olika kyrkliga högtidsdagar. Papp. 1 vol. 8:o. Handskr. urspr. tillhörig kartusianerklostret i Erfurt."
+}

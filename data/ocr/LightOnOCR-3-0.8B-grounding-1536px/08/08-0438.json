@@ -1,0 +1,16 @@
+{
+ "id": "08-0438",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](46,114,951,282) Cronhamn, Jöns (Johan) Peter (1803-1875) tonsättare, musikkritiker, sekr. i Musikal. Akademien\n\n![text](48,354,255,404) Korsfararna\n\n![text](48,454,938,576) Se: Cronhamn, Johan, Nunnornas Chor i templet ur Korsfararna"
+}

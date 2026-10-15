@@ -1,0 +1,16 @@
+{
+ "id": "04-0064",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](29,219,609,294) Bergenhjelm, Johan\n\n![text](29,327,990,404) Personalier över dr. Ulrika Eleonora d.ä. 1693.\n\n![text](91,442,664,521) Engestr. B.II.1.12.(nr 104)."
+}

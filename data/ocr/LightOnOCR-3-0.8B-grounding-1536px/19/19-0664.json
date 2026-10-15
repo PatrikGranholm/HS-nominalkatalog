@@ -1,0 +1,16 @@
+{
+ "id": "19-0664",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](787,17,912,84) I.150.\n\n![text](37,183,598,258) H j e l m e r u s , J Z\n\n![text](37,295,938,487) Matrikel öfver Wexiö stifts tjenstemän 1799. (Tr.). Interfolierat ex. med tillägg af M.L. Ståhl. - Orig. 4:0."
+}

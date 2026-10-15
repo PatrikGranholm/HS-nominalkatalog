@@ -1,0 +1,16 @@
+{
+ "id": "19-0413",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](802,54,942,122) D 991 a\n\n![text](62,164,898,284) H e n s c h e n , Erasmus Gabriel (1756-1825) överstelöjtnant\n\n![text](62,336,896,461) Mémoires sur la campagne des Svédois en 1790. Koncept med strykningar och tillägg.\n\n![text](65,515,268,571) 1 vol. fol."
+}

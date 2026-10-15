@@ -1,0 +1,16 @@
+{
+ "id": "33-0119",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](55,85,977,207) [N o r d s t r ö m, Nils Johan (1891- ) litteratur- och lärdomshistoriker]\n\n![text](53,258,514,318) Ahnlund, Nils, excerpter.\n\n![text](109,369,315,431) i: L 69:129"
+}

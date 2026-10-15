@@ -1,0 +1,16 @@
+{
+ "id": "50-0666",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/666",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,240,688,314) W i j k s t r ö m , Martin Filip\n\n![text](29,360,458,427) Se: Wijkström, Filip.\n\n![page_number](698,801,875,881) 50 664"
+}

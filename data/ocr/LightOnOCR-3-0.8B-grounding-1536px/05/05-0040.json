@@ -1,0 +1,16 @@
+{
+ "id": "05-0040",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](27,116,996,224) B i e l k e, Nils Adam (1724-1792) riksråd, överste-marskalk, pres. i bergskoll.\n\n![text](28,279,996,401) Kvitto på pengar som betalats av generalkonsul Wolff 1746\n\n![text](85,454,382,508) i: Autografsaml."
+}

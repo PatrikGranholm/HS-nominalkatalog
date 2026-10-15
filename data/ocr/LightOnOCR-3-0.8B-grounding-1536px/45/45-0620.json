@@ -1,0 +1,16 @@
+{
+ "id": "45-0620",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](683,31,970,103) i: D. 329:3:2.\n\n![text](29,249,383,314) S t r ä n g n ä s\n\n![text](30,365,235,424) Domkyrkan.\n\n![text](29,421,994,591) Anteckning af de kongl. och furstliga personers namn, hvilkas lik förvaras i ... Strengnäs domkyrka. Avskr.\n\n![page_number](703,803,875,878) 819 57"
+}

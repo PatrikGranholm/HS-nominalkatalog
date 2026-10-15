@@ -1,0 +1,16 @@
+{
+ "id": "17-0268",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/268",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](616,23,929,112) Ex. A: U.95 b 2.\n\n![text](50,259,362,333) Göteborg\n\n![text](48,372,992,557) Göteborgs stadsbibliotek. Katalog över Hjalmar Söderbergs papper (H.58) i Göteborgs stadsbibliotek. – Fotostatkopia. 4:0. 1 vol.\n\n![text](696,584,961,941) Ex B: Ref. (H4) Bibliot Sv. Särk GÖTEBOG UB\n\n![text](56,831,208,909) 1960/90"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0003",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](533,81,861,139) Vp11e:1998/99:20\n\n![text](101,248,635,311) Ohlsson, Bengt (1963- )\n\n![text](100,424,450,477) Rendez-vous i Rio\n\n![text](99,664,982,724) Pjäshäfte Stockholms Stadsteater. (Duplic.)"
+}

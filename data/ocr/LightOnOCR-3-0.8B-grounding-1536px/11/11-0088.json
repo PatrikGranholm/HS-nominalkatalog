@@ -1,0 +1,16 @@
+{
+ "id": "11-0088",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,188,575,269) [ E d e n b e r g, Claes ]\n\n![text](38,306,590,379) Se:[ Edenberg]: Sköldebref."
+}

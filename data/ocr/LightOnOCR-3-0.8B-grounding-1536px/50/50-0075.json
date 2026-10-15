@@ -1,0 +1,16 @@
+{
+ "id": "50-0075",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](18,289,329,370) [Weiss, M.\n\n![text](633,290,905,370) tysk sångare]\n\n![text](20,411,983,542) Se: Josephson, L., Biografier öfver teaterfolk. I. 43.\n\n![text](703,800,877,875) b20 05"
+}

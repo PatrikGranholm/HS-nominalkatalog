@@ -1,0 +1,16 @@
+{
+ "id": "02-0565",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](833,43,941,114) S.96.\n\n![text](46,222,398,284) Arthusius\n\n![text](46,331,957,396) Electio & Coronatio Imperatoris Mathiae, 1612.\n\n![list](168,396,394,456)\n- Bred 4:0."
+}

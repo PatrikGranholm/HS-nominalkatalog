@@ -1,0 +1,16 @@
+{
+ "id": "06-1024",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1024",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](687,29,976,96) Kempes autogr.\n\n![text](35,244,977,372) Bäckman, Wilhelm Olof Anders (1824–1911) sagoförf.\n\n![text](38,411,974,534) [Impromptu om C.J.L.Almquist]. [omkr.1855?]. Tv.16:o. 1 bl."
+}

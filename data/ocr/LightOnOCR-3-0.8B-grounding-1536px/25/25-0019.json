@@ -1,0 +1,16 @@
+{
+ "id": "25-0019",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](779,24,946,99) Vf. 132.\n\n![text](26,244,969,487) Kullberg, Anders Carlsson af Poem, dels afskrifter, dels original. Fol. (i omslag)."
+}

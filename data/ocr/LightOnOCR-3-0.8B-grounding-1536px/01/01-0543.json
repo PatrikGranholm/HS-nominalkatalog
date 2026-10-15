@@ -1,0 +1,16 @@
+{
+ "id": "01-0543",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](687,33,872,109) I. 161 a.\n\n![text](38,181,229,243) Album\n\n![text](38,288,975,468) civium Nationis Stockholmiensis [Upsaliae]. – Avskrift med inledning av Eli F. Heckscher. – 1 pf. fol.\n\n![footer](38,876,228,954) 1959/16:6"
+}

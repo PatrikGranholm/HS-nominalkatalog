@@ -1,0 +1,16 @@
+{
+ "id": "09-0132",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](703,86,987,151) M 171 a 14:1-14\n\n![text](96,224,857,344) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](98,405,999,574) Kronologiskt ordnade excerpt om franska sjöfärder, trol. ur Archives de la marine \"vaisseaux extraits\"."
+}

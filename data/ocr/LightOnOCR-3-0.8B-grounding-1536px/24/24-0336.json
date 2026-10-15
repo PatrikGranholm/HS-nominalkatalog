@@ -1,0 +1,16 @@
+{
+ "id": "24-0336",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,6,911,71) L 54:44\n\n![text](40,222,925,300) [Kreuger, Torsten (1884-1973)] civ.-ing.\n\n![text](40,350,999,471) Div. anteckningar och handlingar om Ivar och Torsten Kreuger."
+}

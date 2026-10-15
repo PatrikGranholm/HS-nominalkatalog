@@ -1,0 +1,16 @@
+{
+ "id": "38-0229",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](29,114,463,172) R i l k e, Rainer Maria\n\n![text](29,224,333,286) Se: Donner, Olly"
+}

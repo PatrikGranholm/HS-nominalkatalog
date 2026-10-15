@@ -1,0 +1,16 @@
+{
+ "id": "42-0685",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/685",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,142,218,209) Skåne\n\n![text](29,250,999,831) Se: Bonde, Chr.: Berättelse om Skånes, Hallands och Blekinges tillstånd ... 1658. M.109. \" : Brocman, N.R.: Anmärkningar öfver ... i: Tillas, D.: Svenska topogr. saml.4:0.5. M.23. \" : Cronholm, A.: Samlingar rörande Skånes historia. M.110. \" : Wåhlin, Chr.: Anteckn. rörande Skåne; i: Wåhlin, Chr.: Anteckn. vid 1809 ... års riksdagar 3, sid. 205-214, 216-223, 227-229. D. 1059:3."
+}

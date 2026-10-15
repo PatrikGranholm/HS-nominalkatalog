@@ -1,0 +1,16 @@
+{
+ "id": "10-0415",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](44,133,918,244) Duval, Gustaf (1630-1692) resident i Danmark, landshövding\n\n![text](47,296,954,360) Anhållan om resepass för Jan Christoff Fast, 1699\n\n![text](103,421,399,474) i: Autografsaml."
+}

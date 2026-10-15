@@ -1,0 +1,16 @@
+{
+ "id": "10-0163",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,174,614,242) Dorpat, Universitetet.\n\n![text](42,290,999,657) De förr i K. Biblioteket befintliga akterna från det Dorpatska universitetsarkivet äro sedan mycket lång tid återställda till Dorpat, huvudsakligen genom förmedling av ministern Suchtelen. Andra delar av saml. ha återställts genom Riksarkivet i senare tid."
+}

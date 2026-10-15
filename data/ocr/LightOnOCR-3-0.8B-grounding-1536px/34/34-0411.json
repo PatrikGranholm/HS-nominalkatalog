@@ -1,0 +1,16 @@
+{
+ "id": "34-0411",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](787,29,975,98) I. o. 20.\n\n![text](29,240,999,484) Oxenstjerna, Gabriel, (1641–1707), Grefve, Guvernör Minnesanteckningar af G– O– och hans lärare 1–2. Orig. 4:0."
+}

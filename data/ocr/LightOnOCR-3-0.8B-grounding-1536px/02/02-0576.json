@@ -1,0 +1,16 @@
+{
+ "id": "02-0576",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,37,927,111) X.99.\n\n![text](48,209,320,274) A r t z n e i\n\n![text](48,324,681,389) Ein Buch von Artznei. - Fol."
+}

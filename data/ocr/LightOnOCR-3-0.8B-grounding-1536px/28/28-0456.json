@@ -1,0 +1,16 @@
+{
+ "id": "28-0456",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](535,34,999,109) Ep, L. 19:1-6, 20:1-15\n\n![text](25,244,991,318) Lindh, N.M., Boktr.- & förl.-firma, Örebro\n\n![text](27,364,950,488) Brev till innehavare av boktryckeri- och förlagsfirman N.M.L-. 21 vol. 4:0."
+}

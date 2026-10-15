@@ -1,0 +1,16 @@
+{
+ "id": "17-0405",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.85,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](211,257,659,327) Hagby socken, Upps. län.\n\n![text](211,367,496,440) F. h. 2: 245-250."
+}

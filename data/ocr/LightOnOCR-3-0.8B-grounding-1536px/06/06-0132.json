@@ -1,0 +1,16 @@
+{
+ "id": "06-0132",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,46,976,117) Ep. B 26:9\n\n![text](59,148,990,337) [ B r a n t i n g, Lars Gabriel (1799-1881) prof., föreståndare för Gymnas- tiska Centralinstitutet ]\n\n![text](59,388,898,524) Dödsrunor o.d. rörande Gabriel Branting (Kopior av original i Arbetarrörelsens arkiv)"
+}

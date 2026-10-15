@@ -1,0 +1,16 @@
+{
+ "id": "32-0385",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](42,117,476,185) Neovius, familjen\n\n![text](43,227,677,294) Dikter, tal och visor vid jubiléer\n\n![text](79,399,321,457) i: L 89:20-21"
+}

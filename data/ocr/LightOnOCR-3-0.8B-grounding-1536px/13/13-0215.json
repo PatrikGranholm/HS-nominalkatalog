@@ -1,0 +1,16 @@
+{
+ "id": "13-0215",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](725,18,970,86) i: V.s. 143.\n\n![text](31,163,364,227) Fant, Erik M\n\n![text](31,269,955,462) [Verser av F-.] Av prof. Fant vid Östgiötha [Nations] lagarnes antagande.- \"Länge hämmad var min skalde-ifver ... \" -"
+}

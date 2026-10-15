@@ -1,0 +1,16 @@
+{
+ "id": "35-0521",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](729,29,955,101) i: Vt. 128.\n\n![text](12,241,922,321) [P e t t e r s s o n , Abraham, kyrkoherde ]\n\n![text](11,361,404,437) Vid hans graf 1763."
+}

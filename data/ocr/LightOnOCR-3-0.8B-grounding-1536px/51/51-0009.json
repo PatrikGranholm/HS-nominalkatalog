@@ -1,0 +1,16 @@
+{
+ "id": "51-0009",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](818,22,950,99) P. 23.\n\n![text](22,244,562,309) Wimmermark, Pehr\n\n![text](22,357,992,480) Inledning till verdensvisheten. Avskrift av Ragnaldus Nicolai (1754–1798) i Jan. 1770. 4:0.\n\n![footer](696,803,870,877) 800 LS"
+}

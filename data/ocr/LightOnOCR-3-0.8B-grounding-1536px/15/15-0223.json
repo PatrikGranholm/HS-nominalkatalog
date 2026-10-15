@@ -1,0 +1,16 @@
+{
+ "id": "15-0223",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](94,138,764,261) G e i j e r, Erik Gustaf (1783-1847) skald, prof.\n\n![text](97,313,821,377) Intyg för Bengt Hjalmar Wahlström, 1842\n\n![text](207,462,501,515) i: Autografsaml."
+}

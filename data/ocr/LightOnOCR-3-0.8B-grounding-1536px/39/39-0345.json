@@ -1,0 +1,16 @@
+{
+ "id": "39-0345",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,24,949,152) B. 331. B. 332.\n\n![text](29,247,405,315) Rålamb, Clas\n\n![text](29,361,619,539) Observationes juris practiceæ. Nr 46 Brocmanni. Annat ex."
+}

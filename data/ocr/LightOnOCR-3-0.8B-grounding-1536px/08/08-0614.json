@@ -1,0 +1,16 @@
+{
+ "id": "08-0614",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](81,112,864,224) Cruus, Jesper Nilsson ( -1651) hovjunkare\n\n![text](81,277,329,338) Frisedel 1614\n\n![text](138,397,437,454) i: Autografaml."
+}

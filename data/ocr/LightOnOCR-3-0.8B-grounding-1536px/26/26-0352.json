@@ -1,0 +1,16 @@
+{
+ "id": "26-0352",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](757,84,909,150) L 93:2:1\n\n![text](134,257,674,376) Landberg, Carl Fredrik lagman\n\n![text](134,431,875,547) Räkningar mellan Johan Gustaf Sergel och C. F. L. m.fl., 1814-15"
+}

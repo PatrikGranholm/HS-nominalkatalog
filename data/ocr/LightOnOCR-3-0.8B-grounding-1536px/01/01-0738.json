@@ -1,0 +1,16 @@
+{
+ "id": "01-0738",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/738",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](46,192,362,257) A l n a n d e r\n\n![text](48,296,744,369) Utdrag af Alanders salighetslära.\n\n![text](251,411,746,479) Rålamb. saml. 8:0 nr 28."
+}

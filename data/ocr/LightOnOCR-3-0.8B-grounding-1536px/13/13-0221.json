@@ -1,0 +1,16 @@
+{
+ "id": "13-0221",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](30,87,316,146) Farleder\n\n![text](33,203,364,260) vid Stockholm m.m.\n\n![text](31,316,493,376) Ahnlund, Nils, $\\text{excerpter}$ .\n\n![text](87,429,275,491) i: L 69:39"
+}

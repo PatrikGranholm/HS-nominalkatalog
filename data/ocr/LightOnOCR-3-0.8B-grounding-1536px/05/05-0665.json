@@ -1,0 +1,16 @@
+{
+ "id": "05-0665",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/665",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](757,54,922,127) I.b. 56.\n\n![text](42,157,416,224) B o n d e , Gustaf\n\n![text](41,269,944,451) Om min mästa lefnad. Riksrådet G- B-s egenhändigt upsatte lefvernes-lopp. Afskrift af Tilas. - 4:0."
+}

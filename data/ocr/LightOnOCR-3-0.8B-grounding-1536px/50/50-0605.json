@@ -1,0 +1,16 @@
+{
+ "id": "50-0605",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](780,13,929,90) S. 246.\n\n![text](24,240,581,303) Wieniawski, Henri\n\n![text](25,345,988,594) 2de Grande Polonaise de Concert pour le Violon avec accompagnement d'Orchestre ... dédiée à S. M. Charles XV ... Op. 21. - Partitur. 1 vol. stor 4:0.\n\n![footer](709,798,883,875) E09 05"
+}

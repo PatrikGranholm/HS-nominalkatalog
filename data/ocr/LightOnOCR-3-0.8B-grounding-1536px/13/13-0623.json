@@ -1,0 +1,16 @@
+{
+ "id": "13-0623",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/623",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](35,108,893,219) \"Flickan och biskopen i Skara\", Visa med noter\n\n![text](35,226,928,397) Se: Falkman, Ludvig Berckan, Brev till bibl:e Harald Wieselgren, 1 st., 1870 samt bil.: Flickan och Biskopen i Skara, visa med noter"
+}

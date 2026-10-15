@@ -1,0 +1,16 @@
+{
+ "id": "06-0295",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](683,56,894,127) L 104 Ö 5:1\n\n![text](17,141,451,214) [ Breitholtz ]\n\n![text](54,233,875,404) Släkten Breitholtz. Kortfattat släktregister upprättat till släktmötet den 3 juni 1950 av Gustaf Breitholtz."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0420",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](35,114,798,184) [H e n s k u s, Carl Frederick, magister]\n\n![text](33,222,838,289) De Geer, Anton Gustaf (dpt 1667-1732) major\n\n![text](35,340,819,405) Intyg för mag. Carl Frederick Henskus 1716\n\n![text](91,461,390,515) i: Autografsaml."
+}

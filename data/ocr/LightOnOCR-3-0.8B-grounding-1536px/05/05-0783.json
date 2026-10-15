@@ -1,0 +1,16 @@
+{
+ "id": "05-0783",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/783",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.37,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](712,5,902,68) L.33:6 c.\n\n![text](40,242,928,311) Borglund, Per Niklas (1806-49) präst\n\n![text](40,360,969,535) Till L.M.Carlander och h.h. nyårsdagen 1845. Fol. 4 bl. - Till L.M.Carlander på namnsdagen 10 aug.1832. 8:o. 2 bl."
+}

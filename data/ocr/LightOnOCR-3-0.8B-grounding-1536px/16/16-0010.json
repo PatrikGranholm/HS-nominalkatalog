@@ -1,0 +1,16 @@
+{
+ "id": "16-0010",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,195,438,262) G r a d i n , Arvid\n\n![text](42,309,759,381) Se: Zinzendorfiana.- = A. 625 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0066",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](42,177,918,294) Galdenbladh, Drottn. Christinas sekreterare.\n\n![text](42,314,735,381) Se: Christina, Ouvrage de Loisir.-\n\n![text](206,427,672,491) = Rålamb. Fol., nr.138."
+}

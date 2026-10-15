@@ -1,0 +1,16 @@
+{
+ "id": "48-0289",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](153,230,640,294) Tännäs socken, Jämtl.län.\n\n![text](151,340,317,412) F.1.9:5.\n\n![text](709,801,880,876) 48 288"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1132",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](59,134,914,254) Börjesson, Johan (1790-1866) teol.dr., prost, förf.\n\n![text](61,303,527,371) \"Fridhem\". Diktmanuskript\n\n![text](59,423,896,540) Se: Börjesson, Johan, Brev till fru Charlotte Ramsay"
+}

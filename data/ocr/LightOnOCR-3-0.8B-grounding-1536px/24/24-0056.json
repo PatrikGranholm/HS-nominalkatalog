@@ -1,0 +1,16 @@
+{
+ "id": "24-0056",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](94,140,801,211) Koch, Martin (1882-1940) författare\n\n![text](97,260,412,321) Flugan. 2 s. Fol.\n\n![text](190,375,361,440) i: L 64:4"
+}

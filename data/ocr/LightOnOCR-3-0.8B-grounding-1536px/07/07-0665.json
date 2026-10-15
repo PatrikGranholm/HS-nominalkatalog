@@ -1,0 +1,16 @@
+{
+ "id": "07-0665",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/665",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.25,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](39,162,353,227) C e s s o l i s\n\n![text](38,277,514,340) Se: Jacobus de Cessolis"
+}

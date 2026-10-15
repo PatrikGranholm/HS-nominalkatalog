@@ -1,0 +1,16 @@
+{
+ "id": "40-0013",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.66,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](553,25,971,84) NS 1970/107:11 Edfelt\n\n![text](23,132,974,250) S a c h s, Nelly (Leonie) (1891-1970) (övers.) förf.\n\n![text](20,306,963,600) Dikter av Bertil Malmberg, Rabbe Enckell, Ragnar Thoursie, Artur Lundkvist, Werner Aspenström och Elsa Grave. Övers. till tyska av Nelly Sachs, 6 bl. [Maskinskr., genomslagskop.]"
+}

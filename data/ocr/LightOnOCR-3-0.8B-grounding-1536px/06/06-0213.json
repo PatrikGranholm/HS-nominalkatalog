@@ -1,0 +1,16 @@
+{
+ "id": "06-0213",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](582,29,881,98) Vp 11e:1965/66:1\n\n![text](47,138,661,206) Brecht, Bertolt (1898-1956)\n\n![text](49,256,253,314) ARTURO UI.\n\n![text](47,426,972,554) Pjäshäfte Stockholms Stadsteater spelåret 1965/66. [Duplic.]"
+}

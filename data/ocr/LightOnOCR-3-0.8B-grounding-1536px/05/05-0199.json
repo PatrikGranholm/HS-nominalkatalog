@@ -1,0 +1,16 @@
+{
+ "id": "05-0199",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](43,199,622,271) Björnberg, Matthias\n\n![text](46,316,941,389) Se: [Biörnberg]: Förbättr. af sköldebrefvet."
+}

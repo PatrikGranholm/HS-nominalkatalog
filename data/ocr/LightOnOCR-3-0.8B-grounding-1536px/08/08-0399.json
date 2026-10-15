@@ -1,0 +1,16 @@
+{
+ "id": "08-0399",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,111,914,227) C r e u t z, Gustaf (1683-1746) överste, landshövding\n\n![text](42,279,785,341) Resepass för fältväbel Johan Arosel 1727\n\n![text](100,399,396,455) i: Autografsaml."
+}

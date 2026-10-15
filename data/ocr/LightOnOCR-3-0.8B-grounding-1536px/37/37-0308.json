@@ -1,0 +1,16 @@
+{
+ "id": "37-0308",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](27,244,975,321) Redliga Förbundet. (Sällskap)\n\n![text](29,364,972,431) Se: Olof, S:t. Vo. 30."
+}

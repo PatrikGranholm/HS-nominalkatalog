@@ -1,0 +1,16 @@
+{
+ "id": "30-0168",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,112,700,177) [M a l m s t e d t, Hans, löjtnant]\n\n![text](47,217,907,279) Baltzar, Jakob von (1677-1735) överstelöjtnant\n\n![text](48,336,924,506) Anställningsbevis för löjtnanten Hans Malmstedt vid generalmajor Per Adlerfelts regemente 1723, undertecknat av J. von Baltzar\n\n![text](104,564,401,620) i: Autografsaml."
+}

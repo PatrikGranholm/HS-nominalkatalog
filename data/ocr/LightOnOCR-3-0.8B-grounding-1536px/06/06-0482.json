@@ -1,0 +1,16 @@
+{
+ "id": "06-0482",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](692,77,887,142) M 171 a 13\n\n![text](105,220,851,280) British Museum, London\n\n![text](105,340,979,454) Dahlgren, Erik W., Spanska manuskript i British Museum. Fotostatkopior och anteckningar."
+}

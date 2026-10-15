@@ -1,0 +1,16 @@
+{
+ "id": "02-0526",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/526",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](738,15,900,82) i: X.88.\n\n![text](48,232,642,296) Arnoldus de Villanova\n\n![text](50,349,903,529) Capitulum de Aqua Vitae..... Smb. m. Reinaldus de villanova; Breviarium practice."
+}

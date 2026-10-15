@@ -1,0 +1,16 @@
+{
+ "id": "40-0486",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](759,22,988,94) i: Vt. 128.\n\n![text](24,240,951,314) [S c h e n b o m , Harald, assessor]\n\n![text](25,354,494,427) Verser till honom 1805."
+}

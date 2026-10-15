@@ -1,0 +1,16 @@
+{
+ "id": "15-0429",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,133,957,250) [ G e r t t e n , Sara Augusta v. g.Malmberg, målarinna].\n\n![text](44,277,964,451) Notis om G - i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

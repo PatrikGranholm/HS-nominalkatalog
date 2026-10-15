@@ -1,0 +1,16 @@
+{
+ "id": "41-0204",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](781,24,950,103) A. 708.\n\n![text](27,252,525,318) Schröder, Herman\n\n![text](27,361,974,494) En i synden af Gudi upsökt och igänfunnen siäl ... predikan ... 30 juni 1734. 1 vol. 4:0."
+}

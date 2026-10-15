@@ -1,0 +1,16 @@
+{
+ "id": "05-0411",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,140,918,265) Blomhjelm, Jöran (1635-1714) fortifikationskamrer\n\n![text](44,306,824,388) Intyg för kommissarie Abraham Gemnich 1695\n\n![text](98,427,394,486) i: Autografaml."
+}

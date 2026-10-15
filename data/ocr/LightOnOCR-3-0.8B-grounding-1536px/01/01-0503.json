@@ -1,0 +1,16 @@
+{
+ "id": "01-0503",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](66,104,964,279) A k r e l, Carl Fredrik (1779-1868) generallöjtnant, chef för telegrafverket, adlad Akrell\n\n![text](70,342,520,400) Se: Akrell, Carl Fredrik"
+}

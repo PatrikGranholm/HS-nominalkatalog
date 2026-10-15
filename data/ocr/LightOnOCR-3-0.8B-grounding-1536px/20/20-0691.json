@@ -1,0 +1,16 @@
+{
+ "id": "20-0691",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/691",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](82,101,603,172) [H ö g b e r g, vaktmästare]\n\n![text](78,214,951,328) Bergencerutz, Lars Algerus (1753-1821) överste, myntmästare\n\n![text](79,388,784,449) Resepass för vaktmästaren Högberg 1801\n\n![text](137,504,434,559) i: Autografaml."
+}

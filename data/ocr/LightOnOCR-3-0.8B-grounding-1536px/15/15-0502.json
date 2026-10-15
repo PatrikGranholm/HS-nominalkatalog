@@ -1,0 +1,16 @@
+{
+ "id": "15-0502",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](191,257,762,324) Gillstads socken, Skarab.län.\n\n![text](188,367,498,436) F.h.9. avd.107.\n\n![text](188,477,579,549) F.h.9. \" [II]:50."
+}

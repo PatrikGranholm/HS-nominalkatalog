@@ -1,0 +1,16 @@
+{
+ "id": "02-0075",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](6,25,462,152) Andersson, Gustaf\n\n![text](14,125,864,237) Se: [Brinkmanske arkivet]. Handlingar ur...\n\n![text](38,217,977,348) \" Trolle Ljungby. Arkivet. Förteckning över C.G.v.Brinkmans brev och samlingar.U.372 f."
+}

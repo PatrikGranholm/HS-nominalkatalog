@@ -1,0 +1,16 @@
+{
+ "id": "16-0014",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.97,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](790,31,977,103) A. 180 a.\n\n![text](44,168,352,232) Graduale\n\n![text](42,281,959,457) Dominicanorum. Ital. handskr. från slutet av 1400- el.början av 1500-talet.- Perg. 1 Vol. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0511",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,240,668,309) Undervisningsbok\n\n![text](25,350,911,478) Undervisningsbok för Sverige efter 1686 års riksdags beslut. 4:0.\n\n![text](191,527,658,594) Engestr. C.VII.1.22,23.\n\n![footer](707,803,879,877) 015 87"
+}

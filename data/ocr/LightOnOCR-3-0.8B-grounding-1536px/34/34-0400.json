@@ -1,0 +1,16 @@
+{
+ "id": "34-0400",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](742,25,950,96) Vs. 136 b.\n\n![text](28,244,992,487) Oxenstiern a , Eric Gustaf (1725-1796) Friherre till Eka och Lindö. Tiggar-Tröjan. Omskuren ock förbättrad År 1780. 1 vol. 4:0."
+}

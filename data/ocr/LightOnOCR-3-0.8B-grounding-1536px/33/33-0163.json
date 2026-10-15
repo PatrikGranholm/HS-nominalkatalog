@@ -1,0 +1,16 @@
+{
+ "id": "33-0163",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](724,76,950,149) i: Vt. 128.\n\n![text](27,239,937,321) [N o r d e n f l y c h t , Hedvig Charlotta]\n\n![text](29,357,440,431) Vid hennes död 1763."
+}

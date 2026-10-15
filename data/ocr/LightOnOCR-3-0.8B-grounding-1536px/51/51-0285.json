@@ -1,0 +1,16 @@
+{
+ "id": "51-0285",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/285",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.63,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](42,25,904,96) 1. L.20:1-2.\n\n![text](44,225,821,346) Wrangel, Anton Johan (1679-1763) viceamiral\n\n![text](46,402,657,464) Koncept, räenskaper och brev.\n\n![text](83,460,922,522) 1:1. Egenhändiga koncept till skrivelser.\n\n![text](83,516,514,580) 1:2. Räenskaper m.m.\n\n![text](84,570,997,692) 2:1. Brev till A.J.Wrangel från Anders Björkman, 1739-40. 47 st.\n\n![text](700,802,870,875) b8Z LS"
+}

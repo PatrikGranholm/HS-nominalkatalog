@@ -1,0 +1,16 @@
+{
+ "id": "07-0474",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,163,738,232) Cederhielms bokauktion\n\n![text](38,279,924,406) Katalog med köparnas namn i Nordinska samlingen i Upps.UB."
+}

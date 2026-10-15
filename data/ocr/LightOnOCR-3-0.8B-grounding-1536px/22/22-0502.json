@@ -1,0 +1,16 @@
+{
+ "id": "22-0502",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](29,212,324,289) [K a r l XII]\n\n![text](29,336,992,575) Effigies corporis et animi Caroli XII ... a Polono nobili descripta anno 1715. Ex Cod. ms:s chart. in fol. Biblioth. Vatic. Otthobonianæ n:o 3140, pag. 214 ad 215.\n\n![text](170,621,705,690) Engestr. B.II.2.1.(nr 119)"
+}

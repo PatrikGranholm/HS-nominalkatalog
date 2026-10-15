@@ -1,0 +1,16 @@
+{
+ "id": "36-0118",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,255,505,321) Placius, Vincent\n\n![text](29,367,731,431) De natura et constitutione logices\n\n![text](94,481,970,608) i: Collegia logica, metaphysica et theologica. P. 14."
+}

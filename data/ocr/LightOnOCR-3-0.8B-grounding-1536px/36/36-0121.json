@@ -1,0 +1,16 @@
+{
+ "id": "36-0121",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](151,108,738,280) Plainte de la vierge\n\n![text](124,293,440,439) i: Vu 14\n\n![text](307,447,712,574) pa° occitanska"
+}

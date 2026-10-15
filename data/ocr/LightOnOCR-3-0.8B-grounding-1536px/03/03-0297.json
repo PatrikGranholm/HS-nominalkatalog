@@ -1,0 +1,16 @@
+{
+ "id": "03-0297",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/297",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](37,237,701,309) Bauman, Petter Christopher\n\n![text](38,354,430,421) Se: Cederbaum, P.C."
+}

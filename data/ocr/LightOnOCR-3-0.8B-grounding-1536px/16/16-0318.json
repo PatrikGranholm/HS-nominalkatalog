@@ -1,0 +1,16 @@
+{
+ "id": "16-0318",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,218,499,292) Gräns er, Sveriges\n\n![text](23,334,927,476) Copia af gambla råbreffet emellan Norge och Sverige a:o dni 1476 ... [m.fl. liknande.]\n\n![text](143,515,714,587) Engestr. B.IV.1.16.(nr 1-4)."
+}

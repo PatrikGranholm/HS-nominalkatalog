@@ -1,0 +1,16 @@
+{
+ "id": "14-0725",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.57,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](216,257,744,322) Färnebo socken, Gävleb.län.\n\n![text](216,361,541,432) Se: Österfärnebo."
+}

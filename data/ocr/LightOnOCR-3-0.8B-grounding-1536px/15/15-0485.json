@@ -1,0 +1,16 @@
+{
+ "id": "15-0485",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/485",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![title](44,71,348,135) Gihls bok\n\n![text](46,184,598,249) Jeannins uppsats. F. Lindberg.\n\n![text](98,296,838,417) Ahnlund, N., Excerpter och anteckningar. 1 portf. L 69:91"
+}

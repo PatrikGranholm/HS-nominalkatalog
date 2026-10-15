@@ -1,0 +1,16 @@
+{
+ "id": "14-0640",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,148,801,214) [F u n c k, Tomas (1580-1645) handelsman]\n\n![text](40,257,894,375) Bureus, Anders (Andreas)(1571-1646) kartograf, krigsråd\n\n![text](42,433,915,545) Order åt Hans Jöransson att betala Thomas Funks 63 daler, undertecknat av A. Bureus 1629\n\n![text](98,604,394,657) i: Autografsaml."
+}

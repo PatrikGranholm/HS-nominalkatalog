@@ -1,0 +1,16 @@
+{
+ "id": "14-0319",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](20,127,933,242) Friesendorf, Adolf Ludvig (1746-1810) generellöjtnant\n\n![text](24,296,177,354) Autograf\n\n![text](79,412,375,468) i: Autografsaml."
+}

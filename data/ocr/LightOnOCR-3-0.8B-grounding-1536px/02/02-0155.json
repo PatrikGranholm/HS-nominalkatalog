@@ -1,0 +1,16 @@
+{
+ "id": "02-0155",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](48,204,918,279) Angered-Strandberg, Hilda\n\n![text](46,311,999,390) Mariettas seger. 4:o. (Tr.i Ord och bild 1913.)\n\n![text](151,431,988,554) i: Ep. A 9 b:2. Hilda Angered-Strandberg, Brev... Bih. Ms 2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0250",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](38,67,288,130) Dalarna\n\n![text](42,181,705,237) Gränsen: Dalarna och vidare söderut.\n\n![text](40,297,501,356) Ahnlund, Nils, excerpter.\n\n![text](96,409,284,471) i: L 69:53"
+}

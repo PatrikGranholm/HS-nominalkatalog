@@ -1,0 +1,16 @@
+{
+ "id": "35-0239",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](53,247,448,314) Pécheur, Fred\n\n![text](55,362,957,541) Två st.tidningsartiklar av F- P- . 1. Hos en stockholmsprocentare. - 2.När jag blev tidningsman.\n\n![text](97,562,787,624) Se: Stiernström, K.M:son, Brev....\n\n![text](705,646,911,764) Ep.S.49 a. Forssell."
+}

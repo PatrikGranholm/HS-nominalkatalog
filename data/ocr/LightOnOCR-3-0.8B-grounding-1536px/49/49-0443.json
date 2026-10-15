@@ -1,0 +1,16 @@
+{
+ "id": "49-0443",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](761,16,951,110) $\\times$ D. 1045.\n\n![text](24,247,955,315) Wanberg, landshöfding\n\n![text](24,355,996,538) Skrifvelser utgångna från Vasa läns landskontor 1808 30 mars–9 maj utfärdade af landshöfding W. Afskrift.\n\n![page_number](705,807,875,879) 89b 6b"
+}

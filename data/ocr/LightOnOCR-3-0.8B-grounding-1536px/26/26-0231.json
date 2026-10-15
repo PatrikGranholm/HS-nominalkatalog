@@ -1,0 +1,16 @@
+{
+ "id": "26-0231",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](161,10,512,101) *Lagerlöf, släkten*\n\n![text](166,118,660,175) Lagerlöfska släktarkivet\n\n![text](166,227,392,284) Acc. 1996/1\n\n![text](164,344,887,461) Provisoriskt ordnad, se förteckning i realkatalogen [L] Lagerlöf"
+}

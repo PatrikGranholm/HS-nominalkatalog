@@ -1,0 +1,16 @@
+{
+ "id": "16-0242",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,157,522,227) Gross-Glogau\n\n![text](51,269,655,339) (Torstenson d. 30 aug. 1642).\n\n![text](44,347,879,417) Uppställningsplan i: = X. 852 a: nr.26."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0196",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](764,29,934,102) * D.248.\n\n![text](35,200,811,276) Barfod, Georg Henrik (1739-1768)\n\n![text](36,317,978,507) Sköldemärken tillhörige Svenska grefliga, friherrliga och adeliga å Riddarhuset icke introducerade ätter 1500-1732. - Orig.konc. 4:0."
+}

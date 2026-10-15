@@ -1,0 +1,16 @@
+{
+ "id": "49-0539",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](744,84,883,152) U 387:4\n\n![text](60,138,641,199) Vatikanen, biblioteket\n\n![text](60,252,862,372) Collijn, Isak, Anteckningar till studiet av Bibliotheca Reginae i Vatikanen.\n\n![footer](698,807,868,887) E9S 6b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0208",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](55,130,880,244) Breant, David (1677-1739) kapten, adlad De Briant\n\n![text](55,305,433,362) Se: De Briant, David"
+}

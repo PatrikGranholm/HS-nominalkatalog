@@ -1,0 +1,16 @@
+{
+ "id": "34-0358",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](783,31,972,101) I. o. 12.\n\n![text](27,244,1000,318) [Oxenstjerna, Axel (1583–1654), Grefv Rikskansler]\n\n![text](27,364,999,657) Halén, Dan.E., Samlingar till Axel Oxenstjernas biografi. 1. Biografiskt tillägg i det mästa utdragit utur S.T.Berchs lefvernes beskrifningar. 2. Utdrag och öfversättningar af utländska historiska upgifter ... folio."
+}

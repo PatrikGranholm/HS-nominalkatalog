@@ -1,0 +1,16 @@
+{
+ "id": "19-0526",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/526",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](53,161,762,232) Hesselius, Andreas (1677-1733)\n\n![text](57,271,637,344) Dagbok, 1712. 2 bl. [Fragment.]\n\n![text](112,394,487,456) i: Autografsamlingen"
+}

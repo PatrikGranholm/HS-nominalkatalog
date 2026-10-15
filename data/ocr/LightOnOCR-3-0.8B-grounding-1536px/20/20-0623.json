@@ -1,0 +1,16 @@
+{
+ "id": "20-0623",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/623",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,187,594,254) Häggström, Abraham\n\n![text](40,301,979,481) Om Burträsk sokne-kyrcka. 1771.-Orig. Fol. 2.s. i: Tilas, D.: Topogr.saml.öfv.Sverige.- Fol. = M. 22."
+}

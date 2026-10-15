@@ -1,0 +1,16 @@
+{
+ "id": "14-0664",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](38,151,194,221) Fyen\n\n![text](38,262,842,344) Se: Edgren, P.A.: Tåget till Fyen 1848.-"
+}

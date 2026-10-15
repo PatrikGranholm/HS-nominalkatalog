@@ -1,0 +1,16 @@
+{
+ "id": "02-0228",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](580,72,883,139) Vp 11d:1986/87:3\n\n![text](79,181,675,248) Anouilh, Jean (1910–1987)\n\n![text](79,297,844,414) Damorkestern. Övers.: Ingemar och Mikaela Leckius.\n\n![text](80,703,935,779) Pjäshäfte Dramaten spelåret 1986/87. [Duplic.]"
+}

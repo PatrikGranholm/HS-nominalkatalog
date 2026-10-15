@@ -1,0 +1,16 @@
+{
+ "id": "50-0320",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,11,946,90) A. 420.\n\n![text](25,244,494,306) W e s b ä c k , Zach.\n\n![text](24,357,990,534) Kort uttog af mag. Z. Wessbäcks förklaring öf- ver första acten af Jesu Christi lijdandes his- toria. 40 blad. 4:0.\n\n![footer](705,804,876,875) 6LE 05"
+}

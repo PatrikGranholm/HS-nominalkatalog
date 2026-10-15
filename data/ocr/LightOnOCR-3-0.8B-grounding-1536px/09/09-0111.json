@@ -1,0 +1,16 @@
+{
+ "id": "09-0111",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](50,237,931,364) Dahlgren, Carl Fredric (1791-1844) präst, förf.\n\n![text](53,412,644,474) Die Schwindsüchtige. Gedicht.\n\n![text](137,530,522,588) Se: Jederholm, F.T.\n\n![text](609,588,931,696) i: Autografsaml. JEDERHOLM"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0010",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](24,244,587,311) Psalm-melodier\n\n![text](29,358,968,597) Se: Zellbell, F., Svenska Psalmernas Melodier ... 1749. S. 120. \" : Melodierna till n° 1 - n° 118 i Gamla Psalmboken ... S. 129."
+}

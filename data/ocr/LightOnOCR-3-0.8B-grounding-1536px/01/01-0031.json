@@ -1,13 +1,16 @@
 {
  "id": "01-0031",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/31",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 17.67,
+ "temperature": 0.0,
+ "seconds": 3.52,
  "image_size": [
   1536,
   908
  ],
- "text": "![text](51,84,960,198) A c h r e l i u s, Daniel (1644-1692) universitets- lärare i Åbo\n\n![text](51,257,235,316) 1 autograf\n\n![text](105,373,389,430) i: Autografsaml."
+ "text": "![text](50,81,961,198) A c h r e l i u s, Daniel (1644-1692) universitets- lärare i Åbo\n\n![text](52,257,235,314) 1 autograf\n\n![text](106,374,388,429) i: Autografsaml."
 }

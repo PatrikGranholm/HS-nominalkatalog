@@ -1,0 +1,16 @@
+{
+ "id": "41-0180",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](46,84,846,209) [S c h o t t e, Per Axel Victor (1860-1923) statsråd, landshövding]\n\n![text](43,256,943,432) Undén, Östen, Tal [på vers] vid statsminister Edéns middag [1919] med karakteristik av Schotte och de andra statsråden.\n\n![text](138,488,328,550) i: L 54:56"
+}

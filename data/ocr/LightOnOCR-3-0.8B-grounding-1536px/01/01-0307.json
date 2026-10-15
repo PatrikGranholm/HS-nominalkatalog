@@ -1,0 +1,16 @@
+{
+ "id": "01-0307",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,0,926,121) Biogr. Br.\n\n![text](27,209,664,287) [Adlervald, Carl Jacob]\n\n![text](26,327,992,457) Wärdigt minne af C- J- A- firat i Skultuna kyrka d. 15 nov. 1829. Orig. 4:0. 8 s."
+}

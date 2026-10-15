@@ -1,0 +1,16 @@
+{
+ "id": "13-0225",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](53,137,894,209) F a s t, Gustaf Johan (1718-1781) bildhuggare\n\n![text](54,244,964,366) Rekommendationsintyg för bildhuggaregesällen Carl Dylander, 1773\n\n![text](111,422,407,479) i: Autografsaml."
+}

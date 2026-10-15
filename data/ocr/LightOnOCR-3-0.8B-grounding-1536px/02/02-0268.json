@@ -1,0 +1,16 @@
+{
+ "id": "02-0268",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/268",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](812,45,946,111) A. 172\n\n![title](37,207,517,277) Antiphonarium\n\n![text](36,322,900,553) Hs från 1300-talet, ursprungl. tillhörande Klarisserklostret i Köln, ink. till Kungl. bibliot. på den Boisseréeska auktionen i Köln 1854."
+}

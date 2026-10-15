@@ -1,0 +1,16 @@
+{
+ "id": "40-0142",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  984
+ ],
+ "text": "![title](24,226,544,290) Salstakapell\n\n![text](27,334,646,396) Angående bildhuggararbeten där\n\n![text](111,439,987,552) i: Eichhorn, Konsthistoriska saml. 3. Kortz. I. 15."
+}

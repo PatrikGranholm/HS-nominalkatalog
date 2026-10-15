@@ -1,0 +1,16 @@
+{
+ "id": "42-0726",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/726",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](164,254,751,322) Sköns socken, Västernorr l. län.\n\n![text](161,367,448,440) F.h.5. avd.25.\n\n![text](161,479,329,554) F.1.9:5."
+}

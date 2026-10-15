@@ -1,0 +1,16 @@
+{
+ "id": "09-0469",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/469",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,91,332,147) Danviken\n\n![text](49,201,474,263) 1500-talet. De fattiga.\n\n![text](48,317,509,377) Ahnlund, Nils, excerpter.\n\n![text](104,431,275,490) i: L 69:2"
+}

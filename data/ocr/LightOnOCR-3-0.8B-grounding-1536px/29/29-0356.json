@@ -1,0 +1,16 @@
+{
+ "id": "29-0356",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](122,86,575,148) Lundkvist, Artur\n\n![text](122,197,241,258) Papper\n\n![text](177,309,866,374) Se provisorisk förteckning i realkat.\n\n![text](642,424,851,490) [L] 1983/20"
+}

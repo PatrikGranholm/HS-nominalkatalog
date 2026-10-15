@@ -1,0 +1,16 @@
+{
+ "id": "39-0183",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](28,251,364,316) Ruuth, Eric\n\n![text](29,361,996,488) Se: Moberg, P., Brev till frih. E- R- ... 1784-1787 ... och 1782. Ep. M. 8."
+}

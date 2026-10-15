@@ -1,0 +1,16 @@
+{
+ "id": "06-0428",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](807,66,935,132) A. 50.\n\n![text](35,190,430,252) Breviarium\n\n![text](37,294,856,472) för Uppsala ärkestift, utskrivet 1485 av Laurentius Gregorii. - Papp. och perg., 1 Vol., 4:0."
+}

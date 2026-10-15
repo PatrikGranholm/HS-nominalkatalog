@@ -1,0 +1,16 @@
+{
+ "id": "42-0543",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](25,244,383,321) Skogsvård\n\n![text](29,361,990,767) Se: Falkman, L.B., Om Svenska skogarnas nuvarande tillstånd ... x. 390. \" : Tandefelt., Reflexioner över Skogsbristens tilltagande i Finland ... x. 417. \" : Skogsskötseln ... x. 426. \" : Mathis, H., Mémoire sur tous les systèmes.. x. 437."
+}

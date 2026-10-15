@@ -1,0 +1,16 @@
+{
+ "id": "06-0694",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/694",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](24,212,483,279) Brunn, Nils Petter\n\n![text](27,327,966,509) Se: Mariestad. Mariestads anhållan, att kronprins Gustaf ville mottaga burskap i staden ... 1769. Engestr.B.II.2.30.(nr 116)."
+}

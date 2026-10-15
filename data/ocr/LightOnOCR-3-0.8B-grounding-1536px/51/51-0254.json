@@ -1,0 +1,16 @@
+{
+ "id": "51-0254",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](768,13,933,98) $^{xB.}$ 481.\n\n![text](25,242,746,314) Voltemat, J. A. och P. A.\n\n![text](26,359,975,542) Handlingar i revisionssaken emellan Stockholms stads justitiecollegium samt landshövdingen J. A och majoren P. A. Voltemat. – 1775.\n\n![text](698,800,872,874) $\\mathbb{C}SZ$ $\\mathbb{L}S$"
+}

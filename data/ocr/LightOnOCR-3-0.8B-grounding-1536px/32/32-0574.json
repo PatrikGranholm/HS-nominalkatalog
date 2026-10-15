@@ -1,0 +1,16 @@
+{
+ "id": "32-0574",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/574",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](604,54,957,118) Vp 11e:1999/00:12\n\n![text](87,151,544,227) Nilsson, Magnus\n\n![text](88,270,419,331) PEPPARROTSLANDET\n\n![text](87,387,973,461) Pjäshäfte (duplic.), Stockholms Stadsteater\n\n![text](86,497,520,562) Se även Realkatalogen"
+}

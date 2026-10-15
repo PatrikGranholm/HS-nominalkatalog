@@ -1,0 +1,16 @@
+{
+ "id": "12-0542",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](48,161,548,225) Ermersch, J J\n\n![text](50,275,972,454) Se: Memorial huru medicamenter brukas böra 1717. - Smnskr.m.:Martini,Ol.:Läkarebok.- 1 Vol. 8:0. = X. 28."
+}

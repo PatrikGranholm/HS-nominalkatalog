@@ -1,0 +1,16 @@
+{
+ "id": "21-0500",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](704,54,875,117) L 68:18:1\n\n![text](75,162,895,235) [Johansson, Ewa Gustava (1859-1933)]\n\n![text](73,337,968,461) Div. papper rör. Ewa Johansson och hennes stärbhus."
+}

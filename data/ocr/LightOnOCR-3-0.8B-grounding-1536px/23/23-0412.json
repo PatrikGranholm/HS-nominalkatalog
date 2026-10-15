@@ -1,0 +1,16 @@
+{
+ "id": "23-0412",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](438,33,970,101) i:Ep.R.9:6:Göteb:s nation.\n\n![text](51,267,993,392) [ Kjellberg, Knut Erik Ossian (1867-1921) anatom, prof.]\n\n![text](48,444,997,561) Knut Kjellberg som student och göteborgare. Av Erik B. Rinman. 2 bl.4:o. Maskinskrift."
+}

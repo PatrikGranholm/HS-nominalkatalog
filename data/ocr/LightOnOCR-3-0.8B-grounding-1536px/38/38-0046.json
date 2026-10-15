@@ -1,0 +1,16 @@
+{
+ "id": "38-0046",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](785,21,953,94) Vf. 176.\n\n![text](26,249,481,317) Ribbing, Gustaf\n\n![text](25,359,948,487) Några arck af den Engelska Spectator öfvers. af G- R- 1743. 1 vol. fol.\n\n![text](46,762,196,840) 1909/31"
+}

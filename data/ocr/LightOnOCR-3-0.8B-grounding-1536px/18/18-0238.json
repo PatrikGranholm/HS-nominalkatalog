@@ -1,0 +1,16 @@
+{
+ "id": "18-0238",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/238",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,174,560,248) Hammerich, Asger\n\n![text](43,293,438,362) Se: Hammerik, Asger"
+}

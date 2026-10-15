@@ -1,0 +1,16 @@
+{
+ "id": "25-0021",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](662,29,909,98) i: V.s. 143.\n\n![text](29,222,772,290) Kullberg, Anders Carlsson af\n\n![text](31,327,916,466) [Verser av K-.] Försynen.- Ålderdomen.- En blick på mensklighetens missöden.-"
+}

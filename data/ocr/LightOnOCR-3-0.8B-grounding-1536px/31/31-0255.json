@@ -1,0 +1,16 @@
+{
+ "id": "31-0255",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](704,39,914,103) i: L.16:4c\n\n![text](49,234,998,311) Meyer, Ludvig (1861–1938) no. jurist, polit.\n\n![text](51,354,999,482) Unionssagen i Norge. Dat. Kria. 28/3 1895. – Fol. 37 bl. – Egenh. undert."
+}

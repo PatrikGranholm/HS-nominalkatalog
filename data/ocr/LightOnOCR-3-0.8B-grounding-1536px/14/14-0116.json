@@ -1,0 +1,16 @@
+{
+ "id": "14-0116",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,27,981,94) I.f. 17.\n\n![text](42,148,742,217) Fredenheim, Carl Fredrik\n\n![text](44,257,940,390) Barndoms- och ungdomstider 1748-73. Egenhändig själv-biografi.- Fol."
+}

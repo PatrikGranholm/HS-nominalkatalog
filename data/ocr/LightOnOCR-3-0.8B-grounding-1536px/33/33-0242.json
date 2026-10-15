@@ -1,0 +1,16 @@
+{
+ "id": "33-0242",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](638,21,946,96) $\\times$ D. 180: 1-2-3.\n\n![text](25,248,590,317) N o r i n g , Jonas Larsson\n\n![text](18,349,968,606) Samling af Svenske handlingar 1695-1772 (1790) Afskrifter ur beskikningsarkivet i Paris 1-2, + 3: Berättelser och bref 1784-90. Afskr. 4:0. 3 vol."
+}

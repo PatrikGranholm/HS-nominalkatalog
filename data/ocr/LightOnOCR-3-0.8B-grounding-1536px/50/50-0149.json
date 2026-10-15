@@ -1,0 +1,16 @@
+{
+ "id": "50-0149",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](753,26,918,94) D. 1201.\n\n![text](18,247,294,322) Venedig\n\n![text](22,353,940,484) Se: Contarini, N.: Historia Veneta 1597-1602. Lib. 1-7. Afskr.\n\n![text](22,767,166,846) 1908/2.\n\n![text](711,801,881,874) 871 05"
+}

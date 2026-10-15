@@ -1,0 +1,16 @@
+{
+ "id": "11-0225",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](774,33,941,103) * D.847.\n\n![title](46,153,441,215) Ehrencrona\n\n![text](44,262,942,441) Berättelse om 1719 års Riksdag. Diarium öfwer det, som wijd rijksdagen a:o 1723 passerade uppå Riddarhuset i Stockholm."
+}

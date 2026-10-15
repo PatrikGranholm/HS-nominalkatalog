@@ -1,0 +1,16 @@
+{
+ "id": "28-0620",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](779,27,970,113) I. l. 21.\n\n![text](25,247,585,322) [Linné, Carl von d.ä.]\n\n![text](25,367,944,488) Vita Caroli Linnæi. Latinsk och Engelsk text. Fol."
+}

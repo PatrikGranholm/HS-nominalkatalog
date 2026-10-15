@@ -1,0 +1,16 @@
+{
+ "id": "45-0861",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/861",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](760,31,988,107) i: Vt. 128.\n\n![text](28,250,447,330) [S u n d i u s , P.]\n\n![text](28,372,457,441) Verser vid hans graf.\n\n![page_number](705,801,875,878) 45 858"
+}

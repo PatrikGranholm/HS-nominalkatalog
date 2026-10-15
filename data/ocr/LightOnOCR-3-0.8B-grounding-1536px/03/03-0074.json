@@ -1,0 +1,16 @@
+{
+ "id": "03-0074",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](737,46,900,112) i: S.27.\n\n![text](40,219,638,286) Baldinucci, Philippe\n\n![text](42,329,907,462) Vie d'Etienne de la Belle ou Stefano della Bella, peintre et graveur Florentin."
+}

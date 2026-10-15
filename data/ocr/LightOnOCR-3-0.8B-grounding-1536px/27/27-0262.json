@@ -1,0 +1,16 @@
+{
+ "id": "27-0262",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,246,644,322) Leijonhufvud, Knut\n\n![text](27,358,988,492) Åminnelsetal öfver Elis Schröderheim hållit uti Coldinu. Orig.? 4:0.\n\n![text](131,527,999,657) i: Samling af åminnelsetal hållna öfver Elis Schröderheim. 4:0. I. s. 12."
+}

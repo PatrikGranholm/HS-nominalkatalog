@@ -1,0 +1,16 @@
+{
+ "id": "48-0703",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](796,19,944,94) B. 532.\n\n![title](22,248,256,311) Utkast\n\n![text](25,361,988,598) Oförgripeligt utkast till en general skattläggnings method, hvarefter hvarjehanda lägenheter af landbruk kunna skattläggas till en viss och ständig grundränta ... Fol.\n\n![text](703,801,875,879) 702 87"
+}

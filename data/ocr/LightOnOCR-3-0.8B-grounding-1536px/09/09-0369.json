@@ -1,0 +1,16 @@
+{
+ "id": "09-0369",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](101,141,921,253) D a l s t r ö m, Gustaf Jacob af (1785-1867) generalmajor, landshövding\n\n![text](103,306,347,367) Autograf 1837\n\n![text](159,422,454,477) i: Autografsaml."
+}

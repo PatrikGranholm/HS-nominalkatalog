@@ -1,0 +1,16 @@
+{
+ "id": "03-0364",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.82,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,219,537,297) [ Bedoire, Jean ]\n\n![text](40,336,756,411) Se: [ De Bedoire]: Sköldebref,1777."
+}

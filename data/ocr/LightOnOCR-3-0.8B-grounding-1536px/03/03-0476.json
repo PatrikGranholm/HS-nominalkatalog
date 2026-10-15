@@ -1,0 +1,16 @@
+{
+ "id": "03-0476",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/476",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](709,29,935,98) i: V.f. 36.\n\n![text](35,204,609,269) Bellman, Carl Michael\n\n![text](36,316,997,548) \"Theorellska Bellmanshandskriften\" är = de åtta folioark avskrifter, som 1907 inköptes till KB och som publicerades av Steffen i hans arbete \"Bellman och hans diktning\"."
+}

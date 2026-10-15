@@ -1,0 +1,16 @@
+{
+ "id": "22-0501",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.9,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](51,83,842,158) [Karl XII (1682-1718) svensk konung]\n\n![text](51,207,327,266) Karl XII:s död.\n\n![text](105,323,841,383) Ahnlund, N., Excerpter och anteckningar.\n\n![text](105,387,256,444) 4 portf.\n\n![text](694,433,920,493) L 69:121-124"
+}

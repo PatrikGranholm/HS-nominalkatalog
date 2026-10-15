@@ -1,0 +1,16 @@
+{
+ "id": "13-0251",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](737,21,940,90) i: Vt.128.\n\n![text](41,174,636,244) F a x e , Wilhelm , biskop.\n\n![text](42,287,904,421) Verser af Tegnér i afskrift. Ur Wallmarks papper. -"
+}

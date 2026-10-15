@@ -1,0 +1,16 @@
+{
+ "id": "30-0209",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](33,213,195,270) Malmö\n\n![text](33,384,992,561) These ere the Article som skulle kundgiöris for Bymend, Kiöbmend, Fiskere och andre som höstmerkit söge ij Malmö ... [Avskr. 1605.]\n\n![text](255,612,448,677) I: B. 90 a."
+}

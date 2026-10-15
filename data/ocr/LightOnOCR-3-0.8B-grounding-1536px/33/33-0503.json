@@ -1,0 +1,16 @@
+{
+ "id": "33-0503",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](731,50,918,122) Ep.N.5:3.\n\n![text](55,261,875,332) N y s t r ö m, Johan Fredrik (1855–1918)\n\n![text](57,375,955,444) Tal i rösträttsfrågan. Odat. 1/2-fol. 11 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0286",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,252,307,322) Receipts\n\n![text](29,362,809,435) choisis ... reçus de sa Majesté le Roy\n\n![text](85,448,948,524) Se: Ulrika Eleonora d.y. x. 69."
+}

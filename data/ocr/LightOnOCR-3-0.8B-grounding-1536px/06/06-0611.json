@@ -1,0 +1,16 @@
+{
+ "id": "06-0611",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](733,34,900,106) * D.560.\n\n![text](41,187,476,252) B r o m s , J 0\n\n![text](40,301,983,603) Conciuncula meditata cum serenissimi regie maiestatis funus Joannis etc. Svecorum...regis in templum arcis Stockholmensis deducebatur in aduentum usque filij Sigismundi regis Polonie."
+}

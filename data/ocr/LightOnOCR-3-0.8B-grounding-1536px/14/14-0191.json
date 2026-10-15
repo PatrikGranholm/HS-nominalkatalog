@@ -1,0 +1,16 @@
+{
+ "id": "14-0191",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](31,184,714,271) [Fredrik, prins af Hessen]\n\n![text](42,306,907,484) Se: Handlingar, Autentika, rörande Svenska Regeringsförändringen ... 1809. - = * D. 1048."
+}

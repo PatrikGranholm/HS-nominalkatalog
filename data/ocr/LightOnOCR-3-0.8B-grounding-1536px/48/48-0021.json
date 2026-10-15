@@ -1,0 +1,16 @@
+{
+ "id": "48-0021",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](742,27,992,101) i: Vt. 128.\n\n![text](11,242,437,312) [Trana, Mattias,\n\n![text+](679,240,998,309) befallningsman]\n\n![text](11,362,518,431) Verser vid hans bår 1719.\n\n![text](704,806,875,880) 020 87"
+}

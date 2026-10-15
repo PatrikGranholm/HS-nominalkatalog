@@ -1,0 +1,16 @@
+{
+ "id": "01-0752",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/752",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.75,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](780,38,937,101) Ep. A 21\n\n![text](57,112,935,294) A l s t e d t, Catharina Christina, f. Ågren (1767-1828) & A l s t e d t, Pär (1744-1826) theol. dr, prost\n\n![text](58,340,873,461) Brev från Swen Erik Albom, 175 st., 1806-20. (Några brev till barnen.)\n\n![text](72,710,209,784) 1979/38"
+}

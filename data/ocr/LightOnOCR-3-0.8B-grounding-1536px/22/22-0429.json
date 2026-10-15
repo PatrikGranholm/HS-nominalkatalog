@@ -1,0 +1,16 @@
+{
+ "id": "22-0429",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](748,15,938,92) * D. 727.\n\n![title](40,200,271,266) Carl XI\n\n![text](40,314,982,611) Kon. Carl XI:s informations-instruction, hvar- efter Kgl.Mayt:s praceptor edel och wälb. E. Gripenhielm ... utj Kgl. Maj:s institution och lärdomb sig hafver att regulera och rätta. 1663. -"
+}

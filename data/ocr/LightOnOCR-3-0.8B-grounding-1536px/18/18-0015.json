@@ -1,0 +1,16 @@
+{
+ "id": "18-0015",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](757,13,924,87) I.o. 12.\n\n![text](42,157,417,224) H a l e n , Daniel\n\n![text](41,267,923,402) Samlingar till Axel Oxenstjernas biografi.- Orig.o. afskr.- Fol."
+}

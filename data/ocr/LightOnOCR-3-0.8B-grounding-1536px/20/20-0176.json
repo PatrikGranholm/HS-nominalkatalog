@@ -1,0 +1,16 @@
+{
+ "id": "20-0176",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](130,128,240,187) Horae\n\n![text](131,240,477,297) Frankrike, runt 1500\n\n![text](711,118,970,188) Til. lat. 4 [A]"
+}

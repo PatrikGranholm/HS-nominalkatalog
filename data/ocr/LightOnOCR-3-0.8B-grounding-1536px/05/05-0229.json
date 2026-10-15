@@ -1,0 +1,16 @@
+{
+ "id": "05-0229",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,206,582,272) Biörnk lou, Matthias\n\n![text](27,322,964,505) Se: Bielke, S., m.fl., Betänke öfwer et project til en ny alliance med Franckrijke, 21 nov. 1667. Engestr. B.II.1.10.(nr 32)."
+}

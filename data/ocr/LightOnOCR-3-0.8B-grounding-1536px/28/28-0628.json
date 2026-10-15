@@ -1,0 +1,16 @@
+{
+ "id": "28-0628",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](735,27,999,99) M. 190,190 a.\n\n![text](24,248,724,321) Linnerhjem, Jonas Carl\n\n![text](24,357,990,488) Bref under resor i Sverige 1784,87, m.m. Original. 4:0. 1 konvol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0334",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](725,27,970,98) i: X. 215:1.\n\n![title](25,250,631,314) Polska nationen\n\n![text](27,357,973,540) En Description öfver Polska nation. (På rim) (Satir öfver Polackernas klädedräkt, seder och samhälls-skick) (s. 148-165)"
+}

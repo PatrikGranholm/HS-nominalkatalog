@@ -1,0 +1,16 @@
+{
+ "id": "39-0211",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](840,16,952,90) P. 8.\n\n![text](26,184,494,254) Rydelius, Andr.\n\n![text](26,300,991,544) Collegia Physica et Metaphysica ... a Studioso quodam juvene de ore auctoris diligentur descripta eodemque figuribus aucta. Tres continent partes. 4:0.\n\n![list](26,554,931,800)\n1. Theses pneumaticæ\n2. Theses physicæ selectæ m.m.\n3. Compendium physicæ specialioris Sturmianæ figuribus ornatum."
+}

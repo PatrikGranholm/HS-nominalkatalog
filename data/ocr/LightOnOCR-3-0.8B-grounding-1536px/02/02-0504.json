@@ -1,0 +1,16 @@
+{
+ "id": "02-0504",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](53,143,851,257) Arne1l, Lars (1781-1856) landshövding, överstelöjtnant, statssekr.\n\n![text](55,317,207,374) Autograf\n\n![text](112,433,407,485) i: Autografsaml."
+}

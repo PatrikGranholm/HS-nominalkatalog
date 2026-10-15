@@ -1,0 +1,16 @@
+{
+ "id": "40-0316",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](700,29,948,111) i: V.s. 143.\n\n![text](25,252,562,316) S a n d e r , Nils Fredrik\n\n![text](25,362,987,544) [Verser av S-.] \"Alltså har då terminen begynt. De flyktade bröder, wända igen till ungdomens stad ...\"-"
+}

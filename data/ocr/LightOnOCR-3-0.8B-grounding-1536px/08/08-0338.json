@@ -1,0 +1,16 @@
+{
+ "id": "08-0338",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](775,32,922,102) Va. 14.\n\n![text](42,167,655,242) Cornelius Nepos.\n\n![text](41,279,981,461) Daretis Frigii Historia belli Troiani translata in latinitatem a C.N. - (Ett yngre understucket arbete)."
+}

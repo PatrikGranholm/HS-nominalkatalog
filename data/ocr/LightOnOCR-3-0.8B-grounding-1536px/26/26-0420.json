@@ -1,0 +1,16 @@
+{
+ "id": "26-0420",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](819,27,948,103) B. 18.\n\n![title](24,256,425,324) Landslagen\n\n![text](24,376,964,562) Magnus Erikssons landslag. Fragment av domarregla m.m. Skriven i slutet av 1500-t. 162 bl. papp. - Schlyter, Uppl. XLVI, M.E.11.LIV."
+}

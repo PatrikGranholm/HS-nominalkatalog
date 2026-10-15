@@ -1,0 +1,16 @@
+{
+ "id": "03-0028",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,212,274,279) Badstu\n\n![text](39,324,981,509) Se: Rålamb, C.: Anteckn. från ...resa. Beskrivning... på en \"Tursk Badstu\". = Rål, M. S. saml. nr 208 in Fol."
+}

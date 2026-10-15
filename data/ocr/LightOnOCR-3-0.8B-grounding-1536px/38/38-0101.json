@@ -1,0 +1,16 @@
+{
+ "id": "38-0101",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.41,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,192,631,262) R i d d e r s t r ö m , Håkon\n\n![text](28,311,996,607) Kongl. Giötha hofr:s förklaring öf. des afsag- dhe domb 24 martij 1694 angående echtenskapza- ken emillan factoren wällb:e H- R- och Susanna Ekholm, 23 nov. 1694 [jämte kungl. brev i sam- ma sak 16 jan. 1695].\n\n![text](172,650,784,722) Engestr. B.II.1.2.(N:o 96-97)."
+}

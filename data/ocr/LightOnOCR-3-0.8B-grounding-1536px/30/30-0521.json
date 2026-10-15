@@ -1,0 +1,16 @@
+{
+ "id": "30-0521",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,251,424,319) Maupertuis\n\n![text](29,364,941,488) Chansons de M. Maupertuis faites en Lapponie, sur une lapponaise dont il était amoureux.\n\n![text](111,529,984,601) i: Recueil de pièces manuscrites ... Vu.34."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0143",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](44,157,562,247) [ E d s f o r m u l ä r ]\n\n![text](44,277,964,474) Se: Christophers Landslag. (Cod. Gyllenhaal). - 4:0. = B. 136."
+}

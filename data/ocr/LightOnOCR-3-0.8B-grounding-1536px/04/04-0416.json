@@ -1,0 +1,16 @@
+{
+ "id": "04-0416",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](775,42,927,113) X. 287.\n\n![text](48,161,444,224) Beronius, J\n\n![text](47,260,870,392) Description succincte des Mines de fer à Dannemora...1819."
+}

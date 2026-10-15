@@ -1,0 +1,16 @@
+{
+ "id": "37-0249",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](166,256,638,324) Raus socken, Malmöh.län.\n\n![text](164,361,616,438) F.1.9:4. avd.II bl.11."
+}

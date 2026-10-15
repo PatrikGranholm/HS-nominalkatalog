@@ -1,0 +1,16 @@
+{
+ "id": "19-0200",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](142,177,877,287) Heidenstam, Verner von (1859-1940) förf.\n\n![text](142,350,881,464) Diktmanuskript: När får jag ro? Avskrift på måskin\n\n![text](212,525,482,579) i: Autografsaml."
+}

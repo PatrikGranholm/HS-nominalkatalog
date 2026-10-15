@@ -1,0 +1,16 @@
+{
+ "id": "03-0734",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/734",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,217,705,287) Benzelsjerna, Gustaf\n\n![text](25,329,970,454) Märkliga händelser i Sverige, efter år och dag anförda ...\n\n![text](148,503,535,571) Engestr. B.III.2.2.\n\n![text](27,610,416,687) [Forts. från 1654].\n\n![text](148,744,677,816) Engestr. B.III.2.3.(nr 2)."
+}

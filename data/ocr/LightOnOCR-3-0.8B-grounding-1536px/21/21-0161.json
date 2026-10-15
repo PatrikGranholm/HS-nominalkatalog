@@ -1,0 +1,16 @@
+{
+ "id": "21-0161",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](32,85,724,150) Invandringsägnera\n\n![text](32,201,496,264) Ahnlund, Nils, excerpter.\n\n![text](87,314,275,377) i: L 69:41"
+}

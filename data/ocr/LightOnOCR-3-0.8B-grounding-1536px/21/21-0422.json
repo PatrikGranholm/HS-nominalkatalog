@@ -1,0 +1,16 @@
+{
+ "id": "21-0422",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](768,18,918,90) X. 751.\n\n![text](40,203,331,269) Johan III\n\n![text](38,316,916,441) J[ohannis] R[egis] S[ueciae] Ephemeris ad Annum Domini 1588 qui est bisextilis.- Fol."
+}

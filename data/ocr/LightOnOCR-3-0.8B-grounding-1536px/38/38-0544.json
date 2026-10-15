@@ -1,0 +1,16 @@
+{
+ "id": "38-0544",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,201,977,334) [ Rosenstein, Carl Rosén von, ärkeb. (1766-1836) ]\n\n![text](55,388,664,447) Schönbeck, H. O., Anteckningar om R.\n\n![text](272,496,700,564) I: I. 68:1, bl. 329-333."
+}

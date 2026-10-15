@@ -1,0 +1,16 @@
+{
+ "id": "12-0176",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](733,29,986,106) Ep.E. 9,9 a.\n\n![text](42,206,459,274) Eneroth, Olof\n\n![text](42,314,987,445) Brev till O- E- jämte papper, diktutkast, urklipp m.m. - 2 Portf. Fol."
+}

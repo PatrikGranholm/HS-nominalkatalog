@@ -1,0 +1,16 @@
+{
+ "id": "42-0073",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](774,10,912,74) L 55:56\n\n![text](37,152,670,216) S i g t u n a - m ö t e n 1923-49\n\n![text](38,264,977,388) Protokoll och anteckningar. (i: Kerstin Hesselgrens efterlämnade papper)"
+}

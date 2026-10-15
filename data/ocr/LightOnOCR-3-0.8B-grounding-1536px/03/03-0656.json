@@ -1,0 +1,16 @@
+{
+ "id": "03-0656",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/656",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,55,959,122) I.b. 17.\n\n![text](44,229,557,297) Benzelius, Jacob\n\n![text](44,334,999,529) Resealbum 1707, med anteckningar af Tyske lärde professorer i Wittenberg, Leipzig, Jena, Frankfurt m.fl. - St.Orig. Tv.-Fol."
+}

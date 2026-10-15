@@ -1,0 +1,16 @@
+{
+ "id": "16-0605",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.5,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](75,144,872,281) [Gustaf IV Adolf (1778-1837) sv. konung]\n\n![text](73,319,961,440) Aminoff, Johan Fredrik (1756-1842) generalmajor, pres. för Åbo Akademi\n\n![text](72,495,983,722) Brev till statsrådet Gudmund Göran Adlerbeth, 1 st., odat. med åtföljande promemoria i avskrift till Konung Gustaf IV Adolf rörande finska armén 1808\n\n![text](129,784,424,844) i: Autografsaml."
+}

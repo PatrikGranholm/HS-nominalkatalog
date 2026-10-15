@@ -1,0 +1,16 @@
+{
+ "id": "36-0450",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](827,18,954,92) S. 29.\n\n![title](27,246,344,309) Preisler\n\n![text](29,357,931,540) Anteckningar till läran om människokroppens proportioner. Övers. av C.W.J. Wahlbom. 1 h. 8:0."
+}

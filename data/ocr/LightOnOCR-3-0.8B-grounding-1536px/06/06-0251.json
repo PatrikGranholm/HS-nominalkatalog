@@ -1,0 +1,16 @@
+{
+ "id": "06-0251",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,167,927,284) [B r e d a , Adolf, f.1781, d.1832, militär och målare]\n\n![text](42,318,999,494) Biografiska notiser om B- i: Mandelgren, N.M.: Samlingar om Svehska konstnärer. Målare. I. 52.\n\n![text](474,574,898,644) (på fadern C.F.Breda)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0100",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.94,
+ "image_size": [
+  1536,
+  978
+ ],
+ "text": "![header](633,54,951,121) Vp 11d:1965/66:51\n\n![text](57,160,949,267) M u s s e t, Louis Charles Alfred de (1810-1857) fr. förf.\n\n![text](59,321,879,431) Lek ej med Kärleken. Komedi. Övers.: Hjalmar Söderberg.\n\n![text](61,547,880,609) Pjäshäfte Dramaten spelåret 1965/66. [Dupl.]"
+}

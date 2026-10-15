@@ -1,0 +1,16 @@
+{
+ "id": "34-0206",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](24,247,750,322) O r m s  þ á t t r  Stórólffssonar\n\n![text](25,357,703,433) Orm Störolfssons saga [i utdrag].\n\n![text](190,471,762,545) Engestr. B.III.1.19.(N:o 3)."
+}

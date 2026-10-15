@@ -1,0 +1,16 @@
+{
+ "id": "31-0229",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,242,648,320) [Messenius, Johannes]\n\n![text](29,360,950,484) Se: Långbro. D. Nilsses Chesnecopheri begärde sentens ... Engestr. B.I.2.2.(N:o 4)."
+}

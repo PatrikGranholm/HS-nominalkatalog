@@ -1,0 +1,16 @@
+{
+ "id": "44-0510",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,252,385,312) Stockholm\n\n![text](32,371,174,429) Skolor.\n\n![text](72,477,988,710) Se: Ståhl, M.L.: Matrikel över Upsala ärkestifts presterskap och S- s stads skolbetjening 1800, 1811. Orig. 4:o. 2 vol. I. 151, 152.\n\n![text](709,803,879,876) 44 507"
+}

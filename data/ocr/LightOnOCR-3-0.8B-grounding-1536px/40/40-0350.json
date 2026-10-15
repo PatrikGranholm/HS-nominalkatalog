@@ -1,0 +1,16 @@
+{
+ "id": "40-0350",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](40,101,452,158) S : t N i k o l a u s\n\n![text](41,214,648,271) i Sigtuna. Vallentunakalendariet.\n\n![text](41,331,500,389) Ahnlund, Nils, excerpter.\n\n![text](96,444,284,506) i: L 69:23"
+}

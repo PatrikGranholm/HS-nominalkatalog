@@ -1,0 +1,16 @@
+{
+ "id": "30-0263",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](785,35,971,101) I. d. 10.\n\n![text](29,251,751,320) Manderström, Chr. Ludvig\n\n![text](29,364,990,549) Minnestal öfver framlidne grefve Carl De Geer (1781-), då dennes vapensköld krossades. Orig. Fol."
+}

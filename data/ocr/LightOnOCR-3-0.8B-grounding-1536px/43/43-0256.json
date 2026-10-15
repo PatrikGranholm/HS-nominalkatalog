@@ -1,0 +1,16 @@
+{
+ "id": "43-0256",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](724,15,912,77) L 113:3:21\n\n![text](96,155,598,277) Soya, [Carl Erik Martin] översättare\n\n![text](94,327,935,452) Moberg, Vilhelm, Vor ufødte Søn. Skuespil i 4 Akter. Oversat af Soya. 141 bl. [Tr. 1947.]\n\n![text](711,797,883,874) 557 Eb"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0137",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](744,19,971,91) i: Vt. 128.\n\n![text](30,217,504,281) K a t t , David Nicolai\n\n![text](30,324,977,516) Epitaphium 'Hodie Mihi cras tibi' etc. i flera afskrifter. Af Laurentius Laurentii Helsingius 1603.-"
+}

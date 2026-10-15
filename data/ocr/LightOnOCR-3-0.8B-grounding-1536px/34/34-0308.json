@@ -1,0 +1,16 @@
+{
+ "id": "34-0308",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](748,57,911,124) V.s.157.\n\n![text](38,224,509,292) Ottonius, Otto J\n\n![text+](728,219,894,297) [pseud.]\n\n![text](35,341,979,517) Mic Mac, oder Misch Masch. Det är En blandning af allahanda saker, som, wid lediga stunder, äro ihopsamlade af Otto J: Ottonio.\n\n![footer](34,871,187,946) 1960/76"
+}

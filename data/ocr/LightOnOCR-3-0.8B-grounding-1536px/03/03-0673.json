@@ -1,0 +1,16 @@
+{
+ "id": "03-0673",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/673",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](89,119,890,180) Benzestierna, Olof, Lars, Nils, Gustaf\n\n![text](90,234,500,289) Sköldebrev 25/6 1719\n\n![text](89,347,740,411) i: Sköldebrevssamlingen, skåp 1."
+}

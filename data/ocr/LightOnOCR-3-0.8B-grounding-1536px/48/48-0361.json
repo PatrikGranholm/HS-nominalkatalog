@@ -1,0 +1,16 @@
+{
+ "id": "48-0361",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](111,52,437,120) U g g l a, Emilia\n\n![text](112,162,933,287) Emilia Ugglas begravningsönskemål (avskrift) 1917\n\n![text](187,306,416,371) i: Ih 46:D:3\n\n![text](701,803,872,881) 09E 87"
+}

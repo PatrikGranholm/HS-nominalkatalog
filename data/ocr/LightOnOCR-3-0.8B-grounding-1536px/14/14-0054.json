@@ -1,0 +1,16 @@
+{
+ "id": "14-0054",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](812,18,962,84) X. 436.\n\n![text](44,167,599,237) Framer y ,E. Bazile de\n\n![text](42,272,967,592) Mémoire descriptif de l'appareil propre à la carbonisation du coke, et à l'emploi du calorirue qui en provient a tous les usages et particulièrement au chauffage de générateurs de vapeur.- 1 Vol. 4:0."
+}

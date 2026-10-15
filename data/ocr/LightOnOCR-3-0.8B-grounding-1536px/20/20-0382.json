@@ -1,0 +1,16 @@
+{
+ "id": "20-0382",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,201,881,274) [ H u m b l e , Nils ], prost, 1722-1804.\n\n![text](42,321,924,503) i: Biografika hörande till medlemmar af roslagssläkterna Humble och Anjou.- Fol. = I.h. 36."
+}

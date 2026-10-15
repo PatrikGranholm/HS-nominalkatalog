@@ -1,0 +1,16 @@
+{
+ "id": "10-0221",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,168,640,234) Dresden: konstkammaren\n\n![text](42,281,637,351) Se: Konst-Camrar. = S. 5."
+}

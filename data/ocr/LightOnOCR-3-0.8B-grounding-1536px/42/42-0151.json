@@ -1,0 +1,16 @@
+{
+ "id": "42-0151",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![list](74,174,512,245)\n+ Silow, Mathilda\n\n![text](118,293,851,411) Se: Adlersparre, Sophie, och Bremer, Fredrika."
+}

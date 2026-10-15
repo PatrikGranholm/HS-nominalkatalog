@@ -1,0 +1,16 @@
+{
+ "id": "02-0760",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/760",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](28,146,938,216) [A t m e r, Elsa Margareta, f. Agell (1896-1961)]\n\n![text](25,298,976,415) Hagen, Ellen, Lyceumklubbens avskedsmiddag för Elsa Atmer (tack på vers)\n\n![text](155,498,328,555) i: L 87:8"
+}

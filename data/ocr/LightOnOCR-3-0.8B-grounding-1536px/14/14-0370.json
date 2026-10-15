@@ -1,0 +1,16 @@
+{
+ "id": "14-0370",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,140,496,204) Fryxell, Anders\n\n![text](40,250,964,372) Bref till And.Unger, 6 apr.1859.- 4 s. Fol. Afskrift.\n\n![text](122,366,998,487) i:[Fryxell,A.]: Anteckningar om A- F-s arbete i svenska historien.- Fol. = I.f.23."
+}

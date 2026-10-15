@@ -1,0 +1,16 @@
+{
+ "id": "23-0226",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](34,151,411,213) Kerényi, Magda\n\n![text](551,148,983,262) ung. litt.-hist. bosatt i Schweiz\n\n![text](34,348,757,407) Ueber \"Die Sibylle\" von Pär Lagerkvist.\n\n![text](144,487,961,606) i: L 120:1 Bil. till brev från Magda Kerényi till Pär Lagerkvist."
+}

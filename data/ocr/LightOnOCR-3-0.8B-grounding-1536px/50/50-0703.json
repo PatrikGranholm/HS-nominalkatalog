@@ -1,0 +1,16 @@
+{
+ "id": "50-0703",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](622,31,935,110) i: I.h.14 a: 2.\n\n![text](48,171,996,303) Wilamowitz-Moellendorf, Fanny [Malin Huldine] von, f. Fock (1882-1958)\n\n![text](50,327,951,503) Personliga minnen av Verner von Heidenstam. [Föredrag i] Årstaklubben [Föreningen Årsta] 13.XII.1940. 26 bl., 1/2-fol.\n\n![page_number](688,801,862,887) 702 05"
+}

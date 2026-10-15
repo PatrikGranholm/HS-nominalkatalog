@@ -1,0 +1,16 @@
+{
+ "id": "29-0544",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](701,27,909,110) i: x. 653.\n\n![text](27,249,587,317) Læstadius, L L\n\n![text](29,362,933,484) 15 originalteckningar till Band 11 av Svensk Botanik (Sthlm 1843)."
+}

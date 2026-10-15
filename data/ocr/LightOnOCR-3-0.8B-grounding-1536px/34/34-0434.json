@@ -1,0 +1,16 @@
+{
+ "id": "34-0434",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](553,63,970,129) Engestr. B VIII,1,36\n\n![text](45,217,945,354) Oxenstierna, Johan Gabriel (1750-1818)\n\n![text](42,386,999,639) Äminnelsetal öfver Hans Kongl. Höghet Stor Försten af Finland Carl Gustaf Hållit i Stora Landt-Logen i Stockholm den 7de Maji 1806 [felaktigt ändrat till 1786]."
+}

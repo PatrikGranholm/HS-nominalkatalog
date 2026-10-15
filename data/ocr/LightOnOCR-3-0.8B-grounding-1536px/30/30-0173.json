@@ -1,0 +1,16 @@
+{
+ "id": "30-0173",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](541,53,870,114) Vp 11e:1993/94:9\n\n![text](108,163,829,222) Malmsten, Bodil (1944- )\n\n![text](108,274,972,449) DEN UNDERBARA BYSTEN. En vanlig Solsång. Solsången tolkad av Torgny Säve-Söderbergh & Åke Ohlmarks.\n\n![text](109,509,888,621) Duplic. pjäsexemplar Stockholms Stads- teater spelåret 1993/94"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0220",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,32,567,90) Han som fick leva om sitt liv\n\n![text](36,136,872,255) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](33,342,945,515) Rosenberg, Kai, Manden, som fick lov at leve sitt liv om. [Av] Pär Lagerkvist. Musikalisk introduktion for strygetrio af Kai Rosenberg.\n\n![text](202,601,410,660) i: L 120:99\n\n![image](462,821,534,938) black circle with vertical gray stripe"
+}

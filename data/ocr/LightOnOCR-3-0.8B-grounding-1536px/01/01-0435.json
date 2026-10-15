@@ -1,0 +1,16 @@
+{
+ "id": "01-0435",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](83,107,922,224) Ahlborn, Carl (1819-1895) ornamentbildhuggare\n\n![text](86,281,996,400) Anhållan om resepass för mamsell Sofia Lundström, 1849 - För bildhuggaren H.Müller, 1869\n\n![text](144,458,440,512) i: Autografsaml."
+}

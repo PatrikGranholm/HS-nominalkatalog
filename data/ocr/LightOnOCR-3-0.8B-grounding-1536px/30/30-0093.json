@@ -1,0 +1,16 @@
+{
+ "id": "30-0093",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,35,990,101) Vu. 22 a.\n\n![title](25,250,751,321) Mallet de Graville\n\n![text](27,369,999,607) Palamon et Arcita. Hs från början av 1500-talet. Fotografisk kopia, utförd 1871 av Malmberg, av hs:n vilken 1872 överlämnats till Bibliothèque nationale i Paris. 1 vol. 4:0."
+}

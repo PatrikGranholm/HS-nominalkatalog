@@ -1,0 +1,16 @@
+{
+ "id": "20-0350",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](768,33,937,106) I.h. 34.\n\n![text](35,192,655,262) H u l t e e n , Gustaf Wilhelm\n\n![text](37,307,918,431) Den besatta menniskan. Vördsam anmälan. - Orig. 8:0."
+}

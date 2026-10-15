@@ -1,0 +1,16 @@
+{
+ "id": "13-0731",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](211,204,701,269) Fogdö socken, Söderm.län.\n\n![text](209,314,661,384) F.h.6. avd.87,106,107.\n\n![text](209,427,999,497) F.h.6. avd.88,89.(Vårfruberga kloster).\n\n![text](209,544,375,611) F.1.9:2.\n\n![text](208,657,374,729) F.1.5:2."
+}

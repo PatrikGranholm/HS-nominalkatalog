@@ -1,0 +1,16 @@
+{
+ "id": "50-0694",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/694",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,251,527,317) Wikström, Lovisa\n\n![text](27,362,972,484) Se: Böttiger, C.W., Brev ... till P. W-m ... Ep. B. 19.\n\n![text](705,803,879,874) 669 05"
+}

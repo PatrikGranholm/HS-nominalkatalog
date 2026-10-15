@@ -1,0 +1,16 @@
+{
+ "id": "40-0022",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.17,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,118,676,187) S a c h s, Nelly (1891–1970), förf.\n\n![text](27,237,291,294) Se Hamm, Peter"
+}

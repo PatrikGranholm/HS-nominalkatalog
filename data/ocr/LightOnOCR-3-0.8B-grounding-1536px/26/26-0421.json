@@ -1,0 +1,16 @@
+{
+ "id": "26-0421",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](816,32,941,101) B. 19.\n\n![title](24,254,424,322) Landslagen\n\n![text](24,380,981,561) Magnus Erikssons landslag. Uppl:s kyrkobalk m.m. Skriven i början av 1500-t. 120 bl. papp. 4:o. - Schlyter, Uppl. XXXIII, M.E.11.LIII."
+}

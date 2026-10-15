@@ -1,0 +1,16 @@
+{
+ "id": "05-0012",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](26,219,527,299) [B i e l k e, Catharina]\n\n![text](29,339,999,467) Se: Bjelkesta. Böndhernes brief ... om uthskriften. Engestr. B.I.2.23. (nr 15)."
+}

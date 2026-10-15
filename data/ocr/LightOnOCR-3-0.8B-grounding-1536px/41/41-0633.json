@@ -1,0 +1,16 @@
+{
+ "id": "41-0633",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/633",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](701,33,946,101) i: I. s. 10.\n\n![text](27,244,505,324) [Shakespeare]\n\n![text](26,364,972,554) Brev från Tegnér och Thomander ang. G. Scheutz projekterade Shakespeareöversättning bland S:s papper."
+}

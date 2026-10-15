@@ -1,0 +1,16 @@
+{
+ "id": "22-0086",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](854,125,958,188) Va 34\n\n![text](100,218,714,279) Juvenalis, Decimus Junius\n\n![text](98,298,976,538) Saturnae III-XVI. [Italiensk handskrift, skriven år 1461 av Donatus Veronesus och dessutom innehållande Persius Flaccus´ sex satirer.] 68 blad pergament. 1 vol. 12x20 cm"
+}

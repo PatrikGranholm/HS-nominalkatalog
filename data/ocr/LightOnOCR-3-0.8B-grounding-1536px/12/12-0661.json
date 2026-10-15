@@ -1,0 +1,16 @@
+{
+ "id": "12-0661",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/661",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,135,784,202) Eugénie, sv. prinsessa (1830-1889)\n\n![text](42,279,968,341) Resplan till en utflykt. Fridhem den 26 juli 1878.\n\n![text](100,425,322,483) i: L 87:36:1"
+}

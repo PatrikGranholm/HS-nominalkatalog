@@ -1,0 +1,16 @@
+{
+ "id": "41-0544",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](755,27,966,103) $\\times$ F. m. 66.\n\n![text](27,251,461,312) Seton, Alexander\n\n![text](27,364,930,481) Anteckningar, brev och annat rörande svenska runinskrifter m.m."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0028",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](96,172,283,240) Schineri.\n\n![text](94,287,996,370) Epitaphium magnifici rectoris A.V.N.Schineri\n\n![text](94,398,338,467) 1 Stockholm.\n\n![text](111,511,461,588) F.b.7. (1 slutet)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0012",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](833,36,961,106) A. 94.\n\n![text](46,161,392,224) Graduale.\n\n![text](44,272,937,401) Skrivet 1503 av Olavus Erici i Nora. Defekt. - Brocman nr. 44. Papp. 1 Vol. Fol.\n\n![text](42,492,397,627) Även MfH 401 (neg.) \" 402 (pos.)"
+}

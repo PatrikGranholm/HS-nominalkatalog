@@ -1,0 +1,16 @@
+{
+ "id": "08-0575",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/575",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,157,556,232) [Cronström, släkten]\n\n![text](37,337,405,401) Cronströmska papper.\n\n![text](88,448,225,513) L 70:53"
+}

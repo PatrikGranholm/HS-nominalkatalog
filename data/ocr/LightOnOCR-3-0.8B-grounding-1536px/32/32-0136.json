@@ -1,0 +1,16 @@
+{
+ "id": "32-0136",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](798,18,951,99) B. 963.\n\n![title](24,246,427,316) Myntverket\n\n![text](25,361,988,545) Handlingar rörande myntverkets mynttillverkning m.m. i avskrifter och koncept. 1 vol., fol. pappbd, turkiskt papper."
+}

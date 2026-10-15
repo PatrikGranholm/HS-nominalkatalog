@@ -1,0 +1,16 @@
+{
+ "id": "52-0300",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](18,229,462,314) Årlig ränta\n\n![text](20,350,988,482) Upbördsregister på årliga räntan i några befalningar. 1602. Fol.\n\n![text](570,462,961,533) G 14 (Riksarkivet).\n\n![text](701,807,874,886) 008 75"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0767",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/767",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](41,164,555,236) [ F o l k m e d i c i n ]\n\n![text](40,279,981,404) Se: Nyblén, J.N.: Samlingar inom folkmedicin... 4:0. = Vs.9:1-2."
+}

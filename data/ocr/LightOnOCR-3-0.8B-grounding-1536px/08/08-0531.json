@@ -1,0 +1,16 @@
+{
+ "id": "08-0531",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](58,116,968,248) [Cronstedt, Jakob (1668-1751) hovjunkare, riksråd, landshövding]\n\n![text](56,291,804,362) De Besche, Georg (1641-1711) brukspatron\n\n![text](56,411,967,641) Inlaga till hovrätten med anhållan om vite för dotterdotterns make, hovjunkaren Jakob Cronstedt och om kvarstad för systern Anna de Besches egen- dom i arvstvister 1711\n\n![text](112,699,409,755) i: Autografsaml."
+}

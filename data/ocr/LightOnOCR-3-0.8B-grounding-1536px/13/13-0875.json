@@ -1,0 +1,16 @@
+{
+ "id": "13-0875",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/875",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](811,33,962,109) X. 527.\n\n![text](37,177,740,249) Forsius, Sigfrid Aronsson\n\n![text](38,293,961,417) Physica. Författad 1611. Avskriven av D. W. 1627. - 1 Vol. 4:0."
+}

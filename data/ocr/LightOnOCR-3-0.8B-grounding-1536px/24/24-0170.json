@@ -1,0 +1,16 @@
+{
+ "id": "24-0170",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](22,184,581,259) Konstantinopel\n\n![text](27,299,944,484) Se: Höpken, C.F. & Carlson, E,: Beskrifning öfver tryckeriets inrättning i Constantinople 1735. i: U.50 a."
+}

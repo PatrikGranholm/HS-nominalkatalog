@@ -1,0 +1,16 @@
+{
+ "id": "24-0441",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,13,912,79) D 684:6\n\n![text](74,77,359,133) Kristina\n\n![text](74,188,666,295) Regius, Alexander, Clavis aurea... Venetiis 1682\n\n![text](73,357,944,412) Med marginalanteckningar av drottning Kristina."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0195",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/195",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](824,19,954,99) U. 75.\n\n![text](29,244,276,311) Sohm, P.\n\n![text](31,360,914,481) Samlingar rörande boktryckerikonst och boktryckerier ...\n\n![page_number](707,804,881,881) 43 194"
+}

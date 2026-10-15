@@ -1,0 +1,16 @@
+{
+ "id": "41-0057",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](705,29,988,103) *B. 220: 1-63.\n\n![header](475,93,958,185) Fr.o.m. 1986 B.220:1-43. reg.44.\n\n![text](27,254,583,314) Schmedeman, Johan\n\n![text](27,364,992,600) [Samling avskrifter av] kungl. förordningar och Acta publica 1219-1699. [jämte] Register till den Schmedemanska saml. ... undert. av Conr. Louis de Transchiöld och Carl Odelström.\n\n![text](174,653,950,711) (Samtliga kapslar utbytta mot nya etuier.)"
+}

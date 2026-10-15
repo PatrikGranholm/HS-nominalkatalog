@@ -1,0 +1,16 @@
+{
+ "id": "43-0150",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,97,676,159) Sociala strävanden\n\n![text](43,205,504,267) Ahnlund, Nils, excerpter.\n\n![text](96,318,286,384) i: L 69:47\n\n![text](709,799,881,875) 43 149"
+}

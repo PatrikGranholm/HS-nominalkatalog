@@ -1,0 +1,16 @@
+{
+ "id": "21-0624",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](48,183,746,257) Jonsson, Nils, konstmästare\n\n![text](46,294,866,377) Se: [Bergverken], Relation ... a:o 1624.-\n\n![text](209,418,618,484) = Engestr. C.X.1.29."
+}

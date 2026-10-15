@@ -1,0 +1,16 @@
+{
+ "id": "30-0079",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](631,51,952,121) Vp 11e:1991/92:12\n\n![text](55,161,917,309) M a j a k o v s k i j . Övers.: Gunnar Harding & Bengt Jangfeldt\n\n![text](58,414,999,539) [Pjäshäfte Stockholms Stadsteater spelåret 1991/92. Duplic.]"
+}

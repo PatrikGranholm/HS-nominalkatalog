@@ -1,0 +1,16 @@
+{
+ "id": "22-0454",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/454",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](753,11,944,94) * D. 750.\n\n![text](41,209,351,284) [ Carl XI ]\n\n![text](40,331,977,396) En bundt samlingar till kon. Carl XI historia."
+}

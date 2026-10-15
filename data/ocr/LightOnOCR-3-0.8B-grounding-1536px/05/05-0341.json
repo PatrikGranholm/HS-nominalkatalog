@@ -1,0 +1,16 @@
+{
+ "id": "05-0341",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.42,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](24,84,564,159) [Blitzof, övermarskalk]\n\n![text](24,193,935,314) Düben, Anders von (1673-1738) kapellmästare, hovmarskalk\n\n![text](24,371,990,944) De av änkehertiginnans av Mecklenburg suite och uppvaktning beordrade personer, som anhåller om resepass: hovmästarinnan Adelheim, övermarskalk Blitzof, kammarfru Weichel, kammarpigorna Hillebrand, Steenbach, tvätterskan Klingenberg, kammarlakejen Dirrbom, lakejerna Ziegler, Wasserman, Ritz, Heidman, Joh. Schram, krökrmästaren Tideman, mästerkocken Sivier, slakeridrängen Ammund Möller, silverdrängen Nills Jönson, stalldrängen Qwart, jaktpagen Broman, 1726"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0984",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/984",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](32,111,905,177) F o u g t, Henrik (1720-1782) boktryckare, red.\n\n![text](35,221,964,286) Intyg för boktryckaren Georg Wilhelm Londius, 1776\n\n![text](90,342,387,397) i: Autografsaml."
+}

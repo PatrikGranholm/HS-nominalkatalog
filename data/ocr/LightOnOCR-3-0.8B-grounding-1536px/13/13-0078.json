@@ -1,0 +1,16 @@
+{
+ "id": "13-0078",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](600,54,905,130) Vp 11e:1976/77:2\n\n![text](120,230,677,348) F a l d b a k k e n, Knut no. förf.\n\n![text](119,400,885,521) Lejonet och Jungfrun - (Den gamla vanliga historien). Övers.: Kåre Santesson.\n\n![text](118,579,860,701) Pjäshäfte Stadsteatern spelåret 1976/77. [Duplic.]"
+}

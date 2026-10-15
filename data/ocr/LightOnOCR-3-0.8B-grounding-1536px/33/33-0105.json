@@ -1,0 +1,16 @@
+{
+ "id": "33-0105",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,170,781,289) N o r d s t r ö m , Ester Blenda (1891-författarinna\n\n![text](42,319,839,379) 1 manuskript 1918 i Märta Lindqvists papper\n\n![text](151,434,269,497) L 52:9"
+}

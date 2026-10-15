@@ -1,0 +1,16 @@
+{
+ "id": "02-0596",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/596",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](16,134,622,205) Arwidsson, Adolf Iwar\n\n![text](19,244,981,377) [Egenhändiga anteckningar i Kometen [Utg. av C. F. Dahlgren m.fl.] 1825-27.]\n\n![text](24,372,818,550) Se: Kometen. 1825-27. Ex. B: Sv. saml. Praktsaml. Tidskr."
+}

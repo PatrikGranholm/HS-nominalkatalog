@@ -1,0 +1,16 @@
+{
+ "id": "49-0180",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](730,45,975,176) [U 391] Handskr.-exp.\n\n![text](61,191,846,312) Walde, Otto Vilhelm C:son (1879-1963) förste bibliotekarie\n\n![text](63,377,773,491) Register över enskilda arkiv i Sverige 120 vol.\n\n![text](703,801,874,872) 502 67"
+}

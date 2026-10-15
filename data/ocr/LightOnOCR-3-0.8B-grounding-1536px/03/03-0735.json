@@ -1,0 +1,16 @@
+{
+ "id": "03-0735",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/735",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](22,217,703,517) Benzelsjerna, Gustaf Notitiæ historiae Sveoniæ. - Orig. Engestr. B.III.2.3.(nr 3)."
+}

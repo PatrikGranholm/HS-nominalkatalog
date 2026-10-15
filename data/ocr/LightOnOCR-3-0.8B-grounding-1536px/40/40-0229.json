@@ -1,0 +1,16 @@
+{
+ "id": "40-0229",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](801,13,953,94) x. 214.\n\n![text](27,244,325,318) [S a m l i n g\n\n![text](27,348,999,483) av vittra och historiska stycken]. Sl.av 1700-t Fol. 138 s. Pbd. 1 vol."
+}

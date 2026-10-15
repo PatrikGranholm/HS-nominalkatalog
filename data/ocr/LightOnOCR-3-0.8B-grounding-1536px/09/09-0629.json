@@ -1,0 +1,16 @@
+{
+ "id": "09-0629",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](35,112,892,227) D e l a G a r d i e, Carl Julius (1728-1786) kapten, överkammarherre\n\n![text](39,287,191,345) Autograf\n\n![text](94,403,390,458) i: Autografsaml."
+}

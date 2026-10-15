@@ -1,0 +1,16 @@
+{
+ "id": "02-0851",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/851",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,130,905,251) A u l i n, Emma Matilda (1862- ) sekr. vid Jönköpings liberala förening\n\n![text](48,338,959,457) Brev och div. handlingar rör. Jönköpings liberala förening. [Se förteckn. i realkat.]\n\n![text](140,543,385,603) i: LA 5:4:1-4"
+}

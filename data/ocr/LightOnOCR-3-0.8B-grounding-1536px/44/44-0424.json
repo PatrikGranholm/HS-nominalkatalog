@@ -1,0 +1,16 @@
+{
+ "id": "44-0424",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](40,106,361,166) Stockholm\n\n![text](42,217,245,274) 1500-talet.\n\n![text](41,333,501,396) Ahnlund, Nils, excerpter.\n\n![text](93,446,231,509) L 69:10\n\n![text](707,800,878,875) 44 421"
+}

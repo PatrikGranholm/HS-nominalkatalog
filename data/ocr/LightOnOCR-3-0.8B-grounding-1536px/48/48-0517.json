@@ -1,0 +1,16 @@
+{
+ "id": "48-0517",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](33,142,927,207) Ungdomsförbund, Sveriges frisinnade\n\n![text](34,286,724,351) Se Sveriges frisinnade ungdomsförbund\n\n![page_number](701,804,870,874) 516 48"
+}

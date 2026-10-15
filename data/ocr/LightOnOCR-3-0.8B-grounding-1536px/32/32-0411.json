@@ -1,0 +1,16 @@
+{
+ "id": "32-0411",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,46,949,127) U. 334.\n\n![title](27,240,648,317) [N e s c h e r , Daniel Georg]\n\n![text](27,358,994,774) Förteckning öfwer D.G. Neschers samling af Svenska porträtter.- Samlingen inköptes Oct. 1815 af Carl XIII för 3146 R:dr banco, förvarades från febr. 1816 till maj 1818 i Kongl. Biblioteket, då den återtogs, skänktes till Kongl. Biblioteket d. 30 juni 1853 af konung Oscar. 1 vol. folio."
+}

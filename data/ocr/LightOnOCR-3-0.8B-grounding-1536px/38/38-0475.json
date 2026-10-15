@@ -1,0 +1,16 @@
+{
+ "id": "38-0475",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/475",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,245,783,318) Rosenberg, Petrus, d. 1523\n\n![text](29,363,946,487) Se: Lobkowitz u. Hassenstein, B., Epistola Petro R- scripta. V.u. 4 a."
+}

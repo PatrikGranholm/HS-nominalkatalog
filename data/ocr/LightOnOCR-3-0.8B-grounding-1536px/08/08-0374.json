@@ -1,0 +1,16 @@
+{
+ "id": "08-0374",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](44,157,983,292) [C r a t z , Johan Philipp, Graf von Scharfenstein.\n\n![text](42,312,879,437) Nachrichten von Herrn J- P- C- 1619-35. - Afschrift. Fol."
+}

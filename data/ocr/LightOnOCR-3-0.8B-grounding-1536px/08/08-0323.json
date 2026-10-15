@@ -1,0 +1,16 @@
+{
+ "id": "08-0323",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](683,64,861,128) M 171 a 4\n\n![text](99,190,744,319) [C o o k, James (1728-1779) engelsk upptäcktsresande]\n\n![text](96,374,968,545) Dahlgren, Erik W., Were the Hawaiian Islands visited by the Spaniards before their discovery by Captain Cook in 1778?"
+}

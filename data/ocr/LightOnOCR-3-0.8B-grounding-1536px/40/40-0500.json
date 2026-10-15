@@ -1,0 +1,16 @@
+{
+ "id": "40-0500",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](805,17,969,104) *A. 487.\n\n![text](25,240,783,316) Scherer, G. (jesuit f. 1539)\n\n![text](26,354,972,491) Lutherske tiggiare kiortel ... Övers. fr. början av 1600-t. 4:o."
+}

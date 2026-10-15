@@ -1,0 +1,16 @@
+{
+ "id": "23-0259",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](544,36,898,93) Ellen Keys saml. 75\n\n![text](81,198,938,264) K e y, Ellen Karolina Sofia (1849-1926) förf:a\n\n![text](82,318,954,490) Diverse tidningsurklipp samt årsberättelser för Fröbergska stiftelsen och Norra Kalmar läns folkhögskola."
+}

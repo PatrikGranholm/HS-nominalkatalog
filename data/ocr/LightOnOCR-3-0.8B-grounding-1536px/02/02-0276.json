@@ -1,0 +1,16 @@
+{
+ "id": "02-0276",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](38,185,618,262) [ Antikviteter ]\n\n![text](37,304,903,427) Samling af bref och afhandlingar i Svenska antikviteterna. - Afskrift. 4:0.\n\n![text](222,530,698,595) = Engestr. C.XVIII.1.6."
+}

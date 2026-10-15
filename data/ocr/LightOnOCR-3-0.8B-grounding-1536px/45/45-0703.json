@@ -1,0 +1,16 @@
+{
+ "id": "45-0703",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](53,207,583,270) [ St ure, Nils Svantesson ]\n\n![text](53,374,975,552) [Relation] huru det tillgick tå konung Erich så försmädeligen lät honom [Nils Sture] rida in i Stockholms stad. - Avskr., 1700-t.\n\n![text](272,602,633,669) I: V.s.33 a (nr 31).\n\n![text](707,806,880,880) 002 57"
+}

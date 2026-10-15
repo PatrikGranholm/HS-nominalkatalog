@@ -1,0 +1,16 @@
+{
+ "id": "12-0659",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/659",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](40,182,596,261) [ Eugenie, Fregatt ]\n\n![text](40,300,940,419) Se: Molander, Axel.: Dagbok 1851-53.- = M. 255:1-2."
+}

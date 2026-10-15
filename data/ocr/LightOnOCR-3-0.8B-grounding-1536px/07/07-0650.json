@@ -1,0 +1,16 @@
+{
+ "id": "07-0650",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/650",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](44,141,500,224) \"Cendrillon\"\n\n![text](44,262,885,397) Romance ur \"Cendrillon\", med svenska ord.-i: Tonstycken, Samling... - S. 180."
+}

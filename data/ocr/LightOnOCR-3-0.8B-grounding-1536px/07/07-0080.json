@@ -1,0 +1,16 @@
+{
+ "id": "07-0080",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](25,209,587,290) [Cantersten, Lars]\n\n![text](29,326,988,512) Se: [Roslin, J.], Drottning Kristinas brev ang. en tomt på Blasieholmen ... 1647, 1650. i: Engestr. B.I.l.l. (nr 106)."
+}

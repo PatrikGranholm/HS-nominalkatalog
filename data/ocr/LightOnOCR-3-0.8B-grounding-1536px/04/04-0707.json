@@ -1,0 +1,16 @@
+{
+ "id": "04-0707",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](830,41,957,108) A. 71.\n\n![text](41,161,388,227) Birgitta.\n\n![text](40,279,992,811) La legenda de Sancta Brigida de Suetia, composta da suoi confessori et examinata per commissarii apostlici...[ Petrus av Skenninge och Petrus Olavis biogr.] Vulgariza fedelmente da un frate del monasterio... del paradiso presso a Firenze. - Därefter [bl.40-81]: La vita o vero legenda de beata Chaterina... Vulgarizzata da frate Dominico... del paradiso... - Hs. från 1497 o.1499.- Perg. 1 Vol. 4:o."
+}

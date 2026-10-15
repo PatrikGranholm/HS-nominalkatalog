@@ -1,0 +1,16 @@
+{
+ "id": "22-0078",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,167,272,229) Justus\n\n![text](42,269,857,458) Se: Rechenberg, A.: Annotationes circa A. Rechenbergi Lineamenta Philosophiae civilis ... = P. 60.\n\n![text](124,478,900,669) Denne Justus är troligen Christopher Justus jun. (1713-1779), som en tid var verksam i Gävle. (Ärkest. Herdam. II: 87)."
+}

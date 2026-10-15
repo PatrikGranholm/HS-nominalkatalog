@@ -1,0 +1,16 @@
+{
+ "id": "13-0310",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](770,13,938,84) * A.452.\n\n![text](40,164,979,280) F e l l e n i u s , Jonas Reinhold, domprost, f.1761, d.1834.\n\n![text](41,307,696,375) Quæstiones theologicae. - 8:0."
+}

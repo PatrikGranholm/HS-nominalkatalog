@@ -1,0 +1,16 @@
+{
+ "id": "11-0484",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](555,0,905,82) i: V.s. 142:2:56.\n\n![text](27,222,668,409) Ekeberg, And Gust Skördemännerne. Saga. 1793."
+}

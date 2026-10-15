@@ -1,0 +1,16 @@
+{
+ "id": "40-0006",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,254,383,321) Sabelmöss\n\n![text](28,371,377,439) Se: Fjäll-lelar."
+}

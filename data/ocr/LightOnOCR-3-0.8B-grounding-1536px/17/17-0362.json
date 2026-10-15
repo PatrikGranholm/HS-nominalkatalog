@@ -1,0 +1,16 @@
+{
+ "id": "17-0362",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](831,36,981,109) F.f. 5.\n\n![text](39,193,477,260) H a d o r p h , Johan\n\n![text](41,302,944,432) Resesbeskrifning öfwer K.Carl den XI:tes Resa i Swerige.1673. -"
+}

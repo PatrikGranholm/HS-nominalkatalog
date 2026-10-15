@@ -1,0 +1,16 @@
+{
+ "id": "11-0228",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,137,999,252) Ehrencrona, Paul Gammal (1700-1777) hovråd, kansliråd, statssekr.\n\n![text](38,306,300,367) Autograf, 1768\n\n![text](93,424,388,480) i: Autografsaml."
+}

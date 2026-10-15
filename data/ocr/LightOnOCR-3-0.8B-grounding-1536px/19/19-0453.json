@@ -1,0 +1,16 @@
+{
+ "id": "19-0453",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.57,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](761,33,968,101) i: Vt.128.\n\n![text](46,183,562,250) Hermelin, fröken\n\n![text](46,300,418,367) Vid hennes graf .-"
+}

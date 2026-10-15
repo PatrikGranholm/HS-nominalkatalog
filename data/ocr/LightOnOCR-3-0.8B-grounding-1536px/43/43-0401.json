@@ -1,0 +1,16 @@
+{
+ "id": "43-0401",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,251,475,324) S p e r l i n g , Joh.\n\n![text](27,371,985,490) Synopsis physica. ... Sv. handskrift från 1600-talet. 8:o. x. 506.\n\n![text](709,796,880,872) 43 400"
+}

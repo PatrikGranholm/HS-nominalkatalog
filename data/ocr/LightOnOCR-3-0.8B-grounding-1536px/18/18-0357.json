@@ -1,0 +1,16 @@
+{
+ "id": "18-0357",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](777,75,879,140) M 246\n\n![text](75,185,875,307) H a n e l l, Caspar Christopher (1744–1808) lagman\n\n![text](77,362,858,476) Berättelse om en resa till Petersburg 1774 Orig.Fol."
+}

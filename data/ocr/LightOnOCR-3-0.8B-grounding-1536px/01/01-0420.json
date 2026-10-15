@@ -1,0 +1,16 @@
+{
+ "id": "01-0420",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![page_number](766,38,857,117) N 99\n\n![text](61,240,999,371) Ahlberg, Axel Wilhelm (1874–1951) språk- forskare, prof.\n\n![text](61,412,931,541) Anteckningar i latinsk språkvetenskap. 1–6. 6 vaxduksböcker i kartong."
+}

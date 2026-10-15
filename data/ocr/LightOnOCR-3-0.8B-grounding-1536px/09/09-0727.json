@@ -1,0 +1,16 @@
+{
+ "id": "09-0727",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/727",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](46,176,648,251) De la Vallée, Simon\n\n![text](48,302,355,369) Biograf, handl.\n\n![text](150,356,992,421) i: Eichhorn: Konsthist.saml.2. = I. 15."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0126",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.22,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](777,42,969,103) L 100:7-25\n\n![text](33,148,836,266) Nordström, Karl Fredrik (1855-1923) målare\n\n![text](33,356,520,410) Antecknings- och dagböcker\n\n![text](68,440,911,614) L 100:7 \"Gula anteckn.-boken\" c:a 1899-1909 8-24 Dagböcker 1914-1923 25 Anteckningsbok med blandad innehåll\n\n![image](470,804,543,924) black circle with vertical white line"
+}

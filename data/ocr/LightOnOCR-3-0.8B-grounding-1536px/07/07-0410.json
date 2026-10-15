@@ -1,0 +1,16 @@
+{
+ "id": "07-0410",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](809,51,964,115) Vf 238:5\n\n![text](66,162,831,279) Cederborgh, Fredric (1784-1835) författare\n\n![text](65,337,772,451) Manuskript till romanen \"Trolluppen\". 13 bl. fol."
+}

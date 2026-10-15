@@ -1,0 +1,16 @@
+{
+ "id": "43-0017",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![page_number](835,83,938,154) A 797\n\n![text](44,167,716,230) S l a v i s k a teologiska skrifter\n\n![text](101,338,327,402) Även MfH 312"
+}

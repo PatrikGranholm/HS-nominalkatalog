@@ -1,0 +1,16 @@
+{
+ "id": "02-0527",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](131,251,240,321) Arnö.\n\n![text](133,366,731,433) Om Bondearnö och Biskops-Arnö\n\n![text](131,476,625,551) F.b.12. sid.27-29; 16."
+}

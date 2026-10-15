@@ -1,0 +1,16 @@
+{
+ "id": "42-0218",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](675,66,844,129) L 96:12:1\n\n![text](42,150,751,264) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](42,319,918,384) Hem från Babylon. Roman. [Tr.1923]\n\n![text](45,438,198,494) 470 blad\n\n![text](42,552,234,609) Manuskript"
+}

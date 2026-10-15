@@ -1,0 +1,16 @@
+{
+ "id": "03-0195",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/195",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](794,43,940,112) I. 182.\n\n![text](37,203,576,274) Barfod, Georg Henrik\n\n![text](37,323,961,456) Svenska adelige ätter, som ej på riddarhuset blifvit introducerade, 1767. - Orig. 8:0."
+}

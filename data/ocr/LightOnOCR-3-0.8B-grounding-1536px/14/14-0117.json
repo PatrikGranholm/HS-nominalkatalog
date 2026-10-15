@@ -1,0 +1,16 @@
+{
+ "id": "14-0117",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](814,24,942,94) S. 19.\n\n![text](38,158,977,227) F r e d e n h e i m , Carl Fredrik, (1748-1803)\n\n![text](39,279,979,391) Beskrivning över statuer m.m. i Kongl.Museum.- Fol."
+}

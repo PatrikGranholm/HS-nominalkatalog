@@ -1,0 +1,16 @@
+{
+ "id": "08-0127",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](769,22,916,94) B. 152.\n\n![text](42,192,614,261) \"Codex Vikstad\"\n\n![text](40,306,807,377) Av Prof. Nat Beckman använd benämning."
+}

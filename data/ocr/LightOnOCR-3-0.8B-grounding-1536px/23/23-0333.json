@@ -1,0 +1,16 @@
+{
+ "id": "23-0333",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](594,32,981,97) Autografer, Danska.\n\n![header](588,104,761,201) *Böcker*\n\n![text](22,240,988,321) K i e r k e g a a r d , Sören Aabye (1813–1855)\n\n![text](25,361,999,541) Egenhändig dedikation i ett ex. av Sören Kierkegaard, Enten – eller. Anden Udg. Khvn 1849, till Adam Öhlenschläger."
+}

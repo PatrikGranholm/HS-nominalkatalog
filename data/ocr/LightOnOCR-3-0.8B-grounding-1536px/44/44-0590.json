@@ -1,0 +1,16 @@
+{
+ "id": "44-0590",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](164,254,772,319) Stora Malms socken, Söderm.län.\n\n![text](162,364,531,437) F.h.6. avd.39,106.\n\n![text](161,481,329,550) F.1.9:2.\n\n![text](162,594,570,664) F.1.5:5 bl.10,21,22.\n\n![text](162,704,509,777) F.1.5:6 bl.27-29.\n\n![image](468,819,538,936) black circular stamp with vertical dark stripe\n\n![text](709,801,880,877) 44 586"
+}

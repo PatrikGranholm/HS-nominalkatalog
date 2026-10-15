@@ -1,0 +1,16 @@
+{
+ "id": "11-0299",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](770,18,938,92) * D.698.\n\n![text](39,169,798,234) Ehrensteen, Edvad Philipson\n\n![text](40,278,960,575) Een kort relation om förlopet af Kgl.Maj:ts krigsactioner och consilier så och dhes fienders förehafvande, ifrån februarij månadh i förgångne 1657 åhr, in till...K.Maj:t är... till Götheborgh ankommen. Afskrift."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0428",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](16,19,59,87) 3.\n\n![text](73,130,870,244) G e r t t e n, Hans Christoffer ( 1719) hovkvartermästare\n\n![text](72,304,963,530) ... hertig Carl Fredriks betiente som kommer att defrayeras, näml. lagman Cederhielm med dess dräng, kammartienaren Repsdorph, pagen Ludvig Fred. Gumein. 1706\n\n![text](166,722,539,779) i: Autografsamlingen\n\n![image](463,809,534,927) black circle with vertical white stripe"
+}

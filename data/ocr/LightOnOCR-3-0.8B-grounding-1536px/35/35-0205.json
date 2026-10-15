@@ -1,0 +1,16 @@
+{
+ "id": "35-0205",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](777,38,968,112) U. 329 a.\n\n![text](25,254,912,321) Patriotiska sällskapet\n\n![text](26,372,971,549) Boksamling, skänkt till Patriotiska sällskapet av Kommersrådet Jurg. Christopher Müller. 1 vol. fol."
+}

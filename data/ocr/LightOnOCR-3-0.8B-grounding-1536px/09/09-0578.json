@@ -1,0 +1,16 @@
+{
+ "id": "09-0578",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/578",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](733,42,929,111) M 171 a 27\n\n![text](94,237,868,364) [D e G e e r, Louis (1587-1652) affärsman, bruksföretagare]\n\n![text](92,419,798,537) Dahlgren, Erik W., Louis De Geers brev (avskrifter) samt Flottan."
+}

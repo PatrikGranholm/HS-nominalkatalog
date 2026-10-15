@@ -1,0 +1,16 @@
+{
+ "id": "12-0350",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](824,67,906,134) 0 52\n\n![text](46,184,517,247) Enköpings skola\n\n![text](46,299,903,413) Två avskrifter av handlingar rörande Enköpings skola 1808 och 1820."
+}

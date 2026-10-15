@@ -1,0 +1,16 @@
+{
+ "id": "30-0057",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](29,239,629,318) [Magnus Ladulås]\n\n![text](29,357,953,481) Epitaphicum regis M- L- . Fol. (I ett ex. af Ol.Petris krönika)\n\n![text](233,524,620,596) Engestr. B.III.1.4."
+}

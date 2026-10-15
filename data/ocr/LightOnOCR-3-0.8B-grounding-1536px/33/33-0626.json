@@ -1,0 +1,16 @@
+{
+ "id": "33-0626",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/626",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](655,11,827,72) Huseby 19\n\n![text](28,142,311,202) Officium\n\n![text](25,257,954,431) beate virginis. Psalmi penitentiales. Officium de-functorum. Officium crucis. Böner. Psalmi graduum. Psalterium abbreviatum. Italien 1400-talet."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0209",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](38,161,738,231) Anna Tannhäuserin.\n\n![text](41,269,857,346) Ägarinna till Cod. A.191, 192 och B.691."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0054",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,46,920,116) K. 84.\n\n![text](44,154,396,221) Brahe, Tycho\n\n![text](44,266,925,448) Relatio de statu suo post discessum suum ex Patria in Germaniam et Bohemiam ad Mag: Andream Vellejum Ripensem. - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0074",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](61,104,436,171) S i g u r d (pseud.)\n\n![text](61,217,735,280) Se: Hedenstierna, Karl Joseph Alfred"
+}

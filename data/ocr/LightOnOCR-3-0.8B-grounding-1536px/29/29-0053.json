@@ -1,0 +1,16 @@
+{
+ "id": "29-0053",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,252,544,321) Loccenius, Johan\n\n![text](27,364,927,491) Dissertationes de jure publico ad modernum Regni Sueciae statum accommodata. 4:0. Afskr.\n\n![text](233,527,580,601) Engestr. B.X.1.8."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0002",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,173,272,232) Ebendorffer\n\n![text](42,289,794,350) Se: Thomas Ebendorffer de Hasselbach."
+}

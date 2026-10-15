@@ -1,0 +1,16 @@
+{
+ "id": "52-0370",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.11,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,247,461,319) Ärf dabalken\n\n![text](24,361,251,434) 4:0. Afskr.\n\n![text](164,474,535,548) Engestr. B.IX.2.7.\n\n![page_number](696,814,868,891) 048 75"
+}

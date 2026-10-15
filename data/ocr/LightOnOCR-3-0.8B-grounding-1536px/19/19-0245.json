@@ -1,0 +1,16 @@
+{
+ "id": "19-0245",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,222,542,292) Heinsius, Nicolaus\n\n![text](27,330,946,533) Epistola ad [incertum] de tergiversationibus Svecorum in suppetiis adv. Anglos, 19/29 juli 1665. Avskr.\n\n![text](130,561,698,644) Engestr. B.II.1.1. (nr 13)."
+}

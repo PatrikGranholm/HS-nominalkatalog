@@ -1,0 +1,16 @@
+{
+ "id": "13-0627",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](49,106,255,163) F l i n k ,\n\n![text](69,206,573,271) \"Till Herr Lagmannen Flink\"\n\n![text](68,263,999,333) Anon. vers på tryckt begravningsdikt, 1 st., odat.\n\n![text](127,389,371,445) i:Biographica"
+}

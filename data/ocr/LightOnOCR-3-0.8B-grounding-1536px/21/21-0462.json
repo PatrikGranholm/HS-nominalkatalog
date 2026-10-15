@@ -1,0 +1,16 @@
+{
+ "id": "21-0462",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.51,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](37,182,875,261) Johannes de Gotha. [Avskrivare]\n\n![text](37,299,916,427) Se: Birgitta, Revelationer. Bok.1-8. - Hs. från 1424. - = A. 67."
+}

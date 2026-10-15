@@ -1,0 +1,16 @@
+{
+ "id": "32-0560",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](31,149,372,209) Nilson, Edvin\n\n![text](31,287,961,409) Det är vackrast när det skymmer... [av] Per Lagerqvist. [Musik av] Edvin Nilson.\n\n![text](161,491,368,550) i: L 120:99"
+}

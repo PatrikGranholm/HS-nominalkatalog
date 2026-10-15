@@ -1,0 +1,16 @@
+{
+ "id": "21-0250",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](733,16,938,84) i: Vu. 85.\n\n![text](41,191,677,257) Jacob van Maerlant\n\n![text](40,303,901,431) Spieghel historiael.- 2 fragm. om vardera 2 bl. -"
+}

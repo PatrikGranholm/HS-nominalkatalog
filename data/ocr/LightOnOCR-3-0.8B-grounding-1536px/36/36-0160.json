@@ -1,0 +1,16 @@
+{
+ "id": "36-0160",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](635,71,785,135) Ep. P 11\n\n![text](38,204,894,327) P l a t e n, Johan Magnus G:son von (1920- ) litt.-hist., prof.\n\n![text](39,383,859,500) 138 brev från 41 brevskrivare till Magnus von Platen. [Se förteckning i realkatalogen!]"
+}

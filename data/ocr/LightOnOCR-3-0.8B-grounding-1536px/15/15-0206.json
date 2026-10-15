@@ -1,0 +1,16 @@
+{
+ "id": "15-0206",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](753,50,868,116) Biogr.\n\n![text](46,168,700,240) Geijer, Christopher (1639-\n\n![text](45,281,964,409) Biografiska anteckningar rörande sig och sina barn. - Orig. Fol. 2 bl."
+}

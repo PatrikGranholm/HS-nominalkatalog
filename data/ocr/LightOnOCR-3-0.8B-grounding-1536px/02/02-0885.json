@@ -1,0 +1,16 @@
+{
+ "id": "02-0885",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/885",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](47,209,524,279) Avelin, Carl Jean\n\n![text](49,327,498,391) Se: Avelin, G.: Verser."
+}

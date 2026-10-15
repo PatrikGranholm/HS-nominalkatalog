@@ -1,0 +1,16 @@
+{
+ "id": "07-0620",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.67,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](37,156,492,227) Celse, Magnus von\n\n![text](35,271,979,397) Se: Anteckningar till \"Birgitta-Bibliografi\". = U. 51"
+}

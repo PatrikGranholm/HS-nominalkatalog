@@ -1,0 +1,16 @@
+{
+ "id": "24-0404",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,249,664,318) Kristina, sv. drottning\n\n![text](28,367,947,486) Dr. Christina abiurationsprocess som skedde i Insbruch a:o 1655, 10 okt.\n\n![text](109,533,999,598) Engestr. B.I.2.12.(N:o 17 & 18; jfr även 20)"
+}

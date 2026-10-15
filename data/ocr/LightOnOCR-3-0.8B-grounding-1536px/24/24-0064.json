@@ -1,0 +1,16 @@
+{
+ "id": "24-0064",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](75,175,787,244) Koch, Martin (1882-1940) författare\n\n![text](76,297,918,418) Korrektur till artikel i GHT (ej tryckt) samt div. manuskript.\n\n![text](170,471,342,535) i: L 64:4"
+}

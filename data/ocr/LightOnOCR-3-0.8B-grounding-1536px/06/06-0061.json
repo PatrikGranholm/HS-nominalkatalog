@@ -1,0 +1,16 @@
+{
+ "id": "06-0061",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](694,31,981,92) Kempes autogr.\n\n![text](42,248,797,367) Brakel, Gustaf Anton (1782–1853) bankokommissarie\n\n![text](43,417,942,543) Cantate uppå ...hertigens af Skåne [Karl XV] födelsedag den 3 Maji 1828. Fol. 1 bl."
+}

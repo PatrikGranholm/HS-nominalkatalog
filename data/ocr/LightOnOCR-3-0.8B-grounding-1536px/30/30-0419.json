@@ -1,0 +1,16 @@
+{
+ "id": "30-0419",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](47,108,896,180) [Martin du Gard, Roger (1881-1958)]\n\n![text](53,341,731,456) E k, Emy, Excerpter och anteckningar i: L 147:96-97"
+}

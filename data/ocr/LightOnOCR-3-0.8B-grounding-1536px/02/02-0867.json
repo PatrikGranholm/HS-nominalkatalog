@@ -1,0 +1,16 @@
+{
+ "id": "02-0867",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/867",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](68,112,983,281) Aurivillius, Samuel (1721-1767) prof. i anatomi o. praktisk med., bibliotekarie\n\n![text](69,340,314,400) Autograf 1765\n\n![text](127,457,423,511) i: Autografsaml."
+}

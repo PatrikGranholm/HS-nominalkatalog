@@ -1,0 +1,16 @@
+{
+ "id": "07-0796",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/796",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.81,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](301,39,681,279) STOP\n\n![text](26,377,751,727) 7 C-CH"
+}

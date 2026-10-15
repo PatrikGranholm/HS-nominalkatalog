@@ -1,0 +1,16 @@
+{
+ "id": "50-0360",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](677,33,834,97) i: L 117\n\n![text](44,142,999,261) W e s t e r, Ellen Sofia (1873-1930)(pseud. E.Weer) översättarinna\n\n![text](45,324,862,637) Originaldikter, Diverse utkast och artiklar Översättningar av diverse författare, ryska, tjecköska samt polska Se förteckning i realkatalogen\n\n![text](700,802,873,875) 69€ 09"
+}

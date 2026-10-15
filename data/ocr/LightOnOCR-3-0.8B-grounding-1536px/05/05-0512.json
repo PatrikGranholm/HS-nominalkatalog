@@ -1,0 +1,16 @@
+{
+ "id": "05-0512",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,184,516,258) Bohlin, C J\n\n![text](38,282,981,416) Se: Skarstedt, C.V.: Brev till S- ... 1858-76.- = Ep.S. 19."
+}

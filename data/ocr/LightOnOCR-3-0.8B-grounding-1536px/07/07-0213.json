@@ -1,0 +1,16 @@
+{
+ "id": "07-0213",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](901,58,950,124) 2.\n\n![text](92,152,944,344) [Carlheim - Gyllensköld, Henrik Adolf Oscar (1812-1889) byråchef]\n\n![text](88,390,981,505) Berg, Carl Johan (1819-1905) justitieråd, statsråd\n\n![text](87,561,929,682) Personer från justitiestats expeditionen, som önskar närvara vid Oscar L:s begravning 1859:\n\n![text](90,735,648,793) Carl Petter Hagbergh, kanslist\n\n![text](144,846,441,904) i: Autografsaml. ●"
+}

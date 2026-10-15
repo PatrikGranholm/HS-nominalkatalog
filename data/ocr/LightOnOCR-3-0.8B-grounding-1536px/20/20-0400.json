@@ -1,0 +1,16 @@
+{
+ "id": "20-0400",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](754,23,939,92) i: D. 24.\n\n![text](39,202,537,267) H u n d , Daniel Hansson\n\n![text](39,312,979,440) Konung Eriks rimkrönika. Fragment, v. 382-444. 1600-talet. - 4:0."
+}

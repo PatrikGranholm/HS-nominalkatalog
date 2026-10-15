@@ -1,0 +1,16 @@
+{
+ "id": "07-0691",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/691",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.51,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](37,190,588,257) Charlatanerna.\n\n![text](37,303,690,427) Comedie i 3 acter. - Fol. 63 s. Se: Pigault-Lebrun, C.A.G."
+}

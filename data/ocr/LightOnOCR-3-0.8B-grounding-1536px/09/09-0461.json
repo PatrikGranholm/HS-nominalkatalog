@@ -1,0 +1,16 @@
+{
+ "id": "09-0461",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](774,25,920,90) S. 173.\n\n![title](44,174,522,239) Dansmelodier\n\n![text](44,288,920,587) Tvåstämmigt tecknade danser m.fl. melodier. [Bland citerade komponister finnas namnen Brander, Piscator.]. Bunden 1699, enl. stämpling å frampärmen, för J[acob] S[vensson] M[öhlman]."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0226",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](49,58,277,122) Den osynlige\n\n![text](0,151,837,274) [ Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](27,361,989,542) Bergman, Bo, Brev till Pär Lagerkvist, 9 st., 1944-67 & ett uttalande om P. L:s skådespel Den osynlige. 1923.\n\n![text](157,624,344,680) i: L 120:1"
+}

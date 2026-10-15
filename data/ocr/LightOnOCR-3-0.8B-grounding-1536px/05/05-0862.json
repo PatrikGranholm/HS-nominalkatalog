@@ -1,0 +1,16 @@
+{
+ "id": "05-0862",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/862",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](796,81,962,151) Vp. 213.\n\n![text](44,184,618,252) Bouilly, Jean Nicolas\n\n![text](44,294,959,479) René Des Cartes. Historiskt skådespel i två akter. Öfvers. af D.Krutmejer. - Fol., 32 bl. - (Öfversättarens orig.-handskrift.)"
+}

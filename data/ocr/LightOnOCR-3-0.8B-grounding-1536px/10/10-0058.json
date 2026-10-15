@@ -1,0 +1,16 @@
+{
+ "id": "10-0058",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](7,0,490,92) Endast fotokopia utlämnas.\n\n![header](637,22,972,96) x. 764, [X. 764.]\n\n![text](37,192,574,262) Dionysius Parvus\n\n![text](38,304,979,429) Påsktafla för åren 760 till och med 911.-Handskrift från 700-talet.\n\n![text](40,468,470,536) Även i fotografisk kopia."
+}

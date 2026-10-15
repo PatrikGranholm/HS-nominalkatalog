@@ -1,0 +1,16 @@
+{
+ "id": "09-0288",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](42,182,457,247) D a l i n , Olof von\n\n![text](43,295,901,414) Böneskrift. Om Löfhyddo pastorat. - i: Vitterhetsstycken.M.S. = Vs. 128."
+}

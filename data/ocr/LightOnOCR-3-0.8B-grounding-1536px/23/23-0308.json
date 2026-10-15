@@ -1,0 +1,16 @@
+{
+ "id": "23-0308",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](595,42,952,103) Ellen Keys saml. 74\n\n![text](75,204,933,327) K e y, Carl Fredrik Edvin Emil (1822–1892) godsägare, politiker\n\n![text](78,379,822,498) Tidningsartiklar av och om Emil Key samt dödsrunor över Emil Key."
+}

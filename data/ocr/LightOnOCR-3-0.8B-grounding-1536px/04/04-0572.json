@@ -1,0 +1,16 @@
+{
+ "id": "04-0572",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/572",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](727,33,916,111) * A. 506.\n\n![text](37,209,574,281) Billberg, Johannes\n\n![text](35,324,772,393) De concupiscentia Renatorum. - 4:0."
+}

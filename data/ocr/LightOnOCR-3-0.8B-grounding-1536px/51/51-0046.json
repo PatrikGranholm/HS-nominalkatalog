@@ -1,0 +1,16 @@
+{
+ "id": "51-0046",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](0,133,405,227) Viola, Francesco\n\n![text](1,240,296,322) 1 Komposition\n\n![text](17,319,768,401) i: Collectio motettorum... S. 227.\n\n![text](692,804,866,881) 57 045"
+}

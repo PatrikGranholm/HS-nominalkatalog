@@ -1,0 +1,16 @@
+{
+ "id": "28-0709",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](783,35,927,101) Vu. 20.\n\n![text](29,247,911,313) Le Livre du bon roi Alexandre\n\n![text](29,362,951,485) Le liuvre dou bon roy Alixandre. Hs. från senare delen av 1300-talet. Perg. 96 bl. fol.\n\n![text](62,500,416,570) Även MfH 430 (neg.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0004",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,242,343,311) Slagruta\n\n![text](29,354,988,481) Se: Basilius Valentinus., Büchlein von berck- werck ... X. 272.\n\n![text](709,797,881,874) 43 003"
+}

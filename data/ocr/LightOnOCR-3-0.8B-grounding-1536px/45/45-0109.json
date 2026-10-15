@@ -1,0 +1,16 @@
+{
+ "id": "45-0109",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](581,31,905,102) Vp 11d:1970/71:10\n\n![text](81,139,807,261) S t r i n d b e r g, August (1849-1912) förf.\n\n![text](85,314,344,371) Brända tomten.\n\n![text](83,481,902,548) Pjäshäfte Dramaten spelåret 1970/71. [Dupl.]\n\n![text](709,803,883,879) 80L Sb"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0448",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,141,972,257) Berzelius, Jöns Jacob (1779-1848) prof. i medicin o. farmakologi, kemist\n\n![text](57,315,542,372) Anteckningar om mineralogi\n\n![text](114,431,411,484) i: Autografsaml."
+}

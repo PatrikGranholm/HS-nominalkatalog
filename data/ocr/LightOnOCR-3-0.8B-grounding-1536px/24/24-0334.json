@@ -1,0 +1,16 @@
+{
+ "id": "24-0334",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](822,12,958,77) L 54:44\n\n![text](44,232,987,348) [K r e u g e r, Ivar (1880-1932)] ingenjör, finansman\n\n![text](44,409,968,532) Div. anteckningar och handlingar om Ivar och Tors- ten Kreuger."
+}

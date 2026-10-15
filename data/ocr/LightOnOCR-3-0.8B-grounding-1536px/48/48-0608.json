@@ -1,0 +1,16 @@
+{
+ "id": "48-0608",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](818,1,930,88) 0. 4.\n\n![text](25,233,583,303) Upsala Academi\n\n![text](24,340,951,474) Kgl. Majts i nåder fastställde stater för Upsala Academie år 1837.\n\n![footer](712,798,885,874) 48 607"
+}

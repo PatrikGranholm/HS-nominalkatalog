@@ -1,0 +1,16 @@
+{
+ "id": "09-0644",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/644",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](692,18,918,90) i: Vo. 49.\n\n![text](42,195,638,264) De la Gardie, Jacob\n\n![text](42,304,980,431) Dokument av år 1796, undert. av Jac. De la Gardie, Stor-Herre för Johanniter-orden."
+}

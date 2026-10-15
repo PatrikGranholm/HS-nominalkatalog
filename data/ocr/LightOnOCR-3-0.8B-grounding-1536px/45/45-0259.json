@@ -1,0 +1,16 @@
+{
+ "id": "45-0259",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](607,12,907,162) SgKB 2002/56\n\n![text](54,199,879,606) STRINDBERG Kiina om Japan. Sindsings ex. \"Rättadt om tillökad [--].\" för 2:a spel. (vilken ej kan fin stånd)\n\n![page_number](698,797,872,884) 45 257"
+}

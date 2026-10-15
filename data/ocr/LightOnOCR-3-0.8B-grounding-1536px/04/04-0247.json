@@ -1,0 +1,16 @@
+{
+ "id": "04-0247",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,134,514,206) [Bergman, A. Ulrik]\n\n![text](51,242,849,311) Cronstedt, Carl Olof (1756-1820) kommendant\n\n![text](48,360,737,421) Förpassning för A. Ulric Bergman 1802\n\n![text](105,474,401,532) i: Autografsaml."
+}

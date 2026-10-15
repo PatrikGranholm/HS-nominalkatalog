@@ -1,0 +1,16 @@
+{
+ "id": "25-0229",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](666,6,857,71) L 55:26-29\n\n![text](39,148,802,207) Kvinnoarbeitskommittén\n\n![text](37,259,987,501) Föredrag (utredn. om deltid), protokoll, arbetsplaner, statistik; artiklar och föredrag av Kerstin Hesselgren & Alva Myrdal (i: Kerstin Hesselgrens efterlämnade papper)"
+}

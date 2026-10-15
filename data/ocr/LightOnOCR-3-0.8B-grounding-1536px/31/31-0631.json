@@ -1,0 +1,16 @@
+{
+ "id": "31-0631",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](592,25,896,92) Vp 11e:1987/88:7\n\n![text](71,135,835,201) Molière, Jean Baptiste (1622–1673)\n\n![text](73,252,833,309) MISANTROPEN. Övers.: Sven Christer Swahn.\n\n![text](74,366,999,488) Pjäshäfte Stockholms Stadsteater spelåret 1987/88. [Duplic.]"
+}

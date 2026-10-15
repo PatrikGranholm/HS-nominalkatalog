@@ -1,0 +1,16 @@
+{
+ "id": "33-0316",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,244,846,313) Norrköping : S:t Matteus kyrka\n\n![text](44,364,962,482) Se: Zettervall, H., Handlingar rörande H. Z:s arbete med offentliga byggnader.\n\n![text](792,474,938,534) L.25:4."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0382",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](22,249,401,318) Sauvage, E\n\n![text](24,364,964,488) Se: Alboize, Chr. Lafont & E. Sauvage; Tornet i Ferrarra. Vp. 244."
+}

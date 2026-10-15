@@ -1,0 +1,16 @@
+{
+ "id": "42-0173",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](777,14,948,106) $\\times$ D. 764.\n\n![text](29,247,516,314) Simonsson, And.\n\n![text](29,361,888,487) Journal hållen över riksdagen i Stockholm 1697. Afskrift."
+}

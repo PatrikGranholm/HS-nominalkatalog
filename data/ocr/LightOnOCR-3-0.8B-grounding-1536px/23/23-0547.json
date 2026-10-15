@@ -1,0 +1,16 @@
+{
+ "id": "23-0547",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](818,25,931,103) K. 53\n\n![text](24,183,970,311) Klint, Jonas Petri, Kyrkoherde i Ö.Stenby d. 1608\n\n![text](24,313,988,557) Marginalanteckningar och notiser i ett ex. av Den danske Krönicke som Saxo Grammaticus screff aff Latinen vdsæt... aff Anders Söffrinsson Vedel. [Tr.] 1575."
+}

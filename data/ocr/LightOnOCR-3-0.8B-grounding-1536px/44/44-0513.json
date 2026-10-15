@@ -1,0 +1,16 @@
+{
+ "id": "44-0513",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](803,37,931,113) S. 35.\n\n![text](27,264,688,333) Stockholm: Slottsbygget\n\n![text](27,377,999,617) Concepter på några Instructioner för Stockholms Slottz byggningsz betiente ... samt en ordning för handtwärckarne och arbetz folket. ... 1660. Fol.\n\n![text](714,794,887,874) 44 510"
+}

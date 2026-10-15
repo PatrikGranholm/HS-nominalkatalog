@@ -1,0 +1,16 @@
+{
+ "id": "01-0202",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](79,101,950,222) Adlerfelt, Carl (1719-1769) landshövd., överkommendant\n\n![text](77,272,914,392) Skrivelse till Svea hovrätt 1765 ang. hovjägmästaren Fredrik Gripenstiernas mål\n\n![text](135,450,431,505) i: Autografsaml."
+}

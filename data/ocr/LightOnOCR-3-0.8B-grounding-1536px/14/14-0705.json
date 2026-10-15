@@ -1,0 +1,16 @@
+{
+ "id": "14-0705",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,166,390,237) [ F a l t b o k ]\n\n![text](37,286,450,348) Carl XII:s fältbok.-\n\n![text](220,372,650,440) = Rålamb. Fol.,nr.72."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0258",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](48,148,703,229) [ G r u b b , Laura, f. Fåhraeus\n\n![text](44,267,924,464) Se: Lundgren, Egron.: Sjelfbiografi... och bref. 3: Bref af E- L- till fru L- G- 1860-63.- Afskr. = I.1. 26."
+}

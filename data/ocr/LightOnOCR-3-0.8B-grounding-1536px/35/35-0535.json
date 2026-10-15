@@ -1,0 +1,16 @@
+{
+ "id": "35-0535",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](55,218,981,341) [ Pettersson, Joh , prost i Håslöv (1795-18 ) ]\n\n![text](57,396,668,456) Schönbeck, H. O., Anteckningar om P.\n\n![text](275,506,668,573) I: I. 68:2, bl. 73-75."
+}

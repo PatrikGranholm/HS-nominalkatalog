@@ -1,0 +1,16 @@
+{
+ "id": "33-0540",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,247,300,317) Näshult\n\n![text](27,354,971,434) Se: Elg, G.M.: Kyrkoherdelängd. i: I. 88."
+}

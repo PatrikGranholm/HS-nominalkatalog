@@ -1,0 +1,16 @@
+{
+ "id": "42-0676",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/676",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](27,241,220,311) Skåne\n\n![text](25,347,950,475) Handlingar hörande till Skånes historia. 4:0. Afskrifter.\n\n![text](212,527,642,592) Engestr. B.VIII.2.15."
+}

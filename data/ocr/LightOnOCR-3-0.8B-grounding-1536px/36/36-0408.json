@@ -1,0 +1,16 @@
+{
+ "id": "36-0408",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](91,108,276,163) Potthorst\n\n![text](90,226,908,285) se Realkatalogen: Heraldik (efter D 299)"
+}

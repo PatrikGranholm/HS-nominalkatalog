@@ -1,0 +1,16 @@
+{
+ "id": "48-0044",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](735,48,894,114) D 1311 a\n\n![text](72,127,560,251) Trevet, Nicholas eng. krönikör\n\n![text](70,301,999,421) Anglo-Norman Cronicles. Perg. Liten 4:o. 138 blad. Omkr. 1400.\n\n![text](127,468,481,541) Även MfH 304 (neg.)\n\n![page_number](703,804,874,883) EPO 87"
+}

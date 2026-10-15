@@ -1,0 +1,16 @@
+{
+ "id": "36-0002",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](22,242,711,310) Pfalz-Zweibrücken\n\n![text](27,357,992,588) Se: Celse, M.v.: Genealog. anteckn. rörande de Svenska konungahusen. i: Celse, M.v.: Lärde o. berömmelige Swenske mäns minnen. I. 9."
+}

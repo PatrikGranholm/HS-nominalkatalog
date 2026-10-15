@@ -1,0 +1,16 @@
+{
+ "id": "19-0616",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](792,10,981,82) * D. 128.\n\n![text](46,182,355,243) H i s t o i r e\n\n![text](46,290,944,414) ancienne des Egyptiens, de Carthaginois, des Perses et des Grecs.- Fol."
+}

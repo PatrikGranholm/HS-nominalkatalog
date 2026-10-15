@@ -1,0 +1,16 @@
+{
+ "id": "06-0209",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](27,213,425,297) [B r e a n t, Isac]\n\n![text](27,324,971,524) Se: [Lewenhaupt, Chr.], Kungl. brev 6 maj 1692 i sak mellan Christina L- och I- B-. i: Engestr. B.II.1.2. (nr 85)."
+}

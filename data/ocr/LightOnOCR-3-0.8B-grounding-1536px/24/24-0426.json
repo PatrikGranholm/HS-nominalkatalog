@@ -1,0 +1,16 @@
+{
+ "id": "24-0426",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](48,227,570,290) Kristina, sv. drottning\n\n![text](53,393,959,519) Ser. reginae Christinae confessio, ad romano-catholico religionem.\n\n![text](272,564,600,635) I: D. 151, s. 143."
+}

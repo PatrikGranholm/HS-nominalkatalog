@@ -1,0 +1,16 @@
+{
+ "id": "19-0312",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.65,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](116,144,807,266) H e l l s i n g, Lennart (1919- förf.\n\n![text](118,319,938,492) Guld (och gröna skogar). Ett spel av Lennart Hellsing, Allan Rune Pettersson och Lars- Göran Carlson.\n\n![text](118,529,937,597) Pjäshäfte Dramaten spelåret 1969/70. [Dupl.]\n\n![text](576,636,880,706) Vp 11d:1969/70:5\n\n![image](466,814,537,931) black circle with vertical white stripe"
+}

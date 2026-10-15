@@ -1,0 +1,16 @@
+{
+ "id": "26-0334",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,242,727,318) [L a m b e r t , Johan Berndtsson]\n\n![text](26,364,946,494) Se: Dimberg, C.J.: Handlingar rörande arf. H. l. 4."
+}

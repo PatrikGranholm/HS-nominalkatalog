@@ -1,0 +1,16 @@
+{
+ "id": "06-0328",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](650,27,961,106) Ep. B. 13 a: 4.\n\n![text](41,167,497,232) Bremer, Fredrika\n\n![text](37,276,920,466) \"Uppsatser\". Fragmentariska anteckningar i mestadels religiösa frågor. Daterade och o-daterade. 136 bl. i en portf. i 4:0.\n\n![text](140,472,853,591) Ur Böklin-papperen från Täckhammar, aug. 1934.\n\n![page_number](929,876,958,948) 4"
+}

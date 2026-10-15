@@ -1,0 +1,16 @@
+{
+ "id": "32-0148",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](788,11,979,84) V. s. 20.\n\n![text](31,221,935,297) \"Mytiska sånger och folkvisor\"\n\n![text](32,334,609,406) Äldre benämning på nuvarande"
+}

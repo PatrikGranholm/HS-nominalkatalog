@@ -1,0 +1,16 @@
+{
+ "id": "05-0501",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,143,892,264) [Boheman, Ezaline, f. Giron (1863-1939)] redaktör\n\n![text](35,372,762,443) Hagen, Ellen, Tal till E. B. [ofullst.]\n\n![text](164,553,338,612) i: L 87:8"
+}

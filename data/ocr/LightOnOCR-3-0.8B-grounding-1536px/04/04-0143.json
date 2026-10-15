@@ -1,0 +1,16 @@
+{
+ "id": "04-0143",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](833,6,942,72) M.75.\n\n![text](44,174,884,240) B e r g i u s , Jonas & De Besche, Wilhelm\n\n![text](44,289,966,525) Beskrifning till chartan öfver en del af bye- och allmännings-skogarne uti Örebro höfdinge-döme, Fellingsbro härad och sochn; förf. åren 1709 och 1731. - Orig. 4:0. 52 s."
+}

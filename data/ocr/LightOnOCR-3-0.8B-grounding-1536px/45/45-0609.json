@@ -1,0 +1,16 @@
+{
+ "id": "45-0609",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,244,527,312) S t r å l e , G H\n\n![text](29,359,987,483) Se: Arckenholtz, J., Avskrifter av och utdrag ur brev till J. A- Ep. A. 11.\n\n![text](712,800,883,874) 45 607"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0695",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/695",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](496,94,805,159) Vp11e:1997/98:7\n\n![text](87,212,807,274) Gottfriedsson, Christina\n\n![text](88,334,414,387) ÄNGLAKARAMELLEN.\n\n![text](87,384,967,452) Pjäshäfte (duplic.) Stockholms Stadsteater.\n\n![text](88,508,435,564) Se realkatalogen!"
+}

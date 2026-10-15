@@ -1,0 +1,16 @@
+{
+ "id": "08-0082",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](811,36,938,102) X.321.\n\n![text](42,171,535,236) C l e t c h e r , Thomas\n\n![text](40,284,996,468) Reseberättelse ingifven till K. Bergscollegium öfwer ...företagne resor till Fahlu bergslag (1696) och i Utlandet (1696-1700).- 1 Vol. 4:o."
+}

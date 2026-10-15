@@ -1,0 +1,16 @@
+{
+ "id": "44-0600",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](584,48,911,119) Vp 11d:1986/87:13\n\n![text](84,160,757,277) S t o r m a r e , Peter skådesp., regissör\n\n![text](83,327,623,389) Se: Harold Pinter. Dvärgarna.\n\n![page_number](707,801,880,877) 44 596"
+}

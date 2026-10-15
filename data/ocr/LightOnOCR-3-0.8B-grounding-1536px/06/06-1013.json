@@ -1,0 +1,16 @@
+{
+ "id": "06-1013",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1013",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](62,103,941,215) Bäck, Abraham (1713-1795) arkiater, preses i Coll. medicum\n\n![text](64,271,977,390) Inlaga till Svea hovrätt ang. obehöriga personers attester över varjehanda skador 1768\n\n![text](122,449,418,501) i: Autografsaml."
+}

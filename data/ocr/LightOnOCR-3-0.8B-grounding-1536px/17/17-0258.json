@@ -1,0 +1,16 @@
+{
+ "id": "17-0258",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](37,114,375,188) [ Göteborg ]\n\n![text](35,235,953,414) Laurin, Carl Johan Oscar, Dagbok under resan från Stockholm till Rio de Janeiro [20/10] år 1852 [-13/5 1853].\n\n![text](91,466,246,524) i: M 314"
+}

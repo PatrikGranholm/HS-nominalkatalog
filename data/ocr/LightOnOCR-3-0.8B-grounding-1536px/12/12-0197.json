@@ -1,0 +1,16 @@
+{
+ "id": "12-0197",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.65,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](42,147,440,217) Engelbrekt\n\n![text](44,264,966,384) Biskop Thomas av Strengnäs visa om Engelbrekt finnes i:\n\n![text](248,377,474,441) Cod. B. 42."
+}

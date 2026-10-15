@@ -1,0 +1,16 @@
+{
+ "id": "38-0395",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](761,27,946,99) S. 166 b.\n\n![text](26,249,543,311) Roman, Johan Helmich\n\n![text](25,360,968,714) Freüdie Bewillkommung des zum 38:sten mahl aufgegangenen gesegneten Geburtslichtes J.K.M. der grossm. Königin Ulricæ Eleonoæ ... 23 Januarij anno 1726. Musik. 1 vol. avl. 4:o. (För texten se: Lohman, C.J., Freudige Bewillkommung ...)"
+}

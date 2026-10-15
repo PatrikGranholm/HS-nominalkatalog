@@ -1,0 +1,16 @@
+{
+ "id": "42-0163",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](39,227,316,307) Simning\n\n![text](40,347,979,433) Se: Holmberg, Anton, Skrifter rörande simning.\n\n![text](466,464,612,539) x. 916."
+}

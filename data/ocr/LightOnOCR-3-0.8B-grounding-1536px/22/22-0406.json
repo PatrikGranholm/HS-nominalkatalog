@@ -1,0 +1,16 @@
+{
+ "id": "22-0406",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](24,204,506,274) Karl X. Gustav\n\n![text](25,317,999,444) Konung Carl Gustafs testamentordningh [sc. testamente] 12 febr. 1660. Tre avskr.\n\n![text](129,484,742,564) Engestr. B.I.2.24. (nr 33-35)."
+}

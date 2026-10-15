@@ -1,0 +1,16 @@
+{
+ "id": "06-0714",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,169,456,244) [Bruxelles]\n\n![text](44,287,961,416) Se: Celse, M.v.: Anteckningar om sitt vistande i B-."
+}

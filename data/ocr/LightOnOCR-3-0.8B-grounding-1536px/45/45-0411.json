@@ -1,0 +1,16 @@
+{
+ "id": "45-0411",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](494,53,722,109) L 178:24:41\n\n![text](107,162,721,224) Strindberg, August (1849-1912)\n\n![text](107,279,887,394) TILL DAMASKUS II och III. Bearb.: Olof Molander. Dramaten 1961. Läsex.\n\n![text](111,451,455,513) (Duplic. pjäsex.)\n\n![page_number](704,803,875,877) 409 57"
+}

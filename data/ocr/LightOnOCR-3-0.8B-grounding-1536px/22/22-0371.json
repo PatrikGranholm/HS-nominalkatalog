@@ -1,0 +1,16 @@
+{
+ "id": "22-0371",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](768,17,957,92) * D. 583.\n\n![text](38,166,270,232) Carl IX\n\n![text](37,271,960,463) Hertig Carls af Södermanland utgifter på resan ifrån Sverige till Heidelberg och tillbaka 1578.- Orig."
+}

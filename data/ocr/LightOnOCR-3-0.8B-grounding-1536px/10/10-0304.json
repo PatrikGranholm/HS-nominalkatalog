@@ -1,0 +1,16 @@
+{
+ "id": "10-0304",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,142,899,370) D ü b e n, Anders Gustaf von (1785-1846) major Borgensförbindelse för maskiningenjör August Düben, 1837\n\n![text](101,428,396,480) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0707",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  892
+ ],
+ "text": "![header](712,44,918,108) L 54:42:1-2\n\n![text](35,124,606,197) [Flyktingpolitik]\n\n![text](34,277,918,393) Leche Löfgren, Mia, Div. anföranden och föredrag rör. flyktingpolitik."
+}

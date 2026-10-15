@@ -1,0 +1,16 @@
+{
+ "id": "42-0712",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/712",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](157,193,362,267) Skänninge.\n\n![text](156,306,482,377) F.m.30 bl.12,13.\n\n![text](155,412,990,607) F.h.7. avd.82,83,84.-(Klostret) 85-87,88, 89."
+}

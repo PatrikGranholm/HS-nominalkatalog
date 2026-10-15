@@ -1,0 +1,16 @@
+{
+ "id": "45-0251",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](731,53,1000,122) SgKB 96/116:2 pf\n\n![text](53,131,516,197) S t r i n d b e r g, August\n\n![text](53,262,614,324) Isaacs julkväll. Dikt. (SV 15.)\n\n![text](51,350,228,407) Koncept-ms\n\n![text](711,806,882,881) 45 249"
+}

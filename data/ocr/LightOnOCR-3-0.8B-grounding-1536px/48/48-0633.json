@@ -1,0 +1,16 @@
+{
+ "id": "48-0633",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/633",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](774,27,927,103) 0. 5 a.\n\n![text](22,244,746,314) Upsala universitet\n\n![text](25,361,962,481) Strödda handlingar rörande Upsala universitet. Från olika tider och personer.\n\n![footer](705,803,877,876) 789 87"
+}

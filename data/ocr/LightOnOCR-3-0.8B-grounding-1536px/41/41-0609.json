@@ -1,0 +1,16 @@
+{
+ "id": "41-0609",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,27,988,102) V. f. 160 a.\n\n![text](25,254,666,321) Shakespeare, William\n\n![text](25,364,970,549) Richard II:s monolog. (Ur Richard II, akt 5, scen 4). Egenhändigt mskr. av Karl Aug. Nican-der."
+}

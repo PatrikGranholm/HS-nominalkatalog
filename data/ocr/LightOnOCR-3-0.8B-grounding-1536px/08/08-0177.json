@@ -1,0 +1,16 @@
+{
+ "id": "08-0177",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/177",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,144,592,212) C o l l e e n , Sven Gustaf\n\n![text](37,258,981,381) Se: Ahlstrand, And. G.: Logik...1829 nedskriven av Sven Gustaf Colleen. - P.25 a."
+}

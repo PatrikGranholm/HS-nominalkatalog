@@ -1,0 +1,16 @@
+{
+ "id": "20-0365",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,42,948,117) X. 393.\n\n![text](37,187,618,264) Hultman, Greta Hedvig\n\n![text](37,301,942,381) Kok- och Hushålls-Bok 1722.- 1 bd. Bred 8:0."
+}

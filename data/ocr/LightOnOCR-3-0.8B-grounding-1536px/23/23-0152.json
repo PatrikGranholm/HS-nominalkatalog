@@ -1,0 +1,16 @@
+{
+ "id": "23-0152",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](740,6,929,80) * D. 216.\n\n![text](29,211,301,277) Keder, N\n\n![text](30,318,952,451) Catalogus nummorum sveo-gothicorum ... in Museo Graingeriano. Londini 1728. -"
+}

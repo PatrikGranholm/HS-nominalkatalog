@@ -1,0 +1,16 @@
+{
+ "id": "05-0814",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/814",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](833,68,962,142) P. 30.\n\n![text](40,185,720,249) B o s t r ö m , Christopher Jacob\n\n![text](42,303,941,477) Grundlinjer till philosophiens historia. Anteckningar...1831 af Gustaf Wilh.Leuhusen. - 4:0."
+}

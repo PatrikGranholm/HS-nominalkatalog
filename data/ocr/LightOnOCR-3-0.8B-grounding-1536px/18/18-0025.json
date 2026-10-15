@@ -1,0 +1,16 @@
+{
+ "id": "18-0025",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](209,199,700,265) Halla socken, Söderm.län.\n\n![text](209,309,514,376) F.h.6. avd.106.\n\n![text](209,427,374,493) F.1.9:2.\n\n![text](208,540,494,609) F.1.5:6 bl.20."
+}

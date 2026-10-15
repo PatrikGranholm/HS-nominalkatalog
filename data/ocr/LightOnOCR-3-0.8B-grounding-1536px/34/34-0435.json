@@ -1,0 +1,16 @@
+{
+ "id": "34-0435",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](748,27,974,101) i: Vt. 128.\n\n![text](31,239,835,319) [O x e n s t i e r n a , Johan Gabriel]\n\n![text](32,359,624,424) Verser vid hans död af Tilas."
+}

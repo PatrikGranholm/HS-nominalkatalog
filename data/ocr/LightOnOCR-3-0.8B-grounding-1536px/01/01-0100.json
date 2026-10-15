@@ -1,0 +1,16 @@
+{
+ "id": "01-0100",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](78,135,951,261) A d e l c r a n t z , Göran Josuae (1668-1739), hov- och stadsarkitekt\n\n![text](77,310,974,436) Resetillstånd för byggmästaren Elias Bålls gesäller Jacob Rung och Lars Hult, attesterat 1718\n\n![text](137,490,433,546) i: Autografaml."
+}

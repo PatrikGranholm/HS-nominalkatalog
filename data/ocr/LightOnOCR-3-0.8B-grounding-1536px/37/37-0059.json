@@ -1,0 +1,16 @@
+{
+ "id": "37-0059",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,242,564,311) P u l t a v a , slaget vid\n\n![text](27,352,810,427) [Relation om slaget vid Pultava 1709.]\n\n![text](168,466,723,540) Engestr. B.II.2.1.(N:o 74)."
+}

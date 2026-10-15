@@ -1,0 +1,16 @@
+{
+ "id": "44-0141",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](139,199,546,267) Stenen i Grönan dal.\n\n![text](137,312,547,384) F.h.5. avd.27,32,33.\n\n![text](714,798,885,875) 44 140"
+}

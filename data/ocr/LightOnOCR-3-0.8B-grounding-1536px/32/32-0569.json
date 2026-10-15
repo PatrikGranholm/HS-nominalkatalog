@@ -1,0 +1,16 @@
+{
+ "id": "32-0569",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/569",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](711,57,914,122) L.19:3s:7.\n\n![text](48,222,880,348) [Nilsson, Christina, greve de Casa Miranda (1843-1921)]\n\n![text](44,394,957,519) Mamsell Nilssons debut i la Traviata. [Övers. av L.A.Ekmarck.]"
+}

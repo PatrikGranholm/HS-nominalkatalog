@@ -1,0 +1,16 @@
+{
+ "id": "05-0754",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/754",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  992
+ ],
+ "text": "![header](816,14,931,88) X. 9.\n\n![text](46,177,424,241) Borg, Per Aron\n\n![text](47,280,950,389) Anteckningar ur J. H. Müllers physiologie. - 1 Vol. Fol."
+}

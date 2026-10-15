@@ -1,0 +1,16 @@
+{
+ "id": "33-0299",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](29,244,504,318) [N o r r b y , Severin]\n\n![text](29,366,274,426) Hans lefnad.\n\n![text](112,477,971,604) i: Celse nr 12, Lärde och berömmelige mäns minnen, sid. 83. I. 9."
+}

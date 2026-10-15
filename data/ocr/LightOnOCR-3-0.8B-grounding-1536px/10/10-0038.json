@@ -1,0 +1,16 @@
+{
+ "id": "10-0038",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/38",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](638,53,887,125) Acc. 1976/146\n\n![text](38,138,490,202) Diktonius, Elmer\n\n![text](39,253,281,317) Citatsamling.\n\n![footer](38,797,267,867) Acc.1976/146"
+}

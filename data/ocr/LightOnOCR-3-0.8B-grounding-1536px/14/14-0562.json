@@ -1,0 +1,16 @@
+{
+ "id": "14-0562",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,237,361,303) Funck, Brita\n\n![text](67,348,721,418) Se: Ehrenpreus, Brita, f. Funck."
+}

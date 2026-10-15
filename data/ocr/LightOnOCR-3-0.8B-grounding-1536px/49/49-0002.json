@@ -1,0 +1,16 @@
+{
+ "id": "49-0002",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](25,247,479,314) V a c h o t , Johannes\n\n![text](27,361,455,431) Se: Virgilius. Opera.\n\n![text](779,237,925,317) (ägare)\n\n![text](816,354,962,433) Va. 33.\n\n![text](709,801,879,875) L00 6b"
+}

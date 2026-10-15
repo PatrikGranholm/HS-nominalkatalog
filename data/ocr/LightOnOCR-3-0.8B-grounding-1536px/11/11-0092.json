@@ -1,0 +1,16 @@
+{
+ "id": "11-0092",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,185,557,257) E d e n b e r g , Mathias\n\n![text](42,300,904,427) Anteckningar under dess 1658 började resor [-1662]. - Orig. 4:0.\n\n![text](183,472,570,537) = Engestr. B.V.1.3."
+}

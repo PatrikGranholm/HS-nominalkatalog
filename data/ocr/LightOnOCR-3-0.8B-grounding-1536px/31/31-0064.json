@@ -1,0 +1,16 @@
+{
+ "id": "31-0064",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](111,104,540,160) Melander, Bo B.\n\n![text](110,216,743,273) Klyvningen. Se: Stormen-projektet.\n\n![text](556,327,879,391) Vp 11d:1978/79:9d\n\n![text](111,441,970,507) Pjäshäfte Dramaten spelåret 1978/79. [Duplic.]\n\n![image](464,811,537,935) circular black stamp with vertical white stripe"
+}

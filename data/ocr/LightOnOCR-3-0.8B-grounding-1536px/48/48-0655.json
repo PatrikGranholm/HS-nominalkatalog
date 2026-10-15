@@ -1,0 +1,16 @@
+{
+ "id": "48-0655",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/655",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,125,785,193) Uppsala Universitetsbibliotek\n\n![text](25,240,996,364) Se: Gahm Pehrsson, S.L.: Handl. rör. allm. Biblioteken. U. 87.\n\n![text](25,361,999,467) \" : Georgii, C.F.: Catalog öfver Palmskiöldska samlingen. U. 99.\n\n![text](25,469,999,592) \" : Wieselgren, H.: Anteckningar ur Gahm Persons biografiska samlingar. U. 17.\n\n![text](25,589,999,767) \" : Neikter, J.F.: Ödmjukt memorial rör. förvaltn. af Uppsala Univ.bibl. i: Strödda handl. rör. offentl. bibliotek. i: U. 86."
+}

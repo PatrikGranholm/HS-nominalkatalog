@@ -1,0 +1,16 @@
+{
+ "id": "21-0277",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](692,64,863,128) I j 12:24\n\n![text](83,172,857,288) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](83,348,821,466) \"Promemoria i händelse af bråddöd\", 1 s. Gåvobrev, dat. 29 nov. 1833\n\n![text](83,464,916,581) \"Förteckning på de saker som denna dag 1 Juli 1834 tillhöra mig på Skokloster.\" 7 s."
+}

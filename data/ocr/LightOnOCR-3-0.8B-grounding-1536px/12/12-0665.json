@@ -1,0 +1,16 @@
+{
+ "id": "12-0665",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/665",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](24,241,542,309) E u r e l i u s, Georgius\n\n![text](25,351,992,534) Festivitas inauguralis in qua ... Nicolaus Bar- chius ... s:tæ theologiæ doctor rite renuncia- tus est ... 1719. [Latinsk dikt].\n\n![text](211,574,762,648) Engestr. B.II.2.14.(nr 14)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0131",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,244,466,314) Pappersbruk\n\n![text](30,357,974,542) Se: Brev till Andreas Julin ang. insamlande av linklutar &c från konsist. i Strengnäs den 11/3 1644. Engestr. B.VI.1.18."
+}

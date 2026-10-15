@@ -1,0 +1,16 @@
+{
+ "id": "20-0313",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](26,204,429,277) H o v o r d n i n g\n\n![list](25,312,937,448)\nK. Erichs hoferdning. Orig.? [Mellan fol. 29 och 30 två blad utrivna].\n\n![text](150,484,683,560) Engestr. B.I.1.1. (nr 11)."
+}

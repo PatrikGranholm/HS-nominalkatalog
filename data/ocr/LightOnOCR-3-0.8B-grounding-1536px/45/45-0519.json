@@ -1,0 +1,16 @@
+{
+ "id": "45-0519",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](17,42,387,214) [STINDBERG]\n\n![text](16,227,503,399) \"Till mina gossar\"\n\n![text](34,364,624,480) Sgs mrs 'Hestamente'\n\n![text](17,782,501,950) Kop av Björn Rönendahl\n\n![text](633,31,974,172) SgKB2000/79 pt\n\n![text](700,796,874,879) 45 517"
+}

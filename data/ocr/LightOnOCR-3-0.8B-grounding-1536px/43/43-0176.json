@@ -1,0 +1,16 @@
+{
+ "id": "43-0176",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](661,50,891,107) L 178:24:26\n\n![text](110,156,600,215) Sofokles (497-406 f.Kr.)\n\n![text](108,267,870,449) ANTIGONE. Tolkad av Hjalmar Gullberg. Bearb.: Olof Molander. 1948. Musik av Hilding Rosenberg.\n\n![text](112,498,457,562) (Duplic. pjäsex.)\n\n![page_number](705,806,879,880) 43 175"
+}

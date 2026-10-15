@@ -1,0 +1,16 @@
+{
+ "id": "28-0295",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.31,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](798,33,949,113) M. 285.\n\n![text](28,251,444,318) Lindahl, Olof\n\n![text](28,362,926,488) Ett superkargkrig i Canton. 1784. Orig. 4:0. 12 sid."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0244",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,242,914,321) [S o o p , Mathias, (1585-1653), Friherre]\n\n![text](25,362,991,597) Redogörelse för M- S-s förläning af år 1630 \" i Östergötland i Giöstigx och Lijsingx häradär samt och Normelösa Orlunda och Rydsta kyrkio- tiändär.\n\n![text](209,640,617,712) Rålamb. 4:o N:o 146.\n\n![footer_image](462,827,533,948) solid black circle\n\n![footer](698,806,868,881) $\\mathcal{E}\\mathcal{b}Z \\quad \\mathcal{E}\\mathcal{b}$"
+}

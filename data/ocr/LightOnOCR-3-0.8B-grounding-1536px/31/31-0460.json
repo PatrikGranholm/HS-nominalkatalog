@@ -1,0 +1,16 @@
+{
+ "id": "31-0460",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](722,22,912,83) L 113:3:18\n\n![text](50,157,846,274) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](50,327,994,394) En löskearl. Skådespel i 1 akt. 57 bl. [Tr. 1941.]\n\n![text](51,421,880,481) Genomslagskopia med ändringar. Blå pappärmar."
+}

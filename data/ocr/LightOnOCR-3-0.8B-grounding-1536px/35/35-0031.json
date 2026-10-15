@@ -1,0 +1,16 @@
+{
+ "id": "35-0031",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,244,629,316) Palladis Tempel\n\n![text](31,354,968,482) Se: Franciskaner-orden. Tal hållet för Upsala Franciskaner Loge. 1783. 4:o. Vo. 14."
+}

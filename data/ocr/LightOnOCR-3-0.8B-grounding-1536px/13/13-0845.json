@@ -1,0 +1,16 @@
+{
+ "id": "13-0845",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/845",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](41,237,701,304) Forsberg, Ulrica Carolina\n\n![text](103,351,743,418) Se: Widström, U.C., f. Forsberg"
+}

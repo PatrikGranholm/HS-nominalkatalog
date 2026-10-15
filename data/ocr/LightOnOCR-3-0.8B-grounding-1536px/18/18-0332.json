@@ -1,0 +1,16 @@
+{
+ "id": "18-0332",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.88,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](779,33,946,99) D. 1048.\n\n![title](40,153,440,224) Handlingar\n\n![text](40,269,997,854) Autentika, rörande Svenska Regerings-förändringen...1809,13 Martii.- Afskr. - En, som det synes, för tryckning afsedd samling afskrifter, från tiden 1809-10, af bref utaf: Adlercreutz, Adlersparre, Carl XIII, Toll, Prins Fredrik af Hessen, Marsk.Bernadotte, Ehrenheim, Napoleon.-Gustaf IV Adolfs Afsägelseakt o. Baron Mannerheims Dictamen ...1809. Gust.IV Adolfs arrestering, berättelse utg. på G.Adlersparres generalordres ...1809."
+}

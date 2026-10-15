@@ -1,0 +1,16 @@
+{
+ "id": "24-0169",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/169",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,193,581,265) Konstantinopel\n\n![text](25,303,999,379) Relatione di Constantinopoli. Inkomplett. St. 4:0.\n\n![text](270,425,638,492) Engestr. C. XV. 1. 5."
+}

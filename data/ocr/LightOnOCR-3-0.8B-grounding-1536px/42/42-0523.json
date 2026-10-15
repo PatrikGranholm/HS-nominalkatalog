@@ -1,0 +1,16 @@
+{
+ "id": "42-0523",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](26,247,464,320) Skjut härad\n\n![text](28,364,931,487) Se: Oxie, Sockenbeskrifning öfver O- o. S-:s härader. Engestr. B.VIII.2.50."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0842",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/842",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](587,42,909,113) Vp 11d:1987/88:18\n\n![text](69,152,538,219) Sundelius, Johan\n\n![text](68,269,334,324) Motströmsleken\n\n![text](67,660,904,731) Pjäshäfte Dramaten spelåret 1987/88 [Duplic.]\n\n![text](701,797,872,874) 688 57"
+}

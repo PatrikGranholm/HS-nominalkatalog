@@ -1,0 +1,16 @@
+{
+ "id": "04-0471",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.06,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](800,24,946,91) I.b.26.\n\n![text](46,201,583,264) Beskow, Bernhard von\n\n![text](44,311,985,671) Almanacksanteckningar i afskr. af gr.Ludvig Manderström. 4 bd omfattande tiden 1845-1863. - 4:o. (1: 1845- maj 1849; 2: Juni 1849- maj 1854; 3: Juni 1854-1860; 4:1861-63.) 2 bd 1865-1866, 1 konv. med lösa anteckningar 1866-1868."
+}

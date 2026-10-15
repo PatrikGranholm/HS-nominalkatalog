@@ -1,0 +1,16 @@
+{
+ "id": "03-0640",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](733,43,883,117) * D.923\n\n![text](41,213,537,283) Benzelius, Eric\n\n![text](40,327,875,399) Se: Riksdagarna 1726-1741. Anteckningar."
+}

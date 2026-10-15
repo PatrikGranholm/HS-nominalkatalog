@@ -1,0 +1,16 @@
+{
+ "id": "02-0643",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.49,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](714,12,961,84) i: V.s. 143.\n\n![text](37,184,616,254) Aschaneus, Martinus\n\n![text](40,297,412,370) [ Verser av A-.] -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "29-0612",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,244,862,314) Löwenhjelm, Augusta, f. Fersen.\n\n![text](29,354,944,427) 14 bref från Hertig Carl till A. L. 1772,73).\n\n![text](214,477,598,540) Engestr. Osign. 29."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0705",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,188,314,257) Högsjö.\n\n![text](46,302,946,481) Visa om resan mellan H- o. Stockholm 15:e-25:e nov.1763.- 4:o. ( Oriktigt tillskrif- ven O.v.Dalin,som dog redan 12/8 s.å.)-\n\n![text](210,504,659,567) = Rålamb. 4:o.,nr.156."
+}

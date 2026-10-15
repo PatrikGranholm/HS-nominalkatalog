@@ -1,0 +1,16 @@
+{
+ "id": "01-0490",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](44,161,544,234) Ahnfelt, P G\n\n![text](44,276,962,414) Se: Skarstedt, C.W.: Brev till S- ... 1852-63. = Ep.S. 19."
+}

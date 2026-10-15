@@ -1,0 +1,16 @@
+{
+ "id": "01-0467",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](760,52,911,124) Ia 9 b\n\n![text](47,267,997,414) Ahlqvist, Abraham (1794-1844) präst, topografisk förf\n\n![text](47,456,997,754) Biografiska anteckningar, personalia och andra handlingar till belysande av A. Ahlqvists levnad. Avskrifter efter original i Kalmar läroverks bibliotek, i Vitterhetsakad:s och Vetenskapsakad:s bibliotek m.fl. 1 pf. Fol."
+}

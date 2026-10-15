@@ -1,0 +1,16 @@
+{
+ "id": "38-0254",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,242,972,367) R i n g h, Jeuns Petersson (1695-1765), Kyrkoherde\n\n![text](27,364,867,496) Journal öfver inkomster såsom v. Pastor i V. Ljungby 1718-25. Orig. 8:0.\n\n![text](192,532,558,605) Engestr. B.X.1.67."
+}

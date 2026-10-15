@@ -1,0 +1,16 @@
+{
+ "id": "07-0443",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](724,22,972,92) i: V.s. 143.\n\n![text](31,197,427,262) Cederhielm\n\n![text](31,311,953,435) [Verser av C-.] Harangues de m:r le Baron de G---. -"
+}

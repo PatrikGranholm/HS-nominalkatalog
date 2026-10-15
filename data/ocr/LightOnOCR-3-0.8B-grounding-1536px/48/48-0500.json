@@ -1,0 +1,16 @@
+{
+ "id": "48-0500",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,11,944,90) B. 964.\n\n![text](21,244,501,312) Underwising\n\n![text](24,354,925,480) om Sweriges rikes mynt ifrån urhåldrige till närwarande tider m.m. Fol., 1 vol.\n\n![page_number](711,796,883,874) 66b 8b"
+}

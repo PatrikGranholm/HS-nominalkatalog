@@ -1,0 +1,16 @@
+{
+ "id": "02-0334",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](70,140,909,259) Arbin, Axel Gustaf Magnus von (1739-1828) överste\n\n![text](71,313,930,381) Resepass för muraregesällen Bengt Hultman 1776\n\n![text](131,438,428,493) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0085",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](37,148,598,224) Dissertations\n\n![text](39,265,751,407) Se: Catalogus dissertationum... = Rålamb. Fol., nr. 66, 103.\n\n![text](59,434,968,504) \": Cederhamn, P.: Catalogus... = U. 12, 13. \" \" : Catalogus orationum. = U. 14.\n\n![text](59,582,980,651) \": Tessin, C.G.: Efterrättelser... = U. 40."
+}

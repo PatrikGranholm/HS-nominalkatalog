@@ -1,0 +1,16 @@
+{
+ "id": "28-0148",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](635,25,924,106) i: D. 329:8:5.\n\n![text](20,244,646,324) Liljewalch, P 0\n\n![text](20,361,760,434) P.M. ang. Fersiska arkivet på Ljung."
+}

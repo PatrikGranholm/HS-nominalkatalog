@@ -1,0 +1,16 @@
+{
+ "id": "07-0188",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](681,31,968,94) Kempes autogr.\n\n![text](51,249,825,372) Carlén, Johan Gabriel (1814–1875) jur., litteratör\n\n![text](50,421,967,601) Till skalden [H.C.] Andersen, u.å. 8:o. – Till Wilhelm [Malm]. 1837. 16:o. – Till modern nyårsafton 1867. Tv.8:o. – [Dikter m.m.] 3 bl."
+}

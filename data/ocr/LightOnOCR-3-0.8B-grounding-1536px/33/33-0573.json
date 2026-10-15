@@ -1,0 +1,16 @@
+{
+ "id": "33-0573",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,252,360,317) O d e l , Anders\n\n![text](27,357,927,432) Tal i Frimurarelogen [i Sthlm] åren 1752-70.\n\n![text](109,477,966,602) i: Odel, A., Efterlemnade skrifter Bd 2. Fol. Orig. Vf. 168:2."
+}

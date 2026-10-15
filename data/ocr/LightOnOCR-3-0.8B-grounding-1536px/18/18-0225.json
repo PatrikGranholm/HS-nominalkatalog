@@ -1,0 +1,16 @@
+{
+ "id": "18-0225",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](75,111,606,172) Hammarskjöld, Åke\n\n![text](77,224,198,284) Papper\n\n![text](579,447,859,680) [L] Stockholmskäll. & Göteborgskäll."
+}

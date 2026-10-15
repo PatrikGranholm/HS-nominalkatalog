@@ -1,0 +1,16 @@
+{
+ "id": "44-0437",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,246,381,309) Stockholm\n\n![text](26,362,454,423) Adolf Fredriks kyrka.\n\n![text](88,472,985,592) i: Tilas, Svenska topografiska samlingar 1. Under titeln Sanct Olof. M. 23:1.\n\n![text](705,803,877,875) 44 434"
+}

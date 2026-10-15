@@ -1,0 +1,16 @@
+{
+ "id": "38-0606",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](819,19,950,94) K. 75.\n\n![text](27,247,685,311) R o t h e s , Christiern Adolphe\n\n![text](27,355,974,651) Les vues reelles et le systeme politique de la regence de Danemarc developés. Deduisant les Causus de la dernière revolution à Copenhagne. Publié originairement en François à Hambourg. 1772. Ungefär samtida avskrift."
+}

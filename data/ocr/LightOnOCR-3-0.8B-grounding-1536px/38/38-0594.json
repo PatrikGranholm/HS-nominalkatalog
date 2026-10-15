@@ -1,0 +1,16 @@
+{
+ "id": "38-0594",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/594",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](23,251,378,318) Rossi, Luigi\n\n![text](26,360,987,431) Se: Cecconi, A., Ariette Noue Romane. S. 231."
+}

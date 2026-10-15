@@ -1,0 +1,16 @@
+{
+ "id": "45-0616",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](155,264,360,334) Strängnäs.\n\n![text](153,372,582,446) F.h.6. avd.58-84,107.\n\n![text](153,482,948,557) F.h.13 n:o 222 a,Joh.Casimirs begr.tåg.\n\n![text](153,599,320,671) F.1.5:2.\n\n![text](700,800,872,877) 45 614"
+}

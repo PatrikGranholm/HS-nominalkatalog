@@ -1,0 +1,16 @@
+{
+ "id": "40-0427",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,244,664,429) Scharfenstein, von Se: Cratz, J.Ph., Graf von S-\n\n![text](703,362,801,651) Broyer. Enak. M1. (Bn.)"
+}

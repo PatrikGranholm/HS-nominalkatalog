@@ -1,0 +1,16 @@
+{
+ "id": "37-0225",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](707,23,933,91) i:H.10c:49.\n\n![text](33,244,914,324) [R a p p h o l t, Sofia Lovisa] (1747-1827)\n\n![text](35,374,401,436) Stiftsjungfrubrev."
+}

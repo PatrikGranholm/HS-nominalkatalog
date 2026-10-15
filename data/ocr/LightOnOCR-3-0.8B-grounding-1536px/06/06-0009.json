@@ -1,0 +1,16 @@
+{
+ "id": "06-0009",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.16,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](718,31,964,102) I.b. 60, 61.\n\n![text](48,177,296,251) [Brahe]\n\n![text](44,294,996,528) Vttågh af Kongl.Archivi i Stockholm sampt Wij-singsborgs cancellies acter...om then ...gref-lige Brahe-ätt)-1664)... Afskrift från 1600-talet. - Fol.\n\n![text](43,524,981,704) Afskr. af Gahm Persson,med tillägg: Om then greflige Brahe-ätts huus,slott,städer, gods och sätterijer... - Stor-Fol."
+}

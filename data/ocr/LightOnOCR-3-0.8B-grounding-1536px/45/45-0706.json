@@ -1,0 +1,16 @@
+{
+ "id": "45-0706",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/706",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](788,31,939,94) L.16:3b\n\n![text](57,257,507,333) [S t u r e, Sten d.ä.]\n\n![text](55,377,958,555) Tal öfver Riksföreståndaren Sten G:son Sture hållet i Sällskapet Manhem d.22 Apr.1826. - 8:o. 6 bl. & blanka bl.\n\n![text](707,801,878,874) 45 703"
+}

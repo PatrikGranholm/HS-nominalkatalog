@@ -1,0 +1,16 @@
+{
+ "id": "14-0613",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](75,187,763,314) [Funck, Gustav (1670-1736)] bergmästare, landshövding\n\n![text](75,361,848,427) Arvskifte efter Gustav Funck 1736 (kopia).\n\n![text](130,480,284,543) L 70:1:3"
+}

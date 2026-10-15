@@ -1,0 +1,16 @@
+{
+ "id": "39-0415",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](162,261,650,328) Rävinge socken, Hall. län.\n\n![text](161,366,550,441) F.1.9:4 [II] bl.47."
+}

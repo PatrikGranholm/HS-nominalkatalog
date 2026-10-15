@@ -1,0 +1,16 @@
+{
+ "id": "02-0824",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/824",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,204,618,276) Audiguer, Vital d'\n\n![text](44,324,966,501) Lysanders och Calistas Kärlekshistoria. Smbnd m. Voiture, Alcidalis och Zelides historia. 1 Vol. 4:0. Prgmbd. Vr.2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0202",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](650,34,918,101) Autografsaml.\n\n![text](41,259,839,524) Heidenstam, Verner von Självbiografi för Les Prix Nobel. 1917. 2 bl. fol. egenhändigt."
+}

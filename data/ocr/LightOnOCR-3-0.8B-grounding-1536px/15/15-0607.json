@@ -1,0 +1,16 @@
+{
+ "id": "15-0607",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/607",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](53,204,998,336) [ G l i m s t e d t, Johan Niklas, justitiarie i Ängelholm (1807-1874) ]\n\n![text](55,379,668,444) Schönbeck, H. O., Anteckningar om G.\n\n![text](272,488,633,564) I: I. 68:2, bl. 316."
+}

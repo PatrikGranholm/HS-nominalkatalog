@@ -1,0 +1,16 @@
+{
+ "id": "36-0129",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](26,250,220,314) P l a n e\n\n![text](27,356,933,488) \"Fête champêtre troublée par un Combat\" fantaisie pour la Harpe.\n\n![text](86,517,966,643) Se: Musikstycken för Harpa. S. 187. \" : Tonstycken, Samling ... S. 180."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0275",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,14,981,84) i: Vt. 128.\n\n![text](46,166,576,234) Ge i j e r , Jeanne Marie\n\n![text](46,279,757,346) Verser till henne af J. Borgström.-"
+}

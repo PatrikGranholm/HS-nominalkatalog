@@ -1,0 +1,16 @@
+{
+ "id": "22-0424",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,217,257,284) Karl XI\n\n![text](29,330,930,514) Till sonens \"förmyndare\", 1 febr. 1687, samt till ärkebiskopen ang. landsorg efter prins Carl Gustaf, 5 febr. 1687.\n\n![text](150,557,760,631) Engestr. B.II.1.12.(nr 59-60)."
+}

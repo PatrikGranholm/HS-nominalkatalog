@@ -1,0 +1,16 @@
+{
+ "id": "47-0670",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/670",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,244,463,314) Torna härad\n\n![text](28,357,619,429) Sockenbeskrifning. Fol. Orig.\n\n![text](190,467,620,545) Engestr. B.VIII.2.45.\n\n![page_number](709,800,881,872) 699 47"
+}

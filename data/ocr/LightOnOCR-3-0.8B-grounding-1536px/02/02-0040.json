@@ -1,0 +1,16 @@
+{
+ "id": "02-0040",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,232,375,309) Ancourt, D'\n\n![text](27,347,912,484) Se: Stockholms-flickan. Lustspel. (Efter La parisienne). . vol. 4:0."
+}

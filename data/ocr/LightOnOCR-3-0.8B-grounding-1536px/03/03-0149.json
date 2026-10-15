@@ -1,0 +1,16 @@
+{
+ "id": "03-0149",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](842,25,945,96) Th 46\n\n![text](124,116,807,177) B a n g, Kate f. Herforth (1892-1976)\n\n![text](124,287,976,597) Redogörelse och dokument om Verner von Heidenstams ålderdom och sjukdom. Omständigheterna kring Bangs och Heidenstams brytning, samt Heidenstams olika testamenten."
+}

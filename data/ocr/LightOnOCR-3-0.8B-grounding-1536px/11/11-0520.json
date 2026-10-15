@@ -1,0 +1,16 @@
+{
+ "id": "11-0520",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,148,570,212) E k e b l a d , Claes d.ä.\n\n![text](38,261,896,379) Handlingar rörande Grefve C- E- d.ä. - 45 Vol. Fol. Orig.\n\n![text](141,424,916,496) = Engestr. B.VI.1.33-45; B.VI.2.1-33."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0286",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](25,250,544,318) Sandberg, Olof af\n\n![text](27,367,998,487) Se: Vellingk, M.v., Memoire ... avec les notes de M. de S-. Engestr. B.II.2.18.(N:o 106)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0137",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](48,198,483,271) # Instruction\n\n![text](44,314,907,614) hwarefter Kongl. Maij:tz troman ... printz Carls gouverneur och ungdoms föreståndare hafwer sig ... att rätta och förhålla ... Se: Gyldenstolpe, Nils, Fullmakt ... - = D. 756 a."
+}

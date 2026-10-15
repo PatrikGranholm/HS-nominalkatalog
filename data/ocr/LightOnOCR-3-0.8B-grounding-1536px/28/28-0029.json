@@ -1,0 +1,16 @@
+{
+ "id": "28-0029",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,229,628,299) Libri prohibiti\n\n![text](29,346,974,469) Se: Alnander, S.J., Historia librorum prohibitorum. U. 1."
+}

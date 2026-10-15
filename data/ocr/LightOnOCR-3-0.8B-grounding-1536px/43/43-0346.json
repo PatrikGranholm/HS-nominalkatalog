@@ -1,0 +1,16 @@
+{
+ "id": "43-0346",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](716,92,835,159) U 399\n\n![text](51,192,816,266) Sparreholms biblioteks katalog\n\n![text](50,304,148,374) 1878.\n\n![text](703,806,874,882) 43 345"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0583",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](742,12,948,87) i: A. 946.\n\n![text](27,240,750,309) Stora Kopparberget\n\n![list](27,352,892,474)\nD. Doctoris Johannis Rudbeckij ordningh om Consistorio weedh Stora Kopparberget.\n\n![text](712,794,883,867) 44 579"
+}

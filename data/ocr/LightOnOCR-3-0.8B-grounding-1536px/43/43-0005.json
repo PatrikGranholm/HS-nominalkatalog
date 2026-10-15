@@ -1,0 +1,16 @@
+{
+ "id": "43-0005",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,252,340,319) Slagruta\n\n![text](25,362,969,481) Se: Johansson, C.A., Handlingar rörande hans verksamhet. Biogr. Sv. (Br.)\n\n![text](705,804,877,879) 43 004"
+}

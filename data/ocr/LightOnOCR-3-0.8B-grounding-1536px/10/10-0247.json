@@ -1,0 +1,16 @@
+{
+ "id": "10-0247",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](42,157,783,227) Drottning Christina\n\n![text](42,272,942,452) och Gref Magnus Dela Gardie. Heroisque commedia i IV acter. - Se: Gustaf III."
+}

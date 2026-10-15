@@ -1,0 +1,16 @@
+{
+ "id": "44-0051",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,16,971,109) x. 439.\n\n![text](27,251,890,436) Steenquist, Christopher Siggonis Husbok [m.m.]\n\n![text](705,806,875,884) 44 050"
+}

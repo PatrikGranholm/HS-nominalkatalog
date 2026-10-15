@@ -1,0 +1,16 @@
+{
+ "id": "36-0156",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,118,935,237) P l a t e n, Sofia Eleonora Charlotta f. De Geer (1813-1888)\n\n![text](37,287,731,348) Se: De Geer, Sofia Eleonora Charlotta"
+}

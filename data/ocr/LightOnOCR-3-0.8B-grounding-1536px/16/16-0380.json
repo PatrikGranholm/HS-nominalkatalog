@@ -1,0 +1,16 @@
+{
+ "id": "16-0380",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](92,127,744,250) [Guillot, Jean-Baptiste (1827-1893) fr. rosodlare ]\n\n![text](90,327,983,557) Gellerstedt, Albert Theodor (1836-1914) skald, arkitekt, prof. Jean-Baptiste Guillot, fransk rosodlare. Minnesruna.\n\n![text](220,647,515,702) i: Autografsaml."
+}

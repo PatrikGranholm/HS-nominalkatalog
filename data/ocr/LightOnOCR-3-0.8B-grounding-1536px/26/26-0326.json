@@ -1,0 +1,16 @@
+{
+ "id": "26-0326",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,246,500,317) L a l i n , Lars Samuel\n\n![text](27,362,598,431) Se: \"Lucile\". Opera Comique.\n\n![text](820,354,966,431) S. 157."
+}

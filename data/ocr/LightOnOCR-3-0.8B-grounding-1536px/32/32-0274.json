@@ -1,0 +1,16 @@
+{
+ "id": "32-0274",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,234,622,344) Mörner, (Hampus) Hjalmar\n\n![text](27,357,803,424) Handteckning i Konstnärgillets album.\n\n![text](68,417,968,484) Se: Stockholm: Konstnärgillet. S. 49."
+}

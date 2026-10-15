@@ -1,0 +1,16 @@
+{
+ "id": "21-0211",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](19,149,432,206) Israels barn\n\n![text](20,289,891,351) \"För Israels barn\": Protokoll, räkenskaper m.m.\n\n![text](111,437,301,494) i: L 87:14"
+}

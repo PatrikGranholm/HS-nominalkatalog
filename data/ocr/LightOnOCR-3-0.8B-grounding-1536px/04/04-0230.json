@@ -1,0 +1,16 @@
+{
+ "id": "04-0230",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![page_number](796,56,860,127) Q 5\n\n![text](37,133,840,207) Bergman, Ingmar (1918- ) regissör\n\n![text](38,249,909,319) ANSIKTE MOT ANSIKTE. En film av Ingmar Bergman.\n\n![text](38,333,209,407) [Duplic.]"
+}

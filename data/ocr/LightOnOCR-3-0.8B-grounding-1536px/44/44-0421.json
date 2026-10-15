@@ -1,0 +1,16 @@
+{
+ "id": "44-0421",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](27,246,385,311) Stockholm\n\n![text](25,354,914,480) 2 teckningar: ålen och lejonet i Storkyrkan munken och riddaren på Kinstugatan.\n\n![text](190,522,581,596) Rålamb. 4:o N:o 57.\n\n![text](714,798,885,871) 44 418"
+}

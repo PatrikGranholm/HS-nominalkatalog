@@ -1,0 +1,16 @@
+{
+ "id": "36-0306",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](803,23,951,103) X. 267.\n\n![text](27,251,546,314) Polhem, Christoffer\n\n![text](27,363,895,486) Mindre uppsatser och fragmenter i praktisk mekanik. Orig. 1 konvolut. 4:0."
+}

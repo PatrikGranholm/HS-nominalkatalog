@@ -1,0 +1,16 @@
+{
+ "id": "38-0502",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](744,51,968,121) i:H.10c:49.\n\n![text](51,247,972,374) [R o s e n g r e n, Adolf Fredrik] (1821- ) docent\n\n![text](49,431,988,555) Utdrag i befordringsmål ang. lektorat i Gävle. 1853."
+}

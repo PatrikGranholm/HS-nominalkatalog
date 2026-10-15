@@ -1,0 +1,16 @@
+{
+ "id": "04-0181",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](16,140,744,261) [Bergman, Bo Hjalmar (1869-1967)] förf.\n\n![text](14,377,908,494) Almer, Vera, f. Bergman, Brev till Karl Asplund, 4 st., 1970-71 & bil.: anteckn. om Bo Bergman\n\n![text](144,602,336,662) i: L 111:6"
+}

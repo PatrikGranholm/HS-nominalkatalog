@@ -1,0 +1,16 @@
+{
+ "id": "02-0357",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,209,637,280) Archenholtz, Johan\n\n![text](35,317,960,454) Ett Collegium historicum (om skilda europeiska Riken). - 4:0.\n\n![text](262,547,716,621) = Engestr. C.XII.1.20."
+}

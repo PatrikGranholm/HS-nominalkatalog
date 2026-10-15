@@ -1,0 +1,16 @@
+{
+ "id": "43-0306",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](783,18,950,103) $^{\\times}$ D. 552.\n\n![text](27,251,405,322) Sparre, Erik\n\n![text](25,354,972,434) Pro Lege, Rege et Grege ... (Defect i slutet.)\n\n![text](703,801,875,879) 508 87"
+}

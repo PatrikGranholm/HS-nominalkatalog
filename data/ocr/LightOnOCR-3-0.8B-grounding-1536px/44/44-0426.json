@@ -1,0 +1,16 @@
+{
+ "id": "44-0426",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.92,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![title](22,143,380,207) Stockholm\n\n![text](24,247,999,707) Se: Adlerfelt, C.M.v.,: Journal fr.vistelsen i Sthlm. 1720-23. Fol. I. a. 2. \" : Broman, O.: Angående S-s stad. i: Saml.om Stockholms stad m.m. Fol. M. 46. \" : Carlberg, J.E.: Pro memoria om nyttan at alla brander i S- blefvo särskildt charte- rade. i: Tilas, D. : Svenska topogr. saml. 4:o. 1. M. 23:1.\n\n![text](705,794,877,867) $\\text{Ezb bb}$"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0440",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](594,103,871,175) V.p. 11 b : 4\n\n![text](64,224,339,284) Huskors\n\n![text](64,389,970,624) Ett litet huskors. Efter den italienska libretton La serva padrona. Fritt bearb. af E. Wallmark. Musik af Pergolese.\n\n![text](65,645,289,710) 1860-talet.\n\n![text](798,638,885,707) Fol."
+}

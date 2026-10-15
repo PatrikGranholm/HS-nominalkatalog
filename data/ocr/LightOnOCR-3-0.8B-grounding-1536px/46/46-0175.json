@@ -1,0 +1,16 @@
+{
+ "id": "46-0175",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](67,108,481,171) Svensson, David\n\n![text](68,218,443,279) Se: Svändsson, Dawid\n\n![page_number](701,797,873,876) 46 173"
+}

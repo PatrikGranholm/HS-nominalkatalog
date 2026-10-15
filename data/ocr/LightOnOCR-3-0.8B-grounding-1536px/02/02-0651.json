@@ -1,0 +1,16 @@
+{
+ "id": "02-0651",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/651",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,103,729,227) [ A s c h b e r g , Olof (1877-1960)] finansman\n\n![text](40,284,911,461) Dardel, Nils von Porträtt av Olof Aschberg 12.10.34. i: Ia 27 a (fol. 89r)\n\n![text](39,511,911,692) Favén, Antti Porträtt av Olof Aschberg 1930. i: Ia 27 a (fol. 40r)"
+}

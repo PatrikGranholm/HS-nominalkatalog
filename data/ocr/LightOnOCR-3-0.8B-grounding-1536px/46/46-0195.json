@@ -1,0 +1,16 @@
+{
+ "id": "46-0195",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/195",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](740,22,988,98) X. 987: 1-2.\n\n![text](27,247,707,314) Sverige: Import och export\n\n![text](27,363,992,544) Summariska tabeller hörande till Generalsamman- dragen öfver Rikets Import och Export 1822-33, 1835-37. Off. Orig. Utskrift. 2 pf. fol.\n\n![text](703,804,872,880) E6L 9b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0113",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](142,144,846,270) [ E d f e l t, Johannes Bo (1904-1997) förf. ]\n\n![text](140,441,813,561) E k, Emy. Excerpter och anteckningar i: L 147:29"
+}

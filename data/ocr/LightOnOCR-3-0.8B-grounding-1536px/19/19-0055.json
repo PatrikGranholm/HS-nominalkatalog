@@ -1,0 +1,16 @@
+{
+ "id": "19-0055",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.76,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](177,257,627,322) Hede socken, Jämtl.län.\n\n![text](175,367,344,441) F.1.9:5."
+}

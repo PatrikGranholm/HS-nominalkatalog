@@ -1,0 +1,16 @@
+{
+ "id": "24-0298",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,29,947,103) K. 15.\n\n![text](27,249,314,318) Krag, Nic.\n\n![text](27,374,990,499) Nic. Kragii Annales Recum Danicarum ab A:o 1533 ad 1550. Folio."
+}

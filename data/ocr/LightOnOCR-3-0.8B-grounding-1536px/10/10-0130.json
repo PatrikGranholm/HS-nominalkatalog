@@ -1,0 +1,16 @@
+{
+ "id": "10-0130",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](63,127,914,203) [D o h n a, Lovisa Antoinetta von (1660-1716)]\n\n![text](62,232,934,354) Dohna, Fredrik Christoffer (1664-1727) general-löjtnant, pres i wismarska tribunalet\n\n![text](61,405,932,586) Anhållan om resepass för familjen med 5 barn, 2 jungfrur, femflickor, hovmästare, informator, kammartjänare, lakej, kökspojke samt borddukare\n\n![text](118,640,412,694) i: Autografsaml."
+}

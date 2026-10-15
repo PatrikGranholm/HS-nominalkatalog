@@ -1,0 +1,16 @@
+{
+ "id": "44-0382",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](618,25,997,96) i: F. m. 18.[Nr 3.]\n\n![text](27,252,383,312) Stockholm\n\n![text](27,361,952,481) Förteckning öfwer Qvarteren och Egendomarne i Stockholms stad och dess förstäder.\n\n![text](709,797,881,874) 628 bb"
+}

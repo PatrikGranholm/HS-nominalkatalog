@@ -1,0 +1,16 @@
+{
+ "id": "31-0542",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,247,444,317) Modéer, Adolph\n\n![text](28,357,968,540) Om ätten von Siegroth ... 1792. Renskr. Fol. H. s. 2. Afskr. af Stechau. 4:0. H. s. 3."
+}

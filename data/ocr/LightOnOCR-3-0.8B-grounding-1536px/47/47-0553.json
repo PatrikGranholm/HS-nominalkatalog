@@ -1,0 +1,16 @@
+{
+ "id": "47-0553",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](166,197,774,264) Timmersdala socken, Skarab.län.\n\n![text](161,303,450,375) F.h.9. avd.44.\n\n![page_number](701,804,872,881) 552 47"
+}

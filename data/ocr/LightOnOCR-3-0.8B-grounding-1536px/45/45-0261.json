@@ -1,0 +1,16 @@
+{
+ "id": "45-0261",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](559,62,859,125) SgA:Börjesson 17\n\n![text](75,171,581,233) S t r i n d b e r g, August\n\n![text](75,284,762,346) Kinesiska språket. Orig.-ms.\n\n![text](74,398,632,514) = Kinesiska språkets härkomst. Kinesiska etymologier.\n\n![text](705,804,875,883) 652 57"
+}

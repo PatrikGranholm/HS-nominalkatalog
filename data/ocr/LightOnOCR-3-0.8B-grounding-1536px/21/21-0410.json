@@ -1,0 +1,16 @@
+{
+ "id": "21-0410",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,212,318,281) Johan III\n\n![text](27,331,972,518) Konung Johans bref til sin syster, hertiginnan Elisabet till Mechelburg, ang:de sitt giffermåhl med drottning Gunnil, ... 18 nov. 1585.\n\n![text](150,557,681,637) Engestr. B.IV.1.7.(nr 24)."
+}

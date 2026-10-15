@@ -1,0 +1,16 @@
+{
+ "id": "10-0185",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](57,133,933,359) Douglas, Wilhelm (1683-1763) generalmajor Anhållan om resepass för ryskan Maria Pranonna, 1722\n\n![text](118,415,412,471) i: Autografsaml."
+}

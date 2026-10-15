@@ -1,0 +1,16 @@
+{
+ "id": "03-0113",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.67,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](39,174,575,247) Banér, Ebba, f. Brahe\n\n![text](57,288,979,481) Brev till Axel Banérs andra gemål Ebba Brahe. 1630, 32. - i: Banérbrev.- = Ep.B.1."
+}

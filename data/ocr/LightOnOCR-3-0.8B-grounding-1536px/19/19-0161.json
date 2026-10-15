@@ -1,0 +1,16 @@
+{
+ "id": "19-0161",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](787,3,935,69) Vu. 87.\n\n![text](35,190,675,269) Hegelund, P Jensen\n\n![text](37,303,938,609) Susanne, en merkelig Leg udtagen av Bibelen ved P. Jensen Hegelund. Prentet i Kiøbenhavn av Matz Wingaard 1578. (En ziirlig Udskrift av den tryckte Udgave.) - Molb. 63."
+}

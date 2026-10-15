@@ -1,0 +1,16 @@
+{
+ "id": "08-0252",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](44,159,581,242) Colling, Lars Johan\n\n![text](42,274,988,464) Se: Ehrenstråle, David Nehrman & Colling, Lars Johan., Föreläsningar över rättegångsbalken. - * B. 455."
+}

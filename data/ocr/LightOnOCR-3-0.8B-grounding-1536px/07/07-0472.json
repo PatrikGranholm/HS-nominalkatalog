@@ -1,0 +1,16 @@
+{
+ "id": "07-0472",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](672,29,918,151) i: * D.1019. s 103 b\n\n![text](40,170,617,232) Cederhielm, Josias\n\n![text](40,280,981,521) Riddarespel d.13 augusti 1779. Smädeskrift efter mönster av det på Drottningholm i augusti 1779 uppförde divertissementet \"La roche Galtare\"."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0563",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](70,97,948,166) Bennet, Jakob Kjell (1761-1837) kommandant\n\n![text](71,204,317,265) Autograf 1796\n\n![text](68,317,868,444) Se: Bennet, Vilhelm Rutger (1759-1815) Autografer, 3 st., 1789-1805"
+}

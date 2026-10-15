@@ -1,0 +1,16 @@
+{
+ "id": "06-1059",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1059",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](54,128,192,189) B ä l t\n\n![text](55,238,351,303) Tåget över Bält.\n\n![text](54,354,517,415) Ahnlund, Nils, excerpter.\n\n![text](111,464,299,529) i: L 69:67"
+}

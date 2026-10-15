@@ -1,0 +1,16 @@
+{
+ "id": "31-0073",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](660,62,999,122) Engestr. B.IX.1.41\n\n![text](64,170,628,231) Meldcreutz, Jonas\n\n![text](64,287,887,402) Resa genom Lappmarken till Norra havet 1736 Renskrift undert. af förf. Fol."
+}

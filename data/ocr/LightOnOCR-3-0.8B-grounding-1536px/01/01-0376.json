@@ -1,0 +1,16 @@
+{
+ "id": "01-0376",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](666,38,874,106) i: U 373:1\n\n![text](50,247,751,322) A f z e l i u s, Nils Arvid (1894-\n\n![text](50,366,996,551) Förteckning över Karl von Feilitzens autograf- samling i Blekinge läns museum, Karlskrona, 1954. 3 bl.i omsl.,maskinskr. 4:0."
+}

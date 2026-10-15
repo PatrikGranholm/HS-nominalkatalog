@@ -1,0 +1,16 @@
+{
+ "id": "45-0356",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.56,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](721,46,950,113) SgKB 97/10 pf\n\n![text](41,127,505,190) S t r i n d b e r g, August\n\n![text](40,240,279,301) Rom på en dag.\n\n![text](40,325,537,388) Klipp ur Blänkaren 15/4 1891\n\n![text](91,411,503,471) Se vidare Real-katalogen\n\n![page_number](703,804,875,884) 45 354"
+}

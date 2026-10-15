@@ -1,0 +1,16 @@
+{
+ "id": "04-0737",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/737",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](87,250,992,327) Bitterna socken, Öster- & Väster-, Skarab.län.\n\n![text](89,366,519,435) F.h.9 avd.[II]:91,92."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0687",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/687",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](48,164,418,239) [ Gotland .]\n\n![text](46,281,962,350) Se: Butendorph, N.: Genealogiska saml. - = H.9.\n\n![text](66,354,979,541) \": Hadorph, J.: Beskrifning öfver Gotland... i: Peringskiöld, J.: Monum. Sveo-Gothor. 8, 47. - = F.h. 8.\n\n![image](464,831,535,948) black circle with vertical white line"
+}

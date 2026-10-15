@@ -1,0 +1,16 @@
+{
+ "id": "06-1138",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](46,141,379,204) B ö r k , Isak A\n\n![text](48,257,864,324) Lyckopris, Apollo, Orpheus, Darius m.fl. -\n\n![text](148,367,599,437) = Rålamb. Fol., nr.27."
+}

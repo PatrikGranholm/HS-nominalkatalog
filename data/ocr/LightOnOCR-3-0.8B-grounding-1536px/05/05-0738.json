@@ -1,0 +1,16 @@
+{
+ "id": "05-0738",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/738",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.59,
+ "image_size": [
+  1536,
+  991
+ ],
+ "text": "![header](725,61,912,125) * D. 318.\n\n![text](37,167,412,232) Borg, E G\n\n![text](37,267,958,487) Föreläsningar i svensk historia (fr.Kalmarunionen till Carl XII, samt Gustaf III) hållna vid Vesterås Gymnasium åren 1786-87, 90. - Orig. 4:0."
+}

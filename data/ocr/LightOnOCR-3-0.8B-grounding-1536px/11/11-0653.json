@@ -1,0 +1,16 @@
+{
+ "id": "11-0653",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/653",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](775,18,981,90) i: Vt.128.\n\n![text](40,157,938,224) E k e r o t h , Jakob, kronobefallningsman.\n\n![text](43,272,798,338) Verser till E - , af Olaus Törnboom.-"
+}

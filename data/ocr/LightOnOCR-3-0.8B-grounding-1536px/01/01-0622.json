@@ -1,0 +1,16 @@
+{
+ "id": "01-0622",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,48,927,117) I.a 11.\n\n![text](27,191,418,266) [ A l m , Petrus ]\n\n![text](24,313,924,500) Studeranden Petrus Alms album , anskaffadt 1784 vid utresan från Upsala till Greiffswald ..... Orig. Tvär 8:0."
+}

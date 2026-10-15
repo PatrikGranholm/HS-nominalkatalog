@@ -1,0 +1,16 @@
+{
+ "id": "21-0213",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](55,197,561,259) Israelsson, Joseph\n\n![text](56,361,797,487) Bröllopsgratulation vid Alexander Funcks bröllop 1756.\n\n![text](112,541,320,602) i: L 70:2:2"
+}

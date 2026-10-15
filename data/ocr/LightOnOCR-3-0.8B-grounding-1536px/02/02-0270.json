@@ -1,0 +1,16 @@
+{
+ "id": "02-0270",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](774,46,924,113) * A.534\n\n![text](40,192,559,259) Antiphonarium\n\n![text](41,303,944,484) per hebdomadam ferialibus diebus secundum usum sacri ordinis S.Birgittae. Conscriptum pro R.S.A.K. - 166 s. 4:0. 1 vol."
+}

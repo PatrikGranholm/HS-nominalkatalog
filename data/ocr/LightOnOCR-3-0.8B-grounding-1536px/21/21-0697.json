@@ -1,0 +1,16 @@
+{
+ "id": "21-0697",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/697",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](798,29,929,106) T. 22.\n\n![text](50,184,711,254) Josephson, Ludvig Oskar\n\n![text](50,294,805,421) Nya teatern. - 1 Portf. Fol. Handskrivet och tidningsurklipp.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0062",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,240,997,314) Richard Rolle de Hampole\n\n![text](29,361,561,424) De emendatione peccatorum.\n\n![text](88,432,969,572) Se: Birgitta, Rev., hs från 1472, bl. 427-435. A. 68."
+}

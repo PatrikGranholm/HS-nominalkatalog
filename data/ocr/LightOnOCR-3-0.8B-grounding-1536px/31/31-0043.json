@@ -1,0 +1,16 @@
+{
+ "id": "31-0043",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.27,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](722,27,931,109) i: x. 768.\n\n![text](25,246,383,311) Meierus, J\n\n![text](25,358,844,427) Disputatio cosmographica. Halmstad 1622."
+}

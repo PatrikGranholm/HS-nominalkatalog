@@ -1,0 +1,16 @@
+{
+ "id": "03-0282",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](748,24,918,94) X.842 a.\n\n![title](31,198,516,271) Bataljplaner\n\n![text](33,316,957,433) Samling av slagplaner, svenska och utländska, från 1600-talet (begynner med Breitenfeld).\n\n![list](55,433,588,497)\n- Smal tvärfol. Perg-band."
+}

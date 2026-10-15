@@ -1,0 +1,16 @@
+{
+ "id": "08-0462",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.71,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](770,24,938,91) I.c. 16.\n\n![text](38,168,978,287) [Cronhelm, Polycarpus (1629-98) & Gustaf (1664-1737)\n\n![text](37,306,996,487) Bref och handlingar rörande landshöfdingen friherre P- C- och hans son presidenten greve G. C.- - Orig. Fol."
+}

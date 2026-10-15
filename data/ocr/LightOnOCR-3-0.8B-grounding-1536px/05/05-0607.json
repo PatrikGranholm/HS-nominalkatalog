@@ -1,0 +1,16 @@
+{
+ "id": "05-0607",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/607",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](205,260,716,327) Bolums socken, Skarab.län.\n\n![text](203,369,491,441) F.h.9. avd.59."
+}

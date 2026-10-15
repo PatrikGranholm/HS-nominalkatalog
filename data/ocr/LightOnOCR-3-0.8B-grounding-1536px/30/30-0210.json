@@ -1,0 +1,16 @@
+{
+ "id": "30-0210",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](25,254,219,319) Malmö\n\n![text](27,370,948,493) Handlingar. Sigiller över Malmö ämbeten m.m. Fol. Orig. och afskr.\n\n![text](232,538,598,607) Engestr. B.IX.1.6."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0253",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](762,42,948,112) i: U. 86.\n\n![text](48,143,842,219) D r o t t n i n g h o l m : Bibliotek.\n\n![text](48,257,970,394) Förteckning på de manuscripter som förvaras i det Kongl. Biblioteket på D- . - 4 bl. 4:0."
+}

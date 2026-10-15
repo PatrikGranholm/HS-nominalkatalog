@@ -1,0 +1,16 @@
+{
+ "id": "50-0159",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/159",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header_image](701,29,875,201) handwritten red signature \"Vf 226a\"\n\n![text](46,272,916,341) $\\mathcal{Vf} \\ 226a$\n\nVennberg, Karl Gunnar (1910-1995) förf.\n\n![text](46,392,554,454) Benämningar. Diktsamling.\n\n![text](107,479,949,657) I korrektur ändrades titeln till Vid det röda trädet och publicerades 1955 under detta namn.\n\n![text](703,804,874,878) 851 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0318",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](737,19,987,95) i: Vt. 128.\n\n![text](20,239,499,317) [Å s t r a n d , Johan]\n\n![text](22,357,551,429) Verser vid hans graf 1787.\n\n![page_number](694,812,866,888) 52 318"
+}

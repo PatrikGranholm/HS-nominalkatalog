@@ -1,0 +1,16 @@
+{
+ "id": "12-0516",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,217,802,292) [E r i k s s o n, Jöns, till Senstorp]\n\n![text](24,333,999,464) Se: Olsson, S., Köpebrev på arvegods ... 1580.i: Engestr. B.III.2.19.(nr 18)."
+}

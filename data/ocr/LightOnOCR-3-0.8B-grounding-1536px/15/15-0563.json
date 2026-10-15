@@ -1,0 +1,16 @@
+{
+ "id": "15-0563",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](716,52,942,123) I.g. 4:1-5.\n\n![text](44,211,824,287) G j ö r v e l l , Carl Christophersson\n\n![text](42,331,857,460) Kalender och dagboksanteckningar 1-5. - Orig. 5 Vol. 8:0."
+}

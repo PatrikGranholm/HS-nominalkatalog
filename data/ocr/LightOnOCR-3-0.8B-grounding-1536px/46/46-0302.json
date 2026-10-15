@@ -1,0 +1,16 @@
+{
+ "id": "46-0302",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](155,258,583,329) Säby socken, Jönk. län.\n\n![text](153,364,461,444) F.1.9:4 s.2,63.\n\n![text](703,799,874,879) 46 300"
+}

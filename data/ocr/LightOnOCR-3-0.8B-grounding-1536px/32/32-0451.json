@@ -1,0 +1,16 @@
+{
+ "id": "32-0451",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](759,31,948,101) Ep. N. 1.\n\n![text](25,247,626,316) Nicander, Karl August\n\n![text](26,357,925,431) Brev från och till skalden K- A- N- 1815-39.\n\n![text](27,423,579,487) Nästan alla orig. 1 bd 4:o."
+}

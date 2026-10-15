@@ -1,0 +1,16 @@
+{
+ "id": "47-0604",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](155,237,601,304) Tolfta socken, Ups.län.\n\n![text](152,348,440,419) F.h.2:106,107.\n\n![page_number](705,803,876,879) 609 47"
+}

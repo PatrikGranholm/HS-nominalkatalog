@@ -1,0 +1,16 @@
+{
+ "id": "06-0497",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/497",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](746,7,937,91) * A. 920.\n\n![text](35,185,391,251) Brocardus\n\n![text](37,302,872,369) Papalium molitiones clandestinas detegit."
+}

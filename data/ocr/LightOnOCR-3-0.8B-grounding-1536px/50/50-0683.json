@@ -1,0 +1,16 @@
+{
+ "id": "50-0683",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/683",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](148,202,316,267) Viksala.\n\n![text](149,318,577,381) Se: Torsö, Skarab.län.\n\n![page_number](701,801,876,881) 789 05"
+}

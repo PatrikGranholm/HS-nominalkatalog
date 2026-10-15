@@ -1,0 +1,16 @@
+{
+ "id": "08-0581",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.81,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](764,27,951,98) I. c. 19.\n\n![text](51,157,712,232) [C r u s e l l , Bernhard Henrik\n\n![text](48,273,912,404) Acta biografica. (Fullmakter och dylikt). - Orig. Fol."
+}

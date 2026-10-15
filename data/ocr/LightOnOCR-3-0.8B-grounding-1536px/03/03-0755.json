@@ -1,0 +1,16 @@
+{
+ "id": "03-0755",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/755",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](692,36,847,92) F d 10 c\n\n![text](29,139,957,436) Benzelstierna, Gustaf (1687-1746) bibliotekarie, censor librorum Har ägt: Bruno, Giordano, De monade numero et figura liber consequens quinque de minimo magno et mensura ... Francofurti 1591."
+}

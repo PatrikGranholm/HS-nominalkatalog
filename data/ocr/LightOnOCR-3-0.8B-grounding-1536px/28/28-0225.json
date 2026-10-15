@@ -1,0 +1,16 @@
+{
+ "id": "28-0225",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](781,15,970,110) I. L. 13.\n\n![text](29,244,972,492) Lilljenstedt, Johan (1655–1732), Grefve, President Kort berättelse om mina tjänster 1692–1713. Afskr. 4:0."
+}

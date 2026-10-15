@@ -1,0 +1,16 @@
+{
+ "id": "38-0423",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.63,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,247,280,319) Roos, W\n\n![text](27,364,233,431) Se: Nemos."
+}

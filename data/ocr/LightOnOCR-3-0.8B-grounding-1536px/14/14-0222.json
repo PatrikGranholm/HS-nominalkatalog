@@ -1,0 +1,16 @@
+{
+ "id": "14-0222",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](757,12,948,90) * D. 362.\n\n![text](48,163,526,233) F r e d s f ö r d r a g\n\n![text](48,277,929,407) Fredsfördrager och allianceer. Tre förteckningar.- 4:0."
+}

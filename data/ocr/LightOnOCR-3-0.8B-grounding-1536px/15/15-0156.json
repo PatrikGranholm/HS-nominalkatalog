@@ -1,0 +1,16 @@
+{
+ "id": "15-0156",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](75,170,964,287) Gavelius, Elias (1653-1726) hovkamerare, adlad Adelstierna\n\n![text](77,348,487,406) Se: Adelstierna, Elias"
+}

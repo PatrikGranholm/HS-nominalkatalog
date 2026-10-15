@@ -1,0 +1,16 @@
+{
+ "id": "48-0077",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](792,19,964,99) H. t. 5.\n\n![text](20,234,377,311) [Troilius]\n\n![text](22,354,988,474) Stamtavla över släkten jämte förgreningar, upprättad av Jacob Hesselius.\n\n![text](501,624,853,764) = Stor melle högfol.\n\n![text](698,801,872,881) 48 076"
+}

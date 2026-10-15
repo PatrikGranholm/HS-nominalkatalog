@@ -1,0 +1,16 @@
+{
+ "id": "05-0214",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](816,33,983,102) F.m. 11,\n\n![text](45,211,643,279) Bioerner, Erik Julius\n\n![text](46,321,944,451) De Fornjotidis, Hyperboraeorum aboriginibus. Svensk och latinsk text. - Renskr. Fol."
+}

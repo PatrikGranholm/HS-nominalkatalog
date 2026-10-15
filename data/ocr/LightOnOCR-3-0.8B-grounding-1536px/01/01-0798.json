@@ -1,0 +1,16 @@
+{
+ "id": "01-0798",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/798",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](42,217,622,299) Amarantus [Pseud.]\n\n![text](50,342,457,409) Se : Sahlstedt, Abr."
+}

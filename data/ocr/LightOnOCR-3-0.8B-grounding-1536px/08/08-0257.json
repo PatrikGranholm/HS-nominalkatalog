@@ -1,0 +1,16 @@
+{
+ "id": "08-0257",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](631,39,937,111) Vp 11e:1991/92:8\n\n![text](56,153,465,217) C o l l o d i , Carlo.\n\n![text](56,267,526,331) Se: Jalmert-Moritz, Inger"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0300",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.77,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](709,22,847,87) L 113:6\n\n![text](61,158,751,222) J a h l e n i u s, Monica (1948- )\n\n![text](59,277,988,507) Språk och stil i Vilhelm Mobergs roman Brudarnas källa. Tvåbetygsuppsats i nordiska språk, alternativlinjen. Framlagd vid doc. Stahres seminarium vårterminen 1971. [Stockholms Universitet.] 51 bl.\n\n![text](61,540,338,595) Duplic. Häftad."
+}

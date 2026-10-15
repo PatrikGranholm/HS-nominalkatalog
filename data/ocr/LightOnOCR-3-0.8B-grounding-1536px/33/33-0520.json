@@ -1,0 +1,16 @@
+{
+ "id": "33-0520",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](40,103,287,158) Nämnden\n\n![text](41,206,282,272) Vi tolv (24).\n\n![text](41,328,501,387) Ahnlund, Nils, excerpter.\n\n![text](96,442,285,504) i: L 69:44"
+}

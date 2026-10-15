@@ -1,0 +1,16 @@
+{
+ "id": "10-0013",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,110,907,182) [D i d r o n, Carl (1630-1685) kaptenlöjtnant]\n\n![text](55,230,373,287) Bergschiöld, Clas\n\n![text](54,340,871,458) Kvitto på pengar levererade till kapten Carl Didron 1669\n\n![text](113,516,409,571) i: Autografsaml."
+}

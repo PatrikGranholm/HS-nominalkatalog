@@ -1,0 +1,16 @@
+{
+ "id": "16-0077",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](790,36,940,105) M. 142.\n\n![text](44,181,996,257) G r a p e , Erik J. ( kyrkoh.i Enontekis.)\n\n![text](42,297,903,424) Beskrifning om Enontekis socken uti Torneå Lappmark.- 4:0. 69 s. Afskrift."
+}

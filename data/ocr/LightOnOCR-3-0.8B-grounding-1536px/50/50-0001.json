@@ -1,0 +1,16 @@
+{
+ "id": "50-0001",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](46,61,798,660) START 50 Vb-Vil\n\n![text](707,803,879,876) 000 05"
+}

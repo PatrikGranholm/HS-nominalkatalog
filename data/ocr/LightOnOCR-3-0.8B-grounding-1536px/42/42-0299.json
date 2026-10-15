@@ -1,0 +1,16 @@
+{
+ "id": "42-0299",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](292,31,968,103) i: Beskow-Dahlgrens autogr.-saml.\n\n![text](27,244,444,317) Sjöberg, Erik\n\n![text](29,354,987,425) Svenska akademien. [Dikt]. Fragment af Vitalis."
+}

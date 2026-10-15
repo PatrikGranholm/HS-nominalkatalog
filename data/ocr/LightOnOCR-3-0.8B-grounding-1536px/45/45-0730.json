@@ -1,0 +1,16 @@
+{
+ "id": "45-0730",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](166,198,659,277) Styra socken, Österg. län.\n\n![text](164,311,457,390) F.m.30 n:o 40.\n\n![text](707,801,877,881) 45 727"
+}

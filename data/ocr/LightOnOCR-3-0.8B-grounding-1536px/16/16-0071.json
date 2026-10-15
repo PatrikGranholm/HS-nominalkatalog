@@ -1,0 +1,16 @@
+{
+ "id": "16-0071",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/71",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](748,22,937,101) * A. 665.\n\n![text](38,161,494,230) Granlund, Nils\n\n![text](41,274,735,344) Predikoutkast ... 1 Portf. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0128",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,231,912,302) Andrea Junecopensis, Petrus\n\n![text](27,339,927,474) Se: Rekommandationsbrev (på latin) ... 1594. i: Vs.25"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0415",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,244,380,319) Ödmann, Sam\n\n![text](25,364,999,487) Se: Tholander, P.W., Försök över Persepolitanska stenskrifterna... N. 73.\n\n![text](698,814,868,901) 52 415"
+}

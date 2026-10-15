@@ -1,0 +1,16 @@
+{
+ "id": "07-0523",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](39,184,577,257) Cederström, Bror\n\n![text](38,306,964,487) Se: Amiralitetet. Historiska anotationer...om Amiralitetets öden...1751-1800. - X. 821."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0667",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](50,155,585,227) Floraeus, Haquinus\n\n![text](51,272,948,512) Se: Tott, Claes.: 1. Unge herr Claes Totts studentbibliotek... 2. Förteckn. på dhe böcker... Uppt. i Aug.1674 af Haquinus Floraeus och Carolus Erici. - = U. 365."
+}

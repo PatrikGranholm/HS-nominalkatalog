@@ -1,0 +1,16 @@
+{
+ "id": "46-0045",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](761,27,966,101) i: X. 727.\n\n![text](28,247,217,307) S v e d e\n\n![text](27,359,903,537) Ad notata sub prælectionibus ... I. Svedes, professor extraord. in Physicam Sperlingii. Aº 1636.\n\n![text](714,802,885,876) bb0 9b"
+}

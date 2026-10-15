@@ -1,0 +1,16 @@
+{
+ "id": "18-0370",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](48,97,791,154) Hanseatisk litteratur\n\n![text](49,204,511,269) Ahnlund, Nils, excerpter.\n\n![text](104,319,294,384) i: L 69:78"
+}

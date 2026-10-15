@@ -1,0 +1,16 @@
+{
+ "id": "12-0574",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/574",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](60,196,287,261) Eskilstuna.\n\n![text](58,311,943,487) Copia de Literis societatis s:t Eskilstunae monasterii 1512.\n\n![text](59,534,427,598) F.b.6. sid. 21-22."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0789",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/789",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![page_number](785,108,888,172) A 109\n\n![text](87,259,370,321) Budorden\n\n![text](85,432,940,577) Förklaring över de tio budorden. Med järtecken och mirakler.\n\n![text](85,607,400,666) Perg. 1400-talet."
+}

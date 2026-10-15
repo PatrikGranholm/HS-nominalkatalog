@@ -1,0 +1,16 @@
+{
+ "id": "17-0276",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,151,942,227) [ Göteborgs stifts matrikel ]\n\n![text](38,271,959,339) Se: Kullman, E.S-n: Matrikel 1796.- = I. 134.\n\n![text](57,366,959,433) \": Santesson, C.G.: \" 1807.- = I. 135."
+}

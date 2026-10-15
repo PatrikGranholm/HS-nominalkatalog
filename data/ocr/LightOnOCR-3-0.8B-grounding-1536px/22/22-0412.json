@@ -1,0 +1,16 @@
+{
+ "id": "22-0412",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](766,12,976,80) H. 46:1-2.\n\n![text](40,183,998,260) [ Carl X Gustaf och Hedvig Eleonora ]\n\n![text](40,301,938,474) Ättartal för konung C- X. G- och hans gemaldrottning Hedvig Eleonora ... - Atl. Fol. 2 rullar. -"
+}

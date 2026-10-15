@@ -1,0 +1,16 @@
+{
+ "id": "35-0003",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](742,27,969,101) i: V.a. 25.\n\n![text](26,252,462,316) P a c i n i , Antonio\n\n![text](29,354,769,428) [Översättning av Plutarchus Teseus.]"
+}

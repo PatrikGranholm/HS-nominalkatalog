@@ -1,0 +1,16 @@
+{
+ "id": "09-0275",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](779,32,925,98) Vs. 16.\n\n![text](46,165,965,237) Dalgrén, Andreas, klockare i Tryserum.\n\n![text](47,282,983,460) Jul-lekar passade till dans och tidsfördrif för ungdom och sällskap, samlade...1809. 11 nr. ord och melodier. - 8:0. 15 s."
+}

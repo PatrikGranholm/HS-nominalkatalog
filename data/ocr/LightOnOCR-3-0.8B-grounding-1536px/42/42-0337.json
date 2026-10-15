@@ -1,0 +1,16 @@
+{
+ "id": "42-0337",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](41,127,292,190) S j ö f a r t\n\n![text](42,241,457,302) Transocean, 1700-talet\n\n![text](42,358,494,420) Ahnlund, Nils, excerpter\n\n![text](98,470,269,534) i: L 69:1"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0599",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/599",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.13,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](800,25,950,99) Vt. 44.\n\n![text](27,246,730,318) S t r å h l e n h j e l m , Gustaf\n\n![text](27,358,975,540) Underdånige Fågne Rim på H. K. M:tz ... Konung Friedrichs I ... namnsdag d. 18 Julij A° 1731. 1 häfte 4:0.\n\n![text](111,533,540,597) Från Gripsholms bibl.\n\n![page_number](703,800,875,878) 269 57"
+}

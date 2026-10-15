@@ -1,0 +1,16 @@
+{
+ "id": "39-0182",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](742,22,968,98) i: Vt. 128.\n\n![text](29,254,566,433) Ruth, Ebba von Rosen Vid hennes bröllop 1779."
+}

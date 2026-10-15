@@ -1,0 +1,16 @@
+{
+ "id": "45-0102",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](607,12,994,152) SgKB:2002/62pf\n\n![text](53,80,375,217) STRINDBERG\n\n![text](55,232,990,467) [Brevill Ganguin, 18/2-95, Hyclet son frere i:]\n\n![text](22,492,922,730) Vente de Tableaux et Dessins par Paul Ganguin[...]-7 1895\n\n![text](572,732,938,857) SS 54s.325ff"
+}

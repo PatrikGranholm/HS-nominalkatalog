@@ -1,0 +1,16 @@
+{
+ "id": "03-0380",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](709,19,955,91) A.987a (nr 12)\n\n![text](48,227,731,292) [ B e h m, Sara, g. m. Jesper Swedberg ]\n\n![text](44,397,997,637) The många små och sorgbundna barnens klagan och böhn ... när deras moders och deras älste broders Albrecht Swedbergs lijk i deras välbestälte hwijlorum insattes uti Upsala domkyrkia d: 19 julii 1696."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0280",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,177,960,251) \"Göterna fordomdags\" (visa).\n\n![text](40,297,960,421) Se: Musikstycken, Saml.av ...satta för harpa. = S. 186."
+}

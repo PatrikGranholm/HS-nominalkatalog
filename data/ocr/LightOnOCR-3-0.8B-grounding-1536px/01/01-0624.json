@@ -1,0 +1,16 @@
+{
+ "id": "01-0624",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](822,46,948,116) I. 80.\n\n![text](29,219,689,283) Almanacks - anteckningar\n\n![text](30,333,950,454) Enskilde, ej namngifna personers almanacksanteckningar 1687; 1693; 1695; 1696; 1712.\n\n![text](112,456,335,518) Orig. 12:0."
+}

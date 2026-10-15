@@ -1,0 +1,16 @@
+{
+ "id": "04-0275",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.72,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![page_number](44,118,77,183) 3 .\n\n![text](37,221,392,287) Bergsbruk\n\n![text](37,330,998,460) Se: Dress, O.: Beskrifn. om det som Ståhl... angår, 1687. - X.275.\n\n![text](59,471,938,593) \": Fredenheim, C.F.: Bref om Grufvorna 1799-1801 till F. 8 X.305:1-2.\n\n![text](60,610,900,754) \": Hermelin, S.G.: Berätt. om bergverken i Norge... 1768. - X.281. (Forts.)\n\n![image](462,830,534,948) black circle with vertical line through center"
+}

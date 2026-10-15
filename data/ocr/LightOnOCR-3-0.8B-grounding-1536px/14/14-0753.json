@@ -1,0 +1,16 @@
+{
+ "id": "14-0753",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/753",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](770,33,977,110) i: D.1020.\n\n![text](38,179,312,250) F ö r e t a l\n\n![text](40,279,922,418) till 1789 års Riksdag ... ( partiskrift mot Adeln.)- Afskrift."
+}

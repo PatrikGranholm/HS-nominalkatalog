@@ -1,0 +1,16 @@
+{
+ "id": "07-0214",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](61,135,957,427) Carlheim-Gyllensköld, Vilhelm (1859-1934) prof. i fysik\n\n![text](59,466,974,596) Anteckning rörande G.A. Lindström & C°, Upplandsgatan\n\n![text](116,650,412,706) i: Autografsaml.\n\n![text](42,838,158,914) 1945/9"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0157",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](755,16,942,88) P.39:1-2.\n\n![text](42,156,942,239) E n b e r g , Lars Magnus (1787-1865), Prof.\n\n![text](42,270,944,409) Filosofiens Historia. Handskrivet kollegium av...E- [ går till Kant]. - 2 Vol. 4:0."
+}

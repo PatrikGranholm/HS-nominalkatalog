@@ -1,0 +1,16 @@
+{
+ "id": "21-0320",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](49,188,709,264) Janke, Fredrik, brukspatron\n\n![text](46,301,966,772) Se: Ferner, B.: Handlingar till B. Ferners besvär över rådstugurättens i Norrköping utslag, varigenom rådstugurätten förordnat till förmyndare för fru Ferners omyndiga barn av förra giftet med rådmannen J. Gartz brukspatron Fr. Janke ss gift med de omyndiges syster av rådmannen Gartz första gifte. 1771-72.- = * B. 484."
+}

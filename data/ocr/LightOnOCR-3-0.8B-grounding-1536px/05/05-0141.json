@@ -1,0 +1,16 @@
+{
+ "id": "05-0141",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,201,596,272) Björkegren, Jacob\n\n![text](40,314,999,491) Se: Celse, M.v.: Bibliothecae R.Sthlmensis historia. Med egenh. anmärkningar af J- B- . - 8:0. - U.110.\n\n![text](64,502,918,614) \": Mörner, H.S.: Bibliotheque militaire, - U.330."
+}

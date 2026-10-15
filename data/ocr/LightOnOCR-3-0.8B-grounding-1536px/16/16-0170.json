@@ -1,0 +1,16 @@
+{
+ "id": "16-0170",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](774,25,922,98) S. 118.\n\n![text](46,161,781,227) Grevillus, Petrus Joannis\n\n![text](41,272,959,397) Messe- och sångbok, med notskrift m.m. - 1 Vol. 12:o., helt skbd."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0233",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,176,599,244) Horn, Fredrika Eleonora\n\n![text](41,291,925,417) Se: Stenbock, Gustaf Leonard [Bröllopsverser till honom ...]"
+}

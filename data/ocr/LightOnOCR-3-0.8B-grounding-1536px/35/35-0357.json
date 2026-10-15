@@ -1,0 +1,16 @@
+{
+ "id": "35-0357",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](672,57,794,129) Vp 298\n\n![text](43,143,806,211) P e r s o n n e , Nils Edvard (1850–1928)\n\n![text](46,261,422,322) Se: Borovino, Andrea"
+}

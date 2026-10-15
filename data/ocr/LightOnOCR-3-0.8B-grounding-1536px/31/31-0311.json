@@ -1,0 +1,16 @@
+{
+ "id": "31-0311",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,244,557,317) [M i l l i c h , Nicolaus,\n\n![text](27,364,437,431) Biograf. handlingar.\n\n![text](109,474,985,547) 1: Eichhorn, Konsthist. saml. 3. I. 15.\n\n![text](720,244,968,317) bildhuggare"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0610",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](712,24,938,94) i: Vt. 128.\n\n![text](38,171,640,237) Hirschenstierna\n\n![text](40,284,431,348) Verser till en H- ."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0463",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](161,206,612,271) Vapnö socken, Hall. län.\n\n![text](161,312,450,382) F.1.9:4 bl.61.\n\n![page_number](707,798,881,876) 488 67"
+}

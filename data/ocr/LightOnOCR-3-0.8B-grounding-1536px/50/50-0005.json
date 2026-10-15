@@ -1,0 +1,16 @@
+{
+ "id": "50-0005",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](37,111,988,224) Weber, Sophia Elisabeth (1659-1730) g. Brenner, förf:a\n\n![text](36,275,579,351) Se: Brenner, Sophia Elisabeth\n\n![text](698,804,870,879) 50 004"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0442",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](775,13,981,82) i: Vt.128.\n\n![text](42,190,417,254) Finne, Henrik\n\n![text](42,298,899,367) Verser till den 136 årige H- F- . d.1684."
+}

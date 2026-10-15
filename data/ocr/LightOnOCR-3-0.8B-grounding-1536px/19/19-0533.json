@@ -1,0 +1,16 @@
+{
+ "id": "19-0533",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](801,25,950,91) S. 141.\n\n![text](47,196,646,258) Hessler, Johan Wilhelm\n\n![text](49,306,988,427) Goda och brukbara Choral-Preludier. (för orgel) 1 häfte, 4:0."
+}

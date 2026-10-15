@@ -1,0 +1,16 @@
+{
+ "id": "06-0111",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](87,137,612,195) B r a n d t, Niclas Holsteen\n\n![text](87,249,595,309) Se: Holsteen Brandt, Niclas"
+}

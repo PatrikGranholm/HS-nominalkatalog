@@ -1,0 +1,16 @@
+{
+ "id": "05-0223",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](770,61,918,127) H.b. 4.\n\n![text](40,172,474,247) [ Björnlou ]\n\n![text](38,290,924,357) Anteckningar rörande adliga ätten Björnlou\n\n![text](39,354,388,417) Nr 31. - 4:0."
+}

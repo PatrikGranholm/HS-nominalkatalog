@@ -1,0 +1,16 @@
+{
+ "id": "28-0335",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](757,18,929,107) $\\times$ B. 447.\n\n![text](27,251,527,322) Lindblad, J C\n\n![text](29,358,762,433) Collegium över rättegångsbalken 186."
+}

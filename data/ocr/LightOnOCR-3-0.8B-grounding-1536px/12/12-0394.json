@@ -1,0 +1,16 @@
+{
+ "id": "12-0394",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/394",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](48,135,866,257) Erdtman, Nils (1639-1728) kommerserad, adlad Schönberg\n\n![text](50,305,408,365) Se: Schönberg, Nils"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0371",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](794,33,944,106) H.g. 1.\n\n![text](46,190,783,252) G e n t s c h e i n , Richard Julius\n\n![text](45,304,983,479) Slägttafla öfver ... adel.ätten Gentsschein-Gentschein-Geintschein alias Genschen ...1896. Orig. Fol."
+}

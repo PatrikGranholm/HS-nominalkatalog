@@ -1,0 +1,16 @@
+{
+ "id": "46-0375",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/375",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](29,90,999,209) Söderberg, Hjalmar Emil Fredrik (1869-1941) förf.\n\n![text](30,264,684,328) Brev till Mogens Linck, 8 st., 1939\n\n![text](85,383,362,439) i:Autografsaml.\n\n![page_number](700,804,872,883) 373 96"
+}

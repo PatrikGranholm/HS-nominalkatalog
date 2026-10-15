@@ -1,0 +1,16 @@
+{
+ "id": "04-0029",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](92,133,704,206) [B e r g, Nils Erichsson, matros]\n\n![text](90,250,906,366) Alströmer, Jonas (1685-1761) industridkare, kommerseråd\n\n![text](92,422,911,484) Intyg för matrosen Nils Erichsson Berg, 1730\n\n![text](148,542,444,599) i: Autografsaml."
+}

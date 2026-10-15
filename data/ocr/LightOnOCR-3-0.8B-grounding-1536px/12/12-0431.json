@@ -1,0 +1,16 @@
+{
+ "id": "12-0431",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](5,197,749,272) Erik Brosson till Rysa\n\n![text](6,366,620,442) Se: Fastebrev ... B. 500 a: 5."
+}

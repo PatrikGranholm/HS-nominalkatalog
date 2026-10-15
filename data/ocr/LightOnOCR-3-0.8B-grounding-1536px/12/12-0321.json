@@ -1,0 +1,16 @@
+{
+ "id": "12-0321",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](694,31,866,94) L 96:30:5\n\n![text](48,135,903,314) [E n g s t r ö m, Albert Laurentius Johannes (1869-1941)prof., författare Siwertz, Sigfrid\n\n![text](46,372,915,433) Minnestal. Albert Engström i Svenska Akamemien.\n\n![text](49,491,439,544) 4 blad maskinskrivet"
+}

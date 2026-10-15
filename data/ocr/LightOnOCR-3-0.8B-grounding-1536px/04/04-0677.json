@@ -1,0 +1,16 @@
+{
+ "id": "04-0677",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/677",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](14,202,321,271) + Birgitta\n\n![text](58,379,482,438) Regula Sancti Salvatoris.\n\n![text](57,494,942,557) Se: Ristretto delli capitoli spettanti alla Regola.\n\n![text](831,436,961,502) A.538a."
+}

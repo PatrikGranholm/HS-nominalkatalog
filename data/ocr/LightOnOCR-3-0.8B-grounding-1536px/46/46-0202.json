@@ -1,0 +1,16 @@
+{
+ "id": "46-0202",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,240,750,312) Sveriges folkmängd\n\n![text](29,355,994,479) Se: Wallensteen, J.P., Undersökning af Sveriges folkmängd före Digerdöden. 1812. X. 979.\n\n![text](707,801,877,876) 002 96"
+}

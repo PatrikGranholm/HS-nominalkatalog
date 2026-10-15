@@ -1,0 +1,16 @@
+{
+ "id": "50-0370",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](547,66,875,127) Vp11e:1996/97:28\n\n![text](42,176,881,242) Westerb erg, Staffan (1934- )\n\n![text](44,296,330,349) CHAPLINS FARSA\n\n![text](42,411,896,526) Duplic. pjäshäfte, Stockholms Stadsteater. Se realkatalogen!\n\n![page_number](705,804,876,874) 698 05"
+}

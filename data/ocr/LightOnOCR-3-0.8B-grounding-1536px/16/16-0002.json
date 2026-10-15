@@ -1,0 +1,16 @@
+{
+ "id": "16-0002",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,166,574,230) Graaner, Johan Adam\n\n![text](41,277,979,512) Bref till Generaladjutanten baron Björnstjerna dat. 2 Juli 1819, innehållande beskrifning öfver en resa från Syd-Amerika till Ostindien.- Orig. 4:0.\n\n![text](204,536,629,601) = Engestr. C.IV.1.39."
+}

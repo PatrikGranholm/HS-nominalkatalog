@@ -1,0 +1,16 @@
+{
+ "id": "20-0712",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/712",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.32,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](42,122,508,197) [H ö g s t r ö m, Agatha]\n\n![text](40,234,999,348) Ekorn, Per Adolf (1758-1819) landshövding, justitieråd\n\n![text](40,404,931,580) Anhållan om resepass för fru Magdalena Tholerus, fröknarna Carolina Fourtenbach och Agatha Högström samt betjänten Lind\n\n![text](96,640,393,693) i: Autografsaml."
+}

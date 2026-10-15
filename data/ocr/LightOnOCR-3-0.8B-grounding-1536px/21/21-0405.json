@@ -1,0 +1,16 @@
+{
+ "id": "21-0405",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![title](27,214,322,282) Johan III\n\n![text](27,322,996,448) Brev ang. utgörandet av kyrkotionde m.m. i Västerås stift, dat. Ståkeborg 26 nov. 1572.\n\n![text](150,487,681,559) Engestr. B.I.1.1. (nr 21)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0807",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/807",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,44,942,111) B.501 d.\n\n![text](44,214,418,279) B e r c h , Anders\n\n![text](45,328,944,448) Föreläsningar öfver jurisprudentia cameralis af Anders Berch. - Anno 1756."
+}

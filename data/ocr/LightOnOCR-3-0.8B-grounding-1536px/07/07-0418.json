@@ -1,0 +1,16 @@
+{
+ "id": "07-0418",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](83,134,940,266) Cedercrantz, Johan (1646-1699) ståthållare, lagman\n\n![text](82,302,327,361) Autograf 1682\n\n![text](138,417,434,480) i: Autografsaml."
+}

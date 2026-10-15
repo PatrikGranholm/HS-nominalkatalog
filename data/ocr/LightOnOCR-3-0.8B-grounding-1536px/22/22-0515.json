@@ -1,0 +1,16 @@
+{
+ "id": "22-0515",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](774,10,966,90) * D. 777.\n\n![title](44,197,377,272) [ Carl XII ]\n\n![text](44,314,985,498) Carl XII:s personalier uppläsne wid Kongliga Begrafningen, som skiedde i Kongl.Riddareholms Kyrkan i Stockholm d.26 Febr. Åhr 1719."
+}

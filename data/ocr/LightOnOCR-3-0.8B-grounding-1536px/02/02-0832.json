@@ -1,0 +1,16 @@
+{
+ "id": "02-0832",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/832",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](740,39,911,113) * D.1099\n\n![text](48,224,968,356) [ August Nikolaus, hertig af Dalarne ]\n\n![text](46,404,907,526) Audiensbok hos prins August 1859- februar 1873."
+}

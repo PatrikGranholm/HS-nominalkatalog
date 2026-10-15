@@ -1,0 +1,16 @@
+{
+ "id": "12-0345",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](790,25,961,103) Vp. 258.\n\n![text](35,165,451,231) E n h o l m , Gustaf\n\n![text](35,276,938,342) Werthers lidande uti tre arter. - 4;0. 30 s."
+}

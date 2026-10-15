@@ -1,0 +1,16 @@
+{
+ "id": "06-0502",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,116,940,224) Brockenius, Zacharias (1675-1733) kyrkoherde\n\n![text](29,288,181,347) Autograf\n\n![text](84,403,381,458) i: Autografsaml."
+}

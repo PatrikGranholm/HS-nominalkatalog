@@ -1,0 +1,16 @@
+{
+ "id": "15-0654",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/654",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](769,37,957,107) I.g. 8 a.\n\n![text](41,146,429,209) G o l o v i n , Th.\n\n![text](40,258,977,609) Livre des Bulletins de la conduite, du rang dans les etudes et de l'application, appartenant à T.Golovin, élève de la seconde classe de l'institut Chabot, dirigé par Mr Cournand ainé. - Veckoanteekningar för år 1820. - 1 Vol. Tv.-8:0."
+}

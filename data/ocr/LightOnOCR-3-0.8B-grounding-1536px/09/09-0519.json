@@ -1,0 +1,16 @@
+{
+ "id": "09-0519",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](87,106,960,180) [D e B e s c h e, Isak (1663-1719) bruksägare]\n\n![text](85,225,943,341) Berchner, George Thomas von (1642-1705) bruks-patron\n\n![text](83,397,959,511) Kvitto på pengar att betala för riksbanken till Isack De Besche 1692\n\n![text](142,571,438,626) i: Autografsaml."
+}

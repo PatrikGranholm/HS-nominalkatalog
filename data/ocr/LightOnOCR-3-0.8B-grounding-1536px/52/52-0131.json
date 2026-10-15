@@ -1,0 +1,16 @@
+{
+ "id": "52-0131",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](740,15,992,92) i: Vt. 128.\n\n![text](21,240,378,311) Z i e r v o g e l\n\n![text](25,357,659,421) Verser till flera med namnet Z.\n\n![text](700,816,871,890) 52 131"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0102",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](166,246,676,311) Jämshögs socken, Blek. län.\n\n![text](164,354,616,428) F.1.9:4 [II] bl.25,27."
+}

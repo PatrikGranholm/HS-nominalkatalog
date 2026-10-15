@@ -1,0 +1,16 @@
+{
+ "id": "15-0490",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,170,520,239) G i l l b e r g , Jacob\n\n![text](46,282,983,521) Upplys n. om honom i: Utdrag ur Gahmiska saml. Vol. 1, i: Biograf.samlingar om sv.konstnärer. = I. 65 a."
+}

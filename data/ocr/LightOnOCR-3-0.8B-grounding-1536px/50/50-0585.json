@@ -1,0 +1,16 @@
+{
+ "id": "50-0585",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](800,19,948,94) Vt. 70.\n\n![text](21,247,494,311) Wiebe, Joh. Diedr.\n\n![text](20,357,966,542) Uppå Hans Kongl. Höghets Swea Rikets Cron- Printz dyra födelsefäst d. 24 Jan. 1762. 1 bl. 4:0.\n\n![footer](696,801,871,878) E8S 0S"
+}

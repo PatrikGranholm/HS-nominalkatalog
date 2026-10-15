@@ -1,0 +1,16 @@
+{
+ "id": "50-0192",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](753,25,922,101) F. e. 4.\n\n![text](22,251,478,324) Verelius, Olof\n\n![text](24,354,759,439) Epitome historiae Sveo Gothicae. 4:o.\n\n![text](268,481,394,544) Afskr.\n\n![text](164,581,575,661) Rålamb. Fol. N:o 47.\n\n![text](707,798,877,871) L6L 09"
+}

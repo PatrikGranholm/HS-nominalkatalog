@@ -1,0 +1,16 @@
+{
+ "id": "37-0306",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](55,91,640,153) Redinghoven, Joh G\n\n![text](94,199,872,319) Se: Wappenbuch, Redinghoven's. Före 1440. i: Arvid Berghmans heraldiska samling.\n\n![text](775,369,879,431) Y 106"
+}

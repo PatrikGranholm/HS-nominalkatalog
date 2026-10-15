@@ -1,0 +1,16 @@
+{
+ "id": "03-0299",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](59,62,911,177) Baumgart, Hans (1675-1735) häradshövding, adlad Adlerbaum\n\n![text](63,242,403,297) Se: Adlerbaum, Hans"
+}

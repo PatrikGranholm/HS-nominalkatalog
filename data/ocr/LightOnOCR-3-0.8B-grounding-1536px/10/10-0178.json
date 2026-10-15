@@ -1,0 +1,16 @@
+{
+ "id": "10-0178",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,174,398,251) [ Douglas ]\n\n![text](46,294,614,361) Se: Dalin, O.v.: Berättelse.\n\n![text](209,411,655,475) = Rålamb. Fol., nr.148."
+}

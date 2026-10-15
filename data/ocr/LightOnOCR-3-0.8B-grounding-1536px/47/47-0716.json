@@ -1,0 +1,16 @@
+{
+ "id": "47-0716",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/716",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](50,241,662,321) [Torstenson, Lennart]\n\n![text](48,361,970,483) Se: Sandahl, G., Sång öfver Lennart Torstenson.\n\n![text](742,474,946,537) V.f.180 b.\n\n![text](700,804,872,879) 47 716"
+}

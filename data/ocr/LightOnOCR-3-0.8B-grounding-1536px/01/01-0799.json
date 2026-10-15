@@ -1,13 +1,16 @@
 {
  "id": "01-0799",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/799",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 32.81,
+ "temperature": 0.0,
+ "seconds": 1.16,
  "image_size": [
   1536,
   906
  ],
- "text": "![text](25,209,425,278) Ambassader\n\n![text](29,324,396,393) Se: Beskickningar."
+ "text": "![text](25,207,425,279) Ambassader\n\n![text](29,321,396,392) Se: Beskickningar."
 }

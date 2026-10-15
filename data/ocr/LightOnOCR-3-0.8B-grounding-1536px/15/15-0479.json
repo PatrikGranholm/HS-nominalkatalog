@@ -1,0 +1,16 @@
+{
+ "id": "15-0479",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](811,16,961,87) Vt. 79.\n\n![text](46,162,620,227) Giessing, Chrisopher\n\n![text](44,267,984,569) Ett allerunderdånigst Salve! Ave! Et Vale! for Deris Kongelige Hoijheder af Sverrig Kronprints Gustavus och Prinds Fredericus Adolphus paa Deris ... Reijse giennem Roeskilde Aar 1770 d.6.Decemb. - 4:0."
+}

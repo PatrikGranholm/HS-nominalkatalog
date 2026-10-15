@@ -1,0 +1,16 @@
+{
+ "id": "03-0266",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](818,32,968,103) A. 963.\n\n![text](47,257,907,322) Bartolomeo di Francesco Chanbini\n\n![text](44,376,981,557) La uita di s:a Brigida di Suetia... e di sua miracholi. Agiunta chon quindici sua orationi. - Afskr. 1596. 4:o."
+}

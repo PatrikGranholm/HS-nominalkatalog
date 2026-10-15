@@ -1,0 +1,16 @@
+{
+ "id": "12-0720",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,190,301,254) Extract\n\n![text](27,301,999,543) af de cancellie handlingar som efter cammerera- ren Knut Perssons död uti Dantzig uptagne och af borgmästare och råd dersammastädes hijt till cancelliet i Stockholm öfwersände åhr 1616.\n\n![text](168,588,700,660) Engestr. B.I.1.32. (nr 2)."
+}

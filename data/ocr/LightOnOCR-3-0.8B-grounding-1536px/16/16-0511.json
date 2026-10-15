@@ -1,0 +1,16 @@
+{
+ "id": "16-0511",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](25,214,609,295) [Gustav II Adolf]\n\n![text](26,337,924,467) Konung Gustaf Adolps caractere, på franska språket ingifwen i Witterhetsacademien 1754.\n\n![text](29,466,211,524) Sv. övers.\n\n![text](148,506,679,579) Engestr. B.I.2.1. (nr 21)."
+}

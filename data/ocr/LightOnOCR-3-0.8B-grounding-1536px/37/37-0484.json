@@ -1,0 +1,16 @@
+{
+ "id": "37-0484",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](746,27,975,106) i: Vt. 128.\n\n![text](11,244,467,322) [R e t z i u s , Nils]\n\n![text](11,364,909,437) Verser till honom af Israel B. Retzius 1689."
+}

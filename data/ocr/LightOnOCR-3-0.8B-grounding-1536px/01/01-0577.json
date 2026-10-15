@@ -1,0 +1,16 @@
+{
+ "id": "01-0577",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](38,157,972,287) [A l f v é n, Hugo Emil (1872-1960) director musices, tonsättare]\n\n![text](55,305,971,484) [Rättegången mellan Gösta Mittag-Leffler och Hugo Alfvén 1911-14. Domboksutdrag, promemorior, tidningsurklipp m.m.]\n\n![text](164,506,485,572) i: L 62:51 (fol.)"
+}

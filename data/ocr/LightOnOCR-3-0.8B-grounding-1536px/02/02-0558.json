@@ -1,0 +1,16 @@
+{
+ "id": "02-0558",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](679,36,968,102) Kempes autogr.\n\n![text](49,256,844,377) Arsenius, John Georg (1818-1903) målare, militär\n\n![text](48,429,801,492) Den siste juvenalen. 1850. 8:o. 2 bl."
+}

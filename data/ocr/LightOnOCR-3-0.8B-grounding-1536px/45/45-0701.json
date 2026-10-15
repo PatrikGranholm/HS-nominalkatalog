@@ -1,0 +1,16 @@
+{
+ "id": "45-0701",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](11,267,383,350) [S t u r e , Carl]\n\n![text](11,387,898,518) Epithaphium. Hertig Carls rimmade ep. öfver C. St. Afskr.\n\n![text](196,554,605,631) Rålamb. 4:o N:o 141.\n\n![page_number](707,803,880,881) 869 57"
+}

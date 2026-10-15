@@ -1,0 +1,16 @@
+{
+ "id": "10-0009",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,176,601,245) Didrik av Bern\n\n![text](44,287,924,361) Se: Rim, Danska, om K. Artus.... = K. 47."
+}

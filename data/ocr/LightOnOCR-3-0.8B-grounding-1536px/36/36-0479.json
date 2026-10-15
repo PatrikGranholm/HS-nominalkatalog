@@ -1,0 +1,16 @@
+{
+ "id": "36-0479",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](787,24,949,103) $^xA. 624.$\n\n![text](25,244,828,311) Pro fide et caritate\n\n![text](27,358,969,487) Församlingstidning utg. av Sällskapet Pro fide et Caritate. Nr 1-9 (juni 1795 - febr. 1797)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0487",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/487",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](788,15,959,87) N. 45 a.\n\n![text](33,187,962,429) Hyltén-Cavalliis, Gunnar Olof Ant. över svenska språkarterna jämte saml. om Värendsdialekten.- 1 Vol. Fol."
+}

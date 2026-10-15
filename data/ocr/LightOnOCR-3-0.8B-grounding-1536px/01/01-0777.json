@@ -1,0 +1,16 @@
+{
+ "id": "01-0777",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/777",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,111,490,179) Althann (Altheim)\n\n![text](42,224,505,289) Ahnlund, Nils, excerpter.\n\n![text](97,339,303,401) i: L 69:111"
+}

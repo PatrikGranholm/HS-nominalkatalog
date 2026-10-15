@@ -1,0 +1,16 @@
+{
+ "id": "47-0186",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](35,48,888,111) 1. L 82:1:1-31\n\n![text](88,160,757,277) Tessin, Carl Gustaf (1695-1770) kanslipresident\n\n![title](92,330,338,397) Åkerödagboken\n\n![list](90,390,706,798)\n1. 24 aug. 1756 - 4 dec. 1756\n2. 23 jan. 1757 - 6 nov. 1757\n3. 6 nov. (forts.) - 31 dec. 1757\n4. 1 jan. 1758 - 11 juli 1758\n5. 12 juli 1758 - 31 dec. 1758\n6. 1 jan. 1759 - 19 feb. 1759\n7. 19 feb. (forts.) - 3 aug. 1759"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0401",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,118,362,192) Stockholm\n\n![text](41,244,246,301) Medeltiden.\n\n![text](42,360,501,421) Ahnlund, Nils, excerpter.\n\n![text](94,472,233,537) L 69:18\n\n![text](707,800,878,876) 44 398"
+}

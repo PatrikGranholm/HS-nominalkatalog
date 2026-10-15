@@ -1,0 +1,16 @@
+{
+ "id": "25-0222",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](25,252,300,311) Kvinnan\n\n![text](25,359,972,601) Disputatio nova contra mulieres qua ostenditur eas homines non esse. Jämte Wittenbergska akademiens utlåtande däröfver, dat. 12 jan. 1595. 4:0.\n\n![text](212,644,638,709) Engestr. C.XIII.1.17."
+}

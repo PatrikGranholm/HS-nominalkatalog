@@ -1,0 +1,16 @@
+{
+ "id": "05-0283",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.6,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](753,25,940,96) V.s. 8 a.\n\n![text](48,155,555,232) \"Björnsången\".\n\n![text](43,274,983,633) Cantilena antiqua ursorum eller Björnesången på finska. Handskrift från senare delen av 1700-talet av oviss härstamning. Innehåller Björnsången jämte en förteckning på de finländska gudarna. - Fol., blått klotband med marmorerat pappersöverdrag."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0467",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](801,19,931,96) K. 16.\n\n![text](28,248,581,317) Resenius, P. Joh.\n\n![text](28,357,990,484) Topographia Havniæ; auctore Petro Joh. Resenio. Folio."
+}

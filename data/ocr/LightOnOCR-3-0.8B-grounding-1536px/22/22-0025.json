@@ -1,0 +1,16 @@
+{
+ "id": "22-0025",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](38,182,474,259) [ Jul - lekar ]\n\n![text](37,297,964,481) Se: Dalgrén, A.: Jul-lekar passande till dans och tidsfördrif för ungdom och sällskap, samlade ... 1809.- 8:0. = Vs. 16."
+}

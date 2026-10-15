@@ -1,0 +1,16 @@
+{
+ "id": "43-0227",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,239,218,304) Sonck\n\n![text](25,352,1000,480) Se: Statshandlingar rörande Danmark och Holland. 1641. K. 65.\n\n![text](709,801,881,877) 43 226"
+}

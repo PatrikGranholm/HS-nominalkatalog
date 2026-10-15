@@ -1,0 +1,16 @@
+{
+ "id": "28-0152",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,240,738,302) Lillhärads socken, Jämtl. län.\n\n![text](164,350,331,421) F.1.9:5."
+}

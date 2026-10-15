@@ -1,0 +1,16 @@
+{
+ "id": "01-0117",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](803,29,949,94) I. 175.\n\n![text](33,199,627,271) [Adelsmatrikel]\n\n![text](30,318,967,503) Matrikel över Sveriges rikes ridderskap och adel, 1731. (Tr.). Interfol. ex. med Tillägg. 8:0."
+}

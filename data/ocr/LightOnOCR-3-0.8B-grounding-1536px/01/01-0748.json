@@ -1,0 +1,16 @@
+{
+ "id": "01-0748",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/748",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](224,202,694,269) Alseda socken, Jönk. län.\n\n![text](222,309,571,384) F.h.8. avd.8. 34.\n\n![text](222,424,390,497) F.1.9:4."
+}

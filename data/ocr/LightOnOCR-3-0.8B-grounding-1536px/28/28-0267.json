@@ -1,0 +1,16 @@
+{
+ "id": "28-0267",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](761,25,966,95) i: Vt.128.\n\n![text](16,239,537,324) [L i n d , Peter Peterson]\n\n![text](29,364,992,490) Verser vid hans bröllop med Christina Mattsdotter Enæa 1682."
+}

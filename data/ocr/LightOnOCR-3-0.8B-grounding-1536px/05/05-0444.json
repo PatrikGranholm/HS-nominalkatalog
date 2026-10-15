@@ -1,0 +1,16 @@
+{
+ "id": "05-0444",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,206,642,279) B o d a by (Kumla, Västmanl.)\n\n![text](27,323,970,512) Afskrifter af gamla jord-bref, skrifna på pergament och hörande til Boda by i Kumla sochn. Avskr. från 1773.\n\n![text](188,553,738,625) Engestr. B.IV.1.16.(nr 18)."
+}

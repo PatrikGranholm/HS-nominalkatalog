@@ -1,0 +1,16 @@
+{
+ "id": "15-0076",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](135,137,862,266) [ G a l s w o r t h y, John (1867-1933) Eng. förf. ]\n\n![text](134,436,809,561) E k, Emy. Excerpter och anteckningar i: L 147:41"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0600",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](37,170,835,244) [C r u s e n s t o l p e , Magnus sen.]\n\n![text](35,287,914,407) Se anteckning av Gustaf Reuterholm i cod. = D.954."
+}

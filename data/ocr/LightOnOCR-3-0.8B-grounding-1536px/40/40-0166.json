@@ -1,0 +1,16 @@
+{
+ "id": "40-0166",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](800,22,951,101) M. 103.\n\n![text](27,247,398,316) Salvius, O.\n\n![text](26,352,744,430) Samlingar om Småland. 4:0 1 konvol."
+}

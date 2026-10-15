@@ -1,0 +1,16 @@
+{
+ "id": "33-0302",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,22,962,94) B. 616.\n\n![title](24,244,581,311) Norrellus, Andreas\n\n![text](24,361,983,648) Om skillnad i äktenskap för otillbörligt förhållandes skuld emot sin maka och hushåld. - Exegetiskt utlåtande med anledning af förestående revision af kyrkoordningen afsedt att till Riksens Ständer afgifvas."
+}

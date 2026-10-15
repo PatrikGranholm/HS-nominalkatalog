@@ -1,0 +1,16 @@
+{
+ "id": "06-0678",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/678",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](753,12,951,84) Ib 68:5-8\n\n![text](729,127,955,204) Brunius, Carl Georg (1792-1869)\n\n![text](72,246,768,317) Brev till Carl Georg Brunius. 1-4."
+}

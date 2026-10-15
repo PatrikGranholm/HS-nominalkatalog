@@ -1,0 +1,16 @@
+{
+ "id": "15-0043",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](40,167,840,231) Gahm Persson, Sigfrid Lorens\n\n![text](40,281,962,459) Framledne Cantzlrådet ... Johans Schmedemans lefwerne ... - Orig. med talrika bilagor. 4:0.\n\n![text](101,454,959,639) i: Gahm Persson, S.L.: Egenhänd. afskr. af handl. rör. Svenske private personer.³. Nr.111-159.- = I. 30."
+}

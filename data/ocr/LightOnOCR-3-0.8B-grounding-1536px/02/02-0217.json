@@ -1,0 +1,16 @@
+{
+ "id": "02-0217",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](111,106,944,212) Annerstedt, Claes Samuel (1799-1869) konteramiral\n\n![text](114,279,911,394) Anhållan om resepass för maskinisterna Olof Olander och Börje Johnson 1834\n\n![text](170,454,465,508) i: Autografsaml."
+}

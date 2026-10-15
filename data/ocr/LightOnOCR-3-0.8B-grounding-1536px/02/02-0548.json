@@ -1,0 +1,16 @@
+{
+ "id": "02-0548",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/548",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](792,39,938,109) I.a.23.\n\n![text](40,193,556,261) Arrhenius, Jacob\n\n![text](40,294,938,488) Professorens her J- A- Meriter vid denna[?]: Upsala] Kongl. Academien, inlefvererade åhr 1715. - Fol. Afskr."
+}

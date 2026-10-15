@@ -1,0 +1,16 @@
+{
+ "id": "36-0009",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](766,58,951,127) i: K. 29.\n\n![text](27,279,527,342) Pfenniger, Adam\n\n![text](29,392,914,570) Origen i descendencia deslos Reyes Godos ... de Espanha traducido de la francesa [en la] lengva Castellana. En el ano 1616."
+}

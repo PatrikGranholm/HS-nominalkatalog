@@ -1,0 +1,16 @@
+{
+ "id": "34-0235",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](696,79,992,140) Vp 11d:2000/01:10\n\n![text](67,194,292,250) Osborne, John\n\n![text](66,306,818,367) Se dig om i vrede. Övers.: Göran O. Eriksson\n\n![text](66,422,846,536) (Duplic. pjäsmanus, Dramaten spelåret 2000/01. Se realkatalogen)"
+}

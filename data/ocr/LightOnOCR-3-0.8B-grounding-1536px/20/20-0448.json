@@ -1,0 +1,16 @@
+{
+ "id": "20-0448",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](35,102,303,165) H u s s, Johan\n\n![text](37,212,280,279) Se: H u s, J."
+}

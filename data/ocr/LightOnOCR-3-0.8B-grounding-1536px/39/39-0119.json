@@ -1,0 +1,16 @@
+{
+ "id": "39-0119",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,249,646,317) Runeberg, Johan Ludvig\n\n![text](27,362,992,650) (Obs. att flera avskrifter av Runebergska dikter finnas i Montgomeryska samlingen, I.m.22 a; med hänsyn till M:s personliga förbindelser med Runeberg torde kunna tänkas att vissa av dessa kommit direkt från R. och hans familj.)"
+}

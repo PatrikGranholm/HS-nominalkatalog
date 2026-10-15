@@ -1,0 +1,16 @@
+{
+ "id": "50-0023",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](757,29,946,103) I. 77: 2.\n\n![text](22,244,948,316) Wedberg, Johan Otto, justitieråd\n\n![text](24,361,948,483) Register till Linköpings stifts herdaminne af J. I. Håhl. 8:o.\n\n![text](703,801,875,875) ZZ0 05"
+}

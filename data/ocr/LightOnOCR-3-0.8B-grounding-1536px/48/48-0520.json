@@ -1,0 +1,16 @@
+{
+ "id": "48-0520",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](35,135,761,205) [U n g e, Alexander (1748- ) kapten]\n\n![text](35,248,781,310) Edenhjelm, Erik (1736-1808) generalmajor\n\n![text](34,366,968,650) Rapport ang. den av kapten Unge i Inrikes Tidningar införda annonsen rörande förloppet vid engelska Cutter-Briggens tagande utanför Varbergs fästning samt vilken del E. Edenhjelm äger i denna annons, 1801\n\n![text](92,710,389,765) i: Autografsaml.\n\n![image](462,806,534,930) circular black stamp with vertical gray line\n\n![text](707,801,879,870) 619 87"
+}

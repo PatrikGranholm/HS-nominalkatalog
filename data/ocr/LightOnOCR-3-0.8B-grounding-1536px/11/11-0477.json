@@ -1,0 +1,16 @@
+{
+ "id": "11-0477",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](814,36,983,106) U. 97 a.\n\n![title](44,150,274,214) Ekdahl\n\n![text](44,266,986,503) Catalogus librorum capitali Holmiensis. Förteckning över en samling böcker, förvarade hos Stockholms stads konsistorium, upprättad genom försorg av kyrkoherden Ekdahl, sommaren 1842.-\n\n![image](466,829,538,948) black circle with vertical white line inside"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0042",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](742,22,949,99) i: X. 214.\n\n![text](25,240,605,314) R i b b i n g , Adolf Ludvig\n\n![text](24,354,966,427) Dictamen ad Protocollum den 24 Februarij 1789."
+}

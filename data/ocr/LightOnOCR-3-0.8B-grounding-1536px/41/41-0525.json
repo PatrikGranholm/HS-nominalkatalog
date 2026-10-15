@@ -1,0 +1,16 @@
+{
+ "id": "41-0525",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](67,121,885,190) S e r g e l 1, Carolina Catharina 1815-1893)\n\n![text](107,240,404,298) Se: Lychou, N.W."
+}

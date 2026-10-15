@@ -1,0 +1,16 @@
+{
+ "id": "06-0007",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,127,911,244) B r a g, Jonas (1781-1857) prof. i astronomi o. fysik, universitetsrektor\n\n![text](38,292,947,467) Anhållan om resepass för stud. Tobias Wardin 1821 i: Autografsaml."
+}

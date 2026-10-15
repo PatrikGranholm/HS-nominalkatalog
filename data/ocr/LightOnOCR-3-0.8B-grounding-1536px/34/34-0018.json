@@ -1,0 +1,16 @@
+{
+ "id": "34-0018",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,237,664,312) O l a i , Martinus (Helsingius)\n\n![text](27,354,438,425) Se: Helsing, Mårten."
+}

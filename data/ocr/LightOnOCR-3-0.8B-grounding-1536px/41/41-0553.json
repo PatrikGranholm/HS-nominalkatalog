@@ -1,0 +1,16 @@
+{
+ "id": "41-0553",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.61,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](24,112,851,180) S e t t e r l i n d, Bo (1923- poet\n\n![text](26,231,329,287) Se: Taube, Evert"
+}

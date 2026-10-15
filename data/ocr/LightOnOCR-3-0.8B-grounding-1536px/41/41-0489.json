@@ -1,0 +1,16 @@
+{
+ "id": "41-0489",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,15,924,101) $\\mathcal{D}. 582.$\n\n![text](27,248,380,312) Sententia\n\n![text](27,361,907,486) ordinum regni Sveciæ in qvosdam de collegio senatorum 19 Febr. anno 1590 prolata."
+}

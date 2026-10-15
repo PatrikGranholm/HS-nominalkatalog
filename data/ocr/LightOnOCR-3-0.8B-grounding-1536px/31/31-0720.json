@@ -1,0 +1,16 @@
+{
+ "id": "31-0720",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.28,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](5,127,900,212) [M o r i a n, Carl Axel von (1762-1817) överste]\n\n![text](25,235,935,357) Ehrenström, Nils Fredrik (1756-1816) generalfält-tygmästare, kommendant\n\n![text](24,403,822,482) Råd från överste Carl Axel von Morian, 1803\n\n![text](78,524,374,583) i: Autografsaml."
+}

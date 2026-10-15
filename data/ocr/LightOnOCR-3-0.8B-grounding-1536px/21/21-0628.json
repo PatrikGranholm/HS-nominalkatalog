@@ -1,0 +1,16 @@
+{
+ "id": "21-0628",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](64,188,583,267) [ Jordafärder ]\n\n![text](64,307,987,431) Se: Bioerner, E.J.: Fra utfararbuninge. - = F.m. 13-14.\n\n![text](87,437,924,618) \": \" \" \" : Berättelse om de gamla Swears och giothars begräfningssätt. - = F.m. 10."
+}

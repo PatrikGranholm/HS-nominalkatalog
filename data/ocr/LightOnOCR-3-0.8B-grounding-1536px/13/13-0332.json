@@ -1,0 +1,16 @@
+{
+ "id": "13-0332",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,15,959,87) * B. 484.\n\n![text](47,174,826,242) Ferrner, B , kanslråd\n\n![text](44,293,987,719) Handlingar till kanslrådet B. Ferners besvär över rådstugurättens i Norrköping utslag varigenom rådstugurätten förordnat till förmyndare för fru Ferners omyndiga barn av förra giftet med rådmannen Justinus Gartz brukspatronen Fredrik Janke såsom gift med de omyndiges system av rådmannen Gartz första gifte.-1771-72."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0715",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/715",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](39,144,335,210) F ä rS, härad\n\n![text](40,258,926,380) Se: Frosta härad, socknebeskrifningar öfver Fr- och F-s härader.-\n\n![text](244,433,716,496) = Engestr. B.VIII.2.35."
+}

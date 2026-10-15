@@ -1,0 +1,16 @@
+{
+ "id": "30-0254",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,19,930,106) U. 324.\n\n![text](29,244,992,487) Manderström, Christoffer Rutger Ludvig Catalogue raisonné över mina böcker i svenska historien, börjad 1842. Fol. 1 pf."
+}

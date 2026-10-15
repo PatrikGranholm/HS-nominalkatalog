@@ -1,0 +1,16 @@
+{
+ "id": "05-0007",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,203,416,272) B j e l k e , Carl\n\n![text](40,317,941,441) Se: Bjelke,Nils.: Instruction för hans begge söner."
+}

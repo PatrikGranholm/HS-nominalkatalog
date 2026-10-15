@@ -1,0 +1,16 @@
+{
+ "id": "16-0565",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](711,10,979,80) * D.1021:1-6.\n\n![text](42,166,453,237) [ Gustaf III ]\n\n![text](40,287,918,467) Protocoller hållne vid Bouptekningsförrättningen efter högst salig Hans Kongl.Maj:t Gustaf III, År 1792. Jämte bilagor.-"
+}

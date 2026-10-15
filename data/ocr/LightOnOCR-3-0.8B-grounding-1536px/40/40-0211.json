@@ -1,0 +1,16 @@
+{
+ "id": "40-0211",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](757,22,925,96) $\\times$ D. 160.\n\n![title](27,252,301,322) **S a m l i n g**\n\n![text](27,364,990,721) af strödda juridiska handlingar, kungl. bref, resolutioner och förklaringar, kamerala bestämmelser, hofartiklar och gårdsrätter m.m. Afskrifter. (På frampärmen inskriften \"Högwelborne Her Baron Carl Gustaff Flemmingz Book Pro Anno 1677\"."
+}

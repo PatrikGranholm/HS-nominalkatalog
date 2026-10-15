@@ -1,0 +1,16 @@
+{
+ "id": "15-0305",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,133,944,257) Geijerstam, Matilda Beata (Matti) af, f. Benedictsson (1865-1952)\n\n![text](39,332,298,400) [Stauffminnen]\n\n![text](111,481,355,539) i: LA 1: A 42"
+}

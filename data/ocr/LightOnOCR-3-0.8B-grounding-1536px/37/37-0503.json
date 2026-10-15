@@ -1,0 +1,16 @@
+{
+ "id": "37-0503",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,245,810,312) Reuterholm, Esbjörn Christer\n\n![text](31,361,975,484) Se: Uplysning för Svenska folket om ... urtärkisdagen 1769. *D. 957 a."
+}

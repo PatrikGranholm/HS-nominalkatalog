@@ -1,0 +1,16 @@
+{
+ "id": "40-0026",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](612,35,922,96) NS 1984/78 Lamm\n\n![text](66,110,681,181) [S a c h s, Nelly (1891-1970)] [L 90]\n\n![text](64,226,938,341) Greta och Martin Lamms papper rörande Nelly Sachs\n\n![text](64,398,857,463) Se förteckning i realkatalogen: L Sachs"
+}

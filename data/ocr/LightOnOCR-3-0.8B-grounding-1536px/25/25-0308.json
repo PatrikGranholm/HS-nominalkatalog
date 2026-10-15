@@ -1,0 +1,16 @@
+{
+ "id": "25-0308",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](124,134,705,194) Köhler, Gertrud Helena von\n\n![text](126,251,704,309) Se: Charpentier, Gertrud Helena"
+}

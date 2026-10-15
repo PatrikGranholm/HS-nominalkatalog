@@ -1,0 +1,16 @@
+{
+ "id": "11-0003",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.11,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,191,596,262) [ Eberhardt ,Julie]\n\n![text](42,300,942,421) Se: Leopold,C.G.af.: Julie Eberhardt.1786. - i: Vs.128."
+}

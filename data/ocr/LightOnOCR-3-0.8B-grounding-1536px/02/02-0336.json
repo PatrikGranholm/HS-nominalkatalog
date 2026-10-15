@@ -1,0 +1,16 @@
+{
+ "id": "02-0336",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](177,256,327,327) Arboga.\n\n![text](174,362,465,440) F.m.18 n:o 50.\n\n![text](174,476,464,550) F.h.6 avd.117.\n\n![text](174,586,412,657) F.h.4: LXIX"
+}

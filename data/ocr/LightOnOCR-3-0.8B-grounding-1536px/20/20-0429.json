@@ -1,0 +1,16 @@
+{
+ "id": "20-0429",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](162,106,572,171) Huseby (Sthlms län).\n\n![text](164,197,985,336) Se: Husby-Långhundra eller Husby-Lyhundra eller Husby-Ärlinghundra.\n\n![text](162,387,551,453) Huseby(Söderm.län).\n\n![text](164,488,940,553) Se: Husby-Oppunda eller Husby-Rekarne.\n\n![text](162,597,553,667) Huseby(Upsala län).\n\n![text](166,710,552,772) Se: Husby-Sjutolft."
+}

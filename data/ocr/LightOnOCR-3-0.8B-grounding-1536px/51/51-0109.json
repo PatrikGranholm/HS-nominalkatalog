@@ -1,0 +1,16 @@
+{
+ "id": "51-0109",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](157,194,290,271) Visby.\n\n![text](157,299,507,379) F.h.8. avd.48,49.\n\n![text](700,801,872,874) 51 108"
+}

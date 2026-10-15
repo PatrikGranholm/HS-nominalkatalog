@@ -1,0 +1,16 @@
+{
+ "id": "01-0673",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/673",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](818,0,966,69) Vf. 3:4.\n\n![text](48,227,767,419) A l m q v i s t , Carl Jonas Ludvig Epigramme d. 21 juli 1816. - 8:0"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0320",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](53,101,887,170) [R i w e l l, Magdalena Catharina, g. Nyblin]\n\n![text](53,212,925,279) Adlermarck, Carl Magnus (1708-1775) hovrättsråd\n\n![text](53,330,980,561) Inlaga till Södermanlands lagmansrätt 1768 rörande tvist mellan jungfru Greta Sophia Berg och järnvägaren Lars Mellin å ena sidan och uppbördskommissarien Gustaf Nyblin å den andra\n\n![text](111,621,404,675) i: Autografsaml."
+}

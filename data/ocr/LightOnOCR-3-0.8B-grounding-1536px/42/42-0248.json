@@ -1,0 +1,16 @@
+{
+ "id": "42-0248",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](740,55,911,124) L 96:11:1\n\n![text](52,141,761,257) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](52,284,948,348) Ställverket. Novellsamling. [Tr.1921]\n\n![text](54,377,915,487) kap. Toledo, Ställverket, Befrielse. Djami och vattenandarna\n\n![text](54,552,411,607) Ofullst. manuskript"
+}

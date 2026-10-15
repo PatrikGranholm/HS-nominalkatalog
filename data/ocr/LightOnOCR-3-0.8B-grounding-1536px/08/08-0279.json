@@ -1,0 +1,16 @@
+{
+ "id": "08-0279",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/279",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,142,803,269) [C o m e n i u s, Johann Amos (1592-1670)] tj. teolog, pedagog\n\n![text](23,379,970,495) Hodin, J. P., Memorandum om grundandet av ett Come-niusinstitut i Sverige.\n\n![text](209,603,992,718) i: L 120:1 Bil. till brev från J. P. Hodin till Pär Lagerkvist."
+}

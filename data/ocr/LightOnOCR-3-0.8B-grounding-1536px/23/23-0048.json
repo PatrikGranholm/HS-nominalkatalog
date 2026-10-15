@@ -1,0 +1,16 @@
+{
+ "id": "23-0048",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](39,197,472,259) Karl skrona.\n\n![text](40,309,981,481) Läroverkskataloger 1870-80, spr.term. - i: Läroverkskataloger insända af rektorerna. = I. 132."
+}

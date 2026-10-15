@@ -1,0 +1,16 @@
+{
+ "id": "15-0533",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,29,961,106) * D. 843.\n\n![text](46,155,743,221) G j ö r w e l l , Carl Christoffer\n\n![text](44,267,961,332) Svea-Rikes Annaler från år 1719 til år 1761.-"
+}

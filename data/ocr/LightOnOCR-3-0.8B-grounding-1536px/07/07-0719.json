@@ -1,0 +1,16 @@
+{
+ "id": "07-0719",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/719",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](39,184,979,254) Chesnecopherus, Nils, hofkansler.\n\n![text](38,296,962,411) Furstarnes argument om adelens wapen-tiänst.-Afskrift.\n\n![text](224,413,674,475) = Rålamb. 4:0., nr.102."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0259",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,214,344,281) Göteborg\n\n![text](31,321,948,453) Se: Utfall, J.d.ä., Underdåningst memorial ... 1700. Engestr. B.II.2.1. (nr 8-9)."
+}

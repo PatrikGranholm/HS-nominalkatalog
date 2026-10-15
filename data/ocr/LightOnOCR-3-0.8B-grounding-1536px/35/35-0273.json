@@ -1,0 +1,16 @@
+{
+ "id": "35-0273",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](159,258,692,324) Pelarne socken, Kalmar län.\n\n![text](164,364,333,441) F.1.9:4."
+}

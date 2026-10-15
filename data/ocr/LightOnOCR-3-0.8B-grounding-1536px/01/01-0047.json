@@ -1,13 +1,16 @@
 {
  "id": "01-0047",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/47",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 53.75,
+ "temperature": 0.0,
+ "seconds": 3.28,
  "image_size": [
   1536,
   909
  ],
- "text": "![text](50,81,938,195) A c r e l, Olof af (1717-1806) kirurg, generaldir. över alla lasarett\n\n![text](52,252,999,313) Läkarutlåtande rörande Johan Liljencrantz (1730-1815)\n\n![text](105,371,389,425) i: Autografsaml."
+ "text": "![text](50,81,938,194) A c r e l, Olof af (1717-1806) kirurg, generaldir. över alla lasarett\n\n![text](52,251,999,312) Läkarutlåtande rörande Johan Liljencrantz (1730-1815)\n\n![text](106,371,388,424) i: Autografsaml."
 }

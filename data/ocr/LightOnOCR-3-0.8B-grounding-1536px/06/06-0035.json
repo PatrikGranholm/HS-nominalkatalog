@@ -1,0 +1,16 @@
+{
+ "id": "06-0035",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](42,187,914,307) Brahe, Nils, generallöjtnant, riksråd, f.1633, d.1699.\n\n![text](41,303,980,594) Dissertatio de facto inter Dominum Nicolaum Brahe et N. Horns navis praetoriae anglicanae Capitaneum in flumine Thamesi intercedente, cum dictus legatus officis alias bene gesto in Sueciam reverteretur. - 4:0.\n\n![text](225,644,688,707) = Engestr. B.VIII.1.10."
+}

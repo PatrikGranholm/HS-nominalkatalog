@@ -1,0 +1,16 @@
+{
+ "id": "47-0324",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,197,974,264) Thomas, Antoine, romanist, prof. i Paris\n\n![text](28,301,992,429) Koncept till anförande vid sammanträde i Société amicale Gaton Paris i Paris 30/4 1904.\n\n![text](212,481,620,541) Autografer. Franska.\n\n![footer](707,801,879,874) EZE Lb"
+}

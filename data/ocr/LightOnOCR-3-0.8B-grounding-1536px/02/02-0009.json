@@ -1,0 +1,16 @@
+{
+ "id": "02-0009",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](88,137,781,257) Anckarhielm, Martin Thyssen (1657) amiral\n\n![text](88,307,298,371) Kvitto 1649\n\n![text](147,427,442,483) i: Autografsaml."
+}

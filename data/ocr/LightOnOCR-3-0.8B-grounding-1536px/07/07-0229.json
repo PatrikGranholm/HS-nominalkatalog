@@ -1,0 +1,16 @@
+{
+ "id": "07-0229",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](56,139,650,207) [Carlsson, C., inspektor]\n\n![text](53,239,944,360) Eckstedt, Elias von (1766-1814) överstelöjtnant, landshövding\n\n![text](53,416,985,588) Anhållan om resepass för inspektor C. Carlsson med hustru och ett barn samt för drängen Jonas Svensman med hustru och ett barn, 1813\n\n![text](112,648,407,702) i: Autografsaml."
+}

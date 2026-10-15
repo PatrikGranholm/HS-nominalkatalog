@@ -1,0 +1,16 @@
+{
+ "id": "09-0029",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](777,34,912,101) M. 235\n\n![text](49,148,504,212) Dahlbeck, Erik\n\n![text](48,257,891,384) Bref till Sundell från Florens, dat. 28 Maj 1830. - Orig. 4:0. 16 s."
+}

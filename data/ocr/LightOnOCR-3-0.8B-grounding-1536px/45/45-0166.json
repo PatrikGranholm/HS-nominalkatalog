@@ -1,0 +1,16 @@
+{
+ "id": "45-0166",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](678,61,920,122) SgA:Bonnier 1\n\n![text](102,171,607,237) S t r i n d b e r g, August\n\n![text](101,287,549,350) Ett drömspel. Orig.-ms.\n\n![page_number](701,804,875,884) 45 164"
+}

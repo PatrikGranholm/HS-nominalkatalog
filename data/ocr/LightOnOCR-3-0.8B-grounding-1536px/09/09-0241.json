@@ -1,0 +1,16 @@
+{
+ "id": "09-0241",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](790,39,938,104) B. 299.\n\n![text](38,156,490,216) Dal , Nils Hufwedson\n\n![text](39,264,996,441) Concepter til förtekningen på Kongl.stadgar, förordningar och resolutioner ang. politie- och oeconomie ärenden.- Inl. til Archivum 1729."
+}

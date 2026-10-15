@@ -1,0 +1,16 @@
+{
+ "id": "03-0603",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,229,632,292) Benzelius, Erik d.ä.\n\n![text](38,339,979,528) E- B d.ä., E- B- d.y., och Gustaf Benzelstier- nas brefväxling merendels endast med lärde. - 4:0. Orig.\n\n![text](264,570,694,637) = Engestr. C.VI.1.10."
+}

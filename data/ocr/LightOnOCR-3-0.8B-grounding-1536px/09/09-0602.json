@@ -1,0 +1,16 @@
+{
+ "id": "09-0602",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](46,107,906,284) D e l a G a r d i e, Adam Carl (1664-1721) generellöjtnant, lands- hövding\n\n![text](48,341,961,400) Resepass för handelsmannen Hindrich Stamike, 1718\n\n![text](106,457,403,511) i: Autografsaml."
+}

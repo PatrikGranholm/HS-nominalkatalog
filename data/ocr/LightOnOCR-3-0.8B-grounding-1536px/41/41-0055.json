@@ -1,0 +1,16 @@
+{
+ "id": "41-0055",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](783,19,948,100) $\\text{xD. 715.}$\n\n![text](25,248,583,312) Schmedeman, Johan\n\n![text](26,362,972,425) Drottning Ulrica Eleonora Konungzliga härkomst ...\n\n![image](462,827,537,949) black circular stamp with vertical line"
+}

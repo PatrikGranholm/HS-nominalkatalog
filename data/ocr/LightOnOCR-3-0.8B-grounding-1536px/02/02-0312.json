@@ -1,0 +1,16 @@
+{
+ "id": "02-0312",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](81,98,994,212) Appelbom, Anders (1652-1721) amiral, pres. i amiralitetsrätten\n\n![text](84,267,994,452) Inlaga till Åbo hovrätt 1711 rörande återkallandet av den till rätten insända reservationsskriften\n\n![text](144,507,439,563) i: Autografsaml."
+}

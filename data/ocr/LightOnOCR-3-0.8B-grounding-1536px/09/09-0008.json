@@ -1,0 +1,16 @@
+{
+ "id": "09-0008",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](40,189,275,260) Dagbok\n\n![text](42,303,877,429) över min resa til Lappmarken 1780. - 4:o. Se: Swartz, 01. = M. 205."
+}

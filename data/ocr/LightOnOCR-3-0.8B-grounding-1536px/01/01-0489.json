@@ -1,0 +1,16 @@
+{
+ "id": "01-0489",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,204,787,274) [ Ahn felt, Paul Gabriel (1803-1862) ]\n\n![text](56,384,665,444) Schönbeck, H. O., Anteckningar om A.\n\n![text](272,492,614,564) I: I. 68:1, bl. 34."
+}

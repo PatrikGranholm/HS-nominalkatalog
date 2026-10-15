@@ -1,0 +1,16 @@
+{
+ "id": "16-0495",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,161,581,227) Gustaf II Adolf\n\n![text](45,274,740,342) Carl IX:s Regementz Tijdh. Afskr.\n\n![text](228,354,679,421) = Rålamb. Fol., nr.78."
+}

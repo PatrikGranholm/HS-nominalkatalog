@@ -1,0 +1,16 @@
+{
+ "id": "38-0483",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](762,19,942,98) *D. 1089.\n\n![text](25,244,461,309) Rosenblad, M\n\n![text](26,354,941,477) Svensk-norska handlingar, från Excellensen M. Rosenblads sterbhus."
+}

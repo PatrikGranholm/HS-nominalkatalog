@@ -1,0 +1,16 @@
+{
+ "id": "09-0081",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](646,62,893,123) i: L.13:ld:1\n\n![text](55,222,938,354) [Dahlgren, Barthold] (1772–1848) brukspatron\n\n![text](51,397,953,519) Vid B.Dahlgrens graf. [F.A.Dahlgrens fader.] 8:0. 4 bl."
+}

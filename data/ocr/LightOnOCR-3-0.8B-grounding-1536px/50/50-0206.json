@@ -1,0 +1,16 @@
+{
+ "id": "50-0206",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](37,242,471,314) Verelius, Olof\n\n![text](38,357,712,429) Se: Thorsteins saga Vikingssonar.\n\n![text](687,413,799,487) Fe 26\n\n![text](833,234,1000,321) [Övers.]\n\n![text](698,801,872,883) 50 205 05"
+}

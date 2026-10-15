@@ -1,0 +1,16 @@
+{
+ "id": "07-0559",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,157,922,274) Cederström, Jakob (1782-1857) general-major, pres. i kammarkoll.\n\n![text](51,328,755,386) Topografisk beskrivning med skiss 1806\n\n![text](108,444,402,497) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0052",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](42,142,655,218) Gahm Persson, S. L.\n\n![text](40,254,981,399) Några små anmerkningar öfwer Jönkiöpings lähn. Orig.\n\n![text](81,376,942,511) i: Gahm Persson, S. L.: Saml. om Småland och Öland 2, Nr. 2. i: = M. 102:2."
+}

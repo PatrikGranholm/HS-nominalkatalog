@@ -1,0 +1,16 @@
+{
+ "id": "47-0401",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,244,514,311) Thunborg, Bened.\n\n![text](24,357,984,483) Se: Fremling, M.: Annotatiuncula quædam circa logicam Wallerii ... P. 17.\n\n![text](703,803,875,876) 00b 2b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0379",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/379",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](25,202,900,330) [Blom, Isaac Reinhold, justitieråd, (1762-1826).]\n\n![text](42,366,694,487) Handling ang. Blom. Se: Autografsaml. Bellman."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0455",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](40,202,439,277) Armérullor\n\n![text](40,324,368,387) m. m. 1704-1709,\n\n![text](162,382,942,503) i : Friesendorff, C.G.v.: Anteckningar och anekdoter om ceremonieler"
+}

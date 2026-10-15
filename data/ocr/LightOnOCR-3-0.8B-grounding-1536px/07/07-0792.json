@@ -1,0 +1,16 @@
+{
+ "id": "07-0792",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/792",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](672,61,846,127) L 96:30:4\n\n![text](45,140,936,267) [C h u r c h i l l, Winston Leonard Spencer (1874-1965)]\n\n![text](61,289,363,348) Siwertz, Sigfrid\n\n![text](61,403,511,462) Tal vid nobelfesten 1953\n\n![text](63,518,396,575) 13 blad maskinskr."
+}

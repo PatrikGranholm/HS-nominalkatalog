@@ -1,0 +1,16 @@
+{
+ "id": "11-0503",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.82,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,161,799,232) E k e b l a d , Christopher Johansson\n\n![text](41,272,961,405) Sånger, dels på svenska, dels på tyska. 1629-1651. - 8:0. Orig.\n\n![text](162,451,590,515) = Engestr. C.VI.1.13."
+}

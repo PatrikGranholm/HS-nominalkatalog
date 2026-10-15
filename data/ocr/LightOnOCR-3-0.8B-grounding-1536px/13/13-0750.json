@@ -1,0 +1,16 @@
+{
+ "id": "13-0750",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/750",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](33,121,704,175) Folcher, Zacharias, hovauditör\n\n![text](35,230,942,344) Inlaga till hovrätten ang. frk. Sophia Rothlöbens besittande till 3/4 av Melby hemman, 1727\n\n![text](90,404,386,458) i: Autografsaml."
+}

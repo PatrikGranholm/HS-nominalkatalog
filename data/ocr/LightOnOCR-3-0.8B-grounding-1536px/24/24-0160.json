@@ -1,0 +1,16 @@
+{
+ "id": "24-0160",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,193,382,264) Kongsberg\n\n![text](27,306,947,432) Se: Plommenfeldt, C.A., Kongsbergs silferverk uti Norrige. X.296 b."
+}

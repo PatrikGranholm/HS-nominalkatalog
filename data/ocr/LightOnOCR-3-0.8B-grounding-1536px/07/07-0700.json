@@ -1,0 +1,16 @@
+{
+ "id": "07-0700",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.36,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](768,17,916,87) B. 955.\n\n![title](37,174,679,242) Charta sigillata\n\n![text](35,291,999,581) Kongl. Maj:ts förordning för dess Cancellie, huru de som åtnjuta någon särdeles benådning ...borde gifva uti anledning af sidsta Riksdags bewillning för charta sigillata. - 4:o. 5 bl. 11 mars 1687."
+}

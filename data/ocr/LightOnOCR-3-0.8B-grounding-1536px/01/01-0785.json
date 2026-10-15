@@ -1,0 +1,16 @@
+{
+ "id": "01-0785",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/785",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.23,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](201,258,631,327) Alva socken, Gotl. län.\n\n![text](199,369,488,443) F.1.9:3 bl.95."
+}

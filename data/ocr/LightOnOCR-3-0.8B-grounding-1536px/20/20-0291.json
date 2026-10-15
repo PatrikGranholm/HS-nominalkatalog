@@ -1,0 +1,16 @@
+{
+ "id": "20-0291",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,64,405,127) Honnbaergh\n\n![list](51,177,401,237)\n- källan med runor.\n\n![text](49,289,509,348) Ahnlund, Nils, excerpter.\n\n![text](105,399,293,462) i: L 69:60"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0204",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](614,39,918,107) Vp 11e:1971/72:2\n\n![text](57,151,640,217) B a r g u m , Johan (1943- )\n\n![text](58,269,746,326) Som smart. Musik: Henrik Otto Donner.\n\n![text](57,379,990,443) Pjäshäfte Stadsteatern spelåret 1971/72. [Duplic.]"
+}

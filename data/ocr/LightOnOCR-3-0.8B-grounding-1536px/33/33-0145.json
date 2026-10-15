@@ -1,0 +1,16 @@
+{
+ "id": "33-0145",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](738,77,909,157) 0. 44 a.\n\n![text](25,248,583,314) N o r d e n f a l k , Johan\n\n![text](27,351,954,538) Collectio quæstionum quas ad examen 14/6 1814 respondendas proposuere domini lectores ... Liten 8:o. Skinnband."
+}

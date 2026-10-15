@@ -1,0 +1,16 @@
+{
+ "id": "29-0315",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](676,25,832,90) Ep. L 35\n\n![text](46,139,885,252) Lundgren, Helemit Mildhog exp.- sekreter i K.M. Kansli\n\n![text](48,277,996,339) Brev från olika personer (4 st.från 4 brevskrivare)\n\n![text](47,367,627,427) Se förteckning i real katalogen\n\n![text](28,764,254,829) Acc. 1971/82"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0510",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](20,134,938,234) F u c h s, Rutger (1682-1753) generalmajor, över-stathallare\n\n![text](25,298,177,357) Autograf\n\n![text](81,414,379,471) i: Autografaml."
+}

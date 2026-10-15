@@ -1,0 +1,16 @@
+{
+ "id": "05-0767",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/767",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  984
+ ],
+ "text": "![text](29,97,278,154) Borgare\n\n![list](31,196,493,257)\n- adel. Statistik o. dyl.\n\n![text](29,305,492,362) Ahnlund, Nils, excerpter.\n\n![text](82,407,257,467) i: L 69:6"
+}

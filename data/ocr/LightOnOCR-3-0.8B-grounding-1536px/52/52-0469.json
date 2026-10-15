@@ -1,0 +1,16 @@
+{
+ "id": "52-0469",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/469",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.77,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](774,23,903,81) V r 61\n\n![title](20,120,286,182) [Örebro]\n\n![text](16,230,985,461) Hallman, A. & Elmgren, W., Förr och nu eller en En småstads mysterier. Berättelse af XC. Häfte 2-4, Sthlm 1868. Nyckelroman från Örebro med de rätta namnen inskrivna. 3 h.\n\n![footer](62,867,204,927) 1963/41\n\n![page_number](694,818,866,888) 69b 75"
+}

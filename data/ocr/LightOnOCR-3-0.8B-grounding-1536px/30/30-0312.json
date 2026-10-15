@@ -1,0 +1,16 @@
+{
+ "id": "30-0312",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](799,19,950,99) A. 196.\n\n![text](26,244,754,321) Manuale exemplorum\n\n![text](27,350,909,436) Handskr. från 1300-talet. Perg. 1 vol. 8:o."
+}

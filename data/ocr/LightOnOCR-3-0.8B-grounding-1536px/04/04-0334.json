@@ -1,0 +1,16 @@
+{
+ "id": "04-0334",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](42,217,961,287) Bergstrandska släkten från Sala.\n\n![text](44,336,964,514) Se: Anteckningar, Biografiska,... över Bergstrandska... Follkjernska släkterna. i: H.36."
+}

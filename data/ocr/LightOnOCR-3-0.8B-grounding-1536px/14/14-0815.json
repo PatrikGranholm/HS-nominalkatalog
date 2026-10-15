@@ -1,0 +1,16 @@
+{
+ "id": "14-0815",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/815",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](37,187,477,262) F ö r t e e k n i n g\n\n![text](40,300,977,424) öfver Sv.konungarne ifrån k.Alrich till k. Christian II. (I ett ex. af Ol.Petri Krönika).\n\n![text](224,472,652,540) = Engestr. B.III.1.3."
+}

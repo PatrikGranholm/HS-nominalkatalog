@@ -1,0 +1,16 @@
+{
+ "id": "06-1073",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1073",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](38,203,696,269) Böcker, Lars, sekreterare\n\n![text](39,317,918,383) Bref till Ol. Rudbeck d.ä. - 4:0. Afskr.\n\n![text](181,431,633,493) = Engestr. B.VIII.2.9."
+}

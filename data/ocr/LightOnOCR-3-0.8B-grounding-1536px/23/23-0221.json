@@ -1,0 +1,16 @@
+{
+ "id": "23-0221",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](605,39,911,109) Vp 11e:1979/80:5\n\n![text](48,151,483,213) Kempinski, Tom\n\n![text](50,264,999,383) 07.00. nollsjunollnoll e en underhållning i två akt er. Övers.: Kåre Santesson.\n\n![text](48,436,981,503) Pjäshäfte Stadsteatern spelåret 1979/80. [Duplic.]\n\n![image](457,833,530,957) black circular hole with vertical white stripe"
+}

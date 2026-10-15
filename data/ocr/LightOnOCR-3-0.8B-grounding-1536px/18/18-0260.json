@@ -1,0 +1,16 @@
+{
+ "id": "18-0260",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](777,17,970,97) * A. 522.\n\n![text](44,167,319,230) Handbok\n\n![text](47,277,967,409) ther vthi är författadt, huruledes Gudstienisten ... tr.1608. Handskr. tillägg.- 4:0."
+}

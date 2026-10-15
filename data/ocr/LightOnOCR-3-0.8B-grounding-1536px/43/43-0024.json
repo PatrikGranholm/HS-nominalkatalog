@@ -1,0 +1,16 @@
+{
+ "id": "43-0024",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](51,121,298,178) Slottet\n\n![text](51,232,901,347) i Stockholm. G. Vasas tid ff. byggnadsarbeten, underhåll.\n\n![text](52,410,512,468) Ahnlund, Nils, excerpter.\n\n![text](107,522,275,583) i: L 69:1\n\n![page_number](701,803,870,878) 43 022"
+}

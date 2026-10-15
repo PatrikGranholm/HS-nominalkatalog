@@ -1,13 +1,16 @@
 {
  "id": "01-0032",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/32",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 38.29,
+ "temperature": 0.0,
+ "seconds": 3.62,
  "image_size": [
   1536,
   905
  ],
- "text": "![text](53,74,884,195) A c h r e l i u s, Ericus Danielis (1604-1670), professor i medicin i Åbo\n\n![text](54,247,270,304) 2 autografer\n\n![text](107,363,390,420) i: Autografaml."
+ "text": "![text](53,75,883,193) A c h r e l i u s, Ericus Danielis (1604-1670), professor i medicin i Åbo\n\n![text](54,247,270,303) 2 autografer\n\n![text](107,364,390,419) i: Autografaml."
 }

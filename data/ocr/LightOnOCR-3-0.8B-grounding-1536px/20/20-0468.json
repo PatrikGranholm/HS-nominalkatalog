@@ -1,0 +1,16 @@
+{
+ "id": "20-0468",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](38,192,268,271) [ H v e n ]\n\n![text](38,311,937,380) Se: Falkman, L.B.: Om ön Hveen.- = M. 115.\n\n![text](57,390,914,516) \": Danica. Varia. III ... Om Hween mellem Sielandt oc Schaane ... - = K. 23."
+}

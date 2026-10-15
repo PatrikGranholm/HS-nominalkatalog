@@ -1,0 +1,16 @@
+{
+ "id": "20-0089",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](39,189,657,261) Holmberg, bokhandlare\n\n![text](40,304,942,437) Se: Tryckfrihet. Handlingar i tryckfrihets- mål 1802. - = U. 78."
+}

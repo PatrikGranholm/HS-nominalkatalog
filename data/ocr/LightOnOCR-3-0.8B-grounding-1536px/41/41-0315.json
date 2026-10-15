@@ -1,0 +1,16 @@
+{
+ "id": "41-0315",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,241,727,320) [S c h w a r t z , Salomon Alfons]\n\n![text](27,358,418,431) Tal öfver S-. 1855.\n\n![text](109,461,999,547) i: Ekström, K.P., Minnesord ... 4:o. I. 19."
+}

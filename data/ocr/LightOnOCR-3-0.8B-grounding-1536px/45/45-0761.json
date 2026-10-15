@@ -1,0 +1,16 @@
+{
+ "id": "45-0761",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/761",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](760,33,948,101) H. s. 12.\n\n![text](28,242,341,319) [Stålarm]\n\n![text](27,362,988,491) Anteckningar rörande adl. ätten Stålarm N:o 32. 4:0.\n\n![page_number](707,797,879,874) 852 57"
+}

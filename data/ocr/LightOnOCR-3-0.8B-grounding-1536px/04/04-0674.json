@@ -1,0 +1,16 @@
+{
+ "id": "04-0674",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/674",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](837,23,966,95) A. 11.\n\n![text](44,170,394,242) Birgitta.\n\n![text](43,287,983,921) Regula sancti salvatoris in prima persona, bl. 12-24; Regula sancti Augustini episcopi bl. 25-28; Addiciones domini prioris patri ad regulam salvatoris bl.28-39; ... constitutio Watzstenensis qualiter diùmum officium et festa seu solemnitates debent obseruari in monasterio bl.43-59. Declaraciones dominorum de nuceria cardinalis...bl.59-62. - Vadstena-handskr. från 1400-talet. - Perg. Fol. 1 Vol. Även MfH 291 (neg.) \" 292 (pos.)"
+}

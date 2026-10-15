@@ -1,0 +1,16 @@
+{
+ "id": "32-0003",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](842,29,952,103) M. 9.\n\n![text](29,247,649,313) M ü e l e n , Baptista van der\n\n![text](31,362,999,655) Descriptio qvinque profectionum quas ... instituit B- v- d- M. ... in varia per ordinem loca totius Europæ ... 1565-1582. Collata ad Theatrum mundi Abrahami Ortelii. (Dedik.ex. till Kej-sar Rudolph 1587.) Tv. 4:o. 66+ 123 sid."
+}

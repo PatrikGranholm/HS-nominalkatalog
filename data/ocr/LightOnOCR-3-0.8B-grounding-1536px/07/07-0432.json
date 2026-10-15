@@ -1,0 +1,16 @@
+{
+ "id": "07-0432",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](48,162,959,279) Cedergren, Pehr Wilhelm (1823-1896) verk-mästare, marinmålare\n\n![text](46,333,941,508) \"Från Hafvet. Hällsning till nuvarande korvetten Eugenie vid firandet af hennes Worldsomsegling för 25 år sedan\". Diktmanuskript. 1878. 2 s.\n\n![text](104,566,400,618) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0226",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](726,70,917,132) L 107:39:4\n\n![text](58,183,768,358) B r e c h t, Eugen Berthold Friedrich (1898-1956) tysk författare, regissör\n\n![text](58,407,954,532) Herr Puntila und sein Knecht Matti. Drama. Översättning av Alf Henrikson. (Kopia.)"
+}

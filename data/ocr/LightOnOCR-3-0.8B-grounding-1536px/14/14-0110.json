@@ -1,0 +1,16 @@
+{
+ "id": "14-0110",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,104,874,217) F r e d e n h e i m, Carl Fredrik (1748-1803) kansliråd, överintendent\n\n![text](37,277,949,336) \"Om Grefwar och grefwestånd i Swea och Gotha rike\n\n![text](35,390,968,454) Se: Fredenheim, C.F.: \"Om Riddarhuset i Stockholm\""
+}

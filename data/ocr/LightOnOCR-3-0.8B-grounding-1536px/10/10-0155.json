@@ -1,0 +1,16 @@
+{
+ "id": "10-0155",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,157,594,231) \"D o p - a t t e s t e n\".\n\n![text](44,272,920,397) Comedie i en act. Övers. Orig.är av L. B. Picard. -\n\n![text](166,394,946,521) i: Samling av teaterpjäser i översättning. = Vp. 11."
+}

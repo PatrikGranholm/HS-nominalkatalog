@@ -1,0 +1,16 @@
+{
+ "id": "02-0725",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,136,970,203) A s p l u n d, Karl (1890-1978) förf., prof.\n\n![text](24,314,990,486) Anteckningar om konst (mycket om miniatyrer); - Förteckning över och beskrivning av miniatyrer; - Förteckning över ägare av miniatyrmålningar m.m.\n\n![text](118,600,398,654) i: L 111:32:1-2"
+}

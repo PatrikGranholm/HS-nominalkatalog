@@ -1,0 +1,16 @@
+{
+ "id": "23-0027",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](744,53,881,113) L 135 n\n\n![text](24,158,433,224) [Karlfeldt, Erik Axel]\n\n![text](19,274,897,339) K a r l f e l d t : Fridolins poesi, uppl. 1914\n\n![text](21,388,911,503) Dedikationsex. från förf. till Doktor E. Wikner. Instoppat kort med tack från Gerda Karlfeldt."
+}

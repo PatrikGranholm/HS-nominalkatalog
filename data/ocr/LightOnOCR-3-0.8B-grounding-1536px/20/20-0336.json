@@ -1,0 +1,16 @@
+{
+ "id": "20-0336",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](672,68,875,133) L.19:3s:5.\n\n![text](44,224,774,292) Hugo, Victor (1802–1885) fr.förf.\n\n![text](44,339,794,406) Voltaire (af Victor Hugo). Fol. 8 bl."
+}

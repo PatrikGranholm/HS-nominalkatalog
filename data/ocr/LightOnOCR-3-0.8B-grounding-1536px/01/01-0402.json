@@ -1,0 +1,16 @@
+{
+ "id": "01-0402",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](35,175,718,247) Agonsperger, Valthisar\n\n![text](37,289,609,357) Se : Valthisar Agonsperger."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0510",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](790,27,980,98) Vt. 25:1.\n\n![text](39,194,369,267) [ Karl XII ]\n\n![text](38,307,939,437) In numisma Caroli Principis hereditarii Sveciae. - 1 bl. Fol. Pergm."
+}

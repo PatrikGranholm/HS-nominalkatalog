@@ -1,0 +1,16 @@
+{
+ "id": "48-0492",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](790,15,954,94) *D. 500.\n\n![title](27,242,548,306) # Underrättelse\n\n![text](29,357,996,595) En kårtt underrättelse om stormächtige Herres och Förstes Gustav Ericssons ... härliga aflidande med the märkvärigheter, som derwid förelupo. Åhr 1560.\n\n![page_number](707,807,875,880) L6b 8b"
+}

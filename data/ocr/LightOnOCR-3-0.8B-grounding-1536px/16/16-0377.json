@@ -1,0 +1,16 @@
+{
+ "id": "16-0377",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](822,34,970,103) Vu. 39.\n\n![text](48,177,972,359) Guillaume de Loris & Jean de Meung Le Romant de la Rose.- 1 Vol. Bred Fol."
+}

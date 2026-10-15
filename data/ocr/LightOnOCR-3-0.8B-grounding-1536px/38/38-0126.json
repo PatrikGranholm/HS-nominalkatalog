@@ -1,0 +1,16 @@
+{
+ "id": "38-0126",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,254,464,319) Riksarkivet\n\n![text](27,364,970,606) Regestanteckningar från R A, af K.H.Karlsson B.2 a) Perg-brf 1421-1549; b) Papp-brf 1421-1520; c) H 14 a; d) J 5,6,7; e) Utter, Collectanea Genealogica."
+}

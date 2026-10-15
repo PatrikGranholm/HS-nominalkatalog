@@ -1,0 +1,16 @@
+{
+ "id": "24-0176",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](49,70,631,139) Konsthantverkare\n\n![text](51,186,494,247) fr. Gustav Vasas tid ff.\n\n![text](50,297,512,364) Ahnlund, Nils, excerpter.\n\n![text](105,412,275,475) i: L 69:4"
+}

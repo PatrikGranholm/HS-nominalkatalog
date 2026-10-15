@@ -1,0 +1,16 @@
+{
+ "id": "45-0586",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/586",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](761,22,929,106) $\\text{xD. 265.}$\n\n![text](27,247,752,322) $\\text{Strumpebands-orden}$\n\n![text](28,354,866,437) $\\text{Strumpebandsordens statuter. Öfvers. 4:o.}$\n\n![text](704,802,876,879) $\\text{45 584}$"
+}

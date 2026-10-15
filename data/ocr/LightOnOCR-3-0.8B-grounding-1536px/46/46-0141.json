@@ -1,0 +1,16 @@
+{
+ "id": "46-0141",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](740,16,946,96) i: Vo. 49.\n\n![title](24,242,709,312) Svenska Bokgillet\n\n![text](27,355,985,598) Inbjudning till bildande af S- B-, dat. Stockholm d. 6 dec. 1847, undert. af L. Manderström, Ahlstrand, Klemming, Stephens o. Westin. Fol. 2 bl.\n\n![page_number](707,800,877,872) 041 96"
+}

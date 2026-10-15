@@ -1,0 +1,16 @@
+{
+ "id": "13-0815",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/815",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](800,35,948,106) U. 234.\n\n![text](49,184,405,244) Fornander\n\n![text](48,297,990,467) Catalogus i sammandrag öfwer Det Kongl.Bibliotheket På Lust Slottet Drottningholm. - 1 Vol. Fol."
+}

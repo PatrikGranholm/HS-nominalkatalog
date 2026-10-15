@@ -1,0 +1,16 @@
+{
+ "id": "22-0203",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,36,941,101) S. 138.\n\n![title](40,210,640,272) Kaleidakustikon\n\n![text](39,324,979,566) Musikaliskt tidsfördriv för piano forte spelare varigenom mer än 214 millioner valser kunna sammansättas. - 16:0 fordral innehållande 11 gånger 21 små kort med musikknoter."
+}

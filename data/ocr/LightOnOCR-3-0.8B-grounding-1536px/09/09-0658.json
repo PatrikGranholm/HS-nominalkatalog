@@ -1,0 +1,16 @@
+{
+ "id": "09-0658",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/658",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](777,36,940,105) I.d. 12.\n\n![text](46,201,999,329) [De la Gardie, Magnus Gabriel, Grefve Rikskansl. (1622-86).]\n\n![text](43,376,940,616) Handlingar rörande rikskanslären M- G- D- : Vindiciae veritatis; En kärt enfaldig remonstration; Förhörsakten med Berghjelm m.m. - Afskrift. Fol."
+}

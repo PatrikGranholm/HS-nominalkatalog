@@ -1,0 +1,16 @@
+{
+ "id": "17-0137",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](748,10,959,90) * F.m. 48.\n\n![text](38,154,557,229) G yn t h e r , S W\n\n![text](38,273,470,340) Blekinge fornminnen.-"
+}

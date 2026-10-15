@@ -1,0 +1,16 @@
+{
+ "id": "28-0566",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](162,254,372,324) Linköping.\n\n![text](161,357,634,436) F.h.7. avd.2,7,8,32-49.\n\n![text](161,474,654,551) F.m.30 bl.1,2,3,6-7,4-5."
+}

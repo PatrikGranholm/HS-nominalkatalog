@@ -1,0 +1,16 @@
+{
+ "id": "36-0397",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](25,141,383,311) P o s t, Ingrid von Om samvetsfrihet.\n\n![text](155,371,381,429) i: L 41:85:2"
+}

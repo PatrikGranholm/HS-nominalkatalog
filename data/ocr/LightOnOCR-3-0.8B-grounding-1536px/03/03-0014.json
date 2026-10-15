@@ -1,0 +1,16 @@
+{
+ "id": "03-0014",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](26,131,653,198) [B a c k m a n, An Cath, g. Broms]\n\n![text](24,237,821,299) Essen, Gustaf Johan von (1700-1774) överste\n\n![text](25,355,950,589) Inlaga till kungl hovrätten med besvär över domen i rådhusrätten 22 febr. 1766 emellan lärftkrämaren Broms borgenärer och hans änka An. Cath. Backman, 1767\n\n![text](80,642,375,697) i: Autografsaml."
+}

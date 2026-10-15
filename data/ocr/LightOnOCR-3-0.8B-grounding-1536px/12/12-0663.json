@@ -1,0 +1,16 @@
+{
+ "id": "12-0663",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/663",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,137,805,211) [E u g é n i e, sv. prinsessa (1830-1889)]\n\n![text](24,316,974,438) Hagen, Ellen, Oförgätliga somrar hos prinsessan Eugénie.\n\n![text](153,544,638,609) i: L 87:8 (Barndomsminnen)"
+}

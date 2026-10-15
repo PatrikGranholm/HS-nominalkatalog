@@ -1,0 +1,16 @@
+{
+ "id": "43-0221",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,242,999,417) Somelius, Carl Gustaf, universitetsbibliotekarie i Lund f.1726, d.1800.\n\n![text](26,421,994,541) Excerpter i svenska historien och kyrkohistorien. Fol.\n\n![text](190,587,557,656) Engestr. C.V.1.29.\n\n![text](711,806,881,880) 022 37"
+}

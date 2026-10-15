@@ -1,0 +1,16 @@
+{
+ "id": "06-1081",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1081",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](712,18,983,92) * D.185:1-10.\n\n![text](40,150,312,212) Böckman\n\n![text](40,260,940,387) Acta publica m.m. från Gustaf I - Fredrik I. (1526 ). Afskr. - 4:o. 10 Vol."
+}

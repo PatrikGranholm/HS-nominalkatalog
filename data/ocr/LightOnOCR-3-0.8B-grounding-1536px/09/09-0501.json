@@ -1,0 +1,16 @@
+{
+ "id": "09-0501",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](718,22,925,94) i: N. 79.\n\n![text](44,185,702,256) D a t u s , Augustinus, Senensis\n\n![text](45,301,942,427) Isagogicus libellus pro conficiendis epistolis et orationibus. - Fol. 189-209."
+}

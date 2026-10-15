@@ -1,0 +1,16 @@
+{
+ "id": "48-0444",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](825,13,954,92) x. 68.\n\n![text](22,240,764,312) Ulrika Eleonora d.y.\n\n![text](24,356,969,484) Aurum potabile. Quatre recept choisifs. 1 vol. 4:0.\n\n![text](703,806,874,881) Cbb 87"
+}

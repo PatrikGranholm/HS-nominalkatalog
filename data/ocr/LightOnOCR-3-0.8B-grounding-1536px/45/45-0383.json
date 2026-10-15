@@ -1,0 +1,16 @@
+{
+ "id": "45-0383",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](72,70,372,179) STRINDBERG\n\n![header](637,0,1000,179) SgKB 2002/49 pf\n\n![text](71,237,535,372) Stjernskrift, Ms.\n\n![text](74,364,905,529) Uversats ämnad för En BleoBok.\n\n![page_number](707,801,881,884) 45 381"
+}

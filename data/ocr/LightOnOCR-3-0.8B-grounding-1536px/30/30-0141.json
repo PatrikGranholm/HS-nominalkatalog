@@ -1,0 +1,16 @@
+{
+ "id": "30-0141",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](100,122,546,247) [Malmberg, Görandräng]\n\n![text](100,319,967,436) Geijer, Bengt Reinhold (1758-1815) bergmästare, överdir.\n\n![text](100,439,916,555) Intyg för Anders Fredrik Rosenborg och Göran Malmberg, 1785\n\n![text](174,640,467,693) i: Autografsaml."
+}

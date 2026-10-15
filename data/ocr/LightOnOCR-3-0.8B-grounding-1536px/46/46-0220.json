@@ -1,0 +1,16 @@
+{
+ "id": "46-0220",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](581,33,905,101) Vp 11e:1977/78:13\n\n![text](60,142,589,209) S v e t t i g a T i g e r n\n\n![text](59,257,959,374) Kabaré av Margareta Garpe, Börje Lindström , Per Lysander m fl\n\n![text](60,433,993,497) Pjäshäfte Stadsteatern spelåret 1977/78. [Duplic.]\n\n![text](701,804,872,881) 8LZ 9b"
+}

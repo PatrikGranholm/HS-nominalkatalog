@@ -1,0 +1,16 @@
+{
+ "id": "09-0019",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,146,620,217) Dahl , professor\n\n![text](40,261,961,383) Se: Sidren, Jonas., Tacksägelse vid hans död.- i: Vt.128."
+}

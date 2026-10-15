@@ -1,13 +1,16 @@
 {
  "id": "01-0029",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/29",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 15.28,
+ "temperature": 0.0,
+ "seconds": 2.35,
  "image_size": [
   1536,
   908
  ],
- "text": "![text](45,154,757,224) A c h a r i u s, Laurentius (ägare)\n\n![text](48,269,597,340) Se : Koralbok..... S.117."
+ "text": "![text](44,152,757,224) A c h a r i u s, Laurentius (ägare)\n\n![text](47,267,596,340) Se : Koralbok..... S.117."
 }

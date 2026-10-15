@@ -1,0 +1,16 @@
+{
+ "id": "21-0281",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/281",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](688,58,862,124) I j 12:28\n\n![text](79,170,857,287) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](81,317,829,462) \"Öfversättningar af Bibelen och dithörde anmärkningar.\" 13 s."
+}

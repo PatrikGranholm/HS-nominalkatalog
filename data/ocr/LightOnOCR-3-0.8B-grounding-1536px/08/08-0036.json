@@ -1,0 +1,16 @@
+{
+ "id": "08-0036",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](544,31,848,106) Vp 11d:1972/73:5\n\n![text](83,148,718,269) Claesson, Stig (1928- ) förf., konstnär\n\n![text](83,327,346,387) Drottning Jag.\n\n![text](83,480,906,553) Pjäshäfte Dramaten spelåret 1972/73. [Dupl.]\n\n![image](464,820,536,938) circular hole with vertical black stripe"
+}

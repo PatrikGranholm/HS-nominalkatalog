@@ -1,0 +1,16 @@
+{
+ "id": "28-0685",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/685",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,34,929,110) X. 297.\n\n![title](27,253,262,322) Liwijn\n\n![text](29,366,992,602) Relation öfwer Wäsmanne Lands Järn Bergslager, så Sölfwer som Koppar och Järngrufvor ... uti Sahl. Pedher Jönssons Berghmästardömme pro Anno 1656 ... fol."
+}

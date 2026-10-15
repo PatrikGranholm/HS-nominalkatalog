@@ -1,0 +1,16 @@
+{
+ "id": "05-0363",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](42,219,392,287) Block, M. G.\n\n![text](43,335,920,571) Christelige och välmente tanckar öfver jemförelsen... emellan Carl XII och store af Sverige och Alexander then store af Macedonien. Af en trogen Patriot.\n\n![text](207,618,692,681) = Rålamb. s. Fol., nr. 98."
+}

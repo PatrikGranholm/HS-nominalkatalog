@@ -1,0 +1,16 @@
+{
+ "id": "20-0718",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/718",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,221,383,294) Höjentorp\n\n![text](25,331,990,464) Kungl. brev 17 mars 1685 ang. Höjentorps kungsgård.\n\n![text](129,497,679,574) Engestr. B.II.1.12.(nr 46)."
+}

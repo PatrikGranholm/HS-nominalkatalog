@@ -1,0 +1,16 @@
+{
+ "id": "48-0327",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](803,11,970,102) $^x$A. 739.\n\n![text](25,241,542,309) Törning, Christian\n\n![text](24,351,931,480) Enfaldig predikan på den 14:e söndagen efter Trinitatis (20 aug.) 1730. I häfte 4:o.\n\n![footer](707,803,877,875) 97C 8b"
+}

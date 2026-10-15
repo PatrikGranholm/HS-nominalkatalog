@@ -1,0 +1,16 @@
+{
+ "id": "23-0028",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.37,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](783,60,878,119) L 202\n\n![text](124,170,911,230) [ K a r l f e l d t , Erik Axel (1864-1931) ]\n\n![text](122,288,907,347) Pärmar med tidningsurklipp, 23 st., 1895-1983.\n\n![text](122,403,945,464) OBS! Den kronologiska ordningen börjar iärm 3.\n\n![text](126,477,642,531) Pärm 1=1912, 1914, 1919 & 1924\n\n![text](126,548,538,603) Pärm 2=1919, 1924 - 1927"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0909",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/909",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](22,133,728,222) [Burgmeister, Susanna, piga]\n\n![text](19,250,729,329) Fleming, Herman (dp 1690-1769) överste\n\n![text](15,366,981,716) Förteckning över dem som 1729 följer med till Finland: fru Margareta Oxenstierna, frk. Lotta Fleming, frk. Catarina Fleming, pigan Magdalena Dandanell, Sara Horner, huspigan Maria Bengtsdotter, pigan Susanna Burgmeister, drängen Wilhelm Schait, gossen Anders Ersson.\n\n![text](70,769,366,830) i: Autografsaml."
+}

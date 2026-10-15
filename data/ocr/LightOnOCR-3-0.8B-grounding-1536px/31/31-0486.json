@@ -1,0 +1,16 @@
+{
+ "id": "31-0486",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](724,48,898,118) L 113:1:9\n\n![text](50,153,851,277) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](53,322,707,398) Sömnlös. Roman. 316 bl. [Tr. 1937.]\n\n![text](53,423,518,482) Maskinskr. Blå pappärmar."
+}

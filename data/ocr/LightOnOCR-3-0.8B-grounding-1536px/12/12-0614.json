@@ -1,0 +1,16 @@
+{
+ "id": "12-0614",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](69,128,483,202) [von Essen, Siri]\n\n![text](70,244,888,309) Intyg och recensioner 1891-1903. Avskrifter.\n\n![text](127,358,517,424) i: SgKB: SMIRNOFF, 3."
+}

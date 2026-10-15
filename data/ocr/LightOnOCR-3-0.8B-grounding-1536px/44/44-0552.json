@@ -1,0 +1,16 @@
+{
+ "id": "44-0552",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/552",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,235,585,304) Stockholm län\n\n![text](27,352,992,480) Se: Gyllenborg; Rapport om Stockholms Höfdinge- döme. 1771. X. 980.\n\n![text](700,801,872,880) 44 549"
+}

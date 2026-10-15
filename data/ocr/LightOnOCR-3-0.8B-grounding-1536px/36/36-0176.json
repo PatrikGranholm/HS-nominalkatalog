@@ -1,0 +1,16 @@
+{
+ "id": "36-0176",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](25,252,407,321) Plinius, C\n\n![text](31,364,994,487) Se: Milich, J., Scholia in secundum Caii Plinii Librum a M. 1530 prelecta. Va. 22."
+}

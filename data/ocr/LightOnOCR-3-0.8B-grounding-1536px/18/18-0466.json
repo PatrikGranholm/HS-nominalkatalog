@@ -1,0 +1,16 @@
+{
+ "id": "18-0466",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,193,485,261) Hasselhun, E\n\n![text](49,302,972,424) Se: Predikningar, Tre, 1690,1695 och 1724 ... = A. 640."
+}

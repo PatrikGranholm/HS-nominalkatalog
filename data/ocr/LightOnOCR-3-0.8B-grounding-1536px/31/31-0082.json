@@ -1,0 +1,16 @@
+{
+ "id": "31-0082",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,252,182,316) Melk\n\n![text](29,366,377,428) Missale für Melk.\n\n![text](29,442,338,509) Se: Missale ...\n\n![list](803,437,953,518)\nA. 174."
+}

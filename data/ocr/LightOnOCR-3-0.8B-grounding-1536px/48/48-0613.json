@@ -1,0 +1,16 @@
+{
+ "id": "48-0613",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.99,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](20,239,662,311) Upsala kyrkomöte\n\n![text](22,354,940,476) Nicolaus Bothniensis, Relation om U. c. 1593. Afskr.\n\n![text](227,518,637,596) Rålamb. 4:o N:o 133.\n\n![text](707,801,879,875) 48 612"
+}

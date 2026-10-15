@@ -1,0 +1,16 @@
+{
+ "id": "21-0404",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](29,229,342,296) Johan III\n\n![text](29,336,977,524) Kon. Johans bref til grefve [namnet ej utsatt] om hertig Carls enöje öfwer konungens giffermål med drottning Gunnil, 10 febr. 1585.\n\n![text](132,561,681,638) Engestr. B.I.1.11. (nr 24)."
+}

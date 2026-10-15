@@ -1,0 +1,16 @@
+{
+ "id": "01-0657",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/657",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](770,51,879,113) L 175\n\n![text](77,133,876,276) A l m q u i s t, Carl Gustaf (1768-1846) Krigskommissarie\n\n![text](83,364,491,436) Efterlämnade papper.\n\n![text](81,448,998,606) Se förteckning i realkatalogen: Hammarskjöld \"Övriga arkivbildare\" Pärm 13"
+}

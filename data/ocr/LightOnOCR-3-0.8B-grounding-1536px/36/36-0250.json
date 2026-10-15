@@ -1,0 +1,16 @@
+{
+ "id": "36-0250",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,17,950,101) x. 263.\n\n![text](25,247,545,313) Polhem, Christopher\n\n![text](26,359,914,483) Mekaniske frågor och resolutioner. Fol. Avskrift."
+}

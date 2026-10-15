@@ -1,0 +1,16 @@
+{
+ "id": "19-0582",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/582",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](157,261,650,330) Hille socken, Gävleb.län.\n\n![text](157,372,325,447) F.1.9:5."
+}

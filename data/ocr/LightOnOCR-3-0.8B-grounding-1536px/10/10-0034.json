@@ -1,0 +1,16 @@
+{
+ "id": "10-0034",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/34",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,195,496,264) Dijkman, Petter\n\n![text](40,311,996,434) Observationer över Svenska och Götha penninge-räkningen...\n\n![text](140,479,568,546) = Rålamb. 4:0, nr.62."
+}

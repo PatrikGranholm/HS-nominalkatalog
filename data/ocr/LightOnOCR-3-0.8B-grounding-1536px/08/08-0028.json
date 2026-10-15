@@ -1,0 +1,16 @@
+{
+ "id": "08-0028",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](42,152,457,227) [C i v i l r ä t t ]\n\n![text](41,270,944,390) Se: Skytte, J.: Explicatio juris civilis sue- tici. -\n\n![text](205,441,635,507) = Engestr. B. IX. 2. 20."
+}

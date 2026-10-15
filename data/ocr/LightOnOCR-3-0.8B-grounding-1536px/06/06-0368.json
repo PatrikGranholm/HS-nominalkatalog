@@ -1,0 +1,16 @@
+{
+ "id": "06-0368",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](792,24,974,92) F.1. 4. α\n\n![text](40,196,476,257) Brenner, Elia\n\n![text](40,311,963,483) Gamble monumenter i Stoor-förstendömet Finnlandh affrijtade anno 1671 och 1672 aff Elia Brennero Ostrobothniensi."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0109",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](48,200,360,267) Jämtland\n\n![text](46,309,985,603) Se: Tirén, O.: Folksägner, folklekar, gåtor, ordspråk från södra Jämtland.- i: Hyltén-Cavallius, G. O.: Svenska folksägner och folkseder. - Fol. = V.s. 7:1:3."
+}

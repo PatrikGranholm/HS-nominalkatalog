@@ -1,0 +1,16 @@
+{
+ "id": "06-0680",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/680",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](761,24,918,94) Ib 68:4\n\n![text](81,129,966,207) Brunius, Carl Georg (1792–1869)\n\n![text](82,248,677,322) Examensbetyg, fullmagter m.m."
+}

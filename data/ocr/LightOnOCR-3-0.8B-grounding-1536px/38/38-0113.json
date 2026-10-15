@@ -1,0 +1,16 @@
+{
+ "id": "38-0113",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![title](70,117,211,183) R i g a\n\n![text](72,229,700,290) 1937 aug. Hösbjör och Bergen 1942.\n\n![text](72,344,534,404) Ahnlund, Nils, excerpter.\n\n![text](130,456,316,518) i: L 69:69"
+}

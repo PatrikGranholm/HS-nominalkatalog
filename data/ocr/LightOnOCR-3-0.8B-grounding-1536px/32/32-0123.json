@@ -1,0 +1,16 @@
+{
+ "id": "32-0123",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,240,733,319) Mynt, mål och vikt\n\n![text](27,359,955,488) Om de fläste Europeiske staters mynt, mål och vigt. 4:0.\n\n![text](211,532,600,599) Engestr. C.XV.1.11."
+}

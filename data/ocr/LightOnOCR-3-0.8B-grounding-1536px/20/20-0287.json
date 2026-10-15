@@ -1,0 +1,16 @@
+{
+ "id": "20-0287",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/287",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](712,0,999,62) efter A.247:Wien\n\n![text](62,227,291,284) Homilie\n\n![text](61,397,940,518) Svensk homilie ur Cod. Vindob. 13,013. Fotografisk kopia."
+}

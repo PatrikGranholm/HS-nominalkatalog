@@ -1,0 +1,16 @@
+{
+ "id": "19-0651",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/651",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](572,62,877,135) Vp 11e:1983/84:6\n\n![text](56,177,360,244) H j e l m , Fred\n\n![text](56,287,946,359) Se: Olsson, Sigvard (1936- ). Vi ses i Athen."
+}

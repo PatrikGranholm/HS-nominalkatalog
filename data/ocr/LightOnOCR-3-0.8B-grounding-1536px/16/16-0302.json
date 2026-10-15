@@ -1,0 +1,16 @@
+{
+ "id": "16-0302",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](57,129,598,202) [Gråberg, Hans, sjöman]\n\n![text](57,241,929,362) Drake, Anders von (1682-1744) underståthållare, pres. i kommerskoll.\n\n![text](56,419,969,591) Resepass för skepparen Johan Nieman och sjömännen Lars Jönsson, Mats Hanssen, Hans Gråberg och Rasmus Hanssen, 1734\n\n![text](115,649,411,704) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0872",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/872",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,163,558,227) B u r e , Johan Thomasson\n\n![text](45,271,574,337) Adulruna Rediviva. Afskr.\n\n![text](146,384,698,452) = Rålamb. s. Fol., nr. 127."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0084",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.61,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![page_number](777,32,878,101) If 25\n\n![text](22,135,987,252) [Frankenfeldt, Helga Elvira, g. Stuxberg (1851-1919)]\n\n![text](20,311,264,366) Larsson, Carl\n\n![text](20,361,999,648) Grattlaschjonn. Helga Frankenfeldt gratuleras på sin födelsedag den 20 juni 1881. Kymmendö. Fol. 8 s. Akvareller och teckningar av Carl Larsson samt namnteckningar av bl.a. August Strindberg och förebilderna till en del av gestalterna i Hemsöborna."
+}

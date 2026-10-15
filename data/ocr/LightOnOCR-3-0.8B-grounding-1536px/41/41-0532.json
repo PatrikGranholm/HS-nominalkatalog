@@ -1,0 +1,16 @@
+{
+ "id": "41-0532",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](122,128,287,181) Sermones\n\n![text](122,230,491,361) $\\tilde{a}ven$ se: Predikosamling"
+}

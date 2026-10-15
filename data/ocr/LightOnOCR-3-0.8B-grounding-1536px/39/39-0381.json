@@ -1,0 +1,16 @@
+{
+ "id": "39-0381",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/381",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](31,255,487,318) Rålamb, Johannes\n\n![text](30,364,916,491) Brevis institutio gallicæ et italicæ linguarum. Orig.\n\n![text](196,527,604,598) Rålamb. Fol. N:o 83."
+}

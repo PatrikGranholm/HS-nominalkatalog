@@ -1,0 +1,16 @@
+{
+ "id": "03-0248",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](812,3,975,129) J.b. 11a.\n\n![text](51,234,398,292) Barr, Knut August\n\n![text](51,406,942,577) Manuskript till föreläsningsserie om Bellman 1929. [Ligger till grund för B:s \"Bellman\", Sthm 1930, men innehåller material utöver trycket.]\n\n![text](51,681,190,751) 1949/18.\n\n![page_number](14,918,38,960) √"
+}

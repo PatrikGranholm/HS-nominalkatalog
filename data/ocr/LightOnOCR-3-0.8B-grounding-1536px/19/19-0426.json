@@ -1,0 +1,16 @@
+{
+ "id": "19-0426",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](787,22,916,92) X. 28.\n\n![text](37,162,851,227) Herbarium (Efter Hendrik Smid)\n\n![text](38,279,961,460) Läkiärebook af Olaus Martini, Hushållsbok, Någre läkedommar, Några recepter.- Afskr. af Nicol.Magni Wermelandus 1630.- 1 Vol. 4:0."
+}

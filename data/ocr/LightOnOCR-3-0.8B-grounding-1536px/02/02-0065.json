@@ -1,13 +1,16 @@
 {
  "id": "02-0065",
  "canvas": "https://digitalt.kb.se/dark-17804839/canvas/65",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 46.7,
+ "temperature": 0.0,
+ "seconds": 5.64,
  "image_size": [
   1536,
   905
  ],
- "text": "![header](596,21,901,94) Vp 11d:1974/75:2\n\n![text](118,135,807,256) Andersson, Claes (1937- ) förf.\n\n![text](118,311,822,375) Familjen eller Blindbock. Familjespel.\n\n![text](114,477,934,551) Pjäshäfte Dramaten spelåret 1974/75. [Dupl.]"
+ "text": "![header](596,22,900,92) Vp 11d:1974/75:2\n\n![text](118,133,807,254) Andersson, Claes (1937- ) förf.\n\n![text](118,310,822,372) Familjen eller Blindbock. Familjespel.\n\n![text](114,477,933,549) Pjäshäfte Dramaten spelåret 1974/75. [Dupl.]\n\n![image](462,824,533,942) black circular stamp with vertical white line"
 }

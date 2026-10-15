@@ -1,0 +1,16 @@
+{
+ "id": "41-0048",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.62,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](674,13,963,79) Kempes autogr.\n\n![text](44,241,926,368) Schlippenbach, Christopher Carl (1624–1660)\n\n![text](44,413,996,544) Ang. traktamente för Georg Olofsson Ennerberg(?) 3/24 maj 1660."
+}

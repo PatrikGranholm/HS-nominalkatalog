@@ -1,0 +1,16 @@
+{
+ "id": "05-0361",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](709,39,896,106) X. 503 a.\n\n![text](40,177,575,247) B l o c k , Magnus Gabriel\n\n![text](41,292,859,417) Bearbetning av J. Spencers afhandling om vidunder. - Orig. l konv. Fol."
+}

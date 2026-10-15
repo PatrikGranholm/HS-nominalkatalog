@@ -1,0 +1,16 @@
+{
+ "id": "34-0134",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  953
+ ],
+ "text": "![page_number](831,48,937,118) Vs 23\n\n![text](57,159,489,217) Oluffson, Harald\n\n![text](57,268,692,327) Harald Oluffsons wise-bok. 1572-73"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0450",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](724,17,968,90) A.987a (nr 29)\n\n![text](46,251,998,314) Gezelius, Johannes d. y. (1647-1718)\n\n![text](46,429,962,541) Notae ad observationes has, ut volunt, pufendorfianas, in catechesin."
+}

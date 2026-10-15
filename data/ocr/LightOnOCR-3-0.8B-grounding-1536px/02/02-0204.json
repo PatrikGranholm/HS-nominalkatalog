@@ -1,0 +1,16 @@
+{
+ "id": "02-0204",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,225,916,421) Anna Fickesdotter (Bylou) [Övers.] Se: Klosterläsning. A. 3"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0219",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,26,950,99) Vs. 127.\n\n![text](27,254,300,320) S a m l i n g\n\n![text](27,362,996,484) af verser, utförd af Charlotta Westman i slutet af 1840-talet. 4:0."
+}

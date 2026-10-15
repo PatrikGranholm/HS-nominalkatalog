@@ -1,0 +1,16 @@
+{
+ "id": "08-0267",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](38,172,534,240) Columbus, Samuel\n\n![text](38,286,268,345) Hans lefnad\n\n![text](203,343,979,407) i: Bjurbäck.: Biographier etc. 1, s. 33. - I. 6:1\n\n![image](464,831,537,950) circular black stamp with vertical white stripe"
+}

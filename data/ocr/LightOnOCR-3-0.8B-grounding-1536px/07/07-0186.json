@@ -1,0 +1,16 @@
+{
+ "id": "07-0186",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](51,122,905,240) C a r l é n, Johan Gabriel (1814-1875) jurist, förf.\n\n![text](48,296,903,411) Självbiografisk uppsats skriven med egen hand. 2 s.\n\n![text](105,471,401,528) i: Autografsaml."
+}

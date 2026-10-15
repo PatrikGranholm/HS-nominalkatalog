@@ -1,0 +1,16 @@
+{
+ "id": "08-0402",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](57,90,890,222) [C r e u t z, Gustaf Filip (1731-1785) greve, diplomat, skald]\n\n![text](57,269,833,336) Benjamin Franklin och Gustaf Filip Creutz.\n\n![text](55,386,518,450) Ahnlund, Nils, excerpter.\n\n![text](111,499,669,566) i: L 69:115:Franklin, Benjamin"
+}

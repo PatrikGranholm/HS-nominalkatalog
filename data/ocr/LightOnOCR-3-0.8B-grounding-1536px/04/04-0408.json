@@ -1,0 +1,16 @@
+{
+ "id": "04-0408",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.71,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![title](44,168,831,240) Bernhard av Clairvaux\n\n![text](47,285,618,347) Tänkelsebok (Meditationes).\n\n![text](129,334,988,460) i: Bernhard av Clairvaux: Om gudeligt leverne, bl.95-113. - A.9.\n\n![text](129,474,968,539) \": Klosterläsning, 3, bl.93-116. - A 27.\n\n![text](129,554,968,619) \": Jöns Buddes bok, bl.109-125. - A.58."
+}

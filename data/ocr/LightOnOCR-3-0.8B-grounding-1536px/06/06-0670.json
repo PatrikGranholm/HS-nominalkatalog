@@ -1,0 +1,16 @@
+{
+ "id": "06-0670",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/670",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,117,801,188) [Brunfeldt, Jonas, postinspektör]\n\n![text](42,230,823,299) Ehrensvan, Martin (1714-1765) landshövding\n\n![text](41,351,988,691) Lagmansrättens i Västernorrland utslag i den av Torps socken tingsrätt i Medelpad dömda sak mellan Samuel Samuelsson, Gertrud och Märta Samuelsdöttrar samt postinspektoren Jonas Brunfeldt å ena sidan och Eskil Samuelsson å den andra, ang. en skuld för bärgat hö\n\n![text](98,751,392,804) i: Autografsaml."
+}

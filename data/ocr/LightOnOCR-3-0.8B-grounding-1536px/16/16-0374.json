@@ -1,0 +1,16 @@
+{
+ "id": "16-0374",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](812,45,983,122) Vp. 188.\n\n![text](43,183,740,262) G u i l l a r d , Nicolas François\n\n![text](41,301,981,429) Oedip i Athen. Lyrisk tragedie i 3 acter. Öf- vers. af C.G.Nordforss. - 4:0. 52 s."
+}

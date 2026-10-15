@@ -1,0 +1,16 @@
+{
+ "id": "16-0294",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/294",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](38,157,350,233) [ Gruvor ]\n\n![text](37,274,957,397) Se: Fredenheim, C.F.: Brev om grufvorna. - = X.305:1-2.\n\n![text](37,392,488,633) Se: Bergsbruk.- \": Falu gruva.- \": Sala silvergruva.- \": Västra Silfberg.-"
+}

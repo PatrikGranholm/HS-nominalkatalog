@@ -1,0 +1,16 @@
+{
+ "id": "25-0305",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](162,246,674,311) Kärnbo socken, Söderm.län.\n\n![text](159,354,533,428) F.h.6. avd.48,107.\n\n![text](162,471,329,539) F.1.9:2.\n\n![text](159,584,328,654) F.1.5:2."
+}

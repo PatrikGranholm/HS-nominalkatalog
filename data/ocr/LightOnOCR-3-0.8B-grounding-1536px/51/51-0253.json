@@ -1,0 +1,16 @@
+{
+ "id": "51-0253",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](89,118,580,172) Voltemat, Johan Albrecht\n\n![text](87,230,561,284) Friherrebrev 27/12 1778\n\n![text](87,341,729,402) i: Sköldebrevssamlingen, skåp 2\n\n![text](697,804,870,877) 252 LS"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0563",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,157,187,227) B o k .\n\n![text](40,272,574,344) Fru Elins bok.= D. 3."
+}

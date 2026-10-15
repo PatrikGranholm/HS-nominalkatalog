@@ -1,0 +1,16 @@
+{
+ "id": "27-0101",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](861,22,970,92) M 314\n\n![text](40,147,801,266) Laurin, Carl Johan Oscar (1813-1853) tonsättare, skolman\n\n![text](40,321,948,497) Dagbok under resan från Stockholm till Rio de Janeiro [20/10] år 1852 [-13/5 1853]. 1 vol. fol. 73 s."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0756",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/756",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](60,120,622,192) Delpierre, F. N.\n\n![text](62,234,215,292) Autograf\n\n![text](116,349,414,409) i: Autografaml."
+}

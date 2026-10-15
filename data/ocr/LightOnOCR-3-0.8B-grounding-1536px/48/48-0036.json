@@ -1,0 +1,16 @@
+{
+ "id": "48-0036",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,235,434,301) Trawman, Joh.\n\n![text](24,344,999,421) Regiæ majestatis regniq. Sveciæ senatores. 1645.\n\n![text](207,461,738,533) Engestr. B.I.1.1.(N:o 74).\n\n![text](24,575,256,650) [Annat ex.]\n\n![text](207,692,756,762) Engestr. B.I.2.11.(N:o 32)."
+}

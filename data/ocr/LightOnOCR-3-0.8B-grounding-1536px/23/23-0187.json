@@ -1,0 +1,16 @@
+{
+ "id": "23-0187",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](707,16,953,86) i: V.s. 143.\n\n![text](35,203,655,272) K e l l g r e n , Johan Henrik\n\n![text](35,316,988,562) [Verser av K-.] Mina löjen.- Anacreontisk ode.- La nouvelle création ... trad. par De Santi.- Jordens skapelse. Saga ... 1790. - Den nya skapelsen eller inbildningens verld.-\n\n![image](463,833,536,953) black circle with vertical white line inside"
+}

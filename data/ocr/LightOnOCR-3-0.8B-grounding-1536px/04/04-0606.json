@@ -1,0 +1,16 @@
+{
+ "id": "04-0606",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](49,130,938,199) [Billberg, Immanuel (1799-1845) med. dr.]\n\n![text](48,240,972,354) Billberg, Gustaf Johan (1772-1844) kammarrättsråd, naturforskare\n\n![text](48,415,919,529) Anhållan om resepass för sig och sonen Immanuel Billberg 1825\n\n![text](104,588,400,641) i: Autografsaml."
+}

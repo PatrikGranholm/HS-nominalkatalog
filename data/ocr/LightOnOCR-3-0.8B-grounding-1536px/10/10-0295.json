@@ -1,0 +1,16 @@
+{
+ "id": "10-0295",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](48,98,962,217) [D u b b e, Jacob (1769-1844) affärsman, assessor, överdykerikommissarie]\n\n![text](46,243,841,360) Juridiska dokument, affärshandlingar o.dyl. rörande Herrar Dubbe et Hägg\n\n![text](279,443,450,500) i: L 97:5"
+}

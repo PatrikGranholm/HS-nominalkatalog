@@ -1,0 +1,16 @@
+{
+ "id": "33-0498",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](35,41,937,117) 3. Ep.N.5:1-5.\n\n![text](37,240,851,311) N y s t r ö m, Johan Fredrik (1855-1918)\n\n![text](42,357,281,419) 928 brev....\n\n![list](79,442,385,506)\n4. Biographica.\n\n![list](77,498,549,567)\n5. Div.tryck, P.M. m.m.\n\n![image](462,806,534,931) black circle with vertical gray line inside"
+}

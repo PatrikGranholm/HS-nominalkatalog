@@ -1,0 +1,16 @@
+{
+ "id": "43-0069",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](518,38,890,102) SgKB: SMIRNOFF, 1-11\n\n![text](72,151,486,211) Smirnoff, Karin\n\n![text](71,257,964,382) Brev och anteckningar rörande fadern August Strindberg, modern Siri von Essen samt syskonen.\n\n![page_number](711,801,883,877) 890 43"
+}

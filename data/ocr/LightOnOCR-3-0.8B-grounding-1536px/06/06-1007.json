@@ -1,0 +1,16 @@
+{
+ "id": "06-1007",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1007",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.86,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,173,805,259) B å å t h - H o l m b e r g , Cecilia\n\n![text](44,293,479,367) Se: Holmberg, C. B å å t h"
+}

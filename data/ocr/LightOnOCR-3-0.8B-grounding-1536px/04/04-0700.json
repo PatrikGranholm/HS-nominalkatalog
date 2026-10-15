@@ -1,0 +1,16 @@
+{
+ "id": "04-0700",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](848,31,979,106) A. 73.\n\n![text](38,193,366,264) Birgitta.\n\n![text](40,309,916,429) Vita et miraculae beatae Birgitte. - Perg. 1 Vol. Fol."
+}

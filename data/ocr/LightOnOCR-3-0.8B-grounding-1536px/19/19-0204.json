@@ -1,0 +1,16 @@
+{
+ "id": "19-0204",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,135,898,250) Heidenstam, Verner von (1859-1940) förf.\n\n![text](164,307,896,481) Diktmanuskript: Den sofvaende systern. 1889, i: Autografsaml."
+}

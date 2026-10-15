@@ -1,0 +1,16 @@
+{
+ "id": "28-0417",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,252,426,322) Lindesberg\n\n![text](25,362,781,435) Läroverkskataloger 1888-93. spr.term.\n\n![text](109,479,999,603) i: Läroverkskataloger insända af rektorerna. I. 132."
+}

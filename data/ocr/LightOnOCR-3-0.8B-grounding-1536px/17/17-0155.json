@@ -1,0 +1,16 @@
+{
+ "id": "17-0155",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](22,224,379,289) Gårdrätt\n\n![text](20,327,909,461) Konung Eriks [XIV] gårdrätt, gifven 1561 i Westerås.\n\n![text](207,494,799,574) Engestr. B.I.1.2. (nr 18-19)."
+}

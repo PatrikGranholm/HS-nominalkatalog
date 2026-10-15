@@ -1,0 +1,16 @@
+{
+ "id": "14-0303",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](37,157,392,222) Fries, Elias\n\n![text](37,269,960,509) Småanteckningar på E-F-s föreläsningar vårterminen 1846. Av O. Eneroth ? - i: Eneroth, O.: Bihang till Svensk Pomona. = X. 657."
+}

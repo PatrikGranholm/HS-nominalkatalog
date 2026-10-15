@@ -1,0 +1,16 @@
+{
+ "id": "22-0399",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,172,514,242) Carl X Gustaf\n\n![text](37,284,977,410) Dagbok (på lat.) öfver sin utländska resa 1638. 4:0. (Afskr.)\n\n![text](160,406,569,472) = Engestr. B.I.2.25."
+}

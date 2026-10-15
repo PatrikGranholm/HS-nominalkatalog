@@ -1,0 +1,16 @@
+{
+ "id": "03-0323",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.25,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](581,41,885,109) Vp 11e:1986/87:4\n\n![text](62,152,698,217) Beckett, Samuel (1906–1989)\n\n![text](61,262,994,386) I VÄNTAN PÅ GODOT. Övers.: Lill-Inger och Göran O. Eriksson.\n\n![text](61,438,992,564) Pjäshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]"
+}

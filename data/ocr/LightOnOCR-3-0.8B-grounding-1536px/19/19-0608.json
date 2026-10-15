@@ -1,0 +1,16 @@
+{
+ "id": "19-0608",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](44,161,360,227) H i r'å s k r å\n\n![text](44,274,966,394) En samling af hirdskrå, gårsätter och hamn- skrå. - 4:0. Afskr. fr. 1600-talet.\n\n![text](230,445,638,509) = Engestr. B.IX.2.3."
+}

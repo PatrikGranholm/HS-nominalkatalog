@@ -1,0 +1,16 @@
+{
+ "id": "29-0119",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](59,234,320,324) Lovén, N\n\n![text](166,414,747,487) Se: Den förste April... 1872\n\n![text](735,497,991,575) V.p. 11 b 31"
+}

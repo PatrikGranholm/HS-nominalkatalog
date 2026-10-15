@@ -1,0 +1,16 @@
+{
+ "id": "48-0425",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,240,888,311) de U l l o a , Antonio (spansk amiral)\n\n![text](25,362,155,424) 1 brev\n\n![text](87,471,992,596) i: Brev till drottning Lovisa Ulrika. D. 934, 934 a.\n\n![text](703,801,875,874) bzb 8b"
+}

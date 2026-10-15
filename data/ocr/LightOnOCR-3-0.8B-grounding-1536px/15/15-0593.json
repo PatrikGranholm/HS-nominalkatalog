@@ -1,0 +1,16 @@
+{
+ "id": "15-0593",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](42,162,655,234) Glacéhandskarne,\n\n![text](44,280,511,342) komedi i l akt. - Fol.\n\n![text](81,334,718,404) Se: Bayard, J.F.A. = Vp. 111."
+}

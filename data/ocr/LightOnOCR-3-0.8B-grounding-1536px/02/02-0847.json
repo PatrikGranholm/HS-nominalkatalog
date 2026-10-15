@@ -1,0 +1,16 @@
+{
+ "id": "02-0847",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/847",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,137,838,202) A u l a e v i l l, Peter (1610-1665) rådman\n\n![text](55,250,854,369) Rekommendation till resepass för stud. Axel Aulaevill och Anders Löfman, odat.\n\n![text](111,425,409,479) i: Autografsaml."
+}

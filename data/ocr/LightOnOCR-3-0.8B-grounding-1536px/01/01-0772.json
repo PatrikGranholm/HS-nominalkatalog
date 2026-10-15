@@ -1,0 +1,16 @@
+{
+ "id": "01-0772",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/772",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](33,217,553,287) Alströmer, Patrik\n\n![text](30,331,977,511) Se : Bellman, C.M.: Ceremonielle vid Parentation.... af Janke Jensen. Dedik. till baron P- A- 1779. - Fol."
+}

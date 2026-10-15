@@ -1,0 +1,16 @@
+{
+ "id": "02-0010",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,195,704,261) A n c k a r k l o u, Carl Gustaf\n\n![text](42,311,942,490) Antecknings - och ritnings-bok under läro- tiden som sjökonstapel och de första sjökom- menderingarna, 1728. o. f. - Orig.\n\n![text](288,536,901,603) i: Rålamb. saml. 4:o, nr 152."
+}

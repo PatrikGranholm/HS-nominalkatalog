@@ -1,0 +1,16 @@
+{
+ "id": "02-0594",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/594",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,18,938,83) I.a 25.\n\n![text](40,210,914,392) Arwidsson, Adolph Ivar, (1791-1858) Mina lefnadshändelser[ - 1823], Orig. 4:0."
+}

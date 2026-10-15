@@ -1,0 +1,16 @@
+{
+ "id": "30-0232",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  922
+ ],
+ "text": "![header](542,45,872,106) Vp 11d:1993/94:5\n\n![text](88,155,442,212) M a m e t , David\n\n![text](88,262,662,331) Oleanna. Övers.: Ulla Åberg.\n\n![text](90,547,928,665) [Dramatens pjäsexemplar spelåret 1993/94. Duplic. Se realkatalogen!]"
+}

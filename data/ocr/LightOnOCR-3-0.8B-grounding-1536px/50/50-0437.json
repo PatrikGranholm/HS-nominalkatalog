@@ -1,0 +1,16 @@
+{
+ "id": "50-0437",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](796,13,944,96) x. 378.\n\n![text](24,241,786,307) Vetenskapsakademien\n\n![text](22,354,942,479) Vetenskapsakads berättelse till K. M:jt ang. bränvinsämnen ... 1775 ... 1 pf. fol.\n\n![page_number](709,801,883,876) 936 05"
+}

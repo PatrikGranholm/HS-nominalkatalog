@@ -1,0 +1,16 @@
+{
+ "id": "11-0550",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,164,918,304) Ekeblad, Claes Julius, landshöfding f.1742, d.1808.\n\n![text](42,298,938,430) Bref till Riksrådet Claes Ekeblad d.y. 1757-59. - 4:o. Orig.\n\n![text](162,477,609,541) = Engestr. C.XVII.1.5."
+}

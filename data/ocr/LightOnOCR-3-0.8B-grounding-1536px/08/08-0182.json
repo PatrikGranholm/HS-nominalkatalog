@@ -1,0 +1,16 @@
+{
+ "id": "08-0182",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](831,39,961,111) P. 14.\n\n![text](42,165,354,232) Collegia\n\n![text](42,270,962,455) logica, metaphysica et theologica. Handskrift från 1600-talets slut. - 4:0. Innehåller flera förf."
+}

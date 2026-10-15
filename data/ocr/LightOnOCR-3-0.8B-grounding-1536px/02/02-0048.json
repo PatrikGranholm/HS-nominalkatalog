@@ -1,0 +1,16 @@
+{
+ "id": "02-0048",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](654,58,899,123) L.19:3s:1-2.\n\n![text](48,222,920,290) A n d e r s e n, Hans Christian (1805-1875)\n\n![text](49,341,923,457) Historier. - En historia från de jutländska sandåsarna."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0260",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](768,11,916,77) X. 424.\n\n![text](41,165,475,229) Heldenhjelm\n\n![text](42,276,979,397) Afhandling om ängs-skötsel, ladugård och åkerbruk. Afskrift från 1700-talet."
+}

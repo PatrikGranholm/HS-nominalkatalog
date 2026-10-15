@@ -1,0 +1,16 @@
+{
+ "id": "49-0143",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](51,212,957,344) [Wahlström, Johan Gustaf] (1822-1906) kyrkoherde\n\n![text](51,392,994,571) Se: Wahlström, L., Ur Lydia Wahlströms papper, 1. Biographica. L.38:1:a-c.\n\n![text](712,804,885,879) LbL 6b"
+}

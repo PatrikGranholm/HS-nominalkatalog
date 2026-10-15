@@ -1,0 +1,16 @@
+{
+ "id": "31-0733",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/733",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](16,234,494,324) [M o r n a y , Johan de]\n\n![text](27,363,926,491) Bref till J. d.M. fr. N. Gyllenstierna 1589, fr. Erik Sparre m.fl. Orig.\n\n![text](252,531,662,600) Rålamb. Fol. N:o 18."
+}

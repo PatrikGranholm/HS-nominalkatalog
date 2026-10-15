@@ -1,0 +1,16 @@
+{
+ "id": "06-0826",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/826",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,142,890,252) Bungencrona, Carl Gustaf (1747-1795) riddarhussekr.\n\n![text](38,313,892,431) Dokument över statsminister Lars von Engeström 1791\n\n![text](95,487,390,540) i: Autografaml."
+}

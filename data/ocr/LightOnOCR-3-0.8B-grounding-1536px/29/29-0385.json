@@ -1,0 +1,16 @@
+{
+ "id": "29-0385",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](101,146,770,222) [Lundström, Adolph, betjänt]\n\n![text](98,266,957,388) Armfelt, Hedvig Ulrika, f. De la Gardie (1761-1832)\n\n![text](94,440,858,562) Anhållan om resepass för betjänten Adolph Lundström 1831\n\n![text](151,622,448,679) i: Autografsaml."
+}

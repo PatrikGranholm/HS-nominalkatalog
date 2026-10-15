@@ -1,0 +1,16 @@
+{
+ "id": "12-0420",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](77,103,861,227) [Ericsson, John Edvard (1836-1871) skulptör, medaljgravör]\n\n![text](76,301,987,532) Gellerstedt, Albert Theodor (1836-1914) skald, arkitekt, prof. Till John Edvard Ericssons minne. \"Flitigt, lyckligt ...\". Dikt.\n\n![text](190,619,485,674) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0629",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](157,202,688,269) Hällaryds socken, Blek.län.\n\n![text](155,306,546,382) F.1.9:4 [II] bl.18."
+}

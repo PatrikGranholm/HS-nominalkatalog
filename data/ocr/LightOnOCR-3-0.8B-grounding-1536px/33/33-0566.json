@@ -1,0 +1,16 @@
+{
+ "id": "33-0566",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](25,252,381,314) O c h r i s t n e\n\n![text](27,364,968,545) Se: Cederström, O.: Oförgripeliga tanckar ... om christna mackter måge ... ingå förbund med ochristna. 4:o. D. 923 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0312",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.43,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](694,43,919,112) Acc. 1982/85\n\n![text](104,146,405,205) Blanche, Gunhild\n\n![text](103,254,239,321) Samling\n\n![text](156,371,839,441) Se provisorisk förteckning i realkat.\n\n![text](777,484,845,569) [L]\n\n![text](725,607,931,674) Blanche, G.\n\n![image](474,790,544,927) circular hole with vertical line through center"
+}

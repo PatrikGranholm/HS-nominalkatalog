@@ -1,0 +1,16 @@
+{
+ "id": "08-0063",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](131,140,800,267) [ C l e m e n s, Samuel (Mark Twain) (1835-1910) USA förf. ]\n\n![text](131,434,785,557) Ek, Emy. Excerpter och anteckningar i: L 147:25"
+}

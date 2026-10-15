@@ -1,0 +1,16 @@
+{
+ "id": "38-0343",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,36,949,113) A. 237.\n\n![text](27,251,999,488) Rodericus Sancius de Arevolo, episcopus Zamorensis. Speculum vite humane. Handskr. från 1400-talet. Papp. 1 vol. folio."
+}

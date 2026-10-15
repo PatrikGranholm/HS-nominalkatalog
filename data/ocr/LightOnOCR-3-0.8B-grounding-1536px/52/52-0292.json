@@ -1,0 +1,16 @@
+{
+ "id": "52-0292",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/292",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](37,95,546,170) Ångbåtssjöfart\n\n![text](37,216,776,279) hamn. Stockholm, Skärgården och Mälaren.\n\n![text](38,333,499,394) Ahnlund, Nils, excerpter.\n\n![text](92,447,264,509) i: L 69:7\n\n![page_number](696,814,870,889) 262 25"
+}

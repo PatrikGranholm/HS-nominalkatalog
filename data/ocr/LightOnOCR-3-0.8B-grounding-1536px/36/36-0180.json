@@ -1,0 +1,16 @@
+{
+ "id": "36-0180",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](10,254,591,322) Plomgren, Anders von\n\n![text](11,367,999,497) Se: Lagerheim, O.E. & Plomgren, A.v., Underdåning berätt. om ... handelsbalancen ... X. 955."
+}

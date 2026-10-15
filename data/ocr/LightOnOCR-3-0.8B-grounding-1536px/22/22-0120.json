@@ -1,0 +1,16 @@
+{
+ "id": "22-0120",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](50,121,935,190) [Järnbärg, Magnus, korpral vid livgardet]\n\n![text](47,240,990,469) Utdrag ur Kungl. Maj:ts livgardes krigsrätts protokoll rörande hyrestvist mellan korpralerna Anders Maul och Magnus Järnbärg 1717, undert. av Guðmund Adlerbeth.\n\n![text](105,533,398,585) i: Autografaml."
+}

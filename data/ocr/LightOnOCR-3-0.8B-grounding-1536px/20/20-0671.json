@@ -1,0 +1,16 @@
+{
+ "id": "20-0671",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/671",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.66,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](15,0,244,154) [Håshur]\n\n![text](77,127,994,466) Se: Gran, O.: Några anmärkningar om håshur = Gran O: En mycket bok, som innehåller så väl en god förståelse som hålsans i acht lagande. Sid. 356-361, 409-415\n\n![text](740,392,861,487) X. 391.\n\n![text](48,481,972,614) \" Engestr. saml. Osign. 79. [Med ritningar av betsel och munderingar m.m.]\n\n![text](46,596,983,717) \" X 905'. [Med ritningar av betsel, munderingar m.m.]\n\n![image](477,811,535,919) black circle with vertical white line"
+}

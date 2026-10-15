@@ -1,0 +1,16 @@
+{
+ "id": "41-0283",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,110,950,221) S c h ü t z, Adam (1685-1774) pres. i Åbo o. Svea hovrätt, adlad Fredenstierna\n\n![text](38,284,468,340) Se: Fredenstierna, Adam"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0590",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](759,1,992,87) i: Vt. 128.\n\n![text](25,232,953,311) [T i ä l l m a n , Nils, predikant]\n\n![text](25,348,557,425) Verser vid hans graf 1718.\n\n![text](707,801,879,875) 685 47"
+}

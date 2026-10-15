@@ -1,0 +1,16 @@
+{
+ "id": "09-0640",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](31,127,981,299) De la Gardie, Jakob (1583-1652) general-fältherre, guvernör, pres. i krigsrätten\n\n![text](31,357,979,695) Egenh. namnteckning, tillika med Svante Banérs och Måns Mårtensson Palms under en växel på 1000 daler Svenskt silvermynt, dat. Riga d. 14 febr. 1628, att inlösas av guvernören över Estland, frih. Johan De la Gardie, till förmån för borgmästaren i Riga J.Johan Ulrich\n\n![text](88,757,384,811) i: Autografsaml."
+}

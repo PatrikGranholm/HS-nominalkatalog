@@ -1,0 +1,16 @@
+{
+ "id": "01-0134",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](75,108,933,177) Adelstierna, Nils (1663-1734) lagman\n\n![text](76,227,947,342) Inlage till hovrätten ang. värdering av Strömsholms kungsladugård, dat. 1726\n\n![text](135,401,429,454) i: Autografsaml."
+}

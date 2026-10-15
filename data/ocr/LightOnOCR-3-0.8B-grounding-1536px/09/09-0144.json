@@ -1,0 +1,16 @@
+{
+ "id": "09-0144",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/144",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](701,64,896,130) M 171 a 25\n\n![text](89,200,856,321) Dahlgren, Erik Wilhelm (1848-1934) riksbibli:ie\n\n![text](93,384,465,441) Lånesedar å böcker."
+}

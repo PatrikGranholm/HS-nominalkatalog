@@ -1,0 +1,16 @@
+{
+ "id": "18-0397",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](64,138,801,259) [Hansson, Thomas, landssekr., ståthållare]\n\n![text](63,370,887,485) De la Gardie, Johan (1582-1640) generalståthållare, riksråd, hovrättsråd\n\n![text](63,540,971,602) Kvitto för ståthållaren Thomas Hansson, 1612\n\n![text](207,657,528,710) i: Autografsaml."
+}

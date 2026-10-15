@@ -1,0 +1,16 @@
+{
+ "id": "52-0462",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](737,23,988,101) i: U. 50 a.\n\n![text](22,237,481,312) Ö - r , C - l J - b\n\n![text](25,361,838,425) Se: Böcker, Förbudna. Förteckning öfver.\n\n![page_number](690,818,864,894) 29b 25"
+}

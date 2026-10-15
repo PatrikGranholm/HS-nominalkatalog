@@ -1,0 +1,16 @@
+{
+ "id": "39-0047",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](816,12,968,98) A. 946.\n\n![text](24,247,644,312) Rudbeckius, Johannes\n\n![text](22,361,890,482) D: Doctoris Johannis Rudbeckij ordningh om Consistorio weedh Stora Kopparberget."
+}

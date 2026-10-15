@@ -1,0 +1,16 @@
+{
+ "id": "13-0690",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/690",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,217,301,282) Flottan\n\n![text](25,306,988,398) Kongl. maij:tz skiepz-flåttas bestyckning 1689.\n\n![text](131,424,683,508) Engestr. B.II.1.12.(nr 76)."
+}

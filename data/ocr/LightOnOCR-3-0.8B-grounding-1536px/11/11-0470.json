@@ -1,0 +1,16 @@
+{
+ "id": "11-0470",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,130,981,196) E k b l o m, Wilhelm (1815-1841) fil.mag., amanuens\n\n![text](35,235,812,297) Intyg på lån från Kungl. Biblioteket, 1840\n\n![text](90,341,385,393) i: Autografsaml."
+}

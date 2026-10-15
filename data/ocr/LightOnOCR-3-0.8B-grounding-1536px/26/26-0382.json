@@ -1,0 +1,16 @@
+{
+ "id": "26-0382",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](24,249,664,322) Landskapslagarna\n\n![text](27,370,394,433) övers. till latin.\n\n![text](64,419,983,492) Se: Codex legum Sveciae antiquarum ... F.e.5."
+}

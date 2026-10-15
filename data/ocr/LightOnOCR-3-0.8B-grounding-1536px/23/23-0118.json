@@ -1,0 +1,16 @@
+{
+ "id": "23-0118",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](20,0,507,99) Endast facsimile utlämnas.\n\n![header](642,13,972,87) A. 93, [A. 93]: a-b.\n\n![text](64,214,768,287) [ Katarina Ulfsdotter ]\n\n![text](61,393,954,518) Processus seu negotium canonizacionis B. Katerine de Vadstenis. - 1 vol., fol., perg.\n\n![text](61,562,506,625) Även i facsimile, ex. A-B."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0553",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](41,111,253,171) Skolan\n\n![text](42,221,505,285) Ahnlund, Nils, excerpter.\n\n![text](96,337,287,401) i: L 69:46"
+}

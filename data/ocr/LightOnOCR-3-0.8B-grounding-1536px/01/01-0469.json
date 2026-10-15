@@ -1,13 +1,16 @@
 {
  "id": "01-0469",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/469",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 57.05,
+ "temperature": 0.0,
+ "seconds": 5.3,
  "image_size": [
   1536,
   905
  ],
- "text": "![header](681,12,872,90) i: U. 373\n\n![text](31,218,568,295) [A h l q v i s t, Abraham]\n\n![text](30,338,927,464) Förteckning öfver A:ska manuskriptsamlingen, 7 & 1 bl. Fol.\n\n![text](29,508,974,691) Själv saml., ink. 1855, är upplöst och inlagd på skilda håll. En del orig.-br. torde vara överlämnade till Riksark."
+ "text": "![header](681,12,871,88) i: U. 373\n\n![text](31,218,568,296) [A h l q v i s t, Abraham]\n\n![text](30,337,926,464) Förteckning öfver A:ska manuskriptsamlingen, 7 & 1 bl. Fol.\n\n![text](29,507,974,690) Själv saml., ink. 1855, är upplöst och inlagd på skilda håll. En del orig.-br. torde vara överlämnade till Riksark."
 }

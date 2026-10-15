@@ -1,0 +1,16 @@
+{
+ "id": "33-0298",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](29,244,464,324) [N o r r b y , Georg]\n\n![text](31,364,985,492) Se: Josephson, L., Biografier öfver teaterfolk. I. 43."
+}

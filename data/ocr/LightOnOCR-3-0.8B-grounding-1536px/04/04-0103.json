@@ -1,0 +1,16 @@
+{
+ "id": "04-0103",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](51,101,909,217) Bergfalk, Pehr Erik (1798-1890) prof. i lagfarenhet o. ekonomi, förf.\n\n![text](50,267,997,497) Utdrag ur juridiska fakultetens i Uppsala protokoll hållet den 17 maj 1837, ang. permission till en för Pehr Erik Bergfalk förestående resa, under-tecknat av C O Kolmodin\n\n![text](108,559,405,613) i: Autografsaml."
+}

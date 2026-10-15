@@ -1,0 +1,16 @@
+{
+ "id": "39-0306",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](218,193,550,272) Rågö. (Estland)\n\n![text](220,314,507,379) Jordebrev m.m.\n\n![text](219,427,566,494) F.b.9. sid.22-26."
+}

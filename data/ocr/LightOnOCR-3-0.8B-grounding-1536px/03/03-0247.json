@@ -1,0 +1,16 @@
+{
+ "id": "03-0247",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](55,224,401,281) Barr, Knut August\n\n![text](55,389,703,454) Biskop Thomas frihetssång, melodisatt.\n\n![text](56,509,659,625) I: Musikstycken, Smärre, ... S.221."
+}

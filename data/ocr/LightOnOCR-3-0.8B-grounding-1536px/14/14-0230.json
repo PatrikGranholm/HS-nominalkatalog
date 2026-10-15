@@ -1,0 +1,16 @@
+{
+ "id": "14-0230",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](38,196,955,269) [ F r e h l e r , Carl Gustaf målare]\n\n![text](37,316,264,376) Notis om F-\n\n![text](140,372,957,493) i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

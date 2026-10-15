@@ -1,0 +1,16 @@
+{
+ "id": "12-0465",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/465",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,12,946,91) * B. 949.\n\n![text](42,155,296,219) Erik XIV\n\n![text](42,269,968,391) Konung Erik XIV Hoff-ordning och Artickler af år 1561. -"
+}

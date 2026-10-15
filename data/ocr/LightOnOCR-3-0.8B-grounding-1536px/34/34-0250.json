@@ -1,0 +1,16 @@
+{
+ "id": "34-0250",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](41,133,727,202) [Oscar I (1799-1859) sv. konung]\n\n![text](40,249,912,361) Brinkman, Carl Gustaf von (1764-1847) diplomat, skriftställare\n\n![text](41,424,892,533) Oscar I:s avläggande av ed vid trontillträdet, undertecknat av C.G. von Brinkman\n\n![text](98,598,392,650) i: Autografsaml."
+}

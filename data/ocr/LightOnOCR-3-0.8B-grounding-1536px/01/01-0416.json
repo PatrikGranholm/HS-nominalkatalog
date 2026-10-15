@@ -1,0 +1,16 @@
+{
+ "id": "01-0416",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](802,69,891,130) L219\n\n![text](111,198,805,259) Agueli, Ivan (1869-1917), konstnär\n\n![text](109,453,638,597) Brev till Carl Wilhelmson, manuskript m.m."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0713",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](755,34,999,103) * D.646:1-5.\n\n![text](44,157,681,222) C h e m n i t z , Bogislaus von\n\n![text](42,269,992,390) Königl. Schwed. in Deutschl. Geführtes Krieg.- D.646:5.-Afschrift fr.1700-talet. Orig.manuskr."
+}

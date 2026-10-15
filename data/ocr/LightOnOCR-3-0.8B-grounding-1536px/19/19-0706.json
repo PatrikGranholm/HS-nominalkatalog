@@ -1,0 +1,16 @@
+{
+ "id": "19-0706",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/706",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](766,17,914,84) X. 607.\n\n![text](37,193,433,259) H j ä r n e , Urban\n\n![text](36,303,894,428) Een ganska lijten Bärg-Lyckta ... Samtida avskrift. Har tillhört C.G.Tessin.- 4:0."
+}

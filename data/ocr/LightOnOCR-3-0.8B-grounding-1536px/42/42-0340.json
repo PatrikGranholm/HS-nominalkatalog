@@ -1,0 +1,16 @@
+{
+ "id": "42-0340",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](780,19,928,97) x. 809.\n\n![text](27,244,646,312) S j ö f ö r s v a r , Sveriges\n\n![text](25,358,992,536) Handlingar rörande ombildningen av Sveriges sjöförsvär 1865. Delvis skrivna af B. von Platen och Axel Adlersparre. 1 konv. fol."
+}

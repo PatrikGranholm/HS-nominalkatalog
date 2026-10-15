@@ -1,0 +1,16 @@
+{
+ "id": "20-0630",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](40,198,399,266) Hällefors\n\n![text](44,317,314,379) Se: Hellefors"
+}

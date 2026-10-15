@@ -1,0 +1,16 @@
+{
+ "id": "10-0410",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,160,477,222) Duval, Alexander\n\n![text](44,272,964,518) \"Skepps-brottet eller arvingarna.\" Komedi i en akt. Övers. (av E.L.Manderström).- i: Samling av teaterpjäser i översättning. = Vp. 11."
+}

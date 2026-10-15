@@ -1,0 +1,16 @@
+{
+ "id": "10-0405",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](38,164,272,227) Dusssek\n\n![text](39,272,957,454) Six Sonates pour Clavécin et Violon. - i: Musikstycken, Samlingar av musikstycken. = S. 184."
+}

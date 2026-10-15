@@ -1,0 +1,16 @@
+{
+ "id": "37-0318",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](720,22,911,98) F. e. 18.\n\n![text](27,249,691,316) Reenhielm, Jacob Istmen\n\n![text](29,357,764,431) Antiquitates Sueo-Gothicae. A:o 1666."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0182",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](67,116,925,225) Björling, Emanuel Gabriel (1808-1872) docent i mekanik o. matematik\n\n![text](70,264,911,380) Resetillstånd för eleven Carl Johan Hallström 1840\n\n![text](127,440,424,500) i: Autografsaml."
+}

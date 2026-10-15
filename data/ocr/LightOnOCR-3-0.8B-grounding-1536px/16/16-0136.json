@@ -1,0 +1,16 @@
+{
+ "id": "16-0136",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](48,151,314,216) Grenna.\n\n![text](49,262,798,324) Läroverkskataloger 1870-89, spr.term.\n\n![text](109,324,998,440) i: Läroverkskataloger insända af rektorerna. = I. 132."
+}

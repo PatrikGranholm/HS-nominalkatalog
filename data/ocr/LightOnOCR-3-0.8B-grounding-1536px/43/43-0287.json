@@ -1,0 +1,16 @@
+{
+ "id": "43-0287",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/287",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](150,231,696,297) Sparlösa socken, Skarab.län.\n\n![text](150,344,455,410) F.h.9. avd.102.\n\n![text](148,451,534,524) F.h.9. avd.[II]:94.\n\n![text](148,567,435,637) F.1.9:3 bl.72.\n\n![page_number](707,801,879,880) 43 286"
+}

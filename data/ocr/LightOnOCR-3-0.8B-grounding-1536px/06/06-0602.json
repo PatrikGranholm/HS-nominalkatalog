@@ -1,0 +1,16 @@
+{
+ "id": "06-0602",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](787,29,937,98) X. 601.\n\n![text](40,155,575,217) Bromell, Magnus von\n\n![text](40,262,996,451) Praelectiones privatae in regnum minerale. 1713. - Samtida hs. med anteckningar och tillägnan af prostens i Husby, Jac. Troilii hand. - 4:0."
+}

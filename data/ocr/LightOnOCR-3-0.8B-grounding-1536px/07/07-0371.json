@@ -1,0 +1,16 @@
+{
+ "id": "07-0371",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](606,46,909,117) Vp 11e:1969/70:4\n\n![text](49,122,631,202) Čechov, Anton (1860–1904)\n\n![text](48,244,905,314) Måsen. Övers.: Jan Håkanson & Anders Carlberg.\n\n![text](50,362,981,427) Pjäshäfte Stadsteatern spelåret 1969/70. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0317",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,27,966,101) H. s.. 7.\n\n![text](26,246,340,324) [S j ö b o h m]\n\n![text](29,366,928,490) Anteckningar rörande slägten Sjöbohm. Slägt- tafla med bilagor. Fol."
+}

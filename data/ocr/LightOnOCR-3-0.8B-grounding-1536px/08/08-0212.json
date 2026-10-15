@@ -1,0 +1,16 @@
+{
+ "id": "08-0212",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](751,36,905,99) U 387:58\n\n![text](36,232,862,347) C o l l i j n, Isak Gustaf Alfred (1875-1949) riksbibliotekarie\n\n![text](33,435,977,610) Manuskript: Uppsatser, dikter, noveller (dels C:s egna, dels avskrifter och översättningar). [Se för-teckn. i realkat.]"
+}

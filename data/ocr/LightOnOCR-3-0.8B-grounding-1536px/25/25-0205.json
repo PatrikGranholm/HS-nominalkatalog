@@ -1,0 +1,16 @@
+{
+ "id": "25-0205",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](23,251,524,318) K u r c k , Märta Britta\n\n![text](26,351,969,431) Se: Kokbok, Svensk, ifrån år 1688. x. 394."
+}

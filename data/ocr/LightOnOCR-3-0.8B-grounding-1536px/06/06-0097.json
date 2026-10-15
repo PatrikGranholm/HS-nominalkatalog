@@ -1,0 +1,16 @@
+{
+ "id": "06-0097",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,67,961,137) Vu. 26.\n\n![text](42,190,616,259) Brandis, Chevalier de\n\n![text](46,302,816,424) Instruction á ses enfants 1704. - Drottningholms Bibl. Kat. nr.116."
+}

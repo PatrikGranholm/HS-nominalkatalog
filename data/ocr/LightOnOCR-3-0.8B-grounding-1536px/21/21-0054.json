@@ -1,0 +1,16 @@
+{
+ "id": "21-0054",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](729,18,957,96) i: Vt. 128.\n\n![text](35,231,788,307) I g g b e r g , medlemmar af släkten.\n\n![text](35,344,303,411) Verser till.-"
+}

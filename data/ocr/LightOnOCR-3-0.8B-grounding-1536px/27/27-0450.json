@@ -1,0 +1,16 @@
+{
+ "id": "27-0450",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,120,900,234) Lettström, Harald (1877-1967), bankdirektör, överintendent\n\n![text](42,295,937,470) Anteckningar om beslut fattat av juryn för antagande av elever till Kungl. Dramatiska Teatern den 12.9.1944\n\n![text](135,528,343,585) i: Ep. L 38"
+}

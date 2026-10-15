@@ -1,0 +1,16 @@
+{
+ "id": "39-0040",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](77,94,511,148) Rudbeck, Reinhold\n\n![text](79,202,216,264) Samling\n\n![text](136,314,916,374) Se provisorisk förteckning i huvudrealkat.\n\n![text](638,426,827,489) [L] 1984/5"
+}

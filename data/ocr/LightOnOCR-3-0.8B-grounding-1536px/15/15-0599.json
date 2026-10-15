@@ -1,0 +1,16 @@
+{
+ "id": "15-0599",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/599",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](199,254,835,327) Glanshammars sogken, Örebro län.\n\n![text](198,371,507,437) F.h.6. avd.110."
+}

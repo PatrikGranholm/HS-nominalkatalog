@@ -1,0 +1,16 @@
+{
+ "id": "16-0545",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](653,30,983,102) Autogr.s. G.III.\n\n![text](44,173,374,240) Gustaf III\n\n![text](40,292,962,468) Egenhändig tillskrift i ett brev från grevinnan de la Marck, dat. 19/8 1780, till prinsen av Conde.-\n\n![text](40,687,164,767) 28/19."
+}

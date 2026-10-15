@@ -1,0 +1,16 @@
+{
+ "id": "31-0386",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](61,87,627,154) Mo & Domsjö Arkiv\n\n![text](67,204,201,269) Domsjö.\n\n![text](68,318,531,379) Ahnlund, Nils, excerpter.\n\n![text](124,429,313,493) i: L 69:60"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0491",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/491",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header_image](827,3,966,130) handwritten annotation \"N. 49.\"\n\n![title](35,211,414,277) N. 49.\n\nKlemming, G. E.\n\n![text](37,319,994,505) Svenska medeltidens bibel-arbeten. 1. Sthm 1848. (Saml. utg. af Sv. fornskrift-sällsk. D. 6.) Med egenh. tillägg av utg. efter Cod. A. 1."
+}

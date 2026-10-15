@@ -1,0 +1,16 @@
+{
+ "id": "19-0717",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](812,27,942,101) N. 29.\n\n![text](37,202,434,270) H j ä r n e , Urban\n\n![text](38,319,924,444) Oförgripelige tanckar öfwer ... J.Svedbergs ... heders förswar ... 1719 ...\n\n![image](464,827,537,946) black circle with vertical gray line inside"
+}

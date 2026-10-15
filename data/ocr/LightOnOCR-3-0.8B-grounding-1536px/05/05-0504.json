@@ -1,0 +1,16 @@
+{
+ "id": "05-0504",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](816,13,962,80) I.b.53.\n\n![text](38,166,983,240) Bohlin, Abraham (1810-90), Bokförläggare\n\n![text](38,281,988,524) Dagboksanteckningar 1826-31 och 1835 samt \"Anteckningar och anmärkningar under min läsning\", jämte \"Sammandrag af poetiska stycken samlade af Abr.Bohlin\". - Orig. 4:0."
+}

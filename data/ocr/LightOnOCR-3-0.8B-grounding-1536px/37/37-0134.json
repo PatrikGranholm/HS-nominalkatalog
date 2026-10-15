@@ -1,0 +1,16 @@
+{
+ "id": "37-0134",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](662,24,908,94) i: M. 37: 3.\n\n![text](27,244,482,309) R a b e n i u s , Nils\n\n![text](26,354,972,651) Memorabilia ecclesiæ Tortunensis. Enligt uppgift skriven af kyrkoherden Dominicus Pauli [s: Petri ?]. på pergam. och afskr. af en hans successor. Afskr. fr. orig. i Palmsk. saml. i Ups. Univ. Bibl. 4:0."
+}

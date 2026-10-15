@@ -1,0 +1,16 @@
+{
+ "id": "01-0621",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](824,33,949,98) I. 52.\n\n![text](35,227,927,350) [ A l m , Johan Anders Axel, f.1814, d.1872, byggmästare.]\n\n![text](33,402,949,587) Biografiska notiser om A i : Mandelgren, N.M.: Samlingar om Svenska konstnärer. Byggmästre och arkitekter."
+}

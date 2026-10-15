@@ -1,0 +1,16 @@
+{
+ "id": "05-0429",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,191,435,267) \"Blåfogel\"\n\n![text](40,311,964,490) Se: Hiliander. En mycket angenäm historia om Blåfogel. - Vr.10."
+}

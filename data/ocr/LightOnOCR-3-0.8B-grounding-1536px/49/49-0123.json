@@ -1,0 +1,16 @@
+{
+ "id": "49-0123",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](816,11,948,99) S. 74.\n\n![text](22,239,379,311) Wahlbom, C\n\n![text](24,356,758,421) Elva handteckningar. 1 vol. tvärfol.\n\n![text](704,802,875,877) LZL 67"
+}

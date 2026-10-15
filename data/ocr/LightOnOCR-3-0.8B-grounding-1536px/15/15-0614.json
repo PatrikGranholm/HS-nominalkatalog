@@ -1,0 +1,16 @@
+{
+ "id": "15-0614",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,132,685,198) Gluck, Christoph Willibald\n\n![text](48,242,985,313) Se: Sångstycken, Samlingar av ... = S. 169."
+}

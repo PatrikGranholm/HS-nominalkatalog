@@ -1,0 +1,16 @@
+{
+ "id": "05-0557",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/557",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,135,909,203) Boismann, Reinhold (1645-1693) räntmästare\n\n![text](35,248,872,314) Kvitto på pengar utbetalade till räntmästaren Nils Schönberg 1692\n\n![text](91,424,388,479) i: Autografsaml."
+}

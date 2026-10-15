@@ -1,0 +1,16 @@
+{
+ "id": "21-0495",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,127,846,254) [Johansson, Carl Alfred (1861-1923) bokhållare]\n\n![text](48,306,788,367) Bouppteckning för Carl Alfred Johansson.\n\n![text](103,418,275,476) L 68:21:2"
+}

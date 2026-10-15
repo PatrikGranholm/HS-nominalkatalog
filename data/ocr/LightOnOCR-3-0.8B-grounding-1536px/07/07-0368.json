@@ -1,0 +1,16 @@
+{
+ "id": "07-0368",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](578,57,883,131) Vp 11e:1975/76:4\n\n![text](60,157,788,288) Č e c h o v, Anton Pavlovič (1860-1904) ry. förf.\n\n![text](60,344,882,460) Körsbärsträdgården. Övers. och bearb. av Jan Håkanson.\n\n![text](64,561,998,629) Pjäshäfte Stadsteatern spelåret 1975/76. [Duplic.]"
+}

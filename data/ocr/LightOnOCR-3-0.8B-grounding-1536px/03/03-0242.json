@@ -1,0 +1,16 @@
+{
+ "id": "03-0242",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](37,211,635,309) [ Barnsjukdomar ]\n\n![text](35,333,407,409) Se: Afzelius, P.v."
+}

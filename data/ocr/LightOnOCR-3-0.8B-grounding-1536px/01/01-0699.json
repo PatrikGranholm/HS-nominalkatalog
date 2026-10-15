@@ -1,0 +1,16 @@
+{
+ "id": "01-0699",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/699",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](92,128,908,244) Almquist, Carl Jonas Love (1793-1866) förf.\n\n![text](95,302,284,362) Tänkespåk\n\n![text](151,421,446,474) i: Autograffsaml."
+}

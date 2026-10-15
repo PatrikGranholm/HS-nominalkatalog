@@ -1,0 +1,16 @@
+{
+ "id": "06-0265",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,92,934,211) [Bredberg, Henrik Wilhelm (1819-1877)] statsråd, kammarrättspresident\n\n![text](37,264,800,498) Utdrag ur brev och annat material rörande H.W.Bredberg, gjorda av Birger Wedberg. Utdragen alf. ordn. [Se realkat.]\n\n![text](92,547,264,609) i: L 79:6"
+}

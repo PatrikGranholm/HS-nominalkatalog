@@ -1,0 +1,16 @@
+{
+ "id": "34-0409",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](762,24,951,96) I. o. 19.\n\n![text](27,237,977,435) [O x e n s t j e r n a , Gabriel (1618-47), Grefve, President] Jordabock oppå G- O- godz ... 1642. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0335",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](796,48,948,127) M. 305.\n\n![title](25,252,427,319) Marco Polo\n\n![text](25,359,999,559) Pergaments-handskrift i 4:to, 101 blad, 25 långa rader på sidan. Ingen titel. Skrifven vid slutet af 1400-talet."
+}

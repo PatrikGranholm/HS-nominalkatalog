@@ -1,0 +1,16 @@
+{
+ "id": "22-0579",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/579",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](29,240,549,311) Karl XIV Johan\n\n![text](29,348,764,427) Bref till L. v. Engeström 1813 22/4.\n\n![text](70,469,896,597) i: Thornton, E., Bref etc. ang. engelska Subsidiemedel = Engestr. Osign. 23."
+}

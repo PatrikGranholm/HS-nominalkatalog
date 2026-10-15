@@ -1,0 +1,16 @@
+{
+ "id": "26-0440",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,27,946,101) B. 177.\n\n![text](25,250,425,317) Landslagen\n\n![text](27,366,883,487) Magnus Erikssons landslag. 130+ 2 lösa bl. Avskr. av N.R.Brocman."
+}

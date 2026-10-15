@@ -1,0 +1,16 @@
+{
+ "id": "36-0112",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.39,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,27,950,113) Vp. 1.\n\n![text](24,254,261,327) P j ä s e r\n\n![text](26,367,457,437) \"Blandade piecer. 2.\""
+}

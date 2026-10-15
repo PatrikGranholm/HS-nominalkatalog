@@ -1,0 +1,16 @@
+{
+ "id": "27-0416",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](22,248,580,319) Leopold, Carl Gustaf\n\n![text](27,361,838,428) Till fröken Eva Sparre vid Medevi Brunn.\n\n![text](129,477,999,606) i: Samlingar ifrån den Gustavianska skalde- perioden. (s.7.) Vs. 75."
+}

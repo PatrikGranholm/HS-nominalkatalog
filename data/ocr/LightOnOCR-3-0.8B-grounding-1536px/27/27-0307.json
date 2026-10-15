@@ -1,0 +1,16 @@
+{
+ "id": "27-0307",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](27,251,220,314) Lekar\n\n![text](27,352,968,540) Se: Carlström, J.F., 75 lekar upptecknade på 1700-talet. 8:o. Vs. 15. \" : Dalgren, A., Jul-lekar ... Vs. 16."
+}

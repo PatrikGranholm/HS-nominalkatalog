@@ -1,0 +1,16 @@
+{
+ "id": "05-0523",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](727,58,881,127) L.13:4a\n\n![text](55,254,998,324) Boiardo, Matteo Maria (1434–94) it.förf.\n\n![text](52,369,999,491) Den förälskade Roland. [Övers. av F.A.Dahlgren. Fol. 32 bl."
+}

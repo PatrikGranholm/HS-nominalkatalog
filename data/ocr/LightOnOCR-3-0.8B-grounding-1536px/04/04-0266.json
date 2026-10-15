@@ -1,0 +1,16 @@
+{
+ "id": "04-0266",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](576,61,884,120) Vp11e:1996/97:3\n\n![text](70,173,585,235) Bergqvist, Rikard\n\n![text](72,286,685,342) VIDEOPATRULLEN . En actionfars\n\n![text](69,536,922,653) Duplic. pjäshäfte, Stockholms Stadsteater. Se realkatalogen!\n\n![image](472,825,545,946) black circular icon with vertical gray line"
+}

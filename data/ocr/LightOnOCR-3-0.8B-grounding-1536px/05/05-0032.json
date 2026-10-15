@@ -1,0 +1,16 @@
+{
+ "id": "05-0032",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](22,201,422,280) [B i e l k e, Nils]\n\n![text](25,324,940,449) Slutet af den domb, som Kgl. Swea hofrätt ... afsagt öf:r ... N- B-, 15 april 1705.\n\n![text](127,491,655,562) Engestr. B.II.2.2.(nr 95)."
+}

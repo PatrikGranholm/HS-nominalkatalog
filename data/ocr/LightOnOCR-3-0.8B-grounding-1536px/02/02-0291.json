@@ -1,0 +1,16 @@
+{
+ "id": "02-0291",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](644,58,944,127) Vp 11e:1966/67:1\n\n![text](68,146,483,203) Antrobus, John\n\n![text](67,253,929,321) SPRUTT. Övers.: Björn Lindroth & Ove Magnusson\n\n![text](66,364,999,436) PJÄSHÄFTE STADSTEATERN SPELÅRET 1966/67. [DUPLIC.]"
+}

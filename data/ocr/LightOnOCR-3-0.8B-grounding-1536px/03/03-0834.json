@@ -1,0 +1,16 @@
+{
+ "id": "03-0834",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/834",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,271,494,337) Berchem, Jaquet\n\n![text](44,390,368,454) 3 kompositioner.\n\n![text](164,441,898,506) i: Collectio motettorum... S.227."
+}

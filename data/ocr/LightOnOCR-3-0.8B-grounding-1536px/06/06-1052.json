@@ -1,0 +1,16 @@
+{
+ "id": "06-1052",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1052",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](49,132,262,197) B ä h l b y\n\n![text](50,244,887,357) Christiersson, Carl von (1681-1747) hovrätts-assessor\n\n![text](47,416,977,707) Protokoll fört vid sommaringet på Hallstagård i Dingtuna ang. befallningsmanen Johan Stenvalls krav på Jöns Andersson i Bählby ang. några års hos honom innestående ränta för skattehemmanet Bählby 1717\n\n![text](105,760,401,815) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0027",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](779,31,945,97) I.b. 35.\n\n![text](44,191,983,259) B i e l k e, Nils (1644-1716), Grefve, Riksråd.\n\n![text](44,306,986,481) Utdrag ur grefve N- B-s egenhändiga lefwernes-anteckningar... Utdragen verkställda genom G. H. Stråles försog af Fr. Nordenson. - 4:0."
+}

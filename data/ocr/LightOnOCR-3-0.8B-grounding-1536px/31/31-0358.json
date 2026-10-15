@@ -1,0 +1,16 @@
+{
+ "id": "31-0358",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.29,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](781,17,966,124) Dep. 169\n\n![text](46,209,648,272) Missionssälskapet\n\n![text](50,327,507,388) Svenska missionssälskapet.\n\n![text](44,436,966,510) Handlingar 1852/57, 57/61, 62/66, 67/72, 73/77. 5 vol.\n\n![text](44,500,949,618) Protokoll 1835/42, 42/46, 46/49, 49/52, 52/66, 67/83. 6 vol.\n\n![text](46,615,914,745) Verifikationer 1835/39, 39/43, 43/46, 46/49, 49/53, 1853-76. 29 vol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0322",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](68,86,875,152) Miniaturmålningar, persiskt\n\n![text](72,257,410,309) Se: Persiskt fodral\n\n![text](71,453,372,510) Cod. orient. 110"
+}

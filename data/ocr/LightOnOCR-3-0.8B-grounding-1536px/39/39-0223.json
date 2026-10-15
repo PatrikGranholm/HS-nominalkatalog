@@ -1,0 +1,16 @@
+{
+ "id": "39-0223",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,246,605,319) [R y d e l i u s , Johannes]\n\n![text](27,361,989,544) Öfwer den i sin Lifs- och Hälso-Tijd berömliga Gambla Probsten ... Joh. Rydelius [d.1717]. [Grafskrift författad av Anders Rydelius].\n\n![text](133,593,818,654) i: Verser över enskilda: Rydelius."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0164",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](757,19,964,94) i: Vt.128.\n\n![text](40,184,762,257) Holstenius, Gabriel Erici\n\n![text](42,299,368,366) Verser till H- ."
+}

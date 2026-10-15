@@ -1,0 +1,16 @@
+{
+ "id": "02-0708",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/708",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](55,113,931,224) A s p, Pehr Olof von (1745-1808) minister, pol. o. nationalekonomisk skriftställare\n\n![text](57,283,303,345) Autograf 1768\n\n![text](114,399,411,454) i: Autografsaml."
+}

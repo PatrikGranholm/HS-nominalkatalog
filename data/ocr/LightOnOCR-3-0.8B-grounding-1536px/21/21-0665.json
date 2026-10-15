@@ -1,0 +1,16 @@
+{
+ "id": "21-0665",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/665",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,172,592,247) Josephsson, Ernst\n\n![text](44,287,659,361) Verser till L.T.Billing 1876.-\n\n![text](164,344,905,464) i: Billing, L.T.: Acta biographica. - = I.b. 29."
+}

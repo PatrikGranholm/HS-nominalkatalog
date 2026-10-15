@@ -1,0 +1,16 @@
+{
+ "id": "08-0233",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](809,39,958,112) Vp. 42.\n\n![text](40,145,859,212) Collin d'Harleville, Jean Francois\n\n![text](42,291,938,590) Baron Krak, komedi i en akt. Utskrifven för teater med ändringar af dåvarande teatercensorn C.G.Leopolds hand. \"Läst\" 1802. - Fol. Perg.-bd. 87 s. (Censurerad af C.G.Leopold)"
+}

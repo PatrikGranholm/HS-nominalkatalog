@@ -1,0 +1,16 @@
+{
+ "id": "06-0191",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](692,15,938,84) i: V.s. 143.\n\n![text](38,177,514,247) Braun, Wilhelm von\n\n![text](40,287,962,362) [Verser av B-.] \"Gäsiaden\" och \"Boråsiaden\".-"
+}

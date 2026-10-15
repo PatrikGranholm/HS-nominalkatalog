@@ -1,0 +1,16 @@
+{
+ "id": "30-0520",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](25,248,426,320) Maupertuis\n\n![text](29,364,135,431) Brev.\n\n![text](112,472,999,595) i: Brev till drottning Lovisa Ulrika. D. 934, D. 934 a.\n\n![text](114,642,985,774) avskrift i Recueil de pièces manuscrites ... Vu. 34."
+}

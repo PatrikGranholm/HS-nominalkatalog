@@ -1,0 +1,16 @@
+{
+ "id": "19-0586",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/586",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,191,672,261) H il l e s t r ö m , Per, d.ä.\n\n![text](38,314,998,481) Biogr. över honom i: Biografiska saml. om sv. konstnärer.- = I. 65 a."
+}

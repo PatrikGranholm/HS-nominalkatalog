@@ -1,0 +1,16 @@
+{
+ "id": "43-0509",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](27,244,908,318) S t a e l , Anne-Louise Germaine, f. Necker\n\n![text](27,357,782,430) Bref till A. N. Edelcrantz, odat. (1)\n\n![text](129,474,999,547) Se: Edelcrantz, Bref till. D.4. Ep. E. 1.\n\n![text](711,796,883,875) 805 43"
+}

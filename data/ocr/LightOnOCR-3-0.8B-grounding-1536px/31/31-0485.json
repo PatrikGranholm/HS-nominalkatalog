@@ -1,0 +1,16 @@
+{
+ "id": "31-0485",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/485",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](761,25,935,90) L 113:1:7\n\n![text](50,129,851,247) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](51,299,851,369) Sänkt sedebetyg. Roman. 314 bl. [Tr. 1935.]\n\n![text](51,393,516,452) Maskinskr. Blå pappärmar."
+}

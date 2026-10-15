@@ -1,0 +1,16 @@
+{
+ "id": "03-0093",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](51,197,431,280) Banér, Släkten\n\n![text](157,322,605,393) Se: Danderyds anvapen.\n\n![text](666,372,933,457) i: L 43:17:1."
+}

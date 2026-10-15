@@ -1,0 +1,16 @@
+{
+ "id": "51-0031",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](700,21,968,96) i: V.f. 174.\n\n![text](22,240,503,318) [Wingård, Johan]\n\n![text](24,357,994,540) Tal till domkyrkoförsaml. i Göteborg ang. förslaget att välja biskop W. till domprost av Daniel Pettersson, borgmästare i Göteborg.\n\n![text](701,798,872,870) OEO LS"
+}

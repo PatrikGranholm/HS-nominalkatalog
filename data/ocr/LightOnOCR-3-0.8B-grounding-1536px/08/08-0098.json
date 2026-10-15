@@ -1,0 +1,16 @@
+{
+ "id": "08-0098",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](698,29,942,95) i: Vt.128:1.\n\n![text](48,185,581,251) Cloverus, Johannes\n\n![text](48,298,577,367) Verser vid hans graf 1683."
+}

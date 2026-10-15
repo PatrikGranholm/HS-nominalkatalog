@@ -1,0 +1,16 @@
+{
+ "id": "18-0077",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](211,258,659,324) Halls socken, Gotl.län.\n\n![text](211,364,496,434) F.h.8. avd.44.\n\n![text](211,483,496,552) F.1.9:3 bl.91."
+}

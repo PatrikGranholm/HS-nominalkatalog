@@ -1,0 +1,16 @@
+{
+ "id": "06-0780",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/780",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](38,129,912,247) Budberg, Gotthard Vilhelm von (1644-1710) överste, vice guvernör\n\n![text](38,296,951,415) Resepass för Beata Dahlpijl och Christina Kopping 1709\n\n![text](96,471,391,527) i: Autografsaml."
+}

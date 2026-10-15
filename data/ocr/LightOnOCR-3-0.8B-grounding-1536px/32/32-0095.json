@@ -1,0 +1,16 @@
+{
+ "id": "32-0095",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](803,23,949,96) S. 186.\n\n![text](27,249,505,312) Musikstycken\n\n![text](28,362,844,482) Samling av musikstycken satta för harpa. Från tiden 1805-1815. 1 vol. 4:0."
+}

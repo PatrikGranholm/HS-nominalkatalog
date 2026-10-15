@@ -1,0 +1,16 @@
+{
+ "id": "08-0483",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](788,27,940,96) M. 110.\n\n![text](39,187,555,248) Cronholm, Abraham\n\n![text](37,292,994,477) Samlingar rörande Skånes historia efter Roskildefreden. - Original, äldre afskrifter och excerpt. - Fol. 1 konv."
+}

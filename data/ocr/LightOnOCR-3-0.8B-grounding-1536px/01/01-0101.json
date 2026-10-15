@@ -1,0 +1,16 @@
+{
+ "id": "01-0101",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](76,148,926,269) A d e l c r a n t z, Göran Josuae (1668-1739), hov- och stadsarkitekt\n\n![text](79,321,466,380) Skuldförbindelse 1721\n\n![text](135,438,429,493) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0127",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](38,137,653,259) P a p i n i, Giovanni (1881-1956) it. förf.\n\n![text](40,337,999,405) Barabbas. [Ms till et föredrag på svenska] av. G. P.\n\n![text](170,485,931,605) i: L 120:1 Bil. till brev från G. P. till Pär Lagerkvist"
+}

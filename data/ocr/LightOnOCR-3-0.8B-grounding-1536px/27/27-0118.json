@@ -1,0 +1,16 @@
+{
+ "id": "27-0118",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,122,383,179) L a v i k, Herbrand\n\n![text](24,234,995,351) Pedro Jesus mönstrar av. Novell. Övers. från norskan av Claes Hoogland.\n\n![text](41,409,698,470) = Erik Lindegrens papper L 105:1006"
+}

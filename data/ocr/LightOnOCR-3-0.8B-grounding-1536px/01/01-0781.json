@@ -1,0 +1,16 @@
+{
+ "id": "01-0781",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/781",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![header](755,36,885,106) X.533.\n\n![text](42,227,611,303) A l t r o g e n, F F\n\n![text](41,337,822,407) Metallische Probierkunst, 1734. - 4:0."
+}

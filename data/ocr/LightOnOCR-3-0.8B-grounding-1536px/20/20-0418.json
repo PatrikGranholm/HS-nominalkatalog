@@ -1,0 +1,16 @@
+{
+ "id": "20-0418",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,198,398,262) Husanus, H\n\n![text](42,311,922,496) Epitaphia. Förslag till inskrifter.- i: Aschaneus, M.: Collectio et connectio. 1629.- Fol. = F.b. 2."
+}

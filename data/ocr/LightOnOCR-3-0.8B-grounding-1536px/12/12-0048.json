@@ -1,0 +1,16 @@
+{
+ "id": "12-0048",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](768,33,959,102) H.10c:35.\n\n![text](57,230,754,311) [E l g e n s t i e r n a, släkten]\n\n![text](56,351,649,420) Elgenstierna familjepapper."
+}

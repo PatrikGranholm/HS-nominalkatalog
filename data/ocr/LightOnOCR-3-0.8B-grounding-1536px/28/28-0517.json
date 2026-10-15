@@ -1,0 +1,16 @@
+{
+ "id": "28-0517",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,239,785,316) [L i n d s k j ö l d , Erik Olofsson]\n\n![text](26,366,257,424) Hans lefnad\n\n![text](131,474,964,600) i: Bjurbäck, Biographier etc 1, sid. 35. I. 6."
+}

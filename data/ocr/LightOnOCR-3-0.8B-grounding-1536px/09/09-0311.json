@@ -1,0 +1,16 @@
+{
+ "id": "09-0311",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,165,452,230) Dalin, Olof von\n\n![text](38,283,183,343) Kvåden.\n\n![text](119,331,999,457) i: Samling av vitterhetsstycken från mitten av 1700-talet. = Vs.49."
+}

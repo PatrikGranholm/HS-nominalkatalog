@@ -1,0 +1,16 @@
+{
+ "id": "17-0337",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,205,479,271) H a d o r p h , Johan\n\n![text](44,317,924,440) Beskrifning öfver Gotland och dess antiquiteter. Cap.3,12.- Koncept.-\n\n![text](106,431,942,497) i: Peringskiöld, J.: Monum.Sveo-Goth.8,47.\n\n![text](696,488,883,554) = F.h. 8."
+}

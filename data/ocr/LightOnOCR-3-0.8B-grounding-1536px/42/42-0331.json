@@ -1,0 +1,16 @@
+{
+ "id": "42-0331",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,244,425,318) S j ö d é n , Adolf\n\n![text](29,362,681,425) 1 Bref till Ulrica Strussenfelt.\n\n![text](112,474,988,547) i: Eichhorn, Konsthist. saml. 7. I. 15."
+}

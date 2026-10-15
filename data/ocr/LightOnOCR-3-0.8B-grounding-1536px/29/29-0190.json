@@ -1,0 +1,16 @@
+{
+ "id": "29-0190",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](840,22,969,96) D. 18.\n\n![text](25,244,603,311) Ludvigsson, Rasmus\n\n![text](27,357,949,541) Brevis historica narratio continens descriptionem rerum gestarum regum ac principum aliquot Suecorum ... 1579. Fol. Orig."
+}

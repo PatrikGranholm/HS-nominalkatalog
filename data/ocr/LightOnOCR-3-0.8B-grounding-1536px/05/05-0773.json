@@ -1,0 +1,16 @@
+{
+ "id": "05-0773",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/773",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.8,
+ "image_size": [
+  1536,
+  983
+ ],
+ "text": "![text](209,237,740,302) Borgeby socken, Malmö.län.\n\n![text](207,337,599,407) F.1.9:4 [II] bl.35."
+}

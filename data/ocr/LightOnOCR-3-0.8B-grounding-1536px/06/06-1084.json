@@ -1,0 +1,16 @@
+{
+ "id": "06-1084",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1084",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](156,222,383,287) Böda kyrka.\n\n![text](155,337,651,402) Gravsten och inskription\n\n![text](153,444,462,518) F.b.22. sid.34."
+}

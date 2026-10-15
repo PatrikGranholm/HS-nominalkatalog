@@ -1,0 +1,16 @@
+{
+ "id": "26-0402",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](841,33,950,103) B. 1.\n\n![title](27,256,429,324) Landslagen\n\n![text](27,379,974,731) Magnus Erikssons landslag. Därjämte Uppl:s kyrkobalk, Jönköpings stadga 1352, Östg. 1:s kyrkobalk, Stadslagen, Kalmar stadga m.m. - Vadstena-handskrift från slutet av 1400-t. 129 bl. perg. folio.- Schlyter, Uppl.XXII, Östgl. XII, M.E.11.XXIV."
+}

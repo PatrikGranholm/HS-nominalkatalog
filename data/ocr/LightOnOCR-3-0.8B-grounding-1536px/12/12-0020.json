@@ -1,0 +1,16 @@
+{
+ "id": "12-0020",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](740,36,999,113) i: Vt. 128:L\n\n![text](46,166,320,239) E l e r s , J\n\n![text](44,277,742,361) Skaldebref till biskop Lindblom. -"
+}

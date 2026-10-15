@@ -1,0 +1,16 @@
+{
+ "id": "37-0178",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](28,254,606,319) R a i m u n d i , Laurentius\n\n![text](29,369,540,430) Reformatio Gustaviana ...\n\n![text](170,472,561,548) Rålamb. 4:o N:o 95."
+}

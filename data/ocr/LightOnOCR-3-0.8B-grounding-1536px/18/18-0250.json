@@ -1,0 +1,16 @@
+{
+ "id": "18-0250",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](637,35,964,107) i: K. 51; K. 60.\n\n![text](44,179,601,247) Hamsfort, Cornelius\n\n![text](44,296,961,417) Chronologia rerum Danicarum secunda Anno Chr. DCLXXXVII ad Annum MCCCXLVIII. Avskr."
+}

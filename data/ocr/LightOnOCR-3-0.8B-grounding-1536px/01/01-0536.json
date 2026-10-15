@@ -1,0 +1,16 @@
+{
+ "id": "01-0536",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,121,555,183) Albertus Magnus\n\n![text](31,236,679,294) Das Buch genannt *Secretum mulierum*.\n\n![text](31,349,514,409) Se: Pseudo-Albertus Magnus"
+}

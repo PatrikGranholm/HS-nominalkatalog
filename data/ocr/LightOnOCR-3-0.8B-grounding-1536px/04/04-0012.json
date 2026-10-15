@@ -1,0 +1,16 @@
+{
+ "id": "04-0012",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](61,116,955,230) B e r g, Fredrik Teodor (1806-1887) läkare, statistiker, medicinalråd\n\n![text](64,287,993,459) Tillkännagivande av sin och ämbetsmännens och tjänstemännens vid Statistiska Tabellkommissionens Centralbyrå deltagande vid Oscar I:s likbegängelse\n\n![text](122,518,416,571) i: Autografsaml."
+}

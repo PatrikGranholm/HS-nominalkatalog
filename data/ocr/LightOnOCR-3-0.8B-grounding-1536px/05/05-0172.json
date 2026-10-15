@@ -1,0 +1,16 @@
+{
+ "id": "05-0172",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](25,140,920,207) Björquist, Manfred (1884- biskop\n\n![text](26,290,990,407) Utanför gränsen. Tal vid festen för de intellektuella landsflyktiga i Konserthuset d. 1 febr. 1934.\n\n![text](155,493,382,553) i: L 54:53:3"
+}

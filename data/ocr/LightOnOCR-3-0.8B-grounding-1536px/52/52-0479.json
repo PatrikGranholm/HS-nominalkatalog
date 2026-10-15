@@ -1,0 +1,16 @@
+{
+ "id": "52-0479",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](161,193,351,272) Öregrund.\n\n![text](159,311,409,384) F.h.2:138 b.\n\n![text](690,816,862,897) 52 479"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0328",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](729,31,919,111) * D. 461.\n\n![text](38,192,438,263) H a n d l i n g a r\n\n![text](39,304,635,375) Finska handlingar 1427-1700.-"
+}

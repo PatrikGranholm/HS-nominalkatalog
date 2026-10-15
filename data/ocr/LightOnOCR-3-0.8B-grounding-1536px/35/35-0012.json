@@ -1,0 +1,16 @@
+{
+ "id": "35-0012",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](762,22,970,98) I. p. 3-4.\n\n![text](31,244,974,367) [Paijkul, Otto Arnold, generallöjtnant i Sachsiska hären, d.1707]\n\n![text](31,362,994,538) Urban Hiärnes Betänkande om den konsten att göra guld, som general Paykull förmentes äga. Afskrifvet af J. Björnstjerna.\n\n![text](216,531,783,594) annat exemplar i samma band.\n\n![text](31,588,931,714) Tanckar om Saxiske Generallieutenanten Paijkulls angifne gulltinctur utgifne åhr 1707."
+}

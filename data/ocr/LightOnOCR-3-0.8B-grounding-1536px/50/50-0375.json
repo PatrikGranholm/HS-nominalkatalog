@@ -1,0 +1,16 @@
+{
+ "id": "50-0375",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/375",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](562,70,883,137) Vp 11d:1989/90:15\n\n![text](61,174,825,247) Westerberg, Staffan (1934- )\n\n![text](62,294,884,409) Rune Kapsyl. Plättvägen 11. Visor & musik av Turid Lundqvist.\n\n![text](61,718,914,790) Pjäshäfte Dramaten spelåret 1989/90. [Duplic.]"
+}

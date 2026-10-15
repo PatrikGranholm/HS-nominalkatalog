@@ -1,0 +1,16 @@
+{
+ "id": "35-0307",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](31,247,672,314) Peringskiöld, Johan\n\n![text](31,357,974,481) Stockholms stadz Stora kyrkia ... 4:o. 79 sid. Afskr.\n\n![text](237,524,605,596) Rålamb. 4:o N:o 8."
+}

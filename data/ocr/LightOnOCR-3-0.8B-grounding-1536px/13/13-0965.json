@@ -1,0 +1,16 @@
+{
+ "id": "13-0965",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/965",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](44,181,479,251) \"Forvagnen\"\n\n![text](42,292,966,476) Aria ur \"Forvagnen\" (övers. af Stenborg, spelad i Sthlm 1801 följ.)- i: Tonstycken, Samling... = S. 180."
+}

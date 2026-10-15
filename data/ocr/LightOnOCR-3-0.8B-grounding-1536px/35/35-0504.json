@@ -1,0 +1,16 @@
+{
+ "id": "35-0504",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](805,10,953,80) A. 149.\n\n![text](25,227,588,296) Petrus de Riga\n\n![text](27,343,989,519) Aurora. Parafras av gamla och nya testamentet på latinska disticha. Hs från 1200-talet. Perg. 1 vol. 4:0."
+}

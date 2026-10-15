@@ -1,0 +1,16 @@
+{
+ "id": "04-0418",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](814,29,940,98) Vf.41.\n\n![text](44,203,640,271) Beronius, Magnus Olai\n\n![text](44,316,984,557) Poemata quaedam inedita variis temporibus conscripta a M-o B-o, a filio Joh.Björnstjerna collecta 1767. - 8:o. (f.d.Nescher nr.240). Med Beronii porträtt."
+}

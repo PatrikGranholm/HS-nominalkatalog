@@ -1,0 +1,16 @@
+{
+ "id": "40-0069",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](803,31,974,103) D. 1217.\n\n![text](25,254,299,322) S a g r e d o\n\n![text](25,359,974,549) Dispacci dal generalato da mar di S- al senato di Venezia, N:o 1-106, dat. 1711-1714. 1 vol. fol.\n\n![text](27,762,192,840) 1907/85."
+}

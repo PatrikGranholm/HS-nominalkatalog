@@ -1,0 +1,16 @@
+{
+ "id": "07-0583",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,170,764,237) Cederwall, Nils Gustaf von\n\n![text](42,284,944,409) Se: Eugénie, prinsessan. Original-testamente. I.e. 28."
+}

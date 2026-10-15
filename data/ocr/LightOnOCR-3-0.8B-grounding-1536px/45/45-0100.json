@@ -1,0 +1,16 @@
+{
+ "id": "45-0100",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](66,151,901,271) S t r i n d b e r g, Johan August (1849-1912) förf.\n\n![text](68,324,938,397) Brev från August Strindberg till div. personer.\n\n![text](124,440,279,509) Ep. S 53\n\n![text](709,801,881,881) 660 57"
+}

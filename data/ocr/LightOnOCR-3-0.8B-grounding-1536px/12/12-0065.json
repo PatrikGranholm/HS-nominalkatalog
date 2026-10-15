@@ -1,0 +1,16 @@
+{
+ "id": "12-0065",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,135,994,252) E l i a e s o n, Jesper (1648-1722) handlande, bruks- patron, adlad Ehrencreutz\n\n![text](37,306,467,367) Se: Ehrencreutz, Jesper"
+}

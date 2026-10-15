@@ -1,0 +1,16 @@
+{
+ "id": "22-0246",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](29,188,651,263) Kalmar stadga 1484.\n\n![text](35,364,462,433) Se: B. 116, fol. 160-162.\n\n![text](100,477,431,545) B. 128, fol. 2^v-4^r."
+}

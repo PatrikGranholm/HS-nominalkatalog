@@ -1,0 +1,16 @@
+{
+ "id": "06-0221",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](58,162,914,281) B r e c h t, Eugen Bertold (Bertolt) Friedrich ty. förf. (1898-1956)\n\n![text](58,337,999,511) Eventuell Fabel till en PLUTO-REVY. Anteckningar och utkast. Övers. av Ettan Santesson. 7 s. maskin- skr.\n\n![text](114,566,267,627) L 77:1:5"
+}

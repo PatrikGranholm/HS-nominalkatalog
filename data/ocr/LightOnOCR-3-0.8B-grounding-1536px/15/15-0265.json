@@ -1,0 +1,16 @@
+{
+ "id": "15-0265",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,132,587,240) [Geijer, Erik Gustaf]\n\n![text](48,271,885,400) Se: Bjurbäck, O.: \"Philosophiska undersökningar ...\" = P. 21."
+}

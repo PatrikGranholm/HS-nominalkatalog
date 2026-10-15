@@ -1,0 +1,16 @@
+{
+ "id": "46-0456",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,248,627,322) Södermannalagen\n\n![list](24,357,457,439)\nB. 53, 204, 205, 122.\n\n![page_number](701,804,874,884) 46 454"
+}

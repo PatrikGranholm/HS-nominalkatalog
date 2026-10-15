@@ -1,0 +1,16 @@
+{
+ "id": "02-0707",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](35,227,368,292) A s p , Matthias\n\n![text](36,344,939,526) Specimen clavis Aristophanicae, duas priores comqedias complectens ; accedit appendix de dialectis. - 4:o. Orig.\n\n![text](220,572,648,640) = Engestr. C.IV.1.47."
+}

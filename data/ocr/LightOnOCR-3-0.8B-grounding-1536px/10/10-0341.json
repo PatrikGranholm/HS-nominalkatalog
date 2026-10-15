@@ -1,0 +1,16 @@
+{
+ "id": "10-0341",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](103,125,624,192) [D u c k e r, Otto Reinholt]\n\n![text](103,271,990,504) Se: Gertten, Hans Christoffer von ( -1719) hovkvartermästare Hos Hedvig Sofia, hertiginna av Hollstein, betienta som warda defrayerade, nämligen ...\n\n![image](463,807,535,927) black circular stamp with vertical gray stripe"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0438",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](46,62,340,129) Gustav I\n\n![text](44,167,827,372) Konung Gustafs den 1. s orsaker hwarföre Wästeråhrs handell giordes 1529. Avskrift.\n\n![text](290,411,679,488) i A.95.: s.17–36."
+}

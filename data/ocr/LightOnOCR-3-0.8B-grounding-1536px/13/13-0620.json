@@ -1,0 +1,16 @@
+{
+ "id": "13-0620",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,147,739,217) Flensburg, Ellen Sophia (1877- )\n\n![text](27,296,362,357) Ellen Hagen 80 år.\n\n![text](102,441,308,500) i: L 87:4:1"
+}

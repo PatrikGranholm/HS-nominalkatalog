@@ -1,0 +1,16 @@
+{
+ "id": "52-0101",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.86,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](677,34,850,96) L 95:2:37\n\n![text](40,141,904,264) Z e t t e r s t r ö m, Erik Harald (1904-1997) (pseud. Kar de Mumma) författare\n\n![text](41,315,640,376) Lilla stjärna där. Sthlm 1956.\n\n![text](39,429,550,487) Med ded. till Moa Martinson\n\n![image](466,809,539,928) circular black stamp with vertical gray stripe\n\n![text](694,824,866,894) L0L 25"
+}

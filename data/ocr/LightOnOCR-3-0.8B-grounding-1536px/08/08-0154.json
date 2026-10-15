@@ -1,0 +1,16 @@
+{
+ "id": "08-0154",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/154",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.62,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](37,144,427,212) Coijet, C. F.\n\n![text](37,254,857,381) Se: Coijet, W. J.: En kort beskrivelse om Ljungby gård, horn och pipa."
+}

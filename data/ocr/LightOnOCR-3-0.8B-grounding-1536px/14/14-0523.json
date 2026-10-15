@@ -1,0 +1,16 @@
+{
+ "id": "14-0523",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](651,62,774,125) U 288a\n\n![text](101,234,700,292) Fulleröbibliotek\n\n![text](101,351,785,578) Catalogue de Livres qui concernent L'Architecture suivant leurs Classes. Commencé 1742. Avskrift 1924. 79 s. 1 vol. Fol.\n\n![text](104,744,309,809) acc.1982/72"
+}

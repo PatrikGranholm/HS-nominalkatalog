@@ -1,0 +1,16 @@
+{
+ "id": "31-0700",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](622,46,874,109) L.13:3a:9-10\n\n![text](30,269,853,337) Moore, Thomas (1779-1852) irl. skald\n\n![text](31,386,970,506) Ur Thomas Moores Loves of the angels m.m. Fol. [samt] Nationalsånger. Efter Th. Moore."
+}

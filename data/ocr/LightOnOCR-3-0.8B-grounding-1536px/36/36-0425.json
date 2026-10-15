@@ -1,0 +1,16 @@
+{
+ "id": "36-0425",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](26,252,548,321) Praxis medica\n\n![text](30,362,952,434) Se: Drossander, Anders x. 83."
+}

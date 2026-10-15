@@ -1,0 +1,16 @@
+{
+ "id": "48-0414",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,233,666,314) Ulleråkers härad\n\n![text](22,340,988,490) Ärfeligen ... bortgifne Gods uti ... U. härad. 1655.\n\n![text](229,514,640,594) Engestr. C.VII.1.18.\n\n![text](707,796,877,867) $\\mathcal{E} \\mathcal{L} \\mathcal{b} \\quad 8 \\mathcal{b}$"
+}

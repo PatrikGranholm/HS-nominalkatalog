@@ -1,0 +1,16 @@
+{
+ "id": "20-0090",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,182,626,257) Holmberg, Adam Peter\n\n![text](47,299,314,367) Biogr. handl.\n\n![text](148,357,966,429) i: Eichhorn: Konsthist.saml.4. = I. 15."
+}

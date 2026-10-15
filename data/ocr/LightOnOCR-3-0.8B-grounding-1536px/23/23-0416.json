@@ -1,0 +1,16 @@
+{
+ "id": "23-0416",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](301,188,589,264) Kjellbye, Mats\n\n![text](301,304,711,388) Se: Öberg, Alexander\n\n![text](306,441,554,511) i: Vp 11h:36"
+}

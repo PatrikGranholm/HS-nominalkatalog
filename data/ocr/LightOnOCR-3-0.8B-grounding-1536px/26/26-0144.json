@@ -1,0 +1,16 @@
+{
+ "id": "26-0144",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/144",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](731,25,953,137) M. 250 a.\n\n![text](41,211,961,380) Lagerkrantz Johan [Ludvig], f. 1875. d. 1954\n\n![text](40,388,875,524) Minnen från en Islandsfärd sommaren 1928. 1 vol., 4:0, 36 bl.\n\n![footer](35,884,184,967) 1948/24"
+}

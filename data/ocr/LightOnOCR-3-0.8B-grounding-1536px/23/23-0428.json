@@ -1,0 +1,16 @@
+{
+ "id": "23-0428",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](607,42,907,109) Vp 11d:1980/81:1\n\n![text](105,151,911,221) K j e l l i n , Gösta (1936- ), regissör\n\n![text](107,326,830,387) Se: Aischylos & Sofokles..Oidipussagan."
+}

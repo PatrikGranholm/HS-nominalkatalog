@@ -1,0 +1,16 @@
+{
+ "id": "30-0418",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](724,62,849,128) Vp 329\n\n![text](90,170,642,237) Martin du Gard, Roger\n\n![text](90,282,949,513) FAR LELEUS TESTAMENTE. Lantlig fars. Uppförd av Stockholms Studentteater 1937 & 1938. Duplic. pjäsex. med teckningar av Carl Ivar Sandström\n\n![image](475,826,547,944) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0261",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,24,905,148) Autogr. Sv.\n\n![text](64,182,340,254) Key, Ellen\n\n![text](66,292,985,364) Eftersommar. [Adalbert Stifter.]- 10 bl. 4:o."
+}

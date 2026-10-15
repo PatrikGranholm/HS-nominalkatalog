@@ -1,0 +1,16 @@
+{
+ "id": "13-0228",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](761,34,968,107) i: Vt.128.\n\n![text](46,174,601,247) Fast, Uno, kyrkoherde\n\n![text](45,291,847,417) Verser vid hans bröllop med Anna Sophia Springer 1760. -"
+}

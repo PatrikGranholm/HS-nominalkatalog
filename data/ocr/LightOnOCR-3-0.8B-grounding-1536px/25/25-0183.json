@@ -1,0 +1,16 @@
+{
+ "id": "25-0183",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](66,110,798,175) Kungssätersfördraget\n\n![text](68,219,167,284) 1471.\n\n![text](68,334,533,396) Ahnlund, Nils, excerpter.\n\n![text](126,446,315,509) i: L 69:79"
+}

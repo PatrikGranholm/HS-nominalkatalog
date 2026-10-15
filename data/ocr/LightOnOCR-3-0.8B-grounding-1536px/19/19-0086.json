@@ -1,0 +1,16 @@
+{
+ "id": "19-0086",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](42,227,577,305) [Hedenius, släkten]\n\n![text](42,351,985,530) Se: Wahlström, L., Ur Lydia Wahlströms papper. 1. Biographica. L.38:1g."
+}

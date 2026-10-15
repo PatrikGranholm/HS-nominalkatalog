@@ -1,0 +1,16 @@
+{
+ "id": "35-0086",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](28,240,546,306) Palmsköld, Elias\n\n![text](31,357,866,424) Samlingar till bibliographia Sveogothica.\n\n![text](212,462,927,541) Rålamb. 4:o N:o 23,24,24a,105-125b."
+}

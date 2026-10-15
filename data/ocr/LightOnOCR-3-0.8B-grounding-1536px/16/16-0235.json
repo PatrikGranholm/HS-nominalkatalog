@@ -1,0 +1,16 @@
+{
+ "id": "16-0235",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,46,924,120) X. 906.\n\n![text](44,171,396,241) Grison, Fr.\n\n![text](46,284,618,354) Von Pferden. 1599. - Fol."
+}

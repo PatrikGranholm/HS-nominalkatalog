@@ -1,0 +1,16 @@
+{
+ "id": "27-0052",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header_image](661,48,894,190) handwritten annotation \"J.s. 18a.\"\n\n![text](11,214,427,279) Larsson, Sture\n\n![text](11,377,998,564) En Comediae-Direkteur i Örebro. Några biografiska och kulturella uppgifter om Carl Gottfrid Seuerling och hans familj. 1 häfte, 4:0.\n\n![footer](9,884,142,972) 1947/5"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0040",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](675,45,942,121) V.p. 11 b 39.\n\n![text](66,244,664,316) J ü n g e r, Johann Friedrich\n\n![text](66,415,838,484) Våra tiders goda ton. Komedi i en akt.\n\n![text](66,506,983,572) 1860-talet. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0662",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](119,254,285,317) Härnevi.\n\n![text](118,357,855,432) Ärnevi Se: Vidbo F.b.6. sid.133-144."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0500",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,237,807,309) Västergötland: fornminnen\n\n![text](25,348,999,483) Se: Säve, P.M.A., Fornminnen från Gotland Östergötland och Vestergötland. fol. F. m. 26.\n\n![text](694,800,866,877) 66b LS"
+}

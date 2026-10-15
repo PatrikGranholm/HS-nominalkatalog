@@ -1,0 +1,16 @@
+{
+ "id": "36-0401",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,251,346,314) Postverk\n\n![text](30,360,950,544) Se: [Preussen], Berättelse om Postverket i Preussiska länderna. Engestr. C.XIII. 1.16."
+}

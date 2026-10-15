@@ -1,0 +1,16 @@
+{
+ "id": "05-0769",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/769",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  981
+ ],
+ "text": "![text](31,74,280,132) Borgare\n\n![text](34,177,239,234) och gäster.\n\n![text](32,281,496,341) Ahnlund, Nils, excerpter.\n\n![text](87,387,276,447) i: L 69:39"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0186",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](799,13,949,95) S. 114.\n\n![text](26,242,485,311) Mässan, Svenska\n\n![text](28,348,907,481) Stycken av Svenska messan. Från 1600-talet. 1 konv."
+}

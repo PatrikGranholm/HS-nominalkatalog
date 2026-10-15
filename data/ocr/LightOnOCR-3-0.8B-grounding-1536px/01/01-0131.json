@@ -1,0 +1,16 @@
+{
+ "id": "01-0131",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](29,217,670,292) Adelsprivilegier\n\n![text](29,333,992,462) Drottning Kristinas brev om grevliga privilegier, 26 jan. 1651.\n\n![text](172,496,722,572) Engestr. B.I.2.11. (nr 57)."
+}

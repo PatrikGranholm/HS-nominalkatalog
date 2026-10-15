@@ -1,0 +1,16 @@
+{
+ "id": "12-0005",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,167,470,236) E l å p r o f v e t .\n\n![text](42,281,753,349) Comedie uti en ackt. Öfvers. - 4:0.\n\n![text](101,344,508,407) Se: Kotzebue, A. von."
+}

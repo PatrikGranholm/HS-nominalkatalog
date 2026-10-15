@@ -1,0 +1,16 @@
+{
+ "id": "47-0178",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,12,985,92) $\\text{D. 222: 1-2.}$\n\n![text](24,242,537,311) Tessin, Carl Gustaf\n\n![text](24,354,946,481) Samlingar rörande framlidna riks-rådet grefve Carl Gustaf Tessins mynt-samling på Åkerö.\n\n![page_number](701,804,872,881) 47 177"
+}

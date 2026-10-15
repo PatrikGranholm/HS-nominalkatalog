@@ -1,0 +1,16 @@
+{
+ "id": "52-0006",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](738,22,988,103) i: Vt. 128.\n\n![text](20,242,994,324) [Yckenberg, borgmästare]\n\n![text](24,362,511,431) Verser öfver honom 1790.\n\n![text](698,818,870,894) 900 25"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0285",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/285",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](55,138,892,251) D r y s é n, Per Samuel (1760-1818) teol.dr., kyrkoherde\n\n![text](55,304,964,427) Anhållan om resepass för stud. Carl Arvid Hagman, 1813\n\n![text](114,484,411,538) i: Autografsaml."
+}

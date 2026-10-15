@@ -1,0 +1,16 @@
+{
+ "id": "06-0215",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](637,54,938,122) Vp 11e:1971/72:7\n\n![text](60,157,675,227) B r e c h t , Bertolt (1898-1956)\n\n![text](59,272,999,337) Den goda människan från Sezuan. Övers.: Ebbe Linde.\n\n![text](58,387,991,454) Pjäshäfte Stadsteatern spelåret 1971/72. [Duplic.]"
+}

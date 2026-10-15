@@ -1,0 +1,16 @@
+{
+ "id": "12-0498",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](546,66,712,129) Vp11h 15\n\n![text](138,152,609,210) Eriksen, Kristin\n\n![text](138,266,912,440) EI FORESTILLING OM LAESTADIUS. Tromse Totalteatret 1996. Maskinskrivet pjäshäfte\n\n![image](474,824,546,943) black circle with vertical gray line"
+}

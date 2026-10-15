@@ -1,0 +1,16 @@
+{
+ "id": "19-0463",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](783,22,935,94) X. 281.\n\n![text](37,172,674,245) Hermelin, Samuel Gustav\n\n![text](37,274,975,404) Berättelse om bergwercken uti Norrige ...1768. Orig. 1 Vol. 4:0."
+}

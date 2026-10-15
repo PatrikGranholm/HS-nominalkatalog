@@ -1,0 +1,16 @@
+{
+ "id": "14-0709",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](33,162,555,235) F a l t - t e l e g r a f\n\n![text](34,271,961,461) Se: Pellegrin, M. J.: Traités d'escrime ... suivis d'un traité de Télégraphie militaire ... 1861.- = X. 912."
+}

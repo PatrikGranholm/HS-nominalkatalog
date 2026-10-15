@@ -1,0 +1,16 @@
+{
+ "id": "21-0118",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](74,117,964,239) I n g e r m a n, Josua (1685-1774) generalmajor, adlad Adlerbielke\n\n![text](75,292,488,354) Se: Adlerbielke, Josua"
+}

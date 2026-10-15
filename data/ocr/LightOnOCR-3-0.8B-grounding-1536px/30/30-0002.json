@@ -1,0 +1,16 @@
+{
+ "id": "30-0002",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](608,71,912,142) Vp 11e:1981/82:5\n\n![text](64,179,833,252) M c C o y , Horace (1897–1955) am. förf.\n\n![text](70,304,629,364) Se: Ray Herman. Maratondansen."
+}

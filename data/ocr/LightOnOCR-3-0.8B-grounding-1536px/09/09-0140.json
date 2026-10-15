@@ -1,0 +1,16 @@
+{
+ "id": "09-0140",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](690,61,885,125) M 171 a 15\n\n![text](100,193,862,312) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](103,372,935,432) Diverse lösa excerpt ang. Hawai och Martinet."
+}

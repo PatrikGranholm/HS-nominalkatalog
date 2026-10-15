@@ -1,0 +1,16 @@
+{
+ "id": "02-0170",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](810,21,918,94) Vo.6.\n\n![text](35,197,387,267) Anhanget.\n\n![text](35,311,917,437) Wargiaden eller Handlingar hörande till Anhangets qvartaler. - 4:0. 22 bl."
+}

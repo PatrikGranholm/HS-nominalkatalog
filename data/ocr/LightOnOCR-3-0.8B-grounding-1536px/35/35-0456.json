@@ -1,0 +1,16 @@
+{
+ "id": "35-0456",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,249,950,314) Petri, Laurentius, Nericius, ärkebiskop\n\n![text](27,362,985,540) Een förklaringh och uttydelse på Wästerårs Re- cess aff hwadh orsak och grundh han gjordh war. Fol. Afskr. fr. 1600.\n\n![text](170,582,537,657) Engestr. B.X.1.42."
+}

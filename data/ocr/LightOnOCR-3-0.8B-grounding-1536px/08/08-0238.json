@@ -1,0 +1,16 @@
+{
+ "id": "08-0238",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/238",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](796,18,943,87) B. 374.\n\n![text](47,170,581,240) Colling, Lars Johan\n\n![text](47,279,840,352) Föreläsningar vid universitetet i Lund.\n\n![list](107,362,950,553)\n1: Försök till en svänsk jurisprudentia illustris, af Sveriges rikes lagar och stadgar utdragit. - 1757.\n\n![list](111,550,621,611)\n2: Svänska lagfarenheten."
+}

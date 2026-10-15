@@ -1,0 +1,16 @@
+{
+ "id": "42-0170",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.46,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](798,12,966,110) $\\times A. 414.$\n\n![text](27,242,518,324) Simon, R. Övers."
+}

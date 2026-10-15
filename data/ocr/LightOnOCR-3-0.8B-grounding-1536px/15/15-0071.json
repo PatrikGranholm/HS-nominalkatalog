@@ -1,0 +1,16 @@
+{
+ "id": "15-0071",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/71",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](57,221,468,297) [G a l l e, släkten]\n\n![text](55,340,957,412) Se: Elgenstierna, G., Ätten Galle i Sverige.\n\n![text](750,460,937,522) H.10c:10."
+}

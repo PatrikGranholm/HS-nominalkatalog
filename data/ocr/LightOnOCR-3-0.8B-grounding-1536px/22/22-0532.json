@@ -1,0 +1,16 @@
+{
+ "id": "22-0532",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![list](11,206,368,276)\n+ [ Karl XII ]\n\n![text](53,377,911,507) Se: [Dialog ang. den politiska situationen 1700.] (I: V.s.33 a.)"
+}

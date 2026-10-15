@@ -1,0 +1,16 @@
+{
+ "id": "06-0429",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](775,34,921,102) A. 100.\n\n![text](44,157,474,224) Breviarium.\n\n![text](43,269,944,456) Fragment. Skrivet i Sverige och nyttjat i en uppländsk kyrka (möjl.Sigtuna). - Perg. hs. från 1400-t. 1 Vol. 8:0."
+}

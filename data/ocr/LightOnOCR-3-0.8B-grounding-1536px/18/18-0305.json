@@ -1,0 +1,16 @@
+{
+ "id": "18-0305",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](725,132,844,195) D 323b\n\n![text](96,206,456,270) H a n d l i n g a r\n\n![text](96,320,936,464) från medeltiden. M von Celse, Handlingar från Medeltiden.\n\n![text](95,580,874,646) Se även Celse, Handlingar från Medeltiden.\n\n![image](467,812,539,937) circular black stamp with vertical white line"
+}

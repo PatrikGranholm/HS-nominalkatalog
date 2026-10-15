@@ -1,0 +1,16 @@
+{
+ "id": "02-0496",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](61,111,806,177) Arne11, Carl (1734-1811) brigadchef\n\n![text](62,226,957,352) Skrivelse ang. resepass för rekryten Petter Worm 1775\n\n![text](122,401,417,457) i: Autografsaml."
+}

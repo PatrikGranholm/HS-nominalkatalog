@@ -1,0 +1,16 @@
+{
+ "id": "11-0723",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.11,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](20,25,934,101) 3. L.19:1-8\n\n![text](48,249,825,318) Ekmarck, Lars August (1785-1869)\n\n![text](49,372,292,432) Brev till...\n\n![list](87,454,477,522)\n6. Gårdshandlingar.\n\n![list](87,517,314,577)\n7. Diverse.\n\n![list](85,568,992,688)\n8. Blom, F., Inventarium öfver Kongl.modellkammaren\n\n![image](466,812,538,933) black circle with vertical gray line\n\n![text](46,848,357,921) 1951/32, 1953/3"
+}

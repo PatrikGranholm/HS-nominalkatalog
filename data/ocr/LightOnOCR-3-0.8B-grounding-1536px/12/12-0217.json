@@ -1,0 +1,16 @@
+{
+ "id": "12-0217",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,169,481,239) Engeström, J von\n\n![text](44,281,881,411) Utkast till en ny grundlag för Sverige. - Fol.\n\n![text](127,460,533,524) = Engestr. Osign.47."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0643",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](694,27,983,94) Kempes autogr.\n\n![text](44,232,677,301) B o n d e, Christer (1621–1659)\n\n![text](44,333,815,399) Verifikation 27 april 1646. 8:0. 1 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0494",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](848,31,978,103) T. 22.\n\n![text](27,244,385,311) Stockholm\n\n![text](26,354,998,534) Nya Teatern. [Josephson, Ludvig Oskar] Nya teatern. Handskrivet och tidningsurklipp. 1 pf. fol.\n\n![text](700,800,871,879) 44 491"
+}

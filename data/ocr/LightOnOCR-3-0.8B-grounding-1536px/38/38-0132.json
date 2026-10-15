@@ -1,0 +1,16 @@
+{
+ "id": "38-0132",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](39,111,397,171) R i k s b a n k e n\n\n![text](40,224,409,281) m.fl. banker 1641 f.\n\n![text](40,340,499,400) Ahnlund, Nils, excerpter.\n\n![text](94,451,265,514) i: L 69:7"
+}

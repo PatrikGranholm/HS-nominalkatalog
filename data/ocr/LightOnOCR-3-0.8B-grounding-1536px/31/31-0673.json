@@ -1,0 +1,16 @@
+{
+ "id": "31-0673",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/673",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](92,137,998,266) [M o n s e n, Ludvig Johan, feiersvend, evangelist Stavanger]\n\n![text](92,316,300,376) Biographica\n\n![text](183,427,355,491) i: L 64:5"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0682",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/682",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,109,874,251) [De la Gardie, Maria Aurora, g. von Baranoff (1758-1811)]\n\n![text](36,282,987,400) De la Gardie, Carl Julius (1728-1786) kapten, överkammarherre\n\n![text](35,454,999,647) Anhållan om resepass för sig, dottern Marie Aurore De la Gardie, jungfrun Maja Lena Kilman, pigan Anna Sorander och lakejen Olof Hammarström, 1768\n\n![text](89,691,387,750) i: Autografsaml."
+}

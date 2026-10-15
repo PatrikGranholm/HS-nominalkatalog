@@ -1,0 +1,16 @@
+{
+ "id": "18-0270",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](42,176,353,251) [ Handel ]\n\n![text](40,299,902,419) Discurs imellan en adelsman och en kiöpman angående handeln i Sverige. Afskr.\n\n![text](224,466,672,531) = Rålamb. 4:0., nr.135."
+}

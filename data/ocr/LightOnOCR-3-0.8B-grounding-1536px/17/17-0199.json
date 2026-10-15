@@ -1,0 +1,16 @@
+{
+ "id": "17-0199",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](698,46,870,106) H 38a 1-2\n\n![text](32,160,463,215) Gävlesläkter\n\n![text](31,302,961,414) Sehlberg, E., Gefle och dess slägter. Kopia utförd av stadsarkitekten i Gävle E. A. Hedin.\n\n![footer](31,837,166,911) 1969/20"
+}

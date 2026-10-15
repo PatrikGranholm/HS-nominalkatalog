@@ -1,0 +1,16 @@
+{
+ "id": "02-0019",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](799,31,935,103) Ep.a.8\n\n![text](37,174,998,307) [ Anckarström, Jacob Johan, öfverstelejtnant, (1729-1777).\n\n![text](33,346,998,655) Svåra minnes märken för öfversteleut: och rid. J.J.Anckarström. - 4:o. En brefsamling med anledning af Fru A., f.Dufvas frånfälle 25/2 1771. - Afskrifter af tingsprotokoll 1771 21/3 och 1767 2/3."
+}

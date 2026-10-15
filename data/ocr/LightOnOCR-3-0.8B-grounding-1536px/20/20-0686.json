@@ -1,0 +1,16 @@
+{
+ "id": "20-0686",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](48,145,429,205) Högberg, Ernst\n\n![text](50,287,890,343) Smärre dikter och minnen samlade av E.H. 1854\n\n![text](179,400,445,460) i: Ep. L 32:18"
+}

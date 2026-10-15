@@ -1,0 +1,16 @@
+{
+ "id": "21-0084",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](48,177,540,240) Imhoff, Amalia von\n\n![text](46,296,966,461) Sjö-andarna.- Se: Woelffl: Sångstämman till Sjö-andarna.- = S. 160."
+}

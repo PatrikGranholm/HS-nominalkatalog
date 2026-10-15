@@ -1,0 +1,16 @@
+{
+ "id": "38-0557",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/557",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.25,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](38,106,999,220) [R o s e n s t r ö m, Carl (1666-1736) assessor i G a ta hovrätt]\n\n![text](35,268,853,336) Fleming, Herman (165(4)-1718) kapten, lagman\n\n![text](37,390,926,500) Fragment av hovrättens dom mot välb. Carl Rosenström\n\n![text](93,563,388,618) i: Autografaml."
+}

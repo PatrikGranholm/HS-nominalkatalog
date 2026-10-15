@@ -1,0 +1,16 @@
+{
+ "id": "07-0030",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](631,65,801,137) U 29 b:3\n\n![text](75,147,959,216) C a l l m e r, Johan Axel Christian 1908-\n\n![text](74,266,976,562) Berättelse över en resa till Tyskland, Italien och Grekland den 16 april-30 juni 1950, företagen med understöd av Lundstedtska fonden. (Berättelser av Lundstedtska utrikes-stipendiater.3.)"
+}

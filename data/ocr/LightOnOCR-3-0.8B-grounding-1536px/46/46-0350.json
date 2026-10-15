@@ -1,0 +1,16 @@
+{
+ "id": "46-0350",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](164,204,672,269) Sävare socken, Skarab.län.\n\n![text](161,311,470,384) F.h.9. avd.134.\n\n![page_number](707,801,877,881) 46 348"
+}

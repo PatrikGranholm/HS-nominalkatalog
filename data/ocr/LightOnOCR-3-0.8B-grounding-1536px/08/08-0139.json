@@ -1,0 +1,16 @@
+{
+ "id": "08-0139",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](54,131,873,202) C o i j e t, Carl Fredrik (1768-1857) amiral\n\n![text](53,241,875,358) Rangeringen 1-6. Tryckt lista med egenhändig underskrift.\n\n![text](111,417,407,474) i: Autografsaml."
+}

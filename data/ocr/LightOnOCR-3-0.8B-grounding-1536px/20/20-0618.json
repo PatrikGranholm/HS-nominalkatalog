@@ -1,0 +1,16 @@
+{
+ "id": "20-0618",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/618",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](162,252,698,330) Häggenås socken, Jämtl.län.\n\n![text](162,364,333,442) F.1.9:5."
+}

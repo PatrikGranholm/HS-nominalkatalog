@@ -1,0 +1,16 @@
+{
+ "id": "21-0008",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](624,22,929,92) Vp 11e:1989/90:5\n\n![text](48,127,609,197) I b s e n , Henrik (1828–1906)\n\n![text](49,244,162,303) BRAND.\n\n![text](47,357,977,479) Pjäshäfte Stockholms Stadsteater spelåret 1989/90. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0078",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,122,938,257) [Bergenstråhle, Anton Gabriel (1760-omkr. 1798) auditör]\n\n![text](40,276,894,390) Bergenstråhle, Rudman (1724-1813) kammarherre, hovrättsråd\n\n![text](37,448,915,622) Försäkran om Rudman Bergenstråhles iterering av 1782 års kronoutlagor för Anton Gabriel Bergenstråhle 1782\n\n![text](93,679,389,738) i: Autografsaml."
+}

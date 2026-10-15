@@ -1,0 +1,16 @@
+{
+ "id": "38-0568",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](738,23,990,101) U. 249: 1-2.\n\n![text](27,248,874,316) Rosersbergs bibliotek\n\n![text](27,361,952,594) Alphabetisk catalogue uppå Boksamlingen vid Rosersbergs lustslott. Börjad och egenhändigt författad af dess ägare [Carl XIII] åhr 1801. Del. 1-2. 2 vol. fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0315",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.82,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](801,19,955,106) B. 785.\n\n![text](28,247,996,484) S t j e r n m a n n , Anders Anton von Alla riksdagars och mötens besluth ... Register till Tredje delen. Orig. Fol. 1 konv.\n\n![text](24,734,188,811) 1904/81.\n\n![text](711,803,883,876) $\\mathcal{E} \\mathcal{L} \\mathcal{E} \\quad \\mathcal{b} \\mathcal{b}$"
+}

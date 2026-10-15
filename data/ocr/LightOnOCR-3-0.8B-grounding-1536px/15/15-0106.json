@@ -1,0 +1,16 @@
+{
+ "id": "15-0106",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](61,137,881,254) G a r d e l l, Catharina Christina g. Cramér (1786-1864) förf:a\n\n![text](60,303,640,367) Se: Cramér, Catharina Christina"
+}

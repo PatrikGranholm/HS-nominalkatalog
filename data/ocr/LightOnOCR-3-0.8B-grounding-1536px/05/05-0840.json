@@ -1,0 +1,16 @@
+{
+ "id": "05-0840",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/840",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](64,137,938,245) B o t i n, Anders (1724-1790) kammarråd, histo- riker\n\n![text](66,304,955,474) Skrivelse till statskontoret ang. Lappmarks eck- lesiastik verkets medel 1775, undertecknat av bl.a. Anders Botin\n\n![text](124,536,418,589) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0228",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.65,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](50,175,994,312) C o l l i n, Christen [Christian Dreyer] (1857-1926) no.litt.-hist:ker\n\n![text](50,350,898,497) Kunsten og moralen. [Excerpter ur C:s bok 1894].\n\n![text](94,524,996,774) = Söderberg, V., Böra moraliska hänsyn tillämpas vid bedömandet av skön litteratur ...; Bil. - i: Söderberg, V., V.Söderbergs papper ... 1:1. D.142 f: 1 1"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0407",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](46,77,955,161) [Harald Gille ( -1136) norsk konung]\n\n![text](48,204,509,265) Ahnlund, Nils, excerpter.\n\n![text](103,314,311,379) i: L 69:116"
+}

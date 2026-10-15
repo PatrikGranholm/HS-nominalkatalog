@@ -1,0 +1,16 @@
+{
+ "id": "36-0013",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](50,115,440,182) [P i h l, bokhållare]\n\n![text](48,227,994,346) Fahlström, Ludvig (1655-1721) landshövding, ombudsråd, pres. i Wismarska tribunalet\n\n![text](50,394,957,691) Inlaga till kungl. hovrätten med översändande av bokhållare Pihls å fältskärare Cadovius vägnar communicerade besvärsskrift emot Fahlströms resolutioner samt madam Blix däremot ingivna förklaring, 1711\n\n![text](107,744,402,801) i: Autografsaml."
+}

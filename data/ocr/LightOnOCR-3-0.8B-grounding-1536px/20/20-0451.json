@@ -1,0 +1,16 @@
+{
+ "id": "20-0451",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,17,962,99) * D. 890.\n\n![text](40,196,437,271) Hut-credit\n\n![text](40,311,940,496) Der verfallene Hut-credit. (Polit.conjunktur-skr. fr. 1740, afskr. i Geheimearchivet i Kjöbenhavn 1887, mars.) -"
+}

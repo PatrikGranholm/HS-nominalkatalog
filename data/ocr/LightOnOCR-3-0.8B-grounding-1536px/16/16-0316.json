@@ -1,0 +1,16 @@
+{
+ "id": "16-0316",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](774,34,980,102) i: D. 366.\n\n![text](42,167,599,236) [ Gränser, Sveriges ]\n\n![text](40,279,960,464) Handlingar om Sveriges gränser under medeltiden. Avskrifter ur Horn samlingar på Fogelvik. -"
+}

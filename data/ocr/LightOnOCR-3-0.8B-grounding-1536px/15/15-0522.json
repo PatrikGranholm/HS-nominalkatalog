@@ -1,0 +1,16 @@
+{
+ "id": "15-0522",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](75,76,655,147) Gissler, Nils(1715–1771)\n\n![text](78,248,583,309) Om Nordskenens beskaffenhet\n\n![text](79,474,468,538) i: X 503h sid. 53–69."
+}

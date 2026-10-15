@@ -1,0 +1,16 @@
+{
+ "id": "12-0660",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/660",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](788,12,957,76) I.e. 28.\n\n![text](35,177,594,247) Eugénie, prinsessan\n\n![text](35,287,980,520) Mitt af år 1885 bewittnade original-testamente att ... af ... majoren Nils Gustaf von Cederwall öppnas, behållas och bevakas. - 1 Konv. Fol."
+}

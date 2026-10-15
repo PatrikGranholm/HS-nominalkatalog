@@ -1,0 +1,16 @@
+{
+ "id": "05-0433",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](34,137,986,207) B o b e r g, Anna Katarina f.Scholander (1864-1935)\n\n![text](37,256,875,371) 9 st. fotografier visande tablær komponerade av A.B.\n\n![text](92,429,357,487) i: I.s 11:13 a"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0115",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](822,32,969,103) U. 150.\n\n![text](27,250,710,320) Kungl. biblioteket\n\n![text](29,374,948,554) Register över Pastoral- Samlingarna i Kongl. Biblioteket. Anm.: Samlingarne gjordes af Fr. Öhrströmer och sönderskuror 1860. 1 vol. 4:0."
+}

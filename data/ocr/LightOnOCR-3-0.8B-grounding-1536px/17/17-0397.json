@@ -1,0 +1,16 @@
+{
+ "id": "17-0397",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](727,16,885,86) R 34:166\n\n![text](27,125,900,199) [H a g b e r g, Karl August (1810-1864), förf.]\n\n![text](41,246,509,310) Warburg, Karl (1852-1918)\n\n![text](41,309,826,369) Föreläsning vid Göteborgs högskola år 1890"
+}

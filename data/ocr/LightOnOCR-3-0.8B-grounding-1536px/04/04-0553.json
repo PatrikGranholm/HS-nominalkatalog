@@ -1,0 +1,16 @@
+{
+ "id": "04-0553",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header_image](837,5,982,108) handwritten annotation \"M. 87 a.\"\n\n![text](55,207,896,272) M. 87 a.\n\nBibliotekssakkunniga 1918\n\n![text](53,381,979,561) Förarbeten till SOU 1924:7. Uppgifter insända till de 1918 28/7 tillkallade sakkunniga angående läroverksm. fl. bibliotek. - 1 portf., 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0513",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](154,191,627,266) Viby socken, Österg.län.\n\n![text](154,303,444,375) F.h.7. avd.66.\n\n![text](153,418,321,488) F.h.9:3.\n\n![text](154,531,461,598) F.h.6. avd.110.\n\n![text](703,796,875,872) 512 05"
+}

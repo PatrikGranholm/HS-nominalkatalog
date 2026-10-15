@@ -1,0 +1,16 @@
+{
+ "id": "16-0325",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](58,224,479,291) Gröna Rutan\n\n![text](61,337,972,514) Se: Askelöf, J.Chr., Tal till P.A.Nyström i Gröna Rutan på värdshuset Blå Porten den 29 febr.1819. i: $\\mathcal{J} \\mathcal{m} \\ 12:2.$"
+}

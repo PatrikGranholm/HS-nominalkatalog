@@ -1,0 +1,16 @@
+{
+ "id": "17-0045",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.05,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](38,137,781,214) G y l l e n b o r g , Gustaf Fredrik\n\n![text](40,251,716,324) Se:\"Birger Jarl\". - = S. 150."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0125",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,18,961,91) * D. 372.\n\n![text](44,181,981,247) F r e d e n h e i m , Carl Fredrik (1748-1803)\n\n![text](44,296,994,417) Påfvebref. Recenserande förteckning uppå de ... 1783 ifrån Rom ankomne afskrifter. - Orig. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0489",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header_image](730,12,900,124) handwritten annotation \"V.s. 7a:\" in red ink\n\n![text](10,151,914,237) Hyltén-Cavallius, Gunnar Olof\n\n![text](11,327,992,622) Excerpter och anteckningar rörande samhällsförhållanden och seder i äldre tid i Varend och övriga Småland.\n\n![footer](7,892,157,972) 1946/26"
+}

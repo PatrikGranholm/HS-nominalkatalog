@@ -1,0 +1,16 @@
+{
+ "id": "35-0507",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](88,133,914,196) Petrus Jonae Angermannus\n\n![text](90,250,634,309) Se: Angermannus, Petrus Jonae"
+}

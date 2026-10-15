@@ -1,0 +1,16 @@
+{
+ "id": "04-0405",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](759,6,934,70) Huseby 13\n\n![text](21,118,731,177) Bernhard av Clairvaux\n\n![text](21,234,815,344) Epistula Bernhardi ad fratres de Monte Dei. På latin. 1400-talet."
+}

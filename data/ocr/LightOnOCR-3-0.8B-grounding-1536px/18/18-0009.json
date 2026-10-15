@@ -1,0 +1,16 @@
+{
+ "id": "18-0009",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](51,100,590,177) [Halberstadt, Hans]\n\n![text](50,221,514,287) Ahnlund, Nils, excerpter.\n\n![text](107,335,314,397) i: L 69:116"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0111",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](25,242,907,314) Silfverstierna, Johan Månsson\n\n![text](25,354,966,492) Extracter ur brev från J- M- S-, 21 juli o. 18 aug. 1647.\n\n![text](188,526,738,603) Engestr. B.I.2.11.(N:o 41)."
+}

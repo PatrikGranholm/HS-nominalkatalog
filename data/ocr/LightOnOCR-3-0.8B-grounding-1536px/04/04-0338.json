@@ -1,0 +1,16 @@
+{
+ "id": "04-0338",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](740,40,949,107) L 38: 31: 1\n\n![text](37,148,824,271) Bergström, Albert (1847-1928) bruksägare, industriman\n\n![text](38,321,946,387) \"Tankar om tillvaron\" samt 2 föredrag 1901, 1927."
+}

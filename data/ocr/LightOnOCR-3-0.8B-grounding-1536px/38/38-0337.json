@@ -1,0 +1,16 @@
+{
+ "id": "38-0337",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](821,31,968,106) Vu. 61.\n\n![text](29,197,727,259) Rochonville, Charles de\n\n![text](27,307,992,600) L'heureux esclave lorrain. [ci-devant capitaine des grenadiers à cheval du Czar, fait esclaves par les Tartares à l'affaire du Prouthe le 30 de juin 1711, racheté de 24 du mois suivant par le Roi de Suède Charles XII ...]\n\n![text](28,592,970,717) Dedikations-exemplar från författaren till konung Fredrik I. 1 vol. 4:o."
+}

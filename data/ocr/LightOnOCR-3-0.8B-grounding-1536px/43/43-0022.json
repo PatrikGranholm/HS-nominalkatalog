@@ -1,0 +1,16 @@
+{
+ "id": "43-0022",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](31,103,242,183) [s l o t s]\n\n![text](32,227,494,289) Ahnlund, Nils, excerpter.\n\n![text](87,339,463,404) i: L 69:151:Vasaborg\n\n![page_number](705,799,875,875) 43 020"
+}

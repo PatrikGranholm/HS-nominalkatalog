@@ -1,0 +1,16 @@
+{
+ "id": "33-0005",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](22,242,998,371) [N o l c k e n, Erik Mattias von, statssekretäre. f.1694, d.1755]\n\n![text](31,364,999,484) Se: Zinzendorf, N.L.v., Schreiben an den Staatssekr. von N-. Engestr. B.X.1.69."
+}

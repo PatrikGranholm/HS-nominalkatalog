@@ -1,0 +1,16 @@
+{
+ "id": "03-0533",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,206,562,274) Bender, kalabaliken i\n\n![text](29,319,999,448) Se: Roos, Ax., Kort berättelse huru det tillgicl ... 1740. Engestr. B.II.2.1.(nr 108)."
+}

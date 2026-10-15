@@ -1,0 +1,16 @@
+{
+ "id": "47-0504",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](757,31,964,108) i: U. 373.\n\n![text](24,241,412,311) T i l a s , Daniel,\n\n![text+](653,247,905,319) landshöfding\n\n![text](20,351,531,422) Manuscripter, 40, 2 blad.\n\n![text](20,414,998,590) Catalogue öfwer Manuscripter och samlingar i Sterbhuset efter min Sal. Broder. Fol. 4 blad.\n\n![text](705,801,875,874) COS 47"
+}

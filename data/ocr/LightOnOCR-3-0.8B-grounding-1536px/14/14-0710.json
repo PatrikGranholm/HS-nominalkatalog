@@ -1,0 +1,16 @@
+{
+ "id": "14-0710",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/710",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,162,397,227) Fältjänst\n\n![text](42,274,962,392) Om sysslorna uti fäldt. Hs. från 1700-talet. Avskrift.\n\n![text](227,423,838,542) = Engestr. C.XIX.6.23. (avl. till Krigsarkivet)"
+}

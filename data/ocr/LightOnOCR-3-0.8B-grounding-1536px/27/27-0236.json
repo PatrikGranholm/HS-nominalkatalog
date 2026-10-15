@@ -1,0 +1,16 @@
+{
+ "id": "27-0236",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](740,25,966,99) i: Vt. 128.\n\n![text](11,230,461,327) [L e i j e r , flera]\n\n![text](28,358,272,427) Verser till."
+}

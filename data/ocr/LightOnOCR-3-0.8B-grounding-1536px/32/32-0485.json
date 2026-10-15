@@ -1,0 +1,16 @@
+{
+ "id": "32-0485",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/485",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,29,968,116) A. 421.\n\n![text](25,254,380,319) Nicodemus\n\n![text](25,357,966,490) Om Sancta Marias föräldrar ... 4:o. 199 s. fr. 1700-t."
+}

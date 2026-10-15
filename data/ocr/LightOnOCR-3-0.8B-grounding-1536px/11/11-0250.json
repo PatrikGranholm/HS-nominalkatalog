@@ -1,0 +1,16 @@
+{
+ "id": "11-0250",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](58,109,899,229) Ehrenheim, Ulrika Eleonora von f. von Engeström (1788-1864)\n\n![text](60,262,695,319) Se: Engeström, Ulrika Eleonora von"
+}

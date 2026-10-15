@@ -1,0 +1,16 @@
+{
+ "id": "01-0280",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](751,39,903,111) I.a.7 b\n\n![text](77,187,717,257) [Adlersparre, Sophie]\n\n![text](75,302,901,424) Brev m.m. angående Sophie Adlersparre ur Mathilda Silows kvarlåtenskap."
+}

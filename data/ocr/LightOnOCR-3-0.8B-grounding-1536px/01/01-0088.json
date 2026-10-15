@@ -1,0 +1,16 @@
+{
+ "id": "01-0088",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](56,81,966,150) A d e l b o r g, Johan Aron (1742-1785) hovrättsråd\n\n![text](57,197,893,314) Undertecknat utdrag ur borgarståndets protokoll 1792\n\n![text](111,372,393,427) i: Autografsaml."
+}

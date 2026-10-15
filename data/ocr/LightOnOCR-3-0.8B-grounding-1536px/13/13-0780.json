@@ -1,0 +1,16 @@
+{
+ "id": "13-0780",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/780",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](769,33,909,104) L 55:36\n\n![text](31,179,944,244) Folkpartiets socialpolitiska kommitté\n\n![text](33,290,908,414) Handlingar (i: Kerstin Hesselgrens efterlämnade papper)."
+}

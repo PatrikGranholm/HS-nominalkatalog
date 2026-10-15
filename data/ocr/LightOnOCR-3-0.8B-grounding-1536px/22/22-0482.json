@@ -1,0 +1,16 @@
+{
+ "id": "22-0482",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,47,875,111) D 761\n\n![text](104,269,350,330) Carl XII\n\n![text](103,384,670,446) Dagbok. \"Carl XII:s dagbok.\""
+}

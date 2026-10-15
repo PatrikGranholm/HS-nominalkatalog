@@ -1,0 +1,16 @@
+{
+ "id": "08-0647",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/647",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,167,679,234) C ö l e r , Margareta Elisabeth\n\n![text](38,282,925,403) Se: Visbok, innehållande tyska, franska och svenska visor...1692-1763. = Vs. 31."
+}

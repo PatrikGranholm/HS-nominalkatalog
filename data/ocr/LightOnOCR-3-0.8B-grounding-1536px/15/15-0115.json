@@ -1,0 +1,16 @@
+{
+ "id": "15-0115",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](42,154,637,222) G a r i s s o l e s , Antoine\n\n![text](41,267,997,620) Ad serenissimam potentissimamque principem Christinam Augustam, Sueciae, Gothiae, Vandaliaeque reginam, Gustavi Magni filiam.- i: Poetices artis compendium m.m.- 1 Vol. Fol.,brunt skbd. 368+10 opag.s. = Vu. 4."
+}

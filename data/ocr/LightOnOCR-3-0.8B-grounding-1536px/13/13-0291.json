@@ -1,0 +1,16 @@
+{
+ "id": "13-0291",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](572,44,896,121) Vp 11d:1968/68:95\n\n![text](72,159,716,282) F e i f f e r, Jules (1929- am. förf., tecknare\n\n![text](75,337,999,451) Smärre mord, små små mord, små små mord av kärlek. Övers.: Torsten Ehrenmark.\n\n![text](76,574,896,641) Pjäshäfte Dramaten spelåret 1968/69. [Dupl.]\n\n![image](464,811,535,931) black circle with vertical gray line"
+}

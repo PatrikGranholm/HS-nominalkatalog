@@ -1,0 +1,16 @@
+{
+ "id": "52-0079",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](0,244,999,367) \"Zethermanska Bellmanshandskriften\".\n\n![text](0,367,981,493) En avskrift av denna, bestyrkt av J.P. Theorell, inköptes 1907 av KB och ligger i V. f. 36.\n\n![page_number](696,809,870,887) 620 75"
+}

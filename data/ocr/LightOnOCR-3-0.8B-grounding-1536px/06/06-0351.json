@@ -1,0 +1,16 @@
+{
+ "id": "06-0351",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/351",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](766,44,996,119) S. 151:1-2\n\n![text](37,157,534,224) Brendler, Edvard\n\n![text](40,269,812,388) \"Edmond och Clara\". Melodrama av B-. - 1 pf. Fol.\n\n![text](39,392,918,637) Text (poem författat af O.U.Torslow). Partitur af musiken, satt för full orkester. Utskrifter af musiken för hvarje instrument i orkestern."
+}

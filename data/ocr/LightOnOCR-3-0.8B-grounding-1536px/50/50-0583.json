@@ -1,0 +1,16 @@
+{
+ "id": "50-0583",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](819,10,968,90) Vt. 75.\n\n![text](25,237,474,299) Wiebe, Joh. Didr.\n\n![text](25,351,944,528) Carmen över Kronprins Gustafs och Prinsessan Sophia Magdalena bilägersfest 1766 den 4 Nov. Fol.\n\n![text](707,796,880,870) 185 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0309",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](29,237,957,317) Codex Ottobonianus nr 1990\n\n![text](31,357,979,481) Se: [Birgitta], Acta et processus canonizacionis Sanctæ Birgittæ"
+}

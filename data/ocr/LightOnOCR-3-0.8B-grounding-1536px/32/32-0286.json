@@ -1,0 +1,16 @@
+{
+ "id": "32-0286",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](785,25,948,98) *D. 772.\n\n![title](25,247,383,310) Nachricht\n\n![text](27,360,992,600) von dem Verstorbenen Senat. und General Feld. Marchall Herr Graff Magnus Steenbock wie auch von des fürstliche Holstein Gottorphische Haus- es gehabte Vorhaben gegen Dänemark."
+}

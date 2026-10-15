@@ -1,0 +1,16 @@
+{
+ "id": "24-0222",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](42,85,79,147) K\n\n![text](38,146,351,212) Copie bok\n\n![text](38,250,917,377) för landshöfdingarnes i Uplands län embets- skrifvelser 1681-1687. - Fol.\n\n![text](160,424,569,492) = Engestr. B.V.2.13."
+}

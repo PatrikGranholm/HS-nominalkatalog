@@ -1,0 +1,16 @@
+{
+ "id": "40-0041",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,237,547,318) [S a c k , Sophia Lovisa]\n\n![text](28,360,337,430) Se: Spens, S.L."
+}

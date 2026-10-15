@@ -1,0 +1,16 @@
+{
+ "id": "25-0009",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](725,41,951,113) i: Vt. 128.\n\n![text](27,241,648,327) [Kuhman, Johan Henrik]\n\n![text](29,374,619,442) I anledning af hans död 1801."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0039",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](718,19,962,92) i: V.s. 143.\n\n![text](46,169,436,235) Gram, Fredrique\n\n![text](46,279,964,351) \" Ej jorden någon sällheter äger ... \" 1806.-"
+}

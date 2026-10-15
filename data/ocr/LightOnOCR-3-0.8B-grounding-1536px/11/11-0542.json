@@ -1,0 +1,16 @@
+{
+ "id": "11-0542",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,177,599,252) E k e b l a d , Claes d. y.\n\n![text](48,287,964,421) Åtskilliga mina tal och haranger vid ett och annat tillfälle. - Fol. Orig.; något tryck.-\n\n![text](170,466,617,531) = Engestr. B.VII.2.18."
+}

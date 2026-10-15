@@ -1,0 +1,16 @@
+{
+ "id": "32-0226",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](166,232,738,299) Mölltorps socken, Skarab.län.\n\n![text](164,341,453,413) F.1.9:3 bl.49."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0080",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](134,81,274,137) Gambasca\n\n![text](132,193,766,322) Kommunalä förordningar och räkenskaper från Piemonte\n\n![text](131,362,604,441) i: Til. lat. 9 [B 822-909]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0385",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](574,32,881,103) Vp 11e:1988/89:6\n\n![text](54,147,396,207) Henley, Beth\n\n![text](55,258,762,321) ENSAMMA HJÄRTAN. Övers.: Lena Persson.\n\n![text](55,374,999,498) Pjäshäfte Stockholms Stadsteater spelåret 1988/89. [Duplic.]"
+}

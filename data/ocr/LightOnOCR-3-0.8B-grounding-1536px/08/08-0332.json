@@ -1,0 +1,16 @@
+{
+ "id": "08-0332",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](612,51,914,120) Vp 11e:1988/89:2\n\n![text](56,162,542,224) Cordelier, Jeanne\n\n![text](55,272,964,340) ÄNGLA – CAMILLE. I samarbete med Teater Galeasen.\n\n![text](54,391,982,513) Pjäshäfte Stockholms Stadsteater spelåret 1988/89. [Duplic.]"
+}

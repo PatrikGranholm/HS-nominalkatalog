@@ -1,0 +1,16 @@
+{
+ "id": "39-0220",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](11,240,546,319) [R y d e l i u s , Anders]\n\n![text](29,358,994,547) Öfwer den ... gambla Probsten ... Joh. Rydelius [Grafskrift på vers vid R:s begravning den 8 juni 1718].\n\n![text](133,588,824,652) i: Verser över enskilda: Rydelius."
+}

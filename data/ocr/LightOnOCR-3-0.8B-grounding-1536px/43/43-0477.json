@@ -1,0 +1,16 @@
+{
+ "id": "43-0477",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](27,257,219,318) S t a a t\n\n![text](26,369,861,433) Kurtzer wegweiser zum Schwedischen Staat.\n\n![text](108,484,535,548) Se: Benzelstjerna, O.\n\n![page_number](711,800,883,877) 43 476"
+}

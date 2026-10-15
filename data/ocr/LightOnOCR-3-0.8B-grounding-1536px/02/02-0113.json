@@ -1,0 +1,16 @@
+{
+ "id": "02-0113",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](831,33,921,101) I.52\n\n![text](38,200,940,281) [ Anders on, Oscar, d.1868, målare ]\n\n![text](37,316,978,454) Biografiska notiser om A. i : Mandelgren,N.M.: Samlingar om Svenska konstnärer. Målare."
+}

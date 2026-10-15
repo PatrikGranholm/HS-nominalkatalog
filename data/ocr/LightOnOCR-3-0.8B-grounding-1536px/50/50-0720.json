@@ -1,0 +1,16 @@
+{
+ "id": "50-0720",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,127,729,207) [V i l é n, Agda Yolanda (1877- )]\n\n![text](34,311,589,372) Hagen, Ellen, Några minnesord.\n\n![text](144,484,317,545) i: L 87:8\n\n![image](464,806,537,928) circular black stamp with vertical white line\n\n![text](703,806,875,884) 612 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0896",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/896",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](777,47,927,114) F.f. 6.\n\n![text](48,199,642,259) Bureus, Johannes Thomae\n\n![text](46,309,999,488) Runstenar i kopparstick [195 st. af Sigism. Vogel 1647 o.f.år] och träsnitt [37 st., tryckta redan 1624]. - 8:0.\n\n![text](46,505,999,678) Ant. Ark:s sign.F.f.6.- Utgör illustrationsmaterial (samma numrering) till Bureus Runahäfd, Ant.Ark. F.a.l."
+}

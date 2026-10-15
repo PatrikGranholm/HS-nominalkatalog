@@ -1,0 +1,16 @@
+{
+ "id": "50-0131",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,16,962,104) $^{\\text{D. 120.}}$\n\n![text](20,242,496,314) Welt-spiegel\n\n![text](22,357,966,487) Speculum et harmonia mundi. Das ist Weldt-Spiegel. Orig. Fol.\n\n![text](705,801,877,874) OEL OS"
+}

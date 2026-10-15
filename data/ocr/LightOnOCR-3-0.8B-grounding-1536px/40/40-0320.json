@@ -1,0 +1,16 @@
+{
+ "id": "40-0320",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](27,252,342,318) Sandhamn\n\n![text](27,366,951,547) Till Generaltullarrendesocietetens respective herrar fullmäktige [ang. prästbeställning i Sandhamn]. 3 bl. fol.\n\n![text](88,596,946,716) i: Samf:s Pro fide et christianismo arkiv, 20:4:16."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0440",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.75,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](29,253,357,316) R ö n n o w , M.\n\n![text](29,353,929,490) Se: [Biografier.]: Samling af biograf. m.fl. uppsatser. Rålamb. Fol. N:o 101."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0420",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](26,213,542,279) Cromerus, Martinus\n\n![text](24,320,985,451) Martinus Cromerus ad S.R.M:tem Poloniae, 30 jan. 1562.\n\n![text](127,487,638,562) Engestr. B.I.1.11.(nr 3)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0111",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,182,396,260) [ H e d i n , J. ]\n\n![text](42,306,453,375) Se: Askers kyrka ...\n\n![text](246,407,774,474) i: = Rålamb. 4:o.,nr.155."
+}

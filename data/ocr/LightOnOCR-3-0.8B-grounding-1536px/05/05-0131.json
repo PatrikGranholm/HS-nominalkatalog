@@ -1,0 +1,16 @@
+{
+ "id": "05-0131",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](69,110,990,218) Biörenclou, Mattias (1607-1671) minister riksråd, kansliråd\n\n![text](72,277,484,334) Se: Biörnklou, Mattias"
+}

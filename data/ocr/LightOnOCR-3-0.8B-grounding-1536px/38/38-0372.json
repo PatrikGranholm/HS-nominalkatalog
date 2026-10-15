@@ -1,0 +1,16 @@
+{
+ "id": "38-0372",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](596,27,946,107) i: V.s. 142:1:12.\n\n![text](27,252,564,318) R o l a n d e r , Nicolaus\n\n![text](29,365,992,548) Armorum Suecorum, Gothorum, Vandal:q: explicatio succincta ... oblata ... in Maio, Iunecopia anno 1639."
+}

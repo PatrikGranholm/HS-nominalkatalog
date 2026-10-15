@@ -1,0 +1,16 @@
+{
+ "id": "30-0339",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](51,82,999,210) [Margareta Valdemarsdotter (1353-1412) dansk-svensk-norsk drottning]\n\n![text](49,259,510,321) Ahnlund, Nils, excerpter.\n\n![text](104,372,312,433) i: L 69:128"
+}

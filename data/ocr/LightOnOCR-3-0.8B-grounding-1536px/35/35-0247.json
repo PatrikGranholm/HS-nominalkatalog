@@ -1,0 +1,16 @@
+{
+ "id": "35-0247",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,242,766,317) P e c h t o l s d o r f (nära Wien)\n\n![text](28,372,274,432) Mariakyrkan.\n\n![text](30,447,970,511) Se: Böner och lectier ... A. 175."
+}

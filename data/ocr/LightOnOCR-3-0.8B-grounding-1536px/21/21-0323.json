@@ -1,0 +1,16 @@
+{
+ "id": "21-0323",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,196,305,267) Janson,\n\n![text](672,203,901,263) brukskassör\n\n![text](37,307,570,374) Tal öfver J- . /10 1849.-\n\n![text](138,369,853,431) i: Ekström, K.P.: Minnesord ... 4:0.\n\n![text](709,431,875,491) = I. 19."
+}

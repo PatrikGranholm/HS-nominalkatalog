@@ -1,0 +1,16 @@
+{
+ "id": "50-0609",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](760,27,931,99) U. 50 b.\n\n![text](25,248,606,316) Wieselgren, Harald\n\n![text](27,362,996,597) Strödda anteckningar rörande svenska handskrifter i främmande bibliotek (huvudsakligen handskrifter av birgittinskt upphov). Ett konvolut folio.\n\n![text](703,801,876,874) 209 05"
+}

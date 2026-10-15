@@ -1,0 +1,16 @@
+{
+ "id": "20-0734",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/734",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](164,259,511,319) Hökhuvuds socken.\n\n![text](164,371,370,429) Runstenar.\n\n![text](161,477,574,549) F.b.18. sid.325-329."
+}

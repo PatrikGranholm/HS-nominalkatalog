@@ -1,0 +1,16 @@
+{
+ "id": "37-0300",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](800,23,929,101) Vp. 3.\n\n![title](27,246,300,311) Recueil\n\n![text](28,354,987,596) de theatre. 4:0. (Inneh.: \"Ju flere kockar, ju värre soppa\"; Traduction libre de Gustave Vasa, tragedie lirique.) - (Dr. Hedv. Elisab. Charlottas bibl.)"
+}

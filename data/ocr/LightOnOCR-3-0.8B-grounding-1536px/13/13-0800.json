@@ -1,0 +1,16 @@
+{
+ "id": "13-0800",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/800",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](31,109,726,170) F o r b e s, Jakob (1580-1656) kapten\n\n![text](31,194,912,319) Kontrakt ang. tvist mellan J. Forbes, Åke Wrång och Jakob Feif om arv, 1650\n\n![text](90,381,388,435) i: Autografsaml."
+}

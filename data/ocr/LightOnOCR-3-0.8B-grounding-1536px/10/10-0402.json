@@ -1,0 +1,16 @@
+{
+ "id": "10-0402",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](824,16,968,86) I.h.26.\n\n![text](44,157,459,222) Duraeus, Erik\n\n![text](42,270,996,581) De redeligen vandrandes salighet efter döden. Predikan öfver riksrådet grefve Adam Horn... i Tryserums kyrka.1778. Afskr. - Begräfnings- tal öfver riksrådinnan grefvinnan Anna Catha- rina Horn, f.Meijerfeldt...1779. Afskr.- 4:0."
+}

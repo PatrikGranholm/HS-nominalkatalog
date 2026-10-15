@@ -1,0 +1,16 @@
+{
+ "id": "49-0359",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](718,16,969,96) i: Vt. 128.\n\n![text](18,231,483,319) [Wallin, J 0]\n\n![text](22,357,392,424) Verser till honom.\n\n![page_number](698,801,875,884) 49 384"
+}

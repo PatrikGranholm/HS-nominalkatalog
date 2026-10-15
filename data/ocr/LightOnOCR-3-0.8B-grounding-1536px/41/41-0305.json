@@ -1,0 +1,16 @@
+{
+ "id": "41-0305",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,244,647,313) Schwanengelus, S\n\n![text](29,354,904,427) Rhetorica Synoptica ... Weimar 1633. 12:o.\n\n![text](112,471,986,541) i: Mollerus, A., Ablegmina logica ... P.79."
+}

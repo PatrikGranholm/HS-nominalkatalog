@@ -1,0 +1,16 @@
+{
+ "id": "20-0507",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.97,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](766,27,951,91) L.26:3 f.\n\n![text](38,244,941,369) Hyltén-Cavallius, Gunnar Olof (1818-1889)\n\n![text](38,416,999,652) Ur mitt framfarna lif. [Urspr. titel: Återblickar på mitt förflutna lif.] Hågkomster af Gunnar Olof Hyltén-Cavallius. Sunnanvik Dec.1871 - Nov. 1882. Fol. 100 beskr.bl.\n\n![text](160,677,938,796) Utg. i tryck: Ur mitt framfarna lif... Sthlm, Norstedt 1929"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0255",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](807,39,937,111) U. 59.\n\n![text](38,164,675,234) Björnstjerna, Johan\n\n![text](40,276,960,398) Böcker och skrifter som af Emanuel Swedenborg blifvit författade. - Fol."
+}

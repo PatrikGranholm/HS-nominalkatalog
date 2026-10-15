@@ -1,0 +1,16 @@
+{
+ "id": "44-0251",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](744,27,1000,150) i: B. 220:22, B. 338.\n\n![text](24,240,626,314) S t i e r n h i e l m , Georg\n\n![text](24,355,953,475) Betänkande m råå och röör gällande öfwer ur- mineshäfd.\n\n![page_number](707,806,878,879) 44 249"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0515",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](751,1,981,84) M. 23: 1-6.\n\n![text](25,250,396,311) T i l a s , Daniel\n\n![text](24,360,998,421) Svenska topografiska samlingar. Orig. och afskr. 1-6. 4:o. 6 pf.\n\n![text](22,477,987,774) 1: Stockholm;-2: Upland;-3: Södermanland, Westmanland Nerike, Dalarne, Wermeland; - 4: Norrland, Lappland, Finland; - 5: Östergötland; - 6: Bleking, Halland, Dal, Westergötland, Bohuslän, Öland, Gotland.\n\n![text](705,802,875,872) bLS 2b"
+}

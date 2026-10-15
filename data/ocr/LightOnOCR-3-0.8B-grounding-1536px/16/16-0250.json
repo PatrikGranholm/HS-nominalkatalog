@@ -1,0 +1,16 @@
+{
+ "id": "16-0250",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](26,230,424,299) G r o t i u s, Hugo\n\n![text](27,345,966,524) Sequentes versus scripti sunt manu propria ... H- G- ... [undert.:] ex autographo descripsit Nicolaus P. Grubb, 14 sept. 1676.\n\n![text](129,566,661,642) Engestr. B.I.2.5. (nr 16)."
+}

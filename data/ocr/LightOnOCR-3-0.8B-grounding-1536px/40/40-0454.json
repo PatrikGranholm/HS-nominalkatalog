@@ -1,0 +1,16 @@
+{
+ "id": "40-0454",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/454",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](738,18,964,94) i: Vt. 128.\n\n![text](25,247,618,431) Scheffer, Johan von Verser på hans namnsdag 1742."
+}

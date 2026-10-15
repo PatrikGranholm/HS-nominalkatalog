@@ -1,0 +1,16 @@
+{
+ "id": "13-0719",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/719",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,151,764,227) [F o c k (?), Anna Maria, hushållerska]\n\n![text](38,257,872,370) Ehrenmalm, Georg (1723-1807) överstelöjtnant, hovrättsråd\n\n![text](36,424,949,547) Anhållan om resepass för hushållerskan Anna Maria Fock (?) 1756\n\n![text](92,604,389,661) i: Autografsaml."
+}

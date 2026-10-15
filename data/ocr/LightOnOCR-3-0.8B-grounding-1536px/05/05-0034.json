@@ -1,0 +1,16 @@
+{
+ "id": "05-0034",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/34",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](29,209,424,287) [B i e l k e, Nils]\n\n![text](29,328,990,514) [Utdrag av kungl. brev m.m. angående N- B-s politiska verksamhet 1688-98; möjl. härrörande från processen mot honom.]\n\n![text](170,551,780,630) Engestr. B.II.1.12.(nr 79-80)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0806",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/806",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](25,241,661,317) \"Subrettintrigen\"\n\n![text](27,358,251,424) Se: Gersin.\n\n![text](818,352,964,431) Vp. 11.\n\n![text](700,800,872,881) 45 803"
+}

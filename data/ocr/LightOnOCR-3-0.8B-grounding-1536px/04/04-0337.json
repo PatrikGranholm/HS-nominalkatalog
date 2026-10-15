@@ -1,0 +1,16 @@
+{
+ "id": "04-0337",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](755,47,962,116) V.o. 21 a.\n\n![text](40,205,579,274) Bergström, Alarik\n\n![text](41,322,900,507) Dikter av B. finnas i : Akademiska studier (tillfällighets- verser m.m. från Juvenalorden)."
+}

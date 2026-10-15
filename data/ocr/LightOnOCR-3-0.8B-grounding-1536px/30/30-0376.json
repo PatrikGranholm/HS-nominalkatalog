@@ -1,0 +1,16 @@
+{
+ "id": "30-0376",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.61,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](39,106,325,166) Markgäld\n\n![text](41,217,501,279) Ahnlund, Nils, excerpter.\n\n![text](96,333,285,394) i: L 69:44"
+}

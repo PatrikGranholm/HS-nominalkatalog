@@ -1,0 +1,16 @@
+{
+ "id": "02-0213",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](822,83,908,157) B 99\n\n![text](44,146,294,204) Annales\n\n![text](48,257,566,317) fratrum minorum Visbyensium.\n\n![text](44,548,811,619) Även MfH 139 (pos), 140 (neg), 408 (neg.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0246",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](700,17,926,90) i: Vt. 128.\n\n![text](22,237,788,314) [Leijonflycht, Carl Otto]\n\n![text](25,361,966,484) Se: Wenström, E., Sång wid studeranden Carl Otto Leijonflychts grift den 17 mars 1829."
+}

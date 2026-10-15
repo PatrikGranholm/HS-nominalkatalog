@@ -1,0 +1,16 @@
+{
+ "id": "20-0464",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/464",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](1,190,703,264) +[ H w a s s e r, Ebba Charlotta Elisa ]\n\n![text](37,372,598,434) Se: Josephson, L., Elise Hwasser.\n\n![text](592,404,681,606) Biogr. Sn. Pfs."
+}

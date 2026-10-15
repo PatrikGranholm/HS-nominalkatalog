@@ -1,0 +1,16 @@
+{
+ "id": "03-0182",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,111,942,224) B a r c k, Samuel Larsson (1662-1743) statssekr., riksråd\n\n![text](35,287,479,347) Autografer, 3 st., odat.\n\n![text](91,404,387,458) i: Autografsaml."
+}

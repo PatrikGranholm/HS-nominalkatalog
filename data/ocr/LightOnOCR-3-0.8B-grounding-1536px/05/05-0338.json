@@ -1,0 +1,16 @@
+{
+ "id": "05-0338",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.23,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](42,180,359,262) Blidberg\n\n![text](46,297,942,486) \"Slädfarten\", \"Sköna Anna\", \"Nattriddaren\" i: Sångstycken m. acc. för Piano-Forte. S. 183."
+}

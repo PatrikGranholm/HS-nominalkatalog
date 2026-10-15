@@ -1,0 +1,16 @@
+{
+ "id": "09-0700",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](51,131,948,245) De la Gardie, Ulrik Gustaf (1727-1809) hovmarskalk, ländshövding\n\n![text](51,298,946,471) Kvitto på de pengar, som båtsmannen Lars Ritters arvingar har att fordra för tjänst vid flottan, undertecknat av bl.a. U.G. De la Gardie, 1791\n\n![text](109,531,406,584) i: Autografsaml."
+}

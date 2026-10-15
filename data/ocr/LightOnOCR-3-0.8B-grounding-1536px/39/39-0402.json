@@ -1,0 +1,16 @@
+{
+ "id": "39-0402",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](51,112,411,174) Rännebanan\n\n![text](52,226,256,284) 1580-talet.\n\n![text](49,343,513,409) Ahnlund, Nils, excerpter.\n\n![text](106,458,275,519) i: L 69:1"
+}

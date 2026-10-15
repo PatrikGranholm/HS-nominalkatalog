@@ -1,0 +1,16 @@
+{
+ "id": "07-0164",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,135,864,204) [Carlberg, Johan Dan, underkonduktör]\n\n![text](48,250,994,366) Carlberg, Johan Eberhard (1683-1773) stadsingenjör, stadsarkitekt\n\n![text](48,428,975,486) Intyg för underkonduktören Johan Dan Carlberg 1751\n\n![text](104,546,399,599) i: Autografaml."
+}

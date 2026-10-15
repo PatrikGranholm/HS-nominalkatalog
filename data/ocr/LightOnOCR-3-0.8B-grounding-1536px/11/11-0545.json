@@ -1,0 +1,16 @@
+{
+ "id": "11-0545",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](44,188,477,254) E k e b l a d , Claes\n\n![text](44,304,985,484) Se: Carl, Hertig av Södermanland.: Explication ...de la surprise du camps de gardes... 16 Juni 1768. ( Skänkt till E- av förf.) -\n\n![text](188,525,635,590) = Engestr. C.XIX.3.12.\n\n![text](418,582,900,660) (avl. till Krigsarkivet)"
+}

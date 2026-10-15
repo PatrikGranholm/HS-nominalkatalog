@@ -1,0 +1,16 @@
+{
+ "id": "15-0445",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](751,6,960,72) X.208:1-2.\n\n![text](46,176,756,247) Gezelius, Georg (1735-1789)\n\n![text](46,293,940,357) Vitterhets- och Läromssamlingar.1-2. - Fol."
+}

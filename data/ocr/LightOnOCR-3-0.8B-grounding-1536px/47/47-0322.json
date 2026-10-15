@@ -1,0 +1,16 @@
+{
+ "id": "47-0322",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](31,218,954,287) Thomas, Episcopus Cantuariensis d. 1170\n\n![text](31,335,974,457) Se: Benedictus, Vita et miracula S. Thome Cantuariensis.\n\n![text](709,800,880,875) 47 321"
+}

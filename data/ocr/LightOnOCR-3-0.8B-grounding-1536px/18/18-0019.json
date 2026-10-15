@@ -1,0 +1,16 @@
+{
+ "id": "18-0019",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](798,11,964,80) Vt. 118.\n\n![text](46,154,601,217) Halenius, Engelbert\n\n![text](46,266,988,503) Oratio gratulatoria in adventum ... Engelberti Halenii, Scarensis dioeceseos episcopi eminentissimi in gymnasio Sc. d. 15 junii 1754, habito ab Andrea Vidbom. - 1 h. 4:0."
+}

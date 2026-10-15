@@ -1,0 +1,16 @@
+{
+ "id": "48-0207",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](162,197,568,266) Tuna socken, Ups. län.\n\n![text](161,307,448,380) F.h. 2:115,116.\n\n![page_number](707,801,877,875) 902 87"
+}

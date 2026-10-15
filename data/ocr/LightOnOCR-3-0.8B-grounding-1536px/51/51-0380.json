@@ -1,0 +1,16 @@
+{
+ "id": "51-0380",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![title](44,98,257,167) V å g h u s\n\n![text](43,212,920,280) Klädeshus. Tull- och packhus. Mynthus. Kruthus.\n\n![text](44,333,511,394) Ahnlund, Nils, excerpter.\n\n![text](100,447,291,511) i: L 69:49\n\n![text](698,800,870,872) 628 LS"
+}

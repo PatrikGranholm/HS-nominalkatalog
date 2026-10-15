@@ -1,0 +1,16 @@
+{
+ "id": "23-0378",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/378",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![page_number](794,50,892,138) P. 83\n\n![text](25,225,666,294) Kingelberg, Joachim F\n\n![text](26,347,927,409) De Ratione Studii. Liber vere Aureus. 12:o.\n\n![text](25,511,706,580) Schürer v. Waldheim. Kat. n:o 108"
+}

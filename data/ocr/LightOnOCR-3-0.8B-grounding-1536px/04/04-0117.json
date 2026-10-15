@@ -1,0 +1,16 @@
+{
+ "id": "04-0117",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](37,122,575,190) [B e r g h, Magnus, skeppare]\n\n![text](35,231,981,349) Ehrencreutz, Olof Benjamin (1702-1772) hovrättsråd, landshövding\n\n![text](35,404,798,464) Resepass för skepparen Magnus Bergh, 1743\n\n![text](92,521,388,574) i: Autografsaml."
+}

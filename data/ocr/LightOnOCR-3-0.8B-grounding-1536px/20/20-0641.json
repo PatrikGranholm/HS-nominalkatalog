@@ -1,0 +1,16 @@
+{
+ "id": "20-0641",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/641",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](37,173,476,242) Helsingland\n\n![text](38,287,920,411) Se: Brocman, N.R.: Resa i Helsingland. 1763. - Fol. AA. = F.e. 23."
+}

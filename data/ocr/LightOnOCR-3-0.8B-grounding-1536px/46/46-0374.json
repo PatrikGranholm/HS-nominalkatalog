@@ -1,0 +1,16 @@
+{
+ "id": "46-0374",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header_image](737,15,975,127) handwritten annotation \"V.f. 2016:1-8.\"\n\n![text](37,237,938,309) Söderberg, Hjalmar, f. 1869, d. 1941\n\n![text](35,414,996,648) Mina minnen av Oskar Levertin. Manuskript till ett radioföredrag. & 4 vol. + 3 vol. tryckta arbeten som ägts av Hj. S-g med anteckningar o. förstrykningar av S-g. 1 pf. & 4 + 3 voll.\n\n![text](37,804,200,879) 1946/11.\n\n![text](707,804,877,879) 228 9b"
+}

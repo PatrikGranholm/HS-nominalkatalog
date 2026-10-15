@@ -1,0 +1,16 @@
+{
+ "id": "51-0470",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](153,201,322,264) Värnamo.\n\n![text](151,304,442,379) F.h.8. avd.11.\n\n![text](151,416,321,493) F.1.9:4.\n\n![text](700,796,872,871) 51 469"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0094",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/94",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  985
+ ],
+ "text": "![header](824,15,972,87) S. 184.\n\n![text](25,227,505,287) Musikstycken\n\n![text](27,333,974,444) Samling av musikstycken. Från första fjärdeleden av 1800-talet. 1 vol. 4:0."
+}

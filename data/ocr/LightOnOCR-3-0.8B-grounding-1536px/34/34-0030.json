@@ -1,0 +1,16 @@
+{
+ "id": "34-0030",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](737,97,837,157) L 160\n\n![text](71,177,795,298) Oldberg, Karl Ragnar (1916–1969) fil.mag., red.\n\n![text](71,354,946,583) Brev- och manuskriptsamling. 2.048 brev till och från Ragnar Oldberg. Övriga brev 1 st. Oident. brev, Manuskript och tidningsurklipp m.m. [Se förteckning i realkatalogen !]"
+}

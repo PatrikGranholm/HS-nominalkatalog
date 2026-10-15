@@ -1,0 +1,16 @@
+{
+ "id": "06-0727",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/727",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](788,51,916,122) A.959.\n\n![text](38,168,675,242) Bryniolphus Gerlaci\n\n![text](39,282,958,411) Skara stifts biskops-krönika. Afskr.fr.slutet af 1500-talet. - 4:0."
+}

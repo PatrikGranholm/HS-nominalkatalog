@@ -1,0 +1,16 @@
+{
+ "id": "35-0511",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](24,252,501,317) Petrus Olavi\n\n![text](28,367,990,487) Constitutiones seu Addiciones ad Regulam Saluatoris per Petrum Olavi.\n\n![text](110,537,967,657) i: Birgitta, Regula Sancti Saluatoris, bl. 28-39. A. 11."
+}

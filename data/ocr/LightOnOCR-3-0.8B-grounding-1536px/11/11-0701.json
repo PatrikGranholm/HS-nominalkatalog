@@ -1,0 +1,16 @@
+{
+ "id": "11-0701",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](59,133,897,244) Ekman, Gustaf (1711-1794) kommissarie vid Karta Sigillata Kontoret\n\n![text](61,306,212,362) Autograf\n\n![text](117,420,413,474) i: Autografsaml."
+}

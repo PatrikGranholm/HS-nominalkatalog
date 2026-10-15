@@ -1,0 +1,16 @@
+{
+ "id": "02-0063",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](37,122,872,187) Andersson, Caleb J. (1910- red.\n\n![text](37,237,757,297) Dikter, utkast. Handskrivet manuskript.\n\n![text](36,351,667,412) = Erik Lindegrens papper L 105:965"
+}

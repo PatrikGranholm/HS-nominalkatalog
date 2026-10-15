@@ -1,0 +1,16 @@
+{
+ "id": "21-0521",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](768,44,898,118) L 2:25\n\n![text](51,240,953,309) J o h a n s o n, Klara Elisabeth (1875-1948)\n\n![text](54,357,994,419) En recensents baktankar. Tryckms. 1 pf. Tv.-8."
+}

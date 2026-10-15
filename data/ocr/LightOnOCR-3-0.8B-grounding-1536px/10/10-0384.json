@@ -1,0 +1,16 @@
+{
+ "id": "10-0384",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](605,44,910,113) Vp 11e:1966/67:4\n\n![text](66,135,481,193) D u r a s , Marguerite\n\n![text](66,244,886,395) HELA DAGARNA I TRÄDEN. Övers.: Gun & Nils A. Bengtsson.\n\n![text](66,446,999,511) Pjäshäfte Stadsteatern spelåret 1966/67. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0174",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](664,24,927,98) $^{\\text{D.}}$ 966: 1-2.\n\n![text](27,240,668,314) Riksdagen 1778 - 1779\n\n![text](29,360,925,484) Handlingar rörande Riksdagen som börjades d. 19 Oct. 1778 och slöts d. 26 Januari 1779."
+}

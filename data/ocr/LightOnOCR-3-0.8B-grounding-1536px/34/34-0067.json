@@ -1,0 +1,16 @@
+{
+ "id": "34-0067",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/67",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](740,84,946,155) i: U. 373.\n\n![text](16,239,638,330) [Olivecrantz, Johan]\n\n![text](27,362,659,429) Om O:s bibliotek. Fol. 11 blad."
+}

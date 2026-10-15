@@ -1,0 +1,16 @@
+{
+ "id": "30-0103",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](27,240,364,318) [Malm, Måns]\n\n![text](29,356,578,427) Om Måns Malm och skogsrået.\n\n![text](112,471,992,598) i: Hylten-Cavallius, G.O., Svenska folksag- ner och folkseder. Fol. V.s. 7:1:3."
+}

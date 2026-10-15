@@ -1,0 +1,16 @@
+{
+ "id": "07-0648",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.1,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](39,162,602,234) [C e l s i u s , Olof d. y.]\n\n![text](37,274,918,342) Se:[Celse,von]. Sköldebref ...1756. Afskr.\n\n![text](57,351,959,601) \": Utdrag af förteckning på de handskrifter O- C- gifvit till bibliothequet i Upsala.- i: Strödda handl.,förteckn. m.m. rör. offentliga bibliotek. - i:U. 86.\n\n![text](50,603,957,747) \": Lidén, J.H., Notae ad Historiam bibliothecae upsaliensis Olavi Celsii. i: U. 86."
+}

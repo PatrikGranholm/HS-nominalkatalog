@@ -1,0 +1,16 @@
+{
+ "id": "09-0739",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/739",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](848,24,977,94) N. 90.\n\n![title](39,176,516,247) Deleen, Carl Erik\n\n![text](40,279,959,514) Engelskt och svenskt lexikon. Af Carl Delen. Förra delen; Senare delen. Sthlm 1806-1807. Med egenhändiga ändringar och till. av förf. - 1 Vol., 4:0."
+}

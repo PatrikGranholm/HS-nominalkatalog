@@ -1,0 +1,16 @@
+{
+ "id": "21-0269",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/269",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](687,38,861,104) I j 12:16\n\n![text](77,149,855,266) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](79,321,838,386) Anteckningar om envoyé Elof Signeul. 4 s."
+}

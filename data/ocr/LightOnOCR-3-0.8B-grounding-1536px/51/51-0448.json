@@ -1,0 +1,16 @@
+{
+ "id": "51-0448",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,251,501,314) V ä r e n d s r ä t t\n\n![text](29,362,951,431) Se: Ekebom, N. & Stocke, J.: En kort relation\n\n![text](103,469,1000,597) i: Peringskiöld, J.: Monum. Sveo-Goth. 8,17. F. h. 8.\n\n![text](701,801,872,875) 447 15"
+}

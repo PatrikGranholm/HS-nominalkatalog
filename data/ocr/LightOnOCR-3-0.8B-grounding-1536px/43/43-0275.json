@@ -1,0 +1,16 @@
+{
+ "id": "43-0275",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 18.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](31,90,731,148) Cod. Sparfwenfeldt\n\n![table](31,170,999,714) <table>\n  <tr>\n    <td>1 = A. 135</td>\n    <td>10 = Va. 15</td>\n    <td>19 - D.1266</td>\n    <td>25 = D.1249</td>\n  </tr>\n  <tr>\n    <td>2 = Va. 17</td>\n    <td>11 = D.100 e.</td>\n    <td>20 = A. 902</td>\n    <td>26 = Vu. 15</td>\n  </tr>\n  <tr>\n    <td>3 = Va. 17</td>\n    <td>12 = D.1272a</td>\n    <td>21 = D.1351</td>\n    <td>27 = Vu. 20</td>\n  </tr>\n  <tr>\n    <td>4 = D. 121a</td>\n    <td>13 = D.1262</td>\n    <td>22 = A. 224</td>\n    <td>28 = D.121b</td>\n  </tr>\n  <tr>\n    <td>5 = Va. 6</td>\n    <td>14 = D.1265</td>\n    <td>23 = D.1334</td>\n    <td>30 = D.1262a</td>\n  </tr>\n  <tr>\n    <td>6 = Va. 18</td>\n    <td>15 = D.1264</td>\n    <td>24 = A. 901</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>7 = Va. 25</td>\n    <td>16 = B. 693</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>8 = Va. 1</td>\n    <td>17 = M. 163</td>\n    <td></td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>9 = Va. 32</td>\n    <td>18 = M. 163a</td>\n    <td></td>\n    <td></td>\n  </tr>\n</table>\n\n![text](31,714,968,890) Obs. Nr. 22-28 oven = Sparfw.tr.katalog.Libri manuscripti in Quarto 1-7. N:r 1-2. Libri manuscripti in folio."
+}

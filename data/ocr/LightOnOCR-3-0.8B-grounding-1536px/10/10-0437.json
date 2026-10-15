@@ -1,0 +1,16 @@
+{
+ "id": "10-0437",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](48,147,446,214) Dylta bruk\n\n![text](48,260,951,441) Se: Nordström, J. J.: Handlingar rörande vissa skyldigheters utgående till Dylta bruk i Nerike; från 1850-talet. = M. 74."
+}

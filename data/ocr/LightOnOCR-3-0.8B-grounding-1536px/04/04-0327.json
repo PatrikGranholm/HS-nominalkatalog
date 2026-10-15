@@ -1,0 +1,16 @@
+{
+ "id": "04-0327",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](101,134,491,194) Bergstral, J.\n\n![text](104,244,791,309) Intyg för Bengt Reinhold Geijer, 1785\n\n![text](176,364,472,419) i: Autografsaml."
+}

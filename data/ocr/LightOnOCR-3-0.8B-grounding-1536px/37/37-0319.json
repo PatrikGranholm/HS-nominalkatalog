@@ -1,0 +1,16 @@
+{
+ "id": "37-0319",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](761,23,950,99) F. e. 18.\n\n![text](25,252,546,322) Reenhjelm, Jacob\n\n![text](27,361,994,493) Acta publica. Samlingar af handlingar och stadgar m.m. Afskr. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0232",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](29,246,466,311) Rasbo härad\n\n![text](27,357,990,491) Ärfeligen ... bortgifne Gods uti ... R. härad. 1655.\n\n![text](170,511,578,577) Engestr. C.VII.1.18."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0061",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](818,13,968,99) X. 874.\n\n![text](29,244,991,602) Rudebeck, Olof, f.1666, d.1700 och Rudebeck, Carl, f.1767, d.1709. Ett ödmiukt swar uppå hans exc. etc. generalfeltygmostarens gifne memorial till oss undertecknade. Inlft. Stockholm d. 28 martij 1694. Avskr. av orig. samma år.- Folio."
+}

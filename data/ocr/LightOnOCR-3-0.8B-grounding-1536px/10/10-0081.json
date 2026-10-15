@@ -1,0 +1,16 @@
+{
+ "id": "10-0081",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](39,161,317,232) Dis curs\n\n![text](40,277,922,407) imellan en adelsman och en köpman angående handeln i Sverige. - Afskr.\n\n![text](181,454,653,521) = Rålamb. 4:o., nr.135."
+}

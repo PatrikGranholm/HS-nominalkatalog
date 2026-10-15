@@ -1,0 +1,16 @@
+{
+ "id": "07-0739",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/739",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](734,37,979,148) i: Vt.128:5. *Weismann.*\n\n![text](38,162,533,227) Choraeus, Mikael\n\n![text](38,272,875,343) \"Claras Canari Fogel\" 1802. Egenhändigt."
+}

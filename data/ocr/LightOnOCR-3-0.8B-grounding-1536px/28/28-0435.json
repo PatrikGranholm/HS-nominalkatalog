@@ -1,0 +1,16 @@
+{
+ "id": "28-0435",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](627,168,787,230) Vp 11h:30\n\n![text](114,288,733,354) Lindgren, Astrid (1907-2002)\n\n![text](114,376,764,442) Pippi Langstroempe (Pippi Långstrump).\n\n![text](112,461,969,524) Musik: Georg Riedel. Norsk text: Anna-Karin Kiran.\n\n![text](113,548,460,608) Duplic. pjäsexemplar"
+}

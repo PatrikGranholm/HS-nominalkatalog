@@ -1,0 +1,16 @@
+{
+ "id": "01-0255",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](614,37,885,112) I. a. 5: 5 b.\n\n![text](43,175,864,250) Adlersparre, Georg (1760-1835)\n\n![text](44,287,946,474) Discours prononcé à Mariestad le 16 fevrier 1818 par Son Excellence le Comte Adlersparre [vid Carl XIII:s död]. 8:o. 6 bl. renskr."
+}

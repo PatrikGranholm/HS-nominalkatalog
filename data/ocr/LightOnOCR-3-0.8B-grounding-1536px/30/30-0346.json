@@ -1,0 +1,16 @@
+{
+ "id": "30-0346",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](646,52,818,113) Huseby 18\n\n![text](16,196,637,259) Margretenpuchlein\n\n![text](17,304,987,539) Bönbok på latin. Inskriptionen med rörliga typer på pärmen omtalar att manuskriptet bundits 1435 av Konrad Forster för syster Margarete Schurstab i Sankta Katarinas kloster i Nürnberg."
+}

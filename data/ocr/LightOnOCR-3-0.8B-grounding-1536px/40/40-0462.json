@@ -1,0 +1,16 @@
+{
+ "id": "40-0462",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](801,34,903,101) B 395\n\n![text](62,118,825,235) S c h e f f e r u s, Johannes (1621-1679) språkforskare\n\n![text](66,292,826,348) Argentoratensis Sciographia Juris Naturae\n\n![text](65,464,550,514) Från Reuterholms bibliotek"
+}

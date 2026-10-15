@@ -1,0 +1,16 @@
+{
+ "id": "05-0604",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](31,207,926,340) Bolltorp (Skönbergsn, Östergötland) Köpt 1815 av Gustaf Johan Funck\n\n![text](35,394,662,457) Köpebrev, inteckningar, 1748-1880.\n\n![text](88,509,258,571) L 70:55:1"
+}

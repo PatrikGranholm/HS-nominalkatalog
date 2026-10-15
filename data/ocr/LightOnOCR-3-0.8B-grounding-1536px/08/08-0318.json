@@ -1,0 +1,16 @@
+{
+ "id": "08-0318",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](755,33,924,107) D. 1221.\n\n![text](45,132,578,207) C o n t a r i n i , Alvise\n\n![text](43,242,947,433) Se:[Venedig]. Corrispondenza coi generali ed impiegati Francesi sotto A- C- , capitano di Verona...1797."
+}

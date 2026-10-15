@@ -1,0 +1,16 @@
+{
+ "id": "23-0404",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,194,597,312) K j a e r , Nils (1870-1924) no författare\n\n![text](42,342,927,489) \"Forsommerbrev fra Jomfruland\", manuskript odat. i Märta Lindqvists papper L 52: 22"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0378",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/378",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](0,177,446,250) +Nya Sverige\n\n![text](11,349,999,531) Se: Lindström, P. A:son, Karta med beskrifning öfver Nova Suecia i Virginia Florida i America. Upprättad 1654 och 1655 etc.\n\n![text](685,524,957,666) *Råamb. Fol.* *nr 201."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0510",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](48,157,879,284) [B o h l i n , Carl Henrik (1756- ), Apotekare.\n\n![text](47,332,840,454) Se:[Bohlin]: Biografiska handlingar. I.b. 55."
+}

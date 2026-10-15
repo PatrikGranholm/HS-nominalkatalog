@@ -1,0 +1,16 @@
+{
+ "id": "38-0170",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](805,19,970,103) $\\times$ D. 894.\n\n![text](24,240,666,322) Riksdagen 1742 - 1743\n\n![text](26,357,972,488) Journal vid riksdagen 1742-1743 hos Ridderskapet och Adeln.- Afskrift."
+}

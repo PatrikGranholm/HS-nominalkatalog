@@ -1,0 +1,16 @@
+{
+ "id": "46-0325",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](162,257,734,321) Särestads socken, Skarab.län.\n\n![text](161,369,469,437) F.h.9. avd.119.\n\n![text](161,481,551,554) F.h.9. \" [II]:55.\n\n![page_number](712,794,884,872) 46 323"
+}

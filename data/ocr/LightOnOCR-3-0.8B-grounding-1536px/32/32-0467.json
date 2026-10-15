@@ -1,0 +1,16 @@
+{
+ "id": "32-0467",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](761,17,948,99) i: V.f. 159.\n\n![text](53,234,551,299) Nicander, Karl August\n\n![text](54,404,921,524) Runor af Norna Gest. (Nicanders egenh. handskrift. Med anmärkningar av Adlerbeth.)"
+}

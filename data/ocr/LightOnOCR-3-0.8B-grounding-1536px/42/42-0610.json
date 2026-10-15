@@ -1,0 +1,16 @@
+{
+ "id": "42-0610",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](779,19,927,99) B. 603.\n\n![title](28,249,383,314) Skråväsen\n\n![text](27,354,974,597) Santelige (!) Sadelmakare gesellernas Dödlådas rekenskaps bok för år 1801 [t.o.m. 1835] wid nya ordningarnas början och första qwartalet d. 14 Decemb. 1801."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0584",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/584",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,42,903,106) I.a.24\n\n![text](44,201,640,267) Arwidsson, Adolf Ivar\n\n![text](44,314,922,559) Almanackor med anteckningar af... A-I-A och hans maka Johanna Carolina Armfelt för åren 1824, 25, 27-30, 32, 36-47, 50-52, 60, 61, 64. - Orig. 1 kartong."
+}

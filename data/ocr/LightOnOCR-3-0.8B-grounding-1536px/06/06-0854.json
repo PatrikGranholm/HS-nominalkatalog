@@ -1,0 +1,16 @@
+{
+ "id": "06-0854",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/854",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.27,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](810,15,986,87) Depos. 69.\n\n![text](46,172,909,300) Burén, Carl Daniel Brukspatron på Boxholm.\n\n![text](46,318,942,551) Dagböcker. 1790-1792; 1793-1795; 1796-1804; 1805-1815. - 4 Vol. 4:o. - Samling af åtskilliga historietter. 1 vol., 4:o. Depositionsrummet.\n\n![text](44,584,879,648) Fritt tillgängliga, men få ej utlånas utanför KB."
+}

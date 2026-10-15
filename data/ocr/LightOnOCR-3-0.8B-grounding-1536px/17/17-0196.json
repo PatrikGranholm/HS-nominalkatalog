@@ -1,0 +1,16 @@
+{
+ "id": "17-0196",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](25,216,217,282) Gävle\n\n![text](24,318,964,570) Se: Tegman, E., [Om kristendomens tillstånd i Gävle]. 1772. i: Samf:s Pro fide et christianismo arkiv, 18:3:11."
+}

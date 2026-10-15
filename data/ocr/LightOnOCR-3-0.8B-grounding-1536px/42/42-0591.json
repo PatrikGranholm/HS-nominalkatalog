@@ -1,0 +1,16 @@
+{
+ "id": "42-0591",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/591",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](801,22,953,106) B. 589.\n\n![text](27,249,385,317) Skråväsen\n\n![text](27,354,957,485) [Fragment av en gillestadga.]- Från slutet av 1300-talet ?"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0232",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.98,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](16,27,911,120) 1. H.10c:42-61.\n\n![text](48,251,981,324) Anrep, Johan Gabriel (1821-1907) genealog\n\n![text](50,368,999,596) Gabriel Anreps papper. Brev, biographica rörande dels Anrep själv, dels hans släktingar m.fl; genealogiska anteckningar och diverse handlingar. 42-61.\n\n![text](92,596,337,653) 42-43. Brev.\n\n![text](92,651,726,711) 44-48. Gabriel Anreps biografi.\n\n![text](151,701,988,830) 49. Handlingar ang. Anrepska familjemedl. m.fl."
+}

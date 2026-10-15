@@ -1,0 +1,16 @@
+{
+ "id": "21-0438",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](42,212,333,276) Johan III\n\n![text](40,327,881,503) Angående hans bibliotek.- Se: Inventarium på konung Eriks böker.- = U. 201."
+}

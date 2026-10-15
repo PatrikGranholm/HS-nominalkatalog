@@ -1,0 +1,16 @@
+{
+ "id": "07-0441",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](812,47,940,121) U. 13.\n\n![text](40,170,475,237) Cederhamn, P\n\n![text](39,287,942,406) Catalogus Dissertationum Svecorum extra Patriam."
+}

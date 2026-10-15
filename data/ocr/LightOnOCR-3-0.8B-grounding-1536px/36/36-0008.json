@@ -1,0 +1,16 @@
+{
+ "id": "36-0008",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](48,106,601,179) [P f e i l, Johan Eric, sekr.]\n\n![text](46,222,768,288) Bjerkén, Johan af (1725-1780) kansliråd\n\n![text](45,338,914,457) Intyg på erlagd hyra för sekr. Johan Eric Pfeil 1761\n\n![text](101,514,394,568) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0811",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/811",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](838,36,970,107) X. 96.\n\n![title](48,151,280,217) Formey\n\n![text](48,267,949,566) Considerations physio-psychologiques sur un sommeil extra-ordinaire. Lues dans l'assemblée publique de l'Academie des Scienses et Belles-Lettres de Berlin le 27 Janvier 1774 par M.F.- 4:0. Samtida avskrift."
+}

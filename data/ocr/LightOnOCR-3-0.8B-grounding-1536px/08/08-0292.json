@@ -1,0 +1,16 @@
+{
+ "id": "08-0292",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/292",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,233,464,301) # Conditions\n\n![text](29,344,999,527) qvibus Sacra regia majestas Svecia pacem cum Lubecensibus de consiliariorum sententia facere constituit. [Ex orig. in Archiv. capit. Arosiens\n\n![text](130,564,661,642) Engestr. B.I.1.2. (nr 61)."
+}

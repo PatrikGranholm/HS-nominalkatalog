@@ -1,0 +1,16 @@
+{
+ "id": "31-0235",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](803,25,931,106) S. 25.\n\n![title](25,244,466,311) Metallsnitt\n\n![text](27,357,933,479) Papper rörande träsnitt och metallsnitt från 1400-talet. 1 konv. fol."
+}

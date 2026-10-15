@@ -1,0 +1,16 @@
+{
+ "id": "16-0508",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/508",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](37,181,653,260) [ Gustaf II Adolf ]\n\n![text](35,301,855,421) Handlingar till k. G II Ad:s regering. - 2 Vol. 4:o.\n\n![text](201,441,631,513) = Engestr. B.I.2,1-2."
+}

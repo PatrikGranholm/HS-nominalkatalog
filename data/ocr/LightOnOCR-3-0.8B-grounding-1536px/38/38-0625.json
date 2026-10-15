@@ -1,0 +1,16 @@
+{
+ "id": "38-0625",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](624,37,946,103) Vp 11e:1983/84:4a\n\n![text](62,151,553,324) Rowley, William & Middleton, Thomas\n\n![text](62,375,942,492) DE FÖRBYTTA. (THE CHANGELING.) Tolkn. & bearb.: Per Erik Wahlund.\n\n![text](63,548,996,672) Päshäfte Stockholms Stadsteater spelåret 1983/84. [Duplic.]"
+}

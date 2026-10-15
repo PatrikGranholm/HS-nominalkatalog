@@ -1,0 +1,16 @@
+{
+ "id": "50-0732",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/732",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](51,107,833,179) [Vilhelmson, Christian, volontär]\n\n![text](49,222,999,347) De Geer, Robert William (1750-1820) överste, landshövding, geheimeråd\n\n![text](51,398,893,514) Anhållan om resepass för volontären Christian Vilhelmson 1782\n\n![text](109,574,407,631) i: Autografsaml.\n\n![text](701,798,874,874) LE2 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0516",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](27,247,587,312) Provincialmöte\n\n![text](30,357,968,596) Se: [Södertelge], Handlingar till provincialmötet med Södermanlands och Upplands befullmäktigade i Södertelge. Engestr. C. XVII.1.16."
+}

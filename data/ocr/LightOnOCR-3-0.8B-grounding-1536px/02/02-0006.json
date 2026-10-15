@@ -1,0 +1,16 @@
+{
+ "id": "02-0006",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](762,34,917,110) Ep. C.5\n\n![text](35,204,715,281) Anckarheim, Hans Henrik\n\n![text](37,312,935,514) 36 bref till Anckarheim från Carl Olof Cronstedt, skrifna under åren 1790-93. - 1 Vol. 4:0., blått tit.-blad\n\n![image](469,827,541,946) circular black stamp with vertical white and gray lines"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0671",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/671",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](807,26,937,97) T. 14.\n\n![text](40,232,698,303) Josephson, Ludvig Oskar\n\n![text](38,344,880,474) Anteckningsbok. Innehåller förteckningar över teater-pjäser. - 1 Vol. 8:0."
+}

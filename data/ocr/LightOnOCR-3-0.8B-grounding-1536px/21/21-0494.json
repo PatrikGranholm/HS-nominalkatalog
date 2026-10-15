@@ -1,0 +1,16 @@
+{
+ "id": "21-0494",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](96,106,992,224) Johansson, Carl (1643-1705) hovkamrerare adlad Adlerfelt\n\n![text](97,277,452,340) Se: Adlerfelt, Carl"
+}

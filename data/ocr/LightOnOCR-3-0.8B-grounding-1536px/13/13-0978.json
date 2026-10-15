@@ -1,0 +1,16 @@
+{
+ "id": "13-0978",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/978",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](37,131,801,202) F o u g t, Elsa (1744-1826) bokförläggare\n\n![text](38,233,913,356) P.M. ang. sändande av 260 \"En kongl. Kungörelse ang. Regeringen,\" odat.\n\n![text](94,411,389,466) i: Autografsaml."
+}

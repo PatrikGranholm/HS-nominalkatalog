@@ -1,0 +1,16 @@
+{
+ "id": "16-0234",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](87,133,980,239) G r i s e, Hans Henrik (1748-1814) konteramiral, adlad Ankarheim\n\n![text](90,298,575,353) Se: Ankarheim, Hans Henrik"
+}

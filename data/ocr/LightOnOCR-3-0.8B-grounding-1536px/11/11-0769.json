@@ -1,0 +1,16 @@
+{
+ "id": "11-0769",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/769",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.85,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](37,138,477,207) [Ekström, släkten]\n\n![text](33,257,953,376) Dahlgren, Anna (Alta). Anteckningar om släkten Ekström.\n\n![text](182,437,407,494) i: L 41:88:9"
+}

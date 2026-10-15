@@ -1,0 +1,16 @@
+{
+ "id": "36-0527",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](777,19,909,94) H. 26.\n\n![text](24,246,585,314) P r y t z , Claes Johansson\n\n![text](27,361,913,487) Svenska konungars och Svenska gamla adeliga slägters genealogi. Orig. Fol."
+}

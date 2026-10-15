@@ -1,0 +1,16 @@
+{
+ "id": "04-0271",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,192,475,269) [ Bergsbruk ]\n\n![text](42,306,816,381) Se: Landtbruk... Rålamb. s. Fol.nr.99."
+}

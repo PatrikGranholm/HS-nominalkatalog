@@ -1,0 +1,16 @@
+{
+ "id": "47-0718",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/718",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](157,251,731,322) Torsåkers socken, Gävleb.län.\n\n![text](157,366,426,440) F.h.5. avd.8.\n\n![text](155,481,324,558) F.1.9:5.\n\n![page_number](709,796,883,877) 47 718"
+}

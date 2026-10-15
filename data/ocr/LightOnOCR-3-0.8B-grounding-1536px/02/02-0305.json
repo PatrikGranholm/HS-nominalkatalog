@@ -1,0 +1,16 @@
+{
+ "id": "02-0305",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](750,25,860,91) Vs.25\n\n![text](38,172,720,254) [ Apostlahistoria ]\n\n![text](38,290,961,424) Itt kort extrackt aff vår herres Jesu Christi helga apostlars historier.\n\n![text](224,460,942,643) i: Samling af huvudsakligen andligt o. vittert inneh. fr. c. 1600-t. - 8:o. S.l-91."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0617",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](753,17,961,92) i: Vt.128.\n\n![text](37,167,231,230) Essen\n\n![text](39,274,574,344) Verser till någon Essen. -"
+}

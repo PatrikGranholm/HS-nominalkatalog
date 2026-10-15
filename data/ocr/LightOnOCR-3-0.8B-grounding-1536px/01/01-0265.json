@@ -1,0 +1,16 @@
+{
+ "id": "01-0265",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,206,944,339) [Adlersparre, S ], f. 1808, d. 1862, målarinna\n\n![text](25,390,555,454) Biografiska notiser om A-.\n\n![text](64,444,911,570) i: Mandelgren, N.M., Samlingar om svenska konstnärer. Målare. I. 52"
+}

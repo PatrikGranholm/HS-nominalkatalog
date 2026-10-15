@@ -1,0 +1,16 @@
+{
+ "id": "07-0116",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,156,677,233) [C a r e e l b e r g , Lorentz]\n\n![text](42,272,903,461) Se: Underd. memorial med bemötande av myntmästaren Lorentz Careelberg... i: B. 963."
+}

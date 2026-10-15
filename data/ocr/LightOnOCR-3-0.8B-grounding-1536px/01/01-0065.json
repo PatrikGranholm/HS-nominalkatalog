@@ -1,13 +1,16 @@
 {
  "id": "01-0065",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/65",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 19.57,
+ "temperature": 0.0,
+ "seconds": 3.66,
  "image_size": [
   1536,
   911
  ],
- "text": "![title](46,171,527,248) Acta publica\n\n![text](48,287,911,406) Juridiska och administrativa publicationer 1650-1725. Avskr.\n\n![text](209,454,720,574) Rålams Saml. Fol. nr 26. Avskrift.\n\n![text](210,624,719,691) Rålams Saml. Fol. nr 49."
+ "text": "![title](46,171,527,247) Acta publica\n\n![text](48,287,911,407) Juridiska och administrativa publicationer 1650-1725. Avskr.\n\n![text](209,454,720,574) Rålams Saml. Fol. nr 26. Avskrift.\n\n![text](209,622,719,692) Rålams Saml. Fol. nr 49."
 }

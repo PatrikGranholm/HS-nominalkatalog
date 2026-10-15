@@ -1,0 +1,16 @@
+{
+ "id": "30-0323",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](822,31,970,109) S. 232.\n\n![title](24,254,259,316) Marais\n\n![text](25,364,892,484) Basse-Continues Des pieces a une et a Deux Violes. Från år 1710. 1 vol. tv. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0214",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](77,130,874,246) Adlerfelt, Per (1680-1743) riksråd, kansliråd\n\n![text](77,307,948,422) Resepass för strumpvävaren Johan Petter Hagman, 1722; för Moses Furst, 1723\n\n![text](135,482,431,536) i: Autografsaml."
+}

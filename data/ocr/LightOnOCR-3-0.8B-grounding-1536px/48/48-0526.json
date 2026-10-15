@@ -1,0 +1,16 @@
+{
+ "id": "48-0526",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/526",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](20,254,256,319) Ungern\n\n![text](22,349,942,431) Riksdagsprotokoller för Ungern 1751 och 1784.\n\n![text](22,427,107,488) Fol.\n\n![text](186,522,575,600) Engestr. C.XIV.1.4.\n\n![page_number](711,800,885,876) 525 87"
+}

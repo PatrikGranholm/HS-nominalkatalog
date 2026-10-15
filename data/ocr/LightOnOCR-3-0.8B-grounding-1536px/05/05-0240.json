@@ -1,0 +1,16 @@
+{
+ "id": "05-0240",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](33,127,611,207) [B j ö r n s o n, Assar, bonde]\n\n![text](31,237,957,357) Dalström, Gustaf Jacob af (1785-1867) generalmajor, landshövding\n\n![text](31,407,888,527) Anhållan om resepass för bonden Assar Björnson 1824\n\n![text](86,581,383,640) i: Autografsaml."
+}

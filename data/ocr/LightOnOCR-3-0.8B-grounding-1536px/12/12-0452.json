@@ -1,0 +1,16 @@
+{
+ "id": "12-0452",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](27,224,281,290) Erik XIV\n\n![text](27,336,906,459) Kong Eriks bref till sin broder kong Johan, skrifwit i des fängelse anno 1568.\n\n![text](190,500,988,629) Engestr. B.I.1.2. (nr 54). På latin ibid.(nr 52)."
+}

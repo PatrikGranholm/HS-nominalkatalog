@@ -1,0 +1,16 @@
+{
+ "id": "16-0293",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](55,96,487,168) Grünwald, [Paul]\n\n![text](59,215,860,394) Se: Wappenbuch, Grünwaldsches. Omkr. 1470. i: Arvid Berghmans heraldiska samling. Y 105"
+}

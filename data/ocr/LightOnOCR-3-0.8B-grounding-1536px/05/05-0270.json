@@ -1,0 +1,16 @@
+{
+ "id": "05-0270",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](77,97,881,220) Björnstjerna, Magnus (1779-1847) greve\n\n![text](81,272,882,392) Rekommendationsbrev för J.A.Graaner skrivet den 5 okt. 1817\n\n![text](121,451,494,506) i: Biografi: Graaner"
+}

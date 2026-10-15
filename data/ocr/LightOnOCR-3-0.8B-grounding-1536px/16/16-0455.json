@@ -1,0 +1,16 @@
+{
+ "id": "16-0455",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](757,10,949,92) * B. 948.\n\n![text](46,135,338,203) Gustaf I\n\n![text](46,251,762,324) Von Königl. Maj:t Hof-Stat. 1555. -\n\n![text](424,357,796,468) *saknad juni 1925*"
+}

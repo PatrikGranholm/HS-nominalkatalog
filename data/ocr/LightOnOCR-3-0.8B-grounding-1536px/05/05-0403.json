@@ -1,0 +1,16 @@
+{
+ "id": "05-0403",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,106,937,277) Blomcreutz, Didrik (1715) överste, dir. över fästningsbyggnaderna i Finland\n\n![text](42,331,196,389) Autograf\n\n![text](98,447,396,504) i: Autografsaml."
+}

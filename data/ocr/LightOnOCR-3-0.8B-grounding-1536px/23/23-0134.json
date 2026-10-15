@@ -1,0 +1,16 @@
+{
+ "id": "23-0134",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](72,96,503,152) Katolicismen\n\n![text](73,207,499,262) Faran för katolicismen.\n\n![text](75,321,536,379) Ahnlund, Nils, excerpter.\n\n![text](131,431,320,492) i: L 69:78"
+}

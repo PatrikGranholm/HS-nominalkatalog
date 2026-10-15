@@ -1,0 +1,16 @@
+{
+ "id": "24-0006",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](162,234,698,307) Knivsta socken, Sthlms län.\n\n![text](161,344,512,418) F.h.3 bl.147-151."
+}

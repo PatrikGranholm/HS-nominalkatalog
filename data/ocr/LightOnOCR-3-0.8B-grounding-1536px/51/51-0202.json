@@ -1,0 +1,16 @@
+{
+ "id": "51-0202",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](61,92,999,234) [ Wohlin, Nils (1881-1948) ] politiker, professor, handels-och finansmin.\n\n![text](61,259,999,414) Ivar Anderssons papper, lic. avhandl. av Birger Ha- gård\n\n![text](156,454,329,521) i: L 91:2\n\n![text](696,801,868,878) LOZ LS"
+}

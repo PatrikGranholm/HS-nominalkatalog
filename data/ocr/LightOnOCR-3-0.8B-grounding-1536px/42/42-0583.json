@@ -1,0 +1,16 @@
+{
+ "id": "42-0583",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](101,108,459,161) Skrivkonst\n\n![header](766,108,885,161) S 28 b\n\n![text](100,216,917,388) Prov ur en skrivbok från 1400-talet. 6 pergamentremsor uppklistrade på pappskiva; lösgjorda ur bokband."
+}

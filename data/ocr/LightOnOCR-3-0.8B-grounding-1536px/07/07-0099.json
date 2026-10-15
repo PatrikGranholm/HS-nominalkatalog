@@ -1,0 +1,16 @@
+{
+ "id": "07-0099",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.29,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](64,113,914,240) [C a r d e l l, Carl Fredrik von (1764-1821) generalmajor, generaladjutant]\n\n![text](62,287,750,355) Armfelt Carl (1764-1846) generalmajor\n\n![text](59,408,896,634) Utdrag ur protokollet, hållet i generalkrigsrätten i Stralsund 1802 ang. hovsekr. Jöns Magnus Båths tvist med överstelöjtnant Carl Fredrik von Cardell\n\n![text](118,696,412,751) i: Autografsaml."
+}

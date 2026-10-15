@@ -1,0 +1,16 @@
+{
+ "id": "22-0575",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/575",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](769,25,916,94) U. 221.\n\n![text](38,184,567,247) Karl XIII:s bibliotek.\n\n![text](38,294,962,477) Alphabetisk catalogue uppå Konungens enskilda handbibliotek. Skrifven egenhändigt af Carl XIII. - 1 Vol. Fol."
+}

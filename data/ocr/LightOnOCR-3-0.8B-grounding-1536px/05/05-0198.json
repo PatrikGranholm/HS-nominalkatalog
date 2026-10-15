@@ -1,0 +1,16 @@
+{
+ "id": "05-0198",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,166,723,237) Björnberg, Lars, kapten\n\n![text](43,279,940,351) Se: [Biörnberg]: Förbättr. af sköldebrefvet."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0201",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](842,25,972,107) Vp.14.\n\n![text](27,135,607,197) Messenius, Johannes\n\n![text](29,248,972,429) Christmannus. (Huru christendomen först kom i Sweriet.) Comoedia. Orig. hdskr, skrifven i fängelset. 4:o. 84 s.\n\n![text](29,477,974,657) Om hedendomens Lämpande och christn trons uppkomst i Sverige [a: Christmannus]. Afskr. fr. 1600-t. (Fr. Riksark.) 4:o. 92 s.\n\n![text](822,647,970,718) Vp. 15."
+}

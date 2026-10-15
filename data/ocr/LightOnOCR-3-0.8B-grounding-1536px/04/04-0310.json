@@ -1,0 +1,16 @@
+{
+ "id": "04-0310",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](38,207,717,284) [ Bergslagen , Roslags-]\n\n![text](38,330,834,393) Se: Berch.Chr.: Dagbok öfver en resa..."
+}

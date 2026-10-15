@@ -1,0 +1,16 @@
+{
+ "id": "01-0422",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](56,111,651,181) [A h l b e r g, Daniel, notarie]\n\n![text](55,227,946,344) Ahlman, Pehr Zacharias (1734-1802) bondeståndets sekr., pres. i Wasa hovrätt\n\n![text](55,401,670,464) Intyg för notarien Daniel Ahlberg\n\n![text](111,519,407,574) i: Autografsaml."
+}

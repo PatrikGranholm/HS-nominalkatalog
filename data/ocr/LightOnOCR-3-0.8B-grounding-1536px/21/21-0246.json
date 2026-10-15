@@ -1,0 +1,16 @@
+{
+ "id": "21-0246",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](155,257,687,324) Ivetofta socken, Krist.län.\n\n![text](151,364,606,439) F.1.9:4 [II] bl.32-33."
+}

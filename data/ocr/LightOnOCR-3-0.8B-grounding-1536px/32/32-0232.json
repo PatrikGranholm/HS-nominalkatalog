@@ -1,0 +1,16 @@
+{
+ "id": "32-0232",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](166,192,518,262) Mörbylånga kyrka.\n\n![text](169,307,417,374) Inskription.\n\n![text](166,414,476,484) F.b. 22 sid. 41."
+}

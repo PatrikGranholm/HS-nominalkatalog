@@ -1,0 +1,16 @@
+{
+ "id": "42-0616",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,17,955,101) B. 607.\n\n![text](27,245,385,312) Skråväsen\n\n![text](29,361,929,427) Skråordning för skräddarna i Stockholm 1501."
+}

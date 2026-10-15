@@ -1,0 +1,16 @@
+{
+ "id": "18-0115",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](103,130,957,254) [Hamilton, Adolf Ludvig (1820-1896) fil.dr. landshövding]\n\n![text](102,329,990,538) Se: Geijer, Erik Gustaf (1783-1847) skald, prof. \"Tag för dina dokumenter ...\". Julafton 1845."
+}

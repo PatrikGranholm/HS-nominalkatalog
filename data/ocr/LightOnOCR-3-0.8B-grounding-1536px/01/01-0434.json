@@ -1,0 +1,16 @@
+{
+ "id": "01-0434",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,140,554,209) [A h l b o m, Erich, rekryt]\n\n![text](35,237,909,301) Eckstedt, Elias von (1722-1789) överstelöjtnant\n\n![text](37,354,983,469) Anhållan om resepass för rekryterna Jonas Tornstedt och Erich Ahlbom, 1758\n\n![text](92,531,388,584) i: Autografsaml."
+}

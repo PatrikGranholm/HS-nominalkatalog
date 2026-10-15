@@ -1,0 +1,16 @@
+{
+ "id": "06-0825",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/825",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,112,911,216) Bungencrona, Carl Gustaf (1747-1795) riddarhussekr.\n\n![text](58,277,933,396) Intyg att riksrådet Ulrik Scheffer har tagit ut tio blanketter till pass 1776\n\n![text](114,454,411,508) i: Autografsaml."
+}

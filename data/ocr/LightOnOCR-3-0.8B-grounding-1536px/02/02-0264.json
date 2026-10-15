@@ -1,0 +1,16 @@
+{
+ "id": "02-0264",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](827,12,922,87) A.16\n\n![title](35,202,514,272) Antifonarium\n\n![text](37,302,999,451) Fragment av ett antifonarium, 1621 tillhörigt Hammarstaads kyrka i Roslagen. - Perg. Fol.1 Vol."
+}

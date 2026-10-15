@@ -1,0 +1,16 @@
+{
+ "id": "12-0577",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](42,168,453,232) Eskilstuna.\n\n![text](44,274,964,464) Se: Knoop, A. M:son.: Eskellstuna handtwerkerijns och stadzens der sammästades privilegier... = B. 568."
+}

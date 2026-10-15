@@ -1,0 +1,16 @@
+{
+ "id": "14-0005",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](790,47,896,122) B 683\n\n![text](70,198,398,262) F r a g m e n t a\n\n![text](72,312,888,432) Diversa fragmenta iuris civilis. 1200-talet. Perg. 116 bl.\n\n![text](128,481,485,613) Även MfH 319 (neg.) 320 (pos.)"
+}

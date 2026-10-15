@@ -1,0 +1,16 @@
+{
+ "id": "13-0443",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](206,195,800,260) Finnerödja socken, Skarab.län.\n\n![text](206,307,474,375) F.h.9. avd.3."
+}

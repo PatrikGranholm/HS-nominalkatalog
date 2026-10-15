@@ -1,0 +1,16 @@
+{
+ "id": "37-0340",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](24,240,712,311) Reformerta kyrkan\n\n![text](29,351,994,536) Se: Klago- och böneskrift, Then Evang. förs. K- o. B-, när the Reformerade sig i Sverige nedsätta ville. Engestr. B.X.1.63."
+}

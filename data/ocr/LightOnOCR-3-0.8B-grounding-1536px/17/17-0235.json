@@ -1,0 +1,16 @@
+{
+ "id": "17-0235",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](764,86,920,146) L 68:6:2\n\n![text](64,234,457,309) [G ö t a k a n a l]\n\n![text](62,421,974,538) Handlingar och souvenirer i samb. med Rudolf Norbergs uppdrag som revisor i Göta kanalbolaget."
+}

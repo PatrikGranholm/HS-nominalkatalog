@@ -1,0 +1,16 @@
+{
+ "id": "46-0003",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,251,338,319) Sveaborg\n\n![text](25,360,999,485) Se: Rosenblad, Nils, Tankar om Sveriges defen- sion (1809) D. 1035 a.\n\n![text](704,801,875,881) 200 97"
+}

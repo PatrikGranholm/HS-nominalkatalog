@@ -1,0 +1,16 @@
+{
+ "id": "45-0123",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](740,40,966,100) SgKB:86/107:1\n\n![text](73,97,540,160) S t r i n d b e r g, August\n\n![text](72,198,711,265) Dedikation till Anne-Marie Strindberg\n\n![text](74,284,521,344) i Abu Casems tofflor, 1908\n\n![page_number](705,807,879,881) 45 122"
+}

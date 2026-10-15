@@ -1,0 +1,16 @@
+{
+ "id": "45-0610",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,247,446,318) S t r å l e , G H\n\n![text](29,364,992,487) Se: Ostindiska kompaniet; Secrete Handels Depu- tationens utlåtande ... X. 936.\n\n![text](707,803,879,879) 809 57"
+}

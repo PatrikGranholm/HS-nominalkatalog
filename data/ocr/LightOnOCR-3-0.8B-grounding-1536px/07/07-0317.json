@@ -1,0 +1,16 @@
+{
+ "id": "07-0317",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](675,84,866,148) Ep. C 8:17\n\n![text](81,218,938,342) Casparsson, Edvard Henrik (1856-1923) försäkringsman\n\n![text](83,393,509,454) Dagbok 1878-1883, 1 st."
+}

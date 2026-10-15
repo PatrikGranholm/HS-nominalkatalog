@@ -1,0 +1,16 @@
+{
+ "id": "37-0440",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,241,445,322) [R e n a t , löjtn.]\n\n![text](27,363,999,601) Se: Benzestjerna, G., Några små annotationer gjorde vid en kort conference emellan lieut. R- ... och ... Eric Benzelius. 1738. 4:o. Engestr. B.II.2.25."
+}

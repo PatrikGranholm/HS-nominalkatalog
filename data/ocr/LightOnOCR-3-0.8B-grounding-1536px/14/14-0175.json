@@ -1,0 +1,16 @@
+{
+ "id": "14-0175",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](28,218,361,287) Fredrik I\n\n![text](27,328,924,401) Fredrik I:s konungaförsäkran, 27 febr. 1720.\n\n![text](170,441,701,516) Engestr. B.II.2.19.(nr 2)."
+}

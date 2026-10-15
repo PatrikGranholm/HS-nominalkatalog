@@ -1,0 +1,16 @@
+{
+ "id": "04-0665",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/665",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](809,9,938,74) A. 87.\n\n![text](41,177,388,244) Birgitta.\n\n![text](41,287,979,529) Quindecim oraciones i fr. övers. \"Les XV pater\". Fransk hs. från omkr. 1500. \"Escrit á beaufre pour demiselle Poulle vefue de Pierre\". - Papp. 1 Vol. 12:o."
+}

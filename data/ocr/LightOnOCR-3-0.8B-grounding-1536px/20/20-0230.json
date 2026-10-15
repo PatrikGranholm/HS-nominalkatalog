@@ -1,0 +1,16 @@
+{
+ "id": "20-0230",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](701,12,948,88) i: * D. 944.\n\n![text](48,190,403,252) Horn, Fredrik\n\n![text](51,302,842,371) Ödmjukt memorial 22 febr. 1772.- 4 bl."
+}

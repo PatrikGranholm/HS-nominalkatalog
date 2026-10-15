@@ -1,0 +1,16 @@
+{
+ "id": "30-0503",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,107,994,167) M a t t h i s, Henry Peter & B r e c h t, Bertolt\n\n![text](43,273,912,336) Vi vill flyga. Filmsynopsis. 4 s. maskinskrift.\n\n![text](98,389,253,451) L 77:1:6"
+}

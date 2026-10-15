@@ -1,0 +1,16 @@
+{
+ "id": "07-0634",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/634",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.26,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](48,155,483,222) Celsius, Johan\n\n![text](48,271,932,448) Tragedien om Orpheus och Eurydice. - Smnb. m. Om then olyckelige Sylvani och Doris historia. - Vr. 4."
+}

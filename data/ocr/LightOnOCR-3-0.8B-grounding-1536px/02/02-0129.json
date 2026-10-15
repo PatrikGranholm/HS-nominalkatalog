@@ -1,0 +1,16 @@
+{
+ "id": "02-0129",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](769,47,881,116) Vr.32\n\n![text](38,212,351,283) Andrée, A\n\n![text](27,331,900,516) Petter Drygbergs romantiska äfventyr vid Akademien af Sankt Göran. Senare delen (otryckt) - 1 Vol. 4:0."
+}

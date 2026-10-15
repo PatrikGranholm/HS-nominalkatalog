@@ -1,0 +1,16 @@
+{
+ "id": "52-0436",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](781,13,950,103) $^{\\times}$ B. 947.\n\n![title](24,230,357,307) $\\mathcal{O}$ i j e r , Carl\n\n![text](25,346,999,592) Special-Jordebok för år 1788, öfver K. M $^{\\text{ts}}$ och Kronans Ordinarie och extra-ordinarie rentor uti Jönåkers och Rönö härad, m.m. till häradsbokhålleriet hörande längder.\n\n![text](692,816,864,890) 987 25"
+}

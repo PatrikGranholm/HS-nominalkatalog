@@ -1,0 +1,16 @@
+{
+ "id": "33-0621",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](29,252,649,316) Officerare Svenska\n\n![text](30,364,990,490) Se: Ennes, B.A.v.: Biografiska uppgifter om S- o- i fransk sjökrigstjenst. Fol. I. 23."
+}

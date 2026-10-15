@@ -1,0 +1,16 @@
+{
+ "id": "36-0339",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,37,920,102) V.s.160.\n\n![text](38,244,351,309) Polymnia\n\n![text](38,354,938,476) Polymnia [Ryggtitel]. [Avskrifter av svenska dikter från omkr. 1775-1800]. [Vol.1-4].\n\n![text](38,830,188,903) 1961/83"
+}

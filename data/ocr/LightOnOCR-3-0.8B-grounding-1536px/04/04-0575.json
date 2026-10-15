@@ -1,0 +1,16 @@
+{
+ "id": "04-0575",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/575",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](742,11,969,80) A.987a (nr 4)\n\n![text](44,246,442,307) Bilberg, Johannes\n\n![text](44,420,981,599) [Anon. uppsats om jordens rörelse. Ant. efter texten:] Haec, de motu terrae, a celebr. prof. Bilberg edita putantur."
+}

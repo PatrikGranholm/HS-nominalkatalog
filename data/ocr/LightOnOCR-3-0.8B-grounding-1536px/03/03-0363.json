@@ -1,0 +1,16 @@
+{
+ "id": "03-0363",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](45,211,522,281) Bedoire, Jean de\n\n![text](48,327,442,391) Se: De Bedoire, Jean"
+}

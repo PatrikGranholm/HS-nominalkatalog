@@ -1,0 +1,16 @@
+{
+ "id": "46-0031",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](816,21,944,94) N. 26.\n\n![text](25,247,520,316) Swedberg, Jesper\n\n![text](26,363,919,428) \"En fullkomlig och riktig Swensk Ordabook\".\n\n![text](707,804,877,883) 030 97"
+}

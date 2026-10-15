@@ -1,0 +1,16 @@
+{
+ "id": "36-0465",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/465",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](700,27,968,154) i: M.287:1-2. 289.\n\n![text](27,241,459,309) \"Prins Carl\"\n\n![text](27,354,952,482) Skeppsjournaler förda å Ostindiska Kompaniets skepp \"Prins Carl\"."
+}

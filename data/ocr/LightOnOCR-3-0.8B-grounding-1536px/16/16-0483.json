@@ -1,0 +1,16 @@
+{
+ "id": "16-0483",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,216,566,289) Gustav II Adolf\n\n![text](25,324,988,464) Brev till Axel Oxenstierna, dat. Goldnow 4 dec. 1630. Avskr.\n\n![text](168,498,679,575) Engestr. B.I.2.1. (nr 1).\n\n![text](27,609,967,752) [Tryckt i Ax.Oxenstiernas Skrifter, 2:1, 1888, s. 669]."
+}

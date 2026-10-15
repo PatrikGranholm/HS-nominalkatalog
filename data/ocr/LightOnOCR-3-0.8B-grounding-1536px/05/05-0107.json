@@ -1,0 +1,16 @@
+{
+ "id": "05-0107",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,206,535,272) B j u r s t e n , Herman\n\n![text](38,314,937,497) Se: Palin,L.: Bröderna. Skådespel i 5 akter. Dramatiserad efter en roman [Egoisten] af H- B- . - Fol."
+}

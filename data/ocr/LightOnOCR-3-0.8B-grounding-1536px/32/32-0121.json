@@ -1,0 +1,16 @@
+{
+ "id": "32-0121",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](22,254,179,327) M y n t\n\n![text](27,362,999,491) Se: Bromell, M., Carla Minne ... i: Rålamb. Fol. N:o 110."
+}

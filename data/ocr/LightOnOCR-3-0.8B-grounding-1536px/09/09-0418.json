@@ -1,0 +1,16 @@
+{
+ "id": "09-0418",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](56,109,742,176) [Danielsson, Jacob, båtsman]\n\n![text](53,220,962,341) Bergius, Andreas (1691 el 1693- ) teol. prof., domprost\n\n![text](54,397,946,512) Äktenskapsintyg mellan båtsmannen Jacob Danielsson och pigan Maria Ersdotter 1742\n\n![text](111,571,407,626) i: Autografsaml."
+}

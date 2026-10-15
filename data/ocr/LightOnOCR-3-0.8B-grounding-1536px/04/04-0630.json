@@ -1,0 +1,16 @@
+{
+ "id": "04-0630",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](61,103,935,214) Billingschöldh, Hans (163(8)-1710) kammarråd\n\n![text](64,271,584,332) Autografer, 3 st., 1683-1707\n\n![text](122,388,416,443) i: Autografsaml."
+}

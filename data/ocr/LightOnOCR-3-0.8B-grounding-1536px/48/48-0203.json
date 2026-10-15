@@ -1,0 +1,16 @@
+{
+ "id": "48-0203",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,240,396,312) T u n a (Dalarna)\n\n![text](24,356,966,487) Privilegier för en stad som skulle funderas i Tuna, 7 jan. 1608 m.m. (ur Karl IX:s registr.)\n\n![text](166,527,698,599) Engestr. B.I.1.25.(N:o 7).\n\n![footer](701,800,872,876) 202 87"
+}

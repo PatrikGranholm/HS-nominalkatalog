@@ -1,0 +1,16 @@
+{
+ "id": "21-0685",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/685",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](51,13,266,80) Ex. A. & B.\n\n![text](30,226,562,289) Josephson, Ludvig Oskar\n\n![text](33,396,811,457) Elise Hwasser. 2 utskrifter. Fol. 18+6 bl.\n\n![header](820,13,922,235) Biogr. Sn. Pfs."
+}

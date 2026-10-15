@@ -1,0 +1,16 @@
+{
+ "id": "11-0776",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/776",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](803,42,970,112) I.e. 19.\n\n![text](46,150,980,224) E k s t r ö m , Johan (1763-1846), kyrkoherde.\n\n![text](49,269,907,340) Dagboksanteckningar 1809-42.- Orig. Fol."
+}

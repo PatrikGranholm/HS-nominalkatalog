@@ -1,0 +1,16 @@
+{
+ "id": "44-0073",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,22,966,99) X. 1014.\n\n![text](27,251,422,314) S t e n , De vises\n\n![text](27,354,969,546) Alchymistisk lofsång över de vises sten. På tysk rimvers. Handskr. från början av 1600-talet.\n\n![page_number](711,800,885,879) 44 072"
+}

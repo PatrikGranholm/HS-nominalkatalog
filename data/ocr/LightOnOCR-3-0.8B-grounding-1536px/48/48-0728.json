@@ -1,0 +1,16 @@
+{
+ "id": "48-0728",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/728",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,241,661,311) U t t i n i , Francesco Antonio\n\n![text](25,355,944,428) Se: \"Birger Jarl\". S. 150.\n\n![text](712,801,883,875) 777 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0147",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](659,10,907,72) i: D.1112:7.\n\n![text](43,232,788,360) S i l l é n, Knut Jakob (1828- ) lantbr.-inspektor\n\n![text](44,409,640,480) Frågor till Herr[ar] Agrarer."
+}

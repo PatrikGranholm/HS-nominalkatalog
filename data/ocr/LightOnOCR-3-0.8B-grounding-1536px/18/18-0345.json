@@ -1,0 +1,16 @@
+{
+ "id": "18-0345",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](864,15,979,106) U 77\n\n![text](61,256,458,322) H a n d l i n g a r\n\n![text](64,367,980,524) Strödda handlingar rörande tryckfrihet, censur och förbudna böcker samt tryckfrihetsmål."
+}

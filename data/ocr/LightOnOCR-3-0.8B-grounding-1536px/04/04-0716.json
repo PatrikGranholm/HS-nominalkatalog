@@ -1,0 +1,16 @@
+{
+ "id": "04-0716",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/716",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](753,17,900,87) A. 535.\n\n![text](46,179,700,259) [ Birgitta, den heliga ]\n\n![text](41,300,917,481) Missae votiae de beatissima virgine Maria, secundum sacrum ordinem sanctae Birgittae. Anno Domini 1762. - 4:o. 151 s."
+}

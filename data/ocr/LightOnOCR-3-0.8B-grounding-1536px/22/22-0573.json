@@ -1,0 +1,16 @@
+{
+ "id": "22-0573",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](790,27,940,101) U. 220.\n\n![text](38,193,570,260) Karl XIII:s bibliotek.\n\n![text](38,301,983,436) \" Catalogue uppå Konungens hand Bibliotheque.\" Skrifven af Carl XIII egenhändigt.- 1 h. Fol."
+}

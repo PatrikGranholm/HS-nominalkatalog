@@ -1,0 +1,16 @@
+{
+ "id": "06-1140",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.07,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](807,55,957,122) M. 228.\n\n![title](35,170,309,233) Börstel\n\n![text](36,284,996,703) Journal de voyage pendant les années 1698-1714. En tysk students anteckningar om sitt lefverne och sina resor samt uppehåll i Ryssland, Berlin, Frankfurt a.d.Oder, Schlesien, Holland, England, Belgien och Frankrike, åren 1711-1714 såsom guvernör för en ung herr von Börstel. - Orig. 4:0. 136 s."
+}

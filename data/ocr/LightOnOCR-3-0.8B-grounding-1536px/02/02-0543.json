@@ -1,0 +1,16 @@
+{
+ "id": "02-0543",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,230,992,355) Arrhenius, J. & Hesselius, P\n\n![text](29,348,916,475) Se: Oxenstierna, B., Bref ... ang. disp. De templo Upsala ... i: R. 28"
+}

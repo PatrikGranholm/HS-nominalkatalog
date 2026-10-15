@@ -1,0 +1,16 @@
+{
+ "id": "38-0565",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,29,929,103) U. 252.\n\n![text](31,251,874,320) Rosersbergs bibliotek\n\n![text](31,367,990,493) Catalogue de la bibliotheque de Rosersberg.- Katalogen är alfabetiskt uppställd. 1 vol. 4:o."
+}

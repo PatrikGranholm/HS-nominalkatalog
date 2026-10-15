@@ -1,0 +1,16 @@
+{
+ "id": "38-0142",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](11,207,522,280) + Riksdagen 1650\n\n![text](53,383,946,508) Se: Skäl, Några, ... thet godzen ... måge småningom ... komma under Cronan igen.\n\n![text](52,558,396,627) I : D. 151, s. 123."
+}

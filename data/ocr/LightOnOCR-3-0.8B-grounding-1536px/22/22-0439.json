@@ -1,0 +1,16 @@
+{
+ "id": "22-0439",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](22,204,300,289) [Karl XI]\n\n![text](22,327,983,457) Handlingar rör. konung Karl XI:s regering. 1-6. 4:0. Avskr.\n\n![text](144,503,551,574) Engestr. B.II.1.4-9."
+}

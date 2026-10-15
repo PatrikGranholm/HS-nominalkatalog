@@ -1,0 +1,16 @@
+{
+ "id": "16-0214",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](831,16,961,87) X. 17.\n\n![text](44,152,896,274) Gripenstedt, Jacob (1705-1782) Hofjunkare.\n\n![text](43,301,981,529) Praktiskt-medicinska, ekonomiska, tekniska, politiska m.fl. rön och uppsatser samt recept, allt i afskrift och delvis författadt af J.G.-Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0472",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](584,25,773,86) Vp 11h 14\n\n![text](138,85,892,197) G i e r o w , Karl Ragnar (1904-1982) förf.\n\n![text](138,252,970,316) HÄMNDEN ÄR MIN. Pjäshäfte. Maskinskrivet."
+}

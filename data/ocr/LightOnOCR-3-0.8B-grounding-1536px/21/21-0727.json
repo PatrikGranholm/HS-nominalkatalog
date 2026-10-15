@@ -1,0 +1,16 @@
+{
+ "id": "21-0727",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/727",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](581,41,905,111) Vp 11e:1982/83:4a\n\n![text](65,157,424,217) J o t u n i , Maria\n\n![text](62,266,879,333) NÄR MAN HAR KÄNSLOR. Monologer och dialoger.\n\n![text](62,384,988,508) Pjäshäfte Stockholms Stadsteater spelåret 1982/83. [Duplic.]"
+}

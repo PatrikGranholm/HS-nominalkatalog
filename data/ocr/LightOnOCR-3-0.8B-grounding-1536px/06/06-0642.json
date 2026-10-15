@@ -1,0 +1,16 @@
+{
+ "id": "06-0642",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/642",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](79,108,654,176) [B r u h n, Petrus, informator]\n\n![text](77,218,898,340) Carpelan, Lars (1664-1737) hovrättsråd, vice landshövding\n\n![text](77,396,784,454) Intyg för informator Petrus Bruhn 1716\n\n![text](134,511,430,565) i: Autografsaml."
+}

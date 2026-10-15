@@ -1,0 +1,16 @@
+{
+ "id": "12-0621",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](755,11,948,96) * D. 929.\n\n![text](42,154,538,232) Estenberg, Carl\n\n![text](43,267,638,340) Riksdagsmemorialer 1755-66. -"
+}

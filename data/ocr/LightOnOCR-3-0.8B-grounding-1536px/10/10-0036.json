@@ -1,0 +1,16 @@
+{
+ "id": "10-0036",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,34,959,102) Vu. 66 a.\n\n![text](37,191,301,256) Dikter,\n\n![text](37,305,940,477) Strödda franska dikter i avskrifter från 1700-talet med anteckningar, enl. traditionen av Lovisa Ulrikas hand."
+}

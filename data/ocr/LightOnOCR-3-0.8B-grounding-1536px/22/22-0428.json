@@ -1,0 +1,16 @@
+{
+ "id": "22-0428",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](31,214,264,281) Karl XI\n\n![text](33,328,935,452) Carl XI:tes handbref til H.Kgl.Höghet Ulrica Eleonora, 1680. Avskr.\n\n![text](112,493,662,568) Engestr. B.II.1.2. (nr 20)."
+}

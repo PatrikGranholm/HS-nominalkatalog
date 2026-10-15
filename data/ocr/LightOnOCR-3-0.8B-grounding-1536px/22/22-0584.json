@@ -1,0 +1,16 @@
+{
+ "id": "22-0584",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/584",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](44,182,420,251) Carl XIV Johan\n\n![text](44,279,968,364) 120 bref till L.v.Engeström 1811-1823. - 4:0.\n\n![text](166,406,580,475) = Engestr. Osign.32."
+}

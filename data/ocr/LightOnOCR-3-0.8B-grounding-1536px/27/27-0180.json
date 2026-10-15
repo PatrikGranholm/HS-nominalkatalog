@@ -1,0 +1,16 @@
+{
+ "id": "27-0180",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](809,27,957,96) Vu. 49.\n\n![text](40,140,289,212) Le Fèvre\n\n![text](37,254,940,387) Zuma. Tragedie, jouée à Fontainebleau devant Leurs Majestés le 10 octobre 1776. -"
+}

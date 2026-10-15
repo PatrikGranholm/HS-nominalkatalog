@@ -1,0 +1,16 @@
+{
+ "id": "10-0360",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](637,17,888,94) V.p. 11 b 37\n\n![text](66,216,575,284) Dumas, Alexandre d.y.\n\n![text](67,388,819,454) Furstinnan Georges. Pjes i tre akter.\n\n![text](67,472,988,542) 1870-talet. 8:0."
+}

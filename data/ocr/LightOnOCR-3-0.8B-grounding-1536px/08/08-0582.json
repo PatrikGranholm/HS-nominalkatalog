@@ -1,0 +1,16 @@
+{
+ "id": "08-0582",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/582",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](778,32,929,101) M. 233.\n\n![text](48,159,689,227) Crusell, Bernhard Henrik\n\n![text](46,274,950,460) Dagboksanteckningar från en resa till Paris 1803 med franske ministern i Stockholm Bourgoing. - Orig. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0010",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](25,252,383,321) Nora stad\n\n![text](27,360,974,551) Kongl. Resolutioner och privilegier. Förteckning. Fol. Underskrift I.Kyllenius. Sista 1736 30/6.\n\n![text](272,577,746,654) Engestr. Osign. N:o 49."
+}

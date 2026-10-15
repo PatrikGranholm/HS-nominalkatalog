@@ -1,0 +1,16 @@
+{
+ "id": "02-0301",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](40,199,762,271) Ap George, George Frendberg\n\n![text](37,311,967,436) Se : Carl XV, Höst afsked till Drottningholm af C*** 1864. - 4:o. V.f. 60"
+}

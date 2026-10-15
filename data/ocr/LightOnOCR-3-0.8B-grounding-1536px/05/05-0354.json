@@ -1,0 +1,16 @@
+{
+ "id": "05-0354",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](751,51,898,118) H.b. 5.\n\n![text](44,212,616,287) [Blixenstierna]\n\n![text](40,336,942,461) Anteckningar rörande adl.ätten Blixenstierna Nr 1277. - 4:0."
+}

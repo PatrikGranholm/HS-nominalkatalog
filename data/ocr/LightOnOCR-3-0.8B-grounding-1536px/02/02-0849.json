@@ -1,0 +1,16 @@
+{
+ "id": "02-0849",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/849",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  891
+ ],
+ "text": "![header](714,33,933,95) i: L.22:2b.\n\n![text](43,252,916,384) A u l é n, Gustaf Emanuel Hildebrand (1879-biskop\n\n![text](44,432,811,495) Tal vid Oscar Krooks begravning. 1949."
+}

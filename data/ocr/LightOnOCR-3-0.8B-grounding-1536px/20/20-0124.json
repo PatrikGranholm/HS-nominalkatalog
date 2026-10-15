@@ -1,0 +1,16 @@
+{
+ "id": "20-0124",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.34,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](768,48,903,127) I 39 m\n\n![text](33,251,898,327) Holmbad, Runo Helmfrid (1836- )\n\n![text](37,366,849,486) Biografiska notiser om svenska adelsmän. 1 pappbd. 8a\n\n![image](462,809,534,936) circular hole with vertical dark stripe"
+}

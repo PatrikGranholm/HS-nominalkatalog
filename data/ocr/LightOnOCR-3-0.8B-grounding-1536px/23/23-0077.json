@@ -1,0 +1,16 @@
+{
+ "id": "23-0077",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,195,859,260) Karlstad. Skollivet 1860-talet\n\n![text](41,309,901,431) Se: Släktkrönika över släkten Hedberg från Karlstad. - = H.h. 2 a."
+}

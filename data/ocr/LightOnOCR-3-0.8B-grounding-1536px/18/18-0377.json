@@ -1,0 +1,16 @@
+{
+ "id": "18-0377",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](50,113,917,237) [Hansson, Anders, myntmästare i Västerås på 1500-talet]\n\n![text](49,291,510,351) Ahnlund, Nils, excerpter.\n\n![text](105,403,312,465) i: L 69:116"
+}

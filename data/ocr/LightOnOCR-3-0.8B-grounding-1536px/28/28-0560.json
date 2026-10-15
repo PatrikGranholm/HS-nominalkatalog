@@ -1,0 +1,16 @@
+{
+ "id": "28-0560",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](25,244,199,321) [L i n k\n\n![header](798,239,951,312) målare]\n\n![text](28,369,251,429) Notis om L.\n\n![text](131,474,972,594) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52."
+}

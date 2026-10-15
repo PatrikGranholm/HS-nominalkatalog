@@ -1,0 +1,16 @@
+{
+ "id": "14-0735",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/735",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](37,170,394,244) [ Förbund ]\n\n![text](37,284,938,466) Se: Cederström, O.: Oförgripeliga tanckar ... om christna mackter måge och kunna ingå förbund med ochristna.- = D. 923 a."
+}

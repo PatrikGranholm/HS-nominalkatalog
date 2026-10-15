@@ -1,0 +1,16 @@
+{
+ "id": "10-0213",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](879,23,962,106) S 94\n\n![text](31,117,530,174) Dr an e r [= Renard], Jules\n\n![text](32,231,953,348) Caricatures militaires. 78 färglagda teckningar av representanter för Europas armeer."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0082",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](838,29,970,107) N. 87.\n\n![text](40,161,274,232) Holm, G\n\n![text](42,276,742,352) Spanskt och svenskt handlexikon. -"
+}

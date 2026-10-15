@@ -1,0 +1,16 @@
+{
+ "id": "11-0127",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](755,54,959,120) i: Vt.128.\n\n![text](39,165,720,233) E d l e r , Daniel Christopherson\n\n![text](42,280,551,342) Verser vid hans död 1687. -"
+}

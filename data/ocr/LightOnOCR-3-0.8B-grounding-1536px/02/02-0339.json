@@ -1,0 +1,16 @@
+{
+ "id": "02-0339",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](720,54,950,122) i: Vt.128:4\n\n![text](40,167,622,235) Arborelius, Petrus\n\n![text](43,280,740,349) Verser vid Svedbergs bröllop 1712."
+}

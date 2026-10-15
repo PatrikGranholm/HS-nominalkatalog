@@ -1,0 +1,16 @@
+{
+ "id": "21-0531",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.74,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](42,132,672,199) [Johansson, Olof, båtsman]\n\n![text](40,239,933,360) Essen, Reinhold Wilhelm von (1669-1732) general-major, landshövding\n\n![text](40,411,971,697) Resepass för fru Margareta Curnovia Ross och Maria Christina Ross, fru Rebecka Kreidler, fru Helena Mikelsdotter, skepparen Johan Wikare, styrman Anders Källare, båtsmännen Matts Tomasson, Anders Simonsson och Olof Johansson, 1725\n\n![text](99,756,394,810) i: Autografsaml.\n\n![image](455,821,527,936) black circle with vertical gray line inside"
+}

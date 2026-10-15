@@ -1,0 +1,16 @@
+{
+ "id": "08-0122",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,109,871,166) A 14 b\n\n![text](90,277,666,334) C o d e x Ottobonianus lat. 90\n\n![text](88,396,963,571) Acta et processus canonizationis S. Birgittae. Fotografisk kopia av orig. i Vatikanbiblioteket i Rom."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0639",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](653,57,972,127) Vp 11e:1963/64:11\n\n![text](75,137,545,205) Molière (1622-1673)\n\n![text](79,254,396,316) Äktenskapsskolan.\n\n![text](77,367,999,433) Pjäshäfte Stadsteatern spelåret 1963/64. [Duplic.\n\n![image](463,830,535,948) black circular stamp with vertical white stripe"
+}

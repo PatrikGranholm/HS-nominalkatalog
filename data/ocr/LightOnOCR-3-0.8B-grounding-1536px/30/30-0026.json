@@ -1,0 +1,16 @@
+{
+ "id": "30-0026",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](27,284,811,357) Maghensson, Jacob, Skrivare\n\n![text](31,400,237,469) Se: B. 72."
+}

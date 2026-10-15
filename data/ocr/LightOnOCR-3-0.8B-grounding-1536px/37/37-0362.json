@@ -1,0 +1,16 @@
+{
+ "id": "37-0362",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](801,22,951,109) D. 740.\n\n![text](29,244,688,322) R e g e r i n g s f o r m 1693\n\n![text](33,364,911,490) Carl XI:s testamente af 15 aug. 1693, jemte tryckta statshandlingar."
+}

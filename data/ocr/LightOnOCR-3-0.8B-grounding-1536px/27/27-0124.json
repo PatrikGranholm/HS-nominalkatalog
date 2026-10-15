@@ -1,0 +1,16 @@
+{
+ "id": "27-0124",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](518,81,816,145) Vp 11d:1986/87:1\n\n![text](72,188,855,306) Laxness, Halldor Kiljan (1902- ) isl. förf.\n\n![text](74,362,796,422) Se: Hans Alfredson. En liten ö i havet."
+}

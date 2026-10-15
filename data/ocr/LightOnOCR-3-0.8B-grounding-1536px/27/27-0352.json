@@ -1,0 +1,16 @@
+{
+ "id": "27-0352",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](640,22,948,96) Vf. 134: 1-125.\n\n![text](29,239,868,316) Lénström, Carl Julius (1811-1893)\n\n![text](31,369,972,493) Efterlämnade vittra skrifter och litterära arbeten. 125 vol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0136",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,242,479,309) S. Wenceslaus\n\n![text](24,357,798,425) Framställning i bild av S. Wenceslaus.\n\n![text](87,474,370,537) i: Missale ...\n\n![text](796,464,944,540) A. 173.\n\n![text](707,800,881,879) SEL 09"
+}

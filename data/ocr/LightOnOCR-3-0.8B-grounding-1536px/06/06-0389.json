@@ -1,0 +1,16 @@
+{
+ "id": "06-0389",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](692,29,959,98) i: Vt. 128:1.\n\n![text](35,182,507,250) Brenner, Petter.\n\n![text](38,296,348,360) Verser öfver B-"
+}

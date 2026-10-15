@@ -1,0 +1,16 @@
+{
+ "id": "49-0402",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](679,18,994,94) i: V.s. 144:2.\n\n![text](24,236,605,311) [Wallmark, Per Adam]\n\n![text](24,353,968,536) Ur P.A.Wallmarks papper, inköpt från handl. Jonsson i Köping aug. 1860. Samling av verser, pasquiller m.m.\n\n![page_number](698,806,872,883) 427 67"
+}

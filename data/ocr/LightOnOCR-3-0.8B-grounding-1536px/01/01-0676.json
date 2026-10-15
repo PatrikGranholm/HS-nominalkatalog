@@ -1,0 +1,16 @@
+{
+ "id": "01-0676",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/676",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,54,925,124) Vf.3:1\n\n![text](44,172,764,247) A l m q v i s t , Carl Jonas Ludvig\n\n![text](46,287,595,354) Försök till Hector levnad."
+}

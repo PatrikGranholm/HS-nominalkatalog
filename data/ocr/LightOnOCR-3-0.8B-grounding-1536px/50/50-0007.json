@@ -1,0 +1,16 @@
+{
+ "id": "50-0007",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](811,12,940,92) K. 64.\n\n![title](19,249,253,309) Wecker\n\n![text](20,357,985,654) Königlicher Wecker das ist Königl. Magistät Zu Dennemarck Erinnerungs- und Vermahnungs Schreiben an Herzog Friedrich Ulrich Zu Braunschweig- und Lüneburg Durchl. wegen des bösen Regiments St Fürstl: gnaden Land-drosten. Lit. folio.\n\n![text](705,802,877,872) 900 05"
+}

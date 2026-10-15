@@ -1,0 +1,16 @@
+{
+ "id": "19-0560",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](50,182,442,244) Hildebert.\n\n![text](53,292,974,413) [ Tjeckisk konstnär; levde och verkade i Prag och Olmütz under tolfte århundradet.]\n\n![text](111,407,807,472) Se: = Cod. A. 144 [katalogbladet.]"
+}

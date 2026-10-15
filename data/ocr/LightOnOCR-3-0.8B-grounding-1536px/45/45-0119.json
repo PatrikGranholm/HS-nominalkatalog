@@ -1,0 +1,16 @@
+{
+ "id": "45-0119",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](35,32,400,187) STRINDBERG\n\n![header](612,39,998,207) 53KB 2000/81 pp\n\n![text](46,202,877,491) \"De erkändartfösta om deras Redaktioner\"\n\n![text](66,509,511,627) orig-mus (1880-tal)\n\n![text](52,683,803,827) Köp Stelms Antikenswerk 4/12 2000"
+}

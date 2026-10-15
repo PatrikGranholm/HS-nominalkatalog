@@ -1,0 +1,16 @@
+{
+ "id": "25-0191",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](25,250,301,322) Kungälf\n\n![text](27,357,805,433) Läroverkskataloger 1870-93, spr. term.\n\n![text](153,472,968,595) i: Läroverkskataloger insända af rekto- rerna. I. 132."
+}

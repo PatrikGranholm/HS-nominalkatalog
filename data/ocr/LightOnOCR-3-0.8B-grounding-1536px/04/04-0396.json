@@ -1,0 +1,16 @@
+{
+ "id": "04-0396",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](70,134,985,306) Berndes, Johan d.y. (1603-1652) vice pres., i Bergsamtet, riksråd, överståthållare\n\n![text](72,361,987,659) Skrivelse ang. byte av jordagods mellan Johan Berndes och landshövding Axel Turesson samt fullbordandet av bytet mellan Johan Berndes och Axel Turessons änka Elisabeth Carlsdotter Gyldenhielm 1647\n\n![text](133,712,430,772) iL Autografsaml."
+}

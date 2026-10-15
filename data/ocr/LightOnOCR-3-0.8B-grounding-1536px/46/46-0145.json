@@ -1,0 +1,16 @@
+{
+ "id": "46-0145",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](820,16,950,96) S. 86.\n\n![text](27,247,627,314) Svenska dräkten\n\n![text](27,352,822,429) En Prests tal till sine medbröder. 4:0.\n\n![page_number](705,799,877,875) 46 144"
+}

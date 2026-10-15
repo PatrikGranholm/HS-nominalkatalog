@@ -1,0 +1,16 @@
+{
+ "id": "31-0418",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](724,9,894,64) L 113:5:1\n\n![text](54,134,852,257) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](57,304,931,434) Diktaren och kritikern. 3 bl. [Enquetsvar tr. i BLM 1936:1.]\n\n![text](59,419,727,486) Brev till Georg Svensson, 1 st. 1932\n\n![text](60,549,245,600) Maskinskr."
+}

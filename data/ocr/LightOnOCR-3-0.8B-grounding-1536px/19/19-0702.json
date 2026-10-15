@@ -1,0 +1,16 @@
+{
+ "id": "19-0702",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/702",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](805,31,957,103) X. 606.\n\n![text](35,193,431,263) H j ä r n e , Urban\n\n![text](37,281,977,468) En ganska liten Bergh-Lychta, förmedelst hvilken man sig uti det mörka bergwerkshandtering själv leda och lysa kan.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0011",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](757,53,914,122) R 34:154\n\n![text](17,135,912,234) [K n o r r i n g, Sophie von (1797-1848), förf.]\n\n![text](32,261,500,332) Warburg, Karl (1852-1918)\n\n![text](31,320,816,397) Föreläsning vid Göteborgs högskola år 1889"
+}

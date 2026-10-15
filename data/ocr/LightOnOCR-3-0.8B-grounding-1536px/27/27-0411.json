@@ -1,0 +1,16 @@
+{
+ "id": "27-0411",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](653,27,940,92) Kempes autogr.\n\n![text](43,227,881,349) Leopold, Carl Gustaf af (1756–1829) förf.\n\n![text](44,401,999,692) Till Min Jan Gabriel [Oxenstierna]. [Inc.: Apollos son! som sjungit dagen...[U.å.] Fol. 1 bl.-PostScriptum. [Dikt.u.å.] Fol. 1 bl. - Till StatsSecreteraren Herr Bar.[Erik] Ruuth. Dat. Lovisa d.20 Septemb.1789. Fol. 2 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0324",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](751,25,940,96) Ep.B. 13.\n\n![text](40,177,515,241) Bremer, Fredrika\n\n![text](40,288,961,466) Brev till Ulla Limnell, Fredrika Limnell-Svedbom, P.E.Svedbom, L.Norderling m.fl. - 5 Portf. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0531",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,22,937,154) X. 558 X. 559\n\n![text](28,179,766,257) Klingenstjerna, Samuel\n\n![text](29,316,975,442) Collegium Physices Experimentalis. Anteckn. av C. W. Strangh 1756. 4:0\n\n![text](438,479,953,612) (skrivet av M. A. Th.) 4:0 X. 559\n\n![image](462,831,533,949) black circular stamp with vertical line"
+}

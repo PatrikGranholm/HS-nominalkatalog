@@ -1,0 +1,16 @@
+{
+ "id": "07-0010",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](38,147,575,214) Caesar, Cajus Julius\n\n![text](42,259,903,380) \"Huru med Catilina och dess följe förfaras skall\". Övers. från 1600-talet.\n\n![text](161,377,981,500) i: Översättningar av klassiska författare. - Vö. 11."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0103",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,234,950,307) [L a u r æ u s, Alexander, f. 1783, d. 1823.]\n\n![text](25,352,575,418) Biografiska Uppgifter om L.\n\n![text](109,467,962,591) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0650",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/650",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](164,262,672,327) Härads socken, Söderm.län.\n\n![text](164,369,451,439) F.h.6. avd.86.\n\n![text](164,487,331,558) F.1.5:2."
+}

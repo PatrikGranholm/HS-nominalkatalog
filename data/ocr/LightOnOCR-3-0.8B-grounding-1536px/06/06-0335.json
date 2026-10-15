@@ -1,0 +1,16 @@
+{
+ "id": "06-0335",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](735,39,908,110) I.b.62 a\n\n![text](79,212,557,284) [B r e m e r, Fredrika]\n\n![text](76,324,844,451) Brev m.m. angående Fredrika Bremer ur Mathilda Silows kvarlåtenskap."
+}

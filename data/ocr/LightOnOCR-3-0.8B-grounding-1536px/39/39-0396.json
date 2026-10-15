@@ -1,0 +1,16 @@
+{
+ "id": "39-0396",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.4,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](561,48,885,117) Vp 11e:1971/72:10\n\n![text](60,160,956,279) R ä d d e o r m . Lekteater av och med Bo Bergstrand, Christina Nilsson och Stig Unge.\n\n![text](60,333,992,393) Pjäshäfte Stadsteatern spelåret 1971/72. [Duplic.]\n\n![footer_image](811,976,847,1000) stamp \"4444\""
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1117",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](812,21,940,86) A. 43.\n\n![text](42,162,307,224) B ö n b o k .\n\n![text](40,274,961,571) Ingegerd Ambjörnsdotters bönbok. Vadstena-handskrift, skriven mellan 1501-1527 av Anna Svensdotter, nunna 1478-1527, tillhörig Ingegerd Ambjörnsdotter, nunna 1501-1531. - Perg. 1 Vol. 8:0."
+}

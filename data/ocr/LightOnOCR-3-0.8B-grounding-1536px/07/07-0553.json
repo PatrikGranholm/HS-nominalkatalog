@@ -1,0 +1,16 @@
+{
+ "id": "07-0553",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,106,922,224) Cederström, Jakob (1782-1857) general-major, pres. i kammarkoll.\n\n![text](51,283,295,345) Autograf 1824\n\n![text](107,398,403,457) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0202",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](72,138,911,257) Bergman, Hjalmar Fredrik Elgérus (1883-1931) förf.\n\n![text](75,309,870,427) \"Befall Carolina. Befall!\" tryckmanuskript. Sv. Dagbladet mars 1928. 8 s.\n\n![text](133,484,429,541) i: Autografsaml.\n\n![text](77,872,212,948) 1950/19"
+}

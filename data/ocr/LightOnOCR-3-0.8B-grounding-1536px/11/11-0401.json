@@ -1,0 +1,16 @@
+{
+ "id": "11-0401",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,112,912,220) Ehrensvärd, Augustin (1710-1772) fältmarskalk\n\n![text](41,272,764,334) Teckning av \"Sammansättning af 6 Stenar\"\n\n![text](97,392,392,447) i: Autografsaml."
+}

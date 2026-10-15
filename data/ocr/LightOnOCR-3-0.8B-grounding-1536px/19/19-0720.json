@@ -1,0 +1,16 @@
+{
+ "id": "19-0720",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](794,18,959,80) I.h. 22.\n\n![text](38,204,923,274) H j ä r n e , Urban (1641-1724), President\n\n![text](39,319,962,497) Salig Landshöfdingen Urban Hiernes lefvernesbeskrifning af honom sjelf i pennan fattad. - Afskr. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0401",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](25,248,665,313) Kristina, sv. drottning\n\n![text](27,362,948,481) Drottning Kristinas abdikationsakt och hennes ed vid tillträdet till regeringen. Defekt.\n\n![text](190,524,759,595) Engestr. B.I.1.1. (N:o 114)."
+}

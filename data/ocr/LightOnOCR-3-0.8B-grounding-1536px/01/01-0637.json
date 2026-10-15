@@ -1,0 +1,16 @@
+{
+ "id": "01-0637",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/637",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](81,107,992,221) A l m f e l t, Lorentz Peter (1739-1807) överste, politiker\n\n![text](81,269,996,447) Anhållan om resepass för dragonen Johan Georg von Arnim, 1778 - Ansökan om resepass för tio bagargesäller, 1794\n\n![text](139,504,435,558) i: Autografsaml."
+}

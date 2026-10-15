@@ -1,0 +1,16 @@
+{
+ "id": "21-0731",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.23,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](862,46,987,108) U 40 b\n\n![title](67,106,318,162) Journal\n\n![text](68,209,922,389) för litteraturen och theatern 1811 nr 37, 45, 49, 55, 63, 74, 122, 146, 151, 152, 157, 161, 183, 229, 230, 244, 253, 258, 259\n\n![text](67,411,997,587) = Tholander, P.V., Kronologisk förteckning öfwer svenska periodiska skrifter ... [Tr. Sthlm u.å.]\n\n![text](66,639,744,699) Med marginalanteckningar av Klemming\n\n![image](465,829,537,948) circular black stamp with vertical white stripe"
+}

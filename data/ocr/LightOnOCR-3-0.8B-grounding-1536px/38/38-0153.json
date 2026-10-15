@@ -1,0 +1,16 @@
+{
+ "id": "38-0153",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,18,950,106) $\\times$ D. 835.\n\n![text](27,247,524,318) Riksdagen 1720\n\n![text](27,361,951,604) Är det christeligit och med vår Evangeliska Lära enigt, at Högwördige Presterskapet sökarum och säte på det worldsliga Ståndets Rang-Ordning ?"
+}

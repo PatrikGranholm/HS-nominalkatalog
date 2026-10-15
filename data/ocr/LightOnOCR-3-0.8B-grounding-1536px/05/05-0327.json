@@ -1,0 +1,16 @@
+{
+ "id": "05-0327",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](798,70,944,136) B. 890.\n\n![text](47,170,503,242) Blekinge län\n\n![text](44,286,964,532) Samling av kungörelser under landshöfding [A. af] Håkanssons tjänstetid jämte magistratens m.m. - 1 Vol. Fol. pappd. Handskr. och tryck."
+}

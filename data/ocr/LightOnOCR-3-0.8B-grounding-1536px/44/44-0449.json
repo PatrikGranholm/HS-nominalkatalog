@@ -1,0 +1,16 @@
+{
+ "id": "44-0449",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,66,898,142) x. 340\n\n![text](79,132,376,187) S t o c k h o l m\n\n![text](79,246,877,304) Allmänna konst- och industriutställningen 1897.\n\n![text](77,360,318,416) Besöksliggare.\n\n![text](81,473,712,531) [Deponerad i Stockholms Stadsmuseum.]\n\n![text](709,804,881,877) 44 446"
+}

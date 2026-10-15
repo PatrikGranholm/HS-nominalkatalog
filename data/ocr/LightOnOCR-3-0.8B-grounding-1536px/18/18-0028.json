@@ -1,0 +1,16 @@
+{
+ "id": "18-0028",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](209,303,377,371) Halland.\n\n![text](209,416,924,606) F.h.9. avd.[II]:106,107a,119,120 1, 121a,121c."
+}

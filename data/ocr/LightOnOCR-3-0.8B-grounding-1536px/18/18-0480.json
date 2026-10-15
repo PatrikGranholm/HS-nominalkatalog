@@ -1,0 +1,16 @@
+{
+ "id": "18-0480",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](37,158,414,230) Haupt, Georg\n\n![text](39,261,938,400) Inlaga rör. bl.a. pension åt H- ., dat.d.23. 11.1774.-\n\n![text](120,384,920,501) i: Biogr. saml.rör.sv.konstnärer.- = I. 65 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0330",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,86,935,162) [S t i e r n r o o s, Magnus (1684-1762) general]\n\n![text](27,207,488,267) Ahnlund, Nils, excerpter.\n\n![text](80,319,288,381) i: L 69:149\n\n![page_number](708,806,879,881) 44 328"
+}

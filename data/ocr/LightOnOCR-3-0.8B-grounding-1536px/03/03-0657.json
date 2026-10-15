@@ -1,0 +1,16 @@
+{
+ "id": "03-0657",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/657",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](40,127,931,244) Benzelius, Jacob (1683-1747) ärkebiskop, prokansler\n\n![text](42,295,917,416) Äktenskapstillstånd för drängen Johan Andersson 1743, undertecknat av J. Benzelius\n\n![text](98,474,394,529) i: Autografsaml."
+}

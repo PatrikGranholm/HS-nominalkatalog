@@ -1,0 +1,16 @@
+{
+ "id": "30-0206",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](724,36,948,106) i: Ep.G.22.\n\n![text](27,246,585,321) [ Malmström, Pehr]\n\n![text](27,368,972,666) Omtalas som misstänkt för att vara författaren till i maj 1813 i Wallmarks Journal publicerad uppseendeväckande politisk artikel i brev fr. Grevesmöhlen till Ulrich d. 24/5 1813. [\"Cancelli Rådet Malmström, den gemena Prästen\".]\n\n![page_number](464,829,537,954) 1"
+}

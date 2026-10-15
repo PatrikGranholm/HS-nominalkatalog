@@ -1,0 +1,16 @@
+{
+ "id": "36-0325",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](744,3,887,98) D.1151.\n\n![text](53,197,687,261) \"Politiska klubben\"\n\n![text](51,366,925,490) Handlingar angående \"Politiska klubben\" i Stockholm 1917-1919. 1 vol., fol."
+}

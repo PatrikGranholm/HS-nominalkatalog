@@ -1,0 +1,16 @@
+{
+ "id": "27-0326",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.34,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](25,191,524,259) L e n c q u i s t , Eric\n\n![text](25,307,992,424) Guds röst i naturen om wissheten af det tilkommande lifwet. 22 bl. 8:o.\n\n![text](64,419,925,536) i: Samf:s Pro fide et christianismo arkiv, 18:1:1.\n\n![text](26,536,949,656) Anmärkningar vid en liten skrift kallad: Guds röst ...\n\n![text](64,651,924,774) i: Samf:s Pro fide et christianismo arkiv, 20:4:13."
+}

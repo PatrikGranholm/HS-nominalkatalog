@@ -1,0 +1,16 @@
+{
+ "id": "42-0198",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.98,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](161,199,768,267) Sireköpinge socken, Malmöh.län.\n\n![text](160,306,546,382) F.1.9:4 [II] bl.13."
+}

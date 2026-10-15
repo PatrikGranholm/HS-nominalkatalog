@@ -1,0 +1,16 @@
+{
+ "id": "05-0686",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](36,158,511,234) Bondestolpe.\n\n![text](38,277,998,421) Se: Carlander, C. M.: B- . - Orig. 1 Vol.Fol. U. 60."
+}

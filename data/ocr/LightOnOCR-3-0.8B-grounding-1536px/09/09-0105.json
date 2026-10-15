@@ -1,0 +1,16 @@
+{
+ "id": "09-0105",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](81,134,846,250) Dahlgren, Carl Fredrik (1791-1844) komminister, förf.\n\n![text](83,303,773,368) Till Ordföranden grefve Ekerman, Dikt\n\n![text](81,421,938,539) Se: Dahlgren, C.F., Till H.Majt Konungen (Karl XIV Johan)"
+}

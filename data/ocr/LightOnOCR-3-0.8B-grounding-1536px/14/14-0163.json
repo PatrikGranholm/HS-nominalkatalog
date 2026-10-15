@@ -1,0 +1,16 @@
+{
+ "id": "14-0163",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,18,940,90) I.f. 22.\n\n![text](40,166,476,231) F r e d m a n , Johan\n\n![text](40,279,901,401) Fredmanniana. Handlingar ur Svea Hofrätts arkiv 1749-59.- Fol."
+}

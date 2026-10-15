@@ -1,0 +1,16 @@
+{
+ "id": "02-0831",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/831",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](718,53,927,122) S.217:1-4.\n\n![text](44,229,442,300) August, Prins\n\n![text](44,340,870,466) Prins Augusts sångböcker. - 1 Vol. 8:0 + 3 Vol. liten avl.8:0."
+}

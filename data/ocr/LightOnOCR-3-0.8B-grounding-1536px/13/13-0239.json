@@ -1,0 +1,16 @@
+{
+ "id": "13-0239",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.29,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,77,678,195) Favén, Yrjö Antti (1882-1948) fi. konstnär\n\n![text](46,254,677,314) Porträtt i Olof Aschbergs gästbok:\n\n![text](46,370,918,435) av Olof Aschberg 1930 i: Ia 27 a (fol. 40r)\n\n![text](48,486,917,607) \"Mitt första självporträtt tillegnad världen\" 16/5 1930 i: Ia 27 a (fol. 38r)\n\n![image](464,826,537,944) black circle with vertical white line inside"
+}

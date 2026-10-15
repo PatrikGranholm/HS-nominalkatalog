@@ -1,0 +1,16 @@
+{
+ "id": "24-0364",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header_image](866,3,974,146) handwritten annotation \"J. 49.\"\n\n![text](53,215,898,288) Kristersen, Nils (1841-1908)\n\n![text](51,396,993,567) Rättelser och tillägg till: Hafström, Aug., De bildande konsternas utöfvare i Sverige 1600-1884. Sthm 1884. - 1 vol., 8:o."
+}

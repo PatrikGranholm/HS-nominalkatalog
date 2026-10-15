@@ -1,0 +1,16 @@
+{
+ "id": "30-0012",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](556,67,884,130) Vp 11d:1996/97:8\n\n![text](85,179,557,241) McNally, Terrence\n\n![text](85,288,961,407) Masterclass. Övers.: Kristina Lugn. Bearb.: Björn Melander.\n\n![text](87,518,999,579) Pjäshäfte Dramaten spelåret 1996/97 (duplic.)"
+}

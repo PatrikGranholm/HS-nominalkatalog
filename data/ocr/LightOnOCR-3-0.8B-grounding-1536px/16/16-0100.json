@@ -1,0 +1,16 @@
+{
+ "id": "16-0100",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](44,157,520,240) [ Grafstenar ]\n\n![text](44,277,994,531) Inscriptiones lapidum sepulchralium i kyrkor i Sverige. - i: Peringskiöld, J.: Monumenta Sveo-Goth.1. = F.h. 1."
+}

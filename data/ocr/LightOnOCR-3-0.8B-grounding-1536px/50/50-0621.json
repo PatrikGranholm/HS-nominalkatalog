@@ -1,0 +1,16 @@
+{
+ "id": "50-0621",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](18,240,605,312) Wieselgren, Harald\n\n![text](22,350,999,480) Se: Ny illustrerad tidning. Handlingar ... 1874 1880. R. 37.\n\n![text](700,801,875,879) 619 05"
+}

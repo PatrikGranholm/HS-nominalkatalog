@@ -1,0 +1,16 @@
+{
+ "id": "45-0129",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](642,42,994,197) SgKB:2000/78pf\n\n![text](56,113,368,240) STRINDBERG\n\n![text](41,262,727,418) Prolog zur 'Den Friede.' Ms.\n\n![text](27,712,448,861) Ktp Björn Löwendahl\n\n![text](700,796,874,874) 45 128"
+}

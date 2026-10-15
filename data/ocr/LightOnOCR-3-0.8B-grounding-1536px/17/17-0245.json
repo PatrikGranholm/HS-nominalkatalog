@@ -1,0 +1,16 @@
+{
+ "id": "17-0245",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](24,230,340,299) Göteborg\n\n![text](24,341,999,531) Memorial för det nytillsatte Giötheborgiske stadz rådet huar efter H.K.M:t will att stadz regeringen skall företagen warda, 23 febr. 1624.\n\n![text](166,566,698,644) Engestr. B.IV.1.1.(nr 18)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0541",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/541",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](58,102,524,172) [D e d l i n, van, baron]\n\n![text](56,215,985,337) Barck, Nils Anton Augustin (1760-1822) statssekr., pres. i Wismarkska tribunalet, guvernör\n\n![text](55,390,950,567) Anhållan om resepass för baron van Dedlin, baron Sloet och två betjänter Grönberg och Grönvall 1796"
+}

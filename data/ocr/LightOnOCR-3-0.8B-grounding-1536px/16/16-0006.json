@@ -1,0 +1,16 @@
+{
+ "id": "16-0006",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.69,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](712,27,980,103) * A.457; 458.\n\n![text](47,167,755,234) Graber, J.G. & Gichtel, J.G.\n\n![text](44,279,981,407) En kort öppning och anwisning av de tre principia ... 1696.- 8:0. 200, 22 s.\n\n![list](44,445,941,569)\n- En kort öppning och anwisning av de tre principia eller verlden i menniskian ...\n\n![image](465,828,537,949) black circle with vertical white line"
+}

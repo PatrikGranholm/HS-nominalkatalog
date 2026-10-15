@@ -1,0 +1,16 @@
+{
+ "id": "31-0346",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](798,17,951,106) A. 243.\n\n![title](25,251,301,317) Missale\n\n![text](27,361,946,487) Completissimum ad usum Cisterciensis ordinis. Papper och perg. 1 vol. folio."
+}

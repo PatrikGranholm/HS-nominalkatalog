@@ -1,0 +1,16 @@
+{
+ "id": "03-0111",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.99,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,190,655,265) Banér, Christina, f.Sture\n\n![text](38,306,918,432) Se: [Banér]: Baneriana. Berättelse om C-S-död 1691.\n\n![text](568,427,774,491) i: I.b. 2."
+}

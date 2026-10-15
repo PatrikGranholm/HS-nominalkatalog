@@ -1,0 +1,16 @@
+{
+ "id": "06-1014",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1014",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](62,139,828,207) Bäck, Abraham (1742-1822) generalmajor\n\n![text](65,254,903,374) Intyg för fröken Christina Elisabet Jägerhorn 1804\n\n![text](123,429,418,483) i: Autografsaml."
+}

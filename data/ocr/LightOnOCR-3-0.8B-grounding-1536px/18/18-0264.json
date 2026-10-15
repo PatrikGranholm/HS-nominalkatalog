@@ -1,0 +1,16 @@
+{
+ "id": "18-0264",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](31,113,242,170) Handel\n\n![text](34,227,477,287) och handelslagstiftning.\n\n![text](33,346,495,405) Ahnlund, Nils, excerpter.\n\n![text](88,461,278,521) i: L 69:40"
+}

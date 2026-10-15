@@ -1,0 +1,16 @@
+{
+ "id": "33-0568",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](825,27,955,106) R. 26.\n\n![title](29,251,430,316) Odalmannen\n\n![text](29,364,956,545) Recensioner och kritiker öfver Odalmannen. [Populär tidskrift, utg. av Hans Järta, Falun 1823-24]. Samlade av C. S[chmidt]. 4:o."
+}

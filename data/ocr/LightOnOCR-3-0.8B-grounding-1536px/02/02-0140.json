@@ -1,0 +1,16 @@
+{
+ "id": "02-0140",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](790,47,958,119) * D.734.\n\n![text](40,211,698,281) Anecdotes de Suéde\n\n![text](40,336,981,571) Eftertencklig och merkwärdig Sweries historie, hvad som under Konung Carl XI:s regering sig tilldragit... En öfversättning af Pufendorffs Anecdotes de Suéde."
+}

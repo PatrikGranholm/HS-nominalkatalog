@@ -1,0 +1,16 @@
+{
+ "id": "33-0332",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](720,86,907,161) Ep. 0. 2.\n\n![text](27,242,577,313) Norrmannus, Laur.\n\n![text](25,354,999,491) Memorial till Bengt Oxenstierna undert. av Laur. Norrmannus och Joh. Eenberg 20 nov. 1700."
+}

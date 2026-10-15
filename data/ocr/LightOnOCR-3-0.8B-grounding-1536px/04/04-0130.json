@@ -1,0 +1,16 @@
+{
+ "id": "04-0130",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](40,181,703,254) Bergholtz, Melchior von\n\n![text](41,299,979,715) B:s dagbok, påbörjad omkring 1720, har flera gånger efterfrågats i KB men finnes där icke. B., som slutade som överhovjägmästare, (d.1750) finnes omtalad i Samzelius \"Jägeristaten\". Om han verkligen fört någon dagbok och var den i så fall finnes har emellertid trots upprepade undersökningar ej kunnat utrönas.\n\n![text](581,800,844,863) Var god vänd!"
+}

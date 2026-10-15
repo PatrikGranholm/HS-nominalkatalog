@@ -1,0 +1,16 @@
+{
+ "id": "20-0649",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/649",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](25,200,481,275) H ä r a d (Södermanl.)\n\n![text](30,319,999,501) Se: Larsson, N., Köpebrev med Gissle Nilsson till Barksäter ang. två gårdar ... i Härads socken ... 1568. Engestr.B.III.2.19.(nr 17)."
+}

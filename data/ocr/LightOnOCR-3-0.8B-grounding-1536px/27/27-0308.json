@@ -1,0 +1,16 @@
+{
+ "id": "27-0308",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](820,24,968,103) X. 115.\n\n![text](24,246,441,313) Lekar Knihi\n\n![text](27,371,557,434) oder Ein Buch von Artzney."
+}

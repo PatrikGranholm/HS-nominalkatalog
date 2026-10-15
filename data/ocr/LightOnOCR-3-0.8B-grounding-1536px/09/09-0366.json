@@ -1,0 +1,16 @@
+{
+ "id": "09-0366",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](194,247,746,330) Dalstorps socken, Älvsb. län.\n\n![text](194,359,542,439) F.1.9:3.b1.42,43."
+}

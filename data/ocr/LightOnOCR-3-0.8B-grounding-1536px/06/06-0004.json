@@ -1,0 +1,16 @@
+{
+ "id": "06-0004",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](825,31,935,102) U. 9.\n\n![text](35,204,654,267) B r a a d , Christopher Henrik\n\n![text](36,316,972,550) Ostrogothia litterata. Bibliografiskt utdrag. Afskriften gjord 1862 av Bibliotekarien vid Linköpings Gymnasie Bibl. L. Wiede. - 1 Vol. 4:o. Vit skinnrygg."
+}

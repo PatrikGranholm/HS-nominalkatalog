@@ -1,0 +1,16 @@
+{
+ "id": "02-0842",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/842",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](646,68,911,160) Huseby 1 [A]\n\n![text](116,205,714,265) Augustinus, Aurelius\n\n![text](122,318,570,377) (354-430), kyrkolärare\n\n![text](118,488,506,546) Oratio S. Augustini\n\n![image](454,835,525,953) black circular stamp with vertical white line"
+}

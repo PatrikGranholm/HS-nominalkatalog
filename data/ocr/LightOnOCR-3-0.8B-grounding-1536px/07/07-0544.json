@@ -1,0 +1,16 @@
+{
+ "id": "07-0544",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](52,42,896,116) 2. Ep. C 1 k:1-15\n\n![text](57,241,710,303) Cederström, Gustaf Olof\n\n![text](57,354,685,418) Gustaf Cederströms brevsamling.\n\n![text](119,415,685,476) 10-13. Brev från Cederström.\n\n![text](257,471,994,767) Till föräldrarna (10-11). - Till hans bror Carl och svägerska Anna (12). - Till hans hustru, dotter och övriga släktingar. - Brevkoncept. (13)."
+}

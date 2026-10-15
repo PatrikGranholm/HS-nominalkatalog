@@ -1,0 +1,16 @@
+{
+ "id": "01-0791",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/791",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![title](46,193,707,277) [ Alvastra grafstenar ]\n\n![text](51,314,881,493) Se : Ludvigsson, Rasmus, Sepulturae... = Peringshiöld, J.: Monum. Sveo-Goth. 7,112."
+}

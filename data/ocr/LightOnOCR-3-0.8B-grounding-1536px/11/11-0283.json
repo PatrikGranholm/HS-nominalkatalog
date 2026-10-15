@@ -1,0 +1,16 @@
+{
+ "id": "11-0283",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,121,877,290) Ehrenpreus, Hans (1636-1711) kämnär, rådman, f. Preuss, adlad Ehrenpreus\n\n![text](44,351,340,406) Se: Preuss, Hans"
+}

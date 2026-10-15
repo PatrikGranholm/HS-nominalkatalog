@@ -1,0 +1,16 @@
+{
+ "id": "48-0052",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](814,53,962,130) X. 725.\n\n![text](18,213,540,287) Trigonometria\n\n![text](18,324,985,401) Undervisningskurs från början av 1700-talet (?)\n\n![text](714,793,885,872) L50 87"
+}

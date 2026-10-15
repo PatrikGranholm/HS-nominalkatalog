@@ -1,0 +1,16 @@
+{
+ "id": "15-0122",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](535,63,861,125) Vp 11d:1996/97:5\n\n![text](87,172,857,237) G a r p e, Margareta (1944- ) förf.\n\n![text](87,290,431,347) Hannas Midsommar.\n\n![text](87,460,999,519) Pjäshäfte Dramaten spelåret 1996/97 (duplic.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0041",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](737,15,946,94) * A. 1020.\n\n![text](42,170,392,234) Karlsbad.\n\n![text](42,287,907,407) Handlingar rörande Svenska brunnsgästernas församling i Karlbad år 1856. -"
+}

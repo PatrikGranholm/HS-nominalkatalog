@@ -1,0 +1,16 @@
+{
+ "id": "04-0215",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.26,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](590,57,895,127) Vp 11e:1961/62:3\n\n![text](71,167,726,237) Bergman, Hjalmar (1883–1931)\n\n![text](72,288,631,345) PATRASKET. Komedi i tre akter.\n\n![text](72,397,999,464) Pjäshäfte Stadsteatern spelåret 1961/62. [Duplic.]\n\n![image](464,827,537,948) black circle with vertical white line inside"
+}

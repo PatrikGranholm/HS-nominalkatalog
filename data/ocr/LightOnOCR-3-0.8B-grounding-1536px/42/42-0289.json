@@ -1,0 +1,16 @@
+{
+ "id": "42-0289",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](25,251,300,324) Sjöberg\n\n![text](30,369,311,427) Skaldekonsten.\n\n![text](111,470,988,602) i: Samlingar ifrån den Gustavianska skalde- perioden. (s.l) Vs.75."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0867",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/867",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](675,66,924,142) V.p. 11 b 20\n\n![text](62,218,581,292) Bourgeois, Amiçet\n\n![text](63,388,920,457) På Bastiljen. Komedi i en akt. Fri öfvers.\n\n![text](64,474,983,541) 1860-talet. Fol."
+}

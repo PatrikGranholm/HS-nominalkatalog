@@ -1,0 +1,16 @@
+{
+ "id": "18-0013",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](33,151,568,219) H a l d i n , \"Publicola\"\n\n![text](35,261,896,387) Se: \"Société philanthropique de Suède\", - i: = V.o. 49."
+}

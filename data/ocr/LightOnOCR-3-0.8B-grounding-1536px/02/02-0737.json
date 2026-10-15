@@ -1,0 +1,16 @@
+{
+ "id": "02-0737",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/737",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](33,137,603,219) A s p l u n d, Karl (1890-1978) förf., prof.\n\n![text](37,317,411,373) Karl Nordström konst\n\n![text](129,487,335,542) i: L 111:22"
+}

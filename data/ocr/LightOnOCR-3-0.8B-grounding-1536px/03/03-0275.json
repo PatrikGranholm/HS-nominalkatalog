@@ -1,0 +1,16 @@
+{
+ "id": "03-0275",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.17,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](762,81,901,145) A 792 c\n\n![text](63,164,841,284) Basileios den store (c:a 330-379) biskop av Caesarea\n\n![text](64,342,839,461) Fragment av en homiliesamling. 1 dubbelbl. (Till Ps. 1 & 5 Mos. 15:9.) 900-talet."
+}

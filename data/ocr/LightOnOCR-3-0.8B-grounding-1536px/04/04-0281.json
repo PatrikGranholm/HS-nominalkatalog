@@ -1,0 +1,16 @@
+{
+ "id": "04-0281",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/281",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](40,61,70,125) 9.\n\n![text](46,203,416,272) Bergsbruk.\n\n![text](44,328,411,388) Se: Hammarskatten,\n\n![text](207,437,654,503) = Engestr. C.VIII.1.1."
+}

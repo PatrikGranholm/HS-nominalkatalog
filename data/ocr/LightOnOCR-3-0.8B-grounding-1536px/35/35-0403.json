@@ -1,0 +1,16 @@
+{
+ "id": "35-0403",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](577,77,880,144) Vp 11e:1982/83:7\n\n![text](56,181,881,254) P e r s o n , Sven Hugo (1948- ) fil.dr\n\n![text](57,299,172,362) Hysch.\n\n![text](56,526,986,649) Pjäshäfte Stockholms Stadsteater spelåret 1982/83. [Duplic.]"
+}

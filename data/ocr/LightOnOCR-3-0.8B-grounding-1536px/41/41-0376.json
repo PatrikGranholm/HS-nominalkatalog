@@ -1,0 +1,16 @@
+{
+ "id": "41-0376",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,196,766,264) Schönbeck, Henrik Olof (1810-1896)\n\n![text](53,376,866,437) Ett bidrag till Bernadotteska slägtens historia.\n\n![text](272,484,664,554) I: I. 68:1, bl. 43-50."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0343",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](737,74,946,159) $\\times$ F. m. 64.\n\n![text](27,247,666,314) N o r s t e d t , Johan Fredrik\n\n![text](27,354,946,491) Östergötlands runstenar. 30 s. fol. 2 s. 4:o. Orig."
+}

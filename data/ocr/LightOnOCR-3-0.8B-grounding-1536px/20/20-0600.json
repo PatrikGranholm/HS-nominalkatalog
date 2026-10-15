@@ -1,0 +1,16 @@
+{
+ "id": "20-0600",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](125,132,814,247) H ä g g, Jacob (Jacques) (1839-1931) amiral, marinålare\n\n![text](127,279,984,620) Biographica: utnämningar, förordnanden, papper rörande ordnar & medaljer, kallelser till he- dersledamot, betyg, gratulationskort, papper rörande svenska flaggan, papper rörande för- bindelser med Göteborgs sjöfartsmuseum, div. papper (bl.a. rörande Sjökrigsskolan).\n\n![text](257,646,464,702) i: L 97:7:4"
+}

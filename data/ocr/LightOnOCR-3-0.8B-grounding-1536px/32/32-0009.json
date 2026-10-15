@@ -1,0 +1,16 @@
+{
+ "id": "32-0009",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](104,109,686,181) Muley Hassan [pseud.]\n\n![text](106,198,168,261) Se:\n\n![text](105,281,831,351) Blumenberg, Robert (1841-1896)"
+}

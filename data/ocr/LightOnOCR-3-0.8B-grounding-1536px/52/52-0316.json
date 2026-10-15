@@ -1,0 +1,16 @@
+{
+ "id": "52-0316",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](157,187,668,271) Åsenhöga socken, Jönk. län.\n\n![text](155,301,325,381) F. 1. 9: 4.\n\n![text](696,812,868,890) 52 316"
+}

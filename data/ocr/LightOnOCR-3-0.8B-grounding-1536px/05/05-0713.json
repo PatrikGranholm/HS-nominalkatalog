@@ -1,0 +1,16 @@
+{
+ "id": "05-0713",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  981
+ ],
+ "text": "![text](22,205,438,267) B o n s d o r f f, P\n\n![text](22,302,959,372) De signis nostri temporis. U.ä. 4 & 1 bl. fol.\n\n![text](64,414,920,533) i: Samf:s Pro fide et christianismo arkiv, 18:3:6."
+}

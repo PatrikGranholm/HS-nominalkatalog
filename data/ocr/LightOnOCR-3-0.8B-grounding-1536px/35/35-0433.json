@@ -1,0 +1,16 @@
+{
+ "id": "35-0433",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](859,125,961,187) Va 30\n\n![text](140,214,625,267) Petrarca, Francisco\n\n![text](138,301,978,529) Det omtvistade första bladet av Petrarcas Vergiliushandskrift. [Fotografi efter originalet i Biblioteca Ambrosiana, Milano.] 2 blad (fotografi) i skyddsportfölj. 28x40 cm"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0007",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](780,31,927,101) A. 179.\n\n![text](24,257,501,319) Liber cantus\n\n![text](24,372,988,563) Handskr. från slutet av 1400-t. Enl. äldre ant. Liber cantus ad usum Ecclesiæ Hamburgensis. Perg. 1 vol. folio."
+}

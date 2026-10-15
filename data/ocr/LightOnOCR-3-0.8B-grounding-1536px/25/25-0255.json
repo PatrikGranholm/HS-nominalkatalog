@@ -1,0 +1,16 @@
+{
+ "id": "25-0255",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](53,114,562,179) Kyrkohandboken\n\n![text](54,230,256,288) m.m. Tryck.\n\n![text](108,342,851,413) Ahnlund, N., Excerpter och anteckningar.\n\n![text](109,401,260,461) 1 portf.\n\n![text](718,458,872,527) L 69:163"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0214",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](122,142,667,202) Ransätersgården\n\n![text](124,312,555,372) Dahlgren, Lotten\n\n![text](124,457,740,516) Diverse papper om Ransätersgården\n\n![text](474,629,647,691) i: L 50:9"
+}

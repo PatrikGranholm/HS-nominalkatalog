@@ -1,0 +1,16 @@
+{
+ "id": "02-0901",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/901",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](812,54,922,128) X.84.\n\n![text](41,224,357,287) A vicenna\n\n![text](41,339,959,464) Liber Canonisticus III:s, de aegritudinibus particularibus qui sunt in membris hominis..."
+}

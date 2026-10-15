@@ -1,0 +1,16 @@
+{
+ "id": "12-0212",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](57,108,855,181) E n g e s t r ö m, Caroliha von (1779-1852)\n\n![text](59,227,324,291) Autograf, 1807\n\n![text](116,344,414,401) i: Autografsaml."
+}

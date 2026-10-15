@@ -1,0 +1,16 @@
+{
+ "id": "05-0764",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/764",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.72,
+ "image_size": [
+  1536,
+  998
+ ],
+ "text": "![text](41,166,416,227) Borg, Per Aron\n\n![text](41,270,979,435) Se: Ferreira de Vasconcellos, J., Ignez de Castro. Tragedie i 5 a. Öfvers.fr. Portugisiska. - Fol. Vp. 140.\n\n![text](61,447,979,611) \": Molière, J.B.P.: Den bedragne Sicilianaren. - Kom. öfvers. af P.A.B-. - Fol. Vp. 44."
+}

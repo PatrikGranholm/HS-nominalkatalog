@@ -1,0 +1,16 @@
+{
+ "id": "16-0439",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](772,18,962,94) * D. 496.\n\n![text](40,162,333,227) Gustaf I\n\n![text](38,277,958,401) Swar til biskop Brasks bref och beskylningar. Dat.1528.- Afskrift från 1700-talet."
+}

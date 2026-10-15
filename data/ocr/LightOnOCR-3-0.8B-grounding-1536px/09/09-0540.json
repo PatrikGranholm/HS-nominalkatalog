@@ -1,0 +1,16 @@
+{
+ "id": "09-0540",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](53,225,385,285) # Declaratio\n\n![text](53,390,945,570) cleri in comitiis holmensibus a:o 1647 congregati de libris symbolicis eccl:ae orthodoxae seu lutheranae ex occasione motae qvaestionis de iisdem concepta.\n\n![text](275,622,583,685) I: D. 151, s. 99."
+}

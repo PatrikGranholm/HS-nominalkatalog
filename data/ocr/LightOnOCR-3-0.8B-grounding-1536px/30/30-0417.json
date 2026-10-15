@@ -1,0 +1,16 @@
+{
+ "id": "30-0417",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](692,86,957,198) Autografsaml. Fr.\n\n![text](55,220,938,341) Martin du Gard, Roger (1881- fr. förf.\n\n![text](53,395,921,571) Discours à l’occasion de l’inauguration de l’Institut Français de Stockholm le 13 Décembre 1937. - Fotostatkopia. 4:0. 12 bl.\n\n![text](53,867,205,937) 1960/72"
+}

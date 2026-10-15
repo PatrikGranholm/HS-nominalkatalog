@@ -1,0 +1,16 @@
+{
+ "id": "28-0173",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](731,36,957,109) i: Vt. 128.\n\n![text](14,247,574,322) [L i l l i e h o r n , Per ]\n\n![text](15,375,323,437) Verser öfver L."
+}

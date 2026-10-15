@@ -1,0 +1,16 @@
+{
+ "id": "38-0523",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](807,52,901,112) Vt 94\n\n![text](107,222,842,398) Rosenheim, Wilhelm von (1755-1822) kungl.sekr., leg. sekr., hovjunkare\n\n![text](108,455,845,569) Epitre au Roi à l’occasion du jour anniversaire de La Majesté. 1790. 4:0.\n\n![image](462,833,534,951) black circular stamp with vertical black stripe"
+}

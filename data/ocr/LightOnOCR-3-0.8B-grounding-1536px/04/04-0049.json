@@ -1,0 +1,16 @@
+{
+ "id": "04-0049",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](731,23,937,94) * B.478 b.\n\n![text](40,192,638,261) Bergen, L M von\n\n![text](39,305,955,542) Handlingar ang. besvär av Stads physicus i Helsingborg med.doctorn L.M.von Bergen över landshövdingen Frölichs utslag 17.1.1775 ang. indragning av lön för von Bergen. - 1775."
+}

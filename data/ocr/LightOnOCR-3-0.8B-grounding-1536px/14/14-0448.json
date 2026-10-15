@@ -1,0 +1,16 @@
+{
+ "id": "14-0448",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](740,79,878,145) L 161:5\n\n![text](55,188,949,340) Frödersström, Harald August (1876–1944) psykiater, författare\n\n![text](57,417,707,479) Jordelif. Skiss af Zappelmann, 6 s."
+}

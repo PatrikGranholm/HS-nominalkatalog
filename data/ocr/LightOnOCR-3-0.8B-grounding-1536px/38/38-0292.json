@@ -1,0 +1,16 @@
+{
+ "id": "38-0292",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/292",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,247,340,317) R i s e l l , N\n\n![text](27,357,964,431) Se: Ehrenheim, Ludvig Johan von. *B. 376."
+}

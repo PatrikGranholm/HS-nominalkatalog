@@ -1,0 +1,16 @@
+{
+ "id": "14-0164",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](827,21,930,90) If 26\n\n![text](92,139,758,257) [F r e d m a n, Johan (1712? - 1767) urmakare\n\n![text](88,337,887,463) Handlingar rörande en skuld av Jean [Johan] Fredman, 5 st., 1754. Fol."
+}

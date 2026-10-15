@@ -1,0 +1,16 @@
+{
+ "id": "03-0120",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](61,122,998,237) Banér, Gustaf Adam (1624-1681) överkammarherre, överste, generalguvernör\n\n![text](61,294,751,354) Köpebrev på Skälby i Wästmanland 1674.\n\n![text](120,411,414,465) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0243",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](807,22,977,106) $\\times$ B. 424.\n\n![text](27,246,281,311) Oscar I\n\n![text](27,359,997,483) Om straff och straffanstalter. Egenhändigt koncept."
+}

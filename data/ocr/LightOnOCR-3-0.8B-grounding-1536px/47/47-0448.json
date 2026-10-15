@@ -1,0 +1,16 @@
+{
+ "id": "47-0448",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](50,84,451,151) Tibrands hög\n\n![text](53,197,720,259) eller Tibrandskolan m.m. Koborgshus.\n\n![text](52,313,516,375) Ahnlund, Nils, excerpter.\n\n![text](108,426,297,488) i: L 69:60\n\n![page_number](707,803,878,880) 47 447"
+}

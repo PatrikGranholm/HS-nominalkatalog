@@ -1,0 +1,16 @@
+{
+ "id": "10-0329",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](46,181,481,247) Dubois, J B\n\n![text](48,290,994,534) \" Marton och Frontin.\" Comedie i en act. Övers. (av E.L.Manderström)-. i: Samling av teaterpjäser i översättning. = Vp. 11."
+}

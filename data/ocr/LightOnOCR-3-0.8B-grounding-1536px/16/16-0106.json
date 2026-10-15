@@ -1,0 +1,16 @@
+{
+ "id": "16-0106",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](31,122,568,197) [G r e b i n, Paul, ridknekt]\n\n![text](27,238,988,355) Friesendorff, Fredrik von (1707-1770) rikskanslråd, pres. i lagkommissionen\n\n![text](26,412,938,528) Resepass för lakejen Hindrik Dröhn och ridknekten Paul Grebin, 1744\n\n![text](81,584,377,641) i: Autografsaml."
+}

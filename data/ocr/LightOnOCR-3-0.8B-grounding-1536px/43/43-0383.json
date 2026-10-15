@@ -1,0 +1,16 @@
+{
+ "id": "43-0383",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](861,53,965,122) A 599\n\n![text](64,107,774,222) S p e n e r, Philipp Jacob (1635-1705) tysk kyrkoman\n\n![title](64,276,237,331) Förord i:\n\n![text](64,337,942,562) Christeligit Sammtaal emellan Ett Barn och des Kiäre Moder Hwar uhtinnan dhen sanna Christen- dombs öffningh består, och huru dhen böhr föhrt wara.\n\n![text](64,566,905,677) Aff Tyska språcket uhtsat och försvenskat aff Nicolao Jani Wankijff.\n\n![text](64,682,677,736) Avskrift av tryck? Trycket okänt.\n\n![text](714,806,884,874) 788 87"
+}

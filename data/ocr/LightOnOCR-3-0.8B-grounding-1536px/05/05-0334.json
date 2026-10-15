@@ -1,0 +1,16 @@
+{
+ "id": "05-0334",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](785,6,934,72) Vs. 57.\n\n![text](39,181,612,252) Bleumer, Johan Gustaf\n\n![text](39,289,957,484) Vice-bok[!] uplagd åhr 1760. (Inneh. afskrifter af verser af Dalin, Bellman, Elers, Nyrén m.fl.). - Tv.-4:o. 524 sid."
+}

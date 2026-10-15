@@ -1,0 +1,16 @@
+{
+ "id": "50-0436",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](161,197,631,269) Veta socken, Österg.län.\n\n![text](161,310,507,381) F.h.7. avd.68,69.\n\n![text](161,427,327,496) F.h.9:3.\n\n![page_number](703,800,875,875) 435 05"
+}

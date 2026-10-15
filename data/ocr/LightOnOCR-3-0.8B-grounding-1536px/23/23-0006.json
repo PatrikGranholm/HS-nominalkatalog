@@ -1,0 +1,16 @@
+{
+ "id": "23-0006",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.97,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](157,207,691,282) Karleby socken, Skarab.län.\n\n![text](156,324,448,397) F.h.9. avd.76."
+}

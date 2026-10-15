@@ -1,0 +1,16 @@
+{
+ "id": "49-0064",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![title](157,196,507,261) Vadstena kloster.\n\n![text](157,309,731,379) Gravinskriptioner och vapen.\n\n![text](155,418,811,494) F.b.2. sid.8 v; 22 r - 28 v; 80.\n\n![page_number](704,803,875,879) E90 67"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0325",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](764,17,969,90) $^{\\times}$ F. m. 20.\n\n![text](27,242,585,316) Sjöborg, Nils Henrik\n\n![text](27,352,912,480) Memorial ang. förnyad förordning om vård av fornlämningar. Egenhändigt."
+}

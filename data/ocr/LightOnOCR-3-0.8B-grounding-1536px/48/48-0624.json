@@ -1,0 +1,16 @@
+{
+ "id": "48-0624",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](20,247,790,319) Uppsala universitet\n\n![text](22,359,974,484) Gustaf II Adolfs brev till U- akademi sept. 1613 ang. bl.a. professorernas prebendesocknar.\n\n![text](166,531,699,599) Engestr. B.I.1.1.(N:o 50).\n\n![footer](707,807,880,878) 629 8b"
+}

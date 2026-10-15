@@ -1,0 +1,16 @@
+{
+ "id": "15-0686",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](80,118,327,172) Gotland\n\n![text](76,251,838,481) Stephens, George (1783-1837), Utdrag af Directeuren Stephens Protocoll angående myrarne och deras uttappning på Gothland. Handskr. U.å.\n\n![text](227,517,451,571) i: L 97:3:10"
+}

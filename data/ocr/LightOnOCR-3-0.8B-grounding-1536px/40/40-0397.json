@@ -1,0 +1,16 @@
+{
+ "id": "40-0397",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](683,22,931,103) i: M. 37: 4.\n\n![text](22,247,420,312) Scarin, Algot\n\n![text](20,354,999,483) Frågan, om Östergård eller Österland har i for- na tider som nu hetat Finland. Orig.? Fol.12 sid."
+}

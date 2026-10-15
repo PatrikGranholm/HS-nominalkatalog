@@ -1,0 +1,16 @@
+{
+ "id": "02-0510",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](768,54,879,119) M.301\n\n![text](42,227,627,293) Arnesen, M E Beskrivelse över \"Oskar Dicksons\" og\"Nordlands\" Reise til Jenissej 1880. - Orig.Fol.\n\n![text](183,508,837,579) Ann. Delvis tr. i: Ymer 1884."
+}

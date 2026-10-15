@@ -1,0 +1,16 @@
+{
+ "id": "05-0371",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](809,12,939,84) X. 20.\n\n![text](41,197,474,262) Blom, Carl Magnus\n\n![text](42,302,964,486) Observationes de aère et morbis epidemicis in Dahlekarlia Svec. grassantibus 1772-1814 (med lakuner). - Fol."
+}

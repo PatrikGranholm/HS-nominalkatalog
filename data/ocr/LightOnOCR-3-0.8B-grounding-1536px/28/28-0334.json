@@ -1,0 +1,16 @@
+{
+ "id": "28-0334",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,13,924,98) ×B. 446.\n\n![text](25,246,564,317) Lindblad, I C\n\n![text](27,361,988,500) Collegium i rättegångsbalken. Uppteckn. år 1843 av Liwijn."
+}

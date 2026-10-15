@@ -1,0 +1,16 @@
+{
+ "id": "04-0702",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/702",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](753,84,875,145) A 14 a\n\n![text](93,214,411,287) [Birgitta]\n\n![text](89,341,941,512) Acta et processus canonizationis S. Birgittae. Fotografisk kopia av Cod. Harleianus 612 i British Museum i London."
+}

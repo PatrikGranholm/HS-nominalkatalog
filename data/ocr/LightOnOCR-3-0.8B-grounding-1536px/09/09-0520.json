@@ -1,0 +1,16 @@
+{
+ "id": "09-0520",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,106,946,224) [D e B e c h e, Isak Gillis (1779-1841) notarie, löjtnant, jägmästare]\n\n![text](37,267,996,383) Ehrenheim, Johan Ludvig von (1748-1834) hovrättsråd, v. pres. i Svea hovrätt\n\n![text](35,440,891,558) Anhållan om resepass för notarien De Beche och notarien Strang, 1799\n\n![text](91,613,388,667) i: Autografsaml."
+}

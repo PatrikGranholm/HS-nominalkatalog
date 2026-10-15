@@ -1,0 +1,16 @@
+{
+ "id": "19-0119",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](668,3,954,67) Kempes autogr.\n\n![text](44,231,919,297) H e d i n, Sven Anders (1750–1821) med.-råd\n\n![text](44,347,999,633) Till min son [sederna kanslirådet Sven Anders H-(1788–1834)] på dess adertonde födelsedag. Dat. 23 sept.1806. 8:o. 1 beskr. bl. – Sjukintyg för bonden Måns Åkesson, dat.30 aug.1793. Tv.8:o. 1 bl."
+}

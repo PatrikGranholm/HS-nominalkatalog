@@ -1,0 +1,16 @@
+{
+ "id": "35-0536",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](59,112,727,196) [Pettersson, Johan, sjöman]\n\n![text](56,232,964,351) Bergstrand, Carl Henrik (1800-1850) läkare, prof. i kirurgi o. obstetrik\n\n![text](54,403,873,525) Utskrivningsintyg från sjukhus för sjömannen Johan Pettersson 1829\n\n![text](111,577,407,637) i: Autografsaml."
+}

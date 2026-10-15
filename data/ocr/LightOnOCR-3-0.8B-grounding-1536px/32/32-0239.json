@@ -1,0 +1,16 @@
+{
+ "id": "32-0239",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](162,250,653,322) Mörkö socken, Söderm. län.\n\n![text](162,361,531,434) F.h.6. avd.13,106.\n\n![text](162,477,329,546) F.1.9:2."
+}

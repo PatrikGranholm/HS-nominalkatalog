@@ -1,0 +1,16 @@
+{
+ "id": "10-0318",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](63,106,951,217) D ü b e n, Gustaf von (1659-1726), hovintendent, hovmarskalk\n\n![text](63,277,972,452) Kvitto till livknekten Jacob Halling, 1704, skrivet och kontrasignerat av Carl Adlerfelt (1676-1722)\n\n![text](119,500,738,563) i: Autografsaml.: Adlerfelt, Carl"
+}

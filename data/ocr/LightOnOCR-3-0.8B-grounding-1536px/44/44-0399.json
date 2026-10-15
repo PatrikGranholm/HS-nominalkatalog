@@ -1,0 +1,16 @@
+{
+ "id": "44-0399",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  989
+ ],
+ "text": "![text](37,112,361,167) Stockholm\n\n![text](38,219,470,271) Litteratur om Stockholm\n\n![text](37,322,489,379) Ahnlund, Nils, excerpter\n\n![text](111,424,302,484) i: L 69:43\n\n![text](711,729,885,804) 44 396"
+}

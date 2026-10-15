@@ -1,0 +1,16 @@
+{
+ "id": "02-0265",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](837,43,946,112) A.84.\n\n![text](42,211,519,277) Antifonarium\n\n![text](44,329,988,452) et hymnarium Sanctae Birgittae. Handskr. från slutet av 1400-talet. - Perg. 1 Vol. Fol.\n\n![text](102,505,457,631) Även MfH 447 (pos.) \" 448 (neg.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0053",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](75,111,897,220) B a g g e, Jonas Samuel (1803-1870) fysiker, bergsmekaniker\n\n![text](79,281,565,343) Intyg för Eric Grozén 1833\n\n![text](138,401,434,456) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0390",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,172,453,237) Hansson, Ola\n\n![text](38,290,898,454) Hvardagsvisor. - i: Hansson, O.: Ur min dagbok. - = V.f. 113 a."
+}

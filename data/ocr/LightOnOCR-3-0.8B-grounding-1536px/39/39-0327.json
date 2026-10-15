@@ -1,0 +1,16 @@
+{
+ "id": "39-0327",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](31,240,524,314) [R å l a m b , Bror (?)\n\n![text](31,358,762,424) Se: Hårdh, Axel, Verser öfver honom.\n\n![text](192,469,622,540) Rålamb. Fol. N:o 158."
+}

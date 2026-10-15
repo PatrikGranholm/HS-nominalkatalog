@@ -1,0 +1,16 @@
+{
+ "id": "06-0846",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/846",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,239,361,317) [B u r e, Jacob]\n\n![text](27,359,969,490) Ang. överstelöjtnants vid artilleriet rang, 22 aug.1693, svar på skrivelse av Jacob Bure.Orig.\n\n![text](211,531,779,601) Engestr. B.II.1.12.(nr 103)."
+}

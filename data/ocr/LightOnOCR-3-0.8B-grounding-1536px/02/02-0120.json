@@ -1,13 +1,16 @@
 {
  "id": "02-0120",
  "canvas": "https://digitalt.kb.se/dark-17804839/canvas/120",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 40.44,
+ "temperature": 0.0,
+ "seconds": 2.93,
  "image_size": [
   1536,
   914
  ],
- "text": "![text](27,231,362,302) André, Johan\n\n![text](27,330,931,466) Se: Visbok tillhörig J- A-. 1800. 4:o. 52 s. Vs.91"
+ "text": "![text](27,230,362,302) André, Johan\n\n![text](27,329,931,466) Se: Visbok tillhörig J- A-. 1800. 4:o. 52 s. Vs.91"
 }

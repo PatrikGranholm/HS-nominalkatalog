@@ -1,0 +1,16 @@
+{
+ "id": "22-0267",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](40,191,664,264) Kammar Collegium\n\n![text](47,304,739,374) Instruction år 1727.- Fol. Afskr.\n\n![text](248,417,679,486) = Engestr. B.IX.1.51."
+}

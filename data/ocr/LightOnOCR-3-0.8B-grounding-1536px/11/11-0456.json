@@ -1,0 +1,16 @@
+{
+ "id": "11-0456",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](809,43,961,124) Vp. 82.\n\n![title](40,159,235,233) E i g i l\n\n![text](43,274,977,455) och Elleda. Opera i tre acter. Tillegnad H.M. Konungen. Renskrift fr.sl.af 1700-talet. - 4:o., 27 bl. (Parodi ?)"
+}

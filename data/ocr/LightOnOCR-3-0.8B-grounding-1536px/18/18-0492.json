@@ -1,0 +1,16 @@
+{
+ "id": "18-0492",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](770,17,964,101) * A. 788.\n\n![text](40,168,431,236) Hauswolf,\n\n![text](40,281,942,405) Sprüche heiliger Schriftt für den Wochenpre- digten. -"
+}

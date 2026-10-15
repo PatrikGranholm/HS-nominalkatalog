@@ -1,0 +1,16 @@
+{
+ "id": "27-0221",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](20,248,437,319) Lehberg, M.\n\n![text](22,348,999,431) Se: Predikningar, 26 sammanhaftade ... *A. 644."
+}

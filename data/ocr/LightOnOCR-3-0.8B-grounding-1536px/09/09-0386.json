@@ -1,0 +1,16 @@
+{
+ "id": "09-0386",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,139,920,255) D a n c k w a r d t, Christina Maria f. Gyllen- anckar (1683-1741)\n\n![text](48,306,292,367) Autograf 1734\n\n![text](104,423,400,477) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0634",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/634",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](28,219,447,287) Aschaneus, M\n\n![text](29,333,887,394) Nomina curatorum in ecclesia Wallandatwna.\n\n![text](68,391,951,515) i: Aschaneus, M., Collectanea de antiquitabus. 4:o. F.b. 5, bl. 131-138.\n\n![text](274,553,662,630) i: F.b.6, s. 76-78."
+}

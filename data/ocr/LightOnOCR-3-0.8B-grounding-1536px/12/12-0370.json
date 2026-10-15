@@ -1,0 +1,16 @@
+{
+ "id": "12-0370",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](211,206,703,272) Enslövs socken, Hall.län.\n\n![text](209,311,622,390) F.1.9:4. [II] bl.54."
+}

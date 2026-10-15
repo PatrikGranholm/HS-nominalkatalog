@@ -1,0 +1,16 @@
+{
+ "id": "16-0153",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](72,64,764,182) Grevenius, Herbert (1901- ) förf., teaterchef\n\n![text](72,294,851,354) Krigsmans erinran. Filmexemplar 1947. Fol.\n\n![text](74,411,280,469) i: L 159:44"
+}

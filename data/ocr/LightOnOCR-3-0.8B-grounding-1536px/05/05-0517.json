@@ -1,0 +1,16 @@
+{
+ "id": "05-0517",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.83,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](829,42,944,113) U 29 c\n\n![text](48,157,342,212) Bohrn, Harald\n\n![text](38,266,987,567) Några biblioteksintryck från Östra Amerika. Anteckningar från en resa våren 1951, företagen med bidrag från Lundstedtska fonden, Kungl. biblioteket. [Berättelser avgivna av Lundstedtska utrikesstipendiatet. 4.]\n\n![image](466,821,538,938) black circle with vertical white line inside"
+}

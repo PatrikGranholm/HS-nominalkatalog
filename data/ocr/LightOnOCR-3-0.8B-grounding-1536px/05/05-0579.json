@@ -1,0 +1,16 @@
+{
+ "id": "05-0579",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/579",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,122,859,252) Boklund, Johan Christopher (1817-1880) målare, prof., intendent\n\n![text](44,294,287,356) Autograf 1869\n\n![text](98,409,394,471) i: Autografsaml."
+}

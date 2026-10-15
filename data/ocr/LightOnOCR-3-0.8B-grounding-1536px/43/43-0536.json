@@ -1,0 +1,16 @@
+{
+ "id": "43-0536",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](827,21,985,86) R 34:161\n\n![text](26,118,999,199) [S t a g n e l i u s, Erik Johan (1793-1823), förf.]\n\n![text](42,240,512,303) Warburg, Karl (1852-1918)\n\n![text](42,300,831,364) Föreläsning vid Göteborgs högskola år 1889\n\n![page_number](700,803,874,881) SEC Eb"
+}

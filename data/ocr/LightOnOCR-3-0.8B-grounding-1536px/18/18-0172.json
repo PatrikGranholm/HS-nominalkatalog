@@ -1,0 +1,16 @@
+{
+ "id": "18-0172",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](792,55,903,115) L 175\n\n![text](77,141,820,352) Hammarskjöld, Carl Gustaf (1838-1898) Statsråd\n\n![text](82,459,490,527) Efterlämnade papper.\n\n![text](82,546,701,699) Se förteckning i realkatalogen \"Övriga arkivbildare\" Pärm 13"
+}

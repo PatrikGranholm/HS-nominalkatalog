@@ -1,0 +1,16 @@
+{
+ "id": "20-0511",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](734,27,957,91) i: L.26:2f.\n\n![text](37,254,940,374) Hyltén-Cavalliis, Gustaf Eric (1815-1889) kommendör\n\n![text](40,427,997,551) Om några reformförslag rörande vårt sjöförsvar. Uppsats av G.E.H-C-. 4:o. 3 bl."
+}

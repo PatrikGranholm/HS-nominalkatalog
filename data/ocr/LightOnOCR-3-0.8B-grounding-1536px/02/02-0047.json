@@ -1,0 +1,16 @@
+{
+ "id": "02-0047",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](641,39,941,107) Vp 11e:1971/72:1\n\n![text](66,124,885,187) A n d e r s e n , Hans Christian (1805–1875)\n\n![text](66,240,888,352) De vilda svanarna. Omgestaltad för scenen av Fred Hjelm & Sara Lidman.\n\n![text](66,407,996,469) Pjäshäfte Stadsteatern spelåret 1971/72. [Duplic.]\n\n![image](458,831,530,950) black circular stamp with vertical white line"
+}

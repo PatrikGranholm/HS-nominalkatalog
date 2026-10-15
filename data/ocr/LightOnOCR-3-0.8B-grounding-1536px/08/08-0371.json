@@ -1,0 +1,16 @@
+{
+ "id": "08-0371",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](814,24,981,94) I.c. 14.\n\n![text](40,129,938,259) Cramér, Wilhelm Edvard Karl (1810-84), Kapt. löjt.\n\n![text](40,262,998,387) Briggen Systrarnas skeppsbrott den 22 Nov.1837. Orig. 8:0."
+}

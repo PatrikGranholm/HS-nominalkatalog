@@ -1,0 +1,16 @@
+{
+ "id": "08-0284",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/284",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](37,140,393,202) # Comoedier\n\n![text](37,241,977,481) Den svenska teaterns i Stockholm anstälde pjäser 1688 och 1689. Lyckopris af Börk m.fl; Psyches sorg en Fröjdespel af Bergman... 1 Vol. Fol. Br.skinband.\n\n![text](181,533,651,598) = Rålamb. Nr 27 in Fol."
+}

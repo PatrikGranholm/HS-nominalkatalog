@@ -1,0 +1,16 @@
+{
+ "id": "46-0341",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](798,27,948,107) Vp. 97.\n\n![text](26,248,602,316) S ä t h e r b e r g , Herman\n\n![text](25,361,951,551) Familjen Bruzzi. Drama i 5 akter. (För scenen lämpad bearbetning af sagospelet Naima.) Fol. Orig.\n\n![footer](703,803,874,881) 688 97"
+}

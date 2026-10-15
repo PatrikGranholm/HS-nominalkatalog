@@ -1,0 +1,16 @@
+{
+ "id": "02-0337",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](64,121,276,187) Arboga\n\n![text](66,232,528,294) Ahnlund, Nils, excerpter.\n\n![text](122,343,311,409) i: L 69:60"
+}

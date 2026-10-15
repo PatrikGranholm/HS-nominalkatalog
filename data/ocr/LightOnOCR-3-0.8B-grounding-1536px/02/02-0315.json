@@ -1,0 +1,16 @@
+{
+ "id": "02-0315",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](96,115,972,181) A p p e l b o m, Gustaf Adam ( -1732) kapten\n\n![text](98,224,342,283) Autograf 1713\n\n![text](154,347,450,402) i: Autografsaml."
+}

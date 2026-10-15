@@ -1,0 +1,16 @@
+{
+ "id": "28-0631",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,27,948,102) U. 25.\n\n![text](27,252,607,327) Linnerhjelm, Pehr\n\n![text](29,362,907,494) Annotationer rörande scribenter om Sverige. 1 konv. fol."
+}

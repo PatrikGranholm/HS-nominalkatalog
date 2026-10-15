@@ -1,0 +1,16 @@
+{
+ "id": "29-0616",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](742,31,950,103) Ep. L. 25.\n\n![text](27,242,710,316) Löwenhielm, Carl Gustaf\n\n![text](27,358,969,545) Brev från RR m.m. greve C- G- L- till sederm. prosten Johan Lönnvall, 1758-61,64 m.m. 1 vol. 4:0."
+}

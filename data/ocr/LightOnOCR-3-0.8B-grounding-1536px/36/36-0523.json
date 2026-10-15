@@ -1,0 +1,16 @@
+{
+ "id": "36-0523",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](781,27,972,100) F. m. 70.\n\n![text](27,247,587,315) P r y t z , Claes Johansson\n\n![text](29,361,928,482) Aldur-händung a fornum gautskum runastafum. Afskrifvet af Germ.Abr. Falkengren. 4:0."
+}

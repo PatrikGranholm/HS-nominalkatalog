@@ -1,0 +1,16 @@
+{
+ "id": "35-0208",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,251,666,317) Pauholtzin, Magdalena\n\n![text](30,366,537,433) Se: Magdalena Pauholtzin."
+}

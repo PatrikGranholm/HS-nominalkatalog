@@ -1,0 +1,16 @@
+{
+ "id": "52-0338",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](161,241,675,331) Åtvids socken, Österg.län.\n\n![text](161,364,329,440) F.1.9:3.\n\n![text](701,812,872,888) 8CC 7S"
+}

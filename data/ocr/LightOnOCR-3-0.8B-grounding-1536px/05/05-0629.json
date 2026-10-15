@@ -1,0 +1,16 @@
+{
+ "id": "05-0629",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](38,161,777,232) Bondbröllops-seder.\n\n![text](40,272,964,400) Se: Neli svecani eller Svänska Bonde-Bröllops seder...\n\n![text](366,390,535,454) Vf. 155."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0139",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](661,31,951,103) Ep. P. 6: 1-2.\n\n![text](27,242,968,477) P l a t e n , Baltzar Bogislaus von Brev till B- B- v. P- 1794-1829. Orig. Kronol. ordnade. 4:0."
+}

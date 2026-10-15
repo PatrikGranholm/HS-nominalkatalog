@@ -1,0 +1,16 @@
+{
+ "id": "11-0409",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](22,127,996,240) Ehrensvärd, Carl August (1745-1800) generalamiral, tecknare, konstfilosof\n\n![text](22,289,931,470) Anhållan om resepass för sig, generalmajor Henrik af Trolle, kammartjänarna Christian Schierlinius och N. Martileur samt tre drängar\n\n![text](77,524,370,579) i: Autografsaml."
+}

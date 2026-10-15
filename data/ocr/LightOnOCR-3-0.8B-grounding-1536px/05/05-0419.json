@@ -1,0 +1,16 @@
+{
+ "id": "05-0419",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,172,795,244) Blount, Thomas Pope, Baronett.\n\n![text](45,288,979,414) Censura celebriorum authorum, skrifven 1703, 1704. (Biograf. anteckn. om lärda män.) - 4:0.\n\n![text](185,461,611,522) = Engestr. C.IV.1.31."
+}

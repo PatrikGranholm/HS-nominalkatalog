@@ -1,0 +1,16 @@
+{
+ "id": "20-0367",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/367",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](790,22,937,86) S. 122.\n\n![text](38,170,550,231) Hultman, Petter N.\n\n![text](40,277,964,587) Choral-bok med titel \"Then Svenska Psalmboken\". Utsätt i Partiture med tilhörig Generalbas och inrättad efter det sätt att sjunga som nu brukeligt är i våra Svenska församlingar. 1757. - 4:0., obl."
+}

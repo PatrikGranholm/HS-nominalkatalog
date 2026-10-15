@@ -1,0 +1,16 @@
+{
+ "id": "36-0329",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,247,302,309) Pollett\n\n![text](29,361,703,427) Utdrag ur major Polletts stambok.\n\n![text](90,474,999,594) i: Gjörwell, C.C., Minnesord utur Stamböcker. Vs. 99."
+}

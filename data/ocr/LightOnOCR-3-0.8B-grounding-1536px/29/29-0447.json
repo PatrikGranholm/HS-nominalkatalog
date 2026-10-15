@@ -1,0 +1,16 @@
+{
+ "id": "29-0447",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](79,103,429,210) Lybeck, Sebastian personarkiv\n\n![text](79,319,451,384) Acc. 1999/66 [L]\n\n![text](79,434,815,500) Se prov. förteckning i Realkatalogen\n\n![image](452,829,524,946) black circular stamp with vertical white line"
+}

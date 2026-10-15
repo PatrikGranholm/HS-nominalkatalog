@@ -1,0 +1,16 @@
+{
+ "id": "03-0210",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](592,62,896,129) Vp 11d:1980/81:2\n\n![text](111,174,487,232) Barker, Howard\n\n![text](107,341,999,407) Mörkläggnning. Övers. och bearb.: Barbro Larsson.\n\n![text](108,568,966,637) Pjäshäfte Dramaten spelåret 1980/81. [Duplic.]"
+}

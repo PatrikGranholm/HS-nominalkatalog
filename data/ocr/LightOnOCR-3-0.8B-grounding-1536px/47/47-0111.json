@@ -1,0 +1,16 @@
+{
+ "id": "47-0111",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,19,946,102) $\\text{D. 570.}$\n\n![text](24,247,785,317) Terserus, Elof Engelbrektsson\n\n![text](22,352,616,431) Berättelse om Näf-Tåget 1598.\n\n![text](707,801,879,875) OLL 2b"
+}

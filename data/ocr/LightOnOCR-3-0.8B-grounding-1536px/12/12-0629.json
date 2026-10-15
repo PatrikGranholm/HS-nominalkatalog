@@ -1,0 +1,16 @@
+{
+ "id": "12-0629",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,112,968,224) E s t e n b e r g, Olof (1680-1752) sekr., kansli-råd\n\n![text](40,275,964,392) Anhållan om resepass för inspektor Michael Stengel med hustru och barn, 1747\n\n![text](97,452,392,504) i: Autografsaml."
+}

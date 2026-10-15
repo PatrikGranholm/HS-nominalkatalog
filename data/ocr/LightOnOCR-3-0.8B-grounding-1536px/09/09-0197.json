@@ -1,0 +1,16 @@
+{
+ "id": "09-0197",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](35,23,916,127) 3. X.204 a:1-10.\n\n![text](55,254,534,324) Dahlgren, Lotten\n\n![text](59,371,566,440) Föredrag och uppsatser...\n\n![list](98,453,944,582)\n9. Värmländskt herrgårdsliv och det gamla Värmland.\n\n![list](74,597,920,730)\n10. Björlin, Gustaf, Påskaftonen 1808 vid Pyhäjoki.\n\n![text](77,848,307,916) acc.1960/18"
+}

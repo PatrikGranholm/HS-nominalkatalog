@@ -1,0 +1,16 @@
+{
+ "id": "05-0727",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/727",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  978
+ ],
+ "text": "![header](716,16,983,91) i: Vt. 128:1.\n\n![text](42,164,596,233) Borath, fäktmästare\n\n![text](42,267,714,347) Verser öfver B-. Se och Roberg."
+}

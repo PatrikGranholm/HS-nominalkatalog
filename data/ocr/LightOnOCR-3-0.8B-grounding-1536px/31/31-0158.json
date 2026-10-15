@@ -1,0 +1,16 @@
+{
+ "id": "31-0158",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](701,27,931,113) X. 508:1-5.\n\n![text](27,251,690,318) Mennander, Carl Fredrik\n\n![text](27,359,907,435) Manuscripta Mennandriana. 12-16. 5 bd. 4:0."
+}

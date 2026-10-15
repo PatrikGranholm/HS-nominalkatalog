@@ -1,0 +1,16 @@
+{
+ "id": "42-0405",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,172,929,294) Sjömansvårdsstyrelse, Svenska Kyrkans\n\n![text](24,318,633,382) 4 st., protokoll & bil. 1933-1934\n\n![text](96,406,709,467) i Märta Lindqvists papper L 52:23"
+}

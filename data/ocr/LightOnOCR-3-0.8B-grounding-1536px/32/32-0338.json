@@ -1,0 +1,16 @@
+{
+ "id": "32-0338",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](783,54,961,122) Ep. G. 17\n\n![text](100,201,531,260) Nauckhoff, Carl\n\n![text](100,367,848,490) Register öfver C.C.Gjörwells Brefsamling upprättadt år 1886 af Carl Nauckhoff."
+}

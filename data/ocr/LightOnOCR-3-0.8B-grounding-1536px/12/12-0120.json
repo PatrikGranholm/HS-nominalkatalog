@@ -1,0 +1,16 @@
+{
+ "id": "12-0120",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,174,724,239) Elzevier-ornament\n\n![text](44,287,966,411) Se: Berghman, G.: Samling av Elzevier-ornament ... = U. 4."
+}

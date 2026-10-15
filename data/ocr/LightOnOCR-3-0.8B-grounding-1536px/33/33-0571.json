@@ -1,0 +1,16 @@
+{
+ "id": "33-0571",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](29,243,362,309) O d e l , Anders\n\n![text](28,355,998,480) Tal hållit i Schefferska frimurarelogen midsommarsdagen 1753 af Logens taleman, Odel.\n\n![text](112,500,993,567) Se: Frimurarorden, Tal hållit ... Vo. 15."
+}

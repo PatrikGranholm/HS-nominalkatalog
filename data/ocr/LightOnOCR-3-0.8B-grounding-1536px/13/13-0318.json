@@ -1,0 +1,16 @@
+{
+ "id": "13-0318",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](31,27,74,96) 2.\n\n![text](31,217,896,287) Ferdinand I, tysk-romers kejsare\n\n![text](31,334,951,466) Responsum datum Nicolao Gullenstiern ab Imp. Rom. Ferdinando [de rebus in Livonia gestis].\n\n![text](153,503,685,573) Engestr. B.I.1.1. (nr 17)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0330",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](775,11,948,102) H. l. 3.\n\n![text](22,240,494,321) [L a m b e r t, släkten]\n\n![text](32,364,560,429) Genealogi öfver släkten L."
+}

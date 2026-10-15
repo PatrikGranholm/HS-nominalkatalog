@@ -1,0 +1,16 @@
+{
+ "id": "23-0460",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](164,254,453,314) Klefva socken.\n\n![text](166,367,494,428) Se: Kinne-Kleva."
+}

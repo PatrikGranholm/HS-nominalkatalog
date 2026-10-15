@@ -1,0 +1,16 @@
+{
+ "id": "42-0442",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,248,221,309) Skara\n\n![text](29,364,396,422) Graduale Scarense.\n\n![text](68,471,988,594) Se: Missale plenum. Fragment från 1300-t. A. 6."
+}

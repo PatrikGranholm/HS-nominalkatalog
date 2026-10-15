@@ -1,0 +1,16 @@
+{
+ "id": "03-0306",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](792,53,921,120) X.431.\n\n![text](42,217,781,290) Bazaine, Lieutenant-Général\n\n![text](41,337,999,525) Mémoire sur les moyens de préserver les machines à vapeur des explosions auxquelles elles sont exposées. St.Petersbourg 1833.-1 Vol.Fol."
+}

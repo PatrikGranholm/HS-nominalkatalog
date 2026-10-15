@@ -1,0 +1,16 @@
+{
+ "id": "28-0340",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](638,11,925,74) Kempes autogr.\n\n![text](47,254,887,379) Lindblad, Otto Jonas (1809–1864) tonsättare\n\n![text](51,428,862,497) Vals; Duo. [Notblad]. U.å. Tv.4:o. 1 bl."
+}

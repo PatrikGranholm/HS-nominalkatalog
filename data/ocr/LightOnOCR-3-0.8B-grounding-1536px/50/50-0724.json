@@ -1,0 +1,16 @@
+{
+ "id": "50-0724",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/724",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](39,201,762,327) Carl Wilhelm Ludvig (1884-1965) prins\n\n![text](38,350,840,468) manuskript: \"Till Spetsbergen och åter\" för Barnens Dagblad 1919\n\n![text](114,496,303,555) i: L 52:22\n\n![text](703,803,875,876) 50 723"
+}

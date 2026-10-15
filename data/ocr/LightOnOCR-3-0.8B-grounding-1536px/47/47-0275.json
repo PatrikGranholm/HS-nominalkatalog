@@ -1,0 +1,16 @@
+{
+ "id": "47-0275",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](91,144,392,202) Thesleff, Arthur\n\n![text](89,247,779,321) Dagböcker 1-6 från 9/10 1904- 6/91905\n\n![text](162,364,337,427) i: L 11:6\n\n![page_number](700,806,871,884) 47 274"
+}

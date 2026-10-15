@@ -1,0 +1,16 @@
+{
+ "id": "11-0300",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](788,32,957,109) * D.695.\n\n![text](41,150,557,215) Ehrenstén, Edvard\n\n![text](42,264,916,448) Relation och summarisk deduction om Konung (Carl Gustafs) consilier och actioner från 1655 till 1660... 4:o. Perg.-bd. Afskr."
+}

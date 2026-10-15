@@ -1,0 +1,16 @@
+{
+ "id": "38-0512",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](761,47,953,139) i: H. 45.\n\n![text](29,277,608,460) Rosenhane, Schering \"Emblemata politica\" ..."
+}

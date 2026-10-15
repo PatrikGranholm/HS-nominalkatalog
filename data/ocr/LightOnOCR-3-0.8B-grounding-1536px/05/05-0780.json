@@ -1,0 +1,16 @@
+{
+ "id": "05-0780",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/780",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,192,594,267) Codex Borghese.\n\n![text](42,307,997,379) Se: Antifonarium et hymnarium Sancta Birgittae.\n\n![text](627,427,757,490) A. 84."
+}

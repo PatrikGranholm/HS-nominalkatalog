@@ -1,0 +1,16 @@
+{
+ "id": "35-0392",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,242,868,311) Pärsson, Lars, i \"Wäster Norland\"\n\n![text](25,351,948,482) Ödmiukt memorial [ang. successionsordningen], 16 okt. 1742.\n\n![text](170,519,724,596) Engestr. B.IV.1.8.(N:o 58)."
+}

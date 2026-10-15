@@ -1,0 +1,16 @@
+{
+ "id": "08-0091",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](35,127,928,192) C l o, Jacob (1621-1700) sekr., underståthållare\n\n![text](34,240,965,413) Inlaga till hovrätten med anhållan om förordnandet av tre goda män till att pålägga det Cronskiöldska stärbhuset\n\n![text](89,476,386,531) i: Autografsaml."
+}

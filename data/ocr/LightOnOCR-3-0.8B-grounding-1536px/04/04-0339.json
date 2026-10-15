@@ -1,0 +1,16 @@
+{
+ "id": "04-0339",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](790,51,917,119) Vf.12.\n\n![text](35,224,533,292) Bergström, Carl\n\n![text](38,333,998,406) [Ägare till \"Samling af Bellmans Poesier\",1]."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0018",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](540,50,891,113) Vp 11e:1993/94:10\n\n![text](111,162,969,224) S c h i l l e r, Friedrich von (1759-1805)\n\n![text](112,277,989,396) RÖVARNA. Övers.: Ulrika Wallenström. Bearb. Joachim Bergenstråhle.\n\n![text](111,451,889,569) Duplic. pjäsexemplar Stockholms Stads- teater spelåret 1993/94"
+}

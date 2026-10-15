@@ -1,0 +1,16 @@
+{
+ "id": "48-0210",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](153,202,727,270) Tunaborgs socken, Söderm.län.\n\n![text](153,314,461,381) F.h.6. avd.106.\n\n![text](701,804,874,884) 602 87"
+}

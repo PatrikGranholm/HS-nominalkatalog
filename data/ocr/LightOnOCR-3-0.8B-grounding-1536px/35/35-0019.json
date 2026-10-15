@@ -1,0 +1,16 @@
+{
+ "id": "35-0019",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,248,606,314) Palbitski, Matthias\n\n![text](27,357,927,429) Brev till Karl X Gustaf 15 dec. 1654. Avskr.\n\n![text](190,469,722,544) Engestr. B.I.2.24.(N:o 4)."
+}

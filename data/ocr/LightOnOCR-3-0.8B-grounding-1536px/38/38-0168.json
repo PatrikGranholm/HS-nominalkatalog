@@ -1,0 +1,16 @@
+{
+ "id": "38-0168",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](787,27,953,101) $\\times$ D. 864.\n\n![text](27,244,611,322) R i k s d a g e n 1738 - 39\n\n![text](29,366,975,543) Nachricht von dem Reichstage zu Stockholm- gehalten 1738-39. Med anmärkningar (på svenska) i marginalen.- Afskrift (samtida.)"
+}

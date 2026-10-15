@@ -1,0 +1,16 @@
+{
+ "id": "12-0675",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/675",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](811,38,958,103) A. 449.\n\n![text](38,154,994,274) Eurenius, J J f.1688, d.1751. Kyrkoherde i Torsåker.\n\n![text](37,322,997,447) En præst i sin prydning ... Avskr. av N.R.Broeman. -"
+}

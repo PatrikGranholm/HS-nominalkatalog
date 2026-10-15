@@ -1,0 +1,16 @@
+{
+ "id": "02-0074",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](37,187,537,252) Anderson, Gustaf\n\n![text](38,301,903,534) Bref från A. till C.M.Ekbohrn i den E:ska brevsamlingen (Ep.E.5 a). Breven avhandla förhållanden av ekonomisk art i Lund:s studentkår."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0070",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](37,128,538,198) [H o l m, Johan, hovjägare]\n\n![text](35,237,999,360) De la Gardie, Axel Julius (1637-1710) fältmarskalks- löjtnant, riksråd, generalguvernör\n\n![text](34,413,575,472) Resepass för Johan Holm, 1698\n\n![text](90,529,387,584) i: Autografsaml."
+}

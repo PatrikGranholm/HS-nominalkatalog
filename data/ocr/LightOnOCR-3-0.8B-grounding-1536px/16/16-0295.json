@@ -1,0 +1,16 @@
+{
+ "id": "16-0295",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](648,11,936,76) i: I.r. 7 b:1.\n\n![text](38,159,427,221) Gruvroten.\n\n![text](37,274,900,449) Medlemskallelse till Svenska Gruvroten för Sven Rinman, undertecknadt av Daniel Tilas och Alexander Funck. -"
+}

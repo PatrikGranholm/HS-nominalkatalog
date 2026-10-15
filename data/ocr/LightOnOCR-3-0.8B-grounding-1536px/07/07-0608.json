@@ -1,0 +1,16 @@
+{
+ "id": "07-0608",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](835,45,944,116) M.60.\n\n![text](44,151,499,222) Celse, Magnus von\n\n![text](41,269,972,454) Monasterium Sko in Uplandia. [Förf:s disputa- tion, tr.1728; interfolierat ex.med handskriv- na tillägg av förf.] - 4:0."
+}

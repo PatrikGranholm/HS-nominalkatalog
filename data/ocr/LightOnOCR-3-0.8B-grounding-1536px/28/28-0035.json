@@ -1,0 +1,16 @@
+{
+ "id": "28-0035",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,250,298,316) Lidande\n\n![text](25,348,762,431) Werthers lidande uti tre acter. 4:0.\n\n![text](67,479,355,544) Se: Enholm, G.\n\n![text](820,457,990,541) Vp. 258."
+}

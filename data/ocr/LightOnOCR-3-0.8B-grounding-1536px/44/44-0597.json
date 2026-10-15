@@ -1,0 +1,16 @@
+{
+ "id": "44-0597",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,235,807,319) Stora Åsbo gård (Kopparb.)\n\n![text](27,351,999,487) Se: [Benningen, P.v.], Gustaf II Adolf gåvobrev ... 1618 ... Engestr. B.I.1.1.(N:o 57)\n\n![text](712,803,883,880) 865 bb"
+}

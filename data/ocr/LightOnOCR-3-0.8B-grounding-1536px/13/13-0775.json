@@ -1,0 +1,16 @@
+{
+ "id": "13-0775",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/775",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](20,145,951,207) Folkpartiets kvinnoförbund\n\n![text](22,291,520,347) Protokoll & skrivelser m.m.\n\n![text](114,435,302,493) i: L 87:12"
+}

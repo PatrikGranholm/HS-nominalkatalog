@@ -1,0 +1,16 @@
+{
+ "id": "07-0701",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](38,129,514,196) Chartier, Alain\n\n![text](37,247,529,310) Le breuiaire des nobles.\n\n![text](116,304,961,424) i: Ballades et poèmes diverses (fr.slutet av 1400-talet.) - Vu. 22."
+}

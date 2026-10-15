@@ -1,0 +1,16 @@
+{
+ "id": "02-0351",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/351",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](831,66,983,136) * D.950\n\n![text](38,186,637,250) Archenholtz, Johan\n\n![text](40,299,959,481) Om Sveriges närvarande tilstånd i anseende til dess grannar. - Afskr. från senare hälften af 1700-talet."
+}

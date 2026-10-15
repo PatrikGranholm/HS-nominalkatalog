@@ -1,0 +1,16 @@
+{
+ "id": "24-0030",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](735,22,909,99) Ep. K. 9\n\n![text](25,190,519,259) Knös, Olof Andersson\n\n![text](24,306,961,433) Brev till O- A- K- från flera korrespondenter. 1 vol. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0500",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](761,7,927,98) xD. 494.\n\n![text](23,284,535,357) Warmholtz, C. G.\n\n![text](22,401,948,525) Memoire sur Cecile, fille de Gustave I & Margrave de Bade.\n\n![text](701,803,872,879) 49 524"
+}

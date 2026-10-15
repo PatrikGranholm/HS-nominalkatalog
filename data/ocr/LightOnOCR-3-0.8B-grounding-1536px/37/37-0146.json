@@ -1,0 +1,16 @@
+{
+ "id": "37-0146",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,33,931,116) Vp. 56.\n\n![text](28,249,403,314) Racine, Jean\n\n![text](27,364,999,549) Britannicus. Sorge-spel uti fem öppningar af Herr Racine. Öfvers. af fransöskan. 4:o.(G III:s Hdbibl.)"
+}

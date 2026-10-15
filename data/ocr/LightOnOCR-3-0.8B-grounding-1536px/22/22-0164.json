@@ -1,0 +1,16 @@
+{
+ "id": "22-0164",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](44,204,785,284) [ J ö n k ö p i n g s stadskyrka ]\n\n![text](44,326,925,502) Se: Gyllenstierna, N.: Angående J-s kyrka.- i: Smålands Märkvärdigheter nr 25.- = F.m. 54."
+}

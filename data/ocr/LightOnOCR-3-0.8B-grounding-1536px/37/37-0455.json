@@ -1,0 +1,16 @@
+{
+ "id": "37-0455",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](61,127,510,235) R e n s t r ö m, Lars betjänt\n\n![text](62,296,880,410) Betjänten Lars Renströms utkvittering av arv efter Johan Tobias Sergel, 1815.\n\n![text](62,466,270,527) i: L 93:1:4"
+}

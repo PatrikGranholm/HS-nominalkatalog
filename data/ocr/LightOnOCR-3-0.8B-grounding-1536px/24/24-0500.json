@@ -1,0 +1,16 @@
+{
+ "id": "24-0500",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](668,15,981,84) efter A.247: Wien.\n\n![text](24,241,868,319) [Kristina af Stumbelen]\n\n![text](25,374,971,561) Vita Anonymi Christianæ Stumbelensis. Förminskad fotostatkopia 1935. 1 vol., 8:o, mod. ppbd vit perg.-rygg.\n\n![text](64,600,987,847) Ur Johannes Gielemans, Novale sanctorum, Vol. 1, fol. 21-27 v. Cod. Wien, Nat. Bibl. 9364 F.c. Originalstorlek: 385 x 275 mm."
+}

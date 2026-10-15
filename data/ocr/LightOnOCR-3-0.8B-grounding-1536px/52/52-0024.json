@@ -1,0 +1,16 @@
+{
+ "id": "52-0024",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,252,220,314) Y s t a d\n\n![text](25,362,475,430) Handlingar. Fol. Orig.\n\n![text](149,476,537,544) Engestr. B.IX.1.10.\n\n![text](698,818,872,891) 52 024"
+}

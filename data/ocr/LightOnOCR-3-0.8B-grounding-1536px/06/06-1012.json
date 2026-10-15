@@ -1,0 +1,16 @@
+{
+ "id": "06-1012",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1012",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](44,113,924,222) B ä c k, Abraham (1713-1795) arkiater, preses i Coll. medicum\n\n![text](45,272,942,389) Kvitto på pension emottagen av pres. Erland Bro- man, 1749\n\n![text](103,446,401,500) i: Autografsaml.\n\n![page_number](48,864,164,940) 1910/2"
+}

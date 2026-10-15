@@ -1,0 +1,16 @@
+{
+ "id": "33-0539",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](166,224,616,292) Näsby socken, Jönk. län.\n\n![text](164,330,333,404) F. 1. 9: 4."
+}

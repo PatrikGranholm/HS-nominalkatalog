@@ -1,0 +1,16 @@
+{
+ "id": "06-1122",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](666,64,924,140) Huseby 18 [A]\n\n![text](118,190,245,244) Bönbok\n\n![text](120,301,528,364) \"Margreten-puchlein\"\n\n![text](116,414,531,477) Nürnberg, ca 1430-35"
+}

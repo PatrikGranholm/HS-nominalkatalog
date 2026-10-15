@@ -1,0 +1,16 @@
+{
+ "id": "02-0107",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,227,444,292) Andersson, N\n\n![text](27,344,974,467) 2 handteckningar i Konstnärgillets album. Se: Stockholm. Konstnärgillet. S. 49\n\n![image](465,829,537,946) circular hole with vertical white stripe"
+}

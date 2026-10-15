@@ -1,0 +1,16 @@
+{
+ "id": "45-0643",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](757,29,1000,109) i: V.s. 143.\n\n![text](22,254,296,321) S t r ö m , G\n\n![text](22,367,961,494) Verser af soldaten G. Ström, Elfsborgs reg:te, 1844, 1855 m.m.\n\n![page_number](701,804,872,883) 45 641"
+}

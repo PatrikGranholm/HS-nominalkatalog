@@ -1,0 +1,16 @@
+{
+ "id": "48-0324",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](759,15,927,99) $\\times$ B. 482.\n\n![text](22,244,500,314) Törngren, Peter\n\n![text](22,361,999,601) Handlingar i besvär av hovskräddaren Peter Törngren över Stockholms magistrats utslag den 19 februari 1776 emellan honom och skräddareämbe- tet ang. ett honom ålagt mästerstycke.\n\n![text](698,804,872,886) $\\mathbf{EZE} \\quad 8b$"
+}

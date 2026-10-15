@@ -1,0 +1,16 @@
+{
+ "id": "04-0523",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](647,46,929,106) L 178:24:3 Fol\n\n![text](54,170,526,222) Bhasa indisk dramatiker\n\n![text](54,277,896,451) KRISCHNAS UNGDOMSÄFVENTYR. Skådespel. Fri övers. H. Wellers tyska tolkning av Olof Molander. Sthlm 1923.\n\n![text](58,511,404,573) (Duplic. pjäsex.)"
+}

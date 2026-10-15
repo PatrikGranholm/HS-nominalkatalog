@@ -1,0 +1,16 @@
+{
+ "id": "24-0425",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](777,11,918,80) D 684:7\n\n![text](60,76,346,132) Kristina\n\n![text](60,187,931,297) Boutauld, Michel, Les conseils de la sagesse.... Paris 1681\n\n![text](59,359,931,415) Med marginalanteckningar av drottning Kristina.\n\n![image](461,824,533,952) circular hole with vertical white line"
+}

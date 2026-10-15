@@ -1,0 +1,16 @@
+{
+ "id": "36-0464",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/464",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](737,15,941,86) i: X. 214.\n\n![text](20,244,662,311) Prince de Prusse\n\n![text](22,354,947,481) Lettre du Prince de Prusse mourant à Frédéric II son frère, Roi de Prusse."
+}

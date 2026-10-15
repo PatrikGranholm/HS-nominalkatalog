@@ -1,0 +1,16 @@
+{
+ "id": "30-0511",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](39,114,594,181) [M a t t s s o n, Eric, dräng]\n\n![text](37,227,968,294) Edelstam, Gustaf (1764-1825) överste, landshövding\n\n![text](37,344,781,404) Resepass för drängen Eric Mattsson, 1813\n\n![text](94,462,389,516) i: Autografsaml."
+}

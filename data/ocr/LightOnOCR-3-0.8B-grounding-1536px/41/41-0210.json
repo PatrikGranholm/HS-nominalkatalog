@@ -1,0 +1,16 @@
+{
+ "id": "41-0210",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](109,125,944,251) [S c h r ö d e r, Johan Henrik (1791-1875) prof., bibliotekarie]\n\n![text](109,303,985,427) Se: Geijer, E.G., \"Ringa gåfvan tag med vänskap opp ...\". ..."
+}

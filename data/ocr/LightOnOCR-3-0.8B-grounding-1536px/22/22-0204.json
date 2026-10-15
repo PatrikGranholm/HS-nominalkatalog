@@ -1,0 +1,16 @@
+{
+ "id": "22-0204",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](750,35,937,99) A. 103 a.\n\n![title](37,207,475,272) Kalendarier\n\n![text](38,317,941,503) Fragment av kalenderier som under medeltiden använts i svenska kyrkor. - En Portf. Fol. [ blå klotrygg,tryckt titellapp].-"
+}

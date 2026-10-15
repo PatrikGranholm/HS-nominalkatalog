@@ -1,0 +1,16 @@
+{
+ "id": "22-0011",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](48,185,424,267) [ J u e l , Ivar ]\n\n![text](48,307,951,436) Se: Förordning. Kongl. maj:ts commissaries förordning ... 1618.- 4:0. = B. 561."
+}

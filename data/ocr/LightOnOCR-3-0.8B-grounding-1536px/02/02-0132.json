@@ -1,0 +1,16 @@
+{
+ "id": "02-0132",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](809,41,1000,106) X.551:1-4\n\n![text](35,180,814,261) Andrée, Salomon August (1854-97)\n\n![text](37,296,942,483) Efterlämnade papper rörande förberedelserna till den planerade polarfärden med ballongen \"Örnen\", juli 1897. - 4 kartonger Fol."
+}

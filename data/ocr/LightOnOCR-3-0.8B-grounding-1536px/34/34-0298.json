@@ -1,0 +1,16 @@
+{
+ "id": "34-0298",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](151,257,622,324) Othems socken, Gotl.län.\n\n![text](150,369,440,442) F.1.9:3 bl.77."
+}

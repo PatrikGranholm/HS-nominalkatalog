@@ -1,0 +1,16 @@
+{
+ "id": "01-0389",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](801,66,926,132) Vö.15.\n\n![text](48,181,322,246) Agander\n\n![text](48,286,949,475) Choix de morceaux de littérature relatifs à l'Academie Suédoise... Traduit du Suédois par M. Agander. Fol. Rött sidenbd."
+}

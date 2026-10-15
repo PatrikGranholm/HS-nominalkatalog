@@ -1,0 +1,16 @@
+{
+ "id": "52-0406",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](51,66,416,142) Ödesjordan\n\n![text](53,187,389,254) Om, och kronogods.\n\n![text](52,306,516,371) Ahnlund, Nils, excerpter.\n\n![text](109,421,298,486) i: L 69:49\n\n![page_number](696,814,868,889) 52 406"
+}

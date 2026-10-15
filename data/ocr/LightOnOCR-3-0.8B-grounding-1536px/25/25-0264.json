@@ -1,0 +1,16 @@
+{
+ "id": "25-0264",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](798,25,948,106) B. 629.\n\n![title](25,253,507,324) Kyrkoordning\n\n![text](27,374,974,565) Extrakt utaff Kyrio ordningen d. 24 febr. 1617 ... Jemte k. bref i kyrkoärender 1596 (86 ?), 1620, 1538, 1596, 1617 och några odat. 4:0."
+}

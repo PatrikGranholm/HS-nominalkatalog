@@ -1,0 +1,16 @@
+{
+ "id": "33-0228",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](28,242,548,317) Norges Lovbog\n\n![text](29,352,951,479) Konung Olof den heliges (?) norske Lovbog. På danska fr. 1600:talet. 4:0.\n\n![text](236,530,660,595) Engestr. C.XVII.1.17."
+}

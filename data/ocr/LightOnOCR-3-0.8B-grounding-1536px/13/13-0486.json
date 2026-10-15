@@ -1,0 +1,16 @@
+{
+ "id": "13-0486",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](168,259,316,325) Fittja.\n\n![text](169,362,601,442) Inskription på patén.\n\n![text](170,482,477,551) F.b.12. sid.52."
+}

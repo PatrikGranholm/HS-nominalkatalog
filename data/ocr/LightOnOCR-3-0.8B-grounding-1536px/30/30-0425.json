@@ -1,0 +1,16 @@
+{
+ "id": "30-0425",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,33,947,113) X. 30.\n\n![text](26,248,903,324) Martini, Olaus, ärkeb. (1557-1609).\n\n![text](27,369,991,551) Några nyttige läkedomar gemeene mann till nytto samandragne af M. Olaus Martini archiepiscopo Vbsaliensis []. 37 bl. 12:o.\n\n![text](74,709,200,791) 09/44."
+}

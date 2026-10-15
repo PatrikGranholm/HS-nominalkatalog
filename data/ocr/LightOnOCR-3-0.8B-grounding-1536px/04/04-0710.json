@@ -1,0 +1,16 @@
+{
+ "id": "04-0710",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/710",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](49,231,584,301) [Birgitta, Den heliga]\n\n![text](46,377,999,495) Se: Collijn, I., Anteckningar till Acta et processus canonizacionis S. Birgitte.\n\n![text](691,550,824,614) U 387:1"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0119",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,260,446,331) Plageman, A\n\n![text](30,377,383,443) Tvenne teckningar\n\n![text](111,487,968,609) i: Westman, Ch., Samling av versar ... 1840-t. Vs. 127."
+}

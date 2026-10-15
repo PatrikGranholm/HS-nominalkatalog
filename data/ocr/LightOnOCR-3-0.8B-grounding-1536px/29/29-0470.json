@@ -1,0 +1,16 @@
+{
+ "id": "29-0470",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](607,37,911,106) Vp 11e:1981/82:7\n\n![text](51,154,449,215) Lysander, Per\n\n![text](51,262,312,324) FLÄSKHÄSTARNA.\n\n![text](50,379,981,504) Pjäshäfte Stockholms Stadsteater spelåret 1981/82. [Duplic.]"
+}

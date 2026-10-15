@@ -1,0 +1,16 @@
+{
+ "id": "50-0401",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](816,19,943,90) K. 20.\n\n![text](22,244,635,307) Westhovius, Willich.\n\n![text](22,357,941,543) Historia Canuti VI, ex Danicis Arnoldi Huitfeldi monimentis concinnata & latine scripta. p.p. 4:0.\n\n![text](703,804,872,876) 007 05"
+}

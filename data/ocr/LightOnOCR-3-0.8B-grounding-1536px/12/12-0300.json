@@ -1,0 +1,16 @@
+{
+ "id": "12-0300",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](767,31,918,101) M. 276.\n\n![text](36,133,344,197) England.\n\n![text](35,242,981,539) Anteckningar under en resa från London till Salisbury, samt vidare genom sydvestra England till Cornwallis, af en bergsman, från senare hälften af 1750- eller 1760-talet. - Orig. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0403",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,90,368,150) Stockholm\n\n![text](47,207,694,267) med omgivningar. Särskilda platser.\n\n![text](101,322,914,442) Se: Ahnlund, N., Excerpter och anteckningar. Förteckn. i realkat. 6 portf.\n\n![text](711,496,899,561) L 69:32-37\n\n![text](712,796,881,868) 44 400"
+}

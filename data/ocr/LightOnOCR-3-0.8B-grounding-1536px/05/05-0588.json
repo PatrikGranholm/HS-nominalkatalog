@@ -1,0 +1,16 @@
+{
+ "id": "05-0588",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](48,234,888,293) Boktryckerihistoria, Svensk\n\n![text](48,377,994,491) Se: Collijn, I., Samlingar till svensk boktryckerihistoria.\n\n![text](361,521,607,581) U 387:18:1-17"
+}

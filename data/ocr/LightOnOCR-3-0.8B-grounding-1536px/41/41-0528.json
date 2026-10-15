@@ -1,0 +1,16 @@
+{
+ "id": "41-0528",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](796,27,966,103) A. 14 e.\n\n![title](25,241,216,306) S e r m o\n\n![text](23,354,994,598) Anonymi de S. Birgitta ejusque Revelationibus. I: Ms. Bibl. Casanatense (Roma) 2048: fol. 61$^{ro}$-74$^{ro}$. Fotostatkopia tagen 1934. 4:o, mod. ppbd, perg.-rygg."
+}

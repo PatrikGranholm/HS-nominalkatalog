@@ -1,0 +1,16 @@
+{
+ "id": "06-0775",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/775",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](577,61,878,128) Vp 11e:1982/83:2\n\n![text](57,169,750,292) Büchner, Georg (1813–1837) ty. förf., dramatiker\n\n![text](58,344,689,406) Woyzeck. Övers.: Per-Erik Wahlund.\n\n![text](57,515,985,637) Pjäshäfte Stockholms Stadsteater spelåret 1982/83. [Duplic.]"
+}

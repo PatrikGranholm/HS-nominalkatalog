@@ -1,0 +1,16 @@
+{
+ "id": "04-0414",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![page_number](814,11,929,91) X.94.\n\n![text](41,170,641,248) Bernhard de Gordonis\n\n![text](40,281,698,361) Scripta medica. 1355. - Fol."
+}

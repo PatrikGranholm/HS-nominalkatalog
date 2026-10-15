@@ -1,0 +1,16 @@
+{
+ "id": "05-0304",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](54,234,935,306) Blanche, August Theodor (1811-1868)\n\n![text](54,346,961,477) Litet om helgdagar. Undert.: A. Bl. l bl. 4:o.\n\n![text](157,519,585,595) i: Ep. S 56 c: Suppl."
+}

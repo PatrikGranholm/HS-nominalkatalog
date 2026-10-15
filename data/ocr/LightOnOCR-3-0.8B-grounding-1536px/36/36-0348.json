@@ -1,0 +1,16 @@
+{
+ "id": "36-0348",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,251,833,318) Pommerska Regeringen\n\n![text](29,364,968,483) Uppsatser ang. P.R., Wismarska Tribunatet m.m. Afskr.\n\n![text](192,514,661,580) Engestr. Osign. N:o 51."
+}

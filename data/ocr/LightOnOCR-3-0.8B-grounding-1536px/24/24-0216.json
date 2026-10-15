@@ -1,0 +1,16 @@
+{
+ "id": "24-0216",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](818,18,966,92) Vp. 12.\n\n![text](26,182,761,259) \"Konungh Christiern\"\n\n![text](26,306,991,484) Utkast till scenisk behandling af k. Kristierns regering i Sverige, på svenska rim med latinska rubriker. Fr. förra hälften af 1500-t."
+}

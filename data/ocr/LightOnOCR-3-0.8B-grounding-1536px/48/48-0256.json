@@ -1,0 +1,16 @@
+{
+ "id": "48-0256",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](772,17,944,99) D. 39 b.\n\n![text](25,244,498,311) Typotius, Jacob\n\n![text](22,357,999,598) Historisk berättelse om Sverige efter Kongl. Maj:tz min allernådigste herres befallning försvenskat aff Andrea Bureo, i Decemb. A° 1608. 4:o. 1 bd.\n\n![text](700,800,870,875) 552 87"
+}

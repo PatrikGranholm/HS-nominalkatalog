@@ -1,0 +1,16 @@
+{
+ "id": "06-0899",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/899",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](838,62,940,124) Ib 80\n\n![text](64,140,714,214) [Bureus, Johannes (1568-1652)]\n\n![text](62,254,991,488) Sten G. Lindberg: Johannes Bureus. Språkman, fornforskare, kunglig bibliotekarie. Material sammanställt i anledning av en utställning i KB maj 1968.\n\n![text](64,517,177,574) 1 vol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0503",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.59,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](149,198,822,266) Västerhanninge socken, Sthlms län.\n\n![text](148,304,416,377) F.h.6. avd.9.\n\n![text](148,414,437,492) F.m.18 n:o 45.\n\n![text](149,533,314,603) F.1.9:2.\n\n![text](701,798,874,874) 502 15"
+}

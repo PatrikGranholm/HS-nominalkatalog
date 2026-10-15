@@ -1,0 +1,16 @@
+{
+ "id": "17-0198",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](48,155,526,220) # Gävsläkter\n\n![text](48,264,950,503) Sehlberg, E.: Gefle och dess släkter.- (ofta citerad Selgren, som skrivit företalet). Hs. ligger i H.a. läroverkets bibliotek i Gävle."
+}

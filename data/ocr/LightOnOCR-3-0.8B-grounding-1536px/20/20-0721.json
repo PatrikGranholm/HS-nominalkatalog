@@ -1,0 +1,16 @@
+{
+ "id": "20-0721",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,193,471,269) [ Höjentorp ]\n\n![text](38,311,899,433) Se: De la Gardie, M.G.: Extract af H-s 1686 års inventarium.-\n\n![text](241,451,690,516) = Engestr. C.VII.1.28."
+}

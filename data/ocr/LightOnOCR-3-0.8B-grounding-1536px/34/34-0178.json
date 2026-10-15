@@ -1,0 +1,16 @@
+{
+ "id": "34-0178",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,86,876,154) B 624\n\n![text](68,200,431,260) Ordinaitia\n\n![text](66,314,738,378) Nova Ordinaitia Ecclesiastica. 1575."
+}

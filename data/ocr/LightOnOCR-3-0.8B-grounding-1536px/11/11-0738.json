@@ -1,0 +1,16 @@
+{
+ "id": "11-0738",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/738",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.9,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](96,252,300,316) Ekolnsund.\n\n![text](92,364,483,436) Om Ekolnsunds gård.\n\n![text](92,476,501,544) F.b.12. sid.18a-18b."
+}

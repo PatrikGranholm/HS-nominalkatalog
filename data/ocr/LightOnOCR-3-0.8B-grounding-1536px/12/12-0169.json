@@ -1,0 +1,16 @@
+{
+ "id": "12-0169",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/169",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,158,785,234) [ E n e b y , Östra-, Bråbo härad ]\n\n![text](49,277,740,344) Antikviteter. 1 1/2 s. Fol. Orig.\n\n![text](151,334,946,516) i: Ransakningar om antikviteterna.1667-84. 2.Östergötland. Pag.32-33. - = F.1. 9."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0333",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](812,18,961,90) Vu. 18.\n\n![text](41,151,414,215) Ferron, Jean\n\n![text](41,264,977,506) Le livre des eschais. Övers. av Jacobus de Cessolis verk: \"Ludus schacchorum\" författat i slutet av 1200-talet. Hs. från 1300-talet. - Perg. Fol., skinnband från nyare tid."
+}

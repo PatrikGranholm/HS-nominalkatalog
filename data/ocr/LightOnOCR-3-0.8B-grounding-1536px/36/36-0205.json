@@ -1,0 +1,16 @@
+{
+ "id": "36-0205",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](742,27,994,103) Vt. 128:1-5.\n\n![title](27,257,262,316) Poemer\n\n![text](28,364,997,661) över och till enskilda personer vid begravningar, bröllop o.s.v., paskiller, satirer över namngivna personer m.m. Från olika tider och av olika författare. Alfabetiskt efter de besjungna personernas namn. Mest avskrifter. 5 pf.fol."
+}

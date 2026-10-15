@@ -1,0 +1,16 @@
+{
+ "id": "04-0006",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](51,110,444,181) [B e r g, Anna, piga]\n\n![text](51,221,907,287) Cronstedt, Gabriel (1670-1757) generallöjtnant\n\n![text](51,339,943,512) Anhållan om resepass för kapten Erik Adlerberg fru Margareta Gersdorf, dottern Erica Helena och sonen Gustaf Adlerberg samt pigan Anna Berg 1746\n\n![text](109,571,403,625) i: Autografsaml."
+}

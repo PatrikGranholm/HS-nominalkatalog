@@ -1,0 +1,16 @@
+{
+ "id": "09-0053",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](40,151,518,214) Dahlbom, A G\n\n![text](41,260,922,374) Se: Lund, Museum Entomologicum Lundense. - X. 630:1-4."
+}

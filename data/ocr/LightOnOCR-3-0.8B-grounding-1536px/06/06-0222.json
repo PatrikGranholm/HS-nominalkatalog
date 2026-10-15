@@ -1,0 +1,16 @@
+{
+ "id": "06-0222",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](600,42,901,113) Vp 11d:1971/72:2\n\n![text](101,156,695,277) B r e c h t, Bertolt (1898-1956) ty. förf.\n\n![text](101,331,952,447) Fru Carrars gevär. Efter en idé av J.M. Synge. Övers.: Herbert Grevenius.\n\n![text](100,552,917,623) Pjäshäfte Dramaten spelåret 1971/72. [Dupl.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0288",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](753,48,918,114) i: X.88.\n\n![text](35,216,985,336) Antonius Guaynerius Papiensis, d.1440 i Pavia.\n\n![text](38,389,960,515) Antidotarium Magistri Antonii Guaynerii Papiensis. - 15 bl. Fol."
+}

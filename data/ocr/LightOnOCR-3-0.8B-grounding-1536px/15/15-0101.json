@@ -1,0 +1,16 @@
+{
+ "id": "15-0101",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](598,54,900,125) Vp 11d:1970/71:3\n\n![text](117,163,933,287) Garça Lorca, Federico (1898–1936) sp. förf.\n\n![text](118,339,937,460) Blodsbröllop. Tragedi. Översättning av Karin Alin (prosan) och Hjalmar Gullberg (versen).\n\n![text](122,607,939,677) Pjäshäfte Dramaten spelåret 1970/71. [Dupl.]\n\n![image](462,814,533,930) circular black stamp with vertical white stripe"
+}

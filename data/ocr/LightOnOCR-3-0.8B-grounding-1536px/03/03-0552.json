@@ -1,0 +1,16 @@
+{
+ "id": "03-0552",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/552",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](862,33,930,93) SBD\n\n![text](29,108,940,172) Bengtsson, Frans Gunnar (1894–1954) förf.\n\n![text](30,224,920,340) Frans G. Bengtssons kartotek över schackpartier. Stor samling i kortlådor. C:a 600 cm.\n\n![text](29,619,253,682) Acc. 1969/82"
+}

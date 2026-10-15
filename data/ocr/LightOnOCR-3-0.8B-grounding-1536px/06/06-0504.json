@@ -1,0 +1,16 @@
+{
+ "id": "06-0504",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](766,12,916,82) F.m. 6.\n\n![text](37,187,636,252) Broeman, Nils Reinhold\n\n![text](37,299,998,422) Anmärkningar och tillägg i marg. till \"Svearikens hävdaålder af E. J. Björner, Sthlm 1748\""
+}

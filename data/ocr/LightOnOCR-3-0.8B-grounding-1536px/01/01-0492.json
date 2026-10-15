@@ -1,0 +1,16 @@
+{
+ "id": "01-0492",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](85,194,416,254) Ahnlund, Nils\n\n![text](86,307,361,369) Konung Gustaf V.\n\n![text](121,417,733,538) Tryckmanus, Svenska Dagbladet, 1928, i: Autografsamlingen."
+}

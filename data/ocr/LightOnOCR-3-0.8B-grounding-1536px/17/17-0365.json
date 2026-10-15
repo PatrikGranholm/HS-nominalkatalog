@@ -1,0 +1,16 @@
+{
+ "id": "17-0365",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](748,34,938,109) * B. 303.\n\n![text](40,184,537,257) H a d o r p h , Johannes\n\n![text](42,287,966,429) Uhtåg af Rijcksens recesser, stadgar ... som till Praxin Forensem ähn höra i Rijcket ...\n\n![text](244,457,944,651) ———— Ett annat ex. - Fol., perg.-bd. - = B. 95 a. \" \" \" \" \" = B. 95 b.\n\n![image](468,836,538,954) black circle with vertical white line"
+}

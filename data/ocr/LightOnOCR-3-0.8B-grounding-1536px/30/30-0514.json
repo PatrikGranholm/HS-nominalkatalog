@@ -1,0 +1,16 @@
+{
+ "id": "30-0514",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](566,64,868,127) Vp 11e:1967/68:8\n\n![text](81,147,479,205) Maugham, Robin\n\n![text](82,257,825,321) Betjänten. Övers.: Lars-Levi Laestadius.\n\n![text](81,374,997,440) Pjäshäfte Stadsteatern spelåret 1967/68. [Duplic.\n\n![image](456,835,529,954) circular black stamp with vertical white line"
+}

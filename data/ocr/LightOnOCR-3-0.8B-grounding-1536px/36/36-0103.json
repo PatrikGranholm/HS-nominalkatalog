@@ -1,0 +1,16 @@
+{
+ "id": "36-0103",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](28,251,405,317) Piron, Alexis\n\n![text](300,290,544,372) as Vollaire\n\n![text](31,364,892,492) Samson. Opera. Kalligrafiskt praktexemplar 1742 af \"Bertholdus\" (enl.G.E.K.). 4:0.\n\n![text](216,533,601,603) Engestr. C.VII.1.3."
+}

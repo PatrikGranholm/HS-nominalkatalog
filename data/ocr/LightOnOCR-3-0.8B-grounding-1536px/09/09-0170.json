@@ -1,0 +1,16 @@
+{
+ "id": "09-0170",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](822,21,931,91) T. 3.\n\n![text](48,160,707,230) Dahlgren, Fredrik August\n\n![text](46,270,946,454) Förteckning på theaterstycken erhållna till genomseende 1857-1858. - Orig. 1 Vol. Liten-8:0."
+}

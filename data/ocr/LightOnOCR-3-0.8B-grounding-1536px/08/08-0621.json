@@ -1,0 +1,16 @@
+{
+ "id": "08-0621",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,106,980,401) Cuningham, Thomas (1691–1759) överste Avskedsintyg för hantlangaren Cornelius Palm, 1733 i: Autografsaml."
+}

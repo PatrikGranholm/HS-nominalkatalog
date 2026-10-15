@@ -1,0 +1,16 @@
+{
+ "id": "19-0625",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](40,181,434,256) [ Historia ]\n\n![text](39,298,935,536) Anteckningar öfver Norra Europeiska Riken. D:o öfver Södra Europeiska Stater.- 8:o. 2 Vol. af samma hand. =Engestr. C.XI.1.13,14."
+}

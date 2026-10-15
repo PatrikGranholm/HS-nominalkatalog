@@ -1,0 +1,16 @@
+{
+ "id": "42-0013",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](25,247,481,317) Sidney, Algernon\n\n![text](25,361,992,600) Sir Algernon Sidney`s ... Discourses concerning gouvernement, utg. ... efter hans död, 1683 och tr. i Edinburgh 1750. Vol. II, pag. 277. Öfwers. Två avskr.\n\n![text](207,639,861,717) Engestr. B.I.2.24.(N:o 42 & 45)."
+}

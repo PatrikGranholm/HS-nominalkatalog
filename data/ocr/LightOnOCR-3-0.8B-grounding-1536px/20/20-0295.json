@@ -1,0 +1,16 @@
+{
+ "id": "20-0295",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](803,36,939,97) L 87:30\n\n![text](28,152,883,209) Horn-Wittenbergska gravkoret\n\n![text](29,296,998,581) Larsson, Sture H., Horn-Wittenbergska gravkoret i Badelunda kyrka, Västmanland. Avhandling till förmån för: \"Horn-Wittenbergska kistornas restaureringsfond\". Badelunda pr Västerås den 10 december 1938. 1 vol."
+}

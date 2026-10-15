@@ -1,0 +1,16 @@
+{
+ "id": "26-0439",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](800,46,950,130) B. 176.\n\n![text](25,279,425,347) Landslagen\n\n![text](26,390,997,509) Magnus Erikssons landslag. Fragment från mitten av 1400-t."
+}

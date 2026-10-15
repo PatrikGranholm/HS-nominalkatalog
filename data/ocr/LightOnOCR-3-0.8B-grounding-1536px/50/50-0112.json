@@ -1,0 +1,16 @@
+{
+ "id": "50-0112",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](753,18,920,102) $\\times$ D. 803.\n\n![text](24,240,983,481) Wellingk, Mauritz o. Stenbock, Magnus. Brefväxling mellan M. Wellingk och Magnus Stenbock 1711-1713. - Afskrifter.\n\n![text](707,803,877,872) LL 05"
+}

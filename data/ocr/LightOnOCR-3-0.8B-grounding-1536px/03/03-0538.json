@@ -1,0 +1,16 @@
+{
+ "id": "03-0538",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/538",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](770,33,896,97) A.219.\n\n![text](38,207,590,269) Benedikt av Nursia.\n\n![text](39,316,919,501) Klosterregeln i fransk översättning. Handskrift från 1400- el.1500-talet. - Papper. 1 Vol. 12:0."
+}

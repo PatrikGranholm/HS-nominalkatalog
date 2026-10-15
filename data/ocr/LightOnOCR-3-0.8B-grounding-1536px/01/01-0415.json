@@ -1,0 +1,16 @@
+{
+ "id": "01-0415",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](705,33,951,109) i: Vt.128:1.\n\n![text](46,182,954,261) Agrivillio, Anna Olofsdotter, änka efter komministern i Sigtuna Joh.Gevalenius.\n\n![text](48,412,661,486) Grafskrift 1690. Patentfol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0246",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](703,27,974,103) F. d. 20, 23.\n\n![text](27,239,630,315) S t j e r n h j e l m , Georg\n\n![text](27,348,705,425) Anteckningsböcker 1-2. Orig. 4:o.\n\n![text](703,804,877,882) 44 244"
+}

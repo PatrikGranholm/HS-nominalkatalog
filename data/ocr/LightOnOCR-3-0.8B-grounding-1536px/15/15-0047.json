@@ -1,0 +1,16 @@
+{
+ "id": "15-0047",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](757,21,948,101) * D. 169.\n\n![text](46,164,848,232) Gahm Persson, Sigfrid Lorens\n\n![text](42,281,988,406) Handlingar hörande til Svenska historien 1591-1683. Afskr. - 4:0."
+}

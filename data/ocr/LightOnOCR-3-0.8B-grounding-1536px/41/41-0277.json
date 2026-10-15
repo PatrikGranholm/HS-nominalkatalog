@@ -1,0 +1,16 @@
+{
+ "id": "41-0277",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](744,33,948,106) i: U. 373.\n\n![text](27,251,771,320) Schürer von Waldheim\n\n![text](27,360,994,547) Förteckning över Handskrifter hvilka från Mellingeholm försändas till kongl. Bibliotheket i Stockholm. Fol. 3 blad."
+}

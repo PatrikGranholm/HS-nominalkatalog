@@ -1,0 +1,16 @@
+{
+ "id": "33-0402",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](59,142,828,213) Nyblom, Lennart (1915- ) författare\n\n![text](98,261,954,378) Se Henrikson, Alf, Lundegård, Erik och Nyblom, Lennart"
+}

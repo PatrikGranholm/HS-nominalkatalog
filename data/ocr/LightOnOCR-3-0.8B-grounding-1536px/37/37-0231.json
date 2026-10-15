@@ -1,0 +1,16 @@
+{
+ "id": "37-0231",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](29,252,222,314) Rasbo\n\n![text](30,363,950,487) Se: Syner. Relation om de syner, som 1671 ... sedde äro ... i: V.s. 26."
+}

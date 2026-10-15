@@ -1,0 +1,16 @@
+{
+ "id": "38-0063",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](725,24,931,103) i: Vs. 56.\n\n![text](31,247,772,318) [Richardson, Mademoiselle]\n\n![text](30,362,953,544) Til mademoiselle Richardson. Ödmiuk supplique wid 1765 års riksdag. S. 56- ff. [Cit. av J. Flodmark i Bellmansfigurerna]."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0168",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](772,36,894,107) L 65:6\n\n![text](35,151,999,220) Tucholsky, Kurt (1890-1935) journalist, förf.\n\n![text](35,272,664,334) Ein Pyrenäenbuch von Peter Panter.\n\n![text](703,801,872,875) 48 167"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0779",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/779",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](27,212,729,281) Christopherson, Theod\n\n![text](26,324,988,453) Brev till Excell. gref Cronhielm, Ystad 14 dec. 1715 [ang. Karl XII:s återkomst till Sverige.]\n\n![text](150,492,681,563) Engestr. B.II.2.3.(nr 61)."
+}

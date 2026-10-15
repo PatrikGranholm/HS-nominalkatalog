@@ -1,0 +1,16 @@
+{
+ "id": "15-0134",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](50,169,662,231) Garpenbergs kopparverk\n\n![text](48,281,881,401) Funck, Gustaf, Kort berättelse om Garpenbergs kopparwärck 16/11 1767.\n\n![text](104,458,311,516) L 70:52:2:4"
+}

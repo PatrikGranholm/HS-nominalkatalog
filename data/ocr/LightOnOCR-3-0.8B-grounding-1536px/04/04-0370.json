@@ -1,0 +1,16 @@
+{
+ "id": "04-0370",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](38,230,355,297) Bergverk\n\n![text](40,337,959,624) Se: Realregister, Alphabetiskt, öfver alla förordningar, resolutioner, förklaringar... som ifrån 1620 års början utkommit och angå bergverken och bruken... [c:a 1700]. B.514."
+}

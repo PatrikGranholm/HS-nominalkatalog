@@ -1,0 +1,16 @@
+{
+ "id": "17-0115",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](814,27,941,98) A.590.\n\n![text](42,169,904,244) G y l l e n s t i e r n a, Maria Christina\n\n![text](42,287,512,354) Skrifter (Böner m.m.) -"
+}

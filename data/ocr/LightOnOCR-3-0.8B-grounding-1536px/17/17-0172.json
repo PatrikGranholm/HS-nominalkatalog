@@ -1,0 +1,16 @@
+{
+ "id": "17-0172",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](42,166,314,240) [ G å t o r ]\n\n![text](40,277,904,404) Se: Hyltén-Cavallius.: Svenska gåtor ifrån forntiden.- = Vs. 5.\n\n![text](61,426,903,491) \": Stephens, G.: Svenska gåtor.- = Vs. 5.\n\n![text](61,512,922,644) \": Hyltén-Cavallius, G.O.: Gåtor och spörs-mål från Varend. - = Vs. 5.\n\n![image](466,827,538,948) black circular mark with vertical line"
+}

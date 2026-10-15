@@ -1,0 +1,16 @@
+{
+ "id": "09-0820",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/820",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](751,10,937,74) i: Vu.73.\n\n![text](34,177,635,247) Deyf van brugghe\n\n![text](35,294,901,414) De deyf van brugghe un van parys.- Se blad 95 r - blad 106 v.\n\n![text](41,592,397,725) Även MfH 141 (pos.) \" 142 (nég.)"
+}

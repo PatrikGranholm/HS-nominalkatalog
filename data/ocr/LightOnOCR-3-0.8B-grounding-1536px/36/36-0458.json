@@ -1,0 +1,16 @@
+{
+ "id": "36-0458",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](788,22,909,90) D 1335\n\n![text](33,171,318,227) P r e u s s e n\n\n![text](35,282,907,337) Chronik des Teutschen Ritter-Ordens in Preussen\n\n![text](34,391,348,461) [1226 - c. 1460]."
+}

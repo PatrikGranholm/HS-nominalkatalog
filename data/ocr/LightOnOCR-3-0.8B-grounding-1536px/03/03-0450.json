@@ -1,0 +1,16 @@
+{
+ "id": "03-0450",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](809,58,937,127) Vt.95.\n\n![text](38,233,593,299) Bellman, Carl Mikael\n\n![text](38,339,979,533) Konungens återkomst förenad med Konung Gustaf Adolps Högtid, då des statue equestre oprestes, firad... i ett ordens sällskap. - 4:0."
+}

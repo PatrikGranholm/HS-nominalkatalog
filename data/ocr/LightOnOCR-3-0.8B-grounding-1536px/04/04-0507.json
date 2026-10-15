@@ -1,0 +1,16 @@
+{
+ "id": "04-0507",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](42,217,274,284) Betsel\n\n![text](46,318,981,444) Se: Mundinus, H.: Betsel...tecknade av M. 1594. X.905.\n\n![text](66,467,944,537) \": Cauaza, P.de.: Ars equestris. - X.907:1-2."
+}

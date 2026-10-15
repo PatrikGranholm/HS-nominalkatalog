@@ -1,0 +1,16 @@
+{
+ "id": "50-0242",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](20,244,600,311) Versailles: Parken\n\n![text](22,357,985,488) Se: Jourdain, H.C.G., Remarques historiques ... 1695. S. 78.\n\n![text](705,802,875,875) LbZ 05"
+}

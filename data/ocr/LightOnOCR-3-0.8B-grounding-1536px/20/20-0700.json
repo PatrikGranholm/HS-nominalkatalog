@@ -1,0 +1,16 @@
+{
+ "id": "20-0700",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,109,666,175) [H ö g l u n d, Johanna, kokerska]\n\n![text](37,198,814,261) Ehrengranat, Carl Adam (1742-1829) överste\n\n![text](37,311,979,427) Anhållan om resepass för kokerskan Johanna Höglund, 1822\n\n![text](92,488,388,543) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0144",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/144",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,175,514,239) Domareboken.\n\n![text](46,289,757,354) Svensk övers. av Nicolaus Ragvaldi.\n\n![text](127,344,907,467) i: Utläggning och övers. av Den heliga skrift, s.327-372. = A. l."
+}

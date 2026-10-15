@@ -1,0 +1,16 @@
+{
+ "id": "32-0372",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,17,951,106) B. 407.\n\n![title](27,251,505,319) N e l a n d e r , Johan\n\n![text](27,362,994,600) Annotationer in quartam partem jurisprudentiæ naturalis Mich. Henr. Gribneri. De jure privato universali. Sub privatis lectionibus celeberrimi professoris Johannis Nelandri excerptæ."
+}

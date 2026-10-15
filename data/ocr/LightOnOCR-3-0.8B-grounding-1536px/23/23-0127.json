@@ -1,0 +1,16 @@
+{
+ "id": "23-0127",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](705,46,948,202) Cod. orient. 103.\n\n![text](42,227,316,297) Katekes\n\n![text](42,397,592,472) på amhariska. 1 vol., 12:o.\n\n![text](40,844,209,929) 1943/22."
+}

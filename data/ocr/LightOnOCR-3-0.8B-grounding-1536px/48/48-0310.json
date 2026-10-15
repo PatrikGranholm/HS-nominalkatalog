@@ -1,0 +1,16 @@
+{
+ "id": "48-0310",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](735,21,927,102) i: R. 7.\n\n![text](24,246,440,311) Törner, Fabian\n\n![text](25,362,737,427) Compendium historiae universalis ...\n\n![text](707,801,879,877) 60£ 87"
+}

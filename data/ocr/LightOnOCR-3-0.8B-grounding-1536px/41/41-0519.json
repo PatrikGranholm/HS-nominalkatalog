@@ -1,0 +1,16 @@
+{
+ "id": "41-0519",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](746,91,902,154) L 93:1:2\n\n![text](118,256,804,379) S e r g e l, Johan Tobias (1740-1814) bildhuggare\n\n![text](121,434,919,551) Köpekontrakt mellan Fabian Wrede, säljaren, och J. T. S., köparen, på jordegendom, 1793"
+}

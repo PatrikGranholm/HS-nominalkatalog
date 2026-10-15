@@ -1,0 +1,16 @@
+{
+ "id": "17-0386",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](792,17,920,87) A. 54.\n\n![text](41,170,452,237) Hagaby kyrka.\n\n![text](44,279,900,457) Liturgisk handbok, tillhörig Hagaby kyrka, innehållande böner, legender m.m.- Papp. 1 Vol. 4:0."
+}

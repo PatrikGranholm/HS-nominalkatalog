@@ -1,0 +1,16 @@
+{
+ "id": "13-0302",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](774,5,939,64) i: L.40.\n\n![text](39,227,821,348) Feilitzen, Olof Otto Urban von (1834-1913) skriftst.\n\n![text](38,400,944,573) Anmärkningar rörande komiterades öfversedda underdånga Förslag till \"Kort utveckling af Doktor Mårten Luthers Lilla katekes\" 1877."
+}

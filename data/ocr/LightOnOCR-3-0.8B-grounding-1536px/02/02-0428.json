@@ -1,0 +1,16 @@
+{
+ "id": "02-0428",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](20,31,162,113) Pseudo\n\n![header](707,15,957,84) Huseby 12 [Va]\n\n![text](1,130,421,187) -Aristoteles\n\n![text](25,242,857,301) De secretis secretorum. Pâ latin. 1400-talet."
+}

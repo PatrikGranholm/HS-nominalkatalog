@@ -1,0 +1,16 @@
+{
+ "id": "33-0434",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](164,257,355,331) Nyköping.\n\n![text](162,369,592,442) F.h.6. avd.26,27,106.\n\n![text](162,482,738,554) F.h.7. avd.20 (Gråbrödrakl.)\n\n![text](162,594,330,662) F.1.9:2."
+}

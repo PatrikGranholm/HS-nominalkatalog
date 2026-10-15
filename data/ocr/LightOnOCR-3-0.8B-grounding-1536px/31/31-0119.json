@@ -1,0 +1,16 @@
+{
+ "id": "31-0119",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](24,251,298,312) Memoire\n\n![text](26,361,999,547) concernant l'enlevement de 30.000 piastres chargées à Cadix à fret sur le vaisseau le Gottembourg de la compagnie royalle de Suede.\n\n![text](229,584,801,660) Engestr. B.II.2.20.(N:o 47)."
+}

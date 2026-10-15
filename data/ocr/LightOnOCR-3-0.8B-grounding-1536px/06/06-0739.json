@@ -1,0 +1,16 @@
+{
+ "id": "06-0739",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/739",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](64,88,905,209) Brändström, Elsa, g. Ulich (1888-1948) sjuksköterska\n\n![text](67,321,664,379) Utkast till event. självbiografi\n\n![text](68,461,275,519) i: L88:16:2"
+}

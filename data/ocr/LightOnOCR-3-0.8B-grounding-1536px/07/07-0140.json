@@ -1,0 +1,16 @@
+{
+ "id": "07-0140",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,152,680,227) Carlander, Carl Magnus\n\n![text](42,267,957,513) Se: Leijonhufvud, S. & Brithelli, S.: Kvinnan inom svenska litteraturen intill år 1893. - 8:o. (Tillägg i interfol. exemplar.) 3 Vol. 8:o."
+}

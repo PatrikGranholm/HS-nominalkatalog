@@ -1,0 +1,16 @@
+{
+ "id": "36-0019",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,242,607,312) P h i l i p s s o n , Eduard\n\n![text](31,358,524,421) Se: Ehrensteen, E.Ph:son"
+}

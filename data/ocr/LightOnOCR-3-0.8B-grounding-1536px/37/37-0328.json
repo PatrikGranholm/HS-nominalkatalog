@@ -1,0 +1,16 @@
+{
+ "id": "37-0328",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](740,33,929,104) Ep. R. 2.\n\n![text](27,249,972,431) Reenstierna, Abraham & Jakob Momma-Handelsfirman Inrikes brevkonceptbok 1665-70. 1 vol. fol."
+}

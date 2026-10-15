@@ -1,0 +1,16 @@
+{
+ "id": "12-0235",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](35,152,487,224) Engström, Joh.\n\n![text](35,266,981,344) Biskop J. Engeströms exegetiska anmärkningar.-\n\n![text](137,387,548,451) = Engestr. B.X.1.99."
+}

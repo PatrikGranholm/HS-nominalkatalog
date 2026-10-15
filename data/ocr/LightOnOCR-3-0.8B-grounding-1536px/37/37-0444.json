@@ -1,0 +1,16 @@
+{
+ "id": "37-0444",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](729,23,957,103) i: Vs. 128.\n\n![text](14,244,696,322) [R e n h o r n , borgmästare ]\n\n![text](14,369,301,432) Verser till R."
+}

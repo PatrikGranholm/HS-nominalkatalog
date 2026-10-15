@@ -1,0 +1,16 @@
+{
+ "id": "42-0183",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](775,17,946,99) H. s. 4.\n\n![text](28,244,383,321) [Sinclair]\n\n![text](29,362,931,491) Anteckningar rörande adl. och grefl. ätterna Sinclair. 4:0."
+}

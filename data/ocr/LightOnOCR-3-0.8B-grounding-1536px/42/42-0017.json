@@ -1,0 +1,16 @@
+{
+ "id": "42-0017",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,252,729,319) Siebenhirther, Johann\n\n![text](27,367,966,433) Se: Breviarium ... A. 225."
+}

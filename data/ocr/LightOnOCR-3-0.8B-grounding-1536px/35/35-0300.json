@@ -1,0 +1,16 @@
+{
+ "id": "35-0300",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](761,24,950,101) F. h. 28.\n\n![text](25,247,507,321) Peringskiöld\n\n![text](26,361,622,436) Harda gudir trigiar ... 1695."
+}

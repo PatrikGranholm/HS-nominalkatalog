@@ -1,0 +1,16 @@
+{
+ "id": "26-0076",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](820,25,969,106) X. 933.\n\n![text](25,251,564,326) Lagerbring, Sven\n\n![text](27,372,952,503) Handelshistoria på svenska. 1750. Samtida avskr. 1 vol. 4:0."
+}

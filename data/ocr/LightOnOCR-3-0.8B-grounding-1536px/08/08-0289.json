@@ -1,0 +1,16 @@
+{
+ "id": "08-0289",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,154,392,215) Concordia\n\n![text](42,264,975,329) rationis et fidei sive harmoniae philosophiae.\n\n![text](181,375,609,441) = Rålamb. 4:0., nr.15."
+}

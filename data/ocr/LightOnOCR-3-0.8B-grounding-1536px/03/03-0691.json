@@ -1,0 +1,16 @@
+{
+ "id": "03-0691",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/691",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,219,742,290) Benzelsjerna, Gustaf\n\n![text](41,336,857,407) Etymologiska anmärkningar. - 8:0. Orig.\n\n![text](225,448,675,519) = Engestr. B.III.1.29."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0400",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](44,124,367,176) Stockholm\n\n![text](44,235,548,289) med flera orter. Speciellt.\n\n![text](99,349,957,462) Se: Ahnlund, N., Excerpter och anteckningar. Förteckn. i realkat. 12 portf. + 1 kapsel.\n\n![text](696,518,888,578) L 69:38-50\n\n![text](709,804,881,877) 44 397"
+}

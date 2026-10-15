@@ -1,0 +1,16 @@
+{
+ "id": "41-0304",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](29,244,418,311) Schwan, I. G.\n\n![text](29,354,966,488) Se: Kommittén för Mellanrikslag ... 1856. X. 956."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0415",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.71,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](672,13,961,83) Kempes autogr.\n\n![text](38,234,837,364) Danielsson, Anders (1784–1839) riksdagsman\n\n![text](43,411,957,477) Ansvarsförbindelse dat. 4 maj 1822. 8:0.1 bl."
+}

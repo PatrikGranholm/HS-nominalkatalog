@@ -1,0 +1,16 @@
+{
+ "id": "26-0206",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](34,44,153,104) Bödeln\n\n![text](0,140,760,216) [Lagerkvisit, Pär Fabian (1891-9)]\n\n![text](17,286,949,416) Marcus, I., Bödeln (Der Scharfrichter) von Pär Lagerqvist. (2 bl.)\n\n![text](166,493,414,556) i: L 120:98:3"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0122",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,254,522,320) S t e n b o c k , Magnus\n\n![text](29,362,999,490) Se: Wellingk, M., & Stenbock, M., Brefväxling mellan ... 1711-13. $^{\\text{D.}}$ 803.\n\n![text](707,804,875,879) 44 121"
+}

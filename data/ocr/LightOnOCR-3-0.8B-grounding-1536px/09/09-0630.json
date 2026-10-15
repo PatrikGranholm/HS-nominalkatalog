@@ -1,0 +1,16 @@
+{
+ "id": "09-0630",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](774,15,929,84) * A.589\n\n![text](43,192,985,375) De la Gardie, Cathrine Charlotte \"Skrivbok\", innehållande psalmer, böner o.s.v.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0280",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](79,30,111,90) 8 .\n\n![text](44,201,400,267) Bergsbruk\n\n![text](44,311,922,379) Se: Wiborgh, J.: Berättelse...1879.- X.274.\n\n![text](64,394,944,517) \": Tilas.: Samlingar till Sveriges Mineral-Historia. - X.605.\n\n![text](64,530,984,714) \": Export: Charta öfwer Utskeppning af Sveriges och Finlands bergs...produkter 1762-1779. - X.985.\n\n![text](64,714,924,834) \": Utskeppning af järn,metaller... X.986. (Forts.)"
+}

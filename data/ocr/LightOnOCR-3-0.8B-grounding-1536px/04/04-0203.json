@@ -1,0 +1,16 @@
+{
+ "id": "04-0203",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](631,51,933,118) Vp 11e:1964/65:2\n\n![text](54,133,709,199) Bergman, Hjalmar (1883–1931)\n\n![text](56,251,999,309) CHEFEN FRU INGEORG. Dramatiserad av Stina Bergman.\n\n![text](54,364,988,427) Pjäshäfte Stadsteatern spelåret 1964/65. [Duplic.]"
+}

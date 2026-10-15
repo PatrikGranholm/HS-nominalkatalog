@@ -1,0 +1,16 @@
+{
+ "id": "12-0395",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](790,48,939,116) S. 143.\n\n![text](40,162,433,229) \"Eremiten\"\n\n![text](40,271,999,576) Sång-Partitur och Instrumental-Stämmor till \"Eremiten\"; Skådespel i 3 Akter, blandadt med Sång. (Musiken af C.F.Müller, E.Du Puy, C.Stenborg, P.Frigel, C.E.Gleisman, J.Wikmansson, O.Åhlström, G.J.Vogler.) -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0228",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](164,192,694,264) Tunhems socken, Skarab.län.\n\n![text](164,299,511,374) Se: Östra Tunhem.\n\n![page_number](705,800,875,875) 48 227"
+}

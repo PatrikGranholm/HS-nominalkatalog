@@ -1,0 +1,16 @@
+{
+ "id": "11-0509",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,164,879,234) [ E k e b l a d , Christopher Johansson ]\n\n![text](42,282,918,403) Franska verser och smärre skrifter, samlade af C- J- E- . - 4:0. Afskr.\n\n![text](205,453,633,516) = Engestr. C.VI.1.21."
+}

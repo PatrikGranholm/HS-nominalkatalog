@@ -1,0 +1,16 @@
+{
+ "id": "19-0570",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,142,914,261) Hildebrand, Hans Olof Hildebrand (1842-1913) riksantikvarie\n\n![text](39,376,538,431) Den svenska missionskyrkan.\n\n![text](114,546,284,606) i: L 87:9"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0434",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](738,12,987,96) i: V.s. 143.\n\n![text](29,244,500,306) R o o t h , Carl Anders\n\n![text](29,351,998,704) [Verser av R.-] Tankar wid uppstigandet från min sjuksäng. - Min förmögenhets-afgift (upgift) (til den höglofl. uppskattnings-committéen i Stockholm år 1800).- Fredmans egenhändiga beskrifning, öfver stridigheterne vid Bergströmskans tilltänkte förening med Fröman.\n\n![image](461,828,531,948) black circle with vertical white line inside"
+}

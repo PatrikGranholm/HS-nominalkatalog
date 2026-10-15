@@ -1,0 +1,16 @@
+{
+ "id": "02-0049",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](804,55,939,171) Autogr. Da.\n\n![text](48,220,864,284) A n d e r s e n , Hans Christian (1805-1875)\n\n![text](48,336,901,514) Kong Carl XV. Dedikation (på vers) i Mit Livs Eventyr, Anden Udgave, Kbhvn 1859, dat. Stockholm 6 October 1865."
+}

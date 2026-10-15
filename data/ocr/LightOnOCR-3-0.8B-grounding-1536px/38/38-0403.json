@@ -1,0 +1,16 @@
+{
+ "id": "38-0403",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](105,147,209,203) Romer\n\n![text](106,324,452,375) se Resandesläkter"
+}

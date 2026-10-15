@@ -1,0 +1,16 @@
+{
+ "id": "21-0040",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](50,176,483,245) I c h s e l l , Jacob\n\n![text](48,289,930,419) Skånes höfdingaminne uptecknat år 1752 [och 1753].- Orig. 4:0.\n\n![text](232,444,701,509) = Engestr. B.VIII.2.23."
+}

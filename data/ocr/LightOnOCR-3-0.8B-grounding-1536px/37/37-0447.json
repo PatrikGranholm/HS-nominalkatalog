@@ -1,0 +1,16 @@
+{
+ "id": "37-0447",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](742,15,948,96) i: *D. 944.\n\n![text](27,237,548,311) Renhorn, O B\n\n![text](28,347,660,422) Ödmjukt memorial 11 febr. 1761."
+}

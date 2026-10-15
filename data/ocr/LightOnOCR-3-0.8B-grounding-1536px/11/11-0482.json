@@ -1,0 +1,16 @@
+{
+ "id": "11-0482",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.62,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](41,148,317,222) Ekeberg\n\n![text](46,264,961,441) \" Bäck en,\" \"Majvisa.\" - i: Sångstycken m.acc.för Piano-Forte. - = S. 183."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0501",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](784,27,931,101) A. 157.\n\n![text](31,247,672,316) Nicolaus de Lyra\n\n![text](30,362,953,486) Postilla super Matthæum et postilla super Johannem. Hs från 1400-t. Perg. 1 vol. folio."
+}

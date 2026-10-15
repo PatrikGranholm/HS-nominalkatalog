@@ -1,0 +1,16 @@
+{
+ "id": "07-0137",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](833,42,962,116) U. 11.\n\n![text](42,197,681,273) Carlander, Carl Magnus\n\n![text](40,311,983,500) Förteckning öfver skrifter författade af Svenska kungliga personer från Gustaf I till närvarande tid. (Sthlm 1887). - 8:0.\n\n![text](41,490,943,617) Med handskr. tillägg av förf. och kritiska anm. av H. Wieselgren."
+}

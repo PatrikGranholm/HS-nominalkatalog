@@ -1,0 +1,16 @@
+{
+ "id": "13-0055",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](805,60,913,117) L 181\n\n![text](62,106,575,168) F a h l s t r ö m, Öyvind\n\n![text](64,214,960,331) Efterlämnade papper. Se provisorisk förteckning i realkatalogen!"
+}

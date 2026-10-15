@@ -1,0 +1,16 @@
+{
+ "id": "33-0504",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](761,90,929,152) H. r. 1.\n\n![text](25,240,992,484) N y s t r ö m , Ludvig Roland (1837- ) Hof- intendent. Slägten Rinman. Slägtregister med stamtafla och verifikationer. Orig. Fol."
+}

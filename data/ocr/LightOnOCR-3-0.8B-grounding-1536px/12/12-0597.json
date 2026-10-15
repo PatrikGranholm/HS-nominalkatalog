@@ -1,0 +1,16 @@
+{
+ "id": "12-0597",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,152,595,448) Essen, Hans Henrik von Bref till Carl XIII 1814. - = Engestr. Osign, 19."
+}

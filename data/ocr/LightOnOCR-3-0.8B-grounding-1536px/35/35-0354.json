@@ -1,0 +1,16 @@
+{
+ "id": "35-0354",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](37,259,538,339) P e r s o n n e, Släkten\n\n![text](76,374,714,454) Se: Personne, N., Släktpapper. A. H 25 p\n\n![image](464,812,537,935) black circular stamp with vertical white line"
+}

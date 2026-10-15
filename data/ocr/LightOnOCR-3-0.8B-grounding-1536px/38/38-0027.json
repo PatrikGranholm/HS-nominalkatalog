@@ -1,0 +1,16 @@
+{
+ "id": "38-0027",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](822,23,948,98) I. 60.\n\n![title](29,254,567,322) Rhyzelius, Anders\n\n![text](31,367,998,722) Antistites in Svecia ecclesiastici et academici, seu conspectus chronologicus archiepiscoporum, episcoporum et superintendentium totius regni Suecici, ut et cancellariorum, procancellariorum et professorum etc academiae Upsaliensis atque tandem clericorum Holmensium ... Orig. 4:0."
+}

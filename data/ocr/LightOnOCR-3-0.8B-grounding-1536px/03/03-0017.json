@@ -1,0 +1,16 @@
+{
+ "id": "03-0017",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](37,222,409,287) B a c k m a n , G.\n\n![text](37,330,940,401) \" Norden\". Ny folksång för fyra mansröster.\n\n![text](38,397,144,464) Orig.\n\n![text](181,444,901,512) i: Musikstycken, Smärre.... S.221."
+}

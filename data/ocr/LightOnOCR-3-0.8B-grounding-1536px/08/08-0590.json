@@ -1,0 +1,16 @@
+{
+ "id": "08-0590",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](694,12,961,80) i: Vt. 128:1.\n\n![text](40,187,959,251) Crusell, Bernhard Henrik, musiker.\n\n![text](40,299,881,363) Verser till honom vid olika tillfällen. -"
+}

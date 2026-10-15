@@ -1,0 +1,16 @@
+{
+ "id": "39-0050",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](24,240,685,316) [R u d b e c k i u s , Johannes]\n\n![text](24,354,970,491) Ordning vid J- R-i biskopsinvigning i Västerås 5 sept. 1619. På latin.\n\n![text](188,527,719,601) Engestr. B.I.1.1.(N:o 59)."
+}

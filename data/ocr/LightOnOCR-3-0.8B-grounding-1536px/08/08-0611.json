@@ -1,0 +1,16 @@
+{
+ "id": "08-0611",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](48,103,997,175) Cruus, Elsa (1631-1716) g. Bonde, hovmästarinna\n\n![text](47,214,903,334) Kvittø på pengar tillställda herr Slangenfelt, 1669\n\n![text](103,390,402,450) i: Autografsaml."
+}

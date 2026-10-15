@@ -1,0 +1,16 @@
+{
+ "id": "49-0511",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](159,206,509,269) Varnhems kloster.\n\n![text](157,314,631,384) F.h.9. avd. [II]:22-29.\n\n![page_number](700,801,874,884) 49 535"
+}

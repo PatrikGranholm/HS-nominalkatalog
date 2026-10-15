@@ -1,0 +1,16 @@
+{
+ "id": "20-0767",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/767",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](40,196,438,261) Hörberg, Per\n\n![text](42,307,922,427) Själfbiografi i: Eichhorn: Konsthist.saml.4. = I. 15."
+}

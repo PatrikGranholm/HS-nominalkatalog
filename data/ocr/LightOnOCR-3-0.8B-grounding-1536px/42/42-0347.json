@@ -1,0 +1,16 @@
+{
+ "id": "42-0347",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/347",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](738,72,916,143) $\\mathbf{U}\\ 386: 10$\n\n![text](109,227,818,354) S j ö g r e m, Carl Arthur (1874-1951) bokkonstnär\n\n![text](112,407,335,469) Biographica."
+}

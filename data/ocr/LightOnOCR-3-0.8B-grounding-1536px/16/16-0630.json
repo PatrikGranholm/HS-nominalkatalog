@@ -1,0 +1,16 @@
+{
+ "id": "16-0630",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](42,181,681,267) [ Gustaf , prins af Vasa ]\n\n![text](40,306,957,564) Brevväxling mellan Gustaf prins af Vasa och kammarherre Magnus Lagerberg 1870-1877. - 46 + 50 brev. 1 Portf. 4:0. = Ep.G. 25."
+}

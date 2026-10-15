@@ -1,0 +1,16 @@
+{
+ "id": "13-0751",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/751",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](716,22,942,96) i: Vt. 128.\n\n![text](40,166,740,237) F o l c k e r , Catharina Elisabet\n\n![text](43,282,557,352) Verser vid hennes graf. -"
+}

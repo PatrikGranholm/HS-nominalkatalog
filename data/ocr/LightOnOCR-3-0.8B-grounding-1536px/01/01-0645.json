@@ -1,0 +1,16 @@
+{
+ "id": "01-0645",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/645",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](50,135,566,202) [A l m g r e n, Sune, dräng]\n\n![text](50,247,975,311) Celsing, Gustaf (1679-1743) statssekr., hovkansler\n\n![text](49,364,902,424) Anhållan om resepass för drängen Sune Almgrehn\n\n![text](104,481,399,534) i: Autografsaml."
+}

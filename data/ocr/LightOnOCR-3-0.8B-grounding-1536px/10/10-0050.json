@@ -1,0 +1,16 @@
+{
+ "id": "10-0050",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](51,254,370,322) Dingtuna\n\n![text](55,370,977,544) Se: Karlsson, K.H., Fornminneninom Dingtuna socken som ej äro upptagna i Västmanlands fornminnesförenings årsskrift.\n\n![text](746,567,951,627) X.210a:64."
+}

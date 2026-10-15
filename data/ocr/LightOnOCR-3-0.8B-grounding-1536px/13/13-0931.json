@@ -1,0 +1,16 @@
+{
+ "id": "13-0931",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/931",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](747,18,977,87) M. 15:1-13.\n\n![text](40,166,696,227) F o r s s l u n d , Nils Wilhelm\n\n![text](40,281,939,467) Geografisk-historiska samlingar. Tillägg och rättelser till 8:e upplagan av Tunelds Geografi. -"
+}

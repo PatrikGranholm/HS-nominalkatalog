@@ -1,0 +1,16 @@
+{
+ "id": "15-0123",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](605,27,929,98) Vp 11e:1976/77:3b\n\n![text](50,139,574,209) Garpe, Margareta (1944- )\n\n![text](49,257,442,314) Häxorna - bränn dem !\n\n![text](49,369,980,434) Pjäshäfte spelåret 1976/77 Stadsteatern. [Duplic.]\n\n![image](459,833,531,952) black circle with vertical white line"
+}

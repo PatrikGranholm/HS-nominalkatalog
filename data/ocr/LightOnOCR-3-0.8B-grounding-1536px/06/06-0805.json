@@ -1,0 +1,16 @@
+{
+ "id": "06-0805",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/805",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  921
+ ],
+ "text": "![header](694,39,903,94) Vu 28 a:1-3\n\n![text](14,170,334,224) Bulle t i n s\n\n![text](12,297,957,535) Bulletins de Versailles 1779-1781. Årg. 1779 innehåller även några nummer av den tryckta Correspondance littéraire secrète: 9 oct., 4. dec., 18 dec., 25 dec. Ed.: L-F Mettra."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0366",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](212,249,996,376) Gudsbergs kloster, Husby socken. Kopparbergs län.\n\n![text](212,418,498,484) F.h.7. avd.20."
+}

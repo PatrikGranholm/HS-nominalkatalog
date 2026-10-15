@@ -1,0 +1,16 @@
+{
+ "id": "12-0705",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](107,118,667,233) E v e r s, Edvard (1853-1919) författare\n\n![text](107,289,763,351) Manuskript till dikten Gustaf Banér\n\n![text](201,404,634,469) i: L 92:7 invid sid 117"
+}

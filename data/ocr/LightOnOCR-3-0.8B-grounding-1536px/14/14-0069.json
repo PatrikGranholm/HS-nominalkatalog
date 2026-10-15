@@ -1,0 +1,16 @@
+{
+ "id": "14-0069",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,152,846,229) [ Franciskaner - orden ]\n\n![text](46,267,988,345) Se: Dahlgren, F. A.: Anteckningar. - = Vo. 13."
+}

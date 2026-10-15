@@ -1,0 +1,16 @@
+{
+ "id": "06-0154",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/154",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,256,504,332) [B r a t t, Christian]\n\n![text](57,372,958,496) Se: Dahlgren, F.A., Födelsedagen, den 7 september 1836.\n\n![text](462,513,667,576) L.13:3c:5."
+}

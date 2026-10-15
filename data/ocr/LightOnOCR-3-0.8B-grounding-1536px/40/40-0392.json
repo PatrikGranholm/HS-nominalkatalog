@@ -1,0 +1,16 @@
+{
+ "id": "40-0392",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](101,140,529,209) [S c a n n e l, Vernon]\n\n![text](96,261,900,372) En dröm om böcker, översättning av Christer Ståhl\n\n![text](190,430,692,491) i: R 58:1 (Ståhl, Christer)"
+}

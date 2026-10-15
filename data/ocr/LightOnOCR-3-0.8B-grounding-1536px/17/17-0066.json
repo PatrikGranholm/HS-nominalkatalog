@@ -1,0 +1,16 @@
+{
+ "id": "17-0066",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](798,51,955,118) Vf 185:4\n\n![text](54,137,904,262) [ G y l l e n h a a l , Augusta Jakobina Charlotta (Jacquette) (1833-1912)]\n\n![text](54,314,315,374) Snoilsky, Carl\n\n![text](53,427,333,487) Till Jacquette!\n\n![text](52,483,960,715) Fem dikter (Amaryllis; Rida, rida ranka!; Syrsan; Blodboken vid Pillnitz; Kärleksgrottan vid Biarritz) inskrivna i ett poesialbum för J. G. i från trycket (Dikter III, 1883) avvikande versioner."
+}

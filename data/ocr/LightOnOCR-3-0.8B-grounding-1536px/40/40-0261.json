@@ -1,0 +1,16 @@
+{
+ "id": "40-0261",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](762,18,933,110) *D. 445.\n\n![title](26,247,427,321) Sammandrag\n\n![text](27,362,955,488) af Svenska historien från dess början till år 1520. Från slutet af 1700-talet. Tv.Fol."
+}

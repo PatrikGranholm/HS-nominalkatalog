@@ -1,0 +1,16 @@
+{
+ "id": "03-0723",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](39,216,739,283) Benzelstjerna, Gustaf\n\n![text](40,333,920,456) Collectio actorum ad epocham imperii Johannis III regis Sv.pertinentium. - 4:0.\n\n![text](184,503,611,567) = Engestr. B. I.1.11."
+}

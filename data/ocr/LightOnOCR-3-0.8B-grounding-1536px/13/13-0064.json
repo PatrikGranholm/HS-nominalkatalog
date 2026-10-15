@@ -1,0 +1,16 @@
+{
+ "id": "13-0064",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,162,979,244) [ F a l k från Askersund, målare.]\n\n![text](39,283,957,471) Notis om F- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

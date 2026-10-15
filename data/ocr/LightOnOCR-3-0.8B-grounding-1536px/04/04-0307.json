@@ -1,0 +1,16 @@
+{
+ "id": "04-0307",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](49,202,387,269) Bergslagen\n\n![text](54,371,990,500) Almogens i Öster Dal och Nedre Bergsl. supl. til landshöfd:n samt konungen ang:de kohl mått och köp [1654].\n\n![text](272,548,596,615) I: D. 151, s. 155."
+}

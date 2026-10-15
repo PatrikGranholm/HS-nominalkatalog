@@ -1,0 +1,16 @@
+{
+ "id": "02-0528",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.78,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](168,257,579,327) Arnö socken, Ups. län.\n\n![text](166,366,396,436) F.h.4: XII."
+}

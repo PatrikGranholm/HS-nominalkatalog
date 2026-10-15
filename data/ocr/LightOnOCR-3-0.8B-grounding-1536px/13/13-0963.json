@@ -1,0 +1,16 @@
+{
+ "id": "13-0963",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/963",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](40,183,574,259) [ Fortuna , Fartyg ]\n\n![text](40,303,920,421) Se: Ehrensvärd, C.A.: Resejournaler. 1799. - = M. 237."
+}

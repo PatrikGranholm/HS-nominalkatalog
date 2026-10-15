@@ -1,0 +1,16 @@
+{
+ "id": "01-0425",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](631,42,870,119) I. a. 5: 7b\n\n![text](40,206,800,283) Ahlberger, Harald (1817-1904)\n\n![text](42,326,961,454) Korset på Golgata. Långfredagspredikan. 1857. 4:0. 1 bl., 11 s."
+}

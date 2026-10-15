@@ -1,0 +1,16 @@
+{
+ "id": "42-0576",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](783,22,970,96) S. 252 b.\n\n![text](27,244,340,307) S k r i f t e r\n\n![text](28,361,638,419) Smärre skrifter rörande musik."
+}

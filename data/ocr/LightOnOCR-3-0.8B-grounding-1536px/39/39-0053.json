@@ -1,0 +1,16 @@
+{
+ "id": "39-0053",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,25,988,102) i: Vt.128.\n\n![text](28,247,729,328) [R u d b e r g , Elisabeth Tobies]\n\n![text](29,370,497,440) Verser till henne 1779."
+}

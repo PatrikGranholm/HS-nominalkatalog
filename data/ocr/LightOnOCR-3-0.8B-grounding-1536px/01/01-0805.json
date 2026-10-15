@@ -1,0 +1,16 @@
+{
+ "id": "01-0805",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/805",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](42,195,924,265) [ Amerika , Norra : Svenska kolonien]\n\n![text](41,311,942,428) Se : Björk,E.: Utdrag ur Svenska Trefaldighetskyrkans i Christiana kyrkobok."
+}

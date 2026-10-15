@@ -1,0 +1,16 @@
+{
+ "id": "52-0264",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](727,87,898,153) Dep. 303\n\n![text](70,204,180,266) Åkerö\n\n![text](71,317,856,381) Handlingar ur Nationalmusei Åkeröarkiv\n\n![text](71,433,960,497) Förteckning finns i realkatalogen [L] Åkerö\n\n![image](474,827,546,946) circular black stamp with vertical white stripe\n\n![text](692,812,866,887) 264 52"
+}

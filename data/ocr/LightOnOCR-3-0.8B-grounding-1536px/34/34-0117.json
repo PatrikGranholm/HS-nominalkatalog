@@ -1,0 +1,16 @@
+{
+ "id": "34-0117",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](659,13,909,102) i: V.s. 143.\n\n![text](29,247,507,321) Olson, E W\n\n![text](29,359,805,431) Övers. och efterbildningar. Maskinskr."
+}

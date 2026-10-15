@@ -1,0 +1,16 @@
+{
+ "id": "15-0512",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,235,422,302) G i e r s, AEGidius\n\n![text](25,344,596,415) Konung Johans historia. Fol.\n\n![text](127,454,516,525) Rålamb. Fol. nr 60."
+}

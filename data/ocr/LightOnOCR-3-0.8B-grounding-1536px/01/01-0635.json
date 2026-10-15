@@ -1,0 +1,16 @@
+{
+ "id": "01-0635",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/635",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](837,62,1000,129) I. 50:6.\n\n![text](42,229,457,299) A l m é n, Al. Johan\n\n![text](40,342,920,531) Beskrifning öfver Åsenhöga pastorat samt pastores och comministri derstädes. - Orig. 4:o. sid.457-578.\n\n![text](205,518,945,641) i: Lagergren, J.E., Saml. till Wexiö stifts herdam.⁷."
+}

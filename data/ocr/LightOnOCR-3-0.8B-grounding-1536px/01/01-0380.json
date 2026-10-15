@@ -1,0 +1,16 @@
+{
+ "id": "01-0380",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](751,27,861,106) X.1.\n\n![text](44,177,800,259) Afzelius, Per von (1753-1843)\n\n![text](45,293,881,429) Cachexiae. Collegier vid Upsala academi. 4:0."
+}

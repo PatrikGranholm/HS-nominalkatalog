@@ -1,0 +1,16 @@
+{
+ "id": "38-0621",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,245,990,312) R o v e , Andreas, tulltjänstem. i Fredriksstad\n\n![text](26,361,983,539) Se: Visebog, indeholdende en Samling af norske, danske og svenske Sange, samlede af A- R-. 1848. 8:o. Vs. 118."
+}

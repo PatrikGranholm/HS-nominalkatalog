@@ -1,0 +1,16 @@
+{
+ "id": "29-0540",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](803,31,951,106) I. 132.\n\n![text](27,254,750,430) Läroverkskataloger insända af rektorerna. 2 pf. fol."
+}

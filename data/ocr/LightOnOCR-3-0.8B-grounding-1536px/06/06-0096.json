@@ -1,0 +1,16 @@
+{
+ "id": "06-0096",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](724,34,966,102) i: V.f. 174.\n\n![text](46,188,657,256) Brandförsäkring.\n\n![text](47,303,948,487) Tal i Witterhetsklubben i Göteborg om en brandförsäkringsinrättning af Daniel Petterson."
+}

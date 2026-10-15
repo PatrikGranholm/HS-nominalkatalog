@@ -1,0 +1,16 @@
+{
+ "id": "30-0513",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](29,247,987,427) Mattzon, A Skrivare. Stadsskrivare Uppsala. Skrev B. 116."
+}

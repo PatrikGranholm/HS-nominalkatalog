@@ -1,0 +1,16 @@
+{
+ "id": "05-0566",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](760,58,925,124) B.591:1.\n\n![text](47,193,687,259) Bokbindareskrået\n\n![text](47,302,868,431) Handl. rör. inrättande av skrå i Åbo och Göteborg. - 1 Vol. Fol."
+}

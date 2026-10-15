@@ -1,0 +1,16 @@
+{
+ "id": "21-0242",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.37,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](46,185,862,267) I v e r u s , J F [avskrivare]\n\n![text](44,299,964,435) Se: Boëthius, D.: Anotationer af B- i: publique föreläsningar. 1791. = R. 3.\n\n![text](62,448,946,575) \": Holmqvist: Annot. af H-s förel. i Algebra 1793.- = X. 719.\n\n![text](62,590,981,719) \": Nordmark: Publica föreläsn. (i fysik) 1792. = X. 564.\n\n![text](62,704,879,779) \": Jedeur, E.: Strödda poemer.- = Vf. 122."
+}

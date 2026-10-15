@@ -1,0 +1,16 @@
+{
+ "id": "42-0226",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](681,58,799,127) L 96:9\n\n![text](49,144,758,264) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](48,314,852,387) Margot med flera berättelser [tr.1906]\n\n![text](53,415,188,474) 37 blad\n\n![text](52,529,409,583) Ofullst. manuskript"
+}

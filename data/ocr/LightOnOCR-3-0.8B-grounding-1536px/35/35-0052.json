@@ -1,0 +1,16 @@
+{
+ "id": "35-0052",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](764,64,993,132) i: Vt. 128.\n\n![text](28,221,572,293) [P a l m , Maria Leerbäck]\n\n![text](27,337,578,404) Verser vid hennes död 1698."
+}

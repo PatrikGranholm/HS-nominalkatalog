@@ -1,0 +1,16 @@
+{
+ "id": "06-0964",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/964",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](583,54,810,120) Acc. 1985/20\n\n![text](67,169,441,229) Byström, Hans Thomas\n\n![text](66,279,203,344) Samling\n\n![text](122,393,805,454) Se provisorisk förteckning i realkat.\n\n![text](801,470,866,546) [L]\n\n![text](748,562,953,622) Byström, H."
+}

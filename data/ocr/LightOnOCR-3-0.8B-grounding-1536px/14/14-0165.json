@@ -1,0 +1,16 @@
+{
+ "id": "14-0165",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](41,196,572,264) Fredrik Adolf.\n\n![text](42,313,248,375) Bibliotek.\n\n![text](80,372,614,438) Se: Tullgarns bibliotek. -\n\n![text](205,484,612,551) = Engestr. C.V.1.40."
+}

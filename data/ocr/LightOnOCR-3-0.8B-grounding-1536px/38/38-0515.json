@@ -1,0 +1,16 @@
+{
+ "id": "38-0515",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.17,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,15,929,104) M. 43.\n\n![text](27,252,605,318) Rosenhane, Schering\n\n![text](29,357,992,609) Relation om Stockholms slotts och stads tillstånd intill år 1663.- M.fl. Handlingar rörande Stockholm under 1600-talet. Fol. 637 sid. röd chagr.rygg m. titel C.C.G- Stockholm."
+}

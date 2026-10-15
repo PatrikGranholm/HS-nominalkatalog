@@ -1,0 +1,16 @@
+{
+ "id": "27-0398",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,248,644,322) Leopold, Carl Gustaf af\n\n![text](25,367,437,431) Hävdernas röst. Ode.\n\n![text](90,477,970,607) i: Samlingar ifrån den Gustavianska skalde- perioden. (s.151) Vs. 75."
+}

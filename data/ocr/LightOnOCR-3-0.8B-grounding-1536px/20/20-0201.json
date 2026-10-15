@@ -1,0 +1,16 @@
+{
+ "id": "20-0201",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,214,544,291) [H o r n, Arvid Bernhard]\n\n![text](27,331,996,461) Angående riksrådet ... Arwed Horns dimission in april 1719.\n\n![text](129,498,681,572) Engestr. B.II.2.14.(nr 15)."
+}

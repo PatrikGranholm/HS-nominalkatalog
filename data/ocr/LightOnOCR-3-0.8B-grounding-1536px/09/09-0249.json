@@ -1,0 +1,16 @@
+{
+ "id": "09-0249",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](761,25,946,91) i: M. 37.\n\n![text](44,167,319,233) Dalarna\n\n![text](44,279,950,406) Anteckningar om Backa (Sundborn); Falu stad och grufva; Garpenberg; Hedemora; Risholm."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0422",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](214,201,485,264) Hargs socken.\n\n![text](214,314,420,374) Runstenar.\n\n![text](212,421,624,494) F.b.18. sid.337-338."
+}

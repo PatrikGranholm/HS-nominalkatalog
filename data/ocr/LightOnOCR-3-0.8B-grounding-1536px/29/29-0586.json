@@ -1,0 +1,16 @@
+{
+ "id": "29-0586",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/586",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](701,27,950,109) i: V.s. 143.\n\n![text](31,254,464,318) L önnrot , Elias\n\n![text](32,367,994,490) Viisikolmatta virtta enimmäksi osaksi vankoista arkivirsistä korjaellut E.L. Orig."
+}

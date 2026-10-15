@@ -1,0 +1,16 @@
+{
+ "id": "16-0246",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](22,212,542,287) Grothusen, Arnold\n\n![text](24,327,992,510) Epistola A-i G- ad D. castellanus regius de modo reconciliationis inter regem et ducem Sudermanniae. U.å.\n\n![text](127,544,659,625) Engestr. B.I.1.11.(nr 44)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0306",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](127,195,477,262) Vallentuna härad.\n\n![text](127,309,700,379) Om upprensning av kungsådra.\n\n![text](127,424,516,492) F.b.5. sid.127-128.\n\n![footer](703,803,874,878) LEE 67"
+}

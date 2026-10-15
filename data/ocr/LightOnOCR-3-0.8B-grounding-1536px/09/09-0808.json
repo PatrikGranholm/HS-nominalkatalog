@@ -1,0 +1,16 @@
+{
+ "id": "09-0808",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/808",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](820,49,961,114) H d 3:2\n\n![text](83,162,904,284) D e u r e l l, Ernst Styrbjörn Roland (1908-civ.-ing.\n\n![text](87,337,901,456) Släkten Deurell från Dörby socken i Småland. Släktgren 2. Utarbetad av Styrbjörn Deurell.\n\n![text](88,677,224,750) 1971/24"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0222",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,251,222,317) Malmö\n\n![text](27,360,970,492) Malmö ämbeten. Sigillaftryck i Lack. Fol. Sid. 39-41.\n\n![text](233,527,601,601) Engestr. B.IX.1.6."
+}

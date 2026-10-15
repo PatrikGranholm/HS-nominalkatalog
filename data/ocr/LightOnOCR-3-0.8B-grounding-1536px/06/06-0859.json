@@ -1,0 +1,16 @@
+{
+ "id": "06-0859",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/859",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,185,896,254) Burensköld, Fale H (avskrivare)\n\n![text](38,304,979,427) Se: Harmens, G.: Föreläsn. över Watnet, Luften och Jorden. - X.509."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0603",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](77,121,622,237) H ä g g, Jacob (1839-1931) amiral, marinmålare\n\n![text](77,264,955,436) Några ord med anledning af uppsatsen \"Angöring af svenska kusten efter fästningsteckningar och sjökort\" af E.A. S:th. 1908. Handskr. manusk.\n\n![text](172,487,381,547) i: L 97:3:4"
+}

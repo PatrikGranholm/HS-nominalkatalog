@@ -1,0 +1,16 @@
+{
+ "id": "27-0311",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,260,738,327) Leksbergs socken, Skarab.län.\n\n![text](164,371,451,436) F.h.9. avd.11.\n\n![text](162,481,553,553) F.h.9. \" [II]:13."
+}

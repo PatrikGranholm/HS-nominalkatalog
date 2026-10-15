@@ -1,0 +1,16 @@
+{
+ "id": "06-0292",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/292",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](757,27,859,91) L 104\n\n![text](20,206,379,260) Breitholtz\n\n![text](21,321,842,487) Breitholtzska släktföreningen. Breitholtz´ släktarkiv. Se förteckning i realkatalogen!"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0008",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.64,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](521,61,842,132) Vp 11d:1983/84:10\n\n![text](77,171,999,240) Ohrlander, Gunnar (1939- ) red., förf.\n\n![text](77,290,211,350) Lützen.\n\n![text](77,458,931,526) Pjäshäfte Dramaten spelåret 1983/84. [Duplic.]\n\n![image](457,824,529,946) black circular hole with vertical line through center"
+}

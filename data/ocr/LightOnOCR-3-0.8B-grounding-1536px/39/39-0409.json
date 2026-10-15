@@ -1,0 +1,16 @@
+{
+ "id": "39-0409",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](781,15,952,99) $\\times$ B. 460.\n\n![text](27,244,834,319) Rättegångshandlingar\n\n![text](29,354,996,484) Strödda, 1559, 1700-1740. Afskrifter, hopsamlade från olika håll. 1877."
+}

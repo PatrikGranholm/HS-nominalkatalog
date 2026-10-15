@@ -1,0 +1,16 @@
+{
+ "id": "22-0599",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/599",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](788,18,937,83) U. 225.\n\n![text](38,187,809,256) Karl XIV Johans bibliotek.\n\n![text](38,298,961,647) Klemming, G.E.: Liste des manuscrits relatifs à l'histoire militaire de la France, trouvés dans la bibliothèque de Charles XIV à Stockholm et donnés par le roi Charles XV au dépôt de la guerre, Archives historiques, à Paris.- Orig. 1 h. 4:0."
+}

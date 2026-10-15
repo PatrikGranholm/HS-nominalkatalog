@@ -1,0 +1,16 @@
+{
+ "id": "07-0042",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](726,42,894,109) B.668 a.\n\n![text](51,236,811,366) Calonius, Matthias (1738–1817) jur.prof.\n\n![text](52,415,977,586) Föreläsningar uti Sjö Lagen af... Mathias Calonius. [Kompendium av] Johan Gabriel Bonsdorff. 8:o. Titelbl. & 228 s.\n\n![text](50,860,246,929) 1960/86:2"
+}

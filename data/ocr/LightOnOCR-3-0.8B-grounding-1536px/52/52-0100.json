@@ -1,0 +1,16 @@
+{
+ "id": "52-0100",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.92,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](696,53,870,118) L 95:2:36\n\n![text](40,135,907,256) Z e t t e r s t r ö m, Erik Harald (1904-1997) (pseud. Kar de Mumma) författare\n\n![text](42,311,657,369) Prinsessornas hopkok Sthlm 1957.\n\n![text](40,427,550,480) Med ded. till Moa Martinson\n\n![image](468,809,540,927) circular black stamp with vertical white stripe\n\n![text](696,818,870,890) 001 25"
+}

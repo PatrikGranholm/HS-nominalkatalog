@@ -1,0 +1,16 @@
+{
+ "id": "31-0231",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](6,239,567,324) [Messenius, Johan]\n\n![text](31,358,996,482) Se: Schroderus, E. Relation om Messenii Scondia Illustrata. i: R. 28; I. m. 21."
+}

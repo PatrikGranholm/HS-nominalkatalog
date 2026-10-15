@@ -1,0 +1,16 @@
+{
+ "id": "14-0470",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](209,254,778,322) Fröjereds socken, Skarab.län.\n\n![text](207,360,494,431) F.h.9. avd.84."
+}

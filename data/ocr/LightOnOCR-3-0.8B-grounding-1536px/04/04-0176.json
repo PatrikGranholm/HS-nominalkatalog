@@ -1,0 +1,16 @@
+{
+ "id": "04-0176",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](670,27,937,94) Autografsaml.\n\n![text](35,247,938,324) Bergman, Bo Hjalmar (1869- ) förf.\n\n![text](36,367,751,434) De tusen fröjdernas hus. 4:0. 2 bl.\n\n![text](36,793,186,870) 1962/56"
+}

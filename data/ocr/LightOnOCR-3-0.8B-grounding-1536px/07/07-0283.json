@@ -1,0 +1,16 @@
+{
+ "id": "07-0283",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](791,35,942,106) M. 152.\n\n![text](42,161,593,232) Carpelan, Johan Fr.\n\n![text](60,271,898,404) Kort beskrifning öfver Uleåborgs stad. - Original. 4:0."
+}

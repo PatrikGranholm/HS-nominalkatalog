@@ -1,0 +1,16 @@
+{
+ "id": "28-0014",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,255,221,319) Liber\n\n![text](30,366,626,431) officiorum cum notis canticis\n\n![text](88,477,990,605) Se: Sångbok; Svensk sångbok ifrån slutet av 1500-talet ... S. 115."
+}

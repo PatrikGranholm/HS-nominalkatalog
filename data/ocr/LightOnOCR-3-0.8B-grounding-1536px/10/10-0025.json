@@ -1,0 +1,16 @@
+{
+ "id": "10-0025",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](811,25,959,92) Hu. 11.\n\n![text](41,149,635,220) [ Dietrichstein ]\n\n![text](40,270,959,456) Verzeichnüs Herrn Herrn Gabrieln Freiherrens von D- ehelich Leibe Erben und derselben Geburtstag. - Orig. Fol."
+}

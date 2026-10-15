@@ -1,0 +1,16 @@
+{
+ "id": "48-0662",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](37,64,346,130) Upsala öd\n\n![text](38,181,207,240) S:t Olof.\n\n![text](92,296,838,416) Ahnlund, N., Excerpter och anteckningar. 1 kapsel.\n\n![text](705,409,842,477) L 69:62\n\n![text](701,806,872,883) 48 661"
+}

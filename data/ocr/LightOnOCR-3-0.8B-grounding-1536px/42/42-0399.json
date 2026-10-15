@@ -1,0 +1,16 @@
+{
+ "id": "42-0399",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,246,481,310) Siöman, Swenske\n\n![text](29,360,988,481) Se: Bechstadius, C.N.: Then adelige och lärde Swenske siöman ... I. 4."
+}

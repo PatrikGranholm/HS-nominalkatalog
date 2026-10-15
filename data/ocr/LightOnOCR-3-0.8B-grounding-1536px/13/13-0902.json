@@ -1,0 +1,16 @@
+{
+ "id": "13-0902",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/902",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,0,968,84) * D. 460.\n\n![text](46,168,500,235) F o r s s e l l , Hans\n\n![text](46,284,988,413) Sveriges inre historia från Gustaf den Förste. (Förarbeten till tredje delen). - 1 Konv. Fol."
+}

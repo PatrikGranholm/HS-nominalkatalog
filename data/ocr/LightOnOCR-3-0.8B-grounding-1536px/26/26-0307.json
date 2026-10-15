@@ -1,0 +1,16 @@
+{
+ "id": "26-0307",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](184,311,314,383) Lagga.\n\n![text](186,425,637,491) Ur Lagga kyrkas arkiv.\n\n![text](183,531,554,603) F.b.12. sid.87-88."
+}

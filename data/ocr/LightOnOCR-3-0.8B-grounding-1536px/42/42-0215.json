@@ -1,0 +1,16 @@
+{
+ "id": "42-0215",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](737,86,906,148) L 96:25:1\n\n![text](46,169,756,287) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](46,343,906,407) Episodernas hus. Roman. [Tr.1968]\n\n![text](49,462,202,517) 116 blad\n\n![text](46,581,234,633) Maskinskr."
+}

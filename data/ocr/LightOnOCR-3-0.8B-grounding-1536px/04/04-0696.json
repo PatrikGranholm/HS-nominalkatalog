@@ -1,0 +1,16 @@
+{
+ "id": "04-0696",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/696",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.94,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](810,57,958,128) A. 5 b.\n\n![text](38,175,388,245) Birgitta.\n\n![text](40,284,955,409) Uppenbarelser. Fragm. 69 Bl. - Perg. 1 Vol. Fol."
+}

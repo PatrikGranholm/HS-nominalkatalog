@@ -1,0 +1,16 @@
+{
+ "id": "38-0443",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](792,76,930,137) L 122:7\n\n![text](50,185,796,309) Rosander, Erik Harald (1869-1936) kyrkoherde\n\n![text](54,364,906,424) Predikan på Andra söndagen efter trefaldighet."
+}

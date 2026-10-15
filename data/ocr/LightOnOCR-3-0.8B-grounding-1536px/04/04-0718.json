@@ -1,0 +1,16 @@
+{
+ "id": "04-0718",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/718",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.46,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,171,370,240) Birgitta.\n\n![text](42,284,672,351) Se även: Vadstena klosterregel."
+}

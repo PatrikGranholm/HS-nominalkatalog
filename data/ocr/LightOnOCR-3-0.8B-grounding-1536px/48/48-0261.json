@@ -1,0 +1,16 @@
+{
+ "id": "48-0261",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,242,542,312) Typotius, Jacobus\n\n![text](26,357,720,422) Relatio historica de regno Sveciæ.\n\n![text](169,469,596,533) Rålamb. Fol. N:o 100.\n\n![page_number](712,796,883,872) 09Z 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0140",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](64,146,438,204) E m p t i n g, A. J.\n\n![text](64,252,918,370) Kvitto för insänd ved av befallningsman Anders Olsson och bonden Måns Andersson, 1709.\n\n![text](122,426,418,479) i: Autografsaml."
+}

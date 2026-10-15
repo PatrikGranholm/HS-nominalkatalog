@@ -1,0 +1,16 @@
+{
+ "id": "04-0670",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/670",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,182,390,254) Birgitta.\n\n![text](42,287,877,464) Nio kapitel ur H.Birgittas uppenbarelser. Se: Cod. Oxenstierna, s.303-326. A. 110."
+}

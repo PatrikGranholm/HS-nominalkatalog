@@ -1,0 +1,16 @@
+{
+ "id": "15-0681",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/681",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,161,360,224) Gottland\n\n![text](50,269,903,337) i: Tilas: Sockneskrifvare.1. = M. 25: 1."
+}

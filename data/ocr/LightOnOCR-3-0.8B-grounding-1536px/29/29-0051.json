@@ -1,0 +1,16 @@
+{
+ "id": "29-0051",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,254,518,324) Loccenius, Joh.\n\n![text](27,367,994,557) Discursus primus de caussis belli Sueo-Polonici initijs, origine, progressu et exitu, inchoatus 1632. 4:0.\n\n![text](214,597,579,667) Engestr. B.I.2.13."
+}

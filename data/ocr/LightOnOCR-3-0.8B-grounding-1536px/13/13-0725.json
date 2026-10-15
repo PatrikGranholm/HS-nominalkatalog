@@ -1,0 +1,16 @@
+{
+ "id": "13-0725",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,136,969,202) F o c k, Georg Wilhelm (1727-1808) generallöjtnant\n\n![text](33,251,816,309) Resebevis för lakejen Lars Hultström, 1766\n\n![text](90,369,387,423) i: Autografsaml."
+}

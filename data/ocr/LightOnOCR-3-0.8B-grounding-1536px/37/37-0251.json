@@ -1,0 +1,16 @@
+{
+ "id": "37-0251",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,17,912,96) Va 4.\n\n![text](29,250,809,314) R a u s i n u s , Stephanus Belloramus\n\n![text](28,364,994,601) Commentaria in libros Aristotelis de generatione et corruptione. På första titelbladet står ... Joannes Strobanus hagæcomitanus ... Fol. Papper. Perg.bd."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1141",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](27,229,462,296) Börstil: kyrkan\n\n![text](29,336,966,527) Se: Åbjörnsson, N., Donationsbrev ... 1340. i: Engestr. B.III.2.19.(nr 8). [Senare avskr.] Engestr. B.IV.1.1.(nr 3)."
+}

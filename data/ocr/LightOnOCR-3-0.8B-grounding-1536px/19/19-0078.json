@@ -1,0 +1,16 @@
+{
+ "id": "19-0078",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,157,724,234) Hedenbergska släkten\n\n![text](44,264,970,397) Se: Wijkström, N.: Spele Memmorial & Copie Bok ... = H.v. 2"
+}

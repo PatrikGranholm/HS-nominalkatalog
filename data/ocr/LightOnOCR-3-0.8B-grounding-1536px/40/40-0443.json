@@ -1,0 +1,16 @@
+{
+ "id": "40-0443",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](800,22,946,94) X. 288.\n\n![text](27,247,542,311) S c h e e l e , Franz von\n\n![text](25,358,964,543) Öfversigt af Wermlands Jernhandtering, till Svenska Bergsmannaföreningen ingifven år 1842. Orig. 1 häfte fol."
+}

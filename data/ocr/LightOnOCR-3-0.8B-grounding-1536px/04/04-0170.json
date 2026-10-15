@@ -1,0 +1,16 @@
+{
+ "id": "04-0170",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](816,15,955,82) Vf 40 b\n\n![text](74,88,764,207) Bergman, Bo Hjalmar (1869–1967) författare\n\n![text](73,231,964,361) Kring ett lyriskt jag. Ur antologin \"Poeter om poesi\". 1947. Korrektur med rättelser. 8 s. 8:0.\n\n![footer](69,821,206,891) 1981/96"
+}

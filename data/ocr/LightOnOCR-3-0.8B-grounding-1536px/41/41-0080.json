@@ -1,0 +1,16 @@
+{
+ "id": "41-0080",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,244,461,307) S c h n a c k , Jonas\n\n![text](25,357,990,477) Kort begrep ... om de utländske bergsmäns Bergkompass ... Afskr.\n\n![text](211,519,618,589) Rålamb. Fol. N:o 94."
+}

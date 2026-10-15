@@ -1,0 +1,16 @@
+{
+ "id": "04-0071",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/71",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](62,137,955,257) Bergenskjöld, Carl Henrik (1700-1779) vice pres.\n\n![text](64,309,219,370) Autograf\n\n![text](122,426,418,481) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0272",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](753,12,959,77) I. j. 10a:5.\n\n![text](45,242,779,309) Göteborg: Sällskapet Wännerne\n\n![text](43,357,980,533) Förslag till stadgar för Sällskapet Wännerne [i Göteborg] samt en kallelselista, dat. 9 nov. 1836."
+}

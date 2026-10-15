@@ -1,0 +1,16 @@
+{
+ "id": "25-0072",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](829,51,942,127) U 187\n\n![title](51,237,840,309) Kungliga biblioteket\n\n![text](52,354,977,667) Författaruppgifter i Kungl.bibliotekets skil- lingtryckskatalog, sammanställda av Svenska visarkivet ur den av förste bibliotekarie Nils Agrell upprättade katalogen. 1955. 1 pbd. 4:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0028",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.31,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](159,157,877,237) Ö.& V.Vingåkers socknar, Söderm.län.\n\n![text](157,267,529,344) F.h.6. avd.34,106.\n\n![text](157,386,326,457) F.1.9:2.\n\n![text](157,500,326,574) F.1.9:5.\n\n![text](157,610,507,687) F.1.5:5 bl.25,41.\n\n![text](157,726,507,800) F.1.5:6 bl.30-32.\n\n![image](464,811,535,931) black circular stamp with vertical white line\n\n![text](709,798,881,876) 420 LS"
+}

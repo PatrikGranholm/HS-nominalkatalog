@@ -1,0 +1,16 @@
+{
+ "id": "17-0324",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](585,31,889,107) Vp 11e:1976/77:4\n\n![text](138,138,809,269) H a c k s, Peter (1928- ) Dr.phil., ty. förf.\n\n![text](140,314,660,376) Slaget vid Lobositz. Komedi.\n\n![text](134,434,877,554) Pjäshäfte Stadsteatern spelåret 1976/77. [Duplic.]"
+}

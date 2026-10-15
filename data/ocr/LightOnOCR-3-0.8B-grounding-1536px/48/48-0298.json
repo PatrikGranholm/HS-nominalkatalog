@@ -1,0 +1,16 @@
+{
+ "id": "48-0298",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](820,18,950,106) x. 67.\n\n![text](27,247,546,316) Törnbohm, J F\n\n![text](27,362,930,488) Collegium de materia medica. Anteckningar af J.F.T-. 1759.\n\n![text](705,801,879,879) 262 8b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0640",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](98,133,933,322) [A l m g r e n, Gunno Magnus (1819- ) överkommissarie i civilstatens pensionsinrättning]\n\n![text](94,368,946,486) Almqvist, Ludvig Theodor (1818-1884) statsråd, pres., justitieråd\n\n![text](93,543,966,717) Svarsskrivelse till \"redogöraren\" inom civilstatens pensionsinrättning Gunno Magnus Almgren 1856\n\n![text](147,771,442,825) i: Autografsaml."
+}

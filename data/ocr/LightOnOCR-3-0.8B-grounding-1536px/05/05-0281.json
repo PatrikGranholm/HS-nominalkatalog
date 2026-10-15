@@ -1,0 +1,16 @@
+{
+ "id": "05-0281",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/281",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](657,46,944,114) Kempes autogr.\n\n![text](48,235,944,361) Björnståhl, Jacob Jonas (1731–1779) orientalist\n\n![text](44,408,985,590) Notis dat. 29 april 1774, bifogad en sådana handtecknad blomma av lantgrevinnan Wilhelmina Carolina av Hessen Cassel . 8:0. 1 bl. & bil."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0323",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.14,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](36,121,559,187) S c h w e n d i u s, Andreas\n\n![text](35,236,431,297) Se: Zwendius, Andreas"
+}

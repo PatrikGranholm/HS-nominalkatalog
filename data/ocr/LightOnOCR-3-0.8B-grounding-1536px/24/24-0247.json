@@ -1,0 +1,16 @@
+{
+ "id": "24-0247",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](60,212,512,280) Korn, Christ Philip\n\n![text](63,386,390,448) Se: Sandart, J. v."
+}

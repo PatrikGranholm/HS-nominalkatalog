@@ -1,0 +1,16 @@
+{
+ "id": "40-0410",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,247,664,317) Schak'tafvels lek\n\n![text](25,354,999,494) Tryckt i S. F. S. 25. Sthlm 1881-82 efter D.3 s. 593-626."
+}

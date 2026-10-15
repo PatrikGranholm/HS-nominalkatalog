@@ -1,0 +1,16 @@
+{
+ "id": "48-0631",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,242,788,317) Upsala universitet\n\n![text](21,359,903,486) Gustaf Adolfs donation till Upsala akademi, 31 aug. 1624.\n\n![text](184,519,720,597) Engestr. B.I.2.2.(N:o 40).\n\n![text](709,801,883,877) 089 87"
+}

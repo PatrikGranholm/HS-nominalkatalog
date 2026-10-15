@@ -1,0 +1,16 @@
+{
+ "id": "12-0014",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](24,224,261,294) E l e g i a\n\n![text](25,339,924,468) de nova moscorum invasione in Sveciam ... c. 1743.\n\n![text](87,506,637,575) Engestr. B.II.2.21.(nr 12)."
+}

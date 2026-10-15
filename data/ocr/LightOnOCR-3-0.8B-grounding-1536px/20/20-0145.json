@@ -1,0 +1,16 @@
+{
+ "id": "20-0145",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](56,127,742,217) [Holmstén, Jacob, landsfiskal]\n\n![text](55,240,853,331) Clerk, Lorentz (1653-1720) generallöjtnant\n\n![text](53,361,888,492) Intyg, att landsfiskal Jacob Holmsténs besvär försänts till statskontoret 1708\n\n![text](107,536,403,598) i: Autografsaml."
+}

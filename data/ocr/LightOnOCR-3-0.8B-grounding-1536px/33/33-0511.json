@@ -1,0 +1,16 @@
+{
+ "id": "33-0511",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,244,427,319) Nyårsdagen\n\n![text](27,362,424,427) och veckodagarne. -\n\n![text](107,471,598,541) i: Arvid Trolles Lagbok.\n\n![text](838,457,950,541) B. 4."
+}

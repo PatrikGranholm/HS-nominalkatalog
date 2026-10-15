@@ -1,0 +1,16 @@
+{
+ "id": "37-0439",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](25,118,339,177) Renard, Jules\n\n![text](29,232,205,289) Se: Draner"
+}

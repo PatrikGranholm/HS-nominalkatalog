@@ -1,0 +1,16 @@
+{
+ "id": "38-0268",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/268",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,31,922,102) X. 293 a.\n\n![text](27,252,398,318) Rinman, Carl\n\n![text](27,368,987,544) Av honom sammanställd handbok i bergsvetenskapliga, metallurgiska, ekonomiska och tekniska ämnen. Folio, marmoreradt pappband."
+}

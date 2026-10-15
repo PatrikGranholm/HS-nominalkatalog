@@ -1,0 +1,16 @@
+{
+ "id": "09-0007",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,125,938,242) D a e l i u s, Daniel (1789-1872) rektor, lektor kyrkoherde\n\n![text](46,294,566,357) Anhållan om nya böcker, 1856\n\n![text](101,414,398,471) i: Autografsaml."
+}

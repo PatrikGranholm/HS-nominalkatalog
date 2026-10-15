@@ -1,0 +1,16 @@
+{
+ "id": "49-0542",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](22,242,375,307) Vaticanio\n\n![text](22,357,999,537) satirica super deplorato orbis Christiani statu, decantata ad Columnam Marphorei Romæ 1684. Antverpiæ et Copia Rom. 1684 4:0.\n\n![text](183,587,590,652) Engestr. C.XIV.1.35.\n\n![footer](703,801,874,881) 995 67"
+}

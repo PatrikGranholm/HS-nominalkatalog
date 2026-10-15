@@ -1,0 +1,16 @@
+{
+ "id": "20-0470",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](809,25,938,94) K. 14.\n\n![text](39,166,555,233) Hvitfeldt, Arild\n\n![text](38,274,957,464) Manuskript till hans krönika om Christian II. Ex. med författarens egenhändiga rättelser och tillägg.- Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0708",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/708",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](42,133,855,207) [B o n o n i s, Olof (1589-1679) kyrkoherde]\n\n![text](41,240,932,307) Emporagrius, Erik (1606-1674) teol.prof., biskop\n\n![text](41,356,969,475) Dom över kyrkoherde Olof Bononis i Tuna och Bergs- hammars församlingar, 1 okt 1666\n\n![text](100,535,394,588) i: Autografsaml."
+}

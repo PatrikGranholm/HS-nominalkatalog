@@ -1,0 +1,16 @@
+{
+ "id": "06-1091",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1091",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](38,191,393,257) B ö h m e , Jacob\n\n![text](38,306,979,660) Tröst Skrift om fyra Complexioner, det är Undervisning i anfäkningens tid för et stedse bedröfwadt, swärmodigt och anfäktadt hierta... i: Hemlighet, Evangelii och Christendomens... 1 Vol. 4:o, slitet mörkbrunt halffr.band. - A. 460."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0143",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](53,133,983,358) Carlander, Christoffer (1759-1848) läkare Anhållan om resepass för medico-filosofie kandidaterna Algot Carlander och Emanuel Carlson 1835\n\n![text](111,411,407,466) i: Autografsaml."
+}

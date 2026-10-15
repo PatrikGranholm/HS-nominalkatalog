@@ -1,0 +1,16 @@
+{
+ "id": "15-0503",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,82,938,212) [G i l l s t r ö m], Eric Gustav (1778- ) skrivare, informator, sjöman\n\n![text](25,314,661,381) Se: Lagerbaum, Eric Gustav\n\n![text](27,431,188,494) II I 1 35"
+}

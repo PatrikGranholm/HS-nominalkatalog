@@ -1,0 +1,16 @@
+{
+ "id": "41-0559",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](0,199,901,277) +Seuerling, Carl Gottfried\n\n![text](14,369,975,444) Se Larsson, S., En Comèdiae-Direkteur i Örebro.\n\n![text](694,466,901,597) J. a. 18a."
+}

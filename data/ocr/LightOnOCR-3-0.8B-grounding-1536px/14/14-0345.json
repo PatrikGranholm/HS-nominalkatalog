@@ -1,0 +1,16 @@
+{
+ "id": "14-0345",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](39,179,637,251) F r i m u r a r e - o r d e n\n\n![text](40,292,653,368) Se: Verser till ... konungen.- = Vt. 105.\n\n![text](790,377,918,497) V 97"
+}

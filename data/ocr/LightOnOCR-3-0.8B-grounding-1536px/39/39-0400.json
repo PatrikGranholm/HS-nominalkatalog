@@ -1,0 +1,16 @@
+{
+ "id": "39-0400",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,105,290,167) Räkning\n\n![text](43,215,209,269) och mått.\n\n![text](41,330,503,389) Ahnlund, Nils, excerpter.\n\n![text](96,442,285,504) i: L 69:45"
+}

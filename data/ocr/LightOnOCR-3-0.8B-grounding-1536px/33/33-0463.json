@@ -1,0 +1,16 @@
+{
+ "id": "33-0463",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](738,57,898,127) R 58:8:3\n\n![text](90,166,729,288) N y m a n, Thure Josua (1899- ) konsthist.\n\n![text](92,347,950,406) Johan Niklas Byström, ett svenskt konstnärsöde"
+}

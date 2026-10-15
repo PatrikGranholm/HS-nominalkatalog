@@ -1,0 +1,16 @@
+{
+ "id": "30-0412",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,220,487,294) [Martin, släkten]\n\n![text](40,340,585,407) Se: Ekmarck, L.A., Brev...\n\n![text](704,397,911,468) L.19:4h-j.\n\n![text](705,481,911,548) L.19;5e-h."
+}

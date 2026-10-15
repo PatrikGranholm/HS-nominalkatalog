@@ -1,0 +1,16 @@
+{
+ "id": "27-0201",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.12,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](800,19,929,106) A. 34.\n\n![title](24,191,464,261) Legendarium\n\n![text](24,318,999,727) Ett fornsvenskt legendarium, trol. förf. omkr. år 1270 av en dominikanermunk i Skeninge (möjl. Petrus de Dacia). En fri bearbetning med tillägg av svenska legender m.m. efter Jac.de Voragine Legenda aurea. Handskrift från omkr. 1350. Gavs 1634 i juni till Johannes T. Bureus av assessor J. Henrikson (Axehjelm). Perg. 1 vol. 4:0."
+}

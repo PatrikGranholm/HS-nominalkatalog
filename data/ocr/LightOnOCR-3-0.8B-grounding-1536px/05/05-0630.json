@@ -1,0 +1,16 @@
+{
+ "id": "05-0630",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](40,188,651,264) [B o n d e, riksråd]\n\n![text](37,304,977,481) Se: Riksdagen 1738-39. Riks-Rådets m.m. gref- ve Bondes berättelse om riksdagen... * D. 867."
+}

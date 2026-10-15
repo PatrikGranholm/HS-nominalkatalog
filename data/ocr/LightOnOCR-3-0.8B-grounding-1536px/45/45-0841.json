@@ -1,0 +1,16 @@
+{
+ "id": "45-0841",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/841",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](590,72,912,140) Vp 11d:1990/91:14\n\n![text](74,182,542,247) Sundelius, Johan\n\n![text](74,300,357,355) Hon är inte här\n\n![text](72,466,927,533) Päshäfte Dramaten spelåret 1990/91. [Duplic.]\n\n![page_number](696,806,868,886) 838 57"
+}

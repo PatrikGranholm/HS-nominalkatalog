@@ -1,0 +1,16 @@
+{
+ "id": "07-0415",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](712,58,870,128) R 34:174\n\n![text](5,140,942,240) [ C e d e r b o r g h, Fredric (1784-1835), förf.]\n\n![text](40,267,511,338) Warburg, Karl (1852-1918)\n\n![text](40,328,827,401) Föreläsning vid Göteborgs högskola år 1891"
+}

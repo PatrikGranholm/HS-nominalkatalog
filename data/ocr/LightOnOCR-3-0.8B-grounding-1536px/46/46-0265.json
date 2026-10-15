@@ -1,0 +1,16 @@
+{
+ "id": "46-0265",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,250,990,321) Synnerby socken (Västergötland)\n\n![text](24,366,970,488) Nils Hernvalls Beskrivning över Synnerby finns icke på K. Biblioteket.\n\n![text](87,541,720,599) Finnes i Skara stiftsbibliotek.\n\n![page_number](705,806,877,879) C9Z 9b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0178",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](825,29,943,88) J 10:6\n\n![text](104,222,922,342) S a m k v ä m för kvinnor från olika yrkes- områden (\"Tolfterna\")\n\n![text](104,400,974,520) Namnlistor på medlemmar samt anteckningsböcker. Tolfternas medlemmar (register)."
+}

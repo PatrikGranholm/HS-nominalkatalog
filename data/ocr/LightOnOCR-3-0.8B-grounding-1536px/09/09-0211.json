@@ -1,0 +1,16 @@
+{
+ "id": "09-0211",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](94,148,985,297) Dahlgren, Ulrika Magdalena, f. von Heland (1818-1900)\n\n![text](94,343,616,405) Avskrifter på vers och prosa\n\n![text](335,517,523,574) i: L 50:10"
+}

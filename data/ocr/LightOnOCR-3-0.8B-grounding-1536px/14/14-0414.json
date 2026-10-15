@@ -1,0 +1,16 @@
+{
+ "id": "14-0414",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](755,17,961,87) i: Vt.128.\n\n![text](40,167,862,237) Frondelius, Justina, f. Elvius\n\n![text](42,284,637,349) Verser vid hennes död 1745. -"
+}

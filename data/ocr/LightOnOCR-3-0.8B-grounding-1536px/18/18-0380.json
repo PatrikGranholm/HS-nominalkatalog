@@ -1,0 +1,16 @@
+{
+ "id": "18-0380",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,22,957,94) * B. 911.\n\n![text](37,186,452,250) Hansson, Hans\n\n![text](38,288,979,484) \"Allehanda Ordninger\", innehållande myntordning, värderingar, utrustnings- och aflöningslistor m.m. från slutet af 1500-talet. -\n\n![image](464,831,536,949) black circle with vertical blue stripe"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0566",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](718,31,966,101) U. 251: 1-2.\n\n![text](27,247,870,314) Rosersbergs bibliotek\n\n![text](28,362,999,540) \"Receuille dramatique\". Förteckning öfver samlingen af Teaterpjeser vid Rosersbergs lustslot 1-2. 2 voll. 8:o."
+}

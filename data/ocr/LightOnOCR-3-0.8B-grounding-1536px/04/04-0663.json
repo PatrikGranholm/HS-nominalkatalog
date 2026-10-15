@@ -1,0 +1,16 @@
+{
+ "id": "04-0663",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/663",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,187,440,267) [ Birgitta ]\n\n![text](46,307,757,431) Angående B. Se: Rålamb. s. Fol., nr. 44,48."
+}

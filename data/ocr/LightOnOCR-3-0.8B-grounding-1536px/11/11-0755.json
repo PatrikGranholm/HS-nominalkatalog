@@ -1,0 +1,16 @@
+{
+ "id": "11-0755",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/755",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](817,19,943,92) I. 16.\n\n![text](41,166,838,234) E k s t r a n d , Carl Henrik (1803-66)\n\n![text](44,281,924,407) Collectanea till Wexiö stifts herdaminne. - Orig. 4:0."
+}

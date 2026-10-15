@@ -1,0 +1,16 @@
+{
+ "id": "43-0074",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.14,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](672,25,864,109) olim d$\\frac{2}{3}$33\n\n![text](96,137,790,209) Smirnoff, Karin, f. Strindberg\n\n![text](98,254,957,428) Anteckningar. Tillgängliga endast för kvalificerade forskare utom pärm XIX som öppnas år 2000\n\n![text](196,427,766,609) 1km öregatt i KB:s ägo nov. 1993\n\n![text](487,607,775,744) signum: SKB:SMIRNOFF/\n\n![text](701,729,922,864) 1993/301B"
+}

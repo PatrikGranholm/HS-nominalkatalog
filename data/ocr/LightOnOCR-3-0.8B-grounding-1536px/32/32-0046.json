@@ -1,0 +1,16 @@
+{
+ "id": "32-0046",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](727,30,956,86) L 178:24:15\n\n![text](51,138,829,205) Munk, Kaj (1898-1944) da. präst, förf.\n\n![text](52,256,994,314) HAN SITTER VID SMÄLTDEGELN. Pjäs i fem bilder.\n\n![text](57,372,403,434) (Duplic. pjäsex.)"
+}

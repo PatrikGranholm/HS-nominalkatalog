@@ -1,0 +1,16 @@
+{
+ "id": "17-0306",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](40,154,698,234) [ G ö t t l i n g , Anna Maria ]\n\n![text](42,268,942,402) Rättegångshandlingar mellan A.M.Göttling och direktören för Svenska theatern Ch.Langlois.\n\n![text](104,399,981,532) i: Handlingar rörande teatern, ur Svea hofrätts arkiv. - = T. 10."
+}

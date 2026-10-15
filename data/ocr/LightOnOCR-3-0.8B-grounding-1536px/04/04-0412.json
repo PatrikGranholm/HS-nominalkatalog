@@ -1,0 +1,16 @@
+{
+ "id": "04-0412",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](133,111,495,164) Bernhard av Clairvaux\n\n![text](155,167,242,231) *given*\n\n![text](133,225,632,279) se: Bernardus Claraevallensis"
+}

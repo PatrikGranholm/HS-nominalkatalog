@@ -1,0 +1,16 @@
+{
+ "id": "03-0620",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](746,43,900,115) D 310 a\n\n![text](50,239,624,306) Benzelius, Eric d.y.\n\n![text](52,352,998,587) Collegium privatum in historiam svecanam habitum Upsaliae. - Collegium i svenska historien intill 1716. - Om Theologiens nödwändighet och liuflighet. 1 bd.\n\n![text](133,637,999,821) P. frampärmens insida läses: Sum ex libris Cyriaci Catii, emptis Golnovii A° 1600, Anno 1603."
+}

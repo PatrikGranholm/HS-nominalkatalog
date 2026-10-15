@@ -1,0 +1,16 @@
+{
+ "id": "07-0794",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/794",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](637,22,885,96) i: Ep. S.47.\n\n![text](43,160,561,232) Chytraeus, David\n\n![text](40,272,656,347) Brev till Erik Sparre, 1581-98."
+}

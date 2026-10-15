@@ -1,0 +1,16 @@
+{
+ "id": "12-0626",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/626",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,111,915,175) E s t e n b e r g, Carl (1728-1815) hovrättsråd\n\n![text](40,224,950,341) Bevis och kvitto för advokaten Petter Jonas Holmberg, 1764\n\n![text](96,396,393,451) i: Autografaml."
+}

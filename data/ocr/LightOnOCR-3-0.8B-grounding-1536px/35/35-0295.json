@@ -1,0 +1,16 @@
+{
+ "id": "35-0295",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](783,31,972,107) F. h. 34.\n\n![text](27,251,668,317) Peringskiöld, Johan\n\n![text](29,368,988,603) Strödda anteckningar och notiser av arkeologiskt innehåll [ang. gravar i upländska kyrkor, vapenavritningar från Knutby, Tensta, Åkerby, Almungen m.fl.]"
+}

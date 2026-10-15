@@ -1,0 +1,16 @@
+{
+ "id": "50-0107",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](18,133,727,209) [Wellendorffer, Virgilius]\n\n![text](18,287,930,461) Se: Collijn, I., Material till Magister Virgilius Wellendorffer i Leipzig och hans svenska förbindelser.\n\n![text](296,489,469,551) U 387:8 a\n\n![text](701,802,872,879) 90L 05"
+}

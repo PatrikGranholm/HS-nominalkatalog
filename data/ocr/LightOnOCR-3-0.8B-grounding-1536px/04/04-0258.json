@@ -1,0 +1,16 @@
+{
+ "id": "04-0258",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](635,41,935,111) Vp 11e:1980/81:1\n\n![text](59,147,624,218) Bergquist, Jan (1942- )\n\n![text](60,261,248,324) DÖM SJÄLV.\n\n![text](59,381,990,448) Pjäshäfte Stadsteatern spelåret 1980/81. [Duplic.]"
+}

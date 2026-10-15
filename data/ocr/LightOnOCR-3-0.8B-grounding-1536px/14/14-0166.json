@@ -1,0 +1,16 @@
+{
+ "id": "14-0166",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](40,192,392,262) Fredrik I.\n\n![text](40,307,494,377) Artilleri-reglemente.-\n\n![text](344,393,792,464) = Rålamb. Fol., nr.72.\n\n![text](344,487,772,556) = Engestr. C.XX.8.14."
+}

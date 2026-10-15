@@ -1,0 +1,16 @@
+{
+ "id": "35-0349",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](894,86,979,147) Va 2\n\n![text](134,142,398,204) Persius,\n\n![text](134,224,940,344) Persii Lucilii Auli Flacci poete sathirarum liber ...\n\n![text](134,344,954,459) Se: Aristoteles, Aristotelis Ethicorum Libri X etc."
+}

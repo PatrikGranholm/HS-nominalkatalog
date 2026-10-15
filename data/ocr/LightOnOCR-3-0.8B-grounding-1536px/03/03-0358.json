@@ -1,0 +1,16 @@
+{
+ "id": "03-0358",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](35,224,679,294) Beda Venerabilis\n\n![text](40,348,224,404) Homilier.\n\n![text](118,397,938,465) Se: Augustinus.: De spiritu et anima....\n\n![text](690,451,816,513) A.213."
+}

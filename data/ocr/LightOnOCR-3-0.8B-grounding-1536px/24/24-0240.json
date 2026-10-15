@@ -1,0 +1,16 @@
+{
+ "id": "24-0240",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](779,27,926,101) S. 117.\n\n![title](27,192,342,256) Koralbok\n\n![text](28,311,987,490) Svensk koralbok från slutet af 1600:talet. Har tillhört en Laurentius Acharius 1729. Tvär 8:o. Perg.-bd."
+}

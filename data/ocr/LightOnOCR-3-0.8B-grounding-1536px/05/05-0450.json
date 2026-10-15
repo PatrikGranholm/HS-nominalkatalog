@@ -1,0 +1,16 @@
+{
+ "id": "05-0450",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](37,187,311,255) Bodin, J\n\n![text](37,293,959,527) Se: Strokirk, K. och Bodin, J.: Anteckningar gjorda under en resa genom Svearike, Norrland och Finland, år 1806. M. 214."
+}

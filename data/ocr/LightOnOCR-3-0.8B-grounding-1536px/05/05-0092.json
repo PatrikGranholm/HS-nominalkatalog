@@ -1,0 +1,16 @@
+{
+ "id": "05-0092",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](755,25,940,93) I. 6:1-2.\n\n![text](40,166,436,234) Bjurbäck, O\n\n![text](40,277,999,401) Biographier öfver lärde män.1-2. - Orig. 2 Vol. 4:0.\n\n![text](205,401,674,517) 1: Svenske lärde män. 2: Utländske lärde män."
+}

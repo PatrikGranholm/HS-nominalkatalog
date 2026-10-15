@@ -1,0 +1,16 @@
+{
+ "id": "01-0722",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](450,64,946,140) Hs.avd.förest[U 1 a:1-3]\n\n![text](64,277,618,350) Almquist, Johan Axel\n\n![text](61,420,209,487) D. 1-3.\n\n![text](64,506,472,572) Stockholm 1904-1912.\n\n![text](936,517,985,584) 8.\n\n![text](103,619,946,755) Interfolierat exemplar med egenh. tillägg och rättelser av författaren.\n\n![image](459,831,531,948) black circle with vertical gray line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0314",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,225,483,292) Hellstedt, Sam\n\n![text](27,334,946,469) Pro memoria [ang. skatter, acciser m.m.] dat. Österby d. 7 febr. 1752. Orig.\n\n![text](109,504,640,585) Engestr. B.II.2.30.(nr 8)."
+}

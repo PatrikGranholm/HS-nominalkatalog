@@ -1,0 +1,16 @@
+{
+ "id": "14-0391",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](53,224,608,289) Fröbelinstitut\n\n![text](53,336,994,409) Se: Setterwall, K., Släktbrev...[Jfr.realkat.]\n\n![text](701,451,908,521) L.23:3a,c."
+}

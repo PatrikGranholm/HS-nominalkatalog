@@ -1,0 +1,16 @@
+{
+ "id": "23-0264",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](525,36,883,96) Ellen Keys saml. 78\n\n![text](81,199,940,430) K e y, Ellen Karolina Sofia (1849-1926) förf:a Fotografier från Sundsholm med flera platser. Porträtt."
+}

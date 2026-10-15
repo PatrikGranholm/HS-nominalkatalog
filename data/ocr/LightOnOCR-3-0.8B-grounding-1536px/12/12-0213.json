@@ -1,0 +1,16 @@
+{
+ "id": "12-0213",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](58,132,933,235) Engeström, Erik Mattias von (1779-1835) löjtnant\n\n![text](60,272,729,333) Autografer, 3 st., 1797-1805 & odat.\n\n![text](59,390,972,504) Se: Engeström, Johan Daniel von & Engeström, Erik Mattias von, Autografer ----\n\n![image](457,809,529,935) black circular stamp with vertical white line"
+}

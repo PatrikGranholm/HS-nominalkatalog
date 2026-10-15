@@ -1,0 +1,16 @@
+{
+ "id": "07-0777",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/777",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](766,22,956,90) F.1. 7 b.\n\n![text](37,157,716,230) Christoferson, Ulf\n\n![text](35,271,942,461) Gästerijkelandz Antiquieter afrijtade uti Hr Secreteraren Joh.Hadorphii närvaro ifrån d.2 till d.19 Sept.1690."
+}

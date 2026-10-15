@@ -1,0 +1,16 @@
+{
+ "id": "40-0056",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](25,254,178,325) Saga\n\n![text](25,359,704,436) Om Erasmus Neffer. Halft ark 4:o.\n\n![text](88,481,947,604) i: Samf:s Pro fide et christianismo arkiv, 22:4."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0230",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](31,147,462,207) Norge hjälpen\n\n![text](31,289,790,348) Div. handlingar rör. Svenska Norge hjälpen\n\n![text](142,435,331,491) i: L 87:14"
+}

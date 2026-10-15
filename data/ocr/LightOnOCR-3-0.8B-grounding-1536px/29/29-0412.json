@@ -1,0 +1,16 @@
+{
+ "id": "29-0412",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](792,3,946,90) $^{\\times}$ D. 77.\n\n![text](25,281,318,351) Luth, Olof\n\n![text](25,396,991,579) Någre Stycker aff thenn Frije Konst Astronomia, opå wärth Swenske tungomåll uthsatt. Utscrefwen i Upsala Anno 1584. 1 vol. 4:0."
+}

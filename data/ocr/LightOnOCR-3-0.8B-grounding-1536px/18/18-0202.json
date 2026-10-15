@@ -1,0 +1,16 @@
+{
+ "id": "18-0202",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](811,72,922,132) L 175\n\n![text](77,157,999,296) Hammarskjöld, Carl Fredrik Theodor (1859–1884)\n\n![text](77,412,485,472) Efterlämnade papper.\n\n![text](78,498,695,556) Se förteckning i realkatalogen\n\n![text](80,582,675,640) \"Övriga arkivbildare\" Pärm 13"
+}

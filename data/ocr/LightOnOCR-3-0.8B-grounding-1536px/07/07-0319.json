@@ -1,0 +1,16 @@
+{
+ "id": "07-0319",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](1,133,453,202) +C a s s e l, Släkten\n\n![text](37,261,931,351) Se Södersteen, H., Släkten Cassel. H.c la."
+}

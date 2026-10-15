@@ -1,0 +1,16 @@
+{
+ "id": "09-0295",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](718,33,975,106) i: Vt. 128:7\n\n![text](44,157,459,231) D a l i n , Olof von\n\n![text](45,273,699,349) Grafskrift öfver Hedvig Taube. -"
+}

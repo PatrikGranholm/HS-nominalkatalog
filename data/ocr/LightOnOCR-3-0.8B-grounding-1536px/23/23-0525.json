@@ -1,0 +1,16 @@
+{
+ "id": "23-0525",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](719,11,985,74) i: Ep. L 31:10\n\n![text](37,214,943,331) Klinckowström, Axel Alexander Camille Rudolf Emanuel (1867-1936) förf.\n\n![text](37,382,958,503) \"Hjallar.\" Till Fru G[urli] L[inder]. [Odat. dikt; bl.a. om Hjalmar Söderbergs \"Doktor Glas\".]"
+}

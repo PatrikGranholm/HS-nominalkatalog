@@ -1,0 +1,16 @@
+{
+ "id": "08-0597",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](492,28,962,93) i: V.o.49:Götiska förb.\n\n![text](44,197,842,269) [C r u s e n s t o l p e ,Magnus Jacob]\n\n![text](42,316,927,434) Förbunds brev för M.J.Cruenstolpe i Götiska förbundet,dat.1816.-"
+}

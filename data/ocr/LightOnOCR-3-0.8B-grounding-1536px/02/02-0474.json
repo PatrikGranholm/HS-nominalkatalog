@@ -1,0 +1,16 @@
+{
+ "id": "02-0474",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](774,46,938,112) I.a. 21.\n\n![text](42,217,657,292) Armfelt, Gustaf Mauritz\n\n![text](42,333,776,402) Memoirer 1792-1794. - 1 Vol. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0550",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,244,994,316) Lantingshausen, Jacob Albrekt von\n\n![text](27,360,437,428) Rapport 2 nov. 1759.\n\n![text](211,471,800,541) Engestr. B.II.2.30. (N:o 53)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0421",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](166,259,722,331) Aringsås socken, Kronob.län.\n\n![text](166,374,455,442) F.h.8. avd.27."
+}

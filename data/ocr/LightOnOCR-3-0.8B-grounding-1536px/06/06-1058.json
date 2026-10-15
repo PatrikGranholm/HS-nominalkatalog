@@ -1,0 +1,16 @@
+{
+ "id": "06-1058",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1058",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](203,292,772,352) Bällefors socken, Skarab.län.\n\n![text](203,403,488,466) F.h.9. avd.12."
+}

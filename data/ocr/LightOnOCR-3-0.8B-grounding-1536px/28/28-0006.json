@@ -1,0 +1,16 @@
+{
+ "id": "28-0006",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,19,946,100) A. 178.\n\n![text](24,244,501,309) Liber cantus\n\n![text](22,364,924,494) Handskrift från 1400-t. innehållande hymner, psalmer m.m. Perg. 1 vol. folio."
+}

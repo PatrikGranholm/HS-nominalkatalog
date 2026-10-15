@@ -1,0 +1,16 @@
+{
+ "id": "09-0151",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](742,61,938,123) M 171 a 30\n\n![text](98,227,861,348) Dahlgren, Erik Wilhelm (1848-1934) riksbibli:ie\n\n![text](101,407,905,524) Biografi över fil. mag. Olof Magnus Sundbom samt Sundbomska fondens räkenskaper."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0602",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](801,23,951,101) B. 599.\n\n![text](29,251,387,321) Skråväsen\n\n![text](31,362,725,431) Guldsmedernas Skrå och Handlingar."
+}

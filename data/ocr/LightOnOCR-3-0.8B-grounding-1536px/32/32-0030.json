@@ -1,0 +1,16 @@
+{
+ "id": "32-0030",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](572,72,992,138) Engestr. Osign. 13 b\n\n![text](37,202,999,337) M u n c k, Adolf Fredrik, Hovstallmästare, Grev f. 1749, d. 1831.\n\n![text](37,374,970,616) Berättelse angående Gustaf III och Drottning Sofia Magdalena, dat. den 22 maj 1779, 1 vol., fol., (5), 22 bl."
+}

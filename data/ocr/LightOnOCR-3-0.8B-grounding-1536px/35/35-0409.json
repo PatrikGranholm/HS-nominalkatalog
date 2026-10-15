@@ -1,0 +1,16 @@
+{
+ "id": "35-0409",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](35,124,407,193) [P e t e r s, Peter]\n\n![text](33,239,778,301) Fleming, Jöran (1628-1667) rikskammarråd\n\n![text](33,357,944,417) Kontrakt mellan J. Fleming och Peter Peters, 1666\n\n![text](89,472,385,526) i: Autografsaml."
+}

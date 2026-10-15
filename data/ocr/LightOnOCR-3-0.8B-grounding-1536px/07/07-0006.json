@@ -1,0 +1,16 @@
+{
+ "id": "07-0006",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](46,145,241,212) Cadix\n\n![text](48,244,911,381) Se: Angerstein, R. R.: Om handeln på Cadix i: X.948:1-2."
+}

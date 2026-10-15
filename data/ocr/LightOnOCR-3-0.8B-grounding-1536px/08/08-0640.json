@@ -1,0 +1,16 @@
+{
+ "id": "08-0640",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](16,117,775,187) Cygnaeus, Zachris (1733-1809), biskop\n\n![text](17,232,996,357) Intyg om nattvardsgång, dat. 30/5 1791, för \"huushållerskan Maria Palatz af 24 års ålder...\"\n\n![text](122,468,836,527) Autografsamlingen: Cygnaeus, d.ä., Zachris."
+}

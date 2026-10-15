@@ -1,0 +1,16 @@
+{
+ "id": "02-0138",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](38,209,737,282) Anecdotes de Suède.\n\n![text](40,333,900,513) Olof Palmes interfolierade och med anteckningar försedda ex. av denna skrift finnes numera på Upsala Universitsbibliotek."
+}

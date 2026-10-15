@@ -1,0 +1,16 @@
+{
+ "id": "06-0831",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/831",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](35,161,592,243) Bunyan, John (1628-88)\n\n![text](38,277,977,407) Se: Ekbohrn, C.M., Dikter m.m. 10. Företal (till Bunyans resa), [Av E?] V.f.91 a: 10."
+}

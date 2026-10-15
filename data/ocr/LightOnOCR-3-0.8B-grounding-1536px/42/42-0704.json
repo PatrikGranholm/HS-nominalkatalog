@@ -1,0 +1,16 @@
+{
+ "id": "42-0704",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/704",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](51,122,385,192) [S k å r e, Håkan]\n\n![text](47,237,740,304) Broman, Carl (1703-1784) landshövding\n\n![text](47,354,999,476) Ørder om leverans för soldaterna Jöns Rijnström, H Håkan Skåre, Lars Rosenquist, Olof Granbeck 1753\n\n![text](105,530,401,584) i: Autografsaml."
+}

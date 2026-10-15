@@ -1,0 +1,16 @@
+{
+ "id": "06-0250",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.71,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](209,258,640,327) Breds socken, Ups. län.\n\n![text](209,369,457,437) F.h.4: XXII."
+}

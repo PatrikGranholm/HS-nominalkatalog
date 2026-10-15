@@ -1,0 +1,16 @@
+{
+ "id": "37-0196",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,259,614,327) Ramsta socken, Ups.län.\n\n![text](162,369,451,440) F.h.2:259-262."
+}

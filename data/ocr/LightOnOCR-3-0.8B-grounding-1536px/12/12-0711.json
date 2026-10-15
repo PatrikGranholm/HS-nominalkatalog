@@ -1,0 +1,16 @@
+{
+ "id": "12-0711",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](769,7,959,80) * A. 450.\n\n![text](37,162,346,227) Exempel.\n\n![text](37,272,962,451) Ett exempel at bevisa det den sunde politiken är och bör vara grundad uti religionen. - 4:0. 12 s."
+}

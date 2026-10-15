@@ -1,0 +1,16 @@
+{
+ "id": "10-0226",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](60,137,562,240) Drissel, Johan Daniel rektor\n\n![text](60,299,214,359) Autograf\n\n![text](116,414,413,471) i: Autografsaml.\n\n![text](724,139,967,206) prof. i jur.,"
+}

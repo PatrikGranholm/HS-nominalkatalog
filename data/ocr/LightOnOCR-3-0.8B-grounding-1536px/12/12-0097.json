@@ -1,0 +1,16 @@
+{
+ "id": "12-0097",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](784,31,923,94) L 51:26\n\n![text](31,194,830,317) Elmqvist, Gustaf Henning (1871-1933) ämbetsman, socialpolitiker\n\n![text](33,374,979,490) Papper rörande Kungl. Gymnastiska centralinstitutet 1927-1930."
+}

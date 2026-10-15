@@ -1,0 +1,16 @@
+{
+ "id": "01-0443",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](594,74,900,137) Vp11e:1995/96:1\n\n![text](104,244,780,312) Ahlfors, Bengt (1937- )\n\n![text](106,334,999,396) STULEN LYCKA. Text och musik: Bengt Ahlfors.\n\n![text](105,444,818,514) Duplic. pjäsex. (Se Realkatalogen!)"
+}

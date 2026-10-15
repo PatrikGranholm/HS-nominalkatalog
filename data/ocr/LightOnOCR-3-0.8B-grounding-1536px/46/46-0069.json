@@ -1,0 +1,16 @@
+{
+ "id": "46-0069",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](759,15,966,101) i: $^{\\times}$ D. 944.\n\n![text](25,247,522,318) Swedenborg, Em\n\n![text](25,357,987,487) Ödmjukt memorial angående växelkurserna 14 nov. 1760. 9 bl.\n\n![page_number](716,798,887,876) 890 9b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0650",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/650",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,24,948,102) B. 321.\n\n![text](28,249,482,317) S k y t t e , Johannes\n\n![text](27,351,988,427) Explicatio Juris Civilis dictata a J. S. 1608."
+}

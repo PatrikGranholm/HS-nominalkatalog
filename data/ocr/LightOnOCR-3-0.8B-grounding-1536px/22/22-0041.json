@@ -1,0 +1,16 @@
+{
+ "id": "22-0041",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,48,879,118) A 120\n\n![title](29,233,839,306) Jungfru Mariasklagan\n\n![text](29,345,981,687) Marias klagan vid korset. (Fragment av en runhandskrift.) 6 bl.fr.förra hälften av 1400-talet.(?) Utg.av bl.a.J.Peringsköld (under tit.: Fragmentum runico-papisticum, seu Soliloquium Deiparae Virginis querulum, circa passionem Domini). 1 bd. 12:0."
+}

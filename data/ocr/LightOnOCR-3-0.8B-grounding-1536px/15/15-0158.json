@@ -1,0 +1,16 @@
+{
+ "id": "15-0158",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](79,107,952,227) Gavelius, Nils (1663-1734) lagman, adlad Adelstierna\n\n![text](80,281,471,341) Se: Adelstierna, Nils"
+}

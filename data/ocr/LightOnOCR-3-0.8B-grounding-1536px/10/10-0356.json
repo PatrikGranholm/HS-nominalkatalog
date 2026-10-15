@@ -1,0 +1,16 @@
+{
+ "id": "10-0356",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](633,17,936,83) Vp 11e:1989/90:3\n\n![text](57,130,452,188) Dumas, Alexandre\n\n![text](56,240,881,361) KEAN. Bearb.: Jean-Paul Sartre. Övers.: Stig Ahlgren.\n\n![text](56,414,985,536) Pjäshäfte Stockholms Stadsteater spelåret 1989/90. [Duplic.]"
+}

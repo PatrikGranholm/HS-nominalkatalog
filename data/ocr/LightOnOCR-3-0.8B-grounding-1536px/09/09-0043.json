@@ -1,0 +1,16 @@
+{
+ "id": "09-0043",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](725,18,970,90) i: V.s. 143.\n\n![text](31,197,429,263) Dahlberg, E\n\n![text](29,309,953,433) Gref Dahlbergs oration wedh Pernousche Academiens Inauguration. -"
+}

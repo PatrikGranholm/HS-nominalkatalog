@@ -1,0 +1,16 @@
+{
+ "id": "15-0141",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](30,116,351,172) Garverier\n\n![text](32,229,362,284) och läderfabriker.\n\n![text](31,344,492,402) Ahnlund, Nils, excerpter.\n\n![text](86,457,275,519) i: L 69:40"
+}

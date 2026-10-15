@@ -1,0 +1,16 @@
+{
+ "id": "31-0333",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](18,224,479,332) [Minten, släkten]\n\n![text](29,356,988,488) Se: Hagman, E., Släktanteckningar och genealogier. H. 15 a."
+}

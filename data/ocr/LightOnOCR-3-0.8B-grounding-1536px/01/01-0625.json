@@ -1,0 +1,16 @@
+{
+ "id": "01-0625",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](844,36,969,102) I.x.2.\n\n![text](31,231,690,294) Almanacks - anteckningar\n\n![text](31,344,949,472) 1653-55 af en hos riksrådet Frih. Herman Fleming till Willnäs i tjänst varande person.\n\n![text](155,471,379,533) Orig. 1220."
+}

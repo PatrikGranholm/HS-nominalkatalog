@@ -1,0 +1,16 @@
+{
+ "id": "13-0475",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/475",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,106,756,172) F i t i n g h o f f, Laura (1848-1908)\n\n![text](53,225,556,284) Oidentifierade brev, recept\n\n![text](125,369,272,431) L 53:14."
+}

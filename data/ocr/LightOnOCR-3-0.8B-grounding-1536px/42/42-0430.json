@@ -1,0 +1,16 @@
+{
+ "id": "42-0430",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,29,968,101) Vs. 117.\n\n![text](27,248,546,314) Skaldestycken\n\n![text](27,361,951,488) samlade af Carl R. P. v. Stockenström, Köping 1831 & 1832. 8:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0590",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](30,127,509,199) [R o s s, Maria Christina]\n\n![text](27,236,993,353) Essen, Reinhold Wilhelm von (1669-1732) generalmajor landshövding\n\n![text](23,408,954,702) Resepass för fru Margareta Curnovia Ross och Maria Christina Ross, fru Rebecka Kreidler, fru Helena Mikelsdotter, skepparen Johan Wikare, styrman Anders Kållare, båtsmännen Matts Tomasson, Anders Simonsson och Olof Johansson 1725\n\n![text](77,750,373,806) i: Autografsaml."
+}

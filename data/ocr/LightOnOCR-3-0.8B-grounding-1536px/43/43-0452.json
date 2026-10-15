@@ -1,0 +1,16 @@
+{
+ "id": "43-0452",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,244,455,322) Spöring, H. D.\n\n![text](27,357,998,547) Se: Hoffmann, Fr.: Medicus sui ipsius. Öfvers. af H.D.S.- Smnb.m. Caroli Linnæi Collegium om djuren. X. 626.\n\n![text](703,804,872,882) 43 451"
+}

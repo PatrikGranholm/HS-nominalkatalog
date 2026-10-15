@@ -1,0 +1,16 @@
+{
+ "id": "05-0884",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/884",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](768,47,961,119) M. 196 a.\n\n![text](38,171,312,237) Boxholm\n\n![text](40,285,985,404) Omtalas i Chr.Charl.Mörners Reseskrifn.över en Resa...1790."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0088",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](740,17,970,99) U. 124:1-4.\n\n![text](27,247,711,319) Kungl. biblioteket\n\n![text](29,371,966,494) Realkatalog över Kungl. biblioteket 1720-1730. 4 volymer."
+}

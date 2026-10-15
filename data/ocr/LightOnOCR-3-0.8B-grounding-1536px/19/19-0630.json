@@ -1,0 +1,16 @@
+{
+ "id": "19-0630",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,25,950,95) i: Vu. 1.\n\n![text](48,172,362,239) Historia\n\n![text](48,287,990,467) Troyana compilata a Ghidone de Calumpna messa- na. Bl.1-86. ( Hs. från medlet och senare hälften av 1400-talet.)-"
+}

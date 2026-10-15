@@ -1,0 +1,16 @@
+{
+ "id": "14-0006",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](791,27,962,102) F.e. 18.\n\n![text](40,165,398,347) Fragmenta Historica. -"
+}

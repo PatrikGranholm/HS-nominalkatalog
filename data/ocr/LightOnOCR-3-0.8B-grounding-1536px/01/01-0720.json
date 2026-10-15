@@ -1,0 +1,16 @@
+{
+ "id": "01-0720",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.66,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](792,64,901,123) L 175\n\n![text](79,147,980,207) A l m q u i s t, Fridolf Wilhelm (1859-1931)\n\n![text](427,229,574,292) Civ ing\n\n![text](80,387,487,452) Efterlämnade papper.\n\n![text](80,474,716,537) Se förteckning i realkatalogen\n\n![text](82,559,676,619) \"Övriga arkivbildare\" Pärm 13"
+}

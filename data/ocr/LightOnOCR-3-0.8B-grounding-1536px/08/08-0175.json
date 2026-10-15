@@ -1,0 +1,16 @@
+{
+ "id": "08-0175",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](755,42,903,111) S. 227.\n\n![title](48,177,400,244) C o l l e c t i o\n\n![text](44,294,944,527) Motettorum quinque vocum, primi-octavi toni. Quintus. (Obs! de övriga stämmorna saknas i KB.) Hs. troligen från Belgien.1566. - 1 Vol.avl. 4:0."
+}

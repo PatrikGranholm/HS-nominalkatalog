@@ -1,0 +1,16 @@
+{
+ "id": "37-0201",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.17,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](161,201,777,271) Ramunde boda socken, Örebro län.\n\n![text](164,318,472,383) F.h.6. avd.III."
+}

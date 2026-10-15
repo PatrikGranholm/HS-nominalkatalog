@@ -1,0 +1,16 @@
+{
+ "id": "30-0067",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/67",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](118,152,567,209) Magnusson, Lacke\n\n![text](119,262,902,379) Billgren, Jean & Magnusson, Lacke. Herr de Sades dröm. En vision om visionen.\n\n![text](580,516,884,583) Vp 11d:1976/77:2\n\n![text](118,648,920,714) Pjäshäfte Dramaten spelåret 1976/77. [Dupl.]\n\n![image](463,822,534,939) black circle with vertical white line"
+}

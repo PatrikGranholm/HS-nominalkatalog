@@ -1,0 +1,16 @@
+{
+ "id": "31-0083",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](51,81,937,157) [M e l k e r s s o n, Abraham ( -1597) fogde]\n\n![text](50,206,511,266) Ahnlund, Nils, excerpter.\n\n![text](106,318,313,380) i: L 69:128"
+}

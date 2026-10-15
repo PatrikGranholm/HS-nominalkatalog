@@ -1,0 +1,16 @@
+{
+ "id": "33-0479",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,242,383,317) N y r é n , Matts\n\n![text](29,352,990,430) Se: Poemer till Gustaf III:s ära ... Vt. 81."
+}

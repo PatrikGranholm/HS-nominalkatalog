@@ -1,0 +1,16 @@
+{
+ "id": "06-0252",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,192,964,311) [B r e d a , C F von, f.1759, d.1818. målare]\n\n![text](47,348,968,581) Biografiska uppgifter om B- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. I. 52."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0385",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](7,219,158,284) + R o m\n\n![text](64,397,992,567) Vatikanarkivet. Se: Handskriftsprov från ... Vatikanens arkiv. *efter A. 247 :Vatikanen."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0113",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](798,17,972,100) I. o. 4.\n\n![text](27,244,999,318) O l s s o n , Anders ( +1566), Juris D:r,Legat\n\n![text](27,364,933,487) Anteckningsbok under vistelsen vid utländska universitet 1546 ff. Orig. 8:o.\n\n![text](97,552,747,628) Även MfH 293 (neg.), MfH 294 (pos.)"
+}

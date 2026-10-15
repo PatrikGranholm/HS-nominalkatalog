@@ -1,0 +1,16 @@
+{
+ "id": "44-0524",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,251,382,316) Stockholm\n\n![text](29,367,253,430) Storkyrkan.\n\n![text](68,477,972,609) Se: Peringskiöld, J., Stockholms stadz Storkyrkia ...\n\n![text](150,588,998,712) i: Peringskiöld, J., Monumenta Sveo-Gothorum 10,31 o.följ. F. h. 10.\n\n![text](705,801,874,874) 44 527"
+}

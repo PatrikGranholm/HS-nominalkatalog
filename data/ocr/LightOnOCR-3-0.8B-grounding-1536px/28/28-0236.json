@@ -1,0 +1,16 @@
+{
+ "id": "28-0236",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![page_number](779,91,890,151) Y 117\n\n![text](64,202,906,321) L il l i e s p a r r e, Olof ( -1673) överste\n\n![text](51,384,216,440) Stambok"
+}

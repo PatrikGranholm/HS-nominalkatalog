@@ -1,0 +1,16 @@
+{
+ "id": "06-0581",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](785,17,912,86) A.957.\n\n![text](34,192,611,257) B r o m a n , Fredrik Conrad\n\n![text](35,291,997,488) Anteckningar i den Svenska kyrkohistorien.St.1.* Stockholm 1782.- 8:o.- Interfolieradt med egenhändiga tillägg af Broman."
+}

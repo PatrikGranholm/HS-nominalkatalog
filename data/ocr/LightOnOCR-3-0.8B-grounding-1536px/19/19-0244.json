@@ -1,0 +1,16 @@
+{
+ "id": "19-0244",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,179,677,242) Heinrich von St. Gallen\n\n![text](40,290,990,476) Traktat över Kristi lidande, på lågtyska från Östersjöprovinserna, från 1400-talet. - 4 bl., Perg., 8:0. = Vu.85:6."
+}

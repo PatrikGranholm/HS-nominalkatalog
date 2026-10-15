@@ -1,0 +1,16 @@
+{
+ "id": "33-0491",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/491",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](614,54,831,120) I s 11:6:66\n\n![text](41,134,976,264) [ N y s t r ö m, Axel, Eva Sophia, Carin (g. Scho- lander) ]\n\n![text](76,321,287,379) Fotografier"
+}

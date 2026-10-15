@@ -1,0 +1,16 @@
+{
+ "id": "32-0076",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](701,39,960,122) V.p. 11 b 36\n\n![text](62,232,258,294) Muren\n\n![text](61,387,950,464) kring privatlifvet. Komedi i l akt af\n\n![text](64,484,188,549) X.Y.Z.\n\n![text](64,567,289,639) 1870-talet.\n\n![text](940,548,1000,614) 8:0"
+}

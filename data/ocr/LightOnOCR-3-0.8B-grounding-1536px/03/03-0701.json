@@ -1,0 +1,16 @@
+{
+ "id": "03-0701",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,204,738,274) Benzelierna, Gustaf\n\n![text](40,315,898,446) Anteckningar som censor librorum jan.1737-febr. 1746. - 3 Vol. 4:o. Orig.\n\n![text](205,489,674,561) = Engestr. C.V.1.11-13."
+}

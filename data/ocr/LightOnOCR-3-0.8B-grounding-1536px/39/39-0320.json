@@ -1,0 +1,16 @@
+{
+ "id": "39-0320",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](29,237,994,364) [R å l a m b , Anna Åkesdotter, f. Stålarm (1618-66)]\n\n![text](27,354,975,539) Personalia öfver sahl. ... fru Anna Åkesdotter Ståhlarm, [g.m. presidenten friherre Claes Rålamb]. Afskr. St. 4:o. sid. 203-219.\n\n![text](233,577,642,651) Rålamb. Fol. N:o 41."
+}

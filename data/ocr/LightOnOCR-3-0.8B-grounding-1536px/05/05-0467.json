@@ -1,0 +1,16 @@
+{
+ "id": "05-0467",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](529,63,836,127) Vp11e:1998/99:5\n\n![text](100,241,448,297) Boer, Lodewijk de\n\n![text](101,353,651,409) I minne. Övers.: Per Holmer\n\n![text](101,641,979,707) Pjäshäfte Stockholms Stadsteater. (Duplic.)\n\n![image](474,827,547,944) circular black stamp with vertical white line"
+}

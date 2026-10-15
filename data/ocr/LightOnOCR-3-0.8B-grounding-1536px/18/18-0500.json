@@ -1,0 +1,16 @@
+{
+ "id": "18-0500",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,170,535,240) H a y d n , Franz Joseph\n\n![text](37,283,961,357) Se: Sångstycken, Samlingar av ... = S. 169."
+}

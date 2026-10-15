@@ -1,0 +1,16 @@
+{
+ "id": "02-0024",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](42,162,842,237) [ A n c a r s t r ö m , Jacob Johan ]\n\n![text](35,279,900,458) Se : Protokoll, Kgl.Svea hofrätts, d. 11 april 1792 i undersökningsmålet rör. Gust.III:s mord. - Fol. 23 bl.\n\n![image](468,828,540,950) black circle with vertical white line inside"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0402",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](67,106,392,179) Ödesbölen\n\n![text](67,224,532,294) Ahnlund, Nils, excerpter.\n\n![text](124,341,313,407) i: L 69:49\n\n![page_number](692,814,866,893) 402 52"
+}

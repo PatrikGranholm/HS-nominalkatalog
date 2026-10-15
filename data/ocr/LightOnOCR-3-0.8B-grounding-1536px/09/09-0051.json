@@ -1,0 +1,16 @@
+{
+ "id": "09-0051",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](51,101,740,161) Dahlberg, Folke (1912-1966), förf.\n\n![text](51,269,740,328) Manuskript till *Ur Eldorado*, 5 bl.\n\n![text](114,440,521,496) i: Acc. nr 2002/41:2"
+}

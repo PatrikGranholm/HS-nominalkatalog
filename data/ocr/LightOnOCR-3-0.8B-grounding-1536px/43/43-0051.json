@@ -1,0 +1,16 @@
+{
+ "id": "43-0051",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](500,75,829,133) Vp11e:1997/98;14\n\n![text](88,188,460,247) S m e d s , Barbro\n\n![text](87,301,968,419) FARAN AV ATT BO PÅ NEDRE BOTTEN. Pjäshäfte (duplic.) Stockholms Stadsteater.\n\n![text](88,478,435,536) Se realkatalogen!\n\n![page_number](703,803,874,875) 050 43"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0444",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](207,221,496,290) Spånga socken.\n\n![text](206,341,372,401) Runsten.\n\n![text](204,444,616,518) F.b.18. sid.353-354.\n\n![text](703,807,875,881) $\\text{Ebb} \\quad \\text{Eb}$"
+}

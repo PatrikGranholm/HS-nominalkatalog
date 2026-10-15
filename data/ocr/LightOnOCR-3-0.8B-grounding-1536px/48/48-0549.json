@@ -1,0 +1,16 @@
+{
+ "id": "48-0549",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.46,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](150,196,481,264) Unnaryds socken,\n\n![text](150,306,518,374) Se: Södra Unnaryd.\n\n![text](705,801,876,879) 48 548"
+}

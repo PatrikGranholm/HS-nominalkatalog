@@ -1,0 +1,16 @@
+{
+ "id": "09-0544",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](133,140,712,267) [ D e f o e, Daniel (1660-1731) Eng. förf. ]\n\n![text](131,435,807,554) E k, Emy. Excerpter och anteckningar i: L 147:25"
+}

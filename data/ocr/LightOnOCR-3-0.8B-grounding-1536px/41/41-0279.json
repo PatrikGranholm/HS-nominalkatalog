@@ -1,0 +1,16 @@
+{
+ "id": "41-0279",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/279",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 17.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](33,133,999,204) Cod. Schürer von Waldheim\n\n![table](31,150,999,957) <table>\n  <tr>\n    <td>40</td>\n    <td>48 = D.128956</td>\n    <td>63</td>\n    <td>71 = B.764</td>\n  </tr>\n  <tr>\n    <td>41</td>\n    <td>49</td>\n    <td>57</td>\n    <td>64 = D.1411 72</td>\n  </tr>\n  <tr>\n    <td>42</td>\n    <td>50 = x.89</td>\n    <td>58 = D.1474</td>\n    <td>65</td>\n    <td>73</td>\n  </tr>\n  <tr>\n    <td>43 = D.1337</td>\n    <td>51 = B719:1</td>\n    <td>59 = x.101</td>\n    <td>66</td>\n    <td>74 = B.400</td>\n  </tr>\n  <tr>\n    <td>44 = D.1339</td>\n    <td>52 = B719:4</td>\n    <td>60 = D.549</td>\n    <td>67</td>\n    <td>75 = D.441</td>\n  </tr>\n  <tr>\n    <td>45 = A.908</td>\n    <td>53 = B719:5</td>\n    <td>61</td>\n    <td>68</td>\n    <td>76</td>\n  </tr>\n  <tr>\n    <td>46 = B.723</td>\n    <td>54 = B719:2</td>\n    <td>62</td>\n    <td>69 = B.124</td>\n    <td>77 = B946</td>\n  </tr>\n  <tr>\n    <td>47 = D.1361</td>\n    <td>55 = B719:3</td>\n    <td></td>\n    <td>70 = B.219a</td>\n    <td>78 = D148</td>\n  </tr>\n</table>"
+}

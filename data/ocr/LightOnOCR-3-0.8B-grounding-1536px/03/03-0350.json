@@ -1,0 +1,16 @@
+{
+ "id": "03-0350",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](55,138,483,209) [B e c k m a n, Petter]\n\n![text](55,240,874,312) Cronstedt, Jonas (1711-1778) generallöjtnant\n\n![text](54,357,743,424) Resetillstånd för Petter Beckman 1755\n\n![text](111,473,407,530) i: Autografsaml."
+}

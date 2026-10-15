@@ -1,0 +1,16 @@
+{
+ "id": "06-0522",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,24,970,101) F.e. 23.\n\n![text](46,158,525,234) Broeman, N R\n\n![text](44,271,964,463) Berättelse om åtskilliga Ålderdoms lemningar, i anledning af den på befalning förrättade Resan til Helsingland 1763."
+}

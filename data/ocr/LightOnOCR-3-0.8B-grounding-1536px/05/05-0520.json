@@ -1,0 +1,16 @@
+{
+ "id": "05-0520",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](703,34,916,110) i: M. 37:4.\n\n![text](37,204,351,272) Bohuslän\n\n![text](37,321,857,448) Anteckningar om Bohuslän i allmänhet och Kongelf."
+}

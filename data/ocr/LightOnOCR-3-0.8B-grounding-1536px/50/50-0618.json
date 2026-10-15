@@ -1,0 +1,16 @@
+{
+ "id": "50-0618",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/618",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](700,16,950,92) i: Vt. 128.\n\n![text](22,237,605,429) Wieselgren, Harald Verser till ingenjör Åbom.\n\n![text](698,803,872,884) 919 05"
+}

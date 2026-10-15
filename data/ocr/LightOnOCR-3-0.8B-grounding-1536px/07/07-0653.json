@@ -1,0 +1,16 @@
+{
+ "id": "07-0653",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/653",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.09,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](46,31,97,109) 1.\n\n![text](50,152,344,232) [C e n s u r ]\n\n![text](48,274,935,401) Se: Benzelstjerna, G.: Anteckningar ,Journal såsom censor librorum 1737-40,41-44.-\n\n![text](292,424,768,496) = Engestr. C.V.1.11,12.\n\n![text](66,529,957,655) \": Handlingar rörande tryckfriheten, censor och förbudna böcker. = U. 77."
+}

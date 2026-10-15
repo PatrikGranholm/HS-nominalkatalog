@@ -1,0 +1,16 @@
+{
+ "id": "40-0460",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.49,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](742,24,948,101) i: U. 373.\n\n![text](27,240,990,424) Schefferus, Ivo, sekreterare i Bergskollegium. Catalogus Libror[um] I. Sch. 1713. Fol. 7 blad."
+}

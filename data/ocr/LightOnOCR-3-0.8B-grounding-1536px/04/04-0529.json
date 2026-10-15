@@ -1,0 +1,16 @@
+{
+ "id": "04-0529",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](38,217,287,285) Bibeln.\n\n![text](40,331,964,568) Den s.k. \"Luther-Bibeln\" är numera signerad A. 776. Den har emellertid intet med Luther att skaffa utan härrör från någon reformatoriskt intresserad samtida till honom."
+}

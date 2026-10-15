@@ -1,0 +1,16 @@
+{
+ "id": "14-0762",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/762",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![page_number](731,96,833,164) A 109\n\n![text](86,257,862,492) Förklaring över de tio budorden. Med järtecken och mirakler. Perg. 1400-talet."
+}

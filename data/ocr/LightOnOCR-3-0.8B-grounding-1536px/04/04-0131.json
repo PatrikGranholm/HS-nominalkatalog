@@ -1,0 +1,16 @@
+{
+ "id": "04-0131",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,224,974,354) Bergholtz, Alfred Georg, f.1832; d. 1907, kyrkoh.i Vrigstad\n\n![text](27,402,966,700) Predikningar av kyrkoherde A.G.Bergholtz i Vrigstad, Växjö stift, och dennes företrädare där, 1830-talet och senare. 2 vol. 4:0, 1 vol. fol. (Besiktningsprot. för eckl. boställen i Holkatorp)."
+}

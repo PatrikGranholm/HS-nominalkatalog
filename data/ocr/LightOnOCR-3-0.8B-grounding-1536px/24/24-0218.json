@@ -1,0 +1,16 @@
+{
+ "id": "24-0218",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](164,257,781,334) Konungsunds socken, Österg.län.\n\n![text](164,371,455,443) F.h.7. avd.14."
+}

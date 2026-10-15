@@ -1,0 +1,16 @@
+{
+ "id": "21-0626",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/626",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](54,170,814,297) Jonzon, Bengt Ivar Johannes (1888-biskop\n\n![text](54,318,720,379) manuskript \"Predikan av i dag\" odat.\n\n![text](130,404,300,465) i: L 52:6"
+}

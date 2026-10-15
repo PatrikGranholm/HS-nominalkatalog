@@ -1,0 +1,16 @@
+{
+ "id": "17-0131",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![list](12,225,337,292)\n+ G y l t a, Göran\n\n![text](55,404,925,464) Kurze Chronika der Könige in Schweden ... bis 1512.\n\n![text](57,524,499,577) Se: Andersson, Kristofer."
+}

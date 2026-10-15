@@ -1,0 +1,16 @@
+{
+ "id": "05-0855",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/855",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](51,112,942,221) Bouchardon, Jaques-Philippe (1711-1753) bildhuggare\n\n![text](54,280,964,338) Anhållan om resepass för målaren Reinhold Schvilb\n\n![text](111,399,406,452) i: Autografsaml."
+}

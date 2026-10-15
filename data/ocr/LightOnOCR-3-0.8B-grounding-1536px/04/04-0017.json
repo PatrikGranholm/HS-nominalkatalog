@@ -1,0 +1,16 @@
+{
+ "id": "04-0017",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,111,335,182) [B e r g, Hans]\n\n![text](54,225,906,291) Clo, Jacob (1621-1700) sekr., underståthållare\n\n![text](52,341,555,405) Resepass för Hans Berg 1696\n\n![text](111,460,405,515) i: Autografsaml'"
+}

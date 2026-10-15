@@ -1,0 +1,16 @@
+{
+ "id": "02-0109",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](722,0,916,77) i: M.37:4\n\n![text](27,224,729,292) Andersson, Nils, i Söderby\n\n![text](27,337,999,522) Berättelse om Lulå sochn och thes fiske samt annan lägenhet, om Lulå träsk och åå. Afskrift från 1700-talet. 4:0. 5 s.\n\n![image](467,828,538,948) black circular icon with vertical gray line"
+}

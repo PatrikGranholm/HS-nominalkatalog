@@ -1,0 +1,16 @@
+{
+ "id": "31-0755",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/755",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  921
+ ],
+ "text": "![header](757,29,945,106) I. m. 25.\n\n![text](25,244,944,431) Mozelius, Fredrik (1730-82), Lagman Biographie uppsatt af honom sjelf. Afskr. 4:0."
+}

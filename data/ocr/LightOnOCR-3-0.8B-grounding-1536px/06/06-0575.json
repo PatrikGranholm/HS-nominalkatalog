@@ -1,0 +1,16 @@
+{
+ "id": "06-0575",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/575",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.62,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,137,879,207) B r o m a n, Catharina g. Lagerbom (1675-1728)\n\n![text](29,254,458,311) Se: Lagerbom, Catharina"
+}

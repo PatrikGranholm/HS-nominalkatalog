@@ -1,0 +1,16 @@
+{
+ "id": "36-0145",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](740,27,929,103) $\\times$ D. 1081.\n\n![text](28,247,750,312) P l a t e n , Baltzar Bogislaus von\n\n![text](28,362,988,544) Ur v.P- s efterlemnade papper. Handlingar och uppsatser rörande Sveriges och Norges historia. 1809-29."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0040",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](31,192,448,262) Y x k u l l, Didrich\n\n![text](31,361,664,436) Se: Fastebrev ... B. 500 a: 15.\n\n![page_number](698,812,870,887) 040 25"
+}

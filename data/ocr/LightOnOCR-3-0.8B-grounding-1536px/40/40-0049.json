@@ -1,0 +1,16 @@
+{
+ "id": "40-0049",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](805,19,968,94) $^{\\text{xB.}}$ 602.\n\n![text](27,247,750,309) Sadelmakareämbetet\n\n![text](25,362,970,545) Journal, hvarutinnan de nuwarande Gesäller ... af det lofl. Sadelmakareämbetet finnas antecknade ... 1773-1791. 1 häfte 4:o."
+}

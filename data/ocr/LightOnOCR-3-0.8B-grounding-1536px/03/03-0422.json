@@ -1,0 +1,16 @@
+{
+ "id": "03-0422",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](795,33,920,101) Vf.20.\n\n![text](38,198,614,267) Bellman, Carl Michael\n\n![text](37,314,957,608) Ceremonielle vid Parentation i Riddar-Capittlet af de Två Förgylta Svinen, hållen öfver Bränvinsbrännaren och Ridd.Lundholm d.15 Okt. 1769 af Ordensparentatorn... Janke Jensen. - Egenh.hdskr. af Bellman. Fol."
+}

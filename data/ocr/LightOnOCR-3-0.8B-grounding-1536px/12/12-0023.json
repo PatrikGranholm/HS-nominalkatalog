@@ -1,0 +1,16 @@
+{
+ "id": "12-0023",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](787,18,975,94) * D.1026.\n\n![text](38,155,366,227) E l e r s , Joh.\n\n![text](39,254,977,342) Historiska uppsatser, utdrag och anteckningar."
+}

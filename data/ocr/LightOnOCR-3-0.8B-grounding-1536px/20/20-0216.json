@@ -1,0 +1,16 @@
+{
+ "id": "20-0216",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](818,36,985,108) I.h. 29.\n\n![text](44,211,600,280) Horn, Christer Claesson\n\n![text](44,324,983,572) Jorde-book på her C- C- [Horn] frijherre till Åminne jordegodz, som honom uthi rätt syskerne skijfft för en broder dell tilfallin ähr, på sitt fäderne pro anno 1585. Afskr.- Afl.-Fol."
+}

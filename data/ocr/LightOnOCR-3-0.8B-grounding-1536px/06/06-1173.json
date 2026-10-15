@@ -1,0 +1,16 @@
+{
+ "id": "06-1173",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,152,494,227) Böttiger, John\n\n![text](40,269,935,404) Se: Lindegren, Agi & Böttiger, John: En liten Crönika om broder Ragnvald... - S. 55."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0554",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/554",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](601,46,932,111) Vp11e:1996/97:12\n\n![text](97,150,650,219) T i n b ä c k du Rées, Kay\n\n![text](98,324,608,389) Se: Jalmert-Moritz, Inger\n\n![page_number](700,800,872,876) 47 553"
+}

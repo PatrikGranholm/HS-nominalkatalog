@@ -1,0 +1,16 @@
+{
+ "id": "31-0409",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](705,10,877,70) L 113:5:4\n\n![text](49,157,850,280) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](54,321,890,401) Bonden och naturen. 9 bl. [Tr. i BLM 1939:1.]\n\n![text](54,432,240,483) Maskinskr."
+}

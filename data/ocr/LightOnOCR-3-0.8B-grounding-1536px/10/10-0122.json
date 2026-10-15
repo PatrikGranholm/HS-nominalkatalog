@@ -1,0 +1,16 @@
+{
+ "id": "10-0122",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](55,127,931,407) D o h n a, Carl August (1691-1744) generalmajor Resepass för livdrabanten Gustaf Meurman, 1742 i: Autografsaml."
+}

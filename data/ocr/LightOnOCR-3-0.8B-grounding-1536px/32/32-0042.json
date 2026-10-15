@@ -1,0 +1,16 @@
+{
+ "id": "32-0042",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](801,30,948,101) Vp. 10.\n\n![text](28,246,972,366) Munck af Rosenschöld, Nils Reinhold\n\n![text](28,360,825,431) Dramatiska arbeten. 1 vol. 4:0, pappbd.\n\n![text](30,421,933,660) Inneh. Prolog. Kung Sverre, utkast till ett skådespel i 5 afd. Snöfältens dotter, sorge- spel i 5 afd. Waktelden, tillfällighet i två afdelningar."
+}

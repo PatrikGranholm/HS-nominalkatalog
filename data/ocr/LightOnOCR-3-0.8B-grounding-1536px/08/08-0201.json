@@ -1,0 +1,16 @@
+{
+ "id": "08-0201",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](738,12,872,77) U 387:1\n\n![text](38,207,870,272) C o l l i j n, Isak Gustaf Alfred (1875-1949)\n\n![text](37,354,965,467) Anteckningar till Acta et processus canonizacionis S. Birgitte."
+}

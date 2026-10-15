@@ -1,0 +1,16 @@
+{
+ "id": "39-0414",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,257,466,318) R ä t t s ö k a r n e\n\n![text](27,367,998,437) Se: Racine, J.: Les plaideurs eller R-. Vp.215"
+}

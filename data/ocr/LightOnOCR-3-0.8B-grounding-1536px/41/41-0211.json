@@ -1,0 +1,16 @@
+{
+ "id": "41-0211",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.16,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](29,244,522,311) Schröder, Samuel\n\n![text](30,361,581,422) Se: Schröderstierna, Samuel"
+}

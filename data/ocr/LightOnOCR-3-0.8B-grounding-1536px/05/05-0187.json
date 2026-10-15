@@ -1,0 +1,16 @@
+{
+ "id": "05-0187",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.98,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](46,171,420,237) Bi ö r n , Anders\n\n![text](46,284,985,406) Een kort relation om Kongsholmen ...anno 1689. - 4:o. 30 bl.\n\n![text](248,400,496,466) - - - - 4:o. 41 bl.\n\n![text](248,530,824,599) = Rålamb., 4:o., nr.144, 166"
+}

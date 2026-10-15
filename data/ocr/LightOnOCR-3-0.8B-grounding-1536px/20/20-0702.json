@@ -1,0 +1,16 @@
+{
+ "id": "20-0702",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/702",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](790,25,981,101) Ep.H. 18.\n\n![text](38,204,534,277) Högqvist, Emelie\n\n![text](39,311,942,444) Brev från E-H-till L.A.Weser 1842-43 jämte bil.- 1 Vol. 4:0."
+}

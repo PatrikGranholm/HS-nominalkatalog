@@ -1,0 +1,16 @@
+{
+ "id": "42-0053",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.94,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![title](22,240,422,320) [Sigismund]\n\n![text](25,364,981,488) Se: Handlingar till konung Sigismunds och hert. Carls regeringar. Engestr. B.I.1.17."
+}

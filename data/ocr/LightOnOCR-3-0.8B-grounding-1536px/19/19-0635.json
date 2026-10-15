@@ -1,0 +1,16 @@
+{
+ "id": "19-0635",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/635",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](807,16,937,82) A. 56.\n\n![text](33,155,792,237) Historiae Sanctorum\n\n![text](37,261,940,414) I egenhändig utskrift av Nils Jacobsson Byrkop. - Papp.handskr. 1 Vol. 4:0.\n\n![text](42,506,398,637) Även MfH 309 (neg.) 310 (pos.)"
+}

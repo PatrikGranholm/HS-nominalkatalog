@@ -1,0 +1,16 @@
+{
+ "id": "38-0424",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](738,39,946,112) I. r. 7 d.\n\n![text](25,244,988,431) Roos, Wilhelm, f.1824, d.1895, generalpost- direktör. Anteckningar af Wilhelm Roos (1844–94)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0512",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](646,45,894,109) SgKB dosd. 4\n\n![text](74,151,870,224) [S t r i n d b e r g, August] (1849-1912)\n\n![text](77,231,729,294) Brev från Karl Staaf (1860-1915)\n\n![text](78,296,262,351) politiker\n\n![text](77,351,161,405) till\n\n![text](77,407,728,470) Carl Ludvig Looström (1848-1922)\n\n![text](79,469,341,521) överintendent\n\n![text](78,580,297,638) 1 st. odat.\n\n![text](705,801,877,874) 45 570"
+}

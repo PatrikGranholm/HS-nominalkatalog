@@ -1,0 +1,16 @@
+{
+ "id": "06-1112",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](46,179,278,240) B ö n b o k\n\n![text](48,284,946,354) skrifven 1690 af fruntimmershand i Finland.-\n\n![text](188,404,618,469) = Rålamb. 8:o, nr.18."
+}

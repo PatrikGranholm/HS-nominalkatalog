@@ -1,0 +1,16 @@
+{
+ "id": "46-0498",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](168,206,672,271) Söndrums socken, Hall. län.\n\n![text](164,314,553,388) F.1.9:4 [II] bl.61.\n\n![page_number](711,803,883,881) 46 496"
+}

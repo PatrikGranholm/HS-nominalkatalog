@@ -1,0 +1,16 @@
+{
+ "id": "04-0075",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,114,896,224) Bergensierna, Johan (1668-1748) assessor, bergsråd\n\n![text](56,275,300,337) Autograf 1732\n\n![text](112,393,411,450) i: Autografsaml."
+}

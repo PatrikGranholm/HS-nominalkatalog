@@ -1,0 +1,16 @@
+{
+ "id": "27-0440",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](635,101,909,172) V.p. 11 b : 3\n\n![text](64,220,520,287) Leroux, Hippolyte\n\n![text](64,350,999,512) Comedie i två akter. Öfversättning från franska pjesen \"Piché et pénitence\".\n\n![text](66,527,947,607) 1851. Fol."
+}

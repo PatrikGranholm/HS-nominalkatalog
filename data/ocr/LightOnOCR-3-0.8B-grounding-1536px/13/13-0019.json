@@ -1,0 +1,16 @@
+{
+ "id": "13-0019",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](777,42,983,111) i: Vt.128.\n\n![text](38,172,540,247) F a g e l b e r g , Sven\n\n![text](40,287,698,352) Se: Erbrik, Verser öfver honom -"
+}

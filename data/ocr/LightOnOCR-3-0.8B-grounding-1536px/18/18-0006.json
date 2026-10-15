@@ -1,0 +1,16 @@
+{
+ "id": "18-0006",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](98,119,768,240) H a i g, Albrect Niclas (1841-1897) sjökapten\n\n![text](101,261,549,319) Se: Hägg, Albrekt Niclas"
+}

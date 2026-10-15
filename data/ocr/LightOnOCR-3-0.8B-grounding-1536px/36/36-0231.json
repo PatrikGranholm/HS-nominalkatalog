@@ -1,0 +1,16 @@
+{
+ "id": "36-0231",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](25,254,221,318) Polen\n\n![text](27,367,968,549) Se: Casström, S.N.: Anteckningar öfver märk- värdigare händelser. Fol. D. 132. \" : De Bedoire, J.: Resa. 4:o. M. 219."
+}

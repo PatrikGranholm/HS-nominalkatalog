@@ -1,0 +1,16 @@
+{
+ "id": "32-0340",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](760,27,926,96) I. n. 2.\n\n![text](28,242,951,371) [N a u c k h o f f , Samuel Wilhelm ( ) Generalmajor]\n\n![text](29,364,946,430) Acta biographica: Fullmacher m.m. Orig. Fol."
+}

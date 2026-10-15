@@ -1,0 +1,16 @@
+{
+ "id": "40-0242",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](22,42,51,107) 1\n\n![header](814,24,948,96) B 399 .\n\n![text](26,142,381,207) S a m l i n g a r\n\n![text](29,248,600,309) av föreläsningsanteckningar.\n\n![text](27,306,999,482) 1: Annotationes in Marci T. Ciceronis officiorum libros ex prælect ... Joh.Schefferi collecta.\n\n![text](27,479,907,537) 2: Joh. Schefferi Sciographia Juris Naturæ.\n\n![text](27,537,994,651) 3: Theses selectiores ex Pufendorfio de officio hominis et civis.\n\n![text](27,648,994,821) 4: Observationes in libellum Sam.Pufendorfii de officio hominis et civis. Ex publ.lect. ipsius auctoris A:o 1673 d. 17 Febr.\n\n![image](462,833,533,946) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0422",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](51,231,319,294) Relation\n\n![text](56,401,996,528) [Relation, dat.] Moscou d. 18: 7:ris 1700. [På tyska.] I: V.s.33 a (nr 16 a).\n\n![text](56,576,634,699) [Samma relation, i sv. övers.] I: V.s.33 a (nr 12)."
+}

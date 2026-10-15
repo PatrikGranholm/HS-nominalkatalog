@@ -1,0 +1,16 @@
+{
+ "id": "21-0648",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](46,177,562,257) [ Jordegummor ]\n\n![text](46,299,396,366) Se: Barnmorskor.-"
+}

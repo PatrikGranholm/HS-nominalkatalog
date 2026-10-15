@@ -1,0 +1,16 @@
+{
+ "id": "41-0060",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](840,31,972,112) 0. 38.\n\n![text](27,255,442,318) S c h m i d , Johann\n\n![text](27,369,992,545) \"Ausserwehlte Gottes Schul theils aus gottsee- liger besuchung und prüfung unserer Kirchen und Universitäten ...\""
+}

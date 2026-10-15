@@ -1,0 +1,16 @@
+{
+ "id": "01-0517",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](822,69,949,137) A.547.\n\n![text](48,232,622,301) Alanus de Rupe.\n\n![text](50,344,951,472) Övers. av Jungfru Mariae rosencrantz ; werkställd af Törner 1724."
+}

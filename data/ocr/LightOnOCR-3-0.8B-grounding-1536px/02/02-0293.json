@@ -1,0 +1,16 @@
+{
+ "id": "02-0293",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](53,91,377,155) Antwerpen\n\n![text](56,204,207,262) Reliker.\n\n![text](55,317,518,381) Ahnlund, Nils, excerpter.\n\n![text](111,429,300,494) i: L 69:67"
+}

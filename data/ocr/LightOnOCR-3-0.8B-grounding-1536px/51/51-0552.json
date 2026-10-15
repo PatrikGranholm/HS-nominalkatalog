@@ -1,0 +1,16 @@
+{
+ "id": "51-0552",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/552",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,240,461,310) Västmaland\n\n![text](27,355,964,484) Se: Livijn; Relation öfwer Väszmanne Lands Järn Bergslager ... X. 297.\n\n![text](701,797,872,870) LSS LS"
+}

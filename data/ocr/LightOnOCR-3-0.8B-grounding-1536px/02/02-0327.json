@@ -1,0 +1,16 @@
+{
+ "id": "02-0327",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](50,87,594,150) Arabiska handskrifter\n\n![text](51,162,961,312) Se: Riedel, Katalog över Kungliga bibliotekets orientaliska handskrifter samt realkatalogen:\n\n![text](161,426,262,487) A 777"
+}

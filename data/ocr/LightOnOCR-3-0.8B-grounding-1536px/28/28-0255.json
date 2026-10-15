@@ -1,0 +1,16 @@
+{
+ "id": "28-0255",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](674,52,917,117) i: X.222:15.\n\n![text](39,247,637,321) L i n c k, Josef (1846- )\n\n![text](41,367,999,547) Om Lars Johansson (Lucidor den olycklige). Ak. Afh. Sthlm 1876. - Ex. med marginalanteckningar m.m."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0093",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,24,950,101) Vf. 151.\n\n![text](25,237,807,316) M e l l i n , Gustaf Henrik (1803-76)\n\n![text](25,351,683,431) Papperskorgen. 4:o. 136 s. Orig."
+}

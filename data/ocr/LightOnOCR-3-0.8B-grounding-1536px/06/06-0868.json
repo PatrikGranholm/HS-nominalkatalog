@@ -1,0 +1,16 @@
+{
+ "id": "06-0868",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/868",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](694,15,918,84) i: M. 37:1.\n\n![text](40,198,455,262) B ureus , Anders\n\n![text](42,303,922,434) Orbis arctoi inprimisque regni Sueciae de- scriptio. Afskr. fr. 1600-t. - Fragm. Fol."
+}

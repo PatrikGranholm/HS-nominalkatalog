@@ -1,0 +1,16 @@
+{
+ "id": "05-0139",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](124,156,761,272) B j ö r k e g r e n, Hans (1933- förf.\n\n![text](127,331,641,387) 1 dikt: Mellan storm och vågor\n\n![text](227,444,369,500) i: L 180"
+}

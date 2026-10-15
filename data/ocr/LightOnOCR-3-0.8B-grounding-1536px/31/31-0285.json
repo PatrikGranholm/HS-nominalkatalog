@@ -1,0 +1,16 @@
+{
+ "id": "31-0285",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/285",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,248,398,317) Miklin, Joh.\n\n![text](29,361,969,488) Se: Marpurg, A.W., Kort begrepp af generalbassen ... S. 139."
+}

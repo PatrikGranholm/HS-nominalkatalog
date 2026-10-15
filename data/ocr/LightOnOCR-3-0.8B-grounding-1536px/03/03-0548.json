@@ -1,0 +1,16 @@
+{
+ "id": "03-0548",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/548",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,41,950,110) A. 935.\n\n![text](49,157,444,229) B e n e t , Steeven\n\n![text](47,272,950,517) The admirable life of Saint Bridgitt and the order of Saviour and of the most Holy virgin ...written first in French and now rendered English. - 2 Vol."
+}

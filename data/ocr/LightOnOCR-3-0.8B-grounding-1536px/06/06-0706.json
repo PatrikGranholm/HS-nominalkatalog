@@ -1,0 +1,16 @@
+{
+ "id": "06-0706",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/706",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,151,439,224) Brunnius, J\n\n![text](43,261,861,396) Personalier vid grefvinnan Sophia Lovisa Spens, f. Sach, begrafning 1825.\n\n![text](161,433,694,509) = Rålamb. s. 4:0, nr.180."
+}

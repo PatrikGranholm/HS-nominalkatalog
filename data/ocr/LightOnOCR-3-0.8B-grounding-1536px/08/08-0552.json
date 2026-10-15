@@ -1,0 +1,16 @@
+{
+ "id": "08-0552",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/552",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.7,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](51,157,968,280) Cronstedt, Nils August (1753-1835) guvernör, generalamjor\n\n![text](51,322,521,389) Anhållan om resepass 1788\n\n![text](107,441,405,499) i: Autografsaml."
+}

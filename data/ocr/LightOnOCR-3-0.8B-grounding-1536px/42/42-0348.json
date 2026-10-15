@@ -1,0 +1,16 @@
+{
+ "id": "42-0348",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![header](718,77,872,147) U 386: 1\n\n![text](109,219,816,340) S j ö g r e m, Carl Arthur (1874-1951) bokkonstnär\n\n![text](112,403,930,518) Bokhistoriska anteckningar. Anteckningar och excerpter om svenska boktryckare."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0567",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](120,254,388,324) Håtuna kyrka.\n\n![text](121,370,997,439) Series pastorem. Runstenen uti kyrkans dörr.\n\n![text](120,484,528,554) F.b.121 sid.8-9; 10."
+}

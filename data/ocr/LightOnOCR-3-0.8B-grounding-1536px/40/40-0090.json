@@ -1,0 +1,16 @@
+{
+ "id": "40-0090",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](18,148,561,212) Saint-Barthélemy\n\n![text](18,265,969,381) Se: Lundstedt, Bernhard, Histoire de l'imprimerie à Saint-Barthélemy pendant l'époque suédoise.\n\n![text](662,403,748,471) U 57"
+}

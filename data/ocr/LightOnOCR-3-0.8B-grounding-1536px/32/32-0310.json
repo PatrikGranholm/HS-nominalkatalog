@@ -1,0 +1,16 @@
+{
+ "id": "32-0310",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](38,143,881,212) Nasafjälls silververk\n\n![text](42,257,959,431) Se: Polheimer, A.d.ä., & Quensel, I.J., Transumpt af ... relation om Nasafjälls silfververk. i: X. 281a: 11"
+}

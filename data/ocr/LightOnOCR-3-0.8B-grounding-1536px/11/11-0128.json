@@ -1,0 +1,16 @@
+{
+ "id": "11-0128",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,164,994,241) [ E d l e r, Johan, f.1734,d.1797,bildhuggare].\n\n![text](44,283,762,354) Brev om E- från O. Modin 8.9.1868\n\n![text](248,358,946,480) i: Mandelgren,N.M.: Samlingar om Svenska konstnärer. = I.52:1."
+}

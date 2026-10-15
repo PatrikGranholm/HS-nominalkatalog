@@ -1,0 +1,16 @@
+{
+ "id": "16-0073",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,25,920,91) Vf 38 e\n\n![text](25,224,879,344) Granschoug, Johan Fredric (1755-1839) kungl. sekreterare\n\n![text](26,396,897,514) Egenhändigt utkast till svar på brev från Carl Michael Bellman, skrivet senast 1777. Fol. 2 s."
+}

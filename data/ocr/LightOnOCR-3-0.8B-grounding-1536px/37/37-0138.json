@@ -1,0 +1,16 @@
+{
+ "id": "37-0138",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](764,42,931,130) *B. 456.\n\n![text](27,267,483,336) R a b e n i u s , Olof\n\n![text](27,381,954,564) Om klander å lös egendom, som på god tro kommit i tredje mans hand. Ak. avh. [tryckt], ventil. 24. 12. 1770. Resp. N. Nordin."
+}

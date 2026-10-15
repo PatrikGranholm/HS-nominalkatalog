@@ -1,0 +1,16 @@
+{
+ "id": "03-0725",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](24,207,704,508) Benzelsjerna, Gustaf De Erico ventoso, diss. concept. Engestr. B.III.2.3.(nr 8)."
+}

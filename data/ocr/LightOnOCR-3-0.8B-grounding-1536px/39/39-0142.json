@@ -1,0 +1,16 @@
+{
+ "id": "39-0142",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](681,18,950,101) i: V. s. 143.\n\n![text](28,251,426,314) Runius, Johan\n\n![text](29,360,934,482) [Verser av R-.] Johannis Runii lofsång efter öfwerstånden siukdom. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0016",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,247,770,316) P h i l i p p , lantgreve av Hessen\n\n![text](29,359,988,657) Se: Johann Friedrich, Electoris Saxonici et Lantgravii Hassiæ ... litteræ ad regem Gustavum de concilio Mantuano ... 1537 [jämte:] Responsum ... Engestr. B.I.I.I. (N:o 3)."
+}

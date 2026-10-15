@@ -1,0 +1,16 @@
+{
+ "id": "43-0013",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](711,18,953,83) i:V.s.163:3.\n\n![text](38,244,512,309) Slaktarebank\n\n![text](37,357,938,481) Hertig Carls Slacktare-Benck. [Avskrift från början av 1800-talet].\n\n![text](707,804,879,880) 43 012"
+}

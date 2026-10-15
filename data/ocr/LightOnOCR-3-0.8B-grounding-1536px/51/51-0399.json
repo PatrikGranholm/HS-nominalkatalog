@@ -1,0 +1,16 @@
+{
+ "id": "51-0399",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](153,230,625,301) Vånga socken, Krist.län.\n\n![text](153,340,544,416) F.1.9:4 [II] bl.17.\n\n![text](698,803,870,881) 868 LS"
+}

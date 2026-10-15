@@ -1,0 +1,16 @@
+{
+ "id": "25-0133",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/133",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](780,29,929,104) U. 168.\n\n![text](26,250,709,317) K u n g l. b i b l i o t e k e t\n\n![text](29,377,988,497) Förteckning öfver de i Kgl. Bibliotheket be- fintelige Islandske Manuscripter. 1 vol. folio."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0170",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.43,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](214,274,746,344) Gåsinge socken, Söderm.län.\n\n![text](212,361,583,438) F.h.6. avd.54,107.\n\n![text](212,479,379,548) F.1.9:2.\n\n![text](212,593,379,664) F.1.5:2."
+}

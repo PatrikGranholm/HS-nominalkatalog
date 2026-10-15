@@ -1,0 +1,16 @@
+{
+ "id": "44-0472",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](27,246,384,311) Stockholm\n\n![text](27,357,764,424) Konstföreningen. Handlingar ang. K.\n\n![text](89,469,990,538) i: Eichhorn, Konsthist. saml. 12. I. 15.\n\n![text](703,801,875,874) 44 469"
+}

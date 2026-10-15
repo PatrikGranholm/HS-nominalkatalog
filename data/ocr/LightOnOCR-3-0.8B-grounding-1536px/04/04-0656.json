@@ -1,0 +1,16 @@
+{
+ "id": "04-0656",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/656",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](26,106,403,170) Birger Jarl\n\n![text](28,224,216,284) Topografi.\n\n![text](28,339,489,399) Ahnlund, Nils, excerpter.\n\n![text](81,451,272,514) i: L 69:32"
+}

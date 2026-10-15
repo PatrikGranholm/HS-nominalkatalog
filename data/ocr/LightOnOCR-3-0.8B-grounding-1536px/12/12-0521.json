@@ -1,0 +1,16 @@
+{
+ "id": "12-0521",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,124,988,239) E r i t z, Carl (1684-1728) assessor, adlad Blixenstråle\n\n![text](39,295,449,359) Se: Blixenstråle, Carl"
+}

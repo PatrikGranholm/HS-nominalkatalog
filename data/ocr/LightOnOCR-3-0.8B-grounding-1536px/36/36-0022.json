@@ -1,0 +1,16 @@
+{
+ "id": "36-0022",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](25,244,429,318) P h i l o s o p h i\n\n![text](29,360,987,594) Se: Ribbing, S.: Den nyare philosophiens historia. P. 62. \" : Ribbing, \" : \" nyaste \" his- P. 62.\n\n![image](462,827,535,948) black circular mark on off-white background"
+}

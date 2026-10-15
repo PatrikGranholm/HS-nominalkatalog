@@ -1,0 +1,16 @@
+{
+ "id": "10-0403",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](0,207,396,279) + [ D u s e, Eleonora ]\n\n![text](35,384,692,454) Se: Josephson, L., Eleonora Duse. J.d.19.\n\n![text](168,498,846,611) \" \" , Studier och kritiker. 2. J.16:2."
+}

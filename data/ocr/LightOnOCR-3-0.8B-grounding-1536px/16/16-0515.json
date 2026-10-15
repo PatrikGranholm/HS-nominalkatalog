@@ -1,0 +1,16 @@
+{
+ "id": "16-0515",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](22,206,607,290) [Gustav II Adolf]\n\n![text](24,332,931,462) Relation om konung Gustaf Adolps upväxt och ungdomsåhr.\n\n![text](107,494,618,575) Engestr. B.I.2,1. (nr 8)."
+}

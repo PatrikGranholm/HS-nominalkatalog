@@ -1,0 +1,16 @@
+{
+ "id": "50-0770",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/770",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](154,218,788,283) Vilske-Kleva socken, Skarab.län.\n\n![text](153,327,807,399) F.h.9. avd. [II]:68. (Sjögerås).\n\n![text](703,806,877,884) 694 05"
+}

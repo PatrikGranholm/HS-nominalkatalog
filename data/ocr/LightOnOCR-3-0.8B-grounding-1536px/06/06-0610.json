@@ -1,0 +1,16 @@
+{
+ "id": "06-0610",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,108,824,174) B r o m s, Birgit (1924- konstnärinna\n\n![text](40,223,521,281) Tre italienska konstnärer.\n\n![text](74,338,707,399) = Erik Lindegrens papper L 105:982"
+}

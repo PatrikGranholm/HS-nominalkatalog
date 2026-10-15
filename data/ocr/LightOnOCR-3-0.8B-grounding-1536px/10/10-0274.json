@@ -1,0 +1,16 @@
+{
+ "id": "10-0274",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](609,41,911,110) Vp 11e:1984/85:2\n\n![text](54,157,447,215) Druker, Michael\n\n![text](54,272,296,333) Var dags rum.\n\n![text](53,387,980,510) Pjäshäfte Stockholms Stadsteater spelåret 1984/85. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0252",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,248,509,322) Linberedning\n\n![text](29,364,953,486) Se: Berglund, Tryggve, Anteckningar om Rogsta socken ... M. 135 a."
+}

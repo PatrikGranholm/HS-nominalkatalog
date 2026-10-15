@@ -1,0 +1,16 @@
+{
+ "id": "20-0723",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,35,957,107) Ep.H. 19.\n\n![text](36,207,451,274) Höjer, Benjamin\n\n![text](37,319,955,442) Brev från och till B- H- 1794-1811. - 1 Vol. 4:0."
+}

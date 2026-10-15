@@ -1,0 +1,16 @@
+{
+ "id": "37-0406",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](28,252,828,314) Reichenbach, Johan David von\n\n![text](29,366,999,657) Se: Deléen, B., Handlingar i revisionssaken emellan B. Deléen och A. Horn, ang. ett av Horn 1760 till överkammharherren Johan David von Reichenbach eller ordres utgivet skuldebrev på 50.000 daler smt.- 1767-68. *B.491."
+}

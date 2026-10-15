@@ -1,0 +1,16 @@
+{
+ "id": "52-0488",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](811,15,944,103) H. 34.\n\n![text](19,239,577,311) Örnberg, Lars Viktor\n\n![text](20,356,959,541) Släktuppgifter insända till L- V- Ö- för användning i Svensk Slägtkalender 1885-87. Orig. Fol.\n\n![footer](692,814,864,884) 88b 75"
+}

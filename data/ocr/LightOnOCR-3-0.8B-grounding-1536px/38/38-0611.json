@@ -1,0 +1,16 @@
+{
+ "id": "38-0611",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,240,994,367) [R o t h l ö b e n , Johann, Probst in Haders- leben]\n\n![text](29,357,824,427) Se: Blotz, St.: Leichpredigt über 1649.\n\n![text](781,414,999,487) I. r. 13 a."
+}

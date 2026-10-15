@@ -1,0 +1,16 @@
+{
+ "id": "42-0344",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](738,53,898,127) U 386: 6\n\n![text](109,224,818,347) S j ö g r e n, Carl Arthur (1874-1951) bokkonstnär\n\n![text](112,403,299,463) Affischer."
+}

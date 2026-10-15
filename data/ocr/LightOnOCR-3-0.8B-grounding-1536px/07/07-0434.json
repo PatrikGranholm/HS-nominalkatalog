@@ -1,0 +1,16 @@
+{
+ "id": "07-0434",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](39,155,659,224) Cedergren, Per Vilhelm\n\n![text](38,271,814,337) Handteckning i Konstnärsgillets album.\n\n![text](98,329,961,394) Se: Stockholm: Konstnärsgillet. - S. 49."
+}

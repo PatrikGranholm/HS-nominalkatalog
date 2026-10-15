@@ -1,0 +1,16 @@
+{
+ "id": "44-0448",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](28,248,385,311) Stockholm\n\n![text](31,364,274,422) Clara minne.\n\n![text](111,472,992,705) Se: Tilas, D., Samlingar till Clara minnes fortsättande. i: Tilas, D., Svenska topogr. saml. M. 23: 1.\n\n![text](705,804,877,874) 44 44"
+}

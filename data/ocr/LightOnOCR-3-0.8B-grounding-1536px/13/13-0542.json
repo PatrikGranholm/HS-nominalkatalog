@@ -1,0 +1,16 @@
+{
+ "id": "13-0542",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](657,64,887,127) M 171 a 17:2\n\n![text](87,191,866,267) [Fleming, Claes (1617-1669) överste]\n\n![text](85,314,906,433) Dahlgren, Erik W., Excerpter angående Bergsregementet 1655-1658."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0581",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](41,202,940,374) [B o k l u n d, Johan Christoffer, f.1817, d.1880, målare]\n\n![text](38,374,998,551) Biografiska uppgifter om B- i: Mandelgren,N.M.: Samlingar om Svenska konstnärer. Målare. I. 52."
+}

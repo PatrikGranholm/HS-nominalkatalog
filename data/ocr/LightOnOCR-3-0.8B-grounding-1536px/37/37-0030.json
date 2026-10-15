@@ -1,0 +1,16 @@
+{
+ "id": "37-0030",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,22,927,87) Huseby 11\n\n![text](16,129,764,197) Pseudo-Albertus Magnus\n\n![text](16,245,999,364) Das Buch genannt *Secretum Mulierum*. På tyska. Daterad 1494."
+}

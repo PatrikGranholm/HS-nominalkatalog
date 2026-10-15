@@ -1,0 +1,16 @@
+{
+ "id": "03-0728",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/728",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,236,737,306) Benzelsjerna, Gustaf\n\n![text](37,353,935,419) Excerpt och anteckningar ur tryckta böcker.\n\n![list](100,421,346,480)\n- Fol.& 4:0.\n\n![text](202,527,733,594) = Engestr. C.V.1.22-24,26."
+}

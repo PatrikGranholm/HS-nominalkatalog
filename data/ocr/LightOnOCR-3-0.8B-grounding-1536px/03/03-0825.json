@@ -1,0 +1,16 @@
+{
+ "id": "03-0825",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/825",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,48,924,118) M.222.\n\n![text](46,222,448,290) B e r c h , C R\n\n![text](48,334,983,404) Rese-anteckningar om Ryssland,1735.- Orig.Fol."
+}

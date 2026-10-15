@@ -1,0 +1,16 @@
+{
+ "id": "14-0461",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.63,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](733,61,962,121) Vf 105 a:1-3\n\n![text](81,171,831,236) Fröding, Gustaf. (1860-1911), skald\n\n![list](81,282,922,354)\n1. Ulla la bella. [Dikt c:a 1883.] 1 bl. Fol.\n\n![list](81,372,979,554)\n2. Till min pipa vid dess återkomst från Magskogen. [Dikt c:a 1883.] 3 s. + teckning: Fredspipan - Sköldemärket.\n\n![list](81,571,996,696)\n3. Här är vinter som i norden... Dikt (8 strofen) i Portemonnaie-Kalender für 1890. 37x50 mm."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0344",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](650,36,953,104) Vp 11e:1990/91:7\n\n![text](58,151,491,212) Kihlgård, Peter\n\n![text](61,267,318,320) TREDJE PERSON.\n\n![text](59,375,985,447) Pjäshäfte Stockholms Stadsteater spelåret 1990/91.\n\n![text](60,434,231,500) [Duplic.]"
+}

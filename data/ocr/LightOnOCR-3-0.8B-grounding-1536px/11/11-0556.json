@@ -1,0 +1,16 @@
+{
+ "id": "11-0556",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/556",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](712,36,851,101) I e 17a\n\n![text](88,144,809,266) E k e b l a d, Claes Julius (1742-1808) greve, landshövding\n\n![text](87,322,905,437) Handlingar ang. om- och nybyggnader på Stola 1780-90-talen m. m."
+}

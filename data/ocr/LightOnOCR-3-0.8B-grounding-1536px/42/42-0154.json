@@ -1,0 +1,16 @@
+{
+ "id": "42-0154",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/154",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,244,827,314) Silvester av Monteka\n\n![text](27,364,453,427) Se: Cod. Oxenstierna.\n\n![list](838,367,983,434)\nA. 110."
+}

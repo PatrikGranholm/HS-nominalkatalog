@@ -1,0 +1,16 @@
+{
+ "id": "06-1127",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](790,39,942,103) A. 116.\n\n![text](38,155,246,217) Böner.\n\n![text](38,267,964,447) Svenska böner från medeltiden. Fader vår och Ave maria. Apostoliska tron. Hs från förra hälften av 1400-talet. - Perg. 2 bl. 16:0."
+}

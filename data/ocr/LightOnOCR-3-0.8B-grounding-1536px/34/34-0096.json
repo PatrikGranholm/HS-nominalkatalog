@@ -1,0 +1,16 @@
+{
+ "id": "34-0096",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,88,931,164) *B. 323.\n\n![text](28,253,791,321) Olofsson, Hans Lincopensis\n\n![text](28,366,996,491) Explicatio eller Kort förklaringh oppå Sweriges Rikes Stadz Lagh. s.182-298."
+}

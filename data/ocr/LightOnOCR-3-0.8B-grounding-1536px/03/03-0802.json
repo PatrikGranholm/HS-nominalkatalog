@@ -1,0 +1,16 @@
+{
+ "id": "03-0802",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/802",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](39,147,287,204) Beowulf\n\n![text](38,293,648,351) Anteckningar av Gösta Langenfelt.\n\n![text](112,434,302,494) i: L 72:35"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0061",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](135,139,900,269) [ E l g s t r ö m, Anna Lenah (1884-1968) förf. ]\n\n![text](133,432,809,557) E k, Emy. Excerpter och anteckningar i: L 147:33\n\n![image](468,806,540,928) circular black stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0358",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](40,157,859,236) Mari eh o v (Drothems sn, Östergötland)\n\n![text](100,274,326,340) i: L 70:55:5"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0333",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](725,45,974,109) L 54:44:2:1-2\n\n![text](38,133,616,202) Kreuger, Ivar (1880-1932)\n\n![text](40,277,950,407) [Ivar Kreugers klasstidning 1893; okt. 1895- jan. 1896]\n\n![text](42,724,122,784) 1896"
+}

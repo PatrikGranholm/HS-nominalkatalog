@@ -1,0 +1,16 @@
+{
+ "id": "13-0723",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](762,11,970,86) i: Vt.128.\n\n![text](46,184,769,254) F o c k , Fredrica Lovisa , f. Ruth\n\n![text](48,299,460,364) Verser öfver henne.-"
+}

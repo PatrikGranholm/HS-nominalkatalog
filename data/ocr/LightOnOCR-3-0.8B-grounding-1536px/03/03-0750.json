@@ -1,0 +1,16 @@
+{
+ "id": "03-0750",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/750",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,207,746,279) Benzelsjerna, Gustaf\n\n![text](44,320,927,454) Utdrag utur Cansli Collegii protocoll 1662-1727. - 4:0.\n\n![text](166,496,577,566) = Engestr. B.IV.2,5."
+}

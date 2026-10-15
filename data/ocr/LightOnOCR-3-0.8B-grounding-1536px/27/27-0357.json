@@ -1,0 +1,16 @@
+{
+ "id": "27-0357",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,247,868,316) Lenaus, Johannes Canuti, ärkebiskop\n\n![text](27,361,926,487) Disputatio de humanarum actionum principiis. 4:0. Orig.\n\n![text](233,529,620,596) Engestr. C.IV.1.50."
+}

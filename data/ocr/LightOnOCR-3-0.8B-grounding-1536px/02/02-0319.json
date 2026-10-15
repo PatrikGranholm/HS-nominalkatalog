@@ -1,0 +1,16 @@
+{
+ "id": "02-0319",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](35,183,537,262) Appelbom, Harald\n\n![text](35,293,922,481) Een book om Konungars Iius eller conduite, componerat af den wijsa Pilpaij een Indiann och translaterat.... af H.A. 1663. Afskr.\n\n![text](325,518,857,587) Rålamb. saml. Fol. nr 105."
+}

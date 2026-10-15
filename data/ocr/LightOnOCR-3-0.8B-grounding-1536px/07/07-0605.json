@@ -1,0 +1,16 @@
+{
+ "id": "07-0605",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.68,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](777,16,912,195) U. 109 U. 110 U. 111\n\n![text](42,148,415,222) C e l s e , Magnus\n\n![text](40,261,940,442) Bibliothecae Regiae Stockholmensis historia. Holmiae 1751. Med förf.(?) egenhändiga tillägg. -\n\n![text](239,454,877,537) ——— Med J.Björkegrens anteckningar.\n\n![text](238,530,918,613) ——— Med tillägg saml.af C. Gjörwell.\n\n![image](465,833,537,950) black circle with vertical white line"
+}

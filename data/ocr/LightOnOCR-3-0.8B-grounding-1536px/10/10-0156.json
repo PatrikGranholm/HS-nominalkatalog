@@ -1,0 +1,16 @@
+{
+ "id": "10-0156",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,131,968,240) D'Orchimont, Fredrik (1784-1833) general-intendent\n\n![text](58,295,896,362) Anhållan om resepass för Anna Carlqvist, 1824\n\n![text](135,414,430,469) i: Autografsaml."
+}

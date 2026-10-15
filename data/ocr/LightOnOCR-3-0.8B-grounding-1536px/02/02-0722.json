@@ -1,0 +1,16 @@
+{
+ "id": "02-0722",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,214,461,283) Asplund, Arnold\n\n![text](25,318,999,393) P.M. ang. tillämnade tidningar. 1772. 4 bl. fol.\n\n![text](68,444,921,568) i: Samf:s Pro fide et christianismo arkiv, 3:1:19."
+}

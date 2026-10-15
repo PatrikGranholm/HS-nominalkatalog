@@ -1,0 +1,16 @@
+{
+ "id": "16-0245",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,157,557,219) Goth, Olaus Thoreri\n\n![text](44,271,919,451) Fundatio templi Konungssund...- Orig. 1 bl. i: Peringskiöld, J.: Monumenta Sveo-Goth. 7,14. = Fh. 7."
+}

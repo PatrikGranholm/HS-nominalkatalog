@@ -1,0 +1,16 @@
+{
+ "id": "33-0523",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](18,224,587,329) [N ä s m a r k , J A]\n\n![text](28,359,990,490) Se: Molin, P., Brev från P- M- till J.A.N- 1883-86. Ep. M. 8 a."
+}

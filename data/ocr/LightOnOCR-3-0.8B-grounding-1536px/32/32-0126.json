@@ -1,0 +1,16 @@
+{
+ "id": "32-0126",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  968
+ ],
+ "text": "![header](805,24,970,98) $\\times$ D. 202.\n\n![text](27,234,506,299) Mynt-Figurer\n\n![text](27,340,994,457) Uthformade mynt-figurer uthaf hwarjehanda slags mynt samlade. I.W. 1744."
+}

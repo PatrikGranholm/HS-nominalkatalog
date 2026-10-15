@@ -1,0 +1,16 @@
+{
+ "id": "48-0481",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/481",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](744,23,949,99) $\\text{B. 219 a.}$\n\n![text](22,255,94,315) U m\n\n![text](22,359,992,603) Konunga Styrilse och Höfdinga. Fordom för nogre hundrade åhr, aff een förständig swänsk man skrefwen ... Avskrift efter 1634 års tryckta upplaga.\n\n![text](703,801,874,871) 08b 8b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0119",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](46,162,942,272) Brannius, Johan Wilhelm (1747-1800) aktu- arie i riksarkivet\n\n![text](46,328,940,397) Pro Memoria ang. leveranser från tryckeriet 1793\n\n![text](103,444,400,499) i: Autografsaml."
+}

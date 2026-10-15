@@ -1,0 +1,16 @@
+{
+ "id": "20-0280",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](40,120,618,196) [Holmgren, Erich, dräng]\n\n![text](38,263,788,337) Celsius, Johan (1660-1710) häradshövding\n\n![text](35,381,990,560) Anhållan om resepass för hovkamrer Johan von Brehmer och drängarna Erich Holmgren och Mårten Strandberg\n\n![text](92,614,390,669) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0199",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,197,451,267) Isidorus, S.\n\n![text](42,311,979,433) Sententiarum libri tres.- Se: Gregorius I, Homiliarum lib.II.- = A.145."
+}

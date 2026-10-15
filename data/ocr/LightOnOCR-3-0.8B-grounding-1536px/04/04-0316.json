@@ -1,0 +1,16 @@
+{
+ "id": "04-0316",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](89,106,756,175) [Bergstedh, grenadier]\n\n![text](87,221,994,340) Ankarloo, David Gustaf (1776-1837) generalkonsul, chargé d'affaires\n\n![text](87,396,942,521) Anhållan om resepass för grenadieren Bergstedh 1834\n\n![text](146,572,439,629) i: Autografsamll.\n\n![image](461,811,532,928) black circle with vertical white line"
+}

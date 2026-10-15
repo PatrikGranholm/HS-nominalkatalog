@@ -1,0 +1,16 @@
+{
+ "id": "32-0530",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](777,27,928,104) U. 377.\n\n![text](25,254,425,320) Nikolsburg\n\n![text](27,358,911,484) Catalogus Bibliothecæ Nicolsburgensis. Anno 1646. 1 vol. folio.\n\n![text](124,583,477,754) Även MfH 314 (neg.) 379 (neg.) 380 (pos.)\n\n![image](469,829,542,948) black circular stamp with vertical line"
+}

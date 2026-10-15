@@ -1,0 +1,16 @@
+{
+ "id": "18-0294",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/294",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](49,90,629,157) Handelskompaniet\n\n![text](50,202,238,264) m.m. 1520.\n\n![text](50,318,511,383) Ahnlund, Nils, excerpter.\n\n![text](105,432,295,495) i: L 69:78"
+}

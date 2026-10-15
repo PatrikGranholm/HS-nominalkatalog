@@ -1,0 +1,16 @@
+{
+ "id": "22-0240",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](22,207,555,289) K a l m a r recess 1587.\n\n![text](24,330,902,403) Recessus Calmariensis de anno 1587, 5 sept.\n\n![text](166,442,678,519) Engestr. B.I.1.17 (nr 1)."
+}

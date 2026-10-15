@@ -1,0 +1,16 @@
+{
+ "id": "06-1028",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1028",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,56,961,124) Vs. 14a:1-5.\n\n![text](40,181,535,248) Bäckström, Carl\n\n![text](42,294,903,536) Ordspråkslexikon, innehållande ordspråk på tyska, franska och engelska, återgivna på svenska. Omkring 30,000 ordspråk. - 5 Vol. Fol."
+}

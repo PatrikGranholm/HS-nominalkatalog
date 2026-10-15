@@ -1,0 +1,16 @@
+{
+ "id": "05-0887",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/887",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](770,36,920,112) X. 981.\n\n![text](40,146,190,215) B o y e\n\n![text](42,257,958,384) Rapport om Nylands och Tavastehus läners Höfdingedöme 1771. - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0106",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](103,176,604,232) Swedish American Line\n\n![text](103,292,861,352) Se: Stories of Swedish Pioneers...\n\n![page_number](709,801,881,876) 46 105"
+}

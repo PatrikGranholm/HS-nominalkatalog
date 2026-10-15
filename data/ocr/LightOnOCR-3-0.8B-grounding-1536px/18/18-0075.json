@@ -1,0 +1,16 @@
+{
+ "id": "18-0075",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](688,27,937,101) i: V.s. 143.\n\n![text](33,230,449,299) Hallman, Lars\n\n![text](38,344,387,414) [Verser av H-.] -"
+}

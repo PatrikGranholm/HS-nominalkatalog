@@ -1,0 +1,16 @@
+{
+ "id": "17-0396",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,152,522,227) Hagberg, C A\n\n![text](46,254,944,391) Se: Sonetter på H(amburger) B(örs) d.15 Oct. 1832.- = Vs. 116."
+}

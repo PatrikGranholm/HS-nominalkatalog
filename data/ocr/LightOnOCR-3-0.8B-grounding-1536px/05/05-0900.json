@@ -1,0 +1,16 @@
+{
+ "id": "05-0900",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/900",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](242,33,640,272) STOP\n\n![text](42,433,753,739) 5 Bj-Bo"
+}

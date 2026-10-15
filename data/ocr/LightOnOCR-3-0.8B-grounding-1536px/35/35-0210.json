@@ -1,0 +1,16 @@
+{
+ "id": "35-0210",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,250,360,316) Paul, Herman\n\n![text](27,361,987,490) Se: Carl XV, Kleinere Gedichte von C. Ins Deutsche übertragen von H- P-. 4:0. Vf.64."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0024",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](729,10,975,79) i: V.s. 143.\n\n![text](33,179,388,247) E l e r s , Johan\n\n![text](37,290,649,361) [Verser av E-.] Mina tårar. -"
+}

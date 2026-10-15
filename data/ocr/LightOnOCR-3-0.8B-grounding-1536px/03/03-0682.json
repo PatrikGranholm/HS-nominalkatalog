@@ -1,0 +1,16 @@
+{
+ "id": "03-0682",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/682",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](53,140,872,252) Benzelstierna, Catarina Eleonora (1751-1822)\n\n![text](54,311,207,369) Autograf\n\n![text](52,420,966,540) Se: Benzelstierna Carl (1723-1808) advokatfiskal, autografer"
+}

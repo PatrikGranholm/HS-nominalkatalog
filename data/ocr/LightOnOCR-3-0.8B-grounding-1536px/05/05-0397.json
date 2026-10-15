@@ -1,0 +1,16 @@
+{
+ "id": "05-0397",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](30,122,604,199) [Blomberg, Peter, dräng]\n\n![text](27,234,994,349) Finlaij, Robert (1719-1785) grosshandlare, kommerse-råd\n\n![text](27,407,974,587) Anhållan om resepass för sig, kammartjänaren Jonas Åberg och drängarna Henric Ramström och Peter Blomberg, 1768\n\n![text](81,645,377,701) i: Autografsaml."
+}

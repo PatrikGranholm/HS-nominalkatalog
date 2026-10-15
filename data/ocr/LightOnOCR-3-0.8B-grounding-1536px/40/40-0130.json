@@ -1,0 +1,16 @@
+{
+ "id": "40-0130",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  980
+ ],
+ "text": "![header](783,62,896,124) A 410\n\n![text](54,192,281,251) Salomo\n\n![text](51,300,998,522) Salomons ordspråk. Översättning förmodligen av Laurentius Nicolai Norwegus (\"Kloster-Lasse\"). 1 pf. folio."
+}

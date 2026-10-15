@@ -1,0 +1,16 @@
+{
+ "id": "41-0010",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](598,50,938,118) Vp 11d:1968/69:102\n\n![text](62,169,938,284) S c h i l l e r, Johann Christoph Friedrich von (1759-1805) ty. förf.\n\n![text](61,337,951,452) Don Carlos. Skådespel. Övers.: Sten Selander. Scenbearb.: Stig Torsslow och Herbert Grevenius.\n\n![text](64,534,884,604) Pjäshäfte Dramaten spelåret 1968/69. [Dupl.]"
+}

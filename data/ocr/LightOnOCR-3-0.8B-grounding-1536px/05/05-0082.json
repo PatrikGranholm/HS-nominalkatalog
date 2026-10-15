@@ -1,0 +1,16 @@
+{
+ "id": "05-0082",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](649,23,938,90) Kempes autogr.\n\n![text](40,240,998,421) B j e r k é n, Pehr af (1765-1818) mil.-läkare Blad ur minnesbok dat. 8 nov.1788. Tv.:8. 1 bl."
+}

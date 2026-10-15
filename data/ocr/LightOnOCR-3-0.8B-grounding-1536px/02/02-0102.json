@@ -1,0 +1,16 @@
+{
+ "id": "02-0102",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.9,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](7,136,550,202) Anderson, L G\n\n![text](7,254,669,318) Farvel til Italien. Dikt. Foton\n\n![text](70,374,461,435) i: Autografsamlingn"
+}

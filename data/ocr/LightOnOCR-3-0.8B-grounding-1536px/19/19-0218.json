@@ -1,0 +1,16 @@
+{
+ "id": "19-0218",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](55,127,881,250) [H e i d e n s t a m, Carl Gustav Verner von (1859–1940) förf.]\n\n![text](52,358,731,474) E k, Emy, Excerpter och anteckningar i: L 147:58–59"
+}

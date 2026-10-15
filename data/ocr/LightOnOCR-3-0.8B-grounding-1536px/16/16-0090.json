@@ -1,0 +1,16 @@
+{
+ "id": "16-0090",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](52,107,576,163) Grave, Elsa (1918-), förf.\n\n![text](50,276,881,334) Manuskript till *Svanen* och *Lagrime*, 5 bl.\n\n![text](113,447,518,499) i: Acc. nr 2002/41:2"
+}

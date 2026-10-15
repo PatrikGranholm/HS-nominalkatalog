@@ -1,0 +1,16 @@
+{
+ "id": "09-0593",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](666,22,955,90) Kempes autogr.\n\n![text](35,251,933,484) De la Brache, Helga (1817–1885) [Lista med anhållan om lån]. 11 april 1878. Fol. 2 bl."
+}

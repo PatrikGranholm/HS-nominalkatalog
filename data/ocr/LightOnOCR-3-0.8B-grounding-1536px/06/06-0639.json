@@ -1,0 +1,16 @@
+{
+ "id": "06-0639",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,106,968,217) Bruce, Johan Fredrik (1715-1789) hovrättsråd, adlad De Bruce\n\n![text](57,271,562,325) Se: De Bruce, Johan Fredrik"
+}

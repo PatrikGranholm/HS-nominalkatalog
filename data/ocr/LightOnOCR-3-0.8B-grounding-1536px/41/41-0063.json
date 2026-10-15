@@ -1,0 +1,16 @@
+{
+ "id": "41-0063",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,247,440,316) Schmidt, Carl\n\n![text](27,354,987,481) Se: Odalmannen. Rec. och kritiker över O ... R. 26."
+}

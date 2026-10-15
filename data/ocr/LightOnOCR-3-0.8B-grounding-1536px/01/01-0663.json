@@ -1,0 +1,16 @@
+{
+ "id": "01-0663",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/663",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](803,101,967,162) Vf. 3:14.\n\n![text](48,211,770,283) Almqvist, Carl Jonas Ludvig\n\n![text](50,329,949,452) Babyloniska, Assyriska, Egyptiska monarkier- nas historia. - 8:0."
+}

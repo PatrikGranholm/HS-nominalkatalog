@@ -1,0 +1,16 @@
+{
+ "id": "11-0647",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/647",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](42,141,477,222) [ E k e r m a n ]\n\n![text](40,261,946,386) Tal över borgmästare E- i Göteborg 1749, av D.Pettersson.\n\n![text](79,381,961,448) Se: Pettersson, D.: Skrifter... = Vf. 174."
+}

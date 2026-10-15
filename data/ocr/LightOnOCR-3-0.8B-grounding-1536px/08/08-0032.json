@@ -1,0 +1,16 @@
+{
+ "id": "08-0032",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.49,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](58,125,450,197) [C l a e s e n, Joh.]\n\n![text](57,242,952,357) Carleson, Edvard (1704-1767) statssekr., pres. i kommerskoll.\n\n![text](55,418,950,534) Protokollsutdrag ang. tillstånd för auskultanten Joh. Claesen att anträda en utrikesresa 1732\n\n![text](113,592,409,646) i: Autografsaml.\n\n![image](466,810,538,928) black circle with vertical white line inside"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0037",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/37",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,172,477,242) Hedberg, Frans\n\n![text](44,288,983,474) Bergselevernas sång med musik av J. Sandström.- Se: Sandström, J.: Bergselevernas sång.- = S. 196."
+}

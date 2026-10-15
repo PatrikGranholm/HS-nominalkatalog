@@ -1,0 +1,16 @@
+{
+ "id": "33-0492",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](53,131,945,206) [N y s t r ö m, Eva Sophia, f. Rung (1802-1888)]\n\n![text](51,254,500,314) Papper rörande arvskifte\n\n![text](108,370,371,428) i: I s 11:4:44"
+}

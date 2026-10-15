@@ -1,0 +1,16 @@
+{
+ "id": "25-0359",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](796,23,946,111) x. 829.\n\n![text](24,251,464,324) Körbye, A W\n\n![text](25,374,970,498) Konstruktionsritning till en kajak med förklaraande text. 1871. 1 pf. fol."
+}

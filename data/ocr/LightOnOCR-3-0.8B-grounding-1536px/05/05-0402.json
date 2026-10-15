@@ -1,0 +1,16 @@
+{
+ "id": "05-0402",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,145,933,314) Blomcreutz, Didrik (1715-1774) överste, dir. över fästningsbyggnaderna i Finland\n\n![text](42,374,888,490) Anhållan om resepass för mästerkocken Lorent Diedrik Westin 1759\n\n![text](99,551,394,603) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0032",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,17,948,96) A. 224.\n\n![text](25,247,787,316) Palladius Hellenopolitanus\n\n![text](27,362,912,487) Vita sancti Johannis Chrysostomi. Latinsk övers. Handskrift från 1500-talet."
+}

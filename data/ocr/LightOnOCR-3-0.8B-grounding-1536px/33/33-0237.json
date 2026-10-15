@@ -1,0 +1,16 @@
+{
+ "id": "33-0237",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](744,79,969,151) i: Vt. 128.\n\n![text](20,294,435,384) [N o r i j n , Johan]\n\n![text](29,415,952,547) Verser vid hans bröllop med Christina Amnelia 1710."
+}

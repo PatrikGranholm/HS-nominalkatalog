@@ -1,0 +1,16 @@
+{
+ "id": "19-0626",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/626",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](770,27,936,94) i: Va 2.\n\n![text](39,190,352,254) Historia\n\n![text](39,293,879,427) Frederici magni huius nominis primi ducis Suevorum. [Tryck]."
+}

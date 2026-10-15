@@ -1,0 +1,16 @@
+{
+ "id": "10-0308",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,138,912,262) [D ü b e n, Carl Gustaf (1700-1758) kammarherre, hovkapellmästare]\n\n![text](23,311,933,424) Düben, Anders von (1673-1738) kapellmästare, hovmarskalk\n\n![text](22,484,931,611) Anhållan om resepass för kammarherren Carl Gustaf von Düben, pagen Roos, lakejen Samuel Orbin, 1732\n\n![text](79,676,374,729) i: Autografsaml."
+}

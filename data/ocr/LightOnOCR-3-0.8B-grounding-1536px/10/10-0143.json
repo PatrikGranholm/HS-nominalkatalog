@@ -1,0 +1,16 @@
+{
+ "id": "10-0143",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,157,455,234) [Domarebok]\n\n![text](40,266,983,392) Se: Christophers Landslag (Cod.Silfverhjelm).- 4:0."
+}

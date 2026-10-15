@@ -1,0 +1,16 @@
+{
+ "id": "09-0017",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.48,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](70,111,920,175) [D a h l, Axel Rudolf (1840-1900) bokhandlare]\n\n![text](67,224,975,337) Arwidsson, Adolph Ivar (1791-1858) bibliotekarie, doc. i historia, skriftställare\n\n![text](67,396,921,567) Kvitto på att bokhandlare Dahl emottagit ex i kommission av Svenska Fornsånger av kyrkoherde Ekdahl, under tecknat av Arwidsson\n\n![text](127,631,421,682) i: Autografsaml."
+}

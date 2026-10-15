@@ -1,0 +1,16 @@
+{
+ "id": "06-0938",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/938",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](811,62,920,134) H. 9.\n\n![text](38,171,516,244) Butendorph, N\n\n![text](41,288,920,414) Genealogiska samlingar och tabeller rörande Gottländska släkter. - Orig. Fol."
+}

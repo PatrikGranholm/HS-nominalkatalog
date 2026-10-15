@@ -1,0 +1,16 @@
+{
+ "id": "46-0033",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](818,19,966,100) A. 562.\n\n![text](26,244,519,311) Swedberg, Jesper\n\n![text](24,360,987,594) En gudelig regeringsform för en christelig öfverhet uppsatt af then Helge Anda, igenom Konung David och nu mera af Guds ord förklarad, och welment vtgifwin ... 1 vol. 8:o.\n\n![footer](698,801,870,883) 280 9b"
+}

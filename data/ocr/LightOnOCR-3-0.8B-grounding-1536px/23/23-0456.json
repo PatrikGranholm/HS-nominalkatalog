@@ -1,0 +1,16 @@
+{
+ "id": "23-0456",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](766,42,900,120) 0 30 c\n\n![text](53,237,672,302) K l e e n, Emil Anders Gabriel\n\n![text](53,348,977,471) En befordringsfråga vid Karolinska institutet år 1890, af E.A.G.K. Avskr. 1 bd.\n\n![text](135,525,918,645) Rör befordringsstriden vid tillsätt.av prof.i oftalmiatrik 1890-92."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0228",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](628,41,930,110) Vp 11e:1972/73:1\n\n![text](51,152,779,219) Verne, Jules (1828-1905) fr. förf.\n\n![text](52,271,871,336) Se: Ahlfors, Bengt. Jorden runt på 80 dagar.\n\n![text](705,801,879,874) LZZ 05"
+}

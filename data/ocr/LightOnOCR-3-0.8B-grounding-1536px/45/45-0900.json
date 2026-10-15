@@ -1,0 +1,16 @@
+{
+ "id": "45-0900",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/900",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](27,254,294,320) Swab, A.\n\n![text](26,367,994,548) Berättelse om vidtagna anstalter vid guldmalms- skärpningen på Öflandahults skattegrund 1739. m.m.\n\n![text](233,595,641,662) Rålamb. Fol. N:o 21.\n\n![text](703,801,875,881) 268 Sb"
+}

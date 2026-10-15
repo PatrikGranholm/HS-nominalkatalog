@@ -1,0 +1,16 @@
+{
+ "id": "09-0323",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](798,46,946,119) Vf. 72.\n\n![text](48,156,461,222) D a l i n , Olof von\n\n![text](47,272,925,507) Versar, uppsatser, bref och concepter af O- v- D-:s egen hand (med få undantag), kronol. ordnade (1751-62), de odaterade i en särskild fasc. - 4:0. 151 bl."
+}

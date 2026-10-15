@@ -1,0 +1,16 @@
+{
+ "id": "20-0181",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](42,190,357,254) Horatius\n\n![text](44,290,966,479) Horatii Flacci oder, sekularsång och epoder.- Se: Melander, S.E.: Övers.... av romerska författare. - Vol. 20. = Vö.16:20."
+}

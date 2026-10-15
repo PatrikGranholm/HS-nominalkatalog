@@ -1,0 +1,16 @@
+{
+ "id": "03-0181",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](39,132,950,244) B a r c k, Samuel Larsson (1662-1743) statssekr., riksråd\n\n![text](41,301,933,421) Anhållan om resepass för kyrkoherden Claus Nordborg 1715\n\n![text](97,478,392,535) i: Autografsaml."
+}

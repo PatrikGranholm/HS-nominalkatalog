@@ -1,0 +1,16 @@
+{
+ "id": "11-0450",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](692,5,846,60) F d 10 b\n\n![text](27,111,992,222) E i c h h o r n, Christopher (1837-1889) biblioteks-amanuens\n\n![text](27,230,490,288) Har gjort anteckningar i:\n\n![text](28,338,990,403) Sophocles, Tragoediae Sophoclis ... Antverpiae 1570."
+}

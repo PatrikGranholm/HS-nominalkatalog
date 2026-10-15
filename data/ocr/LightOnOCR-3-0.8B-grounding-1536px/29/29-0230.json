@@ -1,0 +1,16 @@
+{
+ "id": "29-0230",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,251,443,314) Lund, Domkyrkan\n\n![text](25,361,952,486) Handlingar från medeltiden rörande Lunds domkyrka. Afskrifter.\n\n![text](231,529,742,601) Engestr. B.VIII.2.61 1/2."
+}

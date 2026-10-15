@@ -1,0 +1,16 @@
+{
+ "id": "04-0399",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](72,121,835,237) Berndtsson, Bernhard (1729-1804) berghauptman\n\n![text](75,289,727,348) Släkttavla över släkten von Schantz\n\n![text](133,405,427,460) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0152",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,252,749,319) P l a t e n , Baltzar Bogislaus von\n\n![text](29,364,985,488) Se: Carlsund, O.E., Brev ... rör. nybyggnader vid flottan 1865-70. X. 803.\n\n![text](27,481,986,607) \" : Sjöförsvar, Sveriges; Handl. rör. ombildningen av ... 1865. X. 809."
+}

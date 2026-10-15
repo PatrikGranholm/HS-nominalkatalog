@@ -1,0 +1,16 @@
+{
+ "id": "27-0090",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](779,18,950,96) F. m. 4.\n\n![text](24,232,427,314) Laurentius\n\n![text](27,367,925,488) Laurentii sen. Archiepiscopi. Om runeskrift. (Fragment.) Afskr. af N.R.Brocmans hand."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0008",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](22,220,337,284) Judicium\n\n![text](22,333,999,461) Civis Suecici de præsentì patriæ sua statu judici- cium, anno 1675.\n\n![text](162,501,696,575) Engestr. B.II.1.5.(nr 17)."
+}

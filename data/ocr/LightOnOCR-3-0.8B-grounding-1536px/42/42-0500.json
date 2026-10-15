@@ -1,0 +1,16 @@
+{
+ "id": "42-0500",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](43,81,404,145) Skeppsvav\n\n![text](45,193,231,250) Stockholm.\n\n![text](44,307,507,369) Ahnlund, Nils, excerpter.\n\n![text](98,420,288,483) i: L 69:46"
+}

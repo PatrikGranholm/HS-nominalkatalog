@@ -1,0 +1,16 @@
+{
+ "id": "21-0129",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](42,185,579,259) Innocentius III\n\n![text](41,301,877,487) Liber de miseria humane condicionis. - Se: Bernhard av Clairvaux, Sermones ... = A. 206."
+}

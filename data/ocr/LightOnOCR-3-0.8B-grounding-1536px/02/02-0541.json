@@ -1,0 +1,16 @@
+{
+ "id": "02-0541",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/541",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](772,46,898,110) X.567.\n\n![text](46,217,579,282) Arrhenius, Jacob\n\n![text](46,329,939,511) Annotata nonnulla sub praelectionibus privatis in historiam universalem Civilem traditam ab J.Arrhenio calamo excerpta... 1696.\n\n![text](211,507,922,680) i: Föreläsningsanteckningar, Akademiska, under senare hälften av 1600-talet."
+}

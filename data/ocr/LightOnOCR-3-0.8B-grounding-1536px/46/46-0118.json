@@ -1,0 +1,16 @@
+{
+ "id": "46-0118",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](164,194,735,267) Svenljunga socken, Älvsb.län.\n\n![text](162,303,451,379) F.1.9:3 bl.40.\n\n![page_number](698,803,870,887) 46 111"
+}

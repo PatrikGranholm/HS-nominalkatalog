@@ -1,0 +1,16 @@
+{
+ "id": "33-0460",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](761,84,948,151) I. n. 11.\n\n![text](25,248,565,321) N y m a n , Johan Svensson\n\n![text](27,354,994,491) Album från år 1649, mest från Upsala och Stockholm. Orig. 8:0."
+}

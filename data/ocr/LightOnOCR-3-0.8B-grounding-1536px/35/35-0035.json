@@ -1,0 +1,16 @@
+{
+ "id": "35-0035",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](537,22,966,103) i: C. 80, fol. 35-43.\n\n![title](25,244,565,311) Palladius, Petrus\n\n![text](27,361,992,537) En tractat om de stycker mestandelen, som Guds salige ord skall hollis wed macht met, aff Guds naade och miskund. 1553."
+}

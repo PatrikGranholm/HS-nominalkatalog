@@ -1,0 +1,16 @@
+{
+ "id": "01-0610",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,87,330,155) Allmogen\n\n![text](45,199,507,266) Ahnlund, Nils, excerpter.\n\n![text](101,311,290,377) i: L 69:93"
+}

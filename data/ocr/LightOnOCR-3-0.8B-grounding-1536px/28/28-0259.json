@@ -1,0 +1,16 @@
+{
+ "id": "28-0259",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](742,18,909,110) *A. 683.\n\n![text](29,247,364,314) Lind, Johan\n\n![text](29,361,722,430) Afskiedspredikan ... 20 mars 1737."
+}

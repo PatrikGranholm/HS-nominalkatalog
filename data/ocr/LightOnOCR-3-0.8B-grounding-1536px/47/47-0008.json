@@ -1,0 +1,16 @@
+{
+ "id": "47-0008",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](64,96,474,161) TEATERN, Kungl.\n\n![text](64,208,419,271) Se: Wahlström, J.J.\n\n![text](731,99,884,161) T 34:1-7\n\n![text](703,803,874,879) 200 27"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "29-0527",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,247,383,312) Lakedomar\n\n![text](29,358,972,480) Någre läkedommar ihoop samlade i hastighet att kunna bruka.\n\n![text](133,522,999,592) Smnskr.m. Herbarium efter Henrik Smid.X.28."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0214",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](779,27,948,102) 0. 30 a.\n\n![title](25,252,261,316) Möller\n\n![text](27,362,931,544) Projekt til Instruction för upsyningsman och Lärare samt Cadetter vid militaire skolan i Savolax."
+}

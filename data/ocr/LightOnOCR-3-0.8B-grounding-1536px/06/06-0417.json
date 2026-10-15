@@ -1,0 +1,16 @@
+{
+ "id": "06-0417",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](688,13,896,87) * D. 1076.\n\n![title](35,187,187,250) Bref\n\n![text](34,297,961,537) och anteckningar ang. C.H.Anckarsvärds utmanande på duell af Exc.L.v.Engeströms son å faderns vägnar, med anledn. af Anckarsvärds yttrande på riddarhuset."
+}

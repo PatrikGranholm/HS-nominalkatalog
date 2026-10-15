@@ -1,0 +1,16 @@
+{
+ "id": "26-0309",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](10,188,327,262) Laggåtor\n\n![text](13,334,935,511) Gåtor ur en handskrift av Stadslagen, skriven 1648 av Samuel Andreae Smalssen. 1 bl.\n\n![text](155,562,401,628) I: V. s. 5."
+}

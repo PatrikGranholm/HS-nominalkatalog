@@ -1,0 +1,16 @@
+{
+ "id": "14-0660",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/660",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,140,879,269) [Furuhjelm, Annie Fredrika (1859-1937) fi. skriftst:a]\n\n![text](22,377,992,498) Hagen, Ellen, Annie Furuhjelm. Radioföredrag d. 10/2 1940.\n\n![text](152,607,325,668) i: L 87:8\n\n![image](457,809,529,930) black circular stamp with vertical white line"
+}

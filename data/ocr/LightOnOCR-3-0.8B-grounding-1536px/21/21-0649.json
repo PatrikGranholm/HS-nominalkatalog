@@ -1,0 +1,16 @@
+{
+ "id": "21-0649",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/649",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](61,194,353,270) [J o r d e n ]\n\n![text](58,313,940,437) De globo terraque ejusque externa constitutione. Fragment. - 4:0.\n\n![text](242,481,674,549) = Engestr. C.XV.1.13."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0463",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,28,940,95) Vf.23.\n\n![text](40,203,616,269) Bellman, Carl Michael\n\n![text](42,313,961,606) Poetiska arbeten till år 1772. Med melodier och pennritningar. - 326 s. 4:0. (Enl.Klemming Bellmans egenhändiga utskrift, hvilket bestrides af R.Steffen.)\n\n![text](96,641,542,709) Även MfH 364, 365 (pos.)"
+}

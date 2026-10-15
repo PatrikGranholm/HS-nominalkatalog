@@ -1,0 +1,16 @@
+{
+ "id": "01-0454",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/454",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](760,15,909,90) A. 432.\n\n![text](47,241,463,309) Ahlgren, Sven\n\n![text](46,354,974,481) En liten afhandling om menniskians elände och fattigdom af naturen....."
+}

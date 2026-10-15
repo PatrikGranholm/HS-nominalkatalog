@@ -1,0 +1,16 @@
+{
+ "id": "11-0221",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.39,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,128,999,207) [E h r e n c r e u t z, Jesper (1648-1722) bruksdir,\n\n![text](35,247,910,372) Feif, Casten (1662-1739) pres. i statskontoret, landshövding\n\n![text](35,428,913,544) Kvitto på pengar betalade av brukspatron Jesper Ehrencreutz, 1695\n\n![text](93,602,389,656) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0580",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.56,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](151,257,746,330) Algutstorps socken, Älvsb. län.\n\n![text](148,364,438,443) F.1.9:3 bl.54."
+}

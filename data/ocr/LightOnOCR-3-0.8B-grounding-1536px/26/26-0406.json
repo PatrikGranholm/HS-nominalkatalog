@@ -1,0 +1,16 @@
+{
+ "id": "26-0406",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](800,28,949,98) B. 5 a.\n\n![title](27,248,428,317) Landslagen\n\n![text](28,374,972,616) Magnus Erikssons landslag. – Skriven i slutet av 1400-t., använd vid tingsförhandl. i Banke- kinds härad. Har tillhört Hogenschild Bielke. 92 bl. perg. 4:0. – Schlyter M.E.11.XLVIII.\n\n![image](466,834,538,951) black circle with vertical white line"
+}

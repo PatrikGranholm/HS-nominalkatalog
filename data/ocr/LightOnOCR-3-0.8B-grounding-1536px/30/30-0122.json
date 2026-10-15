@@ -1,0 +1,16 @@
+{
+ "id": "30-0122",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,154,937,267) M a l m b e r g, Bertil Frans Harald (1889-1958) förf.\n\n![text](46,322,660,390) Tranfjädrarna. 32 s. [Maskinskr.]\n\n![text](100,440,272,500) L 74:13:2"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0427",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](785,31,953,111) $\\text{xD. 752.}$\n\n![title](31,253,348,317) **Relation**\n\n![text](31,364,912,487) om publique sakernas tilstånd efter k. Carl den $x^{\\text{S}}$ död intil år 167 $\\text{t}$ – Afskrift."
+}

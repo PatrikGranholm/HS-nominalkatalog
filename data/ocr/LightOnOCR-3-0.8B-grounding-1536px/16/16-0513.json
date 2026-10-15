@@ -1,0 +1,16 @@
+{
+ "id": "16-0513",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](694,15,962,87) * D. 637-640.\n\n![text](44,161,581,227) Gustaf II Adolf\n\n![text](44,276,983,456) Gustaf Adolfs märkeliga kärleks handel med fröken Ebba Brahe uti sine yngre år. - Flera exemplar delvis med avvikande titlar."
+}

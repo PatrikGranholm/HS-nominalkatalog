@@ -1,0 +1,16 @@
+{
+ "id": "11-0711",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,144,572,206) Ekman, Robert Vilhelm\n\n![text](39,258,938,381) Biograf. handl. i: Eichhorn: Konsthist.saml.4. = I. 15."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0122",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](35,175,757,265) [Adelsprivilegier]\n\n![text](35,297,933,432) Afskriftssamling af k. bref och stadgar ang. adelns privilegier.\n\n![text](220,467,751,540) Rålams Saml. Fol. nr. 88."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0500",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,181,620,252) Brockhaus, F A\n\n![text](44,294,962,431) Se: Palmbad, V. F.: Brev till F. A. B- 1820-50.- = Ep. P. 3."
+}

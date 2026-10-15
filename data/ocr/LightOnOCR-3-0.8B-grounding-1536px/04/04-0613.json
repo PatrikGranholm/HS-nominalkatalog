@@ -1,0 +1,16 @@
+{
+ "id": "04-0613",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](731,18,937,87) I.b. 27 a.\n\n![text](41,192,937,264) [ B i l l e , Lage (1607-1701), Landsdomare.\n\n![text](39,302,939,435) Nativitet Lagonis Bilde 1607 17/5... stillet anno 1614. - Afskrift. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0754",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/754",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,165,820,244) Christie, Wilhelm Friman Koren\n\n![text](37,283,142,351) Hymn.\n\n![text](74,340,916,466) Se: Lübbert, O.: Två sångkompositioner... 1856. = S.242."
+}

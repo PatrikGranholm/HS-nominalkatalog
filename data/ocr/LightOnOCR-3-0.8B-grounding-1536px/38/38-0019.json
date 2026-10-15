@@ -1,0 +1,16 @@
+{
+ "id": "38-0019",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](762,30,929,94) F. c. 2.\n\n![text](27,247,707,312) R he z e l i u s , Jonas Haqvini\n\n![text](26,357,997,600) Propugnacula Ölandica, thet är ellofwa fordomdags brukelige märckeliga och wälbefäste Borgars och Landwärns afritning och Beskrifning på Öland."
+}

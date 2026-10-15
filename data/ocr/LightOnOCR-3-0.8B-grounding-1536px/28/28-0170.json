@@ -1,0 +1,16 @@
+{
+ "id": "28-0170",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](800,25,948,95) Vt. 99.\n\n![text](25,248,625,319) L il l j e h o r n , Fredric\n\n![text](27,357,951,543) Tal [över Gustaf III] hållit för Sällskapet Gamle Göther d. 29 Martii 1793. Samtida renskrift. 4:0."
+}

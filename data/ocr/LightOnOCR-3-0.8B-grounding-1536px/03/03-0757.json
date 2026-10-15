@@ -1,0 +1,16 @@
+{
+ "id": "03-0757",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/757",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,151,937,326) Benzestierna, Gustaf (1687-1746) bibliotekarie, censor librorum\n\n![text](42,318,973,390) Benzestierna, Nils (1686-1737) kapten\n\n![text](43,437,564,498) Autografer, 4 st., 1714-1743"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0429",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](85,84,496,140) Cederfelt, Christian\n\n![text](85,194,495,248) Sköldebrev 27/5 1719\n\n![text](84,306,720,368) i: Sköldebrevssamlingen, skåp 1\n\n![image](474,827,546,944) circular hole with vertical dark stripe"
+}

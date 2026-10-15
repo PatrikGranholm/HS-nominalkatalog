@@ -1,0 +1,16 @@
+{
+ "id": "37-0103",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,25,974,130) Vr. 8a.\n\n![text](20,198,537,269) Quesnot, J J\n\n![text](16,354,964,784) La femme demasquée, ou l'amour peint selon l'usage nouveau. 1. Dehlen. Quinnan uthan masque, eller kärleken afmåhlat efter nyaste maneret. Verterat af J.G.B. Tr.i Haag, Anno 1698. 1 vol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0507",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.2,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](648,98,894,159) SgKB doss. 4\n\n![text](69,199,870,281) $\\left[ \\text{S t r i n d b e r g, August} \\right] (1849-1912)$\n\n![text](77,321,769,437) Brev från Elsbeth Schering, Berlin till\n\n![text](77,438,625,500) Mathilde PRager (1844-1921)\n\n![text](78,499,742,557) österrikisk översättare och förf.\n\n![text](79,610,281,667) 1 st. 1898\n\n![text](703,801,875,877) 505 57"
+}

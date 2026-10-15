@@ -1,0 +1,16 @@
+{
+ "id": "07-0332",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](755,53,983,123) i: V.a. 25.\n\n![text](42,172,762,247) Castiglione, Lapo di\n\n![text](44,287,984,357) [Översättningar av biografier hos Plutarchus.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0155",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](21,109,435,163) E n c k e l l, Rabbe\n\n![text](21,219,821,281) Dikter övers. till tyska av Nelly Sachs\n\n![text](84,337,577,393) i: NS 1970/107:11 Edfelt"
+}

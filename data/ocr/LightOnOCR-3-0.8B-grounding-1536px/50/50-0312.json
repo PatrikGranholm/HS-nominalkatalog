@@ -1,0 +1,16 @@
+{
+ "id": "50-0312",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](609,48,930,124) Vp 11e:1976/77:11\n\n![text](107,166,594,289) Wesker, Arnold (1932- eng. förf.\n\n![text](108,341,966,404) De fyra årstiderna. Övers.: Göran O. Eriksson.\n\n![text](111,484,855,606) Pjäshäfte Stadsteatern spelåret 1976/77. [Duplic.]\n\n![text](698,802,870,880) LLE 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0181",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![page_number](12,31,55,101) 2.\n\n![text](38,224,855,296) [ ]\n\nMalmsten, Pehr Henric (1811-1883)\n\n![text](103,344,961,464) i-k,m-n. P.H.Malmstens dagboksanteckningar m.m.\n\n![text](185,487,631,552) o-p. Trykta skrifter.\n\n![text](222,592,981,754) = [ Malmsten, släkten]. Släkten Malmstens familjearkiv. 2.\n\n![text](40,854,307,924) Acc. 1959/37."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0551",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/551",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](801,34,968,106) I.f. 12.\n\n![text](44,172,962,440) Fleming, Erik (1487-1548), Riksråd Amiral Riksrådet, amiralen...E- F-s jordebok, egenhändigt skrifven. Början saknas. - Avl.-Fol."
+}

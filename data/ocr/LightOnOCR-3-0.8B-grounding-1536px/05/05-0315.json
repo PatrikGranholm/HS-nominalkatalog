@@ -1,0 +1,16 @@
+{
+ "id": "05-0315",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,165,962,296) [B l a n c k, Erik Anton] (1881–1951) professor\n\n![text](42,310,977,440) Se: Löfstedt, E., Tal vid professor Anton Blancks graf 24–1–1951. N. 100: 8 a:3."
+}

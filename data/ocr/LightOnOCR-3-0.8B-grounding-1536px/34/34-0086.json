@@ -1,0 +1,16 @@
+{
+ "id": "34-0086",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.85,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![title](53,74,561,148) Olof den helige\n\n![text](111,193,468,251) Se: Olav Haraldsson"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0620",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](753,30,944,92) i: F.b. 5\n\n![text](40,201,614,261) Aschaneus, Martinus\n\n![text](40,311,959,431) Förteckningar över gamla calendaria, chronologier, komedier och tragedier.\n\n![text](203,427,997,542) = Aschaneus, M.: Collectanea de antiquitatibus. 4:0. F.b.5. sid.1-11."
+}

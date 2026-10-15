@@ -1,0 +1,16 @@
+{
+ "id": "42-0005",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,254,500,317) Sicilianaren\n\n![text](24,361,880,430) Den bedragne Sicilianaren. Komedi i 1 akt.\n\n![text](126,476,514,544) Se: Molière, J.B.P.\n\n![text](816,461,964,544) Vp. 44."
+}

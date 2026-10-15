@@ -1,0 +1,16 @@
+{
+ "id": "40-0279",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/279",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](648,22,937,88) Kempes autogr.\n\n![text](38,250,914,316) Sandberg, August teaterdir.\n\n![text](36,362,977,540) Herr Redaktör. [Insändare ang. varietén]. Undert. ansvarige: August Sandberg & John Berthman. [Odat.] 8:o. 7 bl."
+}

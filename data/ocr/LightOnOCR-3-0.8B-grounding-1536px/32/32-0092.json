@@ -1,0 +1,16 @@
+{
+ "id": "32-0092",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  983
+ ],
+ "text": "![header](801,22,950,94) S. 193.\n\n![text](25,229,505,292) Musikstycken\n\n![text](27,331,892,450) Fragment af åtskilliga samlingar af musikstycken. 1 bunt."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0590",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](24,244,300,311) Krönika\n\n![text](27,357,318,422) Se: Rimkrönika\n\n![text](716,344,925,427) $^{\\times}$ D. 459 b."
+}

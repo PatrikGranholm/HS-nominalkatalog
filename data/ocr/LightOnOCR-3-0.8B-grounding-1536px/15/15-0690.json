@@ -1,0 +1,16 @@
+{
+ "id": "15-0690",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/690",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  924
+ ],
+ "text": "![text](100,132,998,244) Gotlands Kalkverk AB, Handlingar rörande 1900-1932\n\n![text](248,301,478,362) i: L 97:4:2a"
+}

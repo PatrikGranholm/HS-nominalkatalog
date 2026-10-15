@@ -1,0 +1,16 @@
+{
+ "id": "52-0439",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](159,227,609,302) Öja socken, Söderm.län.\n\n![text](157,342,548,414) F.h.6. avd.102,106.\n\n![text](157,457,324,525) F.1.9:2.\n\n![text](155,566,566,642) F.1.5:5 bl.45,46,48.\n\n![text](157,679,505,755) F.1.5:6 bl.45,46.\n\n![page_number](698,814,870,889) 687 75"
+}

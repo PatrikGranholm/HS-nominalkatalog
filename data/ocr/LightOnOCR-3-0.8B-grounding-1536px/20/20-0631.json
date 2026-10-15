@@ -1,0 +1,16 @@
+{
+ "id": "20-0631",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,207,646,282) H ä l l e s t a d (Östergöt l.)\n\n![text](31,324,999,509) Se: Olsson, S., Köpebrev på arvegods ... [i Häl- lestads socken ...] 1580. Engestr. B.III. 2.19.(nr 18)."
+}

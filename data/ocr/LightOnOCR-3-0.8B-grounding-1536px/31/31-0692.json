@@ -1,0 +1,16 @@
+{
+ "id": "31-0692",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/692",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](24,241,909,314) Montgomery, Malla (avskrivare)\n\n![text](27,354,972,484) Se: Lagerbielke, G., Epilogue pour le 26 d'Octobre 1798. Vp. 93."
+}

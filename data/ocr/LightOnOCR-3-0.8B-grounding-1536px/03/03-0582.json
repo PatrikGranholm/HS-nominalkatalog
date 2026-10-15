@@ -1,0 +1,16 @@
+{
+ "id": "03-0582",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/582",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](101,112,935,271) Benzelia, Eva Catharina (1722-1806) stiftsjungfru, adlad Benzelstierna\n\n![text](103,337,698,389) Se: Benzelstierna, Eva Catharina"
+}

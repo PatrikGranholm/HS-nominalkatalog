@@ -1,0 +1,16 @@
+{
+ "id": "15-0240",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](102,157,772,279) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](105,331,662,393) \"Räkna deri hälsans dagar ...\"\n\n![text](101,414,960,539) Se: Geijer, E.G., \"Ringa gåfvan tag med väskap opp ...\""
+}

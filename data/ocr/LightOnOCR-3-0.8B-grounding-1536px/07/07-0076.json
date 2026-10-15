@@ -1,0 +1,16 @@
+{
+ "id": "07-0076",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,140,585,212) Cantersten, Lars\n\n![text](437,239,842,306) = Engestr. B-V, 2-10.\n\n![text](49,301,862,379) Bref till C- . = \" B-VI, 1-13.\n\n![text](47,367,534,436) Diplomatisk brevväxling.\n\n![text](291,460,944,534) Avl. till Riksarkivet 1883, 1879."
+}

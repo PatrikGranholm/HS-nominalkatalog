@@ -1,0 +1,16 @@
+{
+ "id": "02-0830",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/830",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](818,39,946,107) U.228.\n\n![text](47,224,901,289) August, hertig av Dalarne Bibliotek.\n\n![text](47,339,907,572) Katalog öfver H.K.H. Hertigens af Dalarne Prins Nicolaus August's Bibliotek i Stockholm och på Stjernsund 1859, upprättad af H.Wieselgren. - I vol. Fol."
+}

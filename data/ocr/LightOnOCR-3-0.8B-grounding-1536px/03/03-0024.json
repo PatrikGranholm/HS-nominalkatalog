@@ -1,0 +1,16 @@
+{
+ "id": "03-0024",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](716,18,962,91) i: F.1. 9:4.\n\n![text](38,232,575,299) Baden, Hans Ernstson\n\n![text](38,344,981,531) Gamle graffschriffter och andet mindevaerdigt, som vidis och findis wed domkirchen och ellers andersteder i Lund,... dat. 20 aug.1668."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0567",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](51,170,897,407) Alexis Michaelitsch och Natalia Narischkin. Drame i 2 akter. Se : Gustaf III."
+}

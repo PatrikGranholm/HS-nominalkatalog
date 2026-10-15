@@ -1,0 +1,16 @@
+{
+ "id": "51-0096",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](3,39,109,119) 1704.\n\n![header](792,12,942,91) Vs. 39.\n\n![text](24,251,255,316) Visbok\n\n![text](22,347,948,490) med sånger af blandadt innehåll, upplagd 1704 af S.M.- 1 vol. 8:o.\n\n![footer](24,764,190,847) 1908/55.\n\n![footer](701,788,877,869) S60 LS"
+}

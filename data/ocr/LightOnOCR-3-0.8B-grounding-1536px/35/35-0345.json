@@ -1,0 +1,16 @@
+{
+ "id": "35-0345",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](41,247,418,312) P e r s e, St John\n\n![text](103,357,534,426) Se: Léger, Alexis St."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0221",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](42,177,757,247) [ Hammarsköld , Lorenzo ]\n\n![text](40,296,961,414) Se: Lenngren & Wallmark: Anmärkn. mot Hammar- sköld... = R. 24."
+}

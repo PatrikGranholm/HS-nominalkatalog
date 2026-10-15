@@ -1,0 +1,16 @@
+{
+ "id": "03-0795",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/795",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,248,701,321) Benzestierna, Olof\n\n![text](41,369,592,434) Minnesord ur B:i minnesbok.\n\n![text](164,419,942,545) i: Gjörwell, C.C.: Minnesord utur Stamböcker. Vs.99."
+}

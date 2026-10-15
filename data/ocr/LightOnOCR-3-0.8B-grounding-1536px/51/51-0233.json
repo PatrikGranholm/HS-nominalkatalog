@@ -1,0 +1,16 @@
+{
+ "id": "51-0233",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](740,22,990,96) i: Vt. 128.\n\n![text](25,240,544,317) [W o l l i n , Christian]\n\n![text](27,352,556,427) Verser vid hans graf 1798.\n\n![text](698,803,870,879) 51 232"
+}

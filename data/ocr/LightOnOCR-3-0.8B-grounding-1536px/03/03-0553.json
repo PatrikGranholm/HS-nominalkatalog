@@ -1,0 +1,16 @@
+{
+ "id": "03-0553",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.92,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,23,944,90) V.r.53.\n\n![text](39,248,924,371) Bengtsson, Frans Gunnar (1894–1954) förf.\n\n![text](40,422,999,606) Röde Orm. [D.2: Hemma och i Österled]. Avd.1–2. 4:0. 1 vol. – Maskinskr. med egenhändiga ändringar av förf.\n\n![footer](40,877,191,954) 1962/52"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0354",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](51,212,816,285) Schöldsström, Birger Fredrik\n\n![text](51,334,934,401) Excerpter och anteckningar om litteratörer.\n\n![text](155,441,380,513) i: L 43:43."
+}

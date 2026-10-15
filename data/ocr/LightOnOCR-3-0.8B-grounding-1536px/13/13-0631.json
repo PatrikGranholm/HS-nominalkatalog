@@ -1,0 +1,16 @@
+{
+ "id": "13-0631",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](760,32,963,102) i: Vt.128.\n\n![text](44,143,704,217) Flintberg, Jakob Albert\n\n![text](47,260,372,324) Verser till F-."
+}

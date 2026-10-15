@@ -1,0 +1,16 @@
+{
+ "id": "12-0234",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,140,999,264) Engeström, Johan von (1743-1807) protokollsekr.\n\n![text](55,306,946,424) Permissionsintyg för ryttaren Friedric Biörkhag, 1762\n\n![text](111,481,408,542) i: Autografsaml."
+}

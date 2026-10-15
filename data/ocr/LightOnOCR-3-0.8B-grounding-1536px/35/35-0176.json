@@ -1,0 +1,16 @@
+{
+ "id": "35-0176",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](781,16,948,101) $^{\\times}$ D. 758.\n\n![text](22,249,790,324) Pasqvinus Veredicus\n\n![text](25,359,972,554) (till Swea Ständer om Rijkets nuvarande tillstånd). 1697. (Politisk ströskrift från nämnda år.)"
+}

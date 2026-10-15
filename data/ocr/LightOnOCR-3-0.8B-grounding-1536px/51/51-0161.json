@@ -1,0 +1,16 @@
+{
+ "id": "51-0161",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](164,199,738,269) Vittaryds socken, Kronob.län.\n\n![text](162,302,453,383) F.h.8. avd.25.\n\n![text](162,417,331,490) F.1.9:4.\n\n![page_number](698,803,870,882) 091 LS"
+}

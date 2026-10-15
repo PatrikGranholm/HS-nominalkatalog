@@ -1,0 +1,16 @@
+{
+ "id": "21-0100",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,193,683,269) Infanteriexercis\n\n![text](42,309,944,491) New erdachte Kriegs-exercitia. På 1600-talets senare hälft.- = Rålamb. 8:o., nr.7."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0089",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](20,127,824,199) Troilius, Jacob [avskrivare]\n\n![text](20,248,988,780) Se: Oratio in auguralis lectionum publicarum in Aristotelem. i: R.7. \" : Bibliotheca juridica ... i: R.7. \" : Om de Europeiska staters interessen. i: R.7. \" : Törner, F., Compendium historiae universalis ... i: R.7. \" : Drossander, A., Collegium anatomicum. X.503. \" : Bromelius, M., Praelect. in regnum animale et vegetabile. 1714. X.511.\n\n![page_number](703,801,875,872) 880 87"
+}

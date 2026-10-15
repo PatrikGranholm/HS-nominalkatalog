@@ -1,0 +1,16 @@
+{
+ "id": "33-0532",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](761,103,964,172) i: x. 976.\n\n![title](22,245,627,318) Näringsväsendet\n\n![text](22,358,949,543) Underdålig relation til Hans Kongl. Maj:t vid riksdagen år 1765. (angående folkökningen och näringsväsendet)."
+}

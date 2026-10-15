@@ -1,0 +1,16 @@
+{
+ "id": "16-0533",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](820,15,949,87) T. 13.\n\n![text](50,180,381,242) Gustav III\n\n![text](48,296,947,474) Anteckningar för dramatiska arbeten och om en tillämnad Orden för damer. Autogr. Fragm. 1 tunn bunt, 4:0."
+}

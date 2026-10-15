@@ -1,0 +1,16 @@
+{
+ "id": "03-0473",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](801,41,929,112) Vf.36.\n\n![text](48,209,625,277) Bellman, Carl Michael\n\n![text](48,328,803,396) Skrifter. Orig. och afskr. - 1 portf."
+}

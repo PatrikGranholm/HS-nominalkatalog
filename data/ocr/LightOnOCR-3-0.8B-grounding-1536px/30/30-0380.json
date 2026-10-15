@@ -1,0 +1,16 @@
+{
+ "id": "30-0380",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](807,29,954,103) U. 327.\n\n![text](25,167,901,239) Marklin, Gabriel, f. 1777, d. 1857.\n\n![text](26,281,999,690) Disputationes academicæ annis 1602-1841.- Summarisk förteckning. Med (s.69-76) förteckning öfver \"de saknade disputationerna i Kongl. Samlingen i Stockholm\".- Förteckningen uppgjord med anledning af de Marklinska samlingarnas försäljning till Kungl. Biblioteket i Stockholm. 1 vol. folio."
+}

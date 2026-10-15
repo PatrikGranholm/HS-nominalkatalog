@@ -1,0 +1,16 @@
+{
+ "id": "06-0704",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/704",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.46,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,175,618,247) Brunnerus, Martinus\n\n![text](40,288,392,361) Har ägt hs. D.13."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0790",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/790",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](633,51,935,125) Vp 11d:1977/78:5\n\n![text](114,154,859,284) Buero Vallejo, Antonio (1916- ) spa. förf.\n\n![text](112,324,779,401) Stiftelsen. Övers.: Lasse Söderberg.\n\n![text](111,496,927,576) Pjäshäfte Dramaten spelåret 1977/78. [Dupl.]"
+}

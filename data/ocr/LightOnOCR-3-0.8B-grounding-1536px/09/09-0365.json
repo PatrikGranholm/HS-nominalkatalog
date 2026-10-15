@@ -1,0 +1,16 @@
+{
+ "id": "09-0365",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,158,598,231) $\\mathcal{L}$\n\nD a l s t i e r n a , Gunno\n\n![text](43,279,272,341) Hans lefnad\n\n![text](164,338,979,404) i: Bjurbäck.: Biographier etc.1, sid.42.\n\n![text](733,396,879,464) = I. 6."
+}

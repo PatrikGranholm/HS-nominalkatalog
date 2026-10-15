@@ -1,0 +1,16 @@
+{
+ "id": "30-0158",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.47,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](33,111,612,181) [M a l m g r e n, Johan, lakej]\n\n![text](31,222,908,343) De Geer, Carl (1781-1861) överstekammarjunkare, kansler\n\n![text](33,395,968,747) Anhållan om resepass för excellensen själv, Ulrika De Geer, frk. Charlotta De Geer, mamsell Sofia Bjurström, kammarjungfru Johanna Regis, kammartjänare Johan Romberg, kammarpigan Maria Söderberg, lakejerna Johan Malmgren, Johan Raket, Er. Zetterberg, kusken Carl Malmgren\n\n![text](92,801,390,857) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0249",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header_image](832,18,944,108) handwritten annotation \"J.2a.\" in red ink\n\n![text](55,244,402,306) B a r r, Knut August\n\n![text](54,416,992,707) Manuskript till populärföreläsningar om svenska och utländska författare och konstnärer. - Bellman, Björnson, K.-E. Forsslund, Heidenstam, Ibsen, Kierkegaard, Selma Lagerlöf, Carl Larsson, Levertin, Tagore, G. Wennerberg.\n\n![text](54,751,192,819) 1949/18.\n\n![page_number](23,928,46,971) V"
+}

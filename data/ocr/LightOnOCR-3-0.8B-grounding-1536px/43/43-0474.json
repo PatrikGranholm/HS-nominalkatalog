@@ -1,0 +1,16 @@
+{
+ "id": "43-0474",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](662,37,872,101) i: L.16:4c\n\n![text](51,234,948,311) S t a a f f, Pehr [Gustaf] (1856–1903) publ.\n\n![text](50,351,994,484) Verser vid P[ublicist] klubbenis nya lokals invigning. – U.å. Fol. 2 bl.– Egenh.\n\n![text](705,803,875,875) $\\mathcal{E}\\mathcal{L}\\mathcal{b} \\quad \\mathcal{E}\\mathcal{b}$"
+}

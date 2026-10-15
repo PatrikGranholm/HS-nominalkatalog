@@ -1,0 +1,16 @@
+{
+ "id": "11-0185",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](41,154,275,230) Egger t\n\n![text](44,267,922,340) Se: Sångstycken, Samling av... = S.169."
+}

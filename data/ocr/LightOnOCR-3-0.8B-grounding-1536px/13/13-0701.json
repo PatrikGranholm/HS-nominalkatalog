@@ -1,0 +1,16 @@
+{
+ "id": "13-0701",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](712,44,983,112) B. 503 b 1-2.\n\n![text](42,157,497,224) Flygare, Gustaf\n\n![text](42,269,942,394) Camerallagfarenheten. [ Föreläsningar] af professor Flygare, Upsala vårterminen 1802.-"
+}

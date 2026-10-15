@@ -1,0 +1,16 @@
+{
+ "id": "13-0334",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](792,34,941,104) H.f. 1.\n\n![text](42,162,351,234) [ F e r s e n ]\n\n![text](38,281,964,404) Anteckningar rörande friherrliga och grefliga ätterna Fersen. - 4:0."
+}

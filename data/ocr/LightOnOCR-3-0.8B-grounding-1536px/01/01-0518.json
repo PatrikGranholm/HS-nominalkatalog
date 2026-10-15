@@ -1,0 +1,16 @@
+{
+ "id": "01-0518",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](780,66,909,137) D.142.\n\n![text](46,244,362,311) Alaricus\n\n![text](48,357,479,423) Der Kriegerische....."
+}

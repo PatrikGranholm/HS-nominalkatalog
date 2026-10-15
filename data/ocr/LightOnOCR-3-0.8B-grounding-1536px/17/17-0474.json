@@ -1,0 +1,16 @@
+{
+ "id": "17-0474",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](46,175,564,242) H a g h u n d a härad\n\n![text](46,284,925,407) Ärfeligen ... bortgifne Gods uti H. härad. 1655.-\n\n![text](168,461,618,524) = Engestr. C.VII.1.18."
+}

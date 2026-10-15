@@ -1,0 +1,16 @@
+{
+ "id": "05-0626",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/626",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](555,48,857,118) Vp 11e:1970/71:4\n\n![text](55,130,581,198) B o n d , Edward (1934- )\n\n![text](54,244,984,366) Räddad. (Saved.) Övers.: Sigbrit & Carl-Olof Lång. Bearb.: Bosse Andersson & Jan Håkanson.\n\n![text](53,417,986,484) Pjäshäfte Stadsteatern spelåret 1970/71. [Duplic.]"
+}

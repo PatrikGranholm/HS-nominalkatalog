@@ -1,0 +1,16 @@
+{
+ "id": "14-0597",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](61,137,835,257) [F u n c k, Fredrik Alexander (1816-1874)] kabinettskammarherre\n\n![text](59,319,906,379) Biographica: privata räkenskaper, debetsedlar.\n\n![text](114,431,250,493) L 70:38"
+}

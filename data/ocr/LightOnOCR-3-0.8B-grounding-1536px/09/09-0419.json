@@ -1,0 +1,16 @@
+{
+ "id": "09-0419",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](625,1,875,71) N. 100: 3 k.\n\n![text](35,137,960,269) Danielsson, [Olof] August (1852-1933) professor\n\n![text](36,284,984,488) Anteckningar [av Einar Löfstedt] till Pindaros efter prof. Danielssons föreläsningar. [Upps.] 1901."
+}

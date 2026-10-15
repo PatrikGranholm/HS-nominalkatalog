@@ -1,0 +1,16 @@
+{
+ "id": "12-0412",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](768,16,926,82) LA 4:1-6\n\n![text](34,129,833,251) Ericsson, Johan Elof (1887-1961) handelsminister, disponent\n\n![text](35,327,960,449) Handlingar ur Elof Ericssons arkiv. [Se innehålls- och brevförteckning i realkat.]\n\n![footer](35,807,261,879) acc. 1965/26"
+}

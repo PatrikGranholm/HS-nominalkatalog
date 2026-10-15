@@ -1,0 +1,16 @@
+{
+ "id": "21-0119",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](46,216,522,287) Ingermanland\n\n![text](42,331,900,574) K. M:ts instruction för generalguvernören öfver Ingermanlands och Kexholms län, 1689. Afskr. - = Rålamb. Fol., nr. 96."
+}

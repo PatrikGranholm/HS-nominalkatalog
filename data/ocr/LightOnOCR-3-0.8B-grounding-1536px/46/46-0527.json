@@ -1,0 +1,16 @@
+{
+ "id": "46-0527",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.82,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](637,61,959,127) Vp 11e:1961/62:13\n\n![text](62,141,994,205) T a g o r e , Rabindranath (1861-1941) indisk förf\n\n![text](61,254,620,317) POSTKONTORET. (Indisk afton.)\n\n![text](60,368,992,429) Pjäshäfte Stadsteatern spelåret 1961/62. [Duplic.]\n\n![page_number](703,801,875,875) 525 9b"
+}

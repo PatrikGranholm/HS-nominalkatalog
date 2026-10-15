@@ -1,0 +1,16 @@
+{
+ "id": "32-0262",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](761,21,951,101) D. 1032.\n\n![text](31,242,488,311) Mörner, C O\n\n![text](31,354,990,481) Anteckningar rörande Stralsunds belägring 1807, m.m. Egenhändigt."
+}

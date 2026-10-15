@@ -1,0 +1,16 @@
+{
+ "id": "26-0480",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,13,931,97) B. 143.\n\n![title](25,292,433,369) Landslagen\n\n![text](27,412,947,590) Kristoffers landslag. Skriven vid mitten av 1500-t. Äldre sign. K.B. 72. - Schlyter K.11. XXXVII."
+}

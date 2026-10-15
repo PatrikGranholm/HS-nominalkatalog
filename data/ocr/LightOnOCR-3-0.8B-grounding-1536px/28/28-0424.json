@@ -1,0 +1,16 @@
+{
+ "id": "28-0424",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](614,23,935,90) Vp 11d:1974/75:12\n\n![text](78,137,914,314) Lindgren, Arne H. (1922- ) förf. & Larsson, Barbro (1935- ) skåd.\n\n![text](79,371,894,545) Svart Dagbok. (\"Utanför innanför\" av Arne H. Lindgren och Barbro Larsson. En pjäs efter \"Svart Dagbok\" av Arne H. Lindgren.)\n\n![text](75,629,894,698) Pjäshäfte Dramaten spelåret 1974/75. [Dupl.]"
+}

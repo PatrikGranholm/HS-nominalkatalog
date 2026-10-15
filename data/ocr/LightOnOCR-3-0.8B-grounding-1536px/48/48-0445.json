@@ -1,0 +1,16 @@
+{
+ "id": "48-0445",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](785,12,955,96) $^{\\times}$ D. 841.\n\n![text](24,241,766,312) Ulrica Eleonora d.y.\n\n![text](27,355,937,487) Bref till och från Drottning Ulrika Eleonora d.y. Orig.\n\n![text](707,806,880,877) $\\blacksquare$ 444 87"
+}

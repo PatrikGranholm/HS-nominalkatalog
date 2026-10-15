@@ -1,0 +1,16 @@
+{
+ "id": "41-0632",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/632",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](77,124,840,192) Shakespeare, William(1564–1616)\n\n![text](77,237,857,364) Se: Bellman, Johan Arendt(1707–1765) sekr. i: Autografsamling, böcker."
+}

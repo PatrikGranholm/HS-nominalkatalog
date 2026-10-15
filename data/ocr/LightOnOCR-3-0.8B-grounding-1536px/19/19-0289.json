@@ -1,0 +1,16 @@
+{
+ "id": "19-0289",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](584,37,981,101) Ellen Keys saml. 68:5\n\n![text](84,199,741,267) H e l l b e r g, Gerda, f. Lundberg\n\n![text](88,317,568,379) Anteckningar om Ellen Key."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0513",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](590,33,892,102) Vp 11e:1990/91:1\n\n![text](51,142,761,212) Eriksson, Göran O. (1929–1993)\n\n![text](349,209,379,257) &\n\n![text](51,257,894,324) Bergenstråhle, Johan (1935– )\n\n![text](53,376,388,430) MINNS DU DEN STAD.\n\n![text](53,488,981,548) Päshäfte Stockholms Stadsteater spelåret 1990/91.\n\n![text](54,546,225,611) [Duplic.]"
+}

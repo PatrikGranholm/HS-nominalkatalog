@@ -1,0 +1,16 @@
+{
+ "id": "14-0659",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/659",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.41,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](205,251,716,317) Furuby socken, Kronob.län.\n\n![text](204,356,371,431) F.1.9:4."
+}

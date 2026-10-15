@@ -1,0 +1,16 @@
+{
+ "id": "31-0016",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](166,198,756,265) Medelplana socken, Skarab.län.\n\n![text](164,306,553,377) F.h.9. avd.[II]:74.\n\n![text](164,418,451,490) F.1.9:3 bl.65."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0303",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,177,516,241) Horneius, Contr.\n\n![text](44,294,968,417) Disputatio continens brevem delineationem totius metaphysicae.-\n\n![text](146,411,967,537) i: Collegia logica, metaphysica et theologia.- = P. 14."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0698",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/698",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](27,257,424,321) Livius, Titus\n\n![text](30,374,375,431) Romersk historia.\n\n![text](29,421,968,546) Se: Melander, S.E., Övers....av romerska författare. Vol. 21-28. Vö. 16:21-28."
+}

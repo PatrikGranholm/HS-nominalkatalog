@@ -1,0 +1,16 @@
+{
+ "id": "41-0433",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](164,258,753,327) Segerstads socken, Kalmar län.\n\n![text](162,367,450,442) F.h.8. avd.39."
+}

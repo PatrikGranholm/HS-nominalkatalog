@@ -1,0 +1,16 @@
+{
+ "id": "09-0301",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](43,124,898,237) D a l i n, Olof von (1708-1763) bibliotekarie, kanslråd, skald\n\n![text](45,294,918,414) Order till kanslrådet Clas Ekeblad att infinna sig på Drottningholm 1753\n\n![text](101,470,397,523) i: Autografsaml."
+}

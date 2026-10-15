@@ -1,0 +1,16 @@
+{
+ "id": "18-0057",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,145,979,224) [ Hallgren, f.1810, d.1852, målare.]\n\n![text](37,271,940,447) Notiser om H- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

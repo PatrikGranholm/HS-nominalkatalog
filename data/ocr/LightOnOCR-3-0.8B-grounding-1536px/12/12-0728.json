@@ -1,0 +1,16 @@
+{
+ "id": "12-0728",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/728",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](277,22,622,242) STOP\n\n![title](31,317,800,629) 12 EL-Ez"
+}

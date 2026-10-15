@@ -1,0 +1,16 @@
+{
+ "id": "05-0663",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/663",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](39,183,329,254) Bonde, G.\n\n![text](42,301,940,536) Conspectus regni Sveciae. Se: Benzelstjerna, G.: Anteckningar i historia litteraria. = Engestr. C.IV.1.8."
+}

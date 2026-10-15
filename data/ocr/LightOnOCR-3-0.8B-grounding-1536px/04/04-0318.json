@@ -1,0 +1,16 @@
+{
+ "id": "04-0318",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](738,50,944,115) D. 1095 a.\n\n![text](46,211,707,281) Bergstedt, Carl Fredrik\n\n![text](48,324,968,503) Contemporary life and thought in Sweden. Uppsats skriven för Contemporay réview men refuserad av dess redaktion. - 1 konv. 4:0."
+}

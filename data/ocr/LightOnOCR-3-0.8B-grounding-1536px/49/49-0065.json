@@ -1,0 +1,16 @@
+{
+ "id": "49-0065",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,247,666,313) V ad st e n a k l o s t e r\n\n![text](27,360,700,427) Wadstena clösters jordebook. Fol.\n\n![text](470,470,861,536) G 12 (Riksarkivet).\n\n![page_number](698,806,872,887) b90 67"
+}

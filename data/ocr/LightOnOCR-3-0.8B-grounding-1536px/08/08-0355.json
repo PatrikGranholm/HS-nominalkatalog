@@ -1,0 +1,16 @@
+{
+ "id": "08-0355",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,158,488,224) C o t t e r u s , Chr.\n\n![text](40,264,938,334) Cotteri och Drabicii spådomar. - 3 bl. 4:0.\n\n![text](203,381,633,448) = Engestr. C.IV.1.25."
+}

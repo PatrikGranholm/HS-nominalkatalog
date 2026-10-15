@@ -1,0 +1,16 @@
+{
+ "id": "03-0039",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](133,114,520,172) Bagge af Boo, Jakob\n\n![text](134,225,520,279) Sköldebrev 9/6 1556\n\n![text](133,342,780,403) i: Sköldebrevssamlingen, skåp 1."
+}

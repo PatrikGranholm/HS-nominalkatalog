@@ -1,0 +1,16 @@
+{
+ "id": "05-0851",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/851",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](792,71,940,139) U. 373.\n\n![text](33,118,462,174) Botvidi, Johannes\n\n![text](38,184,577,257) Bot(h)vidi, Johannis\n\n![text](40,302,962,424) Catalogus librorum piae memoriae Doctoris Johannis Bothvidi. - Fol. 4 bl."
+}

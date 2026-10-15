@@ -1,0 +1,16 @@
+{
+ "id": "08-0045",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](38,123,579,196) [C l a r é n, Jonas, betjänt]\n\n![text](37,234,948,349) Fersen, Carl Reinhold von (1716-1786) överhovjägmästare, riksråd\n\n![text](38,407,912,467) Anhållan om resepass för betjänten Jonas Clarén\n\n![text](94,526,389,578) i: Autografsaml."
+}

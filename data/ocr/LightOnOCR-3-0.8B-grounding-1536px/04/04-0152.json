@@ -1,0 +1,16 @@
+{
+ "id": "04-0152",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](58,141,727,210) [Bergklint, Gustaf Valentin]\n\n![text](55,252,987,372) Bergklint, Olof (1733-1805) skald litteraturkritiker, prost\n\n![text](55,430,983,543) Vaggvisa för sonen Gustaf Valentin Bergklint 1783. Egenhändigt manuskript. 1 bl.\n\n![text](112,603,409,657) i: Autografsaml."
+}

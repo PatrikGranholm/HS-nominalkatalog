@@ -1,0 +1,16 @@
+{
+ "id": "04-0028",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](37,140,692,257) B e r g, Carl Natanael (1879-1857) tonsättare\n\n![text](38,376,540,433) Engelbrekt. Utkast av N. B.\n\n![text](112,546,322,603) i: L 111:33"
+}

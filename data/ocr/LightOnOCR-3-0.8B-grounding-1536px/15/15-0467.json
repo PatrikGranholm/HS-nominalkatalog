@@ -1,0 +1,16 @@
+{
+ "id": "15-0467",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](48,227,422,296) Gibson, Harry\n\n![text](46,337,970,457) 3 st. dikter till Jenny Maude, f. Goldschmidt, 1901 & odat.\n\n![text](172,514,396,576) i: L.39:4a."
+}

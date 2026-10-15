@@ -1,0 +1,16 @@
+{
+ "id": "02-0657",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/657",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,112,923,281) Ascheberg, Rutger von (1621-1693) fältmarskalk, generalguvernör, kungligt råd\n\n![text](48,341,956,629) Skrivelse till kammarkollegiet ang. eftersökande, om Befallnings- och Uppbördsmännens borgensmän har i Skåne gått i borgen för flera personer än en och om samma borgensmän skall utvälja, vilka de vill gå i borgen för 1693\n\n![text](105,687,401,741) i: Autografsaml."
+}

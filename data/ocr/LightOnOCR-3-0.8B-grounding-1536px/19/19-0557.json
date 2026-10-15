@@ -1,0 +1,16 @@
+{
+ "id": "19-0557",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/557",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](12,98,690,177) H i e r t a, Lars Johan (1801-72)\n\n![text](14,212,911,334) Se: Stockholm. Stiftelsen Lars Johan Hiertas Minne."
+}

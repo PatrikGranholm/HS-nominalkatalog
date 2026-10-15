@@ -1,0 +1,16 @@
+{
+ "id": "34-0314",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](742,29,928,99) 1: S. 27.\n\n![text](25,250,546,318) O u d r y , Jean Baptiste\n\n![text](25,358,912,484) Reflexions sur la manière d'étudier la Couleur ..."
+}

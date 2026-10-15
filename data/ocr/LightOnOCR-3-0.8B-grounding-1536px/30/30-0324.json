@@ -1,0 +1,16 @@
+{
+ "id": "30-0324",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](512,74,843,140) Vp 11d:1998/99:8\n\n![text](106,182,415,240) Marber, Patrick\n\n![text](104,292,816,364) Närmanden. Övers.: Einar Heckscher.\n\n![text](104,411,964,534) Duplic. pjäsmanuskript, Dramaten, spelåret 1998-1999. Se realkatalogen"
+}

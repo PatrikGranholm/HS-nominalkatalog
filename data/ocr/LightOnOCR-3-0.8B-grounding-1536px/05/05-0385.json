@@ -1,0 +1,16 @@
+{
+ "id": "05-0385",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](712,13,961,80) i: V.s. 143.\n\n![text](40,199,538,266) Blom, Isak Reinhold\n\n![text](40,312,961,552) [Verser av B-.] Skaldebref till Corinna. Orig. ? (= Svart och vitt och grått i anledning av överflödsförbudet år 1794, Saml. skr. 1827 s.116-118). -"
+}

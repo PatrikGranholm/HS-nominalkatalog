@@ -1,0 +1,16 @@
+{
+ "id": "22-0205",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](46,192,564,269) [ Kalender ]\n\n![text](48,312,968,434) Se: Aschaneus, M.: Förteckning öfver gamla calendaria ...\n\n![text](212,421,988,550) i: Aschaneus, M.: Collectanea de antiquitatibus, s.l-ll. - 4:o. = F.b.5.\n\n![text](68,570,998,639) \": Medeltida kalenderiefragment.- = A. 103 a.\n\n![image](461,830,533,948) black circular stamp with vertical white line"
+}

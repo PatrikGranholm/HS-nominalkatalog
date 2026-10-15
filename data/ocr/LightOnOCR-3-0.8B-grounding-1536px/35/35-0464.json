@@ -1,0 +1,16 @@
+{
+ "id": "35-0464",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/464",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](796,18,974,103) × D. 403.\n\n![text](28,253,485,317) Petri, Laurentius\n\n![text](29,358,977,494) Kårt extract med några få rijm på allae Sweriges konungar ... Avskr. från 1600-t."
+}

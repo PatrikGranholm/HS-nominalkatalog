@@ -1,0 +1,16 @@
+{
+ "id": "03-0400",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](46,204,401,281) [ Belgien ]\n\n![text](46,322,844,390) Se: Börstel: Journal de voyage 1711-14."
+}

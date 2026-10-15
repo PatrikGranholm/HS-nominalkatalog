@@ -1,0 +1,16 @@
+{
+ "id": "26-0368",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](641,53,812,120) L 96:30:7\n\n![text](51,133,926,206) [L a n d q u i s t, John (1881- )] professor\n\n![text](50,284,924,430) Sigfrid Siwertz anförande som opponent vid John Landquists disputation 1909.\n\n![text](50,486,166,541) 8 blad\n\n![text](49,603,239,658) Manuskript\n\n![image](468,804,540,931) black circular stamp with vertical white line"
+}

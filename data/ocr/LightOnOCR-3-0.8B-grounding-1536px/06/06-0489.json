@@ -1,0 +1,16 @@
+{
+ "id": "06-0489",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](194,257,642,321) Bro socken, Sthlms län.\n\n![text](194,371,520,434) Se: Roslags-Bro."
+}

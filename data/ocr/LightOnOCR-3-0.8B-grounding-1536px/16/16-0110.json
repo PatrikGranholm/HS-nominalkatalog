@@ -1,0 +1,16 @@
+{
+ "id": "16-0110",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](594,56,927,127) Vp 11e:1999/00:7\n\n![text](81,181,475,247) Gredeb y, Nils\n\n![text](83,296,842,357) BESVÄRLIGA MÄNNISKOR (Unga Klara)\n\n![text](83,462,969,537) Pjäshäfte (duplic.), Stockholms Stadsteater\n\n![text](87,583,520,647) Se även Realkatalogen"
+}

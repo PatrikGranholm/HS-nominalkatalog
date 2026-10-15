@@ -1,0 +1,16 @@
+{
+ "id": "35-0322",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](724,27,931,103) F. 1. 5:5.\n\n![text](27,247,671,317) Peringskiöld, Johan\n\n![text](31,357,746,427) Runstenar i Södermanland 1686. 4:0."
+}

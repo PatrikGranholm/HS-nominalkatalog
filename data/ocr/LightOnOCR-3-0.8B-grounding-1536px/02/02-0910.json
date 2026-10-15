@@ -1,0 +1,16 @@
+{
+ "id": "02-0910",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/910",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](30,116,391,176) A v s k r i f t e r\n\n![text](31,234,255,287) av brev m.m.\n\n![text](83,347,904,464) Se: Ahnlund, N., Excerpter och anteckningar. Förteckn. i realkat. 4 portf.\n\n![text](622,517,850,581) L 69:189-192"
+}

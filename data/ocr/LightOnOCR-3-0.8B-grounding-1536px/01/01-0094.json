@@ -1,0 +1,16 @@
+{
+ "id": "01-0094",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/94",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  944
+ ],
+ "text": "![text](75,111,929,220) A d e l c r a n t z, Carl Fredrik (1716-1796), överintendent\n\n![text](75,277,990,498) Resepass för kusken Johan Öderströms hustru Anna Kaisa Åhman dat. 1758; för hovjägmästaren Fredrik Lagercrantz 1782; för trädgårdsmästaren Anders Petter Lundgren 1782\n\n![text](135,558,431,609) i: Autografsaml."
+}

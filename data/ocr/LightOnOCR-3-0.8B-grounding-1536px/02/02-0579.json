@@ -1,0 +1,16 @@
+{
+ "id": "02-0579",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/579",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](53,209,148,266) Ar v\n\n![text](53,376,924,491) Betänkande öfwer en quaestion huru prestebarn skola arfwa.\n\n![text](274,544,597,607) I: D. 151, s. 311."
+}

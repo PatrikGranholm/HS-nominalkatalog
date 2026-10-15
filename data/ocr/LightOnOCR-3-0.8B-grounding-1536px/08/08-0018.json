@@ -1,0 +1,16 @@
+{
+ "id": "08-0018",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](809,19,975,90) Bvö. 10.\n\n![text](35,137,610,201) Cicero, Marcus Tullius\n\n![text](34,240,977,433) Fyra tal emot L.S.Castilina. Renskrift. På ti- telbladet står antecknat.Nr.3. Ink.d.16 Nov. 1788. - Fol. Blågrått,marmorerat perg.-bd."
+}

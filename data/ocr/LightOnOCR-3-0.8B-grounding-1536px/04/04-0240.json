@@ -1,0 +1,16 @@
+{
+ "id": "04-0240",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](22,146,470,206) Bergman, Th. Funch\n\n![text](20,283,945,411) Århus. Byens opståen og navn av Th. Funch Bergman. [Duplic.]\n\n![text](150,487,521,554) i: L 72:1 (Hunø, B.)"
+}

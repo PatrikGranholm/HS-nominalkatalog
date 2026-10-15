@@ -1,0 +1,16 @@
+{
+ "id": "22-0370",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](29,222,266,287) Karl IX\n\n![text](31,326,954,516) Herttigh Carls synings stadgar, stadgade uthi Nykiöpingh anno 1591. [Jämte:] Konung Johans ordnungh.\n\n![text](114,550,644,629) Engestr. B.I.1.1. (nr 31)."
+}

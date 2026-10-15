@@ -1,0 +1,16 @@
+{
+ "id": "38-0209",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](25,249,629,318) Riksens Ständer\n\n![text](27,361,972,605) Se: Rådsprotocoll, Riksens Ständers Anmärkningar öfver Rådsprotocollen ... För riksdagarna 1723, 1726, 1727, 1731, 1734. Engestr. B.VII.1.9."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0677",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/677",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](48,77,409,140) Liturgiska\n\n![text](49,197,197,252) striden.\n\n![text](48,310,511,368) Ahnlund, Nils, excerpter.\n\n![text](103,423,275,484) i: L 69:2"
+}

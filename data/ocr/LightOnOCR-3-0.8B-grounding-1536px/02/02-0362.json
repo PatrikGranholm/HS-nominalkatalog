@@ -1,0 +1,16 @@
+{
+ "id": "02-0362",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,42,917,106) I.a.17.\n\n![text](38,203,716,272) [ Arckenholtz, Johan ]\n\n![text](35,319,916,442) Handlingar i det politiska målet emot registratorn J- A- af år 1738. - Afskr. Fol."
+}

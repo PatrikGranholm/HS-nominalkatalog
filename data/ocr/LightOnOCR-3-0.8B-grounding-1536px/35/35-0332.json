@@ -1,0 +1,16 @@
+{
+ "id": "35-0332",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](26,247,670,316) P e r i n g s k i ö l d , Johan\n\n![text](27,360,846,424) Se: Messenius, J.: Theatrum nobilitatis."
+}

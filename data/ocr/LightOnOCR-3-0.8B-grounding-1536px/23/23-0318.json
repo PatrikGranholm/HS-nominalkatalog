@@ -1,0 +1,16 @@
+{
+ "id": "23-0318",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](577,56,899,129) Vp 11d:1977/78:10\n\n![text](111,158,953,284) K e y - Å b e r g, Sandro Gustav (1922- förf.\n\n![text](114,340,394,397) Hedersgästerna.\n\n![text](112,562,930,636) Pjäshäfte Dramaten spelåret 1977/78. [Dupl.]"
+}

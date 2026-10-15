@@ -1,0 +1,16 @@
+{
+ "id": "04-0133",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/133",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.13,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,229,536,304) B e r g h u l t , Anders\n\n![text](42,346,496,411) Se: Carlson,C.: Verser"
+}

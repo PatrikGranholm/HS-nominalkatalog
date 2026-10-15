@@ -1,0 +1,16 @@
+{
+ "id": "02-0710",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/710",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](42,224,461,290) A s p , Per Olof von\n\n![text](44,339,908,520) Journal de voyage 1796, [ i Levanten från Konstatinopel efter kusten af Mindre Asien och Grekland till Italien]. - Orig. Fol.\n\n![text](227,567,657,636) = Engestr. C.XI.1.26."
+}

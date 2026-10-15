@@ -1,0 +1,16 @@
+{
+ "id": "05-0798",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/798",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](209,257,722,322) Borrie socken, Malmöh. län.\n\n![text](209,366,662,436) F.h.9.avd. [II]: 120k."
+}

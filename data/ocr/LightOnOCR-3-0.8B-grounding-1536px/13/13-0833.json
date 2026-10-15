@@ -1,0 +1,16 @@
+{
+ "id": "13-0833",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/833",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](87,137,446,197) Forrest, Alec\n\n![text](87,249,557,312) The first British printer\n\n![text](161,364,335,427) i: R 58:7"
+}

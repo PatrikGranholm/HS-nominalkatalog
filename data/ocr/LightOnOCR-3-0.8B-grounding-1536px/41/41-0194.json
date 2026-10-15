@@ -1,0 +1,16 @@
+{
+ "id": "41-0194",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](779,39,950,128) *A. 488.\n\n![text](26,274,438,342) Schröder, A.\n\n![text](27,387,701,461) Epistola ad Dominum Kiellin. Fol."
+}

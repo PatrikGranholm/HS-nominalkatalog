@@ -1,0 +1,16 @@
+{
+ "id": "24-0600",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](840,31,970,103) K. 51.\n\n![title](26,254,341,316) Krönikor\n\n![text](28,371,964,604) Danska krönikor. Avskrifter ur Stephanii samling i Ups. universitetsbibliotek ... avskr. från 1700-t. Avl. från Riksarkivet 20/10 1889. Folio."
+}

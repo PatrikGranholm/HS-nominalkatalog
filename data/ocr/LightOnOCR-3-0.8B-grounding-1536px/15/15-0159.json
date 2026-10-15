@@ -1,0 +1,16 @@
+{
+ "id": "15-0159",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/159",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.39,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](598,34,824,95) Acc. 1984/18\n\n![text](63,148,783,208) Gawell-Blumenthal, Ida (Delsbostintan)\n\n![text](63,260,200,323) Samling\n\n![text](100,375,783,432) Se provisorisk förteckning i realkat.\n\n![text](761,454,826,527) [L]\n\n![text](597,573,967,632) Gawell-Blumenthal, I."
+}

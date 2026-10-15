@@ -1,0 +1,16 @@
+{
+ "id": "35-0080",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,31,951,103) U. 108.\n\n![text](27,251,546,317) P a l m g r e n , Valfrid\n\n![text](29,366,912,482) Reseberättelse rörande biblioteksväsendet i Amerika. 1 vol. fol.\n\n![text](48,762,214,839) 1909/12."
+}

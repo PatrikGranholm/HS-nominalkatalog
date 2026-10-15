@@ -1,0 +1,16 @@
+{
+ "id": "22-0077",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](719,14,992,94) * B. 466:1-5.\n\n![text](40,192,962,319) \"Justitiaehandlingar\" 1780-1787.\n\n![text](38,348,981,652) Ur riksarkivet utgallrade, för K. Bibl. enligt aflemnad förteckning begärda, såsom egande något något intresse för K.B:s samlingar Biographica, Kulturminnen, Boktryckeri, Bibliografi o. d.\n\n![text](40,636,980,830) Tills tid blir för fördelning och speciel rubricering gemensamt behållna under orig.ru-briken. -"
+}

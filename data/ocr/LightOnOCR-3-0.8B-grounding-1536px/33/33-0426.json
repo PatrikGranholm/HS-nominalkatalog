@@ -1,0 +1,16 @@
+{
+ "id": "33-0426",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](31,257,410,329) N y g r e n, Ernst\n\n![text](96,368,767,439) Se: Bönbok från Vadstena kloster.\n\n![text](809,431,941,500) A 82 a"
+}

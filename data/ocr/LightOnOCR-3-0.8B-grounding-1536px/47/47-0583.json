@@ -1,0 +1,16 @@
+{
+ "id": "47-0583",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,87,300,161) T j e c h o v\n\n![text](48,192,246,271) Se: Čechov\n\n![page_number](700,801,872,881) 47 582"
+}

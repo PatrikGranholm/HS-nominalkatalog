@@ -1,0 +1,16 @@
+{
+ "id": "08-0067",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/67",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](62,140,829,209) C l e r c k, Alexander (1668-1727) kamrer\n\n![text](62,257,919,377) Rekommendationsintyg för Britta Staffansdotter 1714\n\n![text](122,433,418,488) i: Autografaml."
+}

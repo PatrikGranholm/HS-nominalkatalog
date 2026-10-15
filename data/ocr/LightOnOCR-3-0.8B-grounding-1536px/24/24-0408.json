@@ -1,0 +1,16 @@
+{
+ "id": "24-0408",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,244,662,312) Kristina, sv. drottning\n\n![text](25,361,988,541) Drottning Kristinas brev \"Dominis ordinibus generalibus uniti Belgij\" ang. Öresundstullen 24 jan. 1646.\n\n![text](166,584,940,654) Engestr. B.I.l.1. (N:o 92) & (N:o 93)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1118",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](838,29,967,96) A. 37.\n\n![text](45,193,291,256) B ö n b o k.\n\n![text](43,309,962,543) Märeta Turesdotters bönbok. Innehållande hel. Birgittas böner. Hel.Mechtilds tre Ave m.m. Vadstenahandskrift, nedskrifven 1501-1508 av nunnan Märeta Turesdotter.-"
+}

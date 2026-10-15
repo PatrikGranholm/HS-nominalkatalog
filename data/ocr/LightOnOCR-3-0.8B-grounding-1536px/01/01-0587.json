@@ -1,0 +1,16 @@
+{
+ "id": "01-0587",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/587",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](735,25,924,92) D. 142 a.\n\n![text](24,224,338,287) A l i n , Oscar\n\n![text](25,330,909,521) Föreläsningar i Englands statsförfattning ; i: Nyström, J.F., Anteckningar efter föreläsningar vid Uppsala Univ."
+}

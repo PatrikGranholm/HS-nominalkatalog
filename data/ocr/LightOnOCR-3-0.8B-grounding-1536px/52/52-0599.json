@@ -1,0 +1,16 @@
+{
+ "id": "52-0599",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/599",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](776,17,908,92) Hu. 7.\n\n![text](25,237,381,309) Österrike\n\n![text](26,343,885,427) Origo Austriacæ familiae (Fr. 1600-t). 4:0.\n\n![footer](700,803,874,880) 669 79"
+}

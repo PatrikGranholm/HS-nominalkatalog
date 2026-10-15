@@ -1,0 +1,16 @@
+{
+ "id": "21-0020",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](578,48,881,122) Vp 11d:1976/77:9\n\n![text](137,164,675,284) I b s e n, Henrik (1828-1906) no. förf.\n\n![text](138,340,970,402) John Gabriel Borkman. Övers.: Axel Ringström.\n\n![text](134,511,933,579) Pjäshäfte Dramaten spelåret 1976/77. [Dupl.]"
+}

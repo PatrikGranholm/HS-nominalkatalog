@@ -1,0 +1,16 @@
+{
+ "id": "49-0033",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](664,44,821,111) R 34:176\n\n![text](18,148,894,227) [ W a d m a n, Johan Anders (1777-1837), förf. ]\n\n![text](51,271,520,334) Warburg, Karl (1852-1918)\n\n![text](51,334,835,392) Föreläsning vid Göteborgs högskola år 1891\n\n![footer](705,801,875,872) ZEO 6b"
+}

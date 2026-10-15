@@ -1,0 +1,16 @@
+{
+ "id": "15-0667",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,91,425,168) [G o r d o n, Frans]\n\n![text](51,211,903,331) Gordons bref till Ax. Oxenstierna, Roussel d:o 1627-1628. Ofullst.\n\n![text](50,384,511,452) Ahnlund, Nils, excerpter.\n\n![text](105,497,311,564) i: L 69:115"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0524",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](719,48,916,115) L 96:31:13\n\n![text](51,131,949,362) Maurina, Zenta (1897-1978) fil.dr, förf:a Wahrheit und Illusion. Sigfrid Siwertz, Ein Porträt\n\n![text](58,421,389,477) 16 blad maskinskr."
+}

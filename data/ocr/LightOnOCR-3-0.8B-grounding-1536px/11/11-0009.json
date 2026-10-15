@@ -1,0 +1,16 @@
+{
+ "id": "11-0009",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](783,2,877,192) Biogr. Sv. (Pf.)\n\n![text](55,214,453,272) Eckerbom, Conrad\n\n![text](53,379,942,506) Åminnelse-tal öfver expeditionss-sekreteraren Clas Gartz, hållit uti P. B. d. 3 Maij 1806. Orig. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0622",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](553,54,856,127) Vp 11d:1985/86:7\n\n![text](68,165,538,234) Molière (1622-1673)\n\n![text](70,282,666,344) Don Juan. Övers.: Lars Forssell.\n\n![text](70,511,927,580) Pjäshäfte Dramaten spelåret 1985/86. [Duplic.]\n\n![image](462,824,535,944) circular black stamp with vertical white and blue stripes"
+}

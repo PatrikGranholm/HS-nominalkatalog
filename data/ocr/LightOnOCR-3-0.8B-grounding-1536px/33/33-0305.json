@@ -1,0 +1,16 @@
+{
+ "id": "33-0305",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.83,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](144,237,375,307) Norrköping.\n\n![text](144,348,433,419) F.h.7. avd.15.\n\n![text](144,461,311,533) F.1.9:3."
+}

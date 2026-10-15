@@ -1,0 +1,16 @@
+{
+ "id": "31-0380",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.14,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](798,25,948,103) Vt. 55.\n\n![text](27,247,360,314) Miödh, Olof\n\n![text](27,360,971,487) Underdåligt Qväde ... på Drottning Ulrica Eleonoras höga namnsdag, d. 4 Julii 1736 ... Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0925",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/925",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](237,0,509,142) Peter Kiel\n\n![text](53,196,439,267) Forsskål, Peter\n\n![text](56,369,566,438) Dagbok. - Tillhörig UB Kiel.\n\n![header](716,17,894,109) Depos. 87."
+}

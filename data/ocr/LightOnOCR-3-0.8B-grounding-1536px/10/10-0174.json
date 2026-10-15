@@ -1,0 +1,16 @@
+{
+ "id": "10-0174",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](592,56,896,130) Vp 11d:1977/78:7\n\n![text](111,162,911,287) Dostojevski j, Fjodor (1821-1881) ry. förf.\n\n![text](110,336,946,564) Onda Andar. Textbearb. och bearb. för scenen: Albert Camus & Andrzej Wajda. Övers. från polskan: Kazimiers Ingdahl & Lars Erik Blomqvist.\n\n![text](109,616,925,692) Pjäshäfte Dramaten spelåret 1977/78. [Dupl.]\n\n![image](466,809,538,938) circular black stamp with vertical white line"
+}

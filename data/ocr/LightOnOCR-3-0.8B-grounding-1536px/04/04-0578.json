@@ -1,0 +1,16 @@
+{
+ "id": "04-0578",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/578",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,206,577,284) Billberg, Johannes\n\n![text](40,324,875,457) Se: Tiblaeus, N.: Mysteria prophetica.... * A.428 b."
+}

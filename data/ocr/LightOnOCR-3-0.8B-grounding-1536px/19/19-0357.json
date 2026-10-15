@@ -1,0 +1,16 @@
+{
+ "id": "19-0357",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](35,124,971,296) H e l t s c h e r, Peter ( -1651) inspektor, amiralitetsfaktor, adlad Rosenbom\n\n![text](37,354,396,412) Se: Rosenbom, Peter"
+}

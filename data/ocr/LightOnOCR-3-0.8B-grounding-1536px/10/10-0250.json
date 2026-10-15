@@ -1,0 +1,16 @@
+{
+ "id": "10-0250",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](777,21,962,90) i: S. 13.\n\n![title](44,144,564,222) D r o t t n i n g h o l m\n\n![text](42,262,942,565) Beschreibung der schildereijen in dem Ess-Sahl in Drotningholm stehen und von den Hofmahler Georg Engelhart Schröder, gemahlet sind, 1730. ( titeln av Ulrika Eleonora egenhändigt)."
+}

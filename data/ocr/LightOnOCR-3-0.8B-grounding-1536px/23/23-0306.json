@@ -1,0 +1,16 @@
+{
+ "id": "23-0306",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](547,35,904,97) Ellen Keys saml. 73\n\n![text](82,198,942,322) K e y, Carl Fredrik Edvin Emil (1822-1892) godsägare, politiker\n\n![text](82,374,977,496) Minnesbok (\"Fars minnen\"). Brev, dikter, anteckningar och tidningsurklipp."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0644",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/644",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](57,113,889,224) B o n d e, Christer (1621-1659) landshövding, riksråd, pres. i kommerskoll.\n\n![text](57,282,931,397) Kvitto på pengar betalade av kamreraren Joachim Cötter 1653\n\n![text](115,457,411,510) i: Autografsaml."
+}

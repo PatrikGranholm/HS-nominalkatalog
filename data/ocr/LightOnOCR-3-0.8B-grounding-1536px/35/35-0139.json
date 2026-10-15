@@ -1,0 +1,16 @@
+{
+ "id": "35-0139",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.74,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](781,32,948,103) S. 29 a.\n\n![text](24,246,666,312) Parametverkstad\n\n![text](24,359,966,484) Parametverkstadens brev m.m. från 1880-talet. 1 bd. 4:0."
+}

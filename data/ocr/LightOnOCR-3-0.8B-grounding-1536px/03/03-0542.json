@@ -1,0 +1,16 @@
+{
+ "id": "03-0542",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,199,779,267) Benedictus Morer de Torlla\n\n![text](40,318,512,377) Se: Rodericus Toletanus"
+}

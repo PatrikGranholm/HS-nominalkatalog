@@ -1,0 +1,16 @@
+{
+ "id": "21-0290",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](701,36,873,101) I j 12:37\n\n![text](90,175,867,292) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](92,348,909,464) Anteckningar om \"Moderniserad Svenska\" jämte citat ur \"Argus 3dje, N. 28 för 1825\". 2 s."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0298",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](161,246,416,312) # Vallentuna ?\n\n![text](159,356,999,429) Böcker och målningar i Ollentuna ? kyrka.\n\n![text](158,471,487,542) F.b.12. sid.107.\n\n![page_number](700,801,874,884) EZE 6b"
+}

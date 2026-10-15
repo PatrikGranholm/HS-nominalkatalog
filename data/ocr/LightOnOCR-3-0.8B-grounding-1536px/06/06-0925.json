@@ -1,0 +1,16 @@
+{
+ "id": "06-0925",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/925",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.23,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](211,254,742,327) Burseryds socken, Jönk. län.\n\n![text](211,362,377,437) F.1.9:4."
+}

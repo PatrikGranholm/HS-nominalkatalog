@@ -1,0 +1,16 @@
+{
+ "id": "04-0216",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](575,33,880,107) Vp 11d:1963/64:3\n\n![text](74,148,988,269) Bergman, Hjalmar Fredrik Elgérus (1883-1931) förf.\n\n![text](75,327,192,388) Sagan.\n\n![text](77,534,900,608) Päshäfte Dramaten spelåret 1963/64. [Dupl.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0404",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](816,13,985,90) Vp. 193.\n\n![text](43,124,640,190) C r e u t z , Hedvig Eleonora\n\n![text](40,237,981,419) Le palais de la vérité. Comedie en cinq actes, et en prose. Nouvelle édition, revue et corrigée.1801. - 8:o. 1 Vol."
+}

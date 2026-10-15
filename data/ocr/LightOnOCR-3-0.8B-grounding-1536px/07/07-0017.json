@@ -1,0 +1,16 @@
+{
+ "id": "07-0017",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](651,36,975,112) Vp 11d:1967/68:77\n\n![text](77,152,954,277) C a l d e r ó n. de la Barca, Pedro (1600-1681) sp. förf.\n\n![text](77,324,915,390) Livet en dröm. Drama. Övers. : Erik Blomberg.\n\n![text](75,536,915,606) Pjäshäfte Dramaten spelåret 1967/68. [Dupl.]"
+}

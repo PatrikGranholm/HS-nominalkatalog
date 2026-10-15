@@ -1,0 +1,16 @@
+{
+ "id": "02-0531",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,60,927,179) Aronius, Ericus Ar., (1659-1701) kyrkoherde Se: Aaronius, Ericus Aar., kyrkoherde"
+}

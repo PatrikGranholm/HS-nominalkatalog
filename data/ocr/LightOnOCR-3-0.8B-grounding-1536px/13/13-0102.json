@@ -1,0 +1,16 @@
+{
+ "id": "13-0102",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](753,18,942,91) * D. 243.\n\n![text](44,162,845,229) Falckenberg, Henrik Georg von\n\n![text](46,272,968,460) Insigne trium coronarum eller relation om den strid ofta Sverige haft med Dannemarck om riksvapnet Tre kronor...1668. - Afskr. Fol."
+}

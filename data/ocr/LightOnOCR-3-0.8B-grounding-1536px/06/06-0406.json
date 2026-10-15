@@ -1,0 +1,16 @@
+{
+ "id": "06-0406",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](28,236,179,297) B r e v\n\n![text](30,343,597,407) Aristidis bref till Eudippe.\n\n![text](150,458,638,522) Se: Aristides & Eudippe."
+}

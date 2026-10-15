@@ -1,0 +1,16 @@
+{
+ "id": "35-0231",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](631,31,954,101) Vp 11e:1977/78:10\n\n![text](56,143,453,204) Paulsen, Marit\n\n![text](55,261,783,321) Malungskullorna eller Vem äger Sverige?\n\n![text](55,372,987,439) Pjäshäfte Stadsteatern spelåret 1977/78. [Duplic.]"
+}

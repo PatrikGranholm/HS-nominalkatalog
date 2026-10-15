@@ -1,0 +1,16 @@
+{
+ "id": "20-0330",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](162,201,696,269) Huddunge socken, Västm.län.\n\n![text](162,309,431,377) F.h.4: LVIII."
+}

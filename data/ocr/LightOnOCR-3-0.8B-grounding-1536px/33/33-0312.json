@@ -1,0 +1,16 @@
+{
+ "id": "33-0312",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](36,224,775,292) Norrköping, Elementarskolan\n\n![text](38,342,877,472) Se: Gödecke, P.A., En kort historik över Sällskapet $\\mathcal{L}$ [Jfr.realkat.]\n\n![text](685,452,870,512) L.18:13c."
+}

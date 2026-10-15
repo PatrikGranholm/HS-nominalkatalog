@@ -1,0 +1,16 @@
+{
+ "id": "04-0492",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](42,30,904,99) 2. V.r.52:1-4.\n\n![text](46,251,883,377) Beskow, Elisabeth Maria (pseud.Runa) (1870-1928)\n\n![text](46,427,250,486) Romaner...\n\n![list](87,530,987,772)\n4. Vid skiljevägen. [1-2.]  \n1. Offereld. Jämte otryckt (?) forts.  \n2. Lärjungavägen. [början kap.1-4; forts. saknas.]\n\n![text](44,861,201,933) 1961/60"
+}

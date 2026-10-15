@@ -1,0 +1,16 @@
+{
+ "id": "50-0264",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,18,948,101) X. 914.\n\n![text](24,244,706,311) Wertmüller, Adolf Ulrik\n\n![text](25,350,862,427) Anteckningar om spel. Ur W:s papper. 8:o.\n\n![page_number](705,803,877,875) 263 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0401",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.82,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,64,91,137) 3.\n\n![text](46,252,920,324) Cederblad, Sven Tryggve (1890-1956)\n\n![text](50,374,999,436) Efterlämnade litteraturhistoriska manuskript...\n\n![list](88,487,598,552)\n6. Vitalis - Laura. 4:0.\n\n![list](85,569,987,755)\n7. Utdrag ur anteckningar om släkten Hummerhjem, gjorda av Krister Knutsson Hummerhjem. 4:0.\n\n![text](48,887,199,957) 1961/36"
+}

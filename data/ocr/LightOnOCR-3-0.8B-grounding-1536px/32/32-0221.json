@@ -1,0 +1,16 @@
+{
+ "id": "32-0221",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](107,100,666,167) [M ö l l e r, Salomon Albert ]\n\n![text](107,241,737,304) Geitlin, Gabriel (1804-1871) prof.\n\n![text](108,328,796,391) Intyg för Salomon Albert Möller, 1828\n\n![text](219,448,513,502) i: Autografsaml."
+}

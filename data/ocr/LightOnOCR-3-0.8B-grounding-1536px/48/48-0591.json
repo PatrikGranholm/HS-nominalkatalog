@@ -1,0 +1,16 @@
+{
+ "id": "48-0591",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/591",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](40,142,289,207) Uppsala\n\n![text](41,287,971,399) Langenfelt, Gösta, Uppsalas anekdotiska arkitektur och öknamn.\n\n![text](188,486,360,548) i: L 72:9\n\n![text](706,804,876,879) 065 87"
+}

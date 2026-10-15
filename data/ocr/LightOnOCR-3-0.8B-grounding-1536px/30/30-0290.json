@@ -1,0 +1,16 @@
+{
+ "id": "30-0290",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.46,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](59,112,711,177) [M a n n, Thomas (1875-1955) förf.]\n\n![text](55,337,731,452) E k, Emy, Excerpter och anteckningar i: L 147:93-94"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0407",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](811,19,959,90) I.h. 2.\n\n![text](38,154,938,269) Hagdahl, Henrik ( ), Härads- skrifvare.\n\n![text](42,293,777,374) Räkenskapsbok 1843-50.- Orig. 4:0."
+}

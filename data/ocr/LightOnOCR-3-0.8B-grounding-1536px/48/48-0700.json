@@ -1,0 +1,16 @@
+{
+ "id": "48-0700",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](816,39,938,109) Vs 172\n\n![text](80,158,475,218) Utile Dulci\n\n![text](79,267,638,390) Vitterhetsnöjen 1-4, 1769-1781 1 vol 8°\n\n![text](80,447,805,506) I del 1-3 är författarnamnen antecknade\n\n![page_number](705,802,875,872) 669 8b"
+}

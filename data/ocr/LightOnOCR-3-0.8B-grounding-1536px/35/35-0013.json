@@ -1,0 +1,16 @@
+{
+ "id": "35-0013",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](28,237,992,480) [P a i j k u l , Otto Arnold, generallöjtnant i Sachsiska hären, f.1662, d.1707] Se: Hiärne, U., Tankar om O- A- P- 1707. Engestr. B.VI.1.27."
+}

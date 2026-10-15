@@ -1,0 +1,16 @@
+{
+ "id": "08-0247",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](788,36,957,103) B.371 b.\n\n![text](40,157,575,224) C o l l i n g , Lars Johan\n\n![text](39,267,959,394) 1: Juris prudentia Svecana eller svenska lagfarenheten.\n\n![text](41,384,958,457) 2: Jus publicum universale et ecclesiasticum."
+}

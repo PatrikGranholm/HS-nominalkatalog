@@ -1,0 +1,16 @@
+{
+ "id": "10-0261",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](50,165,644,241) [ D r o t t n i n g h o l m ]\n\n![text](48,284,946,357) Se: Ehrenström, M.: Interiörer.- = I.e. 7.\n\n![text](66,364,860,491) \": Ekeblad, Cl. J.: Journal. 1766. - = Engestr. B. VII. 2. 16."
+}

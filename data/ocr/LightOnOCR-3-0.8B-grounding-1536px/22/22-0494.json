@@ -1,0 +1,16 @@
+{
+ "id": "22-0494",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](748,15,940,96) * D. 826.\n\n![text](41,184,291,251) Carl XII\n\n![text](38,298,961,421) Kon. Karl XII:s egenhändiga ritning öfver situationen vid Fredrikshall. -"
+}

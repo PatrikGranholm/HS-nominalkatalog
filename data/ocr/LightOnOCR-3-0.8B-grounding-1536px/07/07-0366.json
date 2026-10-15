@@ -1,0 +1,16 @@
+{
+ "id": "07-0366",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](606,56,935,118) Vp 11e:1994/95:5\n\n![text](70,168,583,229) $\\mathcal{V}$\n\nCechov, Anton (1860-1904)\n\n![text](70,281,890,404) KÖRSBÄRSTRÄDGÅRDEN. Komedi i fyra akter. Övers.: Lars Kleberg\n\n![text](70,457,729,571) Pjäshäfte Stockholms Stadsteater spelåret 1994/95. Duplic.\n\n![image](457,828,529,946) black circular stamp with vertical gray line"
+}

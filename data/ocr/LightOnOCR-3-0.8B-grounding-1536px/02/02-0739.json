@@ -1,0 +1,16 @@
+{
+ "id": "02-0739",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/739",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](16,140,603,213) A s p l u n d, Karl (1890-1978) förf., prof.\n\n![text](20,307,471,379) [Rizell, Sven], Minnesord\n\n![text](111,486,321,546) i: L 111:29"
+}

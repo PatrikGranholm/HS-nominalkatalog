@@ -1,0 +1,16 @@
+{
+ "id": "06-1113",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](854,13,964,90) A.82.\n\n![text](38,172,272,239) B ö n b o k\n\n![text](37,287,883,417) Skriven i Vadstena för nunnor i början av 1500-t. - Perg. 1 Vol. 8:o."
+}

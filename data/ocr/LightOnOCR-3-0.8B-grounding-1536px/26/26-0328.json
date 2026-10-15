@@ -1,0 +1,16 @@
+{
+ "id": "26-0328",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](718,22,929,99) i: Vt. 128.\n\n![text](16,241,969,319) [L a m b e r g , Erik, biskop ]\n\n![text](28,371,314,436) Verser till L."
+}

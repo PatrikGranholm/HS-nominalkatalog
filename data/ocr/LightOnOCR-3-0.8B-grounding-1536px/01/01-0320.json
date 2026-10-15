@@ -1,0 +1,16 @@
+{
+ "id": "01-0320",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](27,207,609,287) [Adolf Fredrik]\n\n![text](29,330,972,454) Se: Gripenstedt, J., Tanckar om cronprintzens af Dannemarck förklarande till ... i: X.17"
+}

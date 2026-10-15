@@ -1,0 +1,16 @@
+{
+ "id": "05-0518",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.81,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](37,209,394,274) Bohus län\n\n![text](40,321,916,387) i: Tilas, Sokneskrifvare.2. - M. 25:2."
+}

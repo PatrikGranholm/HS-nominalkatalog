@@ -1,0 +1,16 @@
+{
+ "id": "14-0667",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,161,731,239) F y r b y (Ö. Ryds sn, Östergötland)\n\n![text](98,279,326,346) i: L 70:55:5"
+}

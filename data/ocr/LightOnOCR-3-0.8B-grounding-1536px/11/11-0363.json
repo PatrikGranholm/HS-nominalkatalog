@@ -1,0 +1,16 @@
+{
+ "id": "11-0363",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](775,27,966,109) * B. 437.\n\n![text](44,179,805,361) Ehrenstråle, David Nehrman Jurisprudentia criminalis. -"
+}

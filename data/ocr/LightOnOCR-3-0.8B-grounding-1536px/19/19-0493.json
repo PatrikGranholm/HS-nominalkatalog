@@ -1,0 +1,16 @@
+{
+ "id": "19-0493",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/493",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,174,922,249) \"Hertig Fredrik av Normandie\"\n\n![text](42,293,983,414) eller \"Om Kong Artus i Engeland\". - Bl. 112 r - 153 r. i: = K. 47."
+}

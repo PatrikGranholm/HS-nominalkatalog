@@ -1,0 +1,16 @@
+{
+ "id": "16-0268",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/268",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](855,27,988,99) P. 44.\n\n![text](44,168,699,237) Grubbe, Samuel (1786-1853)\n\n![text](44,282,908,407) Collegium i moral-philosophien ...1827 och ...1829. Anteckningar av C.H.Ekstrand.-"
+}

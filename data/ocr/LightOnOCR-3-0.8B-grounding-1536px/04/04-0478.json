@@ -1,0 +1,16 @@
+{
+ "id": "04-0478",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/478",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](770,49,920,167) Vf. 45:3 a, b, c.\n\n![text](38,167,572,229) Beskow, Bernhard von\n\n![text](38,277,977,401) Tre mindre dikter: På grefve Scheel Plessens bröllopsdag; Till Luna; Hemflyttningen. - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0330",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](5,209,707,290) [Adolf Johan, pfalzgreve]\n\n![text](27,331,994,462) Til hertig Ad. Johan, swar på et des bref ang:de konung Carl G. testamente, 15 okt. 1660.\n\n![text](148,497,700,575) Engestr. B.II.1.10.( nr 7)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0987",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/987",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](64,114,920,234) [B å t h, Jöns Magnus (1786-1843) köpman, hovsekr.]\n\n![text](62,284,770,351) Armfelt, Carl (1764-1846) generalmajor\n\n![text](61,408,936,635) Utdrag ur protokkollet, hållet i generalkrigsrätten i Stralsund 1802 ang. hovsekr. Jöns Magnus Båths tvist med överstelöjtnant Carl Fredrik von Cardell\n\n![text](119,697,414,751) i: Autografsaml."
+}

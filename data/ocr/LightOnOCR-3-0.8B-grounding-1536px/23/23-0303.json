@@ -1,0 +1,16 @@
+{
+ "id": "23-0303",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](609,11,962,127) i: Ellen Keys saml. 70\n\n![text](88,197,946,319) K e y, Carl Fredrik Edvin Emil (1822-1892) godsägare, politiker\n\n![text](89,372,887,431) Dikt av Emil Key till Emilie Högqvist, u.å."
+}

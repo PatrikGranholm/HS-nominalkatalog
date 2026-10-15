@@ -1,0 +1,16 @@
+{
+ "id": "27-0007",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](164,254,353,322) Lappland.\n\n![text](162,357,999,440) F.h.5. avd.36,37,38,39,40,41,43,44,50,51."
+}

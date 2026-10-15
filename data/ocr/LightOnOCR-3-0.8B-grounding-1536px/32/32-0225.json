@@ -1,0 +1,16 @@
+{
+ "id": "32-0225",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](67,100,920,170) [Möllerstedt, Bengt, kvartermästare]\n\n![text](64,212,957,332) Bennet, Wilhelm (1677-1740) generalmajor, landshövding\n\n![text](62,383,921,503) Anhållan om resepass för kvartermästaren Bengt Möllerstedt 1723\n\n![text](122,563,417,617) i: Autografsaml."
+}

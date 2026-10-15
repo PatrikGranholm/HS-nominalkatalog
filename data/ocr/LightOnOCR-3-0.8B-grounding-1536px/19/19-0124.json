@@ -1,0 +1,16 @@
+{
+ "id": "19-0124",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](88,244,350,307) H e d i n, Sven\n\n![text](90,366,276,424) Vegaminnet.\n\n![text](122,477,834,595) Tryckmanus, Svenska Dagbladet, april 1925, i: Autografsamlingen."
+}

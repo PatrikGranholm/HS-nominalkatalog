@@ -1,0 +1,16 @@
+{
+ "id": "07-0707",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](112,146,857,272) [ Chateaubriand, Alphonse de (1877-1951) Fr. förf. ]\n\n![text](111,441,784,566) E k, Emy. Excerpter och anteckningar i: L 147:23"
+}

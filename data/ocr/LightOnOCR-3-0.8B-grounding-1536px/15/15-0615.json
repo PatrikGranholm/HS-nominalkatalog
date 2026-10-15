@@ -1,0 +1,16 @@
+{
+ "id": "15-0615",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](48,171,542,250) [ G l y s i s v a l l . ]\n\n![text](46,287,924,414) Se: Broman, O.J.: Ättqvist ... 1735.- Fol. = H. 8."
+}

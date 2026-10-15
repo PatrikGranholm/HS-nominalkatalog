@@ -1,0 +1,16 @@
+{
+ "id": "08-0447",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,135,994,311) Cronhielm, Gustaf (1664-1737) pres. i upp-handlingskommissionen o. kansli-pres.\n\n![text](49,364,868,481) Kvitto på pengar mottagna av riksrådet Johan Carl Strömfelt 1733\n\n![text](107,540,403,593) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0020",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,39,962,106) Vt.128:1.\n\n![text](44,211,601,284) Berg, Johan, guldsmed\n\n![text](46,322,946,454) Verser vid hans bröllop med Catharina Sivert 1727. - 4:0."
+}

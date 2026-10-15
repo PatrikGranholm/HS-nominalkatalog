@@ -1,0 +1,16 @@
+{
+ "id": "03-0446",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](66,118,903,199) B e l l m a n, Carl Michael (1740-1795) förf.\n\n![text](68,222,868,368) \"I Stocholms stora stad...\" Egenhändig dikt (på baksidan av ett brev till Fru Hjerta)\n\n![text](122,401,419,463) i: Autografisaml."
+}

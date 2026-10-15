@@ -1,0 +1,16 @@
+{
+ "id": "51-0045",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](0,127,477,227) Viola, Alfonso de la\n\n![text](0,237,277,317) 1 Komposition\n\n![text](14,317,731,393) i: Collectio motettorum... S. 227.\n\n![text](694,801,868,880) 51 044"
+}

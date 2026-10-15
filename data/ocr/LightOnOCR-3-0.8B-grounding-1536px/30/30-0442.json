@@ -1,0 +1,16 @@
+{
+ "id": "30-0442",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](25,252,603,317) Martinsson, Herman\n\n![text](27,364,948,489) Se: Syskon Ringen, Handlingar rörande ordens- sällskapet. Fol. Vo. 37."
+}

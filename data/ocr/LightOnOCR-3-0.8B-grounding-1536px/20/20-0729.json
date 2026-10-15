@@ -1,0 +1,16 @@
+{
+ "id": "20-0729",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](724,11,869,74) F.m.80.\n\n![text](44,231,999,302) Höijer, Joseph Otto (1773–1833) professor\n\n![text](47,348,999,526) Grekisk Archäologie efter Gr.L.Professoren Jos.O.Höijers föreläsningar. Upsala 1826. C.H.Ekstrand. 8:o. 156 s. & pärm."
+}

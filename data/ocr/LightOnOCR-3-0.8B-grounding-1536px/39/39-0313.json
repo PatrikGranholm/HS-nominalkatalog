@@ -1,0 +1,16 @@
+{
+ "id": "39-0313",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](485,61,861,124) Rålamb or. 40 184\n\n![text](60,142,784,209) Rålamb, Anders Sigfrid (1753-1841)\n\n![text](61,259,878,381) Situationsritningar af Satesgårdar uti Skåne 78 st"
+}

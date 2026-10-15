@@ -1,0 +1,16 @@
+{
+ "id": "52-0480",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](20,240,338,318) $\\ddot{o} r e g r u n d$\n\n![text](22,354,777,427) Läroverkskataloger 1870–81, spr. term.\n\n![text](66,471,962,597) i: Läroverkskataloger insända af rektorerna. I. 132.\n\n![image](464,834,535,953) circular stamp with black center and two vertical white lines\n\n![text](692,814,866,891) 08b 25"
+}

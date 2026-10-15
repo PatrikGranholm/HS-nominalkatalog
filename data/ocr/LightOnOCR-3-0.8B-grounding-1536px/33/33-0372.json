@@ -1,0 +1,16 @@
+{
+ "id": "33-0372",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](101,110,864,192) [Nya Dagligt Allehanda]\n\n![text](100,336,572,414) Se Ivar Anderssons papper\n\n![text](196,460,366,522) i: L 91:2"
+}

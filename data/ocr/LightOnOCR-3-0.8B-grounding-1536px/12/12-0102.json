@@ -1,0 +1,16 @@
+{
+ "id": "12-0102",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](744,33,881,96) L 51:24\n\n![text](27,224,825,344) Elmquist, Gustaf Henning (1871-1933) ämbetsman, socialpolitiker\n\n![text](29,403,992,572) Räkningar, kvitton, kostnadsförslag samt fraktsedlar och diverse telegram, huvudsakligen från Svenska legationen i Helsingfors, 1921-1925."
+}

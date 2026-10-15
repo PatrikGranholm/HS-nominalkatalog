@@ -1,0 +1,16 @@
+{
+ "id": "17-0178",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](46,170,357,235) G ä r d , härad\n\n![text](45,277,946,350) Se: Albo, Sockenbeskrifning öfver A- o. G- .\n\n![text](210,397,681,466) = Engestr. B.VIII.2.42."
+}

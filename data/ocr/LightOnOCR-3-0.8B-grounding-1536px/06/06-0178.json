@@ -1,0 +1,16 @@
+{
+ "id": "06-0178",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](53,107,948,222) Braun, Wilhelm August Detlof von (1813-1860) skald\n\n![text](57,279,316,339) \"Gåta\". Egenh.\n\n![text](55,388,951,563) Se: Braun, W.: \"Bön\"- \"Gåta\"- \"Epitafium. Till att rista på min egen grafsten!\"- \"Wid Bonifacii hemkomst från långresan\""
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0334",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](162,232,452,297) Vreta kloster.\n\n![text](162,341,611,411) F.h.7. avd.7,59,60,61.\n\n![text](161,451,571,524) F.h.13 n:o 28,30,32.\n\n![text](696,800,866,872) CCE LS"
+}

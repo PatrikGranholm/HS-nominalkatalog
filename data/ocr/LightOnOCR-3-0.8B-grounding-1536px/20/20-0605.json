@@ -1,0 +1,16 @@
+{
+ "id": "20-0605",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](77,111,622,222) H ä g g, Jacob, (1839-1931) amiral, marinmålare\n\n![text](77,250,914,362) Sveriges flaggas historia. Handskr. manuskr., odat.\n\n![text](191,391,400,451) i: L 97:3:4"
+}

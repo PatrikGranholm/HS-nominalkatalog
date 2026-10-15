@@ -1,0 +1,16 @@
+{
+ "id": "17-0015",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](771,24,961,87) M. 244:2.\n\n![text](41,167,959,289) G y l d e n s t o l p e , Edvard (1679-1709). kapten\n\n![text](40,314,942,488) Reseanteckningar på engelska och franska under resa i England och Frankrike 1698-1700.- Orig. 4:0."
+}

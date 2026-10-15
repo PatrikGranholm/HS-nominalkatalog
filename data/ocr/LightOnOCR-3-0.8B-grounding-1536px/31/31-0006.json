@@ -1,0 +1,16 @@
+{
+ "id": "31-0006",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](51,133,476,202) [M e c k, Carl, kapten]\n\n![text](48,237,922,354) Düring, Johan Christoffer von (1695-1709) fältmarskalk, överståthållare\n\n![text](50,411,662,471) Intyg över kapten Carl Meck, 1719\n\n![text](105,529,401,583) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0157",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.13,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](603,39,699,96) L 180\n\n![text](75,175,678,289) F a l l g r e n, Fingal (1909-1974) red.\n\n![text](75,351,885,583) 145 brev och 23 manuskript och korrektur till Fingal Fallgren (resp. tidskrifterna 40-tal och 50-tal, Bonniers förlag). Se förteckning i realkatalogen!\n\n![image](466,830,538,946) black circular stamp with vertical gray line"
+}

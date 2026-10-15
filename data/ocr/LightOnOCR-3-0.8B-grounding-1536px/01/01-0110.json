@@ -1,0 +1,16 @@
+{
+ "id": "01-0110",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](48,93,920,213) [A d e l s k ö l d, Erik Christian (1775-1802), hovjunkare]\n\n![text](48,262,977,322) Adelsköld, Johan Christian (1734-1798), landshövd.\n\n![text](48,352,907,471) Rekommendationsbrev för sonen E.Chr. Adelsköld 1785\n\n![text](105,528,402,581) i: Autografsaml."
+}

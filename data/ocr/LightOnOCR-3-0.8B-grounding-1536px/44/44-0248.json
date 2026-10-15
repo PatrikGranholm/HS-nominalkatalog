@@ -1,0 +1,16 @@
+{
+ "id": "44-0248",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](803,52,912,116) X 742\n\n![text](46,144,622,211) S t i e r n h i e l m, Georg\n\n![text](48,321,555,376) Arithmetica. 14 bl. odat.\n\n![text](38,792,388,857) Fr. RA 5/12 1891/\n\n![text](222,886,411,948) K.E. 6/12\n\n![text](325,946,411,1000) 1999\n\n![text](698,803,872,888) 44 246"
+}

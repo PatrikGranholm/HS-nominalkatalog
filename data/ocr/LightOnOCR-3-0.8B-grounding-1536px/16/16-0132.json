@@ -1,0 +1,16 @@
+{
+ "id": "16-0132",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](831,17,962,92) Ep. 2.\n\n![text](46,140,674,207) Greker i Stockholm 1617.\n\n![text](46,250,925,436) Omnämnda i ett brev av Petrus Kenicius, som begär tillstånd för dem att få hjälp till lösen från sjörövare."
+}

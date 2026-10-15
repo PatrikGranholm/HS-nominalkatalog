@@ -1,0 +1,16 @@
+{
+ "id": "18-0100",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.31,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](211,209,701,274) Halna socken, Skarab.län.\n\n![text](211,313,498,387) F.h.9. avd.24."
+}

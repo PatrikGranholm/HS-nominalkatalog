@@ -1,0 +1,16 @@
+{
+ "id": "38-0480",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](759,18,926,94) I. r. 8.\n\n![text](28,234,999,424) Rosenblad, Mathias (1758–1847), Grefve, Just.st.min. Autobiografi, med bilagor. Orig. Fol."
+}

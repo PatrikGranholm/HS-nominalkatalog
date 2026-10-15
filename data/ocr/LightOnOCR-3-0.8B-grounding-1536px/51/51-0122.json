@@ -1,0 +1,16 @@
+{
+ "id": "51-0122",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,234,381,309) Wisén, Jonas Prästman\n\n![text](24,348,596,429) Bref till C. F. Fallén 1785.\n\n![text](66,464,964,550) i: Fallén, C.F. Bref till. 3. Ep. F. 1.\n\n![text](705,801,875,874) LZL LS"
+}

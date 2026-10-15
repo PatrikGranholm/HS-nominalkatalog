@@ -1,0 +1,16 @@
+{
+ "id": "13-0268",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/268",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](116,151,859,272) F e g r a e u s, Håkan (1635-1693) landshövding, vice pres.\n\n![text](119,330,737,387) Se: Fägerstierna, Håkan Andersson"
+}

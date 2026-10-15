@@ -1,0 +1,16 @@
+{
+ "id": "04-0691",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/691",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](657,11,983,71) efter A.247:London.\n\n![text](59,227,325,287) Birgitta\n\n![text](60,402,951,516) Spridda revelationer samt en bön i engelsk övers. ur Lambeth Palace library MS. 432. - Fotostatkopia."
+}

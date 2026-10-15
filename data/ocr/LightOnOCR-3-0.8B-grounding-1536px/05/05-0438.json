@@ -1,0 +1,16 @@
+{
+ "id": "05-0438",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,170,479,240) Bobergs härad\n\n![text](43,281,918,468) Bref från häradshöfdingen Ficke van Vitzen. 1408. 2 bl. 4:o. Afskr. i: Brocmans samlingar.6.\n\n![text](694,461,925,527) i: M. 10:6"
+}

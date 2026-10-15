@@ -1,0 +1,16 @@
+{
+ "id": "21-0529",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](652,42,957,112) Vp 11e:1964/65:6\n\n![text](60,122,616,184) Johansson, Lennart F.\n\n![text](60,236,433,300) OFFRET. En scenpjas.\n\n![text](58,352,990,421) Pjäshäfte Stadsteatern spelåret 1964/65. [Duplic.]"
+}

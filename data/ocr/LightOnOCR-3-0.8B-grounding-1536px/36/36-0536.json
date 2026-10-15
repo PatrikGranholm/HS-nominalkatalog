@@ -1,0 +1,16 @@
+{
+ "id": "36-0536",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](785,77,950,217) B. 770. B. 771\n\n![text](25,248,564,321) Prytz, Clas Johansson\n\n![text](29,361,951,487) Tractatus Historico-Politicus de Jure Publico Regnorum Sveciæ Gothiæque ...\n\n![image](470,827,541,944) black circular hole with vertical dark stripe"
+}

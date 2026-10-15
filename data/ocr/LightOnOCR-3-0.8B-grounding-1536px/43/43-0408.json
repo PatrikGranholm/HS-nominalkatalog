@@ -1,0 +1,16 @@
+{
+ "id": "43-0408",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](40,109,401,172) Spinnhuset\n\n![text](41,219,192,283) 1698 ff.\n\n![text](40,338,503,401) Ahnlund, Nils, excerpter.\n\n![text](96,452,285,517) i: L 69:47\n\n![page_number](709,799,880,876) 43 407"
+}

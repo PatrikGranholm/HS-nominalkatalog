@@ -1,0 +1,16 @@
+{
+ "id": "03-0456",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,207,603,281) Bellman, Carl Mikael\n\n![text](46,322,761,394) \"Mollberg med svart rock och flor\".\n\n![text](166,387,888,509) i: Samlingar ifrån den Gustavianska skaldeperioden. (s.182). - Vs.75."
+}

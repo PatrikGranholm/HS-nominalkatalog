@@ -1,0 +1,16 @@
+{
+ "id": "33-0527",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](164,219,294,287) Närke.\n\n![text](164,331,472,401) F.h.6. avd.110."
+}

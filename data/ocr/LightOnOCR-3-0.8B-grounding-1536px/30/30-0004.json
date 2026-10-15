@@ -1,0 +1,16 @@
+{
+ "id": "30-0004",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.29,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](87,104,635,224) Macau, Jacques (1936- ) övers.\n\n![text](90,279,464,340) Se: Amnéus, Ernst H."
+}

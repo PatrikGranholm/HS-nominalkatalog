@@ -1,0 +1,16 @@
+{
+ "id": "10-0186",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](61,127,935,348) Douglas, Wilhelm (1683-1763) generalmajor Rekommandationsintyg för mag. Johan W. Paulini, 1727\n\n![text](118,403,414,462) i: Autografaml."
+}

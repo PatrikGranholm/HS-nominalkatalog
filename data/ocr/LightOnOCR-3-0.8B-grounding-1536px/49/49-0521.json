@@ -1,0 +1,16 @@
+{
+ "id": "49-0521",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](792,18,944,106) B. 562.\n\n![text](20,242,498,311) Wasa hovrätt\n\n![text](18,348,1000,431) Kongl. Wasa hofrätts universaler 1774-1799. 4:o.\n\n![page_number](703,800,877,877) 545 67"
+}

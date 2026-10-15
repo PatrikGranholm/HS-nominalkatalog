@@ -1,0 +1,16 @@
+{
+ "id": "27-0341",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](700,23,946,102) i: V.s. 143.\n\n![text](25,248,605,314) L e n n g r e n , Anna Maria\n\n![text](25,367,970,548) [Verser av fru L-.] Till min frack. - \"Lärde med fåfäng kundskap bläncka ...\" - Grefvinnans besök.-"
+}

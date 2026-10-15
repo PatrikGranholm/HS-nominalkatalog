@@ -1,0 +1,16 @@
+{
+ "id": "08-0181",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](811,19,920,102) R. 7.\n\n![title](40,152,355,227) Collegia\n\n![text](41,271,961,454) in historia literaria et historia politica. Samlade och sammambundna (1704) av Jacob Troilius. Flera händer. - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0255",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](753,11,983,84) i: Vt. 128.\n\n![text](41,163,761,354) H e l a n d, Gustaf von, kansliråd Vid H-'s graf 1759.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0333",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](787,12,920,87) F.m. 74\n\n![text](80,251,425,306) Ducati, Pericle\n\n![text](78,357,996,590) Etruria antica. 1-2- [Torino, Milano ... 1925.] Övers. för Svenska arkeologiska institutet i Rom av Frida Billberg. [Maskinskrift.]"
+}

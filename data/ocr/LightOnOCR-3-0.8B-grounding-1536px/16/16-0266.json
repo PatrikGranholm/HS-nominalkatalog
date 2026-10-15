@@ -1,0 +1,16 @@
+{
+ "id": "16-0266",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](791,51,918,118) K. 42.\n\n![text](44,188,437,251) Grubbe, Peder\n\n![text](42,301,924,542) En kortt Extract om Dannemark och Sweriges regenter, som på 200 nogit nær 300 aar er forlöbne , tagen af cosmographiae Johannis Sleidani ... - Orig. 4:0."
+}

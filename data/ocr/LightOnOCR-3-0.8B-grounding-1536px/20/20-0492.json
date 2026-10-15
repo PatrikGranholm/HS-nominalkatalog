@@ -1,0 +1,16 @@
+{
+ "id": "20-0492",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](781,29,969,96) V.s. 7:1.\n\n![text](46,194,964,375) Hyltén - Cavallius, Gunnar Olof Folksägner och folkseder.- 1 Portf. Fol."
+}

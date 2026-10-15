@@ -1,0 +1,16 @@
+{
+ "id": "20-0344",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,181,637,254) H u l t , Jonas [Avskrivare]\n\n![text](40,297,960,450) Se: Colling, L.J. & Wall. - = * B 451. \": Hernberg.- = * B. 452:1-2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0101",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](19,239,559,314) [Troilius, Samuel]\n\n![text](20,354,959,481) Till k. m:t ang. biskop S- T-i herdabrev 1758. Orig.-koncept.\n\n![text](205,527,774,597) Engestr. B.II.2.30.(N:o 41).\n\n![text](705,804,875,876) 001 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0620",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,191,796,267) [ Carl August , kronprins ]\n\n![text](38,311,918,436) Samlingsband angående C- A-s död. Mäst af- skrifter. - 4:0.\n\n![text](160,487,568,552) = Engestr. Osign.26."
+}

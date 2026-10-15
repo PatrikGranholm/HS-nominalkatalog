@@ -1,0 +1,16 @@
+{
+ "id": "20-0016",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](835,33,964,106) N. 45.\n\n![text](40,196,497,270) Hofberg, Herman\n\n![text](40,311,962,431) Allmoge-ord i Westra Nerikes bygdemål. Tryckt 1861. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0013",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.38,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](27,193,646,262) Knut VI, konung i Danmark\n\n![text](27,304,988,377) Se: Westhovius, W., Historia Canuti VI... K.20."
+}

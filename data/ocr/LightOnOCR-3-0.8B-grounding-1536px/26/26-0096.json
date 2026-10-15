@@ -1,0 +1,16 @@
+{
+ "id": "26-0096",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](707,57,916,125) L.25:2:f 1\n\n![text](58,247,630,324) [L a g e r g r e n, släkten]\n\n![text](57,367,955,496) Stamtavlor över släkterna Zettervall och Lagergren."
+}

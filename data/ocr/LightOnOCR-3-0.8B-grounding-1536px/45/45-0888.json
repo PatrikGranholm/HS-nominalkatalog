@@ -1,0 +1,16 @@
+{
+ "id": "45-0888",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/888",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](28,247,179,314) S u s o\n\n![text](29,361,724,427) Horologium divine sapientiae. Utdr.\n\n![text](70,477,438,544) i: Klosterläsning.\n\n![text](861,469,971,549) A. 3.\n\n![text](707,797,881,879) 588 57"
+}

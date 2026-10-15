@@ -1,0 +1,16 @@
+{
+ "id": "06-1139",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](48,75,742,150) \" Börgjutaregården \"\n\n![text](49,194,809,262) = Styckgjuteriet o. dyl. 1527 o. 1530 ff.\n\n![text](48,309,513,375) Ahnlund, Nils, excerpter.\n\n![text](104,421,274,486) i: L 69:1"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0668",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/668",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,235,934,356) Litteratursällskapet, Svenska allmänna\n\n![text](133,411,954,597) Se: Litteratursällskapet i Stockholm. [Hette tidigare: Sv.allm.litteratursällsk.]"
+}

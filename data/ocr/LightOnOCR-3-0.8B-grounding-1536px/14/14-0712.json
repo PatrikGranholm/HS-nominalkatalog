@@ -1,0 +1,16 @@
+{
+ "id": "14-0712",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/712",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](34,172,835,471) Fälttjänstgörningen Reglor uti f-, sammanskrefna åhr 1803.- = Rålamb. 4:o,nr. 171."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0263",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![list](11,222,803,292)\n+ [ C o l u m b u s, Johan, prof., 1640-1684 ]\n\n![text](55,401,999,513) Se: Aurivillius, E., Consideratio quaestionis de testamento ... Columbi.\n\n![text](54,570,394,633) I : D. 151, s. 321."
+}

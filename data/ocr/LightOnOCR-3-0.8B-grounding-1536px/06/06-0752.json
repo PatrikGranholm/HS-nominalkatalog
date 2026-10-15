@@ -1,0 +1,16 @@
+{
+ "id": "06-0752",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/752",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,147,372,217) Bröderna.\n\n![text](44,257,451,330) Skådespel i 5 akter.\n\n![text](44,321,355,387) Se: Palin, Lina"
+}

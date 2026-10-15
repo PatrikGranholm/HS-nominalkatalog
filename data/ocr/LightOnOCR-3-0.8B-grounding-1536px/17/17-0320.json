@@ -1,0 +1,16 @@
+{
+ "id": "17-0320",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,192,520,256) H a c k a e r t , Peter\n\n![text](44,299,883,417) Beskrifning öfver Carlscrona . Orig.? 4:0. 5 bl.\n\n![text](107,412,883,531) Smnb.m.: Lind, J.: Beskrifning öfver Carlscrona stad.- = M. 125."
+}

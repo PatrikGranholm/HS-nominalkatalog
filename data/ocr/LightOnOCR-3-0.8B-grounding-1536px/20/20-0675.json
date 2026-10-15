@@ -1,0 +1,16 @@
+{
+ "id": "20-0675",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/675",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,177,557,241) Hästläkekons t\n\n![text](42,287,979,355) Recept kurer .- 1 Vol. 8:o. Från 1700-talet.\n\n![text](205,383,654,447) = Rålamb. Fol., nr.119."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0666",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/666",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](862,10,935,82) J 3\n\n![text](33,175,840,254) 1865 års män, Föreningen\n\n![text](35,326,590,390) Handlingar. 1-4. 3 vol. fol.\n\n![footer](31,822,168,901) 1950/10\n\n![page_number](696,814,868,891) 999 75"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0849",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/849",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](101,140,683,269) [ B o t w i d, Hans (1901- ) förf. ]\n\n![text](100,437,775,557) E k, Emy. Excerpter och anteckningar i: L 147:19"
+}

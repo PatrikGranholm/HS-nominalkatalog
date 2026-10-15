@@ -1,0 +1,16 @@
+{
+ "id": "06-0723",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](711,66,841,131) X. 935\n\n![text](42,204,618,270) Brynilfsson, Joenn\n\n![text](41,321,998,498) Räkenskap för een rese, som hann gjorde med M.N.A. skip Sancte Oloff och godz åt Hollandth. Anno 1593. - Fol."
+}

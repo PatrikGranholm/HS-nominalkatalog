@@ -1,0 +1,16 @@
+{
+ "id": "49-0407",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,135,444,207) V allnerr, Richard\n\n![text](605,145,785,224) Författare\n\n![text](40,304,642,387) Lampskärmen. 12 bl. 4:o. Original.\n\n![text](142,424,483,547) I Autografsamlingen. Svenska.\n\n![page_number](705,801,879,877) 287 67"
+}

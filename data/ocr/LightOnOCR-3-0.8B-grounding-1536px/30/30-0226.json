@@ -1,0 +1,16 @@
+{
+ "id": "30-0226",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](24,247,507,314) Malmöhus län\n\n![text](29,359,929,427) Embetsmannalängder m.m. af G.Lindeberg. Fol.\n\n![text](131,472,955,592) i: Lindeberg, G.: Genealogiska samlingar VIII. H. 20."
+}

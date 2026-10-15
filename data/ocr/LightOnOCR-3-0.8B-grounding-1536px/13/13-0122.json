@@ -1,0 +1,16 @@
+{
+ "id": "13-0122",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,165,983,292) Falkengren, Germund Abraham, 1713-85, landshöfding.\n\n![text](46,314,946,440) Fullmakter, begrafningsverser m.m. i: Falkengreniana.- Fol. = I.f. 3."
+}

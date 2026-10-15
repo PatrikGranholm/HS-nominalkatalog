@@ -1,0 +1,16 @@
+{
+ "id": "48-0467",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](781,13,931,94) Vt. 63.\n\n![text](25,234,812,314) [Ulrika Eleonora d.y.]\n\n![text](27,355,915,484) Spridda tal, vers m.m. till och över Ulrika Eleonora d.y.\n\n![page_number](701,804,874,881) 99b 8b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0022",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,98,264,155) Knäred\n\n![text](55,207,516,267) Ahnlund, Nils, excerpter.\n\n![text](110,319,299,383) i: L 69:60"
+}

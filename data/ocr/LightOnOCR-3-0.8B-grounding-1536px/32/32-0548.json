@@ -1,0 +1,16 @@
+{
+ "id": "32-0548",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/548",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](825,17,931,88) Vr 58\n\n![text](31,137,500,261) Nilsson, Bo (1937- tonsättare\n\n![text](35,362,999,494) \"Hjärterboken\" (handskrivet); \"Spaderboken\" (maskinskrivet) tr. 1966.\n\n![footer](37,837,174,919) 1966/40"
+}

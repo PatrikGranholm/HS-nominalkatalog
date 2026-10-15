@@ -1,0 +1,16 @@
+{
+ "id": "03-0586",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/586",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](64,114,961,279) B e n z e l i u s, Adolf, (1718-1775) löjtnant, skogsintendent, adlad Benzelstierna\n\n![text](66,338,220,394) Autograf\n\n![text](122,452,419,509) i: Autografsaml."
+}

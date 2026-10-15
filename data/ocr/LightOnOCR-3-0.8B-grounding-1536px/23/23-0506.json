@@ -1,0 +1,16 @@
+{
+ "id": "23-0506",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/506",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.04,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](28,242,685,307) Klercker, Karl Nathanael\n\n![text](27,354,955,427) Se: Order Bok under campagnen 1789. D 977 a"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0066",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,252,342,317) P i n d a r o s\n\n![text](26,364,398,431) Pindaros´s sånger.\n\n![text](107,444,999,517) Se: Ekstrand, C.H., Pindaros´s sånger. Vö.4."
+}

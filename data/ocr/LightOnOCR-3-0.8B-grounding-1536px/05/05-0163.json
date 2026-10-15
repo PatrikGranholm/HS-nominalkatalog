@@ -1,0 +1,16 @@
+{
+ "id": "05-0163",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,197,520,267) Björkman, Jacob\n\n![text](46,311,946,436) Se: Grubbe, S.: Det skönas och den sköna konstens philosophie...\n\n![list](796,421,927,487)\nP. 49."
+}

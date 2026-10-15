@@ -1,0 +1,16 @@
+{
+ "id": "19-0150",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,179,948,264) [ Hedvig Eleonora, Drottning ( ) ]\n\n![text](42,306,959,493) Se: Carl X Gustaf och H- E- . Ättartal. - = H. 46:1-2. Två liggande rullar."
+}

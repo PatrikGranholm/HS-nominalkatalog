@@ -1,0 +1,16 @@
+{
+ "id": "10-0086",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,155,944,240) [D i s s e r t a t i o n u s k a t a l o g ]\n\n![text](39,273,938,398) Se: Boding, D.: Catal. dissertationum in acad. Upsaliensis. - Afskr.\n\n![text](203,444,650,511) = Rålamb. Fol., nr. 66."
+}

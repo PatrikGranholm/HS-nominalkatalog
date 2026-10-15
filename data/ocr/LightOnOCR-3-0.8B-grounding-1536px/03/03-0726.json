@@ -1,0 +1,16 @@
+{
+ "id": "03-0726",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/726",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.23,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](48,155,750,227) Benzelsjerna, Gustaf\n\n![text](49,267,946,512) Disquisitio historica de jure succedndi in regno Sveciae ubi neque modernae reginae neque duci Holsatiae regnum hereditario jure differri retunditur, 1720. - Fol. Orig.\n\n![text](192,528,618,590) = Engestr. B.II.2.15.\n\n![text](272,637,579,699) Id.opus. - 4:0.\n\n![text](416,696,841,757) = Engestr. B.II.2.16."
+}

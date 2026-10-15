@@ -1,0 +1,16 @@
+{
+ "id": "34-0302",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](87,101,849,175) [Otter, Carl von (1766-1813) överste]\n\n![text](87,219,975,336) Adlercreutz, Carl Johan (1757-1815) generaladjutant, statsråd\n\n![text](86,394,993,621) Skrivelse till Konungen ang. placering av officererna överste Carl von Otter, överstelöjtn. Eric Georg Ulfsparre och överstelöjtn. Gustaf Magnus Adlercreutz\n\n![text](142,681,437,736) i: Autografsaml."
+}

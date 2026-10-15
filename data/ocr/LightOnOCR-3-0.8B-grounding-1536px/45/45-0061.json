@@ -1,0 +1,16 @@
+{
+ "id": "45-0061",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](742,22,966,92) i: Vt. 128.\n\n![text](27,242,994,487) [S t r i c k e r , Johan Christopher, Hofpredikant] Stämmornas lag wid Strickerska bröllopet. [1768 15/3.] 4:0, 4 bl.\n\n![page_number](703,800,874,875) 090 57"
+}

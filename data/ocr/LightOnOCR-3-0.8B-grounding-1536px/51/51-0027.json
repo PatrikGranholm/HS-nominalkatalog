@@ -1,0 +1,16 @@
+{
+ "id": "51-0027",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](780,42,951,120) Vp. 260.\n\n![text](25,212,340,280) V i n g t - u n\n\n![text](27,326,844,387) eller Portraitet. Comedie i en akt. Fol.\n\n![text](696,803,868,877) 920 LS"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0391",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](653,22,941,90) Kempes autogr.\n\n![text](44,240,775,311) Hansson, Ola (1860–1925) förf.\n\n![text](44,350,717,427) Vida vyer [Dikt. U.å.] 8:0. 2 bl."
+}

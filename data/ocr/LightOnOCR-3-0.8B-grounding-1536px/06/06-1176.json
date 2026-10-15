@@ -1,0 +1,16 @@
+{
+ "id": "06-1176",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](84,108,680,191) [B ö ö k, Johann, brandvaktsman]\n\n![text](81,224,737,307) Berco, Johan von (1682-1748) kapten\n\n![text](80,339,752,422) Äktenskapsintyg för Johann Böök 1737\n\n![text](136,460,435,524) i: Autografsaml."
+}

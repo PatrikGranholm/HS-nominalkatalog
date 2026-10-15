@@ -1,0 +1,16 @@
+{
+ "id": "31-0659",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/659",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](705,45,935,101) L 178:24:14\n\n![text](48,154,849,277) Molnár, Franz (eg. Neumann) (1878-1952) ungersk förf.\n\n![text](51,328,954,445) EN KOMEDI PÅ SLOTTET. Regiex. för Folkparks- turné 1941.\n\n![text](56,503,401,564) (Duplic. pjäsex.)"
+}

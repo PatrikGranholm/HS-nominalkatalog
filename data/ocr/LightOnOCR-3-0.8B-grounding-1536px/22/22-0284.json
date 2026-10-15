@@ -1,0 +1,16 @@
+{
+ "id": "22-0284",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/284",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](714,21,946,94) B. 529:1-4.\n\n![text](40,202,517,269) Kammarverket\n\n![text](40,316,942,450) Kongl. Förordningar angående kammarwärket. - 4:0."
+}

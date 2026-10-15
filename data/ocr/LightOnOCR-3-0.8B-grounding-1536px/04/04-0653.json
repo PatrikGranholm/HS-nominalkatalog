@@ -1,0 +1,16 @@
+{
+ "id": "04-0653",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/653",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,188,477,261) Birger Jarl\n\n![text](42,306,572,431) Drame en 3 actes. - 4:0. Se: Gyllenborg, G.F."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0566",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,200,896,264) Västra Sönnarslövs socken, Krist.län.\n\n![text](161,306,591,380) F.1.9:4 avd.II bl.12.\n\n![text](709,792,884,874) 595 15"
+}

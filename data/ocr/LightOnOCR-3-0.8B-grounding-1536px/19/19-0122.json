@@ -1,0 +1,16 @@
+{
+ "id": "19-0122",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](711,34,938,96) M. 303:1-4.\n\n![text](39,181,942,252) H e d i n , Sven Anders (1865- ) Geograf\n\n![text](40,301,940,477) Scientific results of a journey in Central-Asia 1899-1902. Det svenska orig.-manuscr.-Vol.1-4. 4 kart. Fol."
+}

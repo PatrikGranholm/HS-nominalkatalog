@@ -1,0 +1,16 @@
+{
+ "id": "32-0281",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/281",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](720,19,947,92) i: Vt. 128.\n\n![text](27,244,647,313) Mörner, Ulrika, g. Piper\n\n![text](27,354,911,483) Lyckönskan 1749. -- Grafskrift över hennes hund."
+}

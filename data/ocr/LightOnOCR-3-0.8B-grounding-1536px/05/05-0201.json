@@ -1,0 +1,16 @@
+{
+ "id": "05-0201",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](104,128,607,193) [Bokman, Maria Helena]\n\n![text](101,301,953,476) Georgii, Per Eberhard (1759-1808] hovrättsråd, underståthållare, landshövding Resepass för Maria Helena Bokman, 1798\n\n![text](270,536,564,588) i: Autografsaml."
+}

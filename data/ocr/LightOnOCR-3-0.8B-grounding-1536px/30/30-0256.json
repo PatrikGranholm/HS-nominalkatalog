@@ -1,0 +1,16 @@
+{
+ "id": "30-0256",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](800,25,951,103) U. 325.\n\n![text](29,246,992,541) Manderström, Christoffer Rutger Ludvig Förteckning på böcker, hwarmed jag sedan 1826 förökat min boksamling, jeme priserne. 8:0. 1 vol."
+}

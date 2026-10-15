@@ -1,0 +1,16 @@
+{
+ "id": "32-0120",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  971
+ ],
+ "text": "![title](24,235,180,301) Mynt\n\n![text](29,333,990,456) Se: Brenner, E., En kort berättelse om våra svänska forna konungars mynt. D. 302."
+}

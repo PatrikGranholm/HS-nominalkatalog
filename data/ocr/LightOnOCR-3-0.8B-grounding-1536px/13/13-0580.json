@@ -1,0 +1,16 @@
+{
+ "id": "13-0580",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](53,130,966,301) Fleming, Herman (1619-1673) pres. i kammarkoll., riksskattmästare, generalguvernör\n\n![text](56,358,207,412) Autograf\n\n![text](112,473,407,529) i: Autografsaml."
+}

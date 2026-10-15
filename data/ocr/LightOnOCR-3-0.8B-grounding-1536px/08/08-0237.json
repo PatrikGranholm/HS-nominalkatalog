@@ -1,0 +1,16 @@
+{
+ "id": "08-0237",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](775,50,942,115) B.374 b.\n\n![text](41,169,575,239) C o l l i n g , Lars Johan\n\n![text](42,284,938,524) Cursus juridicus lämpad till examen juridicum eller Kort indelning till de nödigaste stycken uti svenska lagfarenhetens särskilda delar, föreläst anno 1762."
+}

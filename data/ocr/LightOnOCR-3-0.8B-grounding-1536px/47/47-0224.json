@@ -1,0 +1,16 @@
+{
+ "id": "47-0224",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](37,110,542,167) Textilfabriker\n\n![text](39,222,924,277) Vantmakerier. Klädesfabriker m.m. Linneväverier.\n\n![text](38,337,168,397) 1640-t.\n\n![text](38,454,499,511) Ahnlund, Nils, excerpter.\n\n![text](92,566,282,627) i: L 69:48\n\n![footer](703,806,874,881) EZZ 47"
+}

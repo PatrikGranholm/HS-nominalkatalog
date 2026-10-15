@@ -1,0 +1,16 @@
+{
+ "id": "24-0217",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,246,466,318) Konungssund\n\n![text](29,360,999,486) Se: Groth, O. Th., Fundatio templi K.i: Peringskiöld, J., Monumenta Sveo-Goth. 7,14.F.h.7."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0490",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](12,241,490,317) [M a t t h i æ , Johan ]\n\n![text](26,357,537,427) Acta angående J.M. Afskr.\n\n![text](189,467,617,540) Rålamb. Fol. n:o 176."
+}

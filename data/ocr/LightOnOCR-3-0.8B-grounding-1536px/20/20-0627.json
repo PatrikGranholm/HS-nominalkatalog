@@ -1,0 +1,16 @@
+{
+ "id": "20-0627",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.77,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](162,236,696,306) Häggums socken, Skarab.län.\n\n![text](161,343,452,418) F.h.9. avd.45."
+}

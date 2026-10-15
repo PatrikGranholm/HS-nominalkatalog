@@ -1,0 +1,16 @@
+{
+ "id": "33-0112",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](820,77,951,162) M. 74.\n\n![text](29,244,622,311) Nordström, J. J.\n\n![text](28,358,990,540) Handlingar rörande vissa skyldigheters utgående till Dylta bruk; fr. 1850-talet; jämte 2 bref från friherre Åkerhjelm. Orig. Fol."
+}

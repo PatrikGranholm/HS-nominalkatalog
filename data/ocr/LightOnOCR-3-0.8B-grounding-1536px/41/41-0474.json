@@ -1,0 +1,16 @@
+{
+ "id": "41-0474",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](164,256,835,327) Selångers socken, Västernorr l. län.\n\n![text](162,371,450,441) F.h.5. avd.23.\n\n![text](162,484,329,556) F.1.9:5."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0130",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](51,122,505,202) Le Bret, François\n\n![text](55,240,999,322) Brev från Charles Dançay, 1, 1567 8/7. [Avskr.]\n\n![text](681,361,968,440) i: D 151, s.5."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0463",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](24,247,587,319) Skaraborgs län\n\n![text](25,357,999,487) Se: Handlingar angående skattläggnings methoden för Skaraborgs län. 4:o. B. 535."
+}

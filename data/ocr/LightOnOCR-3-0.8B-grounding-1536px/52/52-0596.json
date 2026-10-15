@@ -1,0 +1,16 @@
+{
+ "id": "52-0596",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/596",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](20,244,379,316) $\\ddot{O}$ s t e r r i k e\n\n![text](22,361,882,480) Oesterreichische Geschichte und Statistik. Fol. 2 vol.\n\n![text](185,524,678,598) Engestr. C.XIII.1.31,34.\n\n![footer](698,811,872,886) 969 79"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0619",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](55,101,464,179) [Roussel, Jakob]\n\n![text](53,220,907,342) Gordons bref till Ax. Oxenstierna, Roussel d:o 1627-1628. Offulst.\n\n![text](50,394,512,464) Ahnlund, Nils, excerpter.\n\n![text](107,510,312,572) i: L 69:115"
+}

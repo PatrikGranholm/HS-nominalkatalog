@@ -1,0 +1,16 @@
+{
+ "id": "09-0331",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,227,425,294) D a l i n, Olof von\n\n![text](27,334,967,407) Öfwer dahlkarlarnes inträde i Stockholm. 1743.\n\n![text](131,448,743,524) i: Engestr. B.II.2.21.(nr 29).\n\n![page_number](957,50,990,97) 2"
+}

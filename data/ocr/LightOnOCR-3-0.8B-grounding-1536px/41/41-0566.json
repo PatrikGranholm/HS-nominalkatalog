@@ -1,0 +1,16 @@
+{
+ "id": "41-0566",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](26,267,968,361) Sevelin, Per Erik (avskrivare)\n\n![text](27,383,961,537) Se: Holberg, L., Den pantsatte bondedrängen. Vp. 194."
+}

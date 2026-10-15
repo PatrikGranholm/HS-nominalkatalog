@@ -1,0 +1,16 @@
+{
+ "id": "05-0817",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/817",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](812,22,941,96) P. 35.\n\n![text](40,192,737,259) B o s t r ö m , [Kristoffer Jakob]\n\n![text](42,306,814,371) Philosophisk statslära. - Fol. 1 Vol."
+}

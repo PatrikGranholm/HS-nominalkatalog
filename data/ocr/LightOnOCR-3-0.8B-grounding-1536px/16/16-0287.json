@@ -1,0 +1,16 @@
+{
+ "id": "16-0287",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/287",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](792,13,961,90) I.g. 10.\n\n![text](18,177,992,304) Grundelstjerna, Albin, f. 1751, d. 1792, kapten vid Lätta dragonerna.\n\n![text](37,333,994,457) Dag-Bok för åhren 1770, 1771, 1772, 1773, 1774, 1775. - 1 Vol. 8:0. Anon."
+}

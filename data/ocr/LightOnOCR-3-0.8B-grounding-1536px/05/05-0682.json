@@ -1,0 +1,16 @@
+{
+ "id": "05-0682",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/682",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.51,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,187,533,259) Bondedrängem.\n\n![text](40,304,794,427) Den pantsatte bondedrängen. Comedie. Se: Holberg, L."
+}

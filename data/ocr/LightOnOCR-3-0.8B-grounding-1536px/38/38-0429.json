@@ -1,0 +1,16 @@
+{
+ "id": "38-0429",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.04,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](75,140,694,198) R o o s, släkten, från Euraåminne\n\n![text](76,254,398,313) Släktanteckningar\n\n![text](151,369,342,429) i: Ep R 13"
+}

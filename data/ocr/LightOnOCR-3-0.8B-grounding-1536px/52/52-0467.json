@@ -1,0 +1,16 @@
+{
+ "id": "52-0467",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![text](44,217,279,289) Örebro\n\n![text](44,336,953,460) Se: Elgenstierna, G., Anteckningar ur Örebro kyrkoböcker.\n\n![text](657,474,822,537) H.10c:6.\n\n![text](698,816,870,891) 52 467"
+}

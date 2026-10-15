@@ -1,0 +1,16 @@
+{
+ "id": "04-0179",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](79,179,790,242) Bergman, Bo (1869-1967) förf.\n\n![text](79,293,835,409) Uttalande om Strindberg av Bo Bergman till Johan Lindström Saxon (1925)\n\n![text](183,469,503,525) i: Autografsaml."
+}

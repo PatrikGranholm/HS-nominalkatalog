@@ -1,0 +1,16 @@
+{
+ "id": "35-0091",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](25,244,748,324) [Palmstedt, Eric och Carl]\n\n![text](29,366,970,604) Se: Lettström, Gunnar, Utdrag av biografiska anteckningar rörande Eric och Carl Palmstedt och deras avkomlingar inom släkterna Stål, Lavén m.fl. i: H. p. 2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0688",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/688",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](162,199,735,269) Hjälmeryds socken, Jönk. län.\n\n![text](161,303,331,381) F.1.9:4."
+}

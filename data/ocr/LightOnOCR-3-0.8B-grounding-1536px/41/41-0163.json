@@ -1,0 +1,16 @@
+{
+ "id": "41-0163",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](37,131,761,256) [S c h o l a n d e r, Göran (1857-1882) löjtnant]\n\n![text](38,312,485,372) Papper rörande arvskifte\n\n![text](93,429,357,487) i: I s 11:4:44"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0311",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](788,22,986,80) L 174:1-6\n\n![text](33,138,999,266) O t t o w, Katharina Martha Elisabeth (1887-1966) sjuksyster\n\n![text](33,317,484,385) Papper, 1 kapsel, fol.\n\n![list](55,387,731,719)\n1. Brev\n2. Ms, (Wallin, Ebba)\n3. Utmärkelser m.m.\n4. Div. Tryck\n5. Fotoalbum samt gästbok, 1 vol.\n6. Fotoalbum, 1 vol."
+}

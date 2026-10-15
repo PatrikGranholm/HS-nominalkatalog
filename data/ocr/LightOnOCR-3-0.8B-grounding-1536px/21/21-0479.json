@@ -1,0 +1,16 @@
+{
+ "id": "21-0479",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,172,735,249) Johannes Mathaei [Övers.]\n\n![text](37,292,938,416) Se: Alanus de Rupe, jungfru Marie psaltare.- = A. 2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0329",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](140,174,677,291) Bergstrand, Bo skådesp.\n\n![text](140,341,920,517) \"Ballongen spricker\" (för barn 4-7 år) av Christina Nilsson i samarbete med Bo Bergstrand och Gustav Jonsson.\n\n![text](139,540,938,611) Pjäshäfte Dramaten spelåret 1976/77. [Dupl.]\n\n![text](583,652,906,722) Vp 11d:1976/77:10"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0283",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](819,22,970,101) M. 306.\n\n![text](27,245,707,311) Mandeville, Johannes de\n\n![text](27,361,971,479) Reise til det hellige Land i A. 1355. En nyere dansk Oversættelse efter Latinen."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0296",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/296",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,218,511,287) Bauman, Petter B.\n\n![text](40,336,550,401) Se: Versalbum. Vs.136."
+}

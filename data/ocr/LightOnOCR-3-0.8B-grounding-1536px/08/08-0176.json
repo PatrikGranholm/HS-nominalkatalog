@@ -1,0 +1,16 @@
+{
+ "id": "08-0176",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](790,24,938,96) Vu. 69.\n\n![title](38,144,435,210) C o l l e c t i o n\n\n![text](38,257,996,491) of English Poetry, principally political Satyrs from the last years of Charles II. - 314 s.4:o. Skänkt till KB 19/11 1859 av greve E.C. Gyldenstolpes arvingar."
+}

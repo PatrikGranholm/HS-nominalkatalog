@@ -1,0 +1,16 @@
+{
+ "id": "28-0707",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](802,25,951,99) A. 232.\n\n![text](27,242,527,312) Livre d'heures\n\n![text](27,350,990,424) Handskrift från 1400-talet. Perg. 1 vol. 16:o."
+}

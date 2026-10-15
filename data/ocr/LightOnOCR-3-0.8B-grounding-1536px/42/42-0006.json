@@ -1,0 +1,16 @@
+{
+ "id": "42-0006",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  891
+ ],
+ "text": "![text](31,108,243,168) Sickla\n\n![text](31,226,493,287) Ahnlund, Nils, excerpter.\n\n![text](86,339,275,403) i: L 69:34"
+}

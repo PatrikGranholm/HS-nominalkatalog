@@ -1,0 +1,16 @@
+{
+ "id": "22-0082",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](748,6,940,78) * A. 915.\n\n![text](44,162,498,227) Juusten, Paulus\n\n![text](42,274,998,463) Catalogus et ordinaria successio episcoporum Finlandensium. Afskr. fr. 1600-t. med tillägg. Fol.\n\n![text](227,471,757,596) Afskrift.- 4:0. = Engestr. B.IX.1.46."
+}

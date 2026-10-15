@@ -1,0 +1,16 @@
+{
+ "id": "12-0530",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](742,22,992,90) D. 1210:1-5.\n\n![text](49,154,689,217) E r i z z o , Nicolo 3:o Andrea\n\n![text](50,267,990,452) Dispazij di N- E- , bailo alla Porta Ottomana, al senato di Venezia 1739-1742. Tom. 1-5. - Orig.-registr.\n\n![text](824,603,990,677) 1907/90."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0147",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,22,949,101) x. 811.\n\n![text](25,254,749,318) P l a t e n , Baltzar Bogislaus von\n\n![text](26,367,967,548) Ur B.B.v.P:s efterlämnade papper. Uppsatser och handlingar rörande Sveriges försvarsväsen. Koncepter, avskrifter, original. 1809-1829."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0109",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](49,181,731,274) [ Adelns historia ]\n\n![text](48,307,864,436) Handlingar till svenska adelns historia. 4 kvartband. Avskrift.\n\n![text](190,487,722,557) = Engestr. osign. 44:1-4."
+}

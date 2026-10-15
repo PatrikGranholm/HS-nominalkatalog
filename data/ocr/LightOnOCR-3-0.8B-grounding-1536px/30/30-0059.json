@@ -1,0 +1,16 @@
+{
+ "id": "30-0059",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](24,248,585,327) Magnus Ladulås\n\n![text](29,374,172,443) Stadga.\n\n![text](235,454,661,523) Rålamb. Fol. N:o 126."
+}

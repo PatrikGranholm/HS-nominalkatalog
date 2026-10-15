@@ -1,0 +1,16 @@
+{
+ "id": "02-0905",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/905",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,224,261,287) Aviser\n\n![text](27,324,966,463) ifrån Påland på åthskillige datis a:o 1655 ... opläsne här i Wästerås d. 2 dec. ... 1655.\n\n![text](109,494,661,574) Engestr. B.I.2.24. (nr 12)."
+}

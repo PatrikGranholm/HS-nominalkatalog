@@ -1,0 +1,16 @@
+{
+ "id": "18-0205",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](798,68,909,128) L 175\n\n![text](85,151,998,281) Hammarsköld, Hedvig Eleonora \"Hedda\" f. Hammarsköld (1810-1890)\n\n![text](88,341,496,414) Efterlämnade papper.\n\n![text](87,427,705,587) Se förteckning i realkatalogen \"Övriga arkivbildare\" Pärm 13"
+}

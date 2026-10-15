@@ -1,0 +1,16 @@
+{
+ "id": "32-0448",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](796,1,945,79) M. 198.\n\n![text](26,232,521,298) Nicander, Henric\n\n![text](26,337,969,470) Rese-journal, Juli-September 1778 (Stockholm - Köpenhamn - Halmstad). Orig. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0226",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](33,112,994,227) Barnekow, Christian (1694-1762) generallöjtn. landshövding\n\n![text](36,283,281,344) Autograf 1750\n\n![text](92,401,388,457) i: Autografsaml."
+}

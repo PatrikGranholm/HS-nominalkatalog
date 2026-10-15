@@ -1,0 +1,16 @@
+{
+ "id": "21-0607",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/607",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,22,948,102) I.p. 5.\n\n![text](48,167,925,302) Jonae, Petrus Angermannus ( ) biskop i Wexiö.\n\n![text](45,299,964,542) En christelig lijkpredikan öfver Germundus Jonae [Palma] fordom kyrkoherde i Göteryd 1611; jämte anteckningar om hans efterkommande. Afskr.- 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0344",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,181,999,251) Catharina II, kejsarinna av Ryssland.\n\n![text](40,297,859,418) Se: Armfelt, G. M.: Brev till A- från... * D. 1024."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0241",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](37,225,588,290) Barnsjukdomar.\n\n![text](37,341,911,461) Sätt att känna och .... bota barnsjukdomar, 1754.\n\n![text](157,453,981,631) = Grau, O.: En nyttig book, som innehåller såväl en god hushållning som hälsans iachttagande 1749, sid. 313-318.\n\n![text](787,622,914,683) X. 391."
+}

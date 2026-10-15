@@ -1,0 +1,16 @@
+{
+ "id": "48-0365",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](22,247,381,321) U g g l a , Maria\n\n![text](679,247,968,324) \"fru på Höjen\"\n\n![text](24,358,598,429) Bref till C. F. Fallén 1793.\n\n![text](86,471,988,546) i: Fallén, C.F., Bref till. 4. Ep. F. 1.\n\n![text](701,806,872,880) b9c 8b"
+}

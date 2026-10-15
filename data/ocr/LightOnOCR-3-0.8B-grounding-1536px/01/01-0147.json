@@ -1,0 +1,16 @@
+{
+ "id": "01-0147",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](38,171,394,243) Adler, Viggo\n\n![text](40,287,940,412) Se: Strindberg, A.: Brev till V- A- . - = Ep.S. 53 c."
+}

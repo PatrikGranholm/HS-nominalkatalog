@@ -1,0 +1,16 @@
+{
+ "id": "48-0638",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/638",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](835,13,948,99) 0. 7.\n\n![text](21,235,747,421) Upsala universitet Upsala academies stadgar.\n\n![text](705,803,875,875) 289 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0892",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/892",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](44,227,400,309) [ A v e s t a ]\n\n![text](46,346,761,474) Se: Harmens, L.: Berättelse om A-. i: Rålamb. s. Fol. nr.42."
+}

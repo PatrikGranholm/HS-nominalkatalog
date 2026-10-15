@@ -1,0 +1,16 @@
+{
+ "id": "19-0660",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/660",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,175,603,251) [ H j e l m , Peter Jacob ]\n\n![text](48,289,868,368) Ägare till: X. 578, 579 och Vs. 65:1-3. -"
+}

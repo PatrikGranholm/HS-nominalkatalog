@@ -1,0 +1,16 @@
+{
+ "id": "50-0333",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](22,242,394,307) Wessman, N.\n\n![text](24,354,594,421) Reseanteckningar i Blekinge.\n\n![text](166,467,554,534) Engestr. B.IX.1.27.\n\n![text](701,801,875,880) 332 05"
+}

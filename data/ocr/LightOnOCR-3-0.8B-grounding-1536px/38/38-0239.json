@@ -1,0 +1,16 @@
+{
+ "id": "38-0239",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](744,25,948,114) $\\text{D. 459 b.}$\n\n![title](29,254,427,317) Rimkrönika\n\n![text](29,358,999,606) \"Lilla rimkrönikan\" från Erik Årsäll jämte fortsättning från Konung Karl till Sten Sture; därefter Konung Gustaf I:s rimkrönika, fortsatt till 1532."
+}

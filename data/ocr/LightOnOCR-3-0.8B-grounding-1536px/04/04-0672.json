@@ -1,0 +1,16 @@
+{
+ "id": "04-0672",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/672",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](809,36,937,106) A. 89.\n\n![text](40,167,388,233) Birgitta.\n\n![text](42,266,938,447) Quindecim orationes på tyska jämte ett flertal andra böner. Från början av 1500-t. - 1 Vol. 16:0."
+}

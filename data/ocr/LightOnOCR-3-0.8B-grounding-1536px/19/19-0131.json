@@ -1,0 +1,16 @@
+{
+ "id": "19-0131",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](707,34,917,97) i: L.16:4c\n\n![text](51,232,997,476) H e d l u n d, Sven Adolf (1821-1900) tidn-man August Abrahamson. [Biografi]. - U.å. Fol. 6 remsor. - Egenh."
+}

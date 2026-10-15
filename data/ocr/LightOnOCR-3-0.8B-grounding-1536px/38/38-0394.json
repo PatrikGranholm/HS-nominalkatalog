@@ -1,0 +1,16 @@
+{
+ "id": "38-0394",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/394",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.08,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,247,544,317) Roman, Johan Helmich\n\n![text](29,357,966,431) Se: Sonate a Violino Solo Col Basso. S. 177."
+}

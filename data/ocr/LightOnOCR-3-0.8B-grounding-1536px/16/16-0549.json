@@ -1,0 +1,16 @@
+{
+ "id": "16-0549",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](772,29,964,109) * D. 992.\n\n![text](48,157,379,221) Gustaf III\n\n![text](48,266,966,394) Originalbref och handlingar med konung Gustaf III:s underskrift. 1767-92.-"
+}

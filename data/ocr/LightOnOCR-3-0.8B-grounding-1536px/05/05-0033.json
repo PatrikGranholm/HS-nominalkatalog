@@ -1,0 +1,16 @@
+{
+ "id": "05-0033",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](24,191,424,272) [B i e l k e, Nils]\n\n![text](25,311,969,445) Till Swea håfrät om Bielkens sakz afgörande, 7 mars 1705.\n\n![text](229,482,758,556) Engestr. B.II.2.2.(nr 91)."
+}

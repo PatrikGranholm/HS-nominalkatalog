@@ -1,0 +1,16 @@
+{
+ "id": "41-0409",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](720,29,966,109) S. 57,58,59.\n\n![title](27,248,425,314) Scrap-book\n\n![text](16,359,989,704) Handteckningar och målningar af prof. J. W. Wallander, Emil Hallgren m.fl. 3 vol.(Fol.4:o. 8:o.) Vol. i 8:o har titeln: \"Tillfällighetsblad samlade i Fru Theclas kotteri på Fogelbo\". Gåva av fru Thecla Dahlin f. Littke, och fröken Elin Littke."
+}

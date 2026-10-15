@@ -1,0 +1,16 @@
+{
+ "id": "47-0002",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](37,82,250,142) Teater\n\n![text](37,193,261,256) m.m. 1630-t.\n\n![text](39,309,500,371) Ahnlund, Nils, excerpter.\n\n![text](93,424,283,487) i: L 69:48\n\n![text](703,804,872,881) 47 001"
+}

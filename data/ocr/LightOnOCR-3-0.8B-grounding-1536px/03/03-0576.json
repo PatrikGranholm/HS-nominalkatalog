@@ -1,0 +1,16 @@
+{
+ "id": "03-0576",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.46,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,56,912,121) L 45:6:4\n\n![text](69,217,742,340) Benson, William (1682-1754) eng. kritiker, politiker\n\n![text](67,392,963,739) Breef till Herr Jacob Banck af Börden Swänsk men naturaliserad och en ledamot af närvärande [!] Parlamente Angående Then Sidsta fahrliga lära Minehead doctrine... - Fol. 25 bl. - Övers. till svenska av W. Benson, A Letter to Sir J- B-, by birth a Swede, ... Lond. 1711."
+}

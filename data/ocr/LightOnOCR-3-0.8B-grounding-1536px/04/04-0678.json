@@ -1,0 +1,16 @@
+{
+ "id": "04-0678",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/678",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](774,52,884,110) A 540a\n\n![text](94,135,492,200) Birgitta, helgon\n\n![text](94,302,507,359) Regula sancti Salvatoris\n\n![text](94,467,423,527) [olim acc. 1998/31]"
+}

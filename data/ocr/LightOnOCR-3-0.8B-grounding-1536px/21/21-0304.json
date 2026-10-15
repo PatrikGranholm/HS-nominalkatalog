@@ -1,0 +1,16 @@
+{
+ "id": "21-0304",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.21,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](768,48,927,117) L 119:29\n\n![text](48,164,686,227) Jakobsbergs folkhögskola\n\n![text](47,276,700,396) Petander, Karl Timoteus (1883-1974) folkhögskolerektor\n\n![text](47,452,962,512) Papper rörande Jakobsbergs folkhögskola 1946-1948\n\n![text](50,786,184,859) 1975/34"
+}

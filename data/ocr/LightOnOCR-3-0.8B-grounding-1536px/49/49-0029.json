@@ -1,0 +1,16 @@
+{
+ "id": "49-0029",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,25,947,102) B. 327.\n\n![text](25,247,583,311) Wadenstierna, L\n\n![text](26,364,992,482) Annotata in Jus Svecanum ex privatis prælectionibus consult. Dn. L. Wadensteen.\n\n![text](703,806,875,884) 820 67"
+}

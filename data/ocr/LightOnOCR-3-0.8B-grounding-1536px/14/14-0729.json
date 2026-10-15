@@ -1,0 +1,16 @@
+{
+ "id": "14-0729",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](53,94,305,162) Förberg\n\n![text](55,207,517,269) Ahnlund, Nils, excerpter.\n\n![text](111,319,301,384) i: L 69:60"
+}

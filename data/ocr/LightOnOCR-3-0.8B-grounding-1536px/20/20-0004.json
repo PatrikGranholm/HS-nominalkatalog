@@ -1,0 +1,16 @@
+{
+ "id": "20-0004",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.81,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](35,233,474,303) Hochmut, Ludvig\n\n![text](98,346,568,414) Se: Visocki-Hochmut, L."
+}

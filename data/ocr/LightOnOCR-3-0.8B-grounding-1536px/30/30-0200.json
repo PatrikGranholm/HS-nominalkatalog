@@ -1,0 +1,16 @@
+{
+ "id": "30-0200",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.48,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,198,501,266) Malmström, Per\n\n![text](26,314,998,667) Förslag att fira jubelfesten 1793 med upprättande af en ... Societet eller Orden, hufvudsakl. afsedd för främjande af kännedom af Orientaliska litteraturen och med namnet Aurora-Orden; eller åtminstone till upprättande i hufvudstaden af ett orientaliskt tryckeri ... Orig. Fol.\n\n![text](88,712,983,843) i: Handlingar till K.Bibliotekarien P- M-s biografi. I. m. 2.\n\n![image](463,831,535,949) black circle with vertical white line inside"
+}

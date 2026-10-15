@@ -1,0 +1,16 @@
+{
+ "id": "32-0175",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](729,39,894,109) X.857 c.\n\n![text](35,259,185,324) M å t t\n\n![text](37,374,935,447) Om mått och wicht. [Rubr.-titel]. 1vol.fol.\n\n![footer](31,869,183,946) 1955/50"
+}

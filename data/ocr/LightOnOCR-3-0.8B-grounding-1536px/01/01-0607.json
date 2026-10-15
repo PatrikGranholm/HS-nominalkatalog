@@ -1,0 +1,16 @@
+{
+ "id": "01-0607",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/607",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](822,48,972,127) Vp.162.\n\n![text](31,227,520,294) A l l i n g h a m, J. T.\n\n![text](30,334,951,464) Lyckan är muntrande eller Lorden i hast. Commedie i 2 acter. Fri öfvers. Fol. 53 s."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0513",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](674,87,825,154) L 93:3:1\n\n![text](46,192,977,397) [ S e r g e l, Johanna Carolina Elisabeth (1793- ) g.m. generalauditören Daniel Forelius ]\n\n![text](84,441,925,570) Förmyndareräkning för J. C. E. S., samt arvskvitto"
+}

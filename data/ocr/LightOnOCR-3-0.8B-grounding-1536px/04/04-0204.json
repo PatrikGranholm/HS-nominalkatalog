@@ -1,0 +1,16 @@
+{
+ "id": "04-0204",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](805,84,905,148) Ib 81\n\n![text](64,196,792,319) Bergman, Hjalmar Fredrik Elgérus (1883-1931) författare\n\n![text](64,337,961,462) Dagboksanteckningar för året 1930. 1 vol. (Almanack för alla, 1925).\n\n![text](66,827,311,897) acc. 1976/137"
+}

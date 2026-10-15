@@ -1,0 +1,16 @@
+{
+ "id": "50-0304",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,242,462,313) W e r v i n g , Jonas\n\n![text](25,354,999,483) K. Sigismunds och K. Carl IX:s historier. Afskr. 3 voll. 4:o.\n\n![text](187,522,700,601) Rålamb. 4:o N:o 45,46,47.\n\n![page_number](703,806,875,881) E08 09"
+}

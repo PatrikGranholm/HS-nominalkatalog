@@ -1,0 +1,16 @@
+{
+ "id": "32-0361",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](685,13,894,79) i: U 387:58\n\n![text](37,234,450,297) Negruzzi, Jacob\n\n![text+](705,244,942,299) rumänsk förf.\n\n![text](37,376,964,501) Prosa och poesi. [Dikt] (öfversättning från rumän- skan af I[sak] C[ollijn]. 2 bl. 8:o\n\n![image](459,821,531,941) black circular stamp with vertical white line"
+}

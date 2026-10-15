@@ -1,0 +1,16 @@
+{
+ "id": "13-0671",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/671",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](46,0,338,142) Florens\n\n![text](29,117,1000,309) Biblioteca Nazionale Centrale\n\n![text](29,302,935,503) Ms. Maglia becelli xxxvi, 62\n\n![text](237,551,846,770) MHH 841 (pos.)"
+}

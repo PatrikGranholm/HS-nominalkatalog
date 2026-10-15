@@ -1,0 +1,16 @@
+{
+ "id": "16-0598",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](748,19,955,92) * D. 1025.\n\n![text](40,176,577,249) Gustaf IV Adolf\n\n![text](40,287,983,483) Originalbref och handlingar med underskrift af konung Gustaf IV Adolf 1796-1812. Tillen del helt egenhändiga bref och biljetter.-"
+}

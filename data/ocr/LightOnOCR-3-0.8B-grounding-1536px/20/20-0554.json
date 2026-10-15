@@ -1,0 +1,16 @@
+{
+ "id": "20-0554",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/554",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,257,636,331) Hålnäs socken, Ups.län.\n\n![text](162,369,453,444) F.h.2:123,124."
+}

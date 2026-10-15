@@ -1,0 +1,16 @@
+{
+ "id": "30-0334",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,19,968,101) M. 304.\n\n![title](25,245,425,311) Marco-Polo\n\n![text](25,351,992,541) Pergaments-handskrift i 4:to, 100 blad, 32 rader öfver hela sidan. Ingen titel. Skrifven omkring medlet af 1300-talet."
+}

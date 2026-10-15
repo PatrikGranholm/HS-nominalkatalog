@@ -1,0 +1,16 @@
+{
+ "id": "51-0013",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](664,25,900,99) X. 281a: 25\n\n![text](39,142,979,264) Winblad von Walter, Gustaf Esaias (1766–1834) landskamrerare\n\n![text](38,285,979,690) Ödmjukaste berettelse om Piteå Lappmark uti alla de omständigheter som Kongl. Maj:ts nådiga skrifvelse den 15 maji 1805 til underdånogste besvarande föreskrifver, författadt ... af ... undertecknad landskamrerare. [Undert.:] Umeå den 25 augusti 1807. G.E.v.Walter. Fol. Maskinpag. bl. [1], 2–102.\n\n![text](700,799,870,871) ZLO LS"
+}

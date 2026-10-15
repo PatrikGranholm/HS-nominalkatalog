@@ -1,0 +1,16 @@
+{
+ "id": "40-0436",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](666,64,897,123) M 171 a 20:2\n\n![text](81,172,698,333) [S c h a u w b r u c k, Christian sekr.]\n\n![text](94,379,985,493) Dahlgren, Erik W., Pfalzgreven Johan Casimir, hans gemål och hans sekr. Christian Schauwbruck."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0316",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](14,240,585,314) [L e m n i u s , Guilhelmus]\n\n![text](14,367,257,428) Hans lefnad.\n\n![text](95,477,987,622) i: Celse nr 14, Berömmelige och lärde mäns minnen, sid 237. I. 10."
+}

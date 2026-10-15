@@ -1,0 +1,16 @@
+{
+ "id": "02-0813",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/813",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,118,937,234) [A t t e r b o m, Per Daniel Amadeus (1790-1855) skald, litteraturhistoriker]\n\n![text](50,290,917,355) Carlén, Johan Gabriel (1814-1875) jurist, förf.\n\n![text](47,406,935,700) \"Till en irrande fjäril\". Liten siciliansk visa. Parafras på Atterboms \"Lycksalighetens ö\" och Herders \"Stimmen der Völker\". (Infört i Nyare Aftonbladet\" nr 54 den 13 Juni 1835). Diktmanuskript. 1 s.\n\n![text](107,755,401,812) i: Autografsaml."
+}

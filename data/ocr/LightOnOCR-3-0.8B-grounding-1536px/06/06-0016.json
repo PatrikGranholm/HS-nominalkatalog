@@ -1,0 +1,16 @@
+{
+ "id": "06-0016",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](53,140,798,209) B r a h e, Christina g. Tott (1609-1684)\n\n![text](55,249,300,314) Autograf 1642\n\n![text](112,371,408,426) i: Autografsaml."
+}

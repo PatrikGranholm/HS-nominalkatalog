@@ -1,0 +1,16 @@
+{
+ "id": "11-0480",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](37,112,829,235) [E k d a h l, Nils Johan (1799-1870) präst, skriftställare]\n\n![text](35,287,718,348) Ekdahls brevinsamling i Jämtland m.m.\n\n![text](35,403,496,464) Ahnlund, Nils, excerpter.\n\n![text](90,517,297,577) i: L 69:113"
+}

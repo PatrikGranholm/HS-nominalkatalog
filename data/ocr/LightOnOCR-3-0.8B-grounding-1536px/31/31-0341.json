@@ -1,0 +1,16 @@
+{
+ "id": "31-0341",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,22,948,99) $^{\\times}$ D. 157.\n\n![text](25,246,464,309) Miscellanea\n\n![text](25,360,950,482) Miscellaneorum variorum Tom.1. Svenska historiska handlingar 1270-1682. Afskr. Fol."
+}

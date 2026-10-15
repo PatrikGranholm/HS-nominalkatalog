@@ -1,0 +1,16 @@
+{
+ "id": "15-0005",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](42,108,562,187) [Gabrielson, Johan]\n\n![text](38,221,949,306) Fleming, Axel (1655-1714) vice pres. i bergskoll.\n\n![text](40,342,637,411) Intyg för Johan Gabrielson, 1700\n\n![text](94,459,392,518) i: Autografsaml."
+}

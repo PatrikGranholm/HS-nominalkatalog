@@ -1,0 +1,16 @@
+{
+ "id": "11-0024",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,152,850,337) E c k s t e d t , Justina Margareta von Se: Matérn, J.M. f.von Eckstedt."
+}

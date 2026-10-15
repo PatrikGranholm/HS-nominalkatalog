@@ -1,0 +1,16 @@
+{
+ "id": "10-0392",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](48,109,937,180) Du R i e t z, Charlotta f. De Geer (1746-1820)\n\n![text](48,226,700,290) Reseintyg för Inga Hasselblad, 1814\n\n![text](106,347,402,402) i: Autografsaml."
+}

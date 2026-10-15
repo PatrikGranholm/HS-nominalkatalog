@@ -1,0 +1,16 @@
+{
+ "id": "51-0482",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](720,25,966,96) i: Vt. 128.\n\n![text](23,247,968,314) W ä s s t r ö m , Pehr, slottspredikant\n\n![text](27,362,922,427) Verser vid W:s bröllop med Ulrika Behm 1770.\n\n![text](701,801,872,871) 51 487"
+}

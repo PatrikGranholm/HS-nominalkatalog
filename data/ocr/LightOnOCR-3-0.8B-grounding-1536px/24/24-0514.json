@@ -1,0 +1,16 @@
+{
+ "id": "24-0514",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.48,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](595,46,827,111) Biographica\n\n![text](22,152,944,224) K r o k, Johan Petter (1791–1868), förf. m.m.\n\n![text](24,272,985,507) Avskrift av en i Riksarkivets Biographica-samling befintlig \"förteckning på min litterära verksamhet\" jämte några biografiska anteckningar om Krok, gjorda av Minister Paulin. (2 bl.)"
+}

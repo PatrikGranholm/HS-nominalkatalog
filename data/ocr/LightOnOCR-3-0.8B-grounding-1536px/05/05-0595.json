@@ -1,0 +1,16 @@
+{
+ "id": "05-0595",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/595",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](561,48,629,114) Q 6\n\n![text](89,101,544,171) Bolander, Hugo\n\n![text](90,271,824,341) Se: Sandström, Carl Ivar (1914-1987)\n\n![text](170,387,307,450) i: Q 6\n\n![page_number](782,51,852,120) Q 6"
+}

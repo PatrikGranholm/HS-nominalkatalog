@@ -1,0 +1,16 @@
+{
+ "id": "16-0004",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](81,103,790,230) [Graaner, Johan Adam (1782-1819) major]\n\n![text](81,276,494,338) Tre dokument 1808-1817\n\n![text](120,394,495,454) i: Biografi: Graaner"
+}

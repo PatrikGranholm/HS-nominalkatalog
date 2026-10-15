@@ -1,0 +1,16 @@
+{
+ "id": "52-0301",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](59,67,236,140) $\\text{Årsta}$\n\n![text](61,189,301,252) $\\text{i Brännkyrka.}$\n\n![text](59,306,523,371) $\\text{Ahnlund, Nils, excerpter.}$\n\n![text](116,421,305,484) $\\text{i: L 69:50}$\n\n![text](700,806,872,881) $\\text{LOE 75}$"
+}

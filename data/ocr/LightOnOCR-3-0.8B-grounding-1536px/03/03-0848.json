@@ -1,0 +1,16 @@
+{
+ "id": "03-0848",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/848",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,234,454,297) Berens, Herman\n\n![text](42,340,985,522) \"Jamais t'oublier\" Romance, förf.1871, och \"För längesen\". Ord av Tegner, förf.1872. - Orig. i: Musikstycken, Smärre.... S.221."
+}

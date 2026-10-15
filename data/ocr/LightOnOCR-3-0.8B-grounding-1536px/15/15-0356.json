@@ -1,0 +1,16 @@
+{
+ "id": "15-0356",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,175,818,247) General Consistorium\n\n![text](40,297,472,367) Acta angående G- ....\n\n![text](205,409,631,474) = Rålamb. Fol., nr. 91."
+}

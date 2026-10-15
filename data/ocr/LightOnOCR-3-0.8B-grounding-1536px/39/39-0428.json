@@ -1,0 +1,16 @@
+{
+ "id": "39-0428",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](800,23,948,101) S. 167.\n\n![title](29,247,569,319) R ö l l i g , Johann Georg\n\n![text](31,359,957,719) Trauer Cantato, welche am 10 post Trinitatis 1771 in hochfürstl. Schloss-Kirche zu Zerbst auf das ... Ableben ... I. M. ... des ... Königs von Schweden Adolph Friederichs ... aufgeführt und in musik gebracht von R ... Hochfürstl. Anhaltzerbslischer Kapellmeister.\n\n![image](464,826,536,944) black circle with vertical white line"
+}

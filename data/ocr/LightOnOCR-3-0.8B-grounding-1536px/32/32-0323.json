@@ -1,0 +1,16 @@
+{
+ "id": "32-0323",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](798,19,948,102) X. 728.\n\n![title](27,254,300,314) N a t o i r e\n\n![text](27,364,994,603) Problème de la Trisection de l'Angle. Avec critique ordonnée par l'Académie des Sciences à Stockholm, écrite par le professeur à Upsal Daniel Melander. Orig.\n\n![image](461,828,533,948) black circle with vertical white line"
+}

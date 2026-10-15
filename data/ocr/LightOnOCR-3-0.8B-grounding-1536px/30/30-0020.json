@@ -1,0 +1,16 @@
+{
+ "id": "30-0020",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](58,107,918,231) [Maeterlinck, Maurice Polydore Marie Bernard (1862-1949)]\n\n![text](55,337,731,454) Ek, Emy, Excerpter och anteckningar i: L 147:90"
+}

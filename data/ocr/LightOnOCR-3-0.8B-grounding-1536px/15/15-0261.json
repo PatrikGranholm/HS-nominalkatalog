@@ -1,0 +1,16 @@
+{
+ "id": "15-0261",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](677,70,926,132) i: L.13:3b:2\n\n![text](46,231,819,304) [G e i j e r, Erik Gustaf] (1783–1847)\n\n![text](46,346,966,471) [Tal vid minnesfesten öfver E.G.Geijer den 22 juni 1883 på Ransäter]. 8:0. 14 bl."
+}

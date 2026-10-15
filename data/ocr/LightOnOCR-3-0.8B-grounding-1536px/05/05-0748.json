@@ -1,0 +1,16 @@
+{
+ "id": "05-0748",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/748",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.1,
+ "image_size": [
+  1536,
+  1004
+ ],
+ "text": "![text](46,141,905,264) [B o r g, Ossian Edmund (1812-1892) blind- och dövstumspedagog]\n\n![text](44,306,955,417) Borg, Per Aron (1776-1839) protokollsekr., blind- och dövstumspedagog\n\n![text](43,461,974,568) Anhållan om resepass för sonen stud. Ossian Edmund Borg 1832\n\n![text](98,619,396,672) i: Autografsaml."
+}

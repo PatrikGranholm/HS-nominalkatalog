@@ -1,0 +1,16 @@
+{
+ "id": "39-0228",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,242,303,316) Rydén, A\n\n![text](27,354,999,536) Ödmjukt memorial [om orsakerna till den sanna kristendomens märkliga och högst beklagliga förfall]. 8 bl. fol.\n\n![text](90,584,944,714) i: Samf:s Pro fide et christianismo arkiv, 3:1:5."
+}

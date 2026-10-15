@@ -1,0 +1,16 @@
+{
+ "id": "05-0190",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](798,51,923,118) Vf.74.\n\n![text](48,181,581,249) Björn, Didrik Gabriel\n\n![text](48,293,999,586) Divertissement i anledning utaf Hertig Carls lyckliga återkomst från kriget. Gifvet på Svenska Comiska theatern. Efter operetten Skärgårdsflickan d. 20 Sept. 1790. - 8:0. 46 s. (Från Carl XIII:s bibl.)"
+}

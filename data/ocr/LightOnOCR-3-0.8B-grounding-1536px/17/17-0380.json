@@ -1,0 +1,16 @@
+{
+ "id": "17-0380",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](790,21,938,90) U. 241.\n\n![text](40,166,579,239) Haga bibliotek\n\n![text](40,274,966,467) Haga catalog 1792. Förteckning på ... Gustaf den 3: dies Boksamling förvarad på kungl.lustslottet Haga.- Fol."
+}

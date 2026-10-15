@@ -1,0 +1,16 @@
+{
+ "id": "40-0483",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.3,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](25,247,600,320) Schelling, F. W. J.\n\n![text](27,361,988,484) Se: Bjurbäck, O., \"Philosophiska undersökningar ...\" P. 21."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0275",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,133,951,240) Ehrenmal, Samuel Magnus (1731-1814) hovrättsråd\n\n![text](42,304,820,363) Intyg för kanslisten Gabriel Ekström, 1762\n\n![text](98,423,394,476) i: Autografsaml."
+}

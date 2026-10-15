@@ -1,0 +1,16 @@
+{
+ "id": "34-0049",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,250,999,377) [Olivecrantz, Eva Sophia, g.m. Liljeroth, N.]\n\n![text](27,371,994,551) Se: Liljeroth, N., Handlingar rörande Kongl. Rådet Grefve Nils Liljeroth och dess Grefvinnna E- S- O-. Engestr. B.VI.1.17."
+}

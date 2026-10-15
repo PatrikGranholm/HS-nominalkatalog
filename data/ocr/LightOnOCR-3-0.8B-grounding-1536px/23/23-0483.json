@@ -1,0 +1,16 @@
+{
+ "id": "23-0483",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](681,23,862,95) i: U. 86.\n\n![text](27,189,668,260) Klemming, Gustaf Edvard\n\n![text](29,317,972,553) Förteckning öfver i Svenska Akademiens bibliotek befintliga handskrifter. Orig.konc.- i: Strödda handlingar, förteckningar m.m. rör. offentliga bibliotek."
+}

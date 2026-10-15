@@ -1,0 +1,16 @@
+{
+ "id": "12-0025",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,158,650,227) E l e r s , Johan, 1730-1813.\n\n![text](42,277,922,454) Verser i afskrift. - i: Bleumer, J.G.: Vice-bok[!] uplagd åhr 1760. - Tv.-4:o. = Vs. 57."
+}

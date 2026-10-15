@@ -1,0 +1,16 @@
+{
+ "id": "04-0293",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](688,23,893,86) B.517:1-2.\n\n![title](37,190,596,262) Bergskollegium\n\n![text](38,306,957,540) Kongl. bergs collegii förordningar, bref och resolutioner etc.angående justitien och oekonomien uti Sveriges rikes bergzlager. 1-2. 4:0."
+}

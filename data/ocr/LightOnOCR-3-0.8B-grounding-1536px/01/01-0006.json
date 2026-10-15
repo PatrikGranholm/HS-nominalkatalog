@@ -1,13 +1,16 @@
 {
  "id": "01-0006",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/6",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 18.55,
+ "temperature": 0.0,
+ "seconds": 5.76,
  "image_size": [
   1536,
   913
  ],
- "text": "![text](51,116,794,234) Aaronius, Ericus Aar. (1659-1701), kyrkoherde\n\n![text](51,289,937,411) Dedikation 1683 till fadern, Aron Olai Helsingius, (1614-1683), kyrkoherde\n\n![text](107,467,388,521) i: Autografsaml."
+ "text": "![text](51,115,794,234) Aaronius, Ericus Aar. (1659-1701), kyrkoherde\n\n![text](51,288,937,410) Dedikation 1683 till fadern, Aron Olai Helsingius, (1614-1683), kyrkoherde\n\n![text](106,466,388,521) i: Autografsaml."
 }

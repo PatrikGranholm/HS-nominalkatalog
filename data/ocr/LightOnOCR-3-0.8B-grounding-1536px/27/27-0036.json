@@ -1,0 +1,16 @@
+{
+ "id": "27-0036",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](87,133,606,199) [Larsson, Eric, dräng]\n\n![text](85,246,774,309) Afzelius, Eric (1698-1762) kyrkoherde\n\n![text](87,360,942,424) Ämbetsbetyg rörande drängen Eric Larsson, 1735\n\n![text](143,479,438,532) i: Autografsaml."
+}

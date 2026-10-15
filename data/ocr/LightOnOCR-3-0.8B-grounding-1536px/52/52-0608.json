@@ -1,0 +1,16 @@
+{
+ "id": "52-0608",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](148,222,738,299) Österåkers socken, Sthlms län.\n\n![text](144,337,514,414) F.h.3 bl.34,36,38.\n\n![page_number](696,812,870,891) 809 75"
+}

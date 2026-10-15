@@ -1,0 +1,16 @@
+{
+ "id": "22-0391",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](29,224,303,304) [K a r l IX]\n\n![text](32,344,922,411) Collectio actorum ad epocham Caroli IX:ni R.\n\n![text](134,461,559,527) Se: Benzelstjerna, G.\n\n![text](153,571,577,642) i: Engestr. B.I.1.25."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0194",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](833,11,946,92) N. 8.\n\n![text](24,241,480,311) Verelius, Olof\n\n![text](25,358,968,481) Index Lingvæ Veteris Scytho-Scandicæ sive Gothicæ. 1691.\n\n![text](707,801,880,877) E6L 05"
+}

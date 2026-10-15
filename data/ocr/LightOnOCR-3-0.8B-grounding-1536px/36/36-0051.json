@@ -1,0 +1,16 @@
+{
+ "id": "36-0051",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](824,27,974,112) Vp. 65.\n\n![text](27,254,992,494) Pigault-Lebrun, Charles Antoine Guillaume. Charlatanerna. Comedie i 3 acter. [Öfv. af B.G. Westberg.] Fol. 63 s."
+}

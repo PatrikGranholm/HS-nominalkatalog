@@ -1,0 +1,16 @@
+{
+ "id": "06-0725",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,170,598,242) Brynjulf Gerlaksson\n\n![text](42,280,959,409) Skara stifts biskopskrönika på vers. - Avskr. af J. Peringskiöld. 6 bl.fol.\n\n![text](144,398,959,522) = Peringskjöld, J., Monum.Sveo-Goth.9,78. F.h. 9."
+}

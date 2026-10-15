@@ -1,0 +1,16 @@
+{
+ "id": "35-0226",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](761,22,928,94) I. b. 6.\n\n![text](25,245,891,311) Paulinus Gothus, Laurentius\n\n![text](25,354,994,488) Likpredikan öfver Riksrådet Svante Baner (1583-1628), hållen i Danderyds kyrka. Orig. 4:0."
+}

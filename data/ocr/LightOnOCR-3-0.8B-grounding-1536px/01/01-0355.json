@@ -1,0 +1,16 @@
+{
+ "id": "01-0355",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](122,84,979,252) Afzelius, Arvid August (1785-1871) hovpredikant, kontraktsprost, förf.\n\n![text](125,312,664,372) \"Den lilla tiggargossen\" Dikt\n\n![text](124,432,662,485) Se: Afzelius, A.A. Dikter....\n\n![image](469,807,540,927) black circular stamp with vertical white line"
+}

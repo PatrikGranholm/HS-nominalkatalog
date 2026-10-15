@@ -1,0 +1,16 @@
+{
+ "id": "07-0003",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 9.51,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](46,116,946,197) C-handskrifter som inordnats bland Islandica\n\n![table](45,224,979,587) <table>\n  <tr>\n    <td>C.23= Isl.papp. fol.113</td>\n    <td>C.29=Isl.papp,4:o.70</td>\n  </tr>\n  <tr>\n    <td>C.24= \" \" \" 114</td>\n    <td>C.30= \" \" \" 71</td>\n  </tr>\n  <tr>\n    <td>C.25= \" \" \" 115</td>\n    <td>C.31= \" \" \" 72</td>\n  </tr>\n  <tr>\n    <td>C.26= \" \" \" 116</td>\n    <td>C.32= \" \" \" 73</td>\n  </tr>\n  <tr>\n    <td>C.27= \" \" \" 117</td>\n    <td>C.33=</td>\n  </tr>\n  <tr>\n    <td>C.28= \" \" 4:o 69 - 36= \" \" \" 74.</td>\n    <td></td>\n  </tr>\n</table>"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0313",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](672,27,898,95) Acc. 1982/85\n\n![text](64,141,327,200) Blanche, Thore\n\n![text](64,251,201,316) Samling\n\n![text](119,366,800,425) Se provisorisk förteckning i realkat.\n\n![text](722,468,790,549) [L]\n\n![text](651,594,952,652) Blanche, Gunhild\n\n![image](474,794,544,917) circular hole with vertical line through center"
+}

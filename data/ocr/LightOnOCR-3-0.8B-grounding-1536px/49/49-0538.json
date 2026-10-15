@@ -1,0 +1,16 @@
+{
+ "id": "49-0538",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/538",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,252,380,314) Vatikanen\n\n![text](24,361,779,431) Regestanteckningar af K. H. Karlsson.\n\n![page_number](701,800,874,879) 49 562"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0400",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 9.35,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](33,187,462,257) Cod. Nescher\n\n![table](26,274,616,714) <table>\n  <tr>\n    <td>223 = A. 85</td>\n    <td>84 = Vf.216</td>\n  </tr>\n  <tr>\n    <td>228 = A.188</td>\n    <td>213 = F.m.39</td>\n  </tr>\n  <tr>\n    <td>78 = F.m.5 A</td>\n    <td>74 = Fc.9</td>\n  </tr>\n  <tr>\n    <td>77 = F.m.53</td>\n    <td>179 = V.s.147</td>\n  </tr>\n  <tr>\n    <td>70 = F.m.51</td>\n    <td>63 = Fm 18</td>\n  </tr>\n  <tr>\n    <td>89 = F.m.30</td>\n    <td></td>\n  </tr>\n  <tr>\n    <td>197 = F.m.45</td>\n    <td></td>\n  </tr>\n</table>\n\n![text](247,692,988,997) Se vitorne antechinpa ! katalogen über Neschers sand, boudh.-ord: sep."
+}

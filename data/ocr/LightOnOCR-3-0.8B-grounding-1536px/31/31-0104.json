@@ -1,0 +1,16 @@
+{
+ "id": "31-0104",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/104",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](670,11,961,77) Kempes autogr.\n\n![text](35,252,435,319) Mellin, Lars E\n\n![text](670,258,942,376) K.M:ts page - ritmästare\n\n![text](37,427,979,547) Resepass för Gustaf Mellin, 20maj 1797.Tv.8:o. 1 bl."
+}

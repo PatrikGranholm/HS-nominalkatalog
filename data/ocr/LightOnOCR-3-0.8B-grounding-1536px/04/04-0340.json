@@ -1,0 +1,16 @@
+{
+ "id": "04-0340",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](79,91,900,162) [Bergström, Carl Johan, vaktmästare]\n\n![text](78,205,957,273) Adlersparre, Axel (1763-1838) vice landshövding\n\n![text](79,325,898,385) Anhållan om resepass för C.J.Bergström, 1831\n\n![text](136,442,432,496) i: Autografsaml."
+}

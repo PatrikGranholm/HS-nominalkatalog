@@ -1,0 +1,16 @@
+{
+ "id": "50-0022",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](755,24,944,101) I. 77: 5.\n\n![text](22,246,559,318) Wedberg, Johan Otto\n\n![text](22,357,929,488) Personal-register till Biografiska minnen af k. Carl XII:s krigare af B. A. Ennes. 8:o.\n\n![text](712,797,883,871) L20 05"
+}

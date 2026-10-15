@@ -1,0 +1,16 @@
+{
+ "id": "31-0253",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](21,164,694,288) Meyer, Gustaf Samuel (1848-1935) skolman, skriftst.\n\n![text](25,337,416,411) I perspektiv! [Dikt].\n\n![text](192,458,362,523) i: L 58:6"
+}

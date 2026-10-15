@@ -1,0 +1,16 @@
+{
+ "id": "04-0680",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/680",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,172,392,244) Birgitta.\n\n![text](44,288,672,409) Revelationer. Se: Böner, betraktelser m.m.\n\n![text](750,401,918,467) A. 91 a."
+}

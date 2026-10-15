@@ -1,0 +1,16 @@
+{
+ "id": "47-0110",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](783,11,946,94) $^{\\text{D.}}$ 728.\n\n![text](25,239,542,304) Terserus, D J\n\n![text](24,353,988,474) Kårtt relation om Herrdagzhandlingarne i Stockholm ifrån den 21 septembris a:o 1660.\n\n![text](705,801,875,872) 601 27"
+}

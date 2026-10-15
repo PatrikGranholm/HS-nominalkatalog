@@ -1,0 +1,16 @@
+{
+ "id": "06-0041",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](40,184,411,259) [B r a h e , Per ]\n\n![text](38,302,961,486) \"Slägtebok\". Samling af ättelängder...från 1600-talet, trol. afskrift af en slägtbok som grefve P- B- sig förskaffat. - Fol.\n\n![text](242,531,772,597) = Rålamb. s. Fol., nr.12."
+}

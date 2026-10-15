@@ -1,0 +1,16 @@
+{
+ "id": "39-0207",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](66,107,705,227) [ Rydberg, Viktor (1828-93)] författare\n\n![text](66,259,909,380) Scholander-Hedlund, Maria, Skildring av V.R:s person.\n\n![text](126,431,575,491) i: I.s 11:12 a, sid. 183"
+}

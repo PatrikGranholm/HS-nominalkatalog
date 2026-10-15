@@ -1,0 +1,16 @@
+{
+ "id": "17-0351",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/351",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](755,16,944,90) F.1. 4 d.\n\n![text](46,158,481,227) H a d o r p h , Johan\n\n![text](48,267,760,336) Grafstenar m.m. 44 bl.- 4:o. Orig."
+}

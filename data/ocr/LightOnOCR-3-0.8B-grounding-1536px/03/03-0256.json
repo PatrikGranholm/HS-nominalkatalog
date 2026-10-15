@@ -1,0 +1,16 @@
+{
+ "id": "03-0256",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](811,31,981,102) H u. 22.\n\n![text](33,200,796,269) Barreyro, Alonso Rodriguez de\n\n![text](33,314,999,674) Dombrev rörande adelskap m.m. jämte avgöranden i en del smärre rättstvister, utfärdat den 12 maj 1588 ; på pergament, med tvenne sidor praktfullt ornerade i guld och färger. -Fol.,modernt bd med pergamentrygg och överdrag av turkiskt papper."
+}

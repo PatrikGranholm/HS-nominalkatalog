@@ -1,0 +1,16 @@
+{
+ "id": "12-0179",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,154,457,221) Eneroth, Olof\n\n![text](41,264,837,337) Se: Trädfrukter, Sveriges = X. 659."
+}

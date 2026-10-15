@@ -1,0 +1,16 @@
+{
+ "id": "06-0028",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](61,108,966,215) Brahe, Magnus (1790-1844) generalbefälhavare, riksmarskalk\n\n![text](61,267,950,393) Kvitto för överstelöjtnant Carl Koskull, att han ingenting är skyldig M. Brahe 1843\n\n![text](118,444,412,500) i: Autografsaml."
+}

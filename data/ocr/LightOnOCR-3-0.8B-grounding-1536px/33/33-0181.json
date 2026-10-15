@@ -1,0 +1,16 @@
+{
+ "id": "33-0181",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](100,120,642,182) Nordens problem,\n\n![text](103,226,961,352) Ivar Anderssons papper, stenciler och småtryck 1965-72\n\n![text](197,406,370,465) i: L 91:2"
+}

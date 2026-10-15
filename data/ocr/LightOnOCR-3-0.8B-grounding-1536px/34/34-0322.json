@@ -1,0 +1,16 @@
+{
+ "id": "34-0322",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](50,107,371,181) [ O v i d i u s ]\n\n![text](51,227,903,346) Scholia till Ovidii Ibis. 1200-talet. Fragment (1 bl.) rörande v. 397-573.\n\n![text](106,393,422,461) i: C 40 (fol. 69)"
+}

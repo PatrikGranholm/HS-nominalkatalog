@@ -1,0 +1,16 @@
+{
+ "id": "05-0333",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](42,199,353,269) Blekinge\n\n![text](42,301,996,437) Samling af anteckningar rörande Bleking. (Rese- anteckningar af N. Wessman m.m.). - Fol.\n\n![text](185,470,694,547) = Engestr. B.IX.1.27 1/2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0205",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,133,827,257) S t e y e r n, Nils Henrik von (1839-1899) jurist, statsråd\n\n![text](44,307,677,372) Se: Vult von Steyern, Nils Henrik.\n\n![page_number](711,803,883,881) 44 203"
+}

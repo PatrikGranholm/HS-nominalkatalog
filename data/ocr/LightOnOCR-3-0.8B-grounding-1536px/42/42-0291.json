@@ -1,0 +1,16 @@
+{
+ "id": "42-0291",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](24,247,524,327) [Sjöberg, Birger]\n\n![text](25,371,860,437) Brev ang. B. Sjöberg, samt ett fotografi.\n\n![text](109,482,861,552) i: Biogr. Sv. (Br.): Sjöberg, Birger.\n\n![text](166,596,962,727) Får ej utan tillstånd av depositor G.A. Nilsson utlämnas före den 3/7 1947."
+}

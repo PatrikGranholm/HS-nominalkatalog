@@ -1,0 +1,16 @@
+{
+ "id": "03-0340",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.68,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](60,113,914,224) [B e c k m a n, Bror Adolf, kapten, livförsäkringsinspektör]\n\n![text](57,280,931,400) Beckman, Johan Wilhelm (1792-1873) komminister, hymnolog\n\n![text](59,456,899,567) Anhållan om förlängning av resepass för sonen studenten Bror Adolf Beckman 1853\n\n![text](116,631,412,682) i: Autografaml."
+}

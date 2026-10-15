@@ -1,0 +1,16 @@
+{
+ "id": "14-0720",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](809,17,960,88) Vo. 17.\n\n![text](37,141,472,214) \"Färglådan\"\n\n![text](35,259,938,383) Handlingar rörande sällskapet \"Färglådan\" - 1 Konvol. Fol."
+}

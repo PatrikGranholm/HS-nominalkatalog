@@ -1,0 +1,16 @@
+{
+ "id": "04-0178",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,137,725,257) Bergman, Bo Hjalmar (1869-1967) förf.\n\n![text](35,346,894,461) Ett uttalande om Pär Lagerkvists skådespel Den osynlige. 1923.\n\n![text](111,544,966,659) i: L 120:1 Bil. till brev från Bo Bergman till Pär Lagerkvist"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0055",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  924
+ ],
+ "text": "![header](564,37,719,96) L 95:2:5\n\n![text](42,146,863,260) Anders en Nex ö, Martin (1869-1954) da. författare\n\n![text](43,293,694,349) Under aaben himmel. Köpenhamn 1935.\n\n![text](43,381,550,432) Med ded. till Moa Martinson"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0265",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](70,111,943,222) Barthelson, Fredrik August (1836-1916) kassör, vitterhetsidkare\n\n![text](75,281,777,340) \"Spelmannen. En visa från landet\" 2 s.\n\n![text](131,401,426,456) i: Autografsaml."
+}

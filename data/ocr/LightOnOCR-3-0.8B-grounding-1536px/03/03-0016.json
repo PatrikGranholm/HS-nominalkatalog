@@ -1,0 +1,16 @@
+{
+ "id": "03-0016",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](44,217,705,291) B a c k m a n , Ch. [övers.]\n\n![text](44,337,970,459) Se: Granberg, P.A., Esquisse de la statistique de la Suède, 1816. X.990."
+}

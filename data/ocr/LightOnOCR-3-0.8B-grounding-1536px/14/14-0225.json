@@ -1,0 +1,16 @@
+{
+ "id": "14-0225",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](48,174,607,259) [ F r e d s f ö r d r a g ]\n\n![text](46,297,972,427) Samling af äldre fredsfördrag Europeiske Mag- ter emellan. - 4:0.\n\n![text](192,474,622,540) = Engestr. C.XI.1.17."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0714",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,184,442,267) [ Birgitta ]\n\n![text](48,306,861,376) Se: Predikosamling III... - A. 205."
+}

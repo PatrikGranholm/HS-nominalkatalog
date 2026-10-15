@@ -1,0 +1,16 @@
+{
+ "id": "18-0413",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,172,518,242) Harder, W von\n\n![text](40,283,920,466) Brev till Fredrika Bremer.- i: Bremer, Fr.: Utkast, excerpter, anteckningar ... = Vf. 55."
+}

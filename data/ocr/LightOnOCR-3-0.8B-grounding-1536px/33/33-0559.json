@@ -1,0 +1,16 @@
+{
+ "id": "33-0559",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](779,84,968,154) I. o. 1.\n\n![text](27,240,501,314) [O b r e c h t , Elias]\n\n![text](27,361,992,487) Isogæus, Nils, Lijkpredikan öfver Elias Obrecht anno 1698 d. 29 Maij. Orig. Folio."
+}

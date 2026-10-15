@@ -1,0 +1,16 @@
+{
+ "id": "18-0230",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,5,999,86) D. 142 d:1-2.\n\n![text](63,242,716,299) Hammarstrand, Sven Fromhold\n\n![text](63,354,987,526) Anteckningar från adj. Hammarstrands föreläsningar öfver Medeltidens historia. 1-2. 8:0.\n\n![text](100,577,505,698) [1.] Vårterminen 1869. [2.] Hösttermineinen 1869.\n\n![image](465,813,535,931) black circle with vertical white line"
+}

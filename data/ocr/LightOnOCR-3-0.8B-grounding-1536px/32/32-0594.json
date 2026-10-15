@@ -1,0 +1,16 @@
+{
+ "id": "32-0594",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/594",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,249,907,327) \"N jug spar och Fantar\"\n\n![text](27,358,578,433) eller \"Åldrarnes Dårskaper\"\n\n![text](29,441,966,516) Se: Zander, D., \"Njug spar ... S. 148."
+}

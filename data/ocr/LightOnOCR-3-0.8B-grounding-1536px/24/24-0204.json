@@ -1,0 +1,16 @@
+{
+ "id": "24-0204",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](767,66,956,129) B. 518 b.\n\n![title](40,175,487,247) Konungabrev\n\n![text](35,294,917,424) Kongl. bref om gårdsbyten med kronan och några thermed gemenskap ägande måhl. - 4:0."
+}

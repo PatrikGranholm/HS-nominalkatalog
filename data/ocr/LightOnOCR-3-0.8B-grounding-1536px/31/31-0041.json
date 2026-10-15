@@ -1,0 +1,16 @@
+{
+ "id": "31-0041",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](55,139,635,207) [M e i j e r, Johann, bergsman]\n\n![text](53,251,935,317) De Frietzcky, Johan (1685-1735) överstelöjtnant\n\n![text](55,369,803,429) Intyg för bergsmannen Johann Meijer 1733\n\n![text](111,486,410,541) i: Autografsaml."
+}

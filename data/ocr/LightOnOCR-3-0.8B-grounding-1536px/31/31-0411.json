@@ -1,0 +1,16 @@
+{
+ "id": "31-0411",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](720,10,890,69) L 113:4:1\n\n![text](51,128,851,250) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](53,301,724,369) Brodd. 12 bl. [Tr. i Ansikten 1932.]\n\n![text](54,402,240,454) Maskinskr."
+}

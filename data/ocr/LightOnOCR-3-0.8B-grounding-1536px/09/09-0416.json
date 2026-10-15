@@ -1,0 +1,16 @@
+{
+ "id": "09-0416",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](46,133,957,248) Danielsson, Andreas (Anders) (1784-1839) hemmansägare, riksdagsman\n\n![text](48,304,940,419) Borgensförbindelse för handelsmannen Anders Öst-Berg, 1813\n\n![text](104,477,401,531) i: Autografaml."
+}

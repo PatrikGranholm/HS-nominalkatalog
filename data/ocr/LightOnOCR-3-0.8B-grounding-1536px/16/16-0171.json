@@ -1,0 +1,16 @@
+{
+ "id": "16-0171",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,29,962,101) B. 397.\n\n![text](46,168,661,232) Gribner, Michael Henrik\n\n![text](45,279,901,403) Juris Prudentia Naturalis methode Gribneri pertractata.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0183",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](807,27,959,104) X. 503.\n\n![text](40,144,353,214) Collegia\n\n![text](40,259,879,381) physica et medica. Till största delen av Jacob Troilii hand."
+}

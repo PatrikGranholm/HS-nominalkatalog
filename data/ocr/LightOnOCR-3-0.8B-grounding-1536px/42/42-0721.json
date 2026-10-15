@@ -1,0 +1,16 @@
+{
+ "id": "42-0721",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](150,254,675,322) Skärstads socken, Jönk.län.\n\n![text](146,362,475,438) F.1.9:4 s.59,61."
+}

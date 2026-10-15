@@ -1,0 +1,16 @@
+{
+ "id": "15-0014",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](77,132,652,254) Gadelius, C.E. med. dr, prof.\n\n![text](74,303,656,370) Kvitto på mottagna pengar, 1835\n\n![text](189,420,484,477) i: Autografsaml."
+}

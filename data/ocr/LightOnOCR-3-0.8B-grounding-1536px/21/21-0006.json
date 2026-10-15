@@ -1,0 +1,16 @@
+{
+ "id": "21-0006",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](601,54,830,111) L 178:24:46\n\n![text](70,151,580,211) Ibsen, Henrik (1828-1906)\n\n![text](68,264,847,327) Arrangementsbog til PEER Gynt. (Tryck)"
+}

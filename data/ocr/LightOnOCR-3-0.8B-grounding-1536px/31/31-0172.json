@@ -1,0 +1,16 @@
+{
+ "id": "31-0172",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](27,251,422,317) \"Mercurius\"\n\n![text](29,364,999,544) Se: Hising, Joh., Berättelse öfver ... örlogs- fregatten Mercurius sjöexpedition 1760-63... x. 824."
+}

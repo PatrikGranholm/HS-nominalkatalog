@@ -1,0 +1,16 @@
+{
+ "id": "30-0306",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](90,135,885,252) [Mannerstråle, Georg (1756-1823) överstelöjtnant]\n\n![text](89,307,776,371) Alopaeus, Magnus (1755-1843) domprost\n\n![text](90,427,849,541) Intyg för överstelöjtnanten Georg Mannerstråle, 2 st., 1818\n\n![text](146,603,441,657) i: Autografsaml."
+}

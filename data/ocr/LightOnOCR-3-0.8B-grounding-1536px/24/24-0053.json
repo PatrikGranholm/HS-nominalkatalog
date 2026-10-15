@@ -1,0 +1,16 @@
+{
+ "id": "24-0053",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](810,82,930,149) Vf 236\n\n![text](35,197,782,264) Koch, Martin (1882-1940), författare\n\n![text](38,316,911,435) Dikt tillägnad fröken Hildur Viberg, dat. Sthlm den 16 oktober 1909."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0731",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](24,25,71,97) 2.\n\n![text](25,244,564,321) [Mornay, Charles de]\n\n![text](24,367,992,544) Kort relation om Caroli de Mornais förrädelige upsåth emot konung Johan den tredie och elliest om hans förrättningar.\n\n![text](188,584,719,662) Engestr. B.IV.1.4.(N:o 3)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0567",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,108,922,232) [D e G e e r, Sofia Eleonora Charlotta, g. von Platen (1813-1888)]\n\n![text](40,277,916,394) De Geer, Carl (1781-1861) överstekammarjunkare, kansler\n\n![text](40,453,988,801) Anhållan om resepass för excellensen själv, Ulrika De Geer, frk. Charlotta De Geer, mamsell Sofia Bjurström, kammarjungfru Johanna Regis, kammar- tjänare Johan Romberg, kammarpigan Maria Söderberg, lakejerna Johan Malmgren, Johan Raket, Er. Zetter- berg, kusken Carl Malmgren\n\n![image](470,822,541,937) black circle with vertical white stripe\n\n![text](96,856,393,911) i: Autografsaml."
+}

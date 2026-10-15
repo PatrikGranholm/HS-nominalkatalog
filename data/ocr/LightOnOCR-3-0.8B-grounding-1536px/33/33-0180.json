@@ -1,0 +1,16 @@
+{
+ "id": "33-0180",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](24,239,664,307) Nordenson (avskrivare)\n\n![text](27,357,990,484) Se: Apelblad, J., Anonymi et Pseudonymi Sueciæ. U. 3."
+}

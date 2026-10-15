@@ -1,0 +1,16 @@
+{
+ "id": "10-0146",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](768,17,957,84) B. 259 a.\n\n![text](40,160,516,227) Domareregler\n\n![text](42,272,774,343) Någre regler för domarenar nyttig. -"
+}

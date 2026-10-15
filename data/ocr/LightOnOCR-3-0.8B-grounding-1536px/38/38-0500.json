@@ -1,0 +1,16 @@
+{
+ "id": "38-0500",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,25,945,106) x. 815.\n\n![text](25,239,907,313) Rosenfelt, Werner von (1639–1710)\n\n![text](28,359,969,537) Siömans memorial eller Instructioner för alle öfwer- och underofficerare wid siöö- och ammiralitetz staten ..."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0544",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,97,666,163) Vattenförsörjning\n\n![text](45,212,528,274) Brunnar och vattenledning.\n\n![text](45,327,510,388) Ahnlund, Nils, excerpter.\n\n![text](101,440,272,501) i: L 69:3\n\n![page_number](701,801,872,877) 895 67"
+}

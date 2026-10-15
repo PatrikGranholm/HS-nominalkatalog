@@ -1,0 +1,16 @@
+{
+ "id": "31-0407",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](726,25,898,87) L 113:4:5\n\n![text](53,162,854,277) Moberg, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](57,329,909,393) Berättelser ur min levnad. 208 bl. [Tr. 1968.]\n\n![text](56,427,838,536) Maskinskr. och xeroxkopior med handskrivna ändringar."
+}

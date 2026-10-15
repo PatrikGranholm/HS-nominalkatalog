@@ -1,13 +1,16 @@
 {
  "id": "02-0318",
  "canvas": "https://digitalt.kb.se/dark-17804839/canvas/318",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 46.26,
+ "temperature": 0.0,
+ "seconds": 2.98,
  "image_size": [
   1536,
   908
  ],
- "text": "![header](548,57,998,118) Avl. till Riksarkivet.\n\n![text](37,178,449,246) Appelbom, H.\n\n![text](37,291,714,361) Diplomatisk brevväxling 1666-73.\n\n![text](283,509,794,575) = Engestr. saml. BV.2,39."
+ "text": "![header](548,56,996,118) Avl. till Riksarkivet.\n\n![text](37,179,449,245) Appelbom, H.\n\n![text](37,292,714,360) Diplomatisk brevväxling 1666-73.\n\n![text](283,509,794,574) = Engestr. saml. BV.2,39."
 }

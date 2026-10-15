@@ -1,0 +1,16 @@
+{
+ "id": "33-0315",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,240,788,320) Norrköpings järnväg\n\n![text](29,357,999,490) Se: Utskeppning af järn ... från ... N:s metallvåg. X. 986."
+}

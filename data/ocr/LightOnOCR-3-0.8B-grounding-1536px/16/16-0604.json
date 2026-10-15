@@ -1,0 +1,16 @@
+{
+ "id": "16-0604",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](29,68,751,192) Gustaf IV Adolf (1778–1837) sv. konung\n\n![text](11,318,994,557) \"Till översten Ånkarheim angående räntan å ett af honom i Helsingfors gjordt lån för kronans räkning.\" 1796. Papperskopia av MfH 589.\n\n![text](28,605,347,781) Autografsamlingen acc. 1982/106"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0526",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/526",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](96,130,861,242) Mauritzb erg vid Bråviken, gods i Östergötland.\n\n![text](98,300,999,419) Trolle, Alice, Verklighetens Bråvallahus (Birger Mörner och hans hem Mauritzb erg vid Bråviken)\n\n![text](100,474,269,534) i: L 92:5"
+}

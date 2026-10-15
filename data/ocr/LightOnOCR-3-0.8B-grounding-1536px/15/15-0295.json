@@ -1,0 +1,16 @@
+{
+ "id": "15-0295",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](33,145,809,211) Geijerstam, Gustaf af (1858-1909)\n\n![text](34,292,957,405) Oscar Levertin till sjös och till lands. Skådespel i 5 tablår.\n\n![text](142,490,975,611) i: Ep. H 23 (Bil. till brev från Gustaf af G. till Verner von Heidenstam)"
+}

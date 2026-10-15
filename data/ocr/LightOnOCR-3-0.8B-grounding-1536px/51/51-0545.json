@@ -1,0 +1,16 @@
+{
+ "id": "51-0545",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](161,258,694,327) Västkinde socken, Gotl.län.\n\n![text](161,368,450,439) F.1.9:3 bl.81.\n\n![text](692,806,866,884) 51 544"
+}

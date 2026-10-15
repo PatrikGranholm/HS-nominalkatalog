@@ -1,0 +1,16 @@
+{
+ "id": "05-0442",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](811,23,940,95) K. 76.\n\n![text](40,177,193,241) B o c k\n\n![text](455,177,965,296) (Fredrik VII:s av Danmark läkare)\n\n![text](40,312,980,381) Kong Frederik den Syvendes sidste Dage. - 8:0."
+}

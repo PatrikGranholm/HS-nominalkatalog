@@ -1,0 +1,16 @@
+{
+ "id": "14-0608",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](100,167,937,337) F u n c k, Gustaf (1670-1736) bergmästare, landshövding, pres. i Åbo hovrätt\n\n![text](101,340,975,566) Utlåtande till Svea hovrätt ang. utbetalande av lagmans- och häradshövdingsräntan genom pålaga på allmogen till Kungl. hovrätternas och Justitiestatens disposition, 1720\n\n![text](175,626,468,677) i: Autografsaml."
+}

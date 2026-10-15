@@ -1,0 +1,16 @@
+{
+ "id": "03-0845",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/845",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](735,24,920,92) Vt.128:1.\n\n![text](43,194,661,259) B e r e n c r e u t z , Lovisa\n\n![text](44,307,940,374) Verser vid hennes graf 1748 af P.N.Siostedt.\n\n![text](105,369,237,431) - 4:0."
+}

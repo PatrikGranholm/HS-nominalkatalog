@@ -1,0 +1,16 @@
+{
+ "id": "14-0444",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](214,262,744,325) Fröderyds socken, Jönk. län.\n\n![text](212,364,480,441) F.h.8. avd.9.\n\n![text](212,479,498,557) F.1.9:4. s.55."
+}

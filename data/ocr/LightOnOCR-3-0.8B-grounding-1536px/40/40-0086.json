@@ -1,0 +1,16 @@
+{
+ "id": "40-0086",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](59,72,918,245) S a i n c t y o n, de Histoire du grand Tamerlan..... Paris 1677. D 684:4\n\n![text](58,298,933,360) Med marginalanteckningar av drottning Kristina."
+}

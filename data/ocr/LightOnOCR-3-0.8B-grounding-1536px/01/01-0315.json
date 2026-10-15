@@ -1,0 +1,16 @@
+{
+ "id": "01-0315",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](27,192,588,272) [Adolf Fredrik]\n\n![text](27,311,994,494) Journal öfwer konung Adolf Fridrichs resa genom Finland, Öster- och Wästerbotn. 1752.[Jämte 2 st. \"Router\"; Journalen ej Sprengtportens].\n\n![text](171,538,785,611) Engestr. B.II.2.30.(nr 10-11)."
+}

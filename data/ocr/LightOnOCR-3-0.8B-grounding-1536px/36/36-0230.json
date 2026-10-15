@@ -1,0 +1,16 @@
+{
+ "id": "36-0230",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](805,25,950,92) S. 100.\n\n![text](25,254,225,317) Polen\n\n![text](29,362,976,488) Tournois magnifique tenu en Pologne. Färglagda kostymskisser. 1 vol. fol."
+}

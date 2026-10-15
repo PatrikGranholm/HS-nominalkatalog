@@ -1,0 +1,16 @@
+{
+ "id": "34-0142",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,181,312,250) Omberg.\n\n![text](166,293,635,356) Se: V. Tollstads socken."
+}

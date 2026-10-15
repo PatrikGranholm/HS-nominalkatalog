@@ -1,0 +1,16 @@
+{
+ "id": "22-0170",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.74,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](40,182,472,251) J ö n s s o n , Börje\n\n![text](40,297,535,362) Se: Rosenstråle, B. J:son"
+}

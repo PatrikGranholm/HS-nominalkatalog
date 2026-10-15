@@ -1,0 +1,16 @@
+{
+ "id": "22-0018",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,170,453,242) Julin, J F\n\n![text](37,284,975,406) 3 st. handteckningar i Konstnärsgillets album. Se: Stockholm: Konstnärsgillet.- = S. 49."
+}

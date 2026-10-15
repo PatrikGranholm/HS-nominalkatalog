@@ -1,0 +1,16 @@
+{
+ "id": "07-0764",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/764",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](503,25,961,102) Ligg.fol. [Biogr.Sv.]\n\n![text](39,167,979,290) [Christiernsson, August Bernhard] fil.dr, konsul, Kina\n\n![text](36,312,994,718) Hu-chao [resepass] för affärsresa, utställt i Kuang-Sü:s första regeringsår, 4:e månadens 11:e dag [mitten av maj 1875] ... konsuln Li(?) Ch’êng [Christiernsson]. [Med marg.-anteckn.: Pass för resa från Tientsin till Peking och tillbaka till T. utfärdat af ... maj 1875. B. Christiernsson ...\n\n![text](38,817,186,894) 1959/59"
+}

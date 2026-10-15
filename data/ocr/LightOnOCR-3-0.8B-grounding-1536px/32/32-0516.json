@@ -1,0 +1,16 @@
+{
+ "id": "32-0516",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.08,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](760,27,932,101) U 51 a:1\n\n![text](48,137,504,207) Nielsen, Aksel J\n\n![text](44,253,968,440) Bibliography of Alexandre Dumas Père in Denmark, Norway and Sweden. Works translated and printed 1830-1952.\n\n![text](44,434,368,496) Copenhagen 1952.\n\n![text](897,429,981,494) 8:0.\n\n![text](164,537,477,612) [Maskinskrift.]"
+}

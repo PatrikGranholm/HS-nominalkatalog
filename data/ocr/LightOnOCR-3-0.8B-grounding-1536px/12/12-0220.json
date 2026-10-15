@@ -1,0 +1,16 @@
+{
+ "id": "12-0220",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.82,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](788,23,935,90) X. 205.\n\n![text](41,167,637,230) Engeström, Jacob von\n\n![text](41,274,976,567) Afhandlingar uti hvarjehanda ämnen. Med innehållsförteckning af L.v.Engeström. Till en stor del J.von Engeströms originalkoncepter till uppsatser i frågor av politiskt och folkrättsligt innehåll. -\n\n![image](462,827,535,948) black circle with vertical white line inside"
+}

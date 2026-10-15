@@ -1,0 +1,16 @@
+{
+ "id": "05-0622",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,182,516,252) Bonaventura.\n\n![text](44,298,942,419) Utdrag ur betraktelser över Kristi lefverne. i: Passionale bl.62-103.\n\n![text](712,416,842,484) A. 31."
+}

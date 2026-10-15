@@ -1,0 +1,16 @@
+{
+ "id": "04-0617",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](64,180,825,309) Billing, Einar Magnus (1871-1939) biskop\n\n![text](66,357,808,504) 1 koncept till föredrag \"Staten och Gud\" i: L 52:22"
+}

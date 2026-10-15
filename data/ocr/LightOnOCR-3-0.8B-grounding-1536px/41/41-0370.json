@@ -1,0 +1,16 @@
+{
+ "id": "41-0370",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.45,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](24,133,881,202) S c h ö n , Per Henrik (grossh., d.1821).\n\n![text](23,245,999,661) Om honom och hans äktenskap med den berömda dansösen Giovanna Bassi finnas uppgifter i ett brev från J.Flodmark till C.Forsstrand den 5/9 1917. Källan är en anonym korr. till brukspatron Strokirk i Örebro fr. Sthlm, som F. av sin vän C.Broberg erhållit tillgång till. (Orig. nu ej känt, möjl. förkommet.)"
+}

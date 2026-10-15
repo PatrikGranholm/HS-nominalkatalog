@@ -1,0 +1,16 @@
+{
+ "id": "16-0124",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,24,938,92) A. 155.\n\n![text](44,167,478,234) Gregorius I\n\n![text](44,279,938,402) Dialogorum libri IV. Hs. från 1300-talet. - Perg. 1 Vol. Fol."
+}

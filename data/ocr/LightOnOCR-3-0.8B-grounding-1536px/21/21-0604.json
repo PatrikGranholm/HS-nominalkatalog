@@ -1,0 +1,16 @@
+{
+ "id": "21-0604",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.06,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](639,39,808,95) L 178:53\n\n![text](56,112,972,232) Jon - And, John Erik Algot (1889-1941) konstnär\n\n![text](55,252,970,313) 29 croquis från Lorensbergsteatern okt. 1922:\n\n![text](54,335,999,973) Kolbjörn Knudsen, Dora Söderberg, Sandro Malmquist, Greta Smedberg, Per Jern, Martin Eriksson, John Ekman, Nils Aster, Mary von Jonstone Torre Cederborg, Lotten Selig Sandgren, Elsa Widborg, Rune Carlsten, Gösta Cederlund, Wille Berntsson, Knut Ström, Hillivi Stenhammar, Olof Sandborg, Werner Johansson, Bror Centerwall, Ingeborg Cederlund, Olle Olsson, Gabriel Alw, Lillemor Blom, Doris Nelson, Per Lindberg, Georg Blickenber, Karin Alexanderson"
+}

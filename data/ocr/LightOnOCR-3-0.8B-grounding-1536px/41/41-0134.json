@@ -1,0 +1,16 @@
+{
+ "id": "41-0134",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](718,81,929,145) I s 11:3:34\n\n![text](48,154,944,283) S c h o l a n d e r, F redrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](52,340,703,401) Perspektivanvisningar. 4 bl., fol."
+}

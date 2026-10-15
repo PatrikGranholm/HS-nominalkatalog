@@ -1,0 +1,16 @@
+{
+ "id": "14-0401",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](751,29,959,99) i: Vt.128.\n\n![text](37,166,492,232) Fristedt, Olof\n\n![text](38,281,959,351) Verser på hans namnsdag 1741 af A. Hörstedt.-"
+}

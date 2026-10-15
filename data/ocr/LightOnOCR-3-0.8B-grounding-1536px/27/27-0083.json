@@ -1,0 +1,16 @@
+{
+ "id": "27-0083",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,124,785,199) [L a u r e n i u s, Abraham, teol.stud.]\n\n![text](41,234,992,312) Benzelius, Jacob (1683-1747) ärkebiskop, prokansler\n\n![text](41,352,840,421) Intyg för teol.stud. Abraham Laurenius 1730\n\n![text](96,468,394,527) i: Autografaml."
+}

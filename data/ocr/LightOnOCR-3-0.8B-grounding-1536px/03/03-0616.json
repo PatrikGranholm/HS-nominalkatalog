@@ -1,0 +1,16 @@
+{
+ "id": "03-0616",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](731,55,898,129) * D.304.\n\n![text](40,222,633,292) Benzelius, Erik d.y.\n\n![text](40,337,996,466) Erici Benzelli fil...nunc episcopi Lincopensis .... Commentarii Svethici in historiam patriae."
+}

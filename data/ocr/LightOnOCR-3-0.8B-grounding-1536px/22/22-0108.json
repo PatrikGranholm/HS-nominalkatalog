@@ -1,0 +1,16 @@
+{
+ "id": "22-0108",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](24,226,339,290) Jämtland\n\n![text](25,336,992,519) Se: Berättelse, Oveldug, om det, som sig i Jemteland tildragit ... 1677 ... Engestr.saml. B.II.1.17."
+}

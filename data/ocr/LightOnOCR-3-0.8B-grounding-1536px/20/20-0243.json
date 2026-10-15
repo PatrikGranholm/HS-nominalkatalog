@@ -1,0 +1,16 @@
+{
+ "id": "20-0243",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](753,33,961,107) i: F.å. 4.\n\n![text](35,171,351,244) Horoskop\n\n![text](38,288,940,357) av Stiernhielm för Blixencrona, Lilia m.fl.-"
+}

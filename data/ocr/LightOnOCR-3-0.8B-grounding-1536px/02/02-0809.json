@@ -1,0 +1,16 @@
+{
+ "id": "02-0809",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/809",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](70,108,998,282) Atterbom, Per Daniel Amadeus (1790-1855) prof. i logik, metafysik, o. estetik, skald, litteraturhistoriker\n\n![text](71,333,444,388) Vid Blandusias källa\n\n![text](69,447,886,507) Se: Atterbom, Per Daniel Amadeus: Reseminnen"
+}

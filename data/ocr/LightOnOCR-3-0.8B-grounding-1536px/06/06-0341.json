@@ -1,0 +1,16 @@
+{
+ "id": "06-0341",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.49,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](688,33,918,96) R 34:172:1-4\n\n![text](0,122,804,206) [ B r e m e r, Fredrika (1801-1865), förf.]\n\n![text](34,244,486,309) Warburg, Karl(1852-1918)\n\n![text](34,304,857,372) Föreläsningar vid Göteborgs högskola år 1891"
+}

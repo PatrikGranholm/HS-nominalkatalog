@@ -1,0 +1,16 @@
+{
+ "id": "42-0472",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,244,425,316) Skattegods\n\n![text](25,354,972,485) Mandat att ingen skal fördrista sig att upköpa några skattegods. Dat. Norsholm 6 sept. 1572.\n\n![text](170,497,701,571) Engestr. B.I.1.1.(N:o 20).\n\n![text](290,590,585,663) [Annan avskr.]\n\n![text](170,707,722,785) Engestr. B.I.1.10.(N:o 14)."
+}

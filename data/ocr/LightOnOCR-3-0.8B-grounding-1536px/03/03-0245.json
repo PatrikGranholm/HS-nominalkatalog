@@ -1,0 +1,16 @@
+{
+ "id": "03-0245",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](34,240,412,306) Baron Krak\n\n![text](35,356,503,419) komedi i en akt. - Fol.\n\n![text](94,416,666,480) Se: Collin d'Harleville, J.F."
+}

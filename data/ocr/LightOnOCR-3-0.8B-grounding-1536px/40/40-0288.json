@@ -1,0 +1,16 @@
+{
+ "id": "40-0288",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](133,254,399,320) Sandby kyrka.\n\n![text](131,364,457,430) Gravinskription.\n\n![text](129,472,438,542) F.b.22. sid.41."
+}

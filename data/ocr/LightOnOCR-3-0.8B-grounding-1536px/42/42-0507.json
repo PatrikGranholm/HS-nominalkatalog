@@ -1,0 +1,16 @@
+{
+ "id": "42-0507",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](58,240,578,309) S k i l l i n g t r y c k\n\n![text](59,354,224,422) Katalog.\n\n![text](161,468,964,654) Se: Kungl.biblioteket. Författaruppgifter i Kungl.bibliotekets skillingtryckskatalog... 1955.\n\n![text](812,638,925,713) U 187"
+}

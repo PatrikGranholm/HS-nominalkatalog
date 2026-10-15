@@ -1,0 +1,16 @@
+{
+ "id": "43-0224",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,243,605,312) Sommelius, N J\n\n![text](27,354,657,429) Bref till G.M. Gyllenhoff 1843.\n\n![text](90,472,999,543) i: Gyllenhoff, G.M., Bref till. 2. Ep.G.27.\n\n![text](707,798,878,875) EZZ Eb"
+}

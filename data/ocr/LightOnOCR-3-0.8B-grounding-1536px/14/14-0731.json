@@ -1,0 +1,16 @@
+{
+ "id": "14-0731",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,164,537,234) Förbuden böcker\n\n![text](35,280,942,354) Se: Tryckfrihet, Handlingar ang. = U. 77."
+}

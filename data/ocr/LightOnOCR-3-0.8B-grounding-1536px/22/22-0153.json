@@ -1,0 +1,16 @@
+{
+ "id": "22-0153",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](55,222,351,279) Järtecken\n\n![text](55,391,961,568) Exact [sic] aff herr Matthias Korikz breff daterat i Helmstädt den 14 sept. 1652. [Om sju järtecken på olika orter.]\n\n![text](275,615,602,687) I: D. 151, s. 433."
+}

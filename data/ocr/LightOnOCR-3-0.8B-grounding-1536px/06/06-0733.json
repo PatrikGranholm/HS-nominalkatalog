@@ -1,0 +1,16 @@
+{
+ "id": "06-0733",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/733",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.49,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](107,135,811,204) [B r å å d h, Christopher, handelsman]\n\n![text](104,251,907,374) Adlersten, Jöran (omkr. 1640-1713) general-krigskommissarie, landshövding\n\n![text](104,429,962,541) Intyg för handelsmännen Christopher Bråådh och Hinrich Schlyter, 1712\n\n![text](160,598,456,653) i: Autografsaml."
+}

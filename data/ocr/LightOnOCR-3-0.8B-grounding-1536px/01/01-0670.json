@@ -1,0 +1,16 @@
+{
+ "id": "01-0670",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/670",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](803,36,954,106) Vf.3:17\n\n![text](47,215,770,402) A l m q v i s t , Carl Jonas Ludvig Den blå fanan. - Fol."
+}

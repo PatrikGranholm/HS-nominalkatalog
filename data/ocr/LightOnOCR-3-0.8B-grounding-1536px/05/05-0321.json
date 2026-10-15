@@ -1,0 +1,16 @@
+{
+ "id": "05-0321",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](41,130,340,195) B le h r, F. C.\n\n![text](40,237,987,371) Til [Nils Vult] von Steyern den 16de december 1867. [Dikt.]\n\n![text](171,414,381,481) i: L 56: 14"
+}

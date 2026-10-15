@@ -1,0 +1,16 @@
+{
+ "id": "06-0698",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/698",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](41,119,861,191) Brunner, Magdalena Gertruda f. Richter\n\n![text](42,229,620,295) Se: Richter, Magdalena Gertruda"
+}

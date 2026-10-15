@@ -1,0 +1,16 @@
+{
+ "id": "19-0620",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](33,94,318,153) Historia\n\n![text](36,207,257,267) och politik.\n\n![text](90,317,902,433) Se: Ahnlund, N., Excerpter och anteckningar. Förteckn. i realkat. 9 portf.\n\n![text](734,421,925,487) L 69:78-86"
+}

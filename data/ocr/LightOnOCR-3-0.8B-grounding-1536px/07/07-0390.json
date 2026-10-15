@@ -1,0 +1,16 @@
+{
+ "id": "07-0390",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](794,12,944,80) M. 230.\n\n![text](46,169,785,234) Cederbaum, Peter Christopher\n\n![text](44,283,988,469) Dagbok hållen under en utom riket till åtskillige orter år 1749 och 1750 gjord resa af P.C. Bauman. - Orig. 4:o. 888 sid."
+}

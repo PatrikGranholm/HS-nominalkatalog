@@ -1,0 +1,16 @@
+{
+ "id": "30-0102",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](39,113,393,187) [M a l m, Matthias]\n\n![text](35,227,868,355) Faltzburg, Axel von (1645-1728) generalmajor, landshövding\n\n![text](35,407,631,475) Resepass för Matthias Malm, 1702\n\n![text](90,524,387,583) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0376",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,209,600,289) Daluppror et 1743.\n\n![text](27,333,971,457) Se: Elfvingh, P., Berättelse ... om dahl a uppror et ... Engestr. B.II.2.18.(nr 111)."
+}

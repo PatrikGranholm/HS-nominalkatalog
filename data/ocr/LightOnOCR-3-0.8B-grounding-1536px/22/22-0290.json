@@ -1,0 +1,16 @@
+{
+ "id": "22-0290",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,6,959,139) * B. 752. * B. 753.\n\n![text](37,181,531,245) Kamecker, Martin\n\n![text](38,297,920,417) Collegium om Sverige, dess statsförfattning och embetsverk (från 1730-talet).-"
+}

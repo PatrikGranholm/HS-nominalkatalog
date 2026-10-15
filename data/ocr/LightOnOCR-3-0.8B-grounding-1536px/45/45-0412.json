@@ -1,0 +1,16 @@
+{
+ "id": "45-0412",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](679,61,909,116) L 178:24:42\n\n![text](107,172,721,234) Strindberg, August (1849-1912)\n\n![text](107,287,966,461) TILL DAMASKUS I-III. Ett drömspel. Bearb.: Olof Molander. Stockholms Stadsteaters Studio. 1965. Regiex.\n\n![text](111,516,455,575) (Duplic. pjäsex.)\n\n![page_number](704,802,875,874) 45 410"
+}

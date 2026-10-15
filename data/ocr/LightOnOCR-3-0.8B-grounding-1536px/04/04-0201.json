@@ -1,0 +1,16 @@
+{
+ "id": "04-0201",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.43,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](612,48,839,112) Vp 11f:21-35\n\n![text](55,100,709,164) Bergman, Hjalmar (1883-1931)\n\n![text](56,210,760,277) 14 st. pjäshäften (duplic.) + 1 tryck.\n\n![list](53,299,871,370)\n21. Chefen Fru Ingeborg. 22. Ett experiment.\n\n![list](52,357,835,426)\n23. Sagan. 24. The Legend. 25. The Legend.\n\n![list](52,413,968,487)\n26. An Experiment. 27. An Experiment. 28. Strange Opportunity. 29. Strange Opportunity. 30. Chefin\n\n![list](53,531,964,652)\nIngeborg. 31. Markurell. 32. Die Sage. 33. Das Spielhaus. 34. Der Nobelpreis. (Die Swedenhjelms)\n\n![list](54,644,370,702)\n35. Swedenhielms.\n\n![text](53,696,427,762) [Se realkatalogen :]"
+}

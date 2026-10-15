@@ -1,0 +1,16 @@
+{
+ "id": "48-0639",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](675,15,948,94) i: V.s. 141.\n\n![text](17,237,748,319) Upsala Universitet\n\n![text](19,344,1000,439) Verser vid magisterpromotionen 1806. 3 lägg 4:o.\n\n![page_number](707,801,881,879) 889 87"
+}

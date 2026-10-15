@@ -1,0 +1,16 @@
+{
+ "id": "04-0308",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](39,233,518,302) Bergsordnung\n\n![text](40,341,938,464) Se: Concept einer schwedischen Berg-Ordnung. B.509."
+}

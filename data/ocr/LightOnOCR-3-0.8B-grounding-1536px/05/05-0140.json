@@ -1,0 +1,16 @@
+{
+ "id": "05-0140",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,222,483,294) Björkegren, J\n\n![text](29,338,966,577) Se: Lagergren, J.J., Ang. förf:s försök till en fråge-bok över Luthers lilla katekes. i: Samf:s Pro fide et christianismo arkiv, 3:2:22-23,25,28."
+}

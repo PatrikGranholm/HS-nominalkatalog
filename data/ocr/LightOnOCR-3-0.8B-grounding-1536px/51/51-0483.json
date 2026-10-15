@@ -1,0 +1,16 @@
+{
+ "id": "51-0483",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.38,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,233,744,309) Wästberg, Anna (\"Anna A.\")\n\n![text](25,354,760,421) Brev till Otto von Feilitsen. 15 st.\n\n![page_number](696,801,869,878) 482 51"
+}

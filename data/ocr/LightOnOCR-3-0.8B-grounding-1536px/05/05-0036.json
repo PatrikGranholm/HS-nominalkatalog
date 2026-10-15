@@ -1,0 +1,16 @@
+{
+ "id": "05-0036",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](738,17,907,84) Vt.128:1\n\n![text](48,188,784,261) B j e l k e , Nils Adam , president\n\n![text](49,302,942,434) Airs a boire 1785 vid hans besök i Vermland. - 4:0."
+}

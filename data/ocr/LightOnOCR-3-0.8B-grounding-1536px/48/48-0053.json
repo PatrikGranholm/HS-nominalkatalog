@@ -1,0 +1,16 @@
+{
+ "id": "48-0053",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](796,13,946,96) Vu. 74.\n\n![text](25,244,561,309) Trimberg, Hugo von\n\n![text](24,356,927,537) Der Renner. Avskrift av Michael Althaymer de Augusta (Vindelicorum ?) år 1400. Fol. rött skinnband med mässingsbeslag.\n\n![page_number](705,803,877,875) 250 87"
+}

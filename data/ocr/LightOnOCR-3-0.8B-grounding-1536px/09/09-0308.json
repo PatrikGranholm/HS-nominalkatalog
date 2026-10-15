@@ -1,0 +1,16 @@
+{
+ "id": "09-0308",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,194,444,269) D a l i n, Olof von\n\n![text](44,306,698,389) Vår hjälte fick sitt banesår ...\n\n![text](83,429,677,505) i: Engestr. B.II.2.21.(nr 9)."
+}

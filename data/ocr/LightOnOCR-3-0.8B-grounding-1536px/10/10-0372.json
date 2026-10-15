@@ -1,0 +1,16 @@
+{
+ "id": "10-0372",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](212,234,744,299) Dunkers socken, Söderm.län.\n\n![text](212,344,519,411) F.h.6. avd.106.\n\n![text](212,458,379,526) F.1.9:2.\n\n![text](212,571,379,640) F.1.5:2."
+}

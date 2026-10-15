@@ -1,0 +1,16 @@
+{
+ "id": "13-0156",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](68,128,831,251) [ Fallén, Carl Fredrik (1764-1830) prof. i naturalhistoria ]\n\n![text](68,311,944,491) Peter Wieselgren: Carolinska Academien Karaktäristiker av lärare vid Lunds universitet p. 359\n\n![text](127,541,278,601) i: X 223"
+}

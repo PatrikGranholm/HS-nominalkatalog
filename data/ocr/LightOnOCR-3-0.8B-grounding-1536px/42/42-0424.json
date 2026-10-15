@@ -1,0 +1,16 @@
+{
+ "id": "42-0424",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](796,44,946,129) B. 876.\n\n![text](27,274,564,349) S j ö t u l l e n , Stora\n\n![text](27,384,999,464) Om stora sjötullens beräknande. 4:o, 1 vol. ppb."
+}

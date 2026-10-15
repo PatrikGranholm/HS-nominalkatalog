@@ -1,0 +1,16 @@
+{
+ "id": "02-0699",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/699",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](175,224,711,299) Asks socken, Östergöt l. län.\n\n![text](172,334,466,414) F.m.30. bl.34."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0420",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](48,192,217,266) [B l u m\n\n![header](612,187,961,262) landskapsmålare.]\n\n![text](46,308,957,481) Biografiska notiser om B-`i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. I. 52."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0642",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/642",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](38,175,312,239) E s t l a n d\n\n![text](38,289,983,411) Des Fürstenthum Ehstlands Ritter- und Landes- rechte. - Fol.\n\n![text](182,463,633,526) = Engestr. C.XIII.1.3."
+}

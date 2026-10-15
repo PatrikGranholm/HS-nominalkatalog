@@ -1,0 +1,16 @@
+{
+ "id": "10-0246",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](44,144,784,214) Drottning Christina\n\n![text](46,267,557,328) heroisk drame i 4 acter.-\n\n![text](83,319,961,444) Se: Kellgren, J.H.: Christina, heroisk drame. = Vp. 68."
+}

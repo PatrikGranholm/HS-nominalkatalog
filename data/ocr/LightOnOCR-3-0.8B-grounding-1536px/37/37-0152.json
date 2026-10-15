@@ -1,0 +1,16 @@
+{
+ "id": "37-0152",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,243,648,307) Rademacher, Reinhold\n\n![list](27,358,580,424)\nR. Rademachers privilegium.\n\n![text](111,442,988,514) Se: Knoop, A.M:son, Eskellstuna ... B.568."
+}

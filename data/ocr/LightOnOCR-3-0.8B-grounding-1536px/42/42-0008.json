@@ -1,0 +1,16 @@
+{
+ "id": "42-0008",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](598,64,901,133) Vp 11e:1974/75:7\n\n![text](81,179,924,244) Siden, sammet, trasa, lump\n\n![text](81,294,937,404) av Britt Edwall och Lena Söderblom i samarbete med Gösta Ekman.\n\n![text](84,456,979,524) Pjäshäfte Stadsteatern spelåret 1974/75. [Dupl.]"
+}

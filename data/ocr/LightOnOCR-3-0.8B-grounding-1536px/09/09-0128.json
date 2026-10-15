@@ -1,0 +1,16 @@
+{
+ "id": "09-0128",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](646,42,842,103) M 171 a 18\n\n![text](96,203,855,322) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](97,381,841,497) Excerpter angående De Geerska verken och bergsbruk i allmänhet."
+}

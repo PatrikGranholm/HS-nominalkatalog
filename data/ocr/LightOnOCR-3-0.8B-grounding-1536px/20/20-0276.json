@@ -1,0 +1,16 @@
+{
+ "id": "20-0276",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](746,47,901,127) D 142:e\n\n![text](55,237,975,362) Holmer, Lars Johan (1776-1834) stadsläk. i Uddevalla\n\n![text](57,412,933,535) Tredje supplementet till Las Cases' dagbok. 1832. 1 bd"
+}

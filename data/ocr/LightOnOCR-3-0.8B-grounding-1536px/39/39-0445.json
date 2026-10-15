@@ -1,0 +1,16 @@
+{
+ "id": "39-0445",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](33,111,358,170) R ö r s t r a n d\n\n![text](34,224,149,282) Rörik.\n\n![text](35,341,500,402) Ahnlund, Nils, excerpter.\n\n![text](91,454,281,519) i: L 69:34"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0219",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](140,224,309,297) Faringe.\n\n![text](138,337,487,407) Om Faringe kyrka.\n\n![text](137,448,447,522) F.b.12. sid.23."
+}

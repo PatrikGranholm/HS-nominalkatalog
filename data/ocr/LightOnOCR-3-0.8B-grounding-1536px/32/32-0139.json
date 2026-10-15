@@ -1,0 +1,16 @@
+{
+ "id": "32-0139",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](785,25,951,109) *B. 936.\n\n![text](25,246,503,312) Mynt-väsende\n\n![text](25,361,892,483) Handlingar rörande myntet och myntväsendet åren 1702–1729."
+}

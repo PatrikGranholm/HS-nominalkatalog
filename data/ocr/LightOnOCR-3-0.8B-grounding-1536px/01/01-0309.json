@@ -1,0 +1,16 @@
+{
+ "id": "01-0309",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,112,594,179) Adlig bosättning\n\n![text](32,233,329,287) m.m. Medeltiden.\n\n![text](33,347,494,404) Ahnlund, Nils, excerpter.\n\n![text](88,457,277,519) i: L 69:38"
+}

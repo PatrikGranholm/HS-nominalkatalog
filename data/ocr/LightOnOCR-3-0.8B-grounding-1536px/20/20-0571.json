@@ -1,0 +1,16 @@
+{
+ "id": "20-0571",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](770,23,977,94) i: Vt.128.\n\n![text](38,185,553,254) Haefner, Erasmus\n\n![text](38,296,535,372) Saga om E- H- på vers.-"
+}

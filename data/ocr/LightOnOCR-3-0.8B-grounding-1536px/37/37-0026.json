@@ -1,0 +1,16 @@
+{
+ "id": "37-0026",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](131,108,666,168) Psalterium, Hymnale, breviarium\n\n![text](133,218,426,276) Tyskland, 1400-tal\n\n![text](779,108,999,175) Huseby 25 [A]"
+}

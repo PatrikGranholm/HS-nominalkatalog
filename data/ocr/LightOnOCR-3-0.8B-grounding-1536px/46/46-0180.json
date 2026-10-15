@@ -1,0 +1,16 @@
+{
+ "id": "46-0180",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,242,537,312) Svensson, Magnus,\n\n![text+](801,240,969,305) Skrivare\n\n![text](27,347,272,427) Se: $^xB$. 168.\n\n![text](703,801,873,879) 46 178"
+}

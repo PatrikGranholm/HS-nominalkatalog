@@ -1,0 +1,16 @@
+{
+ "id": "29-0193",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/193",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](27,248,603,316) Ludvigsson, Rasmus\n\n![text](29,362,948,481) Relation om Mora stenar. Afskr. af J. Peringskiöld.\n\n![text](112,531,998,661) i: Peringskiöld, J.: Monum. Sveo-Goth. 3,10. F.h.3."
+}

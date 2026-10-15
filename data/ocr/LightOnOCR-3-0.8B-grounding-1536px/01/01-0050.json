@@ -1,13 +1,16 @@
 {
  "id": "01-0050",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/50",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 53.06,
+ "temperature": 0.0,
+ "seconds": 2.92,
  "image_size": [
   1536,
   909
  ],
- "text": "![text](51,84,940,198) A c r e l, Olof af (1717-1806) kirurg, generaldir. över alla lasarett\n\n![text](54,256,376,314) 1 kvitto dat. 1781\n\n![text](107,374,391,429) i: Autografsaml."
+ "text": "![text](53,84,940,198) A c r e l, Olof af (1717-1806) kirurg, generaldir. över alla lasarett\n\n![text](55,257,376,313) 1 kvitto dat. 1781\n\n![text](108,374,390,428) i: Autografsaml."
 }

@@ -1,0 +1,16 @@
+{
+ "id": "34-0288",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](756,34,865,94) X 962\n\n![text](27,128,825,202) O s t i n d i s k a kompaniet, Svenska\n\n![text](27,242,763,319) 22 st. aktiebrev + 1 tidningsurklipp"
+}

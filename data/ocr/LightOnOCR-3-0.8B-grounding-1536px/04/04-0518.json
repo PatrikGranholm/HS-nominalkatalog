@@ -1,0 +1,16 @@
+{
+ "id": "04-0518",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,42,948,125) * B. 929.\n\n![text](42,194,521,279) Bevillningen\n\n![text](43,311,999,448) Tryckta handlingar och placater om bewillningen och om Charta Sigillata."
+}

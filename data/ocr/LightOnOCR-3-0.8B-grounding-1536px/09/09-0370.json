@@ -1,0 +1,16 @@
+{
+ "id": "09-0370",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,127,861,244) D a l s t r ö m, Gustaf Jacob af (1795-1867) generalmajor, landshövding\n\n![text](49,292,900,360) Intyg för kornetten Carl Herman Leuhusen, 1829\n\n![text](104,411,399,466) i: Autografsaml."
+}

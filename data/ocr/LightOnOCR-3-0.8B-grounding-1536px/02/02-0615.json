@@ -1,0 +1,16 @@
+{
+ "id": "02-0615",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](810,33,979,103) F.b. 10.\n\n![text](37,207,574,275) Aschaneus, Martin\n\n![text](39,319,980,450) Collectaneum Monumentale Runicum, eller Steen-Chronica."
+}

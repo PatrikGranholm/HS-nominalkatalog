@@ -1,0 +1,16 @@
+{
+ "id": "03-0240",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![title](40,244,558,332) [ Barnmorsk or ]\n\n![text](40,368,964,561) Se: Reuterholm, N.E-n.: Kongl. förordningar om farsoot.... Jordegummor... 1712-1752. X.21."
+}

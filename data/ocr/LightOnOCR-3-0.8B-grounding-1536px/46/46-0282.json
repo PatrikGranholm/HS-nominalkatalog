@@ -1,0 +1,16 @@
+{
+ "id": "46-0282",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](816,26,962,101) S. 106.\n\n![title](24,251,298,321) Sångbok\n\n![text](22,364,966,549) Ordo canendi in templo seu Regula oristis servande. Hs. från början av 1500-talet. Blått pappbd. 4:0.\n\n![page_number](707,798,880,879) 082 9b"
+}

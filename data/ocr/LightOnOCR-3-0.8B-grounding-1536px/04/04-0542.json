@@ -1,0 +1,16 @@
+{
+ "id": "04-0542",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](794,22,941,92) A. 401.\n\n![text](42,197,309,262) Biblia.\n\n![text](44,309,901,484) Thet är all then heliga skrift på Svensko. - Den för 1703 års uppl. anv. texten. 1-2. Fol."
+}

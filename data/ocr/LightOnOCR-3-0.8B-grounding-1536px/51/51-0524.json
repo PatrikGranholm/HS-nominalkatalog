@@ -1,0 +1,16 @@
+{
+ "id": "51-0524",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](161,217,533,287) Västerås domkyrka.\n\n![text](161,334,533,398) Gravinskriptioner.\n\n![text](160,446,471,513) F.b.2. sid.7 v.\n\n![text](694,803,866,877) 523 LS"
+}

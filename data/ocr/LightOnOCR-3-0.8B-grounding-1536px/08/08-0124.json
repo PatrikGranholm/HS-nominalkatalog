@@ -1,0 +1,16 @@
+{
+ "id": "08-0124",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.86,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,142,579,217) Codex Palmsköldianus\n\n![text](43,261,211,333) = D. 15."
+}

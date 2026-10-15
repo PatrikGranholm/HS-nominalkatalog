@@ -1,0 +1,16 @@
+{
+ "id": "21-0240",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](796,29,969,111) * Fm 17.\n\n![text](48,187,481,259) I verus, J F\n\n![text](42,299,987,427) Antiqvariska samlingar och anteckningar. Egenhändigt.-"
+}

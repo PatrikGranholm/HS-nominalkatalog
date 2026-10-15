@@ -1,0 +1,16 @@
+{
+ "id": "21-0168",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](572,62,921,121) Vp 11d:1995/96:12\n\n![text](82,167,956,233) I o n e s c o , Eugene(1912-1984) fr. förf.\n\n![text](82,284,283,337) LEKTIONEN.\n\n![text](81,400,934,516) Duplic. pjäsex. Dramaten spelåret 1995/96. Se Realkatalogen!"
+}

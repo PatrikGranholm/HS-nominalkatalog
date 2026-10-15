@@ -1,0 +1,16 @@
+{
+ "id": "30-0415",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.58,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](572,77,877,143) Vp 11d:1985/86:6\n\n![text](70,187,433,253) Martin, Marty\n\n![text](73,304,968,365) Gertrude Stein - Gertrude Stein - Gertrude Stein\n\n![text](72,391,555,454) Övers.: Brigitte Ornstein.\n\n![text](34,559,927,630) 1 Pjäshäfte Dramaten spelåret 1985/86. [Duplic.]\n\n![text](34,627,927,690) 1 Pjäshäfte Dramaten spelåret 1989/90. [Duplic.]\n\n![image](462,827,534,946) black circle with vertical white line"
+}

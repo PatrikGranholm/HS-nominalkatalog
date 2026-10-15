@@ -1,0 +1,16 @@
+{
+ "id": "12-0505",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](631,72,877,132) L 149:1-12a-b\n\n![text](38,177,762,301) Eriksson, Christian (1858-1935) bildhuggare\n\n![text](38,407,950,581) 559 brev till och från Christian Eriksson. Övriga brev 28 st. Skisser m.m. Foton m.m. förvaras på Kart- och Bildsektionen (Album 763 m.m.).\n\n![text](39,627,651,696) [Se förteckning i realkatalogen!]"
+}

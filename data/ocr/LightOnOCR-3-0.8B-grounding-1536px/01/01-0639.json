@@ -1,0 +1,16 @@
+{
+ "id": "01-0639",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,51,927,122) S. 30.\n\n![text](44,220,603,290) A l m g r e n , Carl Gustaf\n\n![text](46,339,966,461) Beskrifning om Architecturen eller Byggningskonsten. Norrköping d.29 sept.1811."
+}

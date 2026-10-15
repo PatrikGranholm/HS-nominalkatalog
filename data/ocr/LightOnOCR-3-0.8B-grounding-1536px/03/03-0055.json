@@ -1,0 +1,16 @@
+{
+ "id": "03-0055",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](851,5,996,101) N. 134 a.\n\n![text](53,209,520,274) B a g g e, Lorentz Benjamin\n\n![text](55,383,959,503) Liggare över Kungl. bibliotekets trycksamlingars uppställning 1872 19/2. - 1 vol., smal 4:0."
+}

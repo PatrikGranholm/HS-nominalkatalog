@@ -1,0 +1,16 @@
+{
+ "id": "30-0439",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![list](11,202,933,274)\n+ Martinson, Harry Edmund (1904-1978) förf.\n\n![text](500,307,588,375) D.1152.\n\n![text](57,377,514,441) Se: Försvarsuppropet 1939."
+}

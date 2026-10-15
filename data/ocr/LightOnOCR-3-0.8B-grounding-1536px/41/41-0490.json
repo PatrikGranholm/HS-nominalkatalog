@@ -1,0 +1,16 @@
+{
+ "id": "41-0490",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,17,944,94) P. 80.\n\n![title](25,249,378,309) Sententia\n\n![text](24,361,927,537) Philosophorum Sententiae De Fato ... collectae partim & de Graco Versæ Per Hugonem Grotium. Handstil från 1600-talets mitt. Fol.\n\n![text](44,707,453,777) Nr. 287 i Tidö Bibl."
+}

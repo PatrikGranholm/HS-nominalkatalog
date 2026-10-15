@@ -1,0 +1,16 @@
+{
+ "id": "01-0453",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](610,37,764,101) L 95:2:3\n\n![text](39,144,814,259) Ahlgren, Stig Johan Axel (1910- ) redaktör\n\n![text](39,319,595,382) Obehagliga stycken. Sthlm 1944\n\n![text](38,406,540,464) Med ded. till Moa Martinson"
+}

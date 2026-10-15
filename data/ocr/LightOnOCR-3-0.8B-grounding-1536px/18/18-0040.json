@@ -1,0 +1,16 @@
+{
+ "id": "18-0040",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](774,27,960,94) I.h. 3 a.\n\n![text](42,167,496,232) Halldin, Gustaf\n\n![text](40,277,962,524) Memoirer av Gustaf Halldin, sedermera adlad Hallenstierna. - En Portf. Fol. Förseglad. Får ej utlämnas annat än efter särskilt tillstånd av Riksbibliotekarien. -"
+}

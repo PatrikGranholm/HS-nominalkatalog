@@ -1,0 +1,16 @@
+{
+ "id": "32-0025",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](724,51,846,127) Vp 308\n\n![text](38,139,437,201) M ü l l n e r , Adolf\n\n![text](38,251,653,316) De Förtrogne. Komedi i två akter.\n\n![text](39,307,438,374) Övers.: P.U. Huldberg"
+}

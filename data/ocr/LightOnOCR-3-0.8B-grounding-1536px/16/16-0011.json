@@ -1,0 +1,16 @@
+{
+ "id": "16-0011",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](818,53,926,124) A. 6.\n\n![text](46,150,579,222) Graduale Scarense\n\n![text](44,264,657,339) Eg.ett Plenarium från 1400-t.-\n\n![text](79,394,942,643) (Anf. ss. Graduel de Skara i: Abrahamsen: Elements romans et allemands dans le chant gregorien et la chanson populaire en Danemark, Copenhague 1923)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0486",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.29,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](42,114,992,224) [Beskow, Bernhard von (1796-1868) expeditionsskr., förf., hovmarskalk]\n\n![text](40,279,914,394) Brinkman, Carl Gustaf von (1764-1847) diplomat, skriftställare\n\n![text](40,454,973,627) Kallelsebrev till skönhetsspelet \"Den lifeslefvande orleanska Jungfrun\" för hovmarskalken Bernhard von Beskow 1836\n\n![text](99,684,394,739) i: Autografsaml."
+}

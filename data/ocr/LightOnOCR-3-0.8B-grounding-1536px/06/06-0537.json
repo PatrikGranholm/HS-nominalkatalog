@@ -1,0 +1,16 @@
+{
+ "id": "06-0537",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/537",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,27,861,92) A. 948.\n\n![text](46,155,525,224) Brocman, N R\n\n![text](44,267,903,690) Samlingar rörande Sveriges kyrkohistoria. Till största delen egenhändiga avskrifter och anteckningar, dels ur tryckta böcker, dels ur handskrifter från Uppsala, Lunds, Köpenhamns och Linköpings bibliotek. Till största delen från medeltiden. - 1 konv. 4:0."
+}

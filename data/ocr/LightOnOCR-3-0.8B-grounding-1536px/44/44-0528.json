@@ -1,0 +1,16 @@
+{
+ "id": "44-0528",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](844,22,972,99) T. 23.\n\n![text](27,242,381,306) Stockholm\n\n![text](27,354,992,534) Södra- och Djurgårdsteatern. [Josephson, Ludvig Oskar] Södra- och Djurgårds- teatern. Fol. 1 pf.\n\n![text](696,806,866,888) 525 bb"
+}

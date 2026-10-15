@@ -1,0 +1,16 @@
+{
+ "id": "43-0324",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](55,104,690,179) [S p a r r e, Fredrik (1731-1803)]\n\n![text](53,222,835,290) Fredrik Sparres inventarier. Åkeröarkivet.\n\n![text](109,339,264,398) L 82:2:4\n\n![text](705,800,877,875) EZE Eb"
+}

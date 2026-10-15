@@ -1,0 +1,16 @@
+{
+ "id": "31-0170",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](742,37,999,103) F. m. 71:1-2\n\n![text](27,251,690,316) Mentzer, Th A von\n\n![text](31,369,999,597) Förhistoriske ur-lemningar antydande ett gemensamt stamfolk inom Skandinavien och Finland tiden före de Odinska och Tschudiska invandringarne till nämnda länder."
+}

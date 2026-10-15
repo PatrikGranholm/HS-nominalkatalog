@@ -1,0 +1,16 @@
+{
+ "id": "14-0777",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/777",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](814,27,966,104) B. 518.\n\n![text](44,142,524,217) Förordningar\n\n![text](44,257,964,387) Kongl. förordningar angående Fahlu Stora Kopparbergslag.- 4:0."
+}

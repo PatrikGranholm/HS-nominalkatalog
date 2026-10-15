@@ -1,0 +1,16 @@
+{
+ "id": "05-0118",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,177,311,251) Björck,\n\n![text](44,296,309,360) \"Barnhemmet\".\n\n![text](100,353,942,534) Se: Czapek, J.: \"Barnhemmet\". Religiös kantat. - S. 212."
+}

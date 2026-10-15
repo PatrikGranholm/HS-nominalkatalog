@@ -1,0 +1,16 @@
+{
+ "id": "15-0126",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](588,50,895,124) Vp 11d:1987/88:6\n\n![text](70,161,688,234) Garpe, Margareta (1944- )\n\n![text](70,274,262,336) Till Julia\n\n![text](68,642,907,715) Pjäshäfte Dramaten spelåret 1987/88 [Duplic.]\n\n![image](460,833,533,953) black circular stamp with vertical white line"
+}

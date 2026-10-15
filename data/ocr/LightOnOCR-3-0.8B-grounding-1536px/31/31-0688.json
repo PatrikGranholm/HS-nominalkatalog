@@ -1,0 +1,16 @@
+{
+ "id": "31-0688",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/688",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](661,27,955,103) $\\times$ D. 1030: 1-2-\n\n![text](24,252,503,321) Montgomery, G\n\n![text](24,361,992,489) Historia om Finska kriget 1808. Koncept af författarens hand jemte 21 bilagor."
+}

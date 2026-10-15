@@ -1,0 +1,16 @@
+{
+ "id": "41-0110",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](761,86,972,143) Is 11:1:11\n\n![text](107,192,999,327) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](110,318,468,429) Anteckningar. 1 vol. lit. tv. 8:0"
+}

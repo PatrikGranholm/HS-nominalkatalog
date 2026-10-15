@@ -1,0 +1,16 @@
+{
+ "id": "13-0173",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](69,98,390,155) Fallström, Daniel\n\n![text](69,206,460,267) \"Vårdröm\", Diktmanus.\n\n![text](683,72,911,192) Acc. 1987/13 (Br.)"
+}

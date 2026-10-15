@@ -1,0 +1,16 @@
+{
+ "id": "14-0108",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](600,38,953,103) Vp 11e: 1999/00:4\n\n![text](87,153,725,216) F r e d é n , Sofia (1968- )\n\n![text](88,267,681,331) HAND I HAND (Backstage)\n\n![text](88,442,970,503) Pjäshäfte (duplic.), Stockholms Stadsteater\n\n![text](87,588,519,650) Se även Realkatalogen\n\n![image](460,832,531,951) black circular stamp with vertical white stripe"
+}

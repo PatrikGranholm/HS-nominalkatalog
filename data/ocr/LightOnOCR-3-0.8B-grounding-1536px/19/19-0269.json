@@ -1,0 +1,16 @@
+{
+ "id": "19-0269",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/269",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](31,88,540,150) Helgeandshuset\n\n![text](35,198,534,265) Danviken, S:t Örjansgården.\n\n![text](36,316,496,378) Ahnlund, Nils, excerpter.\n\n![text](90,431,280,497) i: L 69:33"
+}

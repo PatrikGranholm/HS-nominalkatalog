@@ -1,0 +1,16 @@
+{
+ "id": "41-0653",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/653",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](704,25,858,86) R 34:180\n\n![text](38,134,635,196) S . H . T ., filiallogen Heimdall\n\n![text](38,250,968,429) ABC Bok utarbetad till den uppväxande ungdomens tjänst inom S.H.T.:s filialloge Heimdall af Logens G C M o. Ö M Vielgeschrey"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0338",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](681,84,907,158) i: Vt. 128.\n\n![text](22,232,968,327) [N o r r s t r ö m , Olof, Kyrkoherde i Norrby]\n\n![text](29,362,932,482) Verser vid hans bröllop med Lena Troilia. På Dalmål."
+}

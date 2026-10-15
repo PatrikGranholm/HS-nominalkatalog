@@ -1,0 +1,16 @@
+{
+ "id": "07-0227",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](659,49,962,119) Vp 11e:1969/70:3\n\n![text](49,129,480,194) Carlsson, Bengt\n\n![text](49,241,825,309) Tårtorna, kungen och alla barna. Barnpjäs.\n\n![text](46,356,977,427) Pjäshäfte Stadsteatern spelåret 1969/70. [Duplic.]"
+}

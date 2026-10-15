@@ -1,0 +1,16 @@
+{
+ "id": "47-0643",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](535,42,888,103) Vp 11e:1993/94:14\n\n![text](105,153,475,212) T o m e o , Javier\n\n![text](104,264,998,381) ÄLSKADE MONSTER. Dramatisering: Felix Prader. Övers.: Oscar Hemer.\n\n![text](104,438,881,550) Duplic. pjäsexemplar spelåret 1993/94. (Stockholms Stadsteater.)\n\n![page_number](694,801,869,877) 47 642"
+}

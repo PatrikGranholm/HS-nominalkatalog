@@ -1,0 +1,16 @@
+{
+ "id": "42-0613",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](50,88,372,146) Skråväsen\n\n![header](828,68,932,137) B 604\n\n![text](51,200,862,258) Stockholms Skepparsocietets handlingar. 1-7.\n\n![text](87,315,960,777) 1:1-2. Protokoller och revisionsberättelser 2:1-2. Ut- och ingående skrifvelser 3. Ledamotsförteckningar: skeppare- och skeppslistor 4. Taxeringslistor öfver skeppare 5. Kassaböcker: hufvudkassan 6:1-2. Kassaböcker: fattigkassor och donationer 7. Diverse handlingar"
+}

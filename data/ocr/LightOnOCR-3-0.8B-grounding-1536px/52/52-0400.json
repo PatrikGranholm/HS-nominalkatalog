@@ -1,0 +1,16 @@
+{
+ "id": "52-0400",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](22,233,175,309) Öden\n\n![text](22,352,962,424) En yxas öden, upgifven af henne sjelf [satir].\n\n![text](62,466,962,597) Se: Völschow, C.M., Diverse samladt af. 4:o. S.149-171. Vs. 104.\n\n![page_number](694,814,868,891) 400 52"
+}

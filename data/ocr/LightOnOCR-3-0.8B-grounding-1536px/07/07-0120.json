@@ -1,0 +1,16 @@
+{
+ "id": "07-0120",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](18,72,385,133) Caricatures\n\n![text](20,187,246,241) militaires...\n\n![text](56,243,294,303) Se: Draner, J."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0405",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](57,142,726,221) [S c h a g e l i n, P.G., kammakare]\n\n![text](57,256,943,377) Drufva, Peter Thure Gerhard (1767-1822) överste, landshövding, ståthållare\n\n![text](55,432,927,543) Resepass för kammakaren P.G. Schagelin och hans hustru, 1821\n\n![text](112,605,407,662) i: Autografsaml."
+}

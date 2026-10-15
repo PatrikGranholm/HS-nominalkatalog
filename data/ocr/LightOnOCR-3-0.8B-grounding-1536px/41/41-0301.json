@@ -1,0 +1,16 @@
+{
+ "id": "41-0301",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](29,256,668,324) Schwallinger, Johan\n\n![text](31,374,242,438) Biografica\n\n![text](114,480,988,551) i: Eichhorn, Konsthist. saml. 7. I. 15."
+}

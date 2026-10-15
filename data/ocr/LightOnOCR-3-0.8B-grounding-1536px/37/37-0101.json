@@ -1,0 +1,16 @@
+{
+ "id": "37-0101",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](798,18,931,98) N. 61.\n\n![text](29,247,485,324) Quensel, Conrad\n\n![text](29,353,992,431) Sententia Latinæ in Rythmos Svethicos A:o 1782."
+}

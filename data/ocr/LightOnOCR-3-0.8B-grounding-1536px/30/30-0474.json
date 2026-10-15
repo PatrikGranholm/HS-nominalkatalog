@@ -1,0 +1,16 @@
+{
+ "id": "30-0474",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](777,17,948,98) H. m. 4.\n\n![text](31,243,640,319) [M a t e r n , v o n , släkten].\n\n![text](31,361,990,714) Anteckningar rörande adliga släkten von Matern [Utdrag ur kyrkböcker, bouppteckningar, rullor, sjömanshusregister m.m. avhandlande de flesta kända medlemmar av släkten, även från tiden före adlandet.] En portf. fol. med tryckt ryggtitel."
+}

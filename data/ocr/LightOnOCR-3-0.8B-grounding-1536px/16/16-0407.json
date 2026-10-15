@@ -1,0 +1,16 @@
+{
+ "id": "16-0407",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](96,133,577,259) [G u m e i n, Ludvig Fred. page ]\n\n![text](96,304,990,537) Se: Gertten, Hans Christoffer von ( -1719) hovkvartermästare ... hertig Carl Fredriks betiente som kommer att defrayeras, nämligen ...\n\n![image](464,807,535,942) circular black stamp with vertical white line"
+}

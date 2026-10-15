@@ -1,0 +1,16 @@
+{
+ "id": "28-0705",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](801,27,948,98) A. 227.\n\n![text](28,244,524,311) Livre d'heures\n\n![text](30,357,966,487) Illuminerad handskrift från slutet av 1400- 1. början av 1500-talet. Perg. 1 vol. 8:o."
+}

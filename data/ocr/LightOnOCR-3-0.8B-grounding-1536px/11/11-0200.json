@@ -1,0 +1,16 @@
+{
+ "id": "11-0200",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](31,240,827,362) Ehlers, Hermann Ludvig (1904–1954) förbundsriksdagspresident, Dr.\n\n![text](33,415,968,587) Föredrag vid Svensk-tyska sällskapets första sammankomst den 25 nov.1952 i... Handelshögskolan i Stockholm. 4:o.(1) 16 bl. Maskinskr."
+}

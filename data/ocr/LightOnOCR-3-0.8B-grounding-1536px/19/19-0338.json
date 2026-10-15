@@ -1,0 +1,16 @@
+{
+ "id": "19-0338",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,27,921,101) T. 29.\n\n![text](38,130,577,206) Hellström, Sigrid\n\n![text](40,251,673,319) Stockholmska teateraftnar. 1-5."
+}

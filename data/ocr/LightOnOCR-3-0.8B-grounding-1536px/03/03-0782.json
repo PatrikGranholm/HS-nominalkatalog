@@ -1,0 +1,16 @@
+{
+ "id": "03-0782",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/782",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,106,990,222) Benzelstierna, Mattias (1713-1791) över postdir., statssekr.\n\n![text](41,272,284,332) Autograf 1762\n\n![text](40,387,873,505) Se: Benzelstierna, Erik (1712-1793) assessor, Autografer"
+}

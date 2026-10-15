@@ -1,0 +1,16 @@
+{
+ "id": "09-0571",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](38,162,372,236) d e G e e r , L\n\n![text](38,260,896,407) Se: Yttranden rörande den nya riksdagsordningen i Dec. 1865... = * D.1104."
+}

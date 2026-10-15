@@ -1,0 +1,16 @@
+{
+ "id": "13-0702",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/702",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](738,42,927,113) B. 503 c.\n\n![text](50,183,503,251) Flygare, Gustaf\n\n![text](50,299,867,421) Föreläsning uti hushållslagfarenheten af professor Gustaf Flygare, vårtermin 1801."
+}

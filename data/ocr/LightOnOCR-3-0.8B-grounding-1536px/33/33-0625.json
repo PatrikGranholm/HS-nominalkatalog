@@ -1,0 +1,16 @@
+{
+ "id": "33-0625",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](818,31,971,165) A. 129. A. 130.\n\n![text](26,247,340,317) Officium\n\n![text](24,362,999,549) B. Henrici. Fragment. Perg. 1 bl. 4:0 Fragment av ett antiphonorium. Perg. 2 bl. 4:0."
+}

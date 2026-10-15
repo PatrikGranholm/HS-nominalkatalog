@@ -1,0 +1,16 @@
+{
+ "id": "06-0010",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](62,139,996,254) B r a h e, Abraham (1569-1630) ståthållare, krigs- överste, riksråd\n\n![text](62,309,646,375) Kvitto på emottagna pengar 1623\n\n![text](123,431,419,486) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0470",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,239,949,312) [L i n d h e i m , Simon Hofråd]\n\n![text](27,354,988,540) Se: Ehrström, G.: Underrättelse om de på Åbo universitetsbibliotek förvarade Lindheimske manuscripterne. 1814. i: U. 86."
+}

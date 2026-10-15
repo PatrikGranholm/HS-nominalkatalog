@@ -1,0 +1,16 @@
+{
+ "id": "28-0326",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,199,850,315) Lindblad, Adolf Fredrik (1801-1878) tonsättare\n\n![text](40,348,850,457) Urban von Feilitzens Afslag, tonsatt av A.F. Lindblad\n\n![text](95,463,264,519) i: L 48:5"
+}

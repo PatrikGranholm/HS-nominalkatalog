@@ -1,0 +1,16 @@
+{
+ "id": "13-0264",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,160,705,234) F e c h t i u s , Johan , Doctor\n\n![text](42,277,944,414) Praelectiones in controversias recentiores.- 4:0.\n\n![text](183,456,591,519) = Engestr. B.X.1.85."
+}

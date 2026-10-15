@@ -1,0 +1,16 @@
+{
+ "id": "35-0178",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,16,949,96) A. 176.\n\n![text](24,254,260,314) Passau\n\n![text](24,362,822,429) Missale för ngn kyrka i stiftet Passau."
+}

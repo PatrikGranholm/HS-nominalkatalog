@@ -1,0 +1,16 @@
+{
+ "id": "13-0072",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,204,994,277) [ F a l c k, Jonas Magnus, prost i N. Vram (1790-1870)]\n\n![text](57,388,666,451) Schönbeck, H. O., Anteckningar om F.\n\n![text](274,498,666,571) I: I. 68:1, bl. 85-92."
+}

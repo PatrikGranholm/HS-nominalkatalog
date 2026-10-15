@@ -1,0 +1,16 @@
+{
+ "id": "20-0442",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header_image](792,173,924,274) handwritten \"X 57\"\n\n![text](40,196,392,259) Huskurer.\n\n![text](42,304,724,374) Samling af några goda hus-curer.-\n\n![text](103,369,396,429) Se: Luth, Axel\n\n![image](464,833,537,953) circular hole with vertical dark stripe"
+}

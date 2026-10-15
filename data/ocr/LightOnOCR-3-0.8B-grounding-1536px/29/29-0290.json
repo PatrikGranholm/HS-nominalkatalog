@@ -1,0 +1,16 @@
+{
+ "id": "29-0290",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 9.57,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](721,25,912,84) L 47: 1-24\n\n![text](59,132,924,309) Lundegård, Axel (1861-1930) författare, & Jeanie, f. MacDowall (1870-1946)\n\n![text](61,364,286,422) Papper. 1-24\n\n![text](64,450,232,504) 1-19 Brev\n\n![text](45,532,835,588) 20-21 Korrr. till Axel Lundegårds \"Titania\"\n\n![text](43,614,762,674) 22 Material rörande tidningen Vilden\n\n![text](42,672,984,816) 23 Rättegångshandlingar i målet mellan Lundegård och Ivar Haeggström\n\n![text](43,814,472,874) 24 Diverse räkningar\n\n![image](459,824,527,938) black circle with vertical white stripe"
+}

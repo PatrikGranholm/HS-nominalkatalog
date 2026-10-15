@@ -1,0 +1,16 @@
+{
+ "id": "06-0003",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](814,29,944,106) U. 10.\n\n![text](44,181,238,247) B r a a d\n\n![text](44,284,924,411) Förslag till inrättning af ett fruntimmers- Bibliothek. - 1 h., 8:0."
+}

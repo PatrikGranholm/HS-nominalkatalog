@@ -1,0 +1,16 @@
+{
+ "id": "09-0687",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/687",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,185,657,257) Del la Gardie, Pontus\n\n![text](38,297,922,421) Bref fr. D- 1- G- till Charles de Mornay. - Orig.\n\n![text](183,471,634,537) = Rålamb. Fol., nr.18."
+}

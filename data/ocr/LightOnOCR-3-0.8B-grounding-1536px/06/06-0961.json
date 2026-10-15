@@ -1,0 +1,16 @@
+{
+ "id": "06-0961",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/961",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](812,33,985,116) Vp. 168.\n\n![text](37,183,394,254) Byron, Lord\n\n![text](35,298,753,374) Manfred, en tragedi. - Fol. 42 s."
+}

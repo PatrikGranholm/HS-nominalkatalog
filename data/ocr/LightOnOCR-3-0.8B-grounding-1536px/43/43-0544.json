@@ -1,0 +1,16 @@
+{
+ "id": "43-0544",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,11,951,101) J. x. l.\n\n![text](28,247,300,309) Stambok\n\n![text](27,361,951,486) för en Svensk student i Helmstedt och Wittemberg 1586,88. Orig. 12:o.\n\n![page_number](707,804,877,879) 43 543"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0244",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,204,440,284) [M ö r n e r, ätten]\n\n![text](44,324,600,390) Se: Strokirk, Oscar Fredrik\n\n![text](857,327,992,390) H m 10"
+}

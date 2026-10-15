@@ -1,0 +1,16 @@
+{
+ "id": "38-0329",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](0,0,407,150) [Robinsonader.]\n\n![text](1,133,727,237) Se: [Sparre, Peter] i: Rål. Saml. Fol. 101\n\n![text](1,231,998,377) \" \" \" : i: Sparre, Fr.: Samlingar till Sparre. äMens genealogi Hs. 8.\n\n![text](17,369,998,474) \" [Sparre, Peter] \"Gudzr underliga Försymad.\" Vr 43"
+}

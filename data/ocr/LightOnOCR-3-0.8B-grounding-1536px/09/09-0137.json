@@ -1,0 +1,16 @@
+{
+ "id": "09-0137",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](712,58,890,124) M 171 a 3\n\n![text](85,193,850,311) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](88,372,983,545) Svenska manuskriptet till \"Les relations commerciales et maritimes entre la France et les côtes de l'Océan pacifique\"."
+}

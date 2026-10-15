@@ -1,0 +1,16 @@
+{
+ "id": "06-0797",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/797",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](831,19,960,91) A. 60.\n\n![text](40,189,233,254) Bulla\n\n![text](38,304,977,544) Martini quinti confirmationis bulle Johannis XXIII secundum marismagni de verbo ad verbum super privilegia etc. Avskr. från 1400-talet. - Papp. och perg. 1 Vol. 4:0."
+}

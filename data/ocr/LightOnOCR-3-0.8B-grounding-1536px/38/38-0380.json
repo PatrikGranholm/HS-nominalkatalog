@@ -1,0 +1,16 @@
+{
+ "id": "38-0380",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](26,254,138,318) Rom\n\n![text](27,354,990,540) Se: [Frankrike], La France démasquée. Jämte några skrifter om Romerska hofvet. Engestr. C.XIV.1.22."
+}

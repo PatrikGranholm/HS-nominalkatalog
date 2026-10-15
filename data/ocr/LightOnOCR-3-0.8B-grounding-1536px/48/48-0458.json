@@ -1,0 +1,16 @@
+{
+ "id": "48-0458",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](803,16,951,90) U. 208.\n\n![text](9,234,938,307) [Ulrika Eleonora]s bibliotek\n\n![text](9,344,999,541) Förteckning på Hennes Högst Sahl. Konngel.Majtts drottning Ulrica Eleonora Böcker. Inventerade i Stockholm åhr 1743.\n\n![page_number](711,803,881,872) 457 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0151",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](798,42,949,113) M. 177.\n\n![text](48,168,586,240) Fallén, Carl Fredrik\n\n![text](48,287,912,414) Blekingeresan 1825. 58 s. - Familjeresan 1823 och 1825. 14 s. - 4:0. Autogr."
+}

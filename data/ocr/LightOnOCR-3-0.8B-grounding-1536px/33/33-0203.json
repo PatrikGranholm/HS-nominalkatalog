@@ -1,0 +1,16 @@
+{
+ "id": "33-0203",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](574,49,877,118) Vp 11e:1983/84:5\n\n![text](53,155,581,227) N o r é n , Lars (1944- )\n\n![text](56,277,207,334) Demoner.\n\n![text](55,501,983,625) Pjäshäfte Stockholms Stadsteater spelåret 1983/84. [Duplic.]\n\n![image](460,831,532,952) black circle with vertical white line inside"
+}

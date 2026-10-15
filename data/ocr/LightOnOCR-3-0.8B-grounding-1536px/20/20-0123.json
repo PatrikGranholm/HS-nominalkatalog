@@ -1,0 +1,16 @@
+{
+ "id": "20-0123",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](57,132,894,257) [ Holmbergsson, Johan (1764-1842) prof. i juridik ]\n\n![text](56,316,933,496) Peter Wieselgren: Carolinska Academien Karaktäristiker av lärare vid Lunds universitet p. 357\n\n![text](114,547,266,606) i: X 223"
+}

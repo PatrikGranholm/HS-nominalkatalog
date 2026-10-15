@@ -1,0 +1,16 @@
+{
+ "id": "14-0240",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](792,25,962,98) P. 17 a.\n\n![text](40,151,598,224) F r e m l i n g , Matthaeus\n\n![text](40,267,944,519) Collegium uti Psychologien efter herr prof. Fremlings publike föreläsningar.- Föreläsningssanteckningar från slutet av 1700- eller början av 1800-talet.- 1 Vol. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0266",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](40,176,351,251) [ Handel ]\n\n![text](40,287,983,476) Kongl. Commissions Berättelse öfver det som i Commerce-väsendet sedan sista Riksdag kan vara tillgjordt. 16 Okt. 1693. Avskr.\n\n![text](244,501,635,571) = Engestr. C.X.1.6."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0343",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,11,924,80) * D.260\n\n![title](38,174,455,251) L'Arc et du carquois\n\n![text](38,296,945,477) Utkast till statuter för riddare-orden L'arc et du Carquois. Från Gustaf III:s ungdom . - 4:0."
+}

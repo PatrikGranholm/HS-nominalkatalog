@@ -1,0 +1,16 @@
+{
+ "id": "22-0433",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](51,212,281,272) Karl XI\n\n![text](54,383,957,557) Copia af den sermon som Kongl. Mt. konung Carl den elftte hölt på rixdagen wid sitt anträde til regementet a:o 1672 den 18. decembr.\n\n![text](272,608,597,673) I: D. 151, s. 275."
+}

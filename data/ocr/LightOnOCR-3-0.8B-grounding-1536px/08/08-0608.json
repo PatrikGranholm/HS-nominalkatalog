@@ -1,0 +1,16 @@
+{
+ "id": "08-0608",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](53,96,855,177) C r u u s, Christina g. Fleming ( -1701)\n\n![text](52,206,431,272) Kristna anteckningar\n\n![text](109,322,407,384) i: Autografsaml."
+}

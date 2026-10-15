@@ -1,0 +1,16 @@
+{
+ "id": "32-0054",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.39,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](696,29,962,102) efter: A. 244.\n\n![text](1,255,820,324) \"Munkskript från medeltiden\"\n\n![text](0,372,999,666) Ett ark ur ett missale från 1200-talet. Ett blad ur ett kyrkorättsligt arbete från mitten av 1300-talet. Ett blad ur ett missale från 1300-talet, använt i en svensk kyrka. 1 pf. folio med Chr. Carlanders ex-libris. Ink. 1917."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0026",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](60,134,972,251) B a d i n, (Couschi) Adolf, Ludvig, Gustaf, Fredrik, Albert (omkr. 1747-1822) hovsekr.\n\n![text](62,303,288,364) Biljett 1764\n\n![text](120,421,414,474) i: Autografsaml."
+}

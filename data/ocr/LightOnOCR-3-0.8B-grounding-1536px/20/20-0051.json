@@ -1,0 +1,16 @@
+{
+ "id": "20-0051",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](616,45,919,117) Vp 11d:1974/75:8\n\n![text](116,162,731,280) Holberg, Ludvig (1684-1754) da. förf.\n\n![text](118,340,934,456) Den jäktade. Svensk version av Per Erik Wahlund.\n\n![text](114,616,934,687) Pjäshäfte Dramaten spelåret 1974/75. [Dupl.]"
+}

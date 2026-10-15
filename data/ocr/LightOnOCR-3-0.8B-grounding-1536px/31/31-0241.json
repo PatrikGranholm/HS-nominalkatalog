@@ -1,0 +1,16 @@
+{
+ "id": "31-0241",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,235,192,301) Metz\n\n![text](42,351,572,414) Se: Mineurie-manuscriptes.\n\n![text](648,398,816,469) X.860 a."
+}

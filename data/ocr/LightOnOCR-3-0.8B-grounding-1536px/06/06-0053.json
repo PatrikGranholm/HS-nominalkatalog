@@ -1,0 +1,16 @@
+{
+ "id": "06-0053",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](748,24,896,98) U. 373.\n\n![text](37,152,227,215) Brahe\n\n![text](40,260,814,380) Gamble böcker medh Munkestyll. Afskr. - Fol. 1 bl."
+}

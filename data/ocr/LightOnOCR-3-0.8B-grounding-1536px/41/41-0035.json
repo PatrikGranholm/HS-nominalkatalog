@@ -1,0 +1,16 @@
+{
+ "id": "41-0035",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](774,17,948,107) $\\times$ B. 471.\n\n![text](27,254,909,319) Schjeutz, tracteur\n\n![text](26,367,990,546) Handlingar i revisionssaken emellan tracteuren Schjeutz och afledne arckiv. Liedbecks arfwingar."
+}

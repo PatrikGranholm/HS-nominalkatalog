@@ -1,0 +1,16 @@
+{
+ "id": "13-0897",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/897",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](830,33,946,106) X 440\n\n![text](56,127,616,196) Forssberg, Johannes\n\n![text](57,240,999,371) [Anteckningar i handelsräkning 1723-31 på tyska språket.] 1 vo., 8:0."
+}

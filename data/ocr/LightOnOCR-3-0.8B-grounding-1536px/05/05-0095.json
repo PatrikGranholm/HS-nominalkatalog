@@ -1,0 +1,16 @@
+{
+ "id": "05-0095",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](712,68,919,139) P. 27:1-6.\n\n![text](39,184,496,254) Bjurbäck, Olof\n\n![text](41,297,981,421) Kantiana. Anteckningar till I.Kants filosofi. - 6 Vol. Orig. 8:0."
+}

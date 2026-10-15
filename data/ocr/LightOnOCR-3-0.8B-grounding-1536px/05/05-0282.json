@@ -1,0 +1,16 @@
+{
+ "id": "05-0282",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](753,43,916,110) I.b. 49.\n\n![text](42,158,718,227) Björnståhl, Jacob Jonas\n\n![text](44,272,812,337) Resealbum 1767-1779. - Orig. Tv.-8:0.\n\n![text](96,447,448,516) Även MfH 366 (neg.)"
+}

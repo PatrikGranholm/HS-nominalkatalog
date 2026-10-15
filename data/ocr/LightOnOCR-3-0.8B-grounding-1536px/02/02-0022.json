@@ -1,0 +1,16 @@
+{
+ "id": "02-0022",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](3,192,880,354) Anckarström, Jacob Johan (1762-1792), Kapten\n\n![text](5,364,955,517) Bekännelse om kungamordet, ingifven den 30de Martij 1792. [Avskrift.]\n\n![text](264,540,604,606) i: Rålamb 4:0 174a"
+}

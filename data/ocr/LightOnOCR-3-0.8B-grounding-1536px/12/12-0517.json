@@ -1,0 +1,16 @@
+{
+ "id": "12-0517",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](22,134,877,207) [E r i k s s o n, Per (1851-1928)] brukspatron\n\n![text](21,277,950,399) Persdagen 1.8.1926 på Kungsgården. Uppvaktning för ...Per Eriksson.\n\n![text](169,477,616,543) i: L 87:1 (Eriksson, P.)"
+}

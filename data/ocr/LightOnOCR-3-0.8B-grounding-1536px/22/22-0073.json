@@ -1,0 +1,16 @@
+{
+ "id": "22-0073",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](727,74,829,140) B 682\n\n![text](25,174,420,227) Justinianus\n\n![text](24,276,898,401) Codex iuris. Liber I-IX. Saec. XIV. Stor folio. Perg.\n\n![text](77,444,455,571) Även: MfH 376 (neg.) 377 (pos.)"
+}

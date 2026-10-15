@@ -1,0 +1,16 @@
+{
+ "id": "13-0073",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](757,24,962,94) i: Vt.128.\n\n![text](41,170,577,237) F a l c k , Lars , student\n\n![text](44,282,474,351) Öfver F-s död 1725. -"
+}

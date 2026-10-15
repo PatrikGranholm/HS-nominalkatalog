@@ -1,0 +1,16 @@
+{
+ "id": "05-0803",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/803",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,177,454,242) Bosebo kyrka.\n\n![text](44,290,963,529) Se: Gaslander, J.G.: Beskrifning öfver Burse- ryds, Bosebo och Sandwiks kyrckior. i: Tilas, D.: Topgr.saml. öfver Sverige.\n\n![text](568,519,700,584) M. 22."
+}

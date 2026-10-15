@@ -1,0 +1,16 @@
+{
+ "id": "13-0270",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,117,901,197) F e h m a n, Thomas (1665-1733) justitiekansler\n\n![text](23,232,175,290) Autograf\n\n![text](77,351,374,409) i: Autografsaml."
+}

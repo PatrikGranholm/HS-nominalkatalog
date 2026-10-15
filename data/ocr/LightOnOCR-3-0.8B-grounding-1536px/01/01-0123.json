@@ -1,0 +1,16 @@
+{
+ "id": "01-0123",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](770,29,918,98) B. 801.\n\n![text](42,229,696,302) A del s p r i v i l e g i e r.\n\n![text](42,337,962,477) Föreläsningar öfwer 1723 års adeliga privilegier, hållne af David Nehrman. 4:0."
+}

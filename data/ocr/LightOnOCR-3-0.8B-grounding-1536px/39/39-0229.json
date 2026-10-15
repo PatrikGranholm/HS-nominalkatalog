@@ -1,0 +1,16 @@
+{
+ "id": "39-0229",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](781,32,950,105) R. 27 a.\n\n![text](27,247,503,317) Rydén, Arvid Johan\n\n![text](28,364,931,541) \"Om Atterboms lyriska poesi\". Originalmanuskriptet till förf:s i Lund 1840 utgivna av-handling. Ett konvolut folio."
+}

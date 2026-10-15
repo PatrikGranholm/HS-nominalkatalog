@@ -1,0 +1,16 @@
+{
+ "id": "09-0412",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](48,140,340,222) [D a n i e l ]\n\n![text](44,257,903,401) Se: Bureus, J.T.: Discursus metalogicus ex schola Danielis 1629-40. = F.a. 8."
+}

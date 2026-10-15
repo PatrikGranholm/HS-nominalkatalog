@@ -1,0 +1,16 @@
+{
+ "id": "27-0337",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](698,24,927,96) V.f. 133 a.\n\n![text](24,248,605,319) Lenngren, Anna Maria\n\n![text](24,366,974,492) Dikter i koncept jämte andra hss. ( avskrifter m.m.)\n\n![text](107,483,946,546) \"Isidor Adolf Bonniers Lenngrenssamling\"."
+}

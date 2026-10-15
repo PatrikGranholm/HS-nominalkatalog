@@ -1,0 +1,16 @@
+{
+ "id": "24-0091",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](820,25,950,99) K. 52.\n\n![text](26,192,359,258) K o c k , Jörgen\n\n![text](26,309,953,548) \"Jörgen Møntirs Krönicke\".– Krönika på rim om myntmästaren och borgmästaren i Malmö Jörgen Kock (d.1556). Avskr. från senare hälften av 1500-t. Folio."
+}

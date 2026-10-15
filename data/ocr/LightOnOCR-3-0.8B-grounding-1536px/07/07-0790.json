@@ -1,0 +1,16 @@
+{
+ "id": "07-0790",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/790",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](529,64,831,133) Vp 11d:1983/84:5\n\n![text](88,179,552,241) C h u r c h i l l , Caryl\n\n![text](88,292,992,357) Top Girls. Övers.:Sun Axelsson och Stig Björkman.\n\n![text](86,454,940,528) Pjäshäfte Dramaten spelåret 1983/84. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0277",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.73,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](494,79,868,152) Vp 11d:1999/2000:2\n\n![text](229,242,456,304) Drury, Alan\n\n![text](227,358,962,481) En välkommen ilska. Bearb. & övers.: Jan Waldekranz.\n\n![text](226,534,962,648) Duplic. pjäsmanus, Stockholms Stads- teater\n\n![image](459,834,531,953) circular black stamp with vertical white stripe"
+}

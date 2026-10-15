@@ -1,0 +1,16 @@
+{
+ "id": "37-0039",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,109,695,173) Publikationsfrågan\n\n![text](43,224,301,282) Samtida tryck.\n\n![text](43,340,503,397) Ahnlund, Nils, excerpter.\n\n![text](98,451,287,513) i: L 69:45"
+}

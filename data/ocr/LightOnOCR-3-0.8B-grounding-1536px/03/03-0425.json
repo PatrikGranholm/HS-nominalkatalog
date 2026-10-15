@@ -1,0 +1,16 @@
+{
+ "id": "03-0425",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](72,96,800,214) Bellman, Carl Michael (1740–1795) Vf 38 i skald\n\n![text](74,329,877,500) Dialogue. Samtida avskrift, 1 s. 4:0 Elegi vid fru Anne Charlotta Schröderheims död 1 jan. 1792. Samtida avskrift, 2 s. 4:0"
+}

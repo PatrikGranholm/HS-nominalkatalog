@@ -1,0 +1,16 @@
+{
+ "id": "45-0946",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/946",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](681,30,904,103) (D) MfH 243\n\n![text](38,235,372,296) Swart, Peder\n\n![text](38,351,987,527) Konung Gustaffs den förstes Crönika. Mikrofilm efter originalhandskrift i friherre Carl Beck-Friis, Harg, ägo (dec.1962).\n\n![text](703,807,874,884) 876 57"
+}

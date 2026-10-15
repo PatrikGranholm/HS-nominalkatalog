@@ -1,0 +1,16 @@
+{
+ "id": "08-0303",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  1040
+ ],
+ "text": "![header](789,25,938,87) A. 204.\n\n![text](44,125,662,181) Conrad de Saxonia\n\n![text](40,222,938,381) Sermones fratriis Chunradi de Saxonia. Handskrift från slutet av 1300-talet (?). - Perg. I Vol. 4:0."
+}

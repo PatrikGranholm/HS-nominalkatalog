@@ -1,0 +1,16 @@
+{
+ "id": "50-0427",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](20,33,170,103) Ehrling\n\n![header](694,22,941,90) i: Vt. 128.\n\n![text](22,248,438,311) Westrin, Lars\n\n![text](24,357,987,542) Cypresser at utströ wid Comministerens Herr Magister Jonas Ehrlings i lifstiden ömt älskadesons graf den 3 Martii 1781. 2 bl. fol..\n\n![footer](705,802,877,877) 92b 09"
+}

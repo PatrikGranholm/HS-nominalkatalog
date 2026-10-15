@@ -1,0 +1,16 @@
+{
+ "id": "09-0345",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](834,30,981,99) Vf. 85.\n\n![text](39,170,855,240) D a l i u s , Sven Bryngelson (1604-93).\n\n![text](39,287,999,411) En liten ny cantilen-book. ... Götheborg 1681.- - Afskrift från tryck, af Steckau. 4:0. 75 s."
+}

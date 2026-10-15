@@ -1,0 +1,16 @@
+{
+ "id": "28-0672",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/672",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,224,800,287) Litterära samfundet\n\n![text](101,340,714,400) Se: Författarklubben, Svenska."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0624",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](51,135,780,200) Flinck, Magnus (1758-1814) lagman\n\n![text](56,250,983,310) \"Allerödmjukaste Memorial! Resolution.\" Dikt. 2 s.\n\n![text](111,369,407,424) i: Autografsaml."
+}

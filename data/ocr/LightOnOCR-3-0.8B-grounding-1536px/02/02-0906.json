@@ -1,0 +1,16 @@
+{
+ "id": "02-0906",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/906",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](31,111,207,169) Avr ad\n\n![text](32,224,496,287) Ahnlund, Nils, excerpter.\n\n![text](87,340,277,402) i: L 69:38"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0600",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,246,486,314) O d h e l i u s , Eric\n\n![text](27,360,999,647) Prof. Erici Odhelii Palma Pacifera... Detta arb. den kyrkliga svenska ortodoxiens svar och kritik över JohS Matthiæ och E. Terseri skrifter, var beställt av reg. Förf. avled 1666, innan det hunnit fullbordats.\n\n![text](192,696,622,765) Rålamb. Fol. N:o 131."
+}

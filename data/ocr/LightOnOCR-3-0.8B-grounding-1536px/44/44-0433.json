@@ -1,0 +1,16 @@
+{
+ "id": "44-0433",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,247,382,311) Stockholm\n\n![text](27,357,996,603) Se: Messenius, J., Historia regiæ vrbis Holmen- sis. i: Peringskiöld, J., Monumenta Sveo-Goth. 10,5. F. h. 10.\n\n![text](712,797,885,874) 44 430"
+}

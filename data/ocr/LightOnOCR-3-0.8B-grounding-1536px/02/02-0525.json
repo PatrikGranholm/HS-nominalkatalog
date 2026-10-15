@@ -1,0 +1,16 @@
+{
+ "id": "02-0525",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,217,987,354) Arnoldus de Fine, biskop i Trondheim\n\n![text](140,390,574,457) Se: Fine, Arnoldus de"
+}

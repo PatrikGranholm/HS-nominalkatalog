@@ -1,0 +1,16 @@
+{
+ "id": "02-0723",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](24,214,357,284) Asplund, A\n\n![text](26,331,875,394) Se: Paido-Philus, Oförgripeliga tankar ... 1777.\n\n![text](104,446,958,572) i: Samf:s Pro fide et christianismo arkiv, 19:1:6."
+}

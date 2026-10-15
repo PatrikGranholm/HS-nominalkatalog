@@ -1,0 +1,16 @@
+{
+ "id": "04-0499",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.67,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,193,774,261) Besvärjelseformler.\n\n![text](38,306,922,374) Se: Kallsten, St.: Magiska konster. - X.35."
+}

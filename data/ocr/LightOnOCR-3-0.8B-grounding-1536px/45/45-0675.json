@@ -1,0 +1,16 @@
+{
+ "id": "45-0675",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/675",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](816,12,946,92) M. 78.\n\n![text](27,244,705,310) S t r ö m s h o l m s k a n a l\n\n![text](27,362,903,481) Berättelser, beskrifning och förslager m.m. hörande till S- en. Fol. 96 s. Pb.\n\n![text](703,803,874,880) 45 672"
+}

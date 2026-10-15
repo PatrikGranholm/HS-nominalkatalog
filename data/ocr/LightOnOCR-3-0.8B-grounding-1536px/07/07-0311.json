@@ -1,0 +1,16 @@
+{
+ "id": "07-0311",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](753,12,939,76) R.32:35a.\n\n![text](44,235,818,357) [Casorti, Giuseppe] (1749- ) it. teaterdir.\n\n![text](42,412,999,531) Excerptur ur mantalslangd 1820 rörande Giuseppe Casorti`s italienska teatertrupp [m.m.]Fol.1bl."
+}

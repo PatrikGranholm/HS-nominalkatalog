@@ -1,0 +1,16 @@
+{
+ "id": "13-0829",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/829",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,181,477,261) [ Fornjoter ]\n\n![text](40,301,985,431) Se: Bioerner, E.J.: De Fornjotidis hyperboraeorum aboriginibus. - = Fm. 11."
+}

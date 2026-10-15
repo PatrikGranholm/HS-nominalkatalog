@@ -1,0 +1,16 @@
+{
+ "id": "49-0431",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](50,137,645,314) V a l t e r, John (1866-1923) folkskollärare Efterlämnade papper.\n\n![text](51,370,931,481) Se provisorisk förteckning i Realkatalogen, L: Valter\n\n![page_number](704,804,877,874) 49 456"
+}

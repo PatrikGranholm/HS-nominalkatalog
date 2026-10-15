@@ -1,0 +1,16 @@
+{
+ "id": "42-0359",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](727,51,938,117) U 386: 8: 2\n\n![text](100,191,805,309) S j ö g r e n, Carl Arthur (1874–1951) bokkonstnär\n\n![text](101,367,954,540) Uppgifter till Sv. Exlibristidskrift, kliché-avdrag av exlibris, exlibris av Arthur Sjögren samt äldre exlibris."
+}

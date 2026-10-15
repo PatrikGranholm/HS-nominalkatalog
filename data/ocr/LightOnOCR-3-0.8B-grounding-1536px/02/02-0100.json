@@ -1,0 +1,16 @@
+{
+ "id": "02-0100",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](631,37,934,112) Vp 11e:1972/73:2\n\n![text](57,132,637,324) Andersson, Kent (1933- ) &  \nBratt, Bengt (1937- )\n\n![text](57,366,277,428) Tillståndet.\n\n![text](54,481,984,566) Pjäshäfte Stadsteatern spelåret 1972/73. [Duplic.]"
+}

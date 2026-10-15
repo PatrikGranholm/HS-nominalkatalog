@@ -1,0 +1,16 @@
+{
+ "id": "30-0251",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,17,928,102) *D. 983.\n\n![text](27,250,954,374) Manderström, Christopher Rutger Ludwig Brefwäxling rörande Sweriges historia under åren 1772–1780.\n\n![text](28,482,972,611) Aktstycken rörande Gustaf III:s politik 1790–1792."
+}

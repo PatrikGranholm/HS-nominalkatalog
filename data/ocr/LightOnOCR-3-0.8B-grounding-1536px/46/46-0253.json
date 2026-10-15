@@ -1,0 +1,16 @@
+{
+ "id": "46-0253",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](838,27,967,100) K. 30.\n\n![text](27,247,522,311) Sylvius, Johannes\n\n![text](25,361,990,657) Epigrammata de potentissimis et illustrissimis Daniae regibus ... Friderici II. Edictum decertis conditionibus et articulis, quibus peregrini hospitii jus in hisce regnis petentes sunt recipiendi. 4:0.\n\n![footer](703,806,875,879) 1\n\nLSZ 96"
+}

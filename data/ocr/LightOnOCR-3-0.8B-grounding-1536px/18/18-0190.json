@@ -1,0 +1,16 @@
+{
+ "id": "18-0190",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](770,55,879,118) L 175\n\n![text](77,137,998,277) Hammarskjöld, Åke Hugo (1845-1937) Statsråd\n\n![text](82,327,489,391) Efterlämnade papper.\n\n![text](83,412,699,479) Se förteckning i realkatalogen\n\n![text](84,496,679,560) \"Övriga arkivbildare\" Pärm 13"
+}

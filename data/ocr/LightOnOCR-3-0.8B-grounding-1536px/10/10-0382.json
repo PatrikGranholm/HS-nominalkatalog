@@ -1,0 +1,16 @@
+{
+ "id": "10-0382",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](531,106,838,164) Vp11e:1998/99:6\n\n![text](102,224,450,282) Dupoyet, Pierette\n\n![text](102,393,998,508) Gelsomnia. Pjäs för en eller flera personer. Övers.: Med Reventberg\n\n![text](104,736,977,798) Pjäshäfte Stockholms Stadsteater. (Duplic.)\n\n![image](475,829,548,944) black circle with vertical gray line"
+}

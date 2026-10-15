@@ -1,0 +1,16 @@
+{
+ "id": "01-0474",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,44,964,113) Ep. A.4.\n\n![text](46,207,882,284) Ahlstrand, Johan August (1822-96)\n\n![text](46,326,903,519) Bref till A- från 1) hans fader Anders A- från åren 1840-73, 2) släktingar, kamrater, vänner och bekanta, tillsammans 1488 bref."
+}

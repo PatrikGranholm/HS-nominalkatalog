@@ -1,0 +1,16 @@
+{
+ "id": "26-0013",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,227,324,290) La Croix\n\n![text](31,334,559,404) Trosbekännelse. 4 bl. fol.\n\n![text](133,452,988,584) i: Samf:s Pro fide et christianismo arkiv, 3:2:2."
+}

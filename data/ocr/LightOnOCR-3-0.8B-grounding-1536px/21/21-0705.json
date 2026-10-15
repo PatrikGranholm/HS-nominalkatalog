@@ -1,0 +1,16 @@
+{
+ "id": "21-0705",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](785,15,937,84) M. 101.\n\n![text](38,185,698,254) Josephson, Ludvig Oskar\n\n![text](37,298,977,471) En fin stad med växande innehåll. 1-3. - 4:0. - 23 skrivna bl. + 4 bl. tidningsurklipp. - 1 Vol.\n\n![text](98,471,756,597) Tre tidningsartiklar om Göteborg 1891."
+}

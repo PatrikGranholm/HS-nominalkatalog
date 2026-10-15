@@ -1,0 +1,16 @@
+{
+ "id": "28-0695",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/695",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](781,28,929,106) B. 162.\n\n![text](27,247,466,331) [Livijn, Claes]\n\n![text](29,369,280,439) Codex Livijn"
+}

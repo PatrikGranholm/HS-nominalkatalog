@@ -1,0 +1,16 @@
+{
+ "id": "47-0132",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](1,198,571,272) +[ Tersmeden, släkten ]\n\n![text](35,372,948,441) Se: Tersmeden, P., Biografiska anteckningar ... 1948.\n\n![text](833,429,974,516) $\\mathcal{H}.\\mathcal{I}.\\mathcal{I}a.$\n\n![text](707,802,877,879) 47 131"
+}

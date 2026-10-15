@@ -1,0 +1,16 @@
+{
+ "id": "19-0491",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/491",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](585,51,889,125) Vp 11d:1987/88:7\n\n![text](68,172,611,231) Herrström, Christina\n\n![text](70,288,409,341) En underbar utsikt\n\n![text](68,732,905,805) Pjäshäfte Dramaten spelåret 1987/88 [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0684",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/684",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](44,162,316,227) Gottland\n\n![text](44,272,938,448) Se: Gerss, J.W.: Beskrifning, hörande till... fornlemningar på Gottland ... 1807. - = Fm. 47."
+}

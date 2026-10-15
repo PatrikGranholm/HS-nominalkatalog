@@ -1,0 +1,16 @@
+{
+ "id": "01-0089",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](774,47,966,113) S.47, 47a\n\n![text](44,209,818,279) Adelborg, Per Otto (1781-1841)\n\n![text](44,327,918,446) Karikatyrer till Gustaf IV Adolfs historia. 2 exempl. Tvärfolio."
+}

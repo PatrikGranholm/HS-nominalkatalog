@@ -1,0 +1,16 @@
+{
+ "id": "02-0542",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](770,42,940,118) * A.530.\n\n![text](46,224,492,293) Arrhenius, J.\n\n![text](46,333,981,411) Avskr. av J. Arrhenii otr. psalmprofver.- 8:0."
+}

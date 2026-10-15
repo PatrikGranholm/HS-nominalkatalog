@@ -1,0 +1,16 @@
+{
+ "id": "29-0472",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](590,27,912,101) Vp 11e:1975/76:11\n\n![text](55,148,637,324) Lysander, Per & Osten, Suzanne (1944- )\n\n![text](54,377,279,435) Medeas barn.\n\n![text](55,481,988,552) Pjäshäfte Stadsteatern spelåret 1975/76. [Duplic.]"
+}

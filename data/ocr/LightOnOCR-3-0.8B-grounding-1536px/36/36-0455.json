@@ -1,0 +1,16 @@
+{
+ "id": "36-0455",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](124,154,746,279) P r e u s s, Hans (1636-1711) överinspektor ]\n\n![text](132,336,506,393) Se: Ehrenpreus, Hans"
+}

@@ -1,13 +1,16 @@
 {
  "id": "01-0035",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/35",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 60.25,
+ "temperature": 0.0,
+ "seconds": 3.15,
  "image_size": [
   1536,
   911
  ],
- "text": "![header](801,11,937,92) S. 158\n\n![title](29,213,178,274) Acis\n\n![text](28,329,992,561) Acis, Galatea och Polyfem, pastoral af Händel, arr. för uppförande i Stockholm af sångmästaren L. Lain. Med svenska ord av Lalin. Partitur. 1 vol. Fol."
+ "text": "![header](801,11,937,94) S. 158\n\n![title](29,212,178,274) Acis\n\n![text](27,328,992,561) Acis, Galatea och Polyfem, pastoral af Händel, arr. för uppförande i Stockholm af sångmästaren L. Lain. Med svenska ord av Lalin. Partitur. 1 vol. Fol."
 }

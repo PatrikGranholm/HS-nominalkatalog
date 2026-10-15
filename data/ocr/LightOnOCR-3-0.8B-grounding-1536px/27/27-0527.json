@@ -1,0 +1,16 @@
+{
+ "id": "27-0527",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](703,28,927,95) i: Vt. 128.\n\n![text](14,241,951,505) [L e x e l l , Andreas,] handelsman Verser vid hans bröllop 1756 med Maria Söderberg."
+}

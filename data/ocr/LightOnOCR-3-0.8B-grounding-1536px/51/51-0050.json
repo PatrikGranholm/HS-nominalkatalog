@@ -1,0 +1,16 @@
+{
+ "id": "51-0050",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](737,43,964,109) i: L.26:1d.\n\n![text](37,240,781,312) Wirel 1, Johan (1825-1908) prost\n\n![text](38,357,999,481) Vid... G.O.Hylten-Cavallii jordfästning. 12 juli 1889. 8:o. 6 bl.\n\n![text](697,803,870,877) 670 LS"
+}

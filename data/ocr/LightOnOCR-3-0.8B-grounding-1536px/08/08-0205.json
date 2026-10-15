@@ -1,0 +1,16 @@
+{
+ "id": "08-0205",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](766,41,904,106) U 387:9\n\n![text](30,237,861,352) C o l l i j n, Isak Gustaf Alfred (1875-1949) riksbibliotekarie\n\n![text](29,441,940,558) Anteckningar till studiet av den nyfunne upplagan Variarum rerum vocabula. Stockholm 1559."
+}

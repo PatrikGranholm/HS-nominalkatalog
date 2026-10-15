@@ -1,0 +1,16 @@
+{
+ "id": "25-0063",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,247,403,313) Kung Artur\n\n![text](27,363,314,426) Om kung Artur.\n\n![text](27,474,987,596) Se: Lactantius, De divinis institutionibus adversus gentes... A. 215."
+}

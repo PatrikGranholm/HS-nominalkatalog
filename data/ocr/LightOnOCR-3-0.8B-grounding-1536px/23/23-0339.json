@@ -1,0 +1,16 @@
+{
+ "id": "23-0339",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](700,19,927,90) * B. 475 b.\n\n![text](50,219,753,284) K i e s e v e t t e r , Gottfried\n\n![text](50,334,972,640) Handlingar i revisionssaken mellan grosshandlarne Brandenburg och Pforthus uppå bokhandlarens G.Kiesevetters vägnar å den ena sidan och bokhandlaren Carl Gottfried Schindler å den andra sidan.-\n\n![image](462,831,535,948) black circle with vertical line through center"
+}

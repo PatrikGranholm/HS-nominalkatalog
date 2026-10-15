@@ -1,0 +1,16 @@
+{
+ "id": "35-0095",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](16,239,535,327) [Palmstedt, Erik]\n\n![text](25,366,436,431) Biograf. handlingar.\n\n![text](87,474,968,545) i: Eichhorn, Konsthist. saml. 2. I. 15."
+}

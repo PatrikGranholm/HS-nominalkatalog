@@ -1,0 +1,16 @@
+{
+ "id": "20-0156",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](711,13,983,94) * A. 667-673.\n\n![text](38,182,374,254) Holst, Lars\n\n![text](39,296,694,369) Predikningar 1736-1741. - 7 hf."
+}

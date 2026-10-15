@@ -1,0 +1,16 @@
+{
+ "id": "14-0666",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/666",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](35,154,492,220) Fyra Friarne\n\n![text](35,269,900,397) De fyra friarne. Fars i en act. (troligen öfversättning från tyskan.)\n\n![text](118,388,957,514) i: Samling af teaterstycken.- 1 Vol.Fol. Blått pappbå med skinnrygg.- = Vp. 8."
+}

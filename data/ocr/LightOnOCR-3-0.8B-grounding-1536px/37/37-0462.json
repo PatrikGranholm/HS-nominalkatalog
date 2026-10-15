@@ -1,0 +1,16 @@
+{
+ "id": "37-0462",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.63,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,248,140,311) Res\n\n![text](29,354,683,428) in Finnia qvi mutarint ... 1603.\n\n![text](131,474,731,540) Se: Fleming, Claes Hermansson"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0441",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](33,254,464,319) S k a r a : Domkyrkan\n\n![text](33,367,931,488) Se: Zettervall, H., Handlingar rörande H.Z:s arbete med offentliga byggnader.\n\n![text](779,484,927,547) L.25:4."
+}

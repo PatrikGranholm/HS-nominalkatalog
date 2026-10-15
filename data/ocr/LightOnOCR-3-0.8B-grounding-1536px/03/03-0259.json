@@ -1,0 +1,16 @@
+{
+ "id": "03-0259",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](635,46,888,123) V.p. 11 b 32\n\n![text](64,207,582,284) Barrière, Theodore\n\n![text](67,384,574,448) Dianah. Komedi i 2 akter.\n\n![text](66,468,291,536) 1870-talet.\n\n![text](877,458,964,538) 4:0."
+}

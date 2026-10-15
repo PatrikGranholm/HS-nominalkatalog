@@ -1,0 +1,16 @@
+{
+ "id": "06-0020",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](68,137,872,207) B r a h e, Ebba g. De la Gardie (1596–1674)\n\n![text](70,252,317,316) Autograf 1625\n\n![text](129,371,425,427) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0429",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.54,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![page_number](825,31,912,103) A 63\n\n![text](49,197,747,262) Ericus Nicolai [skrivare]\n\n![text](51,321,725,378) Se: Thomas de Tuder to\n\n![text](51,438,852,606) Tractatus de methodo colligendi sermones et collaciones scriptus Upsaliae per me Ericum Nicolai anno domini 1501. Fol. 8 bl.\n\n![text](50,656,406,787) Även Mfh 374 (neg.) 375 (pos.)\n\n![image](468,806,540,933) black circular stamp with vertical white line"
+}

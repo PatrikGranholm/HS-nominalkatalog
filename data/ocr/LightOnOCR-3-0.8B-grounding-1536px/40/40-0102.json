@@ -1,0 +1,16 @@
+{
+ "id": "40-0102",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](157,239,505,306) Sala Silvergruva.\n\n![text](155,348,564,421) F.m.18 n:o 51,karta."
+}

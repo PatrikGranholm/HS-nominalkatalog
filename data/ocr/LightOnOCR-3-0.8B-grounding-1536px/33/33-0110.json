@@ -1,0 +1,16 @@
+{
+ "id": "33-0110",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](796,72,946,152) B. 614.\n\n![text](25,248,664,316) N o r d s t r ö m , Johan Jacob\n\n![text](25,357,951,490) Handlingar och anteckningar från den Svenska Kyrkolskomitén [1873]."
+}

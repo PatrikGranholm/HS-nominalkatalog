@@ -1,0 +1,16 @@
+{
+ "id": "06-0517",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](753,31,920,103) * D.320.\n\n![text](40,208,641,272) Broeman, Nils Reinhold\n\n![text](41,324,977,446) Strödda anteckningar och excerpt till Svenska historien. - 4:0."
+}

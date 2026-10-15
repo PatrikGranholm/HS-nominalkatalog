@@ -1,0 +1,16 @@
+{
+ "id": "04-0711",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](39,229,572,297) [Birgitta, Den heliga]\n\n![text](37,377,994,552) Se: Collijn, I., Iconographia Birgittina typographica. Samlingar till en Birgittaikonografi från gamla tryck.\n\n![text](404,548,576,609) U 387:2-3"
+}

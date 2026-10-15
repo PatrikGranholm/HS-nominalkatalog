@@ -1,0 +1,16 @@
+{
+ "id": "02-0941",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/941",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](64,147,498,214) A z o (Azzo dei Porci)\n\n![text](67,264,923,327) Se: Justinianus, Digesta. Cum apparatu Azonis.\n\n![text](733,372,835,440) B 680"
+}

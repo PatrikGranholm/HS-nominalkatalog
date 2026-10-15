@@ -1,0 +1,16 @@
+{
+ "id": "06-0125",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](725,22,944,94) Ep. B 26:11\n\n![text](61,133,696,207) [ B r a n t i n g, familjepapper ]\n\n![text](61,258,897,375) Julklappsrim o.d. (Kopior av original i Arbetarrörelsens arkiv)"
+}

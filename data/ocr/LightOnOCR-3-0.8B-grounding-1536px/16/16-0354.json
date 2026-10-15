@@ -1,0 +1,16 @@
+{
+ "id": "16-0354",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](787,19,955,87) D. 1504.\n\n![text](38,184,427,247) Guatemala.\n\n![text](35,290,918,477) Indice general de reales cedutas y ordines [ recibidos por la Real Audiencia de Guatemala 1610-1790. ] Orig. Fol."
+}

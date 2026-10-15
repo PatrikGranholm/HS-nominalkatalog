@@ -1,0 +1,16 @@
+{
+ "id": "35-0475",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/475",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.98,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](24,37,70,106) 1.\n\n![text](25,140,377,200) Petri, Olaus\n\n![text](25,257,988,900) Svenska krönika. Från medlet af 1500-t. Fol. (Ex. 1. Klemmings text.) Fragm. Fol. (Ex. 2. = D. 17) *D. 407. fr. 1552. Fol. (Ex. 3. Anna Clemetsd<sup>rs</sup> ex.) *D. 408. fr. medlet av 1500-t. Fol. (Ex. 4 Anna Carlsd<sup>rs</sup>) *D. 409. Fol. (Ex. 5 = Gödike Fenkes) *D. 410. Fol. (Ex. 6 = D. 12) *D. 411. Fol. (Ex. 7 = Erik Gustafssons) *D. 23 Från 1569. Fol (Ex. 7a = Brunner)"
+}

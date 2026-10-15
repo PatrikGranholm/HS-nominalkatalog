@@ -1,0 +1,16 @@
+{
+ "id": "16-0115",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,113,575,179) [G r e e n, Daniel, löjtnant]\n\n![text](38,224,744,289) Benzelstierna, Nils (1686-1737) kapten\n\n![text](39,342,744,401) Intyg för löjtnanten Daniel Green 1724\n\n![text](95,457,390,510) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0302",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](760,5,908,67) L.20:5.\n\n![text](27,225,846,350) Wrangel, Fredrik Ulrik (1820-1858) ryttmästare\n\n![text](29,401,969,580) Betyg, fullmakter, kallelsebrev samt handlingar rörande hans äktenskap med friherrinnan Ulrila Ebba Vilhelmina Sprengtporten. 1 pf.fol.\n\n![image](459,809,530,928) black circle with vertical gray stripe\n\n![text](700,806,870,879) LOE LS"
+}

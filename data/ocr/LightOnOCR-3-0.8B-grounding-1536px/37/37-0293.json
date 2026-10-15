@@ -1,0 +1,16 @@
+{
+ "id": "37-0293",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](822,22,950,98) K. 69.\n\n![title](29,254,222,317) Recit\n\n![text](29,360,948,601) de ce qui s’est passé à l’entrevue du Roy de Dannemark et de l’Electeur de Brandenbourg à Dobran le 27 nov. St. V. 1678. Samtida avskr. Folio."
+}

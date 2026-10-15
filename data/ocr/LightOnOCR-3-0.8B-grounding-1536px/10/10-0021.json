@@ -1,0 +1,16 @@
+{
+ "id": "10-0021",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.53,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,168,309,240) Dieten.\n\n![text](40,284,368,356) Se: Linné, C. v."
+}

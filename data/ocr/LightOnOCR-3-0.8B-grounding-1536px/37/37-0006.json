@@ -1,0 +1,16 @@
+{
+ "id": "37-0006",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](729,11,931,96) $^{\\times}$ A. 531 a.\n\n![text](27,237,750,303) Psambokskommittén\n\n![text](27,354,974,479) Erindringar vid det nya Psalmboks Förslaget af en välmenande Enfaldig. Orig."
+}

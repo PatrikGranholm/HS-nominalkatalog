@@ -1,0 +1,16 @@
+{
+ "id": "27-0350",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](677,27,999,103) Vf. 134:126-127\n\n![text](26,241,864,314) Léns t r ö m , Carl Julius (1811-1893)\n\n![text](29,376,720,494) 1: Samling av smärre skrifter. 2: Smärre tryckta dikter av L m.m."
+}

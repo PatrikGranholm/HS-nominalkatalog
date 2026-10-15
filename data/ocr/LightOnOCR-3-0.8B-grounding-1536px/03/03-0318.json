@@ -1,0 +1,16 @@
+{
+ "id": "03-0318",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](52,133,607,199) [B e c k e r, Adam, fältväbel]\n\n![text](49,244,998,361) Fahlström, Ludvig (1655-1721) landshövding, ombuds-råd, prés. i Wismarska tribunalet\n\n![text](49,419,809,476) Resepass för fältväbeln Adam Becker, 1711\n\n![text](107,537,402,588) i: Autografsaml."
+}

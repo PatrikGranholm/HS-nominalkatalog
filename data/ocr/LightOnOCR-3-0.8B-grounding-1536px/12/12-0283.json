@@ -1,0 +1,16 @@
+{
+ "id": "12-0283",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](709,27,999,103) Ep.E. 10:1-26.\n\n![text](38,153,618,227) Engeström, Lars von\n\n![text](38,254,961,396) L-v. E-s samling av brev erhållna åren 1786-1823. Mest orig. - 4:0."
+}

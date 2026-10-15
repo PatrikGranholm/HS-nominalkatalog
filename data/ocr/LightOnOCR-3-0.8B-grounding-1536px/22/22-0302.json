@@ -1,0 +1,16 @@
+{
+ "id": "22-0302",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](744,19,956,88) M. 36:1-2.\n\n![text](33,191,594,259) Kanalhistorien\n\n![text](35,299,979,488) Samlingar \"till canalhistorien i Sverige till 1824\". Saml. af L.v.Engeström.1-2. - Orig.o. afskrifter. 4:0."
+}

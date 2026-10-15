@@ -1,0 +1,16 @@
+{
+ "id": "42-0049",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,242,427,322) [Sigismund]\n\n![text](27,366,908,488) Kon. Johans öppna brev ang. kon. Sigismundi vahl till polske cronan, 14 apr. 1588.\n\n![text](190,533,740,605) Engestr. B.I.1.11.(N:o 33)."
+}

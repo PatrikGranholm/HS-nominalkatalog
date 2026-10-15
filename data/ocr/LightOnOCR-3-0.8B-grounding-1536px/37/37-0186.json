@@ -1,0 +1,16 @@
+{
+ "id": "37-0186",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](725,28,952,101) i: Vt. 128.\n\n![text](18,237,747,324) [R a m b e r g , Petrus, pastor]\n\n![text](30,362,971,431) Verser vid hans bröllop 1717 med Hedvig Tilas."
+}

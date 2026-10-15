@@ -1,0 +1,16 @@
+{
+ "id": "25-0206",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,252,300,315) K u r l a n d\n\n![text](27,366,864,431) Statuta provincialia Curlandiae ... Afskr.\n\n![text](250,471,662,548) Rålamb. 4:o. N:o 74."
+}

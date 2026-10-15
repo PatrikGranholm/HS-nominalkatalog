@@ -1,0 +1,16 @@
+{
+ "id": "10-0404",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](144,137,814,262) [ D u s e, Samuel August (1873-1933) förf. ]\n\n![text](141,428,818,546) E k, Emy. Excerpter och anteckningar i: L 147:26"
+}

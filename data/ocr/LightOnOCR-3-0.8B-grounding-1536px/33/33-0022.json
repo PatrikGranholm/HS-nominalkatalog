@@ -1,0 +1,16 @@
+{
+ "id": "33-0022",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![header](709,81,879,141) L 68:20:7\n\n![text](64,203,751,322) Norberg, Pehr-Gösta (1880-1960) tidningsman, förf.\n\n![text](66,374,937,606) Förteckning över och kommentar till Rudolf Norbergs papper (= L 68:1-20). Utdrag för Släktkrönikan ur anteckningar gjorda av Rudolf Norberg. 13 maskinskrivna sidor."
+}

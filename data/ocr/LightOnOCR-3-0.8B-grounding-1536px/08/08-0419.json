@@ -1,0 +1,16 @@
+{
+ "id": "08-0419",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.84,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](137,127,770,252) [ C r o c e, Benedetto (1866-1952) It. förf. ]\n\n![text](134,421,810,542) E k, Emy. Excerpter och anteckningar i: L 147:25"
+}

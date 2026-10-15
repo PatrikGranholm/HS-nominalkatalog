@@ -1,0 +1,16 @@
+{
+ "id": "06-0217",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](592,54,896,122) Vp 11d:1980/81:3\n\n![text](109,162,988,284) B r e c h t, Eugen Berthold (Bertolt) Friedrich (1898–1956), ty. förf.\n\n![text](109,391,759,506) Den heliga Johanna från slakthusen. Övers.: Per Erik Wahlund.\n\n![text](108,616,964,683) Pjäshäfte Dramaten spelåret 1980/81. [Duplic.]\n\n![image](464,811,537,933) black circle with vertical white line"
+}

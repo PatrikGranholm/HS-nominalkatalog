@@ -1,0 +1,16 @@
+{
+ "id": "41-0473",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](546,40,871,101) Vp11e:1996/97:21\n\n![text](44,152,554,212) S e l m o v i c , Jasenko\n\n![text](45,269,574,323) ROMEO OCH JULIA I SARAJEVO\n\n![text](44,498,896,613) Duplic. pjäshäfte, Stockholms Stadsteater. Se realkatalogen!"
+}

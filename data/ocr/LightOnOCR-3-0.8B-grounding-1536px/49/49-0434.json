@@ -1,0 +1,16 @@
+{
+ "id": "49-0434",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](16,202,477,270) + Walther, Balthasar\n\n![text](627,297,762,389) A.632a.\n\n![text](64,379,659,445) Se: Böhme, J., Psychologia vera ...\n\n![text](705,801,877,875) 459 67"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0281",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/281",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](33,200,516,274) # Bataljplaner\n\n![text](34,317,977,557) Se: Dahlberg, Konungarne Gustaf II Adolfs, Carl X Gustafs och Carl XI:s egenhändiga concepter och planer till Deras bataljer.. X.852."
+}

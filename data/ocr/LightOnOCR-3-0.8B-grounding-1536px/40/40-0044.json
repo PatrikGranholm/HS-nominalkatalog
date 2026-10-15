@@ -1,0 +1,16 @@
+{
+ "id": "40-0044",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](746,27,999,172) i: Vt. 128. oh V.s. 121.\n\n![text](12,237,981,316) [S a c k e n h i e l m , Gottfrid (+1777)]\n\n![text](12,363,731,425) Parantation öfver honom af Hallman."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0441",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](29,197,405,272) [G e t k e, Maria]\n\n![text](26,314,975,441) Kungl. brev 7 april 1699 ang. arv efter fru M-G.\n\n![text](111,486,640,557) Engestr. B.II.2.2.(nr 13)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0360",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](27,250,387,324) Misstaget\n\n![text](29,367,724,490) Det lyckliga misstaget ... Komedi. Se: Bourgoing, J.F.\n\n![text](822,418,990,497) Vp. 164."
+}

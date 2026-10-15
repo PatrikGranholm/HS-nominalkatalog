@@ -1,0 +1,16 @@
+{
+ "id": "08-0343",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](828,34,959,109) K. 79.\n\n![text](41,154,574,217) Coronaeus, Martin\n\n![text](41,265,957,333) Antiquiteten des Closters Bordesholm. - 4:0."
+}

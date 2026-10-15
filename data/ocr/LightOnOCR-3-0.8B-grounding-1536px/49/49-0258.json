@@ -1,0 +1,16 @@
+{
+ "id": "49-0258",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](696,11,966,90) i: V.s. 143.\n\n![text](18,234,581,309) Wallenberg, Jacob\n\n![text](17,344,740,424) Hymn efter orkanen d. 24 jan. 1770.\n\n![footer](700,801,872,878) 882 67"
+}

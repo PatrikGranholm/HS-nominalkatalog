@@ -1,0 +1,16 @@
+{
+ "id": "01-0749",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/749",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](29,234,303,297) Alsheda\n\n![text](31,344,975,640) Se: Swab, A., Kort historisk beskrifning över grufwor och malmanvisningar uti Alsheda pastorat ... 1764. = Gahm Persson, S.L., Saml. om Småland och Öland. 3. Nr 4. i: M. 102:3"
+}

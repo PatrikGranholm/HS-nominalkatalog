@@ -1,0 +1,16 @@
+{
+ "id": "06-0673",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/673",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](35,62,327,140) Brunius, August\n\n![text](627,77,875,137) Acc. 1981/105\n\n![text](35,187,896,255) Se provisorisk förteckning i realkatalogen"
+}

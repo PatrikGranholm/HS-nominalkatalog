@@ -1,0 +1,16 @@
+{
+ "id": "37-0052",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](725,12,970,84) A.987a (nr 28)\n\n![text](42,242,609,307) Pufendorf, Samuel von [?]\n\n![text](44,419,987,540) Observationes quaedam ad catechesin de a:o 1686 suetica lingua editam. [Anon.]"
+}

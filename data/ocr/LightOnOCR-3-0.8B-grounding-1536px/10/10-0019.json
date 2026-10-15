@@ -1,0 +1,16 @@
+{
+ "id": "10-0019",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](768,32,957,109) * D. 914.\n\n![text](38,181,675,248) Diemar, E H von\n\n![text](38,296,958,476) Journal loco unterthanigsten Berichts dessen, was in Reichstagssachen biss hero vorgefallen 1723. - Afschrift."
+}

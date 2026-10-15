@@ -1,0 +1,16 @@
+{
+ "id": "44-0300",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](650,47,808,109) F d 10 d\n\n![text](22,147,766,221) S t i e r n h i e l m, Georg (1598-1672)\n\n![text](22,264,988,384) Har ägt: Ens, Gaspar, Nucleus historico-politicus... Coloniae 1625. 12:o.\n\n![text](21,406,999,476) Lubin, Eilhardus, Antiquarius ... Coloniae 1609. 12:o\n\n![text](20,522,935,590) Ried, Andreas, Nova ethica ... Giessae 1616. 12:o\n\n![text](19,636,761,702) Alla tre inneslutna i ett pergamentband.\n\n![page_number](704,806,875,883) 86Z bb"
+}

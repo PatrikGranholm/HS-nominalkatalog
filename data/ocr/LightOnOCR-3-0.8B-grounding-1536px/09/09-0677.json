@@ -1,0 +1,16 @@
+{
+ "id": "09-0677",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/677",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,176,818,249) De La Gardie, Magnus Gabriel\n\n![text](41,287,940,424) Se:[Carl XI] Handlingar till Carl XI:s regering. -\n\n![text](184,463,633,533) = Engestr. C.XVI.1.11."
+}

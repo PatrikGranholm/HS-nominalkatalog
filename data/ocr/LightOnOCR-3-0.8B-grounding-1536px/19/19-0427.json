@@ -1,0 +1,16 @@
+{
+ "id": "19-0427",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](159,192,718,270) Herberga socken, Österg. län.\n\n![text](162,311,494,384) F.h.7. avd.67 a."
+}

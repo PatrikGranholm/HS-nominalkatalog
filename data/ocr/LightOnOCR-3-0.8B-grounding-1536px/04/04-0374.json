@@ -1,0 +1,16 @@
+{
+ "id": "04-0374",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](98,111,818,185) [Berlin närbild 1934)]\n\n![text](98,288,953,348) Ivar Anderssons papper, manuskr. av Otto Järte\n\n![text](135,514,304,574) i: L 91:2"
+}

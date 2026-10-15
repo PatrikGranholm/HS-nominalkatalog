@@ -1,0 +1,16 @@
+{
+ "id": "06-1106",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](814,23,946,102) N. 74.\n\n![text](40,170,153,239) B ön\n\n![text](41,284,533,357) Herrans, på Tjugo Språk."
+}

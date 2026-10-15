@@ -1,0 +1,16 @@
+{
+ "id": "07-0199",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](22,217,500,296) [C a r l e s o n, Carl]\n\n![text](24,334,927,463) Anon. brev dat. 24 dec. 1754 ang. C- C-s tal över Tomas von Plomgren m.m.\n\n![text](164,506,698,578) Engestr. B.II.2.32.(nr 4)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0611",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](72,109,486,181) [von Essen, Siri]\n\n![text](72,227,873,398) Data ur Siri von Essens lif kronologiskt ordnade enligt bref, dokument, anteckningar och minnen.\n\n![text](72,397,646,456) Anteckningar av Karin Smirnoff.\n\n![text](185,509,573,568) i: SgKB: SMIRNOFF, 2."
+}

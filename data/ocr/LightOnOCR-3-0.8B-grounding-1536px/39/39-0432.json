@@ -1,0 +1,16 @@
+{
+ "id": "39-0432",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](31,245,431,311) Röne härad\n\n![text](33,362,977,540) Se: Schmidt, K.A. af, Anteckningar om Röne härad. 1. Alla Helgona kyrka. Nyköping 1896. M. 69."
+}

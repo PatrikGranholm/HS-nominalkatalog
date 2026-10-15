@@ -1,0 +1,16 @@
+{
+ "id": "51-0207",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.06,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](798,22,927,94) Vr. 7.\n\n![text](22,243,498,307) Voiture, Vincent\n\n![text](21,354,971,474) Den förträffelige Printz Alcidalis och Under- sköna Zelides kiärleks avantürer förswenskade.\n\n![text](24,471,556,538) 4:0. Träpärmar m. sk.rygg.\n\n![text](84,533,514,587) Schürer von Waldheim.\n\n![text](183,580,422,651) Kat. nr. 98\n\n![image](462,827,534,944) black circle with vertical white stripe\n\n![text](694,801,868,874) 907 LS"
+}

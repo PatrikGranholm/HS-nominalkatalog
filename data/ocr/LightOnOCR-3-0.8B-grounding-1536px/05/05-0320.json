@@ -1,0 +1,16 @@
+{
+ "id": "05-0320",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](46,192,933,284) B l e e s, Jacob (1866-1948) litteratör\n\n![text](50,311,972,511) Lenin och det nya Ryssland i opartisk belysning av svensken Max Emil. Pseud.\n\n![text](94,538,935,677) = Söderberg, V., V. Söderbergs papper ... 3:b. D. 142 f: 3 b."
+}

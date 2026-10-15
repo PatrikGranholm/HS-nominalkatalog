@@ -1,0 +1,16 @@
+{
+ "id": "06-0528",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.4,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](722,6,909,76) F.m. 2 a.\n\n![text](50,157,405,227) Brocman, N\n\n![text](47,266,951,630) Grafstenar och Epitaphier.-Sköldemärken, å grafstenar, m.m. i Wadstena, Skenninge samt på Gottland, i Skåne ,m.fl. st. aftecknade af Abildgaard, Justit.Råd.Langebeks Ritare år 1753, och samlade af N.Brocman, som under resan var bemälte Herrar följaktig."
+}

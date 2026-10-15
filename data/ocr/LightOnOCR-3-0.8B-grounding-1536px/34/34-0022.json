@@ -1,0 +1,16 @@
+{
+ "id": "34-0022",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](838,84,969,161) R. 33.\n\n![title](25,250,504,318) Olander, Valborg\n\n![text](27,364,992,603) Anteckningar, brev m.m. rörande tillkomsten av Selma Lagerlöfs verk Nils Holgerssons underbara resa, rättade korrekturark till boken m.m. En portfölj folio med knytband."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0524",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](739,36,903,103) i: H.36.\n\n![text](46,227,538,302) [G i s t r é n, släkten]\n\n![text](44,344,942,472) Stam Tafla öfver slägten Gistrén [m.m.] Fol. 6 bl. & 1 lapp. - Fotostatkopior & negativ."
+}

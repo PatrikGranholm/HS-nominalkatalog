@@ -1,0 +1,16 @@
+{
+ "id": "38-0159",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/159",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](744,22,907,98) $\\text{D. 923.}$\n\n![text](25,240,746,317) Riksdagarna 1726 - 1741\n\n![text](27,360,950,541) Anteckningar från Sekreta Utskottets förhandlingar, under riksdagarna 1726-1741, af Eric Benzelius."
+}

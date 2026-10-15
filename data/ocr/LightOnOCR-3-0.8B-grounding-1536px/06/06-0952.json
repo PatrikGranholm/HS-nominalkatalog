@@ -1,0 +1,16 @@
+{
+ "id": "06-0952",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/952",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,80,718,150) Byggnadsverksamhet,\n\n![text](50,194,272,254) Johan III:s.\n\n![text](48,308,511,375) Ahnlund, Nils, excerpter.\n\n![text](104,424,275,484) i: L 69:2"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0138",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,32,919,102) S. 7 a.\n\n![text](42,204,551,269) Carlander, C. M.\n\n![text](42,319,959,498) Gravörlexikon, efter flera källor utarbetat. - 8:0, 752 sid. Halffranskt band med guldpressad rygg. Ryggtitel: Gravörlexikon."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0471",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](26,251,929,314) Stockholm stads konsistorium\n\n![text](28,364,822,431) Catalogus librorum Capituli Holmiensis.\n\n![text](66,477,966,545) Se: Ekdahl, Catalogus ... U. 97 a.\n\n![page_number](707,794,879,870) 44 468"
+}

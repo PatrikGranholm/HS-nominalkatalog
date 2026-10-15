@@ -1,0 +1,16 @@
+{
+ "id": "22-0522",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,183,372,259) [ Carl XII ]\n\n![text](40,298,875,422) Sveriges ... tillstånd beskrifwit i ett lähre- och warnerijk samtahl ... Afskr.\n\n![text](162,451,590,513) = Rålamb. Fol., nr. 79."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0530",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](772,41,942,121) * D.944.\n\n![text](40,161,460,232) Boije, C G\n\n![text](40,277,940,404) Skrivelse uppläst hos Ridderskapet o. adeln, 20 aug. 1761. - 2 bl."
+}

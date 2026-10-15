@@ -1,0 +1,16 @@
+{
+ "id": "36-0219",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](701,27,909,104) i: B. 940.\n\n![text](24,250,378,314) P o h l , Michael\n\n![text](26,367,932,490) Förslag om myntets beständiga valverande och devalverande. 1706. 4:o. 54 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0081",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,112,977,179) B j e r k é n, Per af (1731-1774) läkare, assessor\n\n![text](48,227,201,283) Autograf\n\n![text](104,342,400,396) i: Autografsaml."
+}

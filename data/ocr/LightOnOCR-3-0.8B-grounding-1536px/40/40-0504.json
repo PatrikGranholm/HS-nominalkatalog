@@ -1,0 +1,16 @@
+{
+ "id": "40-0504",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,33,969,103) I. s., 10.\n\n![text](27,242,999,322) [S c h e u t z , Georg (1785-1873), Författare]\n\n![text](28,367,557,431) Bref och acta biographica."
+}

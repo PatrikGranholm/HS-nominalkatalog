@@ -1,0 +1,16 @@
+{
+ "id": "19-0010",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.49,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](14,224,898,357) [H e b b e, Wendela,f. Åstrand (1808-1899)] förf:a\n\n![text](31,406,1000,482) Se: Hyltén-Cavallius, G.O., [Minnesanteckningar]\n\n![text](764,524,935,591) L.26:3d."
+}

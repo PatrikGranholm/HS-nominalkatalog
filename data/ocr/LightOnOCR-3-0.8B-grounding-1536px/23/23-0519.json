@@ -1,0 +1,16 @@
+{
+ "id": "23-0519",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,188,731,262) Klercker, C. U. af\n\n![text](27,322,951,448) Se: Burman, N.: Bureätten. Fortsatt af N.M.K- till 1823 H.b.7."
+}

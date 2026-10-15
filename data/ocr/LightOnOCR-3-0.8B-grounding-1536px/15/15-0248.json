@@ -1,0 +1,16 @@
+{
+ "id": "15-0248",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](109,130,777,249) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](111,303,720,359) Utkast till testamente. Avskrift.\n\n![text](238,448,533,501) i: Autografsaml."
+}

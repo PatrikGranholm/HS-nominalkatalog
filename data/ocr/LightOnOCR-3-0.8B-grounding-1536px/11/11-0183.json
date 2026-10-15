@@ -1,0 +1,16 @@
+{
+ "id": "11-0183",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,175,272,247) Egger t\n\n![text](42,288,981,414) Krigssång ur \"Svante Sture.\"- Se: Musikstycken satta för harpa. = S.185."
+}

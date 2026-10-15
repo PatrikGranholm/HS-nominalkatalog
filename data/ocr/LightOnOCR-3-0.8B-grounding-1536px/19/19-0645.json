@@ -1,0 +1,16 @@
+{
+ "id": "19-0645",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/645",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,170,433,234) Historiska\n\n![text](38,277,901,411) och politiska handlingar, ströskrifter och pasqvill 1719-1810. afskr.\n\n![text](202,438,670,501) = Rålamb. 4:o., nr.174a."
+}

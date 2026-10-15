@@ -1,0 +1,16 @@
+{
+ "id": "17-0283",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,162,924,280) [ Göthe , Erik Gustaf, f.1779,d.1838, bildhuggare.]\n\n![text](44,308,946,488) Biografiska notiser om G- i: Mandelgren,N.M.: Samlingar om Svenska konstnärer.- = I. 52."
+}

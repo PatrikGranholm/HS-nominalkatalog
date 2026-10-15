@@ -1,0 +1,16 @@
+{
+ "id": "03-0790",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/790",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,139,990,207) Benzelstierna, Nils (1686-1737) kapten\n\n![text](59,253,489,314) Autografer, 2 st., 1728\n\n![text](57,368,999,487) Se: Benzelstierna, Gustaf(1687-1746) bibliotekarie, Autografer"
+}

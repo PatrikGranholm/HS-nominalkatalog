@@ -1,0 +1,16 @@
+{
+ "id": "30-0430",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](206,125,917,183) Martinson, Harry (1904-1978), förf.\n\n![text](206,290,855,353) Diverse dikter, 36 bl. [kopior].\n\n![text](268,464,514,518) i: L 222:7:2"
+}

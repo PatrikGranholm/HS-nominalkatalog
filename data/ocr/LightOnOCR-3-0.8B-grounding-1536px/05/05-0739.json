@@ -1,0 +1,16 @@
+{
+ "id": "05-0739",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/739",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  984
+ ],
+ "text": "![header](770,25,962,100) * A. 656.\n\n![text](38,170,418,240) Borg, E G\n\n![text](40,279,511,344) Predikokoncept 1759-71."
+}

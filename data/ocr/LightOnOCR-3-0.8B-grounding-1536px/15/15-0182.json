@@ -1,0 +1,16 @@
+{
+ "id": "15-0182",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](105,133,883,254) G e g e r f e l t, Wilhelm von (1844-1920) major\n\n![text](104,306,755,364) Fullmakt utskriven av G., dat. 1815\n\n![text](104,419,812,478) Se Klerckers genealog. samling: Laxman"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0518",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](779,19,931,102) U. 338.\n\n![text](27,240,996,427) Reuterholmska Manuscript-Samlingen (Förteckning) 4:0, 2 blad + fol. 2 blad."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0707",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](662,50,936,169) K.H.Karlssons saml.IV.3.\n\n![text](50,280,458,348) S t u r e, Sten d.y.\n\n![text](51,394,929,516) Slägt- och arfsförhållanden. Afskr. af K.H. Karlsson.\n\n![page_number](703,801,875,879) 45 704"
+}

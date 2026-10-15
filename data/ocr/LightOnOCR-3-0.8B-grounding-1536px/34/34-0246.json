@@ -1,0 +1,16 @@
+{
+ "id": "34-0246",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](50,116,798,188) [O s c a r I (1799-1859), svensk konung\n\n![text](50,231,944,349) Adlerbeth, Jacob (1785-1844) förste expeditionsekr.\n\n![text](50,409,943,524) Skålar, afsjungna i Helsingborg vid H.K.H. Kronprinsens återkomst i Dess utrikes resa 1822\n\n![text](107,584,403,640) i: Autografsaml."
+}

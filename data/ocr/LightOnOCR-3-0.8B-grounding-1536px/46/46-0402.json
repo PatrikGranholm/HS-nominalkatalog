@@ -1,0 +1,16 @@
+{
+ "id": "46-0402",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,254,838,327) Söderby socken, Östergötlands län.\n\n![text](164,371,390,439) Se: Mjölby.\n\n![text](712,801,883,878) 46 400"
+}

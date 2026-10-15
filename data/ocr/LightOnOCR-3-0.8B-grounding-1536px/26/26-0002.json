@@ -1,0 +1,16 @@
+{
+ "id": "26-0002",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](22,234,711,324) L. 3, L. 23 = F.h. 31 , F.h. 34\n\n![text](25,361,314,436) L. 19 = B. 177."
+}

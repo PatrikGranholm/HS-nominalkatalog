@@ -1,0 +1,16 @@
+{
+ "id": "33-0055",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,113,987,224) [N o r d b o r g, Olaus, kyrkoherde vid sv. församl i London]\n\n![text](38,283,985,399) Barck, Samuel Larsson (1662-1743) statssekr., riksråd\n\n![text](40,455,985,573) Anhållan om resepass för kyrkoherden Olaus Nordborg 1715\n\n![text](96,631,391,683) i: Autografsaml."
+}

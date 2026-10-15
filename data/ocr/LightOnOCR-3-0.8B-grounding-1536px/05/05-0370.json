@@ -1,0 +1,16 @@
+{
+ "id": "05-0370",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](48,167,981,234) [B l o m , Carlson, f.1799, d.1868, arkitekt.]\n\n![text](45,279,978,454) Biografiska notiser om B- i: Mandelgren,N.M.: Samlingar om Svenska konstnärer. Byggmästare och arkitekter.\n\n![text](410,451,533,512) I. 52."
+}

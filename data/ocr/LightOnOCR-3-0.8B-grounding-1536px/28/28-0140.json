@@ -1,0 +1,16 @@
+{
+ "id": "28-0140",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,198,903,325) [Liljencrantz, Eva Johanna Louise (1804-1827)]\n\n![text](53,350,957,465) Vid Fröken Louise Liljencrantz begrafning af Professor Doctor Franzén (avskrift)\n\n![text](128,493,827,549) i: Biographica-samlingen: Liljencrantz\n\n![image](457,821,529,938) black circular stamp with two vertical white lines"
+}

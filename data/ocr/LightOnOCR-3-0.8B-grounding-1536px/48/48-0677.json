@@ -1,0 +1,16 @@
+{
+ "id": "48-0677",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/677",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,242,335,311) Urmakeri\n\n![text](24,354,574,427) Se: Polhem, Chr., Urmakeri.\n\n![text](818,346,964,427) X. 258.\n\n![text](711,794,883,874) 48 679"
+}

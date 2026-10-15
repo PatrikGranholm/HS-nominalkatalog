@@ -1,0 +1,16 @@
+{
+ "id": "16-0260",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](711,18,957,90) * A.993-994.\n\n![text](40,168,371,233) Grubb, Nils\n\n![text](38,281,941,409) Handlingar rörande religionsmålet i Umeå mot prosten Nils Grubb 1724. Två afskrifter.-"
+}

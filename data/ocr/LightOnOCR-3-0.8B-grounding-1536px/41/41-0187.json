@@ -1,0 +1,16 @@
+{
+ "id": "41-0187",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,248,385,312) Schreiben\n\n![text](27,362,972,482) eines schwedischen an einen dänischen Passagierer, a:o 1714, mens. octob.\n\n![text](190,527,742,601) Engestr. B.II.2.3.(N:o 47)."
+}

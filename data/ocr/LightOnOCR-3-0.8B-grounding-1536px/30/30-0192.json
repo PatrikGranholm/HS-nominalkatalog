@@ -1,0 +1,16 @@
+{
+ "id": "30-0192",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](116,149,974,270) M a l m s t r ö m, Bernhard Elis (1816 - 1865) prof., skald\n\n![text](117,314,844,387) Hyem suckade i skogen? [Romans]. Kopia.\n\n![text](248,521,490,579) Autografsaml.\n\n![text](118,764,328,833) acc.1980/80"
+}

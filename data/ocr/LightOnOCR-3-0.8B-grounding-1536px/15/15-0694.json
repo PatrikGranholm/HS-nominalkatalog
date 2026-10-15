@@ -1,0 +1,16 @@
+{
+ "id": "15-0694",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/694",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](811,10,964,88) I.g. 7.\n\n![text](42,166,557,240) Gottberg, Jacob\n\n![text](42,279,653,348) Album 1591-1613.- Orig. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0246",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](781,74,946,154) $^{\\times}$ A. 699.\n\n![text](27,252,481,324) N o r l i n d , Daniel\n\n![text](27,354,946,441) Fyra predikningar ... 1701, 1710, 1711, 1713."
+}

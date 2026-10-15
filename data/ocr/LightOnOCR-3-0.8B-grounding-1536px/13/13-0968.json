@@ -1,0 +1,16 @@
+{
+ "id": "13-0968",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/968",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](48,157,862,227) [ Fosforistiska striden ]\n\n![text](46,274,966,457) Se: Järta, H.: Poemer, parodier och tillfällighets-stycken ... rör. den fosforistiska striden på 1810-talet. - = Vs. 109."
+}

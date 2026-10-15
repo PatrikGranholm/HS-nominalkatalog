@@ -1,0 +1,16 @@
+{
+ "id": "49-0321",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](157,192,772,267) Vallerstads socken, Österg.län.\n\n![text](159,306,446,377) F.h.7. avd.70.\n\n![page_number](701,803,874,887) 346 67"
+}

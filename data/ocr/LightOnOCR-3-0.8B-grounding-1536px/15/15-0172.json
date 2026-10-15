@@ -1,0 +1,16 @@
+{
+ "id": "15-0172",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](825,54,1000,137) V.u. 85a\n\n![text](31,213,481,277) Gedichtbuch.\n\n![text](31,322,996,510) [Avskrifter av dikter, tillfällighetsdikter införda stamboksvis. 1830-1840-talen.] 1 vol. 8:o."
+}

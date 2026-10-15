@@ -1,0 +1,16 @@
+{
+ "id": "40-0498",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](800,25,949,106) x. 563.\n\n![text](27,252,522,316) S c h e n m a r k , Nils\n\n![text](27,364,966,489) Kort Inledning till Statica, eller Läran om Fasta Kroppars Jämvigt. Lund 1766. Orig. 4:0."
+}

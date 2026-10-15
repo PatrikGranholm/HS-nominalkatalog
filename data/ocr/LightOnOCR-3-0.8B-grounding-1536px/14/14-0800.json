@@ -1,0 +1,16 @@
+{
+ "id": "14-0800",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/800",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](29,116,465,198) F ö r t e c k n i n g\n\n![text](28,237,887,364) F ö r t e c k n i n g, namn och antahl af Stockholms stads publique hus. 1782 d. 3 decembris.\n\n![text](554,408,864,480) i: Fm 18 (nr 4)"
+}

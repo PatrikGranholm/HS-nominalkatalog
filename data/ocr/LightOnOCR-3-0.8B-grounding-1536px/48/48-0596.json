@@ -1,0 +1,16 @@
+{
+ "id": "48-0596",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/596",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](110,188,461,261) Uppsala domkyrka.\n\n![text](109,301,930,376) Siälekoren.... 1 upsala domkyrckio 1517.\n\n![text](107,416,418,486) F.b.12. sid.13.\n\n![page_number](712,797,887,877) 565 87"
+}

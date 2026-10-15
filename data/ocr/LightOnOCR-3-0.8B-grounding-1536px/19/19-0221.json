@@ -1,0 +1,16 @@
+{
+ "id": "19-0221",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,142,846,272) [Heidenstam, Carl Gustaf Verner von (1859-1940)]\n\n![text](27,352,972,466) Lagerkvist, Pär, Till Werner von Heidenstam på hans femtioårsdag. 1909. 2 bl.\n\n![text](172,550,952,667) i: L 120:1 Bil. till brev från Motala Tidning till P. L."
+}

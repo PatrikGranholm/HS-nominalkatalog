@@ -1,0 +1,16 @@
+{
+ "id": "14-0256",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](796,51,924,119) U. 52.\n\n![text](42,167,211,237) Frey.\n\n![text](44,281,966,521) Tidskriften Freys förlagskonto 1846-48 och 1849-50 med utgifvaren , undert. det förra af prof. C.E.Zedritz, det senare af C.F.Bergstedt. -"
+}

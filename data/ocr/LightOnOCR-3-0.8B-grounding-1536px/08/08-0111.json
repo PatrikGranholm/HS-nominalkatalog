@@ -1,0 +1,16 @@
+{
+ "id": "08-0111",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](696,0,890,75) Före A 401\n\n![text](46,158,537,227) Codex Aureus.\n\n![text](44,264,946,459) Åtta fotografiska reproduktioner af C- A- i K.Biblioteket, utförda 1911 i Generalstabens Liograf. anstalt. - 1 portf.fol."
+}

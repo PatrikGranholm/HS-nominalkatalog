@@ -1,0 +1,16 @@
+{
+ "id": "23-0218",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](31,214,953,341) Kempensköld, Gustaviana Charlotta, f. Löfling\n\n![text](33,361,894,482) Se: Bellman, C.M.: Zions högtid. 1787.- = Vf. 35."
+}

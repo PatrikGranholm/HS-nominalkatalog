@@ -1,0 +1,16 @@
+{
+ "id": "07-0458",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](662,3,911,76) i: Vt.128:1.\n\n![text](49,164,650,240) Cederhjem, Germund\n\n![text](47,277,890,414) På dennes 40-årsdag af J.G.Oxenstierna. - Afskrift."
+}

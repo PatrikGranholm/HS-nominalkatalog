@@ -1,0 +1,16 @@
+{
+ "id": "03-0371",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](66,122,959,245) B e e t h, Gudmund (1687-1753) hovrättsråd, vice president, adlad Adlerbeth\n\n![text](68,297,479,354) Se: Adlerbeth, Gudmund"
+}

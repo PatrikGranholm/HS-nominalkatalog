@@ -1,0 +1,16 @@
+{
+ "id": "02-0904",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/904",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.51,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](40,213,357,279) Avicenna\n\n![text](42,324,924,447) Liber ex dictio admirabilibus yppocratis et avicenne.\n\n![text](144,440,923,562) Smb.m. Reinaldus de villanova, Breviarium practice. X.88."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0412",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](48,158,730,230) H a r d e r , Berendt, Skrivare\n\n![text](44,271,457,350) Skrev.- = B. 114."
+}

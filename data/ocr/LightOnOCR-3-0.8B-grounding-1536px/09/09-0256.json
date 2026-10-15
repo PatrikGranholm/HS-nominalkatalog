@@ -1,0 +1,16 @@
+{
+ "id": "09-0256",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](22,168,331,240) [Dalarna]\n\n![text](38,284,718,356) Se även: Stora Kopparbergs län. -"
+}

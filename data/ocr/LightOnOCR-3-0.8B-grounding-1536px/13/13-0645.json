@@ -1,0 +1,16 @@
+{
+ "id": "13-0645",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/645",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](48,157,282,232) Flodin\n\n![text](48,272,927,401) Se:[Langlois,Ch.]: Rättegångshandlingar ... 1743. ... = T. 10."
+}

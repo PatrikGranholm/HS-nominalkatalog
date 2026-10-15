@@ -1,0 +1,16 @@
+{
+ "id": "06-1121",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](38,162,270,224) B ö n b o k\n\n![text](37,272,977,577) Tysk bönbok från början af 1600-talet, med init. C G R S och 1658. Samt Schlegelsanteckning om Gustaf IV Adolfs besök på Beckaskog o. anledningen hvarför generalordres om stångpiskans afskaffande utkom.\n\n![text](200,622,650,685) = Rålamb. 12:o, nr. 8."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0730",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](652,41,975,112) Vp 11d:1964/65:25\n\n![text](80,158,637,275) C h i l t o n, Charles m.fl. eng. skådesp., förf.\n\n![text](77,321,953,447) Å ett sånt härligt krig! (O what a lovely war.) Övers.: Gösta Rybrant.\n\n![text](83,582,904,651) Pjäshäfte Dramaten spelåret 1964/65. [Dupl.]\n\n![image](466,811,537,931) black circular stamp with vertical white line"
+}

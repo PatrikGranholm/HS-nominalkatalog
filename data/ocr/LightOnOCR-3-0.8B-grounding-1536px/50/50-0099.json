@@ -1,0 +1,16 @@
+{
+ "id": "50-0099",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](792,25,942,103) M. 209.\n\n![text](20,244,538,311) W e l l a n d e r , Johan\n\n![text](20,348,999,421) Journal öfver min Östgöta resa 28/6 - 13/7 1781.\n\n![text](22,421,230,485) Orig. Fol.\n\n![footer](707,803,879,876) 860 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0310",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](783,30,970,95) I.a.15 a.\n\n![text](54,220,972,348) [Appelberg-Collijn, Ellen Lovisa] (1878-1960) skådespelerska\n\n![text](51,396,971,514) Rollista för Ellen Appelberg-Collijn. 5 bl. - Maskinskr.\n\n![footer](50,839,201,914) 1961/66"
+}

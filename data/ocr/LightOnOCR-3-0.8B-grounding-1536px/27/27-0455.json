@@ -1,0 +1,16 @@
+{
+ "id": "27-0455",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](29,248,807,322) Leuchovius, Benedictus Petri\n\n![text](31,358,970,491) Se: Smid, Henr.: En skön lustig ny örthegård 1607. X. 38."
+}

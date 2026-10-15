@@ -1,0 +1,16 @@
+{
+ "id": "42-0408",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,248,428,324) S j ö q v i n n a n\n\n![text](29,361,598,431) Se: Drake, Erik: S-. Romanz.\n\n![text](840,354,992,440) S. 134."
+}

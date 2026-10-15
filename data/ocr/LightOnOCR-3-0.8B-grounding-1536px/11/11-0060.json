@@ -1,0 +1,16 @@
+{
+ "id": "11-0060",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](744,10,972,80) i: V.s.143.\n\n![text](46,191,953,387) E d e l c r a n t z , Anders Niclas Clewberg [Verser av E-.] Folksång till konungen.-"
+}

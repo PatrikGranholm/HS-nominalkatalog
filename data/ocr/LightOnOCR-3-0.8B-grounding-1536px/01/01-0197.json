@@ -1,0 +1,16 @@
+{
+ "id": "01-0197",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](757,18,992,90) *.D.792:1-2\n\n![text](42,187,621,252) Adlerfeldt, Gustaf\n\n![text](40,301,986,537) Memoires pour servir à l'histoire de Charles XII roy de Suède ou Journal des campagnes victorieuses de ce prince depuis 1700, jusqu'à la Paix de Pultava 1709."
+}

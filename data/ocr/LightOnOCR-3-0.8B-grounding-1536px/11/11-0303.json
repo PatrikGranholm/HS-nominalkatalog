@@ -1,0 +1,16 @@
+{
+ "id": "11-0303",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](790,16,960,94) * D.700.\n\n![text](38,166,575,229) Ehrensten, Edvard\n\n![text](40,277,960,396) Vita regis Caroli Gustavi, recitata circa funerationem d.4 Nov.1660. Afskrift."
+}

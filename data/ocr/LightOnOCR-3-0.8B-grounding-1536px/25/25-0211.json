@@ -1,0 +1,16 @@
+{
+ "id": "25-0211",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](659,19,866,101) i:×D. 944.\n\n![text](27,244,772,433) K u y l e n s t i e r n a , C W Ödmjukt memorial 10 dec. 1760. 6 bl."
+}

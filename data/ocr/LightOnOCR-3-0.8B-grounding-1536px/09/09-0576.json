@@ -1,0 +1,16 @@
+{
+ "id": "09-0576",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](677,57,944,122) M 171 a 21:1-2\n\n![text](107,222,885,349) [D e G e e r, Louis (1587-1652) affärsman, bruksföretagare]\n\n![text](105,404,966,517) Dahlgren, Erik W., Excerpter för biografien om Louis De Geer d. ä."
+}

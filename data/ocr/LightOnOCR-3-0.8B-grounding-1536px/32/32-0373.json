@@ -1,0 +1,16 @@
+{
+ "id": "32-0373",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,19,949,101) B. 398.\n\n![title](27,247,505,314) N e l a n d e r , Johan\n\n![text](29,357,999,544) Annotationes in Secundam partem M. Gribneri De Jure publico universali. Anteckningar efter N:s föreläsningar 1756 av Birger Folcher. 1 vol.4:o"
+}

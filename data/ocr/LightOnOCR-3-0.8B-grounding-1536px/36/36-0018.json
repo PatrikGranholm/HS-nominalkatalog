@@ -1,0 +1,16 @@
+{
+ "id": "36-0018",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](33,147,816,213) Philippus Cancellarius\n\n![text](34,261,521,321) Se: Philippe le Chancelier"
+}

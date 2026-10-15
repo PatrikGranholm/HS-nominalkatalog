@@ -1,0 +1,16 @@
+{
+ "id": "21-0668",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/668",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](529,74,857,137) Vp11e:1998/99:12\n\n![text](100,250,448,311) Josephson, Ludvig\n\n![text](99,424,344,477) Kvartssamtal\n\n![text](98,653,981,714) Pjäshäfte Stockholms Stadsteater. (Duplic.)\n\n![image](457,837,530,956) black circular stamp with vertical white line"
+}

@@ -1,13 +1,16 @@
 {
  "id": "01-0042",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/42",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 55.01,
+ "temperature": 0.0,
+ "seconds": 3.42,
  "image_size": [
   1536,
   917
  ],
- "text": "![header](838,53,949,124) X.40.\n\n![text](44,222,781,290) A c r e l , Johan Gustaf (1741-1801)\n\n![text](44,340,964,517) Dissertatio de catarrho. Resp. 01. Noreus Upsalie 1797. Interfol. ex. m. anteckningar. - 1 Vol. 4:0."
+ "text": "![header](838,52,949,124) X.40.\n\n![text](43,222,781,290) A c r e l , Johan Gustaf (1741-1801)\n\n![text](43,338,965,517) Dissertatio de catarrho. Resp. 01. Noreus Upsalie 1797. Interfol. ex. m. anteckningar. - 1 Vol. 4:0."
 }

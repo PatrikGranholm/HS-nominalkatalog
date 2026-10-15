@@ -1,0 +1,16 @@
+{
+ "id": "10-0128",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](57,127,906,240) [D o h n a, Fredrik Ludvig (1694-1749) preuss. generalfältmarskalk]\n\n![text](55,292,999,410) Dohna, Fredrik Christoffer (1664-1727) generallöjtn pres. i wismarska tribunalet\n\n![text](55,464,926,640) Anhållan om resepass för familjen med 5 barn, 2 jungfrur, 5 flickor, hovmästare, informator, kammartjänare, lakej, kökspojke samt borddukare\n\n![text](112,699,408,754) i: Autografsaml."
+}

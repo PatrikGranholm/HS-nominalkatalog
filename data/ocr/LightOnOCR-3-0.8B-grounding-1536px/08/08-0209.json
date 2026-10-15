@@ -1,0 +1,16 @@
+{
+ "id": "08-0209",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](768,10,924,74) U 387:10\n\n![text](29,234,862,353) C o l l i j n, Isak Gustaf Alfred (1875-1949) riksbibliotekarie\n\n![text](31,442,675,500) Kalendariografiska studier 1927 ff."
+}

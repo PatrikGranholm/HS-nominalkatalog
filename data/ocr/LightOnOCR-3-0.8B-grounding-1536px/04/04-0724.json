@@ -1,0 +1,16 @@
+{
+ "id": "04-0724",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/724",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,177,858,260) Birgitta Larsdotter [Tre rosor]\n\n![text](44,294,957,371) Se: Förteckning över Lars Flemings jordabref.\n\n![text](631,414,818,476) U. 303 a."
+}

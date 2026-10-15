@@ -1,0 +1,16 @@
+{
+ "id": "48-0346",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](798,19,947,96) S. 188.\n\n![text](18,251,421,322) U d d é n , Wilhelm\n\n![text](20,354,925,437) Fyra soldatmarscher. 1836. 1 vol. liten fol.\n\n![text](705,804,877,875) 48 345"
+}

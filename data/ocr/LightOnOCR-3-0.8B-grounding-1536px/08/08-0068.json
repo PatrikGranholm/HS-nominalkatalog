@@ -1,0 +1,16 @@
+{
+ "id": "08-0068",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](714,32,958,100) i: Vt.128:1.\n\n![text](42,175,414,244) C l e r e k , Carl\n\n![text](40,289,855,361) Begrafningsverser till C- 1710. - 4:0."
+}

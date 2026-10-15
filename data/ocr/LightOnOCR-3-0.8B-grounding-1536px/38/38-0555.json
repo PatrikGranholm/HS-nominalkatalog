@@ -1,0 +1,16 @@
+{
+ "id": "38-0555",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/555",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](738,25,927,103) Ep. R. 6.\n\n![text](19,237,796,329) [R o s e n s t r å l e , Börje Jönsson]\n\n![text](26,354,987,431) Brev till B- J- R- 1598-1622. Orig. 1 vol. fol."
+}

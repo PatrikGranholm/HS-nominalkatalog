@@ -1,0 +1,16 @@
+{
+ "id": "21-0640",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](768,21,959,100) * D. 655.\n\n![text](41,204,437,269) J o r d e b o o c k\n\n![text](40,317,941,500) vtöfwer K.H.F. nåde Härtigh Adolph Johans Pfaltzgrefvens Godz under Wadstena Slätt pro Anno 1653.-"
+}

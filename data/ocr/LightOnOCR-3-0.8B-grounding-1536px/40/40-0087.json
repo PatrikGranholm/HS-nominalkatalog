@@ -1,0 +1,16 @@
+{
+ "id": "40-0087",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/87",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](742,30,969,95) I. s. l. a.\n\n![text](27,246,872,309) Saint Auban de Maldac\n\n![text](24,359,998,539) Nottes mémoriales pour servir à l’histoire de Madme de S- A- de M- (princesse de Wolfenbüttel, femme du G:d Duc de Russie)."
+}

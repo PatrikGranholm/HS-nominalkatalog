@@ -1,0 +1,16 @@
+{
+ "id": "22-0400",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,0,968,84) * D.690.\n\n![text](46,164,542,234) Carl X Gustaf\n\n![text](42,279,944,404) Konung C. G. egenhändiga journal, hållen öf- wer sina resor. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0586",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/586",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](498,98,806,157) Vp11e:1997/98:6\n\n![text](87,212,561,387) C e l a n d e r , Johan & Altgård, Clemens\n\n![text](87,443,966,558) HYDEMASKINEN. En moralitet. Pjäshäfte (duplic.) Stockholms Stadsteater.\n\n![text](87,616,434,675) Se realkatalogen!"
+}

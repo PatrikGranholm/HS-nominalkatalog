@@ -1,0 +1,16 @@
+{
+ "id": "44-0529",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,227,735,292) Stockholm: Tekniska museet\n\n![text](42,344,790,464) Se: Ekmarck, L.A., Brev... L.19:8.\n\n![page_number](703,801,872,881) 44 526"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0282",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](757,25,948,111) Ep. F. 4.\n\n![text](25,251,648,324) Sandberg, J G\n\n![text](25,362,994,491) 134 brev från prof. Sandberg till B.E.Fogelberg 1820-44."
+}

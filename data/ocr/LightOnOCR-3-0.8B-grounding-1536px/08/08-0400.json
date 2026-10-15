@@ -1,0 +1,16 @@
+{
+ "id": "08-0400",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](46,147,581,217) C r e u t z , Gustaf Filip\n\n![text](47,264,454,327) Dikter (i afskrift).\n\n![text](148,324,966,498) i: \"Witterhets-samlingar eller diversitas rerum. T.1-2. C.Östberg.\" - 8:0. Vs. 64."
+}

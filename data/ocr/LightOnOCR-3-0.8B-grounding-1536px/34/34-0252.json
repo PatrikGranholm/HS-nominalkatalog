@@ -1,0 +1,16 @@
+{
+ "id": "34-0252",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](803,27,950,98) U. 226.\n\n![text](29,252,733,316) Oscar I:s bibliotek\n\n![text](28,364,929,487) Bokkatalog öfver konung Oscar I:s bibliotek. Nominal-katalog A - Ö. 1 vol. 4:o."
+}

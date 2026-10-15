@@ -1,0 +1,16 @@
+{
+ "id": "01-0818",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/818",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](70,108,929,179) A m i n o f f, Ivan Feodor (1797-1855) överste\n\n![text](72,224,929,349) Anhållan om resepass för skriftställaren Carl-August Adlersparre 1829\n\n![text](131,402,427,460) i: Autografsaml."
+}

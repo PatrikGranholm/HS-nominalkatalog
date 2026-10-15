@@ -1,0 +1,16 @@
+{
+ "id": "23-0467",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](820,19,935,92) Hu. 6\n\n![text](25,181,725,261) Klein, Johann von (1659-1732)\n\n![text](26,311,990,720) Geneologia ducum Mecklenburgensium cum...explicatione historica, oder Stammbaum und histor. Beschreibung von Ursprung und Ankunft der d. Hertzoge zu Mecklenburg... Dann eine Continuation der Chemnitzschen histor.-genealog. Nachricht aller Mecklenburg. Regenten...bis...1722 Orig. Fol."
+}

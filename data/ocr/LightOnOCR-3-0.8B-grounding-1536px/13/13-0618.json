@@ -1,0 +1,16 @@
+{
+ "id": "13-0618",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/618",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](212,235,762,303) Fleninge socken, Malmöh.län.\n\n![text](212,344,664,415) F.1.9:4. avd.II bl.11."
+}

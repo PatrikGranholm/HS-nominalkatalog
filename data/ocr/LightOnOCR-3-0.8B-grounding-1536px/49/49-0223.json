@@ -1,0 +1,16 @@
+{
+ "id": "49-0223",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](820,22,950,94) P. 22.\n\n![text](28,244,340,307) Valerius\n\n![text](27,350,988,424) Ad Psychologiam Empiricam Valerianam. § 81-177.\n\n![text](29,418,112,480) Fol.\n\n![page_number](707,801,880,881) 49 248"
+}

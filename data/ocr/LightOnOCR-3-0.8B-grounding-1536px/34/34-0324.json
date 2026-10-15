@@ -1,0 +1,16 @@
+{
+ "id": "34-0324",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](29,247,302,309) Ovidius\n\n![text](31,354,950,472) Se: Översättningar av klassiska författare. Vö. 11."
+}

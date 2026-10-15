@@ -1,0 +1,16 @@
+{
+ "id": "52-0274",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,138,456,217) [Åkesson, Dagmar]\n\n![text](25,318,562,382) Hagen, Ellen, På 75-årsdagen.\n\n![text](155,491,329,554) i: L 87:8\n\n![image](464,806,536,927) circular hole with vertical black and gray stripes\n\n![text](688,816,862,894) 52 274"
+}

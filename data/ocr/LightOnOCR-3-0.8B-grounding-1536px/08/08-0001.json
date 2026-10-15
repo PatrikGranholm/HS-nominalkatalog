@@ -1,0 +1,16 @@
+{
+ "id": "08-0001",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.77,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](267,11,805,380) START\n\n![title](38,347,781,710) 8 Ci-Cö"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0307",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](601,44,929,106) Vp11e:1996/97:17\n\n![text](98,100,896,160) Mannheimer, Carin (1934- )\n\n![text](100,270,609,327) RIKA BARN LEKA BÄST. Fars\n\n![text](99,500,949,613) Duplic. pjäshäfte, Stockholms Stadsteater. Se realkatalogen!"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0372",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](614,30,916,99) Vp 11e:1973/74:1\n\n![text](60,144,471,318) Arden, John (1930- & Arcy, Margarettad'\n\n![text](60,372,841,491) Arvet från Ballygombeen. (The Ballygombeen Bequest.) Övers.: Lars Huldén.\n\n![text](62,561,956,627) Pjäshäfte Stadsteatern spelåret 1973/74. [Dupl.]\n\n![image](464,811,537,933) black circular stamp with vertical white line"
+}

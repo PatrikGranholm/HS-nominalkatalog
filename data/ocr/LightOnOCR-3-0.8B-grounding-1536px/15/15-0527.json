@@ -1,0 +1,16 @@
+{
+ "id": "15-0527",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.81,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](781,44,884,112) U 403\n\n![text](64,91,864,222) G j e t h w o l d s é n, Erik Alfred Bertil (1902- ) faktor\n\n![text](65,200,386,262) Gåva bestående av\n\n![text](62,288,935,361) Petit-fyrkanten. Handskriven tidning, 1884–1885\n\n![text](64,350,384,405) av Emil Norlander\n\n![text](62,403,622,469) Skisser av Carl Arthur Sjögren\n\n![text](62,459,732,527) Brev från Carl Johan Gustav Snoilsky\n\n![text](62,757,178,833) 1982/8"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0406",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](792,22,946,104) U. 373.\n\n![text](22,242,420,307) Westin, Jacob\n\n![text](25,357,654,421) Svenska samlingar. Fol. 2 blad.\n\n![text](701,806,874,881) 504 05"
+}

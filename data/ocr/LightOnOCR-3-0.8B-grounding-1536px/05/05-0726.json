@@ -1,0 +1,16 @@
+{
+ "id": "05-0726",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/726",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  997
+ ],
+ "text": "![page_number](840,3,951,101) D-11.\n\n![text](51,190,668,244) Boras tus, Gregorius Laurentii\n\n![text](53,341,888,454) Svenska och inlendska göters krönika. [Bok 4, 5, fragm. av 2, 3, 6.]\n\n![text](52,448,637,503) Utrikes göthers krönika. [Bok 1.]\n\n![text](54,506,258,552) 1 bunt, fol."
+}

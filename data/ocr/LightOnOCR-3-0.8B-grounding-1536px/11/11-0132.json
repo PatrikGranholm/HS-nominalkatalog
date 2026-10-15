@@ -1,0 +1,16 @@
+{
+ "id": "11-0132",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,112,913,224) E d m a n, Erik (1736-1808) generalmajor, adlad Edenhjelm\n\n![text](38,261,397,319) Se: Edenhjelm, Erik"
+}

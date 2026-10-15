@@ -1,0 +1,16 @@
+{
+ "id": "37-0228",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](162,257,594,324) Rasbo socken, Ups. län.\n\n![text](162,364,452,436) F.h. 2:139-142."
+}

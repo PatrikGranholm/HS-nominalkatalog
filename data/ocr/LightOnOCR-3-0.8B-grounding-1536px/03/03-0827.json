@@ -1,0 +1,16 @@
+{
+ "id": "03-0827",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/827",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](106,103,864,224) [B e r c h, Carl Reinhold (1706-1777) kanslråd, numismatiker]\n\n![text](105,303,957,415) Gahm Persson, Sigfrid Lorentz (1725-1794) lärdomshistoriker\n\n![text](104,421,977,588) Anmärkningar om konsterna i Sverige, uppsatta af Carl Reinhold Berck:, beskrefne utur Allmänna Tidningarna för år 1770 af S.L. Gahm Persson.\n\n![text](216,677,508,729) i: Autografsaml."
+}

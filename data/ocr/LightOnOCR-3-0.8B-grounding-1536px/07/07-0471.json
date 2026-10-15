@@ -1,0 +1,16 @@
+{
+ "id": "07-0471",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](53,124,944,241) Cederhielm, Josias (1673-1729) riksråd, ambassadör\n\n![text](53,293,668,363) Reseintyg för Olof Klingsten 1723\n\n![text](109,412,406,470) i: Autografsaml."
+}

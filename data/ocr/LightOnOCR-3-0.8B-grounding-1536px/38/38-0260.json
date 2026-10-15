@@ -1,0 +1,16 @@
+{
+ "id": "38-0260",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](819,17,948,92) N. 62.\n\n![text](29,247,629,319) Ringström, I E\n\n![text](29,359,911,484) Dictionnaire på Caraibiska och Svenska samt Svenska och Caraibiska. Stockholm år 1806."
+}

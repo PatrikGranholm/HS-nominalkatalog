@@ -1,0 +1,16 @@
+{
+ "id": "12-0501",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](70,117,540,177) Erikskrönikan\n\n![text](72,231,388,290) Konungastyrelsen.\n\n![text](71,343,534,406) Ahnlund, Nils, excerpter.\n\n![text](128,454,318,519) i: L 69:78"
+}

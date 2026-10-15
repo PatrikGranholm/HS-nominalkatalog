@@ -1,0 +1,16 @@
+{
+ "id": "22-0570",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](768,38,916,104) U. 217.\n\n![text](37,210,588,277) Karl XIII:s bibliotek.\n\n![text](37,321,919,494) Katalog öfver hertig Carls af Södermanland Bibliothek af honom egenhändigt upprättad.- 1 Portf. Fol."
+}

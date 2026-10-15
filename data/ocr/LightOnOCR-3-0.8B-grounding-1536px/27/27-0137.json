@@ -1,0 +1,16 @@
+{
+ "id": "27-0137",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](679,40,883,101) L 54:48:2:1\n\n![text](22,143,892,275) [L e c h e, Wilhelmina Louisa Fredrika Dorothea (Minchen), f. Sager (1855-1947)]\n\n![text](20,354,940,472) Biographica: Självbiografi: Min släkt och barndom, testamente 1941, div. fotos m.m."
+}

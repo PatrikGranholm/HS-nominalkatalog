@@ -1,0 +1,16 @@
+{
+ "id": "14-0662",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,22,970,147) Biogr.Sv. (Br.)\n\n![text](48,252,764,364) [Furträd, Christian Magnus] länsbokhållare\n\n![text](47,417,947,544) Kammarrevisionens yttrande 20 mars 1770 ang. befordran.\n\n![image](464,806,537,931) black circular stamp with vertical white line"
+}

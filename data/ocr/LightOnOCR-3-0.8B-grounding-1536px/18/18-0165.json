@@ -1,0 +1,16 @@
+{
+ "id": "18-0165",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](779,61,889,122) L 175\n\n![text](85,146,744,205) Hammarskjöld, Släkten\n\n![text](86,416,494,485) Efterlämnade papper.\n\n![text](86,501,704,574) Se förteckning i realkatalogen\n\n![text](87,584,662,653) \"Öviga arkivbildare\" Pärm 13"
+}

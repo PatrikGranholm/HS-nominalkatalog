@@ -1,0 +1,16 @@
+{
+ "id": "39-0417",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](653,22,925,103) R. 38: 14-17.\n\n![text](25,248,542,314) R ä ä f , Leonard Fredrik\n\n![text](24,352,985,487) Postböcker, Nr 1 - 12 (1812-1861). Bd 1-4. 8:o. (Urbanski´s avskr:ssml.)"
+}

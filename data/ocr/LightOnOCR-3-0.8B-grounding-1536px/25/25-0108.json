@@ -1,0 +1,16 @@
+{
+ "id": "25-0108",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](820,19,969,96) U. 140.\n\n![text](25,244,709,318) Kungl. biblioteket\n\n![text](27,367,972,542) Katalog över \"Grottans\" samlingar å Kungl. biblioteket, upprättad den 17 okt. 1879 av J. G. af Forsell. l b. folio."
+}

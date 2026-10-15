@@ -1,0 +1,16 @@
+{
+ "id": "47-0623",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/623",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](616,36,938,104) Vp 11e:1980/81:14\n\n![text](57,146,418,207) Toller, Ernst\n\n![text](56,264,988,382) Hoppla, vi lever. Övers.: Carl Torell. Bearb.: Fred Hjelm & Carl Torell. Sångtexter: Carl Torell.\n\n![text](56,436,990,501) Pjäshäfte Stadsteatern spelåret 1980/81. [Duplic.]\n\n![page_number](701,800,874,874) ZZ9 47"
+}

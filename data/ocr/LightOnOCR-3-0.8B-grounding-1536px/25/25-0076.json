@@ -1,0 +1,16 @@
+{
+ "id": "25-0076",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](818,31,967,101) U. 116.\n\n![text](25,192,720,264) Kungl. biblioteket.\n\n![text](27,321,999,673) Stycken av en inventariekatalog över Kungl. biblioteket från slutet av 1600-t., delvis skriven J.J.Jaches. 1 vol. 4:o. Säkerl. den katalog, som omtalas i U.118 vol. 9 och som legat till grund för den renskrivna inventariekat. 1695 (U.118)."
+}

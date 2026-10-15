@@ -1,0 +1,16 @@
+{
+ "id": "04-0325",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,135,874,244) [Bergstedt, Thomas Henric (1797-1884) revisionssekr.]\n\n![text](38,301,966,417) Ekmarck, Lars August (1785-1869) expeditionsekr., redaktör, förf.\n\n![text](38,474,949,593) Resetillstånd för kungl.sekr. Thomas Henric Bergstedt, 1829\n\n![text](95,651,392,706) i: Autografsaml.\n\n![image](460,812,531,928) black circle with vertical gray line inside"
+}

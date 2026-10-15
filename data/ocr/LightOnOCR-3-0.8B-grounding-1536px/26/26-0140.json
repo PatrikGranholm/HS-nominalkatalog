@@ -1,0 +1,16 @@
+{
+ "id": "26-0140",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](694,44,942,113) L 1 1 c:1-4.\n\n![text](61,221,961,361) Lagerkrantz, Johan (John) Ludvig (1875–1953)\n\n![text](62,352,633,418) Dagbok. 1916–1928, 1947–1952.\n\n![text](62,417,187,476) 4 vol."
+}

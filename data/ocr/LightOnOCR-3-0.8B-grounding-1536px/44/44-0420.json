@@ -1,0 +1,16 @@
+{
+ "id": "44-0420",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,102,360,160) Stockholm\n\n![text](40,214,574,272) Urkunder om Stockholm - 1470.\n\n![text](40,331,501,388) Ahnlund, Nils, excerpter.\n\n![text](92,441,212,508) L 69:9\n\n![text](705,803,875,877) 44 417"
+}

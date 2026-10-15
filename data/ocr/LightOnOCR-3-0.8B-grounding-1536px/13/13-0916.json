@@ -1,0 +1,16 @@
+{
+ "id": "13-0916",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/916",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](640,25,944,96) Vp 11d:1970/71:2\n\n![text](120,135,646,254) F o r s s e l l, Lars (1928- förf.\n\n![text](124,306,421,368) Show. Skådespel.\n\n![text](118,472,937,540) Pjäshäfte Dramaten spelåret 1970/71. [Dupl.]\n\n![image](464,814,535,933) black circular stamp with vertical gray line"
+}

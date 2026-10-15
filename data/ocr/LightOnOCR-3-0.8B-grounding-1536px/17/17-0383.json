@@ -1,0 +1,16 @@
+{
+ "id": "17-0383",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](211,198,681,269) Haga socken, Sthlms län.\n\n![text](212,311,497,381) F.h.2:180,181."
+}

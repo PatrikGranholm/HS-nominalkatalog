@@ -1,13 +1,16 @@
 {
  "id": "01-0064",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/64",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 16.89,
+ "temperature": 0.0,
+ "seconds": 3.35,
  "image_size": [
   1536,
   908
  ],
- "text": "![text](48,167,527,236) Acta publica\n\n![text](50,280,864,342) Politiska och historiska acta. Avskrift.\n\n![text](235,396,764,460) Rålams Saml. Fol. nr 17."
+ "text": "![text](48,167,527,237) Acta publica\n\n![text](50,281,864,344) Politiska och historiska acta. Avskrift.\n\n![text](234,394,764,461) Rålams Saml. Fol. nr 17."
 }

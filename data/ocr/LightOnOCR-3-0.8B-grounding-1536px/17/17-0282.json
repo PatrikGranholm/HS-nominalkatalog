@@ -1,0 +1,16 @@
+{
+ "id": "17-0282",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](204,267,754,336) Göteryds socken, Kronob.län.\n\n![text](201,374,368,451) F.1.9:4."
+}

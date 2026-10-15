@@ -1,0 +1,16 @@
+{
+ "id": "10-0307",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](42,168,598,237) D ü b e n , Carl Gustaf von\n\n![text](44,290,255,354) Biografica\n\n![text](127,336,962,407) i: Eichhorn: Konsthist.saml.6. = I. 15."
+}

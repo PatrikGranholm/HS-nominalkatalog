@@ -1,0 +1,16 @@
+{
+ "id": "03-0667",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](29,207,569,287) [Benzelius, Jacob]\n\n![text](30,327,999,510) Til kongl. statz contoiret ang:de löning sp[annmål]:n för biskopen i Götheborg, mars 1739, jämte bil.\n\n![text](172,555,723,625) Engestr. B.II.2.20.(nr 37)."
+}

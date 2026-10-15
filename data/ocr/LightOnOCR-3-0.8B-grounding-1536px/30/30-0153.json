@@ -1,0 +1,16 @@
+{
+ "id": "30-0153",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.74,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](164,202,694,267) Malmbäcks socken, Jönk. län.\n\n![text](162,309,431,384) F.1.9:4 s.55."
+}

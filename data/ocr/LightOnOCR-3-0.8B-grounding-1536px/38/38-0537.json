@@ -1,0 +1,16 @@
+{
+ "id": "38-0537",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/537",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](637,31,809,94) Huseby 55\n\n![text](27,135,972,256) Rosenkrantz, Oluf (1623–1685) gehejmeråd, förf.\n\n![text](27,253,957,421) Apologia nobilitatis Danicae contra larvatum illum Franciscum Irenaeum ... auctore Olao Rosencrantio ... anno 1681.\n\n![text](174,427,471,478) Senare avskrift."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0221",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](26,44,569,103) Hissen som gick ner i helvete\n\n![text](38,138,877,260) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](38,344,916,464) Ahlquist, E. V. & Richmond, Mary, The lift that went into hell. December 1929.\n\n![text](168,544,935,663) i: L 120:1 Bil. till brev från E. V. Ahlquist till Pär Lagerkvist"
+}

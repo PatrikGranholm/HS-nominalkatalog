@@ -1,0 +1,16 @@
+{
+ "id": "48-0482",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](18,247,177,321) Umeå\n\n![text](24,362,994,536) Se: Lindahl, Umeå ... i: Tilas, Topografiska saml. öfver Sverige. M. 22.\n\n![text](703,806,877,875) L8b 8b"
+}

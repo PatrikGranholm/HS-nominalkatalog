@@ -1,0 +1,16 @@
+{
+ "id": "42-0158",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.32,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](466,84,899,144) Finns i : F l 9:5 s.3\n\n![text](25,250,479,314) S i m m i n g , Marcus\n\n![text](25,362,698,424) Relation om Västra Vingåkers s:n.\n\n![text](64,474,999,716) Uppgiften i N.Aug.Lundgren, Beskrifn. ö. Vest- ra Vingåkers s:n att en handskr. skulle finnas i \"f.d. v. Engeströmska biblioteket\" är fel- aktig.\n\n![text](128,754,859,827) Obs! Finnes ej i Kungl. biblioteket."
+}

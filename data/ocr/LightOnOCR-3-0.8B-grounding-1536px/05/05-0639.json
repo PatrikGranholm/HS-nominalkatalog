@@ -1,0 +1,16 @@
+{
+ "id": "05-0639",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,253,820,324) [B o n d e, Carl Carlsson] (1850-1913)\n\n![text](42,372,968,554) Se: Wirsén, C.D.af, Till Carl Carlsson Bonde på 60-årsdagen 1910. [Adress från Al Coldinu].\n\n![text](634,570,798,635) L.36:5b."
+}

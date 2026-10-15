@@ -1,0 +1,16 @@
+{
+ "id": "12-0305",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](105,139,774,264) E n g l u n d, Carl-Emil (1903- ) förf.\n\n![text](107,318,225,376) Dikter\n\n![text](216,429,388,494) i: R 58:7"
+}

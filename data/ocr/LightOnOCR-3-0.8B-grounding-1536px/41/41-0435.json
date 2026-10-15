@@ -1,0 +1,16 @@
+{
+ "id": "41-0435",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](29,140,792,269) [S e g e r s t e d t, Torgny (1876-1945)] prof.\n\n![text](29,372,907,488) Ancker, Estrid, \"Våra förfäder bo inhyes i oss\" [Rör. Torgny Segerstedt.]\n\n![text](142,544,945,661) i: L 75:1 Bil. till brev från Estrid Ancker till Bo Bergman"
+}

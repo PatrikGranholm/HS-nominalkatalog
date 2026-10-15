@@ -1,0 +1,16 @@
+{
+ "id": "41-0500",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,249,502,314) S e r e n i u s , Jacob\n\n![text](24,357,971,547) Ödmiukt memorial [ang. sekreta utskottets förslag om utländska lån], 23 febr. och 4 mars 1761.\n\n![text](188,582,819,656) Engestr. B.II.2.32.(N:o 25-26)."
+}

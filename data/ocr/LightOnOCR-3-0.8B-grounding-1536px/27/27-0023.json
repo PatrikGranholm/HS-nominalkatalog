@@ -1,0 +1,16 @@
+{
+ "id": "27-0023",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](827,27,953,94) T. 12.\n\n![text](11,242,994,316) \"Lars Sparre och Martha Banér\n\n![text](14,364,938,433) Inventarium på de kläder, som tillhöra piecen\n\n![text](14,430,264,489) \"Lars Sparre ...\n\n![text](115,541,785,603) Drottningholms Bibl. Kat. N:o 91."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0091",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](125,94,425,175) [S:t Barthélemy]\n\n![text](768,106,872,172) M 298\n\n![text](124,306,481,366) se: Lorich, Severin"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0114",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](483,56,766,122) Vp 11d:2000/01:3\n\n![text](76,235,254,290) Elton, Ben\n\n![text](92,344,630,407) Popcorn. Övers.: Claes Eriksson\n\n![text](76,515,862,634) (Duplic. pjäsmanus, Dramaten spelåret 2000/01. Se realkatalogen)"
+}

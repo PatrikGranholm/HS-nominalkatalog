@@ -1,0 +1,16 @@
+{
+ "id": "06-0615",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](29,91,316,152) Brocman\n\n![text](31,206,314,263) se även Brocman"
+}

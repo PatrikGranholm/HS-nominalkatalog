@@ -1,0 +1,16 @@
+{
+ "id": "41-0011",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,17,883,92) D. 1329.\n\n![text](25,242,642,307) Schiller, Friedrich von\n\n![text](25,416,985,590) Förenta Nederlands affall ifrån Spanska väldet. D. 1-2. Öfvers. [af Christopher Nilsson Humble. 1821-22. 4:00\n\n![image](460,829,531,948) black circle with vertical white line inside"
+}

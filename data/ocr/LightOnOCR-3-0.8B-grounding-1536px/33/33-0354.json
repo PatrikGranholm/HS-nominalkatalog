@@ -1,0 +1,16 @@
+{
+ "id": "33-0354",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](25,244,219,309) N o t e r\n\n![text](27,357,942,482) Se: Marcusson, J., Psalm med noter ... Afskr. i: Rålamb. 4:o N:o 140."
+}

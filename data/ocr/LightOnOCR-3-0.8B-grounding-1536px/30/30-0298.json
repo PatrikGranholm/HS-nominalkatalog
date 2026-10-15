@@ -1,0 +1,16 @@
+{
+ "id": "30-0298",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](783,34,974,111) Ep. M. 2.\n\n![text](25,250,794,324) Mannerhjerta, U E\n\n![text](27,357,518,431) Brevväxling. 1 vol. 4:0."
+}

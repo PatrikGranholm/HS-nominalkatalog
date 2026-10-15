@@ -1,0 +1,16 @@
+{
+ "id": "20-0588",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](90,132,932,242) H ä g g, Axel (1655-1729) skeppskapten, adlad Ankarklou\n\n![text](92,301,448,361) Se: Ankarklou, Axel"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0017",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](766,31,880,100) X.876\n\n![text](37,201,835,282) A n c k a r s t r ö m , J.J.(1729-1777)\n\n![text](38,313,855,456) Nödiga minnes-utdrag utur reglamentet[s: exercisregl.] - Orig. 12:0"
+}

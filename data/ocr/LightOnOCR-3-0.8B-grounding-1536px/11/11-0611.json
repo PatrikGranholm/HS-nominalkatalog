@@ -1,0 +1,16 @@
+{
+ "id": "11-0611",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](25,209,799,303) [E k e l u n d, Petrina] (1803- )\n\n![text](27,343,716,409) Vid Petrina Ekelunds begrafning...\n\n![text](87,448,941,612) = [Malmsten, släkten]. Släkten Malmstens familjearkiv. L 6:1:g2."
+}

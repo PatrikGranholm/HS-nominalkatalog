@@ -1,0 +1,16 @@
+{
+ "id": "34-0248",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](653,23,861,87) L 38: 20: 1\n\n![text](100,128,861,204) [O s c a r I (1799-1859) svensk konung]\n\n![text](100,253,974,371) Wahlström, Lydia, Oskar I:s skandinaviska politik."
+}

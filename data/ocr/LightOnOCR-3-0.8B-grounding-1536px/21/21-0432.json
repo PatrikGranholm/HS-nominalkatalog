@@ -1,0 +1,16 @@
+{
+ "id": "21-0432",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](25,195,364,274) [J o h a n III]\n\n![text](26,316,946,444) Historiæ Johannis tertii, Suecorum, Gothorum, Vandal. R., Liber I & II. Fol. 31 bl.\n\n![text](148,483,516,558) Engestr. B.I.1.14."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0286",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](157,217,668,287) Kårsta socken, Sthlms län.\n\n![text](155,333,485,403) F.h.3. bl.26-29."
+}

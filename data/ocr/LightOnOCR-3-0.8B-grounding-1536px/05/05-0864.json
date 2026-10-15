@@ -1,0 +1,16 @@
+{
+ "id": "05-0864",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/864",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](696,19,935,86) i: Vt.128:1.\n\n![text](38,197,575,263) Bougardt, Petter\n\n![text](40,306,938,434) Verser till honom och hans fru Elisabeth Angerstein 1732. - Fol."
+}

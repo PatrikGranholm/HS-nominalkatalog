@@ -1,0 +1,16 @@
+{
+ "id": "44-0385",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  986
+ ],
+ "text": "![text](39,98,359,151) Stockholm\n\n![text](40,198,775,252) Före Gustav Vasa - Gustav II Adolfs tid.\n\n![text](40,304,500,358) Ahnlund, Nils, excerpter.\n\n![text](93,406,230,463) L 69:22\n\n![text](707,724,879,790) 44 382"
+}

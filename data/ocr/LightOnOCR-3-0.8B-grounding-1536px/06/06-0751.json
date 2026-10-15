@@ -1,0 +1,16 @@
+{
+ "id": "06-0751",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/751",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,31,922,99) X. 378.\n\n![title](48,181,562,242) Bränvinsämnen\n\n![text](45,287,984,582) Vetenskapsakademiens berättelse till Kungl. M:jt ang. bränvinsämnen utom spannmål af d. 6 dec. 1775 jemte särskilda yttranden av Bergius, T.Bergman, P.A.Gadd, P.Kalm. Allt orig. 1 pf. fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0332",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](53,137,681,207) [G r ö n d a h l, Carl, linvävare]\n\n![text](51,251,960,368) Cederholm, Bernhard (1678-1750) pres. i Göta hovrätt\n\n![text](50,425,905,539) Resepass för linvävaren Carl Gröndahl och hans hustru Catharina Sede 1738\n\n![text](109,601,403,654) i: Autografsaml."
+}

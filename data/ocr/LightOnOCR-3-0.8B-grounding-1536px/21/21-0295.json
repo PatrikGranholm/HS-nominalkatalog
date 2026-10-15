@@ -1,0 +1,16 @@
+{
+ "id": "21-0295",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](792,39,940,106) A. 158.\n\n![text](38,198,575,271) Jacobus de Voragine\n\n![text](38,314,999,384) Legenda aurea. Hs. från 1300-t. - Perg. 1 Vol."
+}

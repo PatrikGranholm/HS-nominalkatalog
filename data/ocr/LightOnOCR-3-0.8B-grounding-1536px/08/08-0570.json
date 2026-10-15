@@ -1,0 +1,16 @@
+{
+ "id": "08-0570",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,154,537,224) Cronström, Isac\n\n![text](36,267,962,630) (General I.C:s memoarer, vilka finnas tryckta av Gjörwell och flera gånger efterfrågats på K.B., äro numera förkomna; handskriften har möjligen varit i Gjörwells ägo men fanns ej bland de papper, som med hans samlingar kommo till K.B.) -"
+}

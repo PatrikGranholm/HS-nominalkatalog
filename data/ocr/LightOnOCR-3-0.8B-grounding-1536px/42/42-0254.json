@@ -1,0 +1,16 @@
+{
+ "id": "42-0254",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](685,38,859,104) L 96:29:5\n\n![text](50,151,761,264) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](51,327,953,444) Tal till studentungdomen vid Tegnérfesten i Lund 1952"
+}

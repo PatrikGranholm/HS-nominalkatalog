@@ -1,0 +1,16 @@
+{
+ "id": "37-0020",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.08,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](718,39,962,139) Huseby 9 [A]\n\n![text](14,140,375,206) Psalterium\n\n![text](14,253,478,320) på latin. Brygge ca 1250."
+}

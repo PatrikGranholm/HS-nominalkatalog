@@ -1,0 +1,16 @@
+{
+ "id": "38-0160",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,239,527,321) Riksdagen 1734\n\n![text](27,354,781,432) Två fingerade brev om riksdagen 1734.\n\n![text](164,464,701,544) Engestr. B.IV.1.8.(N:o 42)."
+}

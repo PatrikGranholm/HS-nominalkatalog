@@ -1,0 +1,16 @@
+{
+ "id": "21-0716",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/716",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](716,15,961,84) I. j. 10a:1-5.\n\n![text](48,239,962,316) [J o s e p h s o n, Ludvig Oscar] (1832-1899)\n\n![text](46,357,965,481) Biographica m.m. rörande L- J-. 1-5. [Spec. i realkat.] 1 pf. fol."
+}

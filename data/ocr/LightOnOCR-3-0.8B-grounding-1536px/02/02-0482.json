@@ -1,0 +1,16 @@
+{
+ "id": "02-0482",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](91,158,983,280) Armfelt, Magnus Wilhelm (1725-1795) landshövding, generalmajor\n\n![text](91,330,890,398) Resepass för majoren Joachim von Poppe 1785\n\n![text](148,445,444,501) i: Autografsaml."
+}

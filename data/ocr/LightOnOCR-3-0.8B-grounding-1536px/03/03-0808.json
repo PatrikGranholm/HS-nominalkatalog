@@ -1,0 +1,16 @@
+{
+ "id": "03-0808",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/808",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,37,937,106) B.501 c.\n\n![text](42,186,416,250) Berch, Anders\n\n![text](42,298,984,478) Juris prudentia cameralis. Förklarad af Anders Berch under dess privata föreläsningar 1754 och 55 uti Upsala.\n\n![text](40,474,996,654) 2. Kongl. bref och resolutioner angående byten. Därefter skrifter: Om commercie collegium, De materia commerciorum m.m."
+}

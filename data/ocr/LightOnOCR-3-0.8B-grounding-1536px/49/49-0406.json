@@ -1,0 +1,16 @@
+{
+ "id": "49-0406",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](744,22,935,90) i: Vt 134\n\n![text](44,245,479,311) Wallner, Edvard\n\n![text](43,354,985,538) Några enfaldiga rim... tå Leufstad socken kyrkos merkeliga byggnad... 1720 blef inwigd. 1 ark. fol.\n\n![page_number](705,801,875,872) LEB 6b"
+}

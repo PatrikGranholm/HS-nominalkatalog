@@ -1,0 +1,16 @@
+{
+ "id": "52-0240",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](711,15,981,98) i: V.s. 143.\n\n![text](18,181,537,257) Åkerhielm, Jacob\n\n![text](18,292,957,487) [Verser av Å-.] Högvälborna fru generalska ... (\"En glader barnefahr infinner sig för Eder ...\"). 1717.\n\n![text](692,814,862,891) 0bZ 25"
+}

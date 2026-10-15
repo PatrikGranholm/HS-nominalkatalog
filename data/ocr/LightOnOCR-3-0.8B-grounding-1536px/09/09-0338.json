@@ -1,0 +1,16 @@
+{
+ "id": "09-0338",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,157,488,227) [D a l i n , Olof von]\n\n![text](38,273,994,454) Se: Cederhjelm, C.G.: Berättelse om den förtre- teliga händelsen jag råkat uti med herr D-. = I.c. 5."
+}

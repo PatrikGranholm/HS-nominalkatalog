@@ -1,0 +1,16 @@
+{
+ "id": "40-0101",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](161,252,709,318) Sala landskommun, Västm.län.\n\n![text](159,361,427,431) F.h.4: LXIII."
+}

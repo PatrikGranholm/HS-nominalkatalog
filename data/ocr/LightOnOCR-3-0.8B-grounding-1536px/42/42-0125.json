@@ -1,0 +1,16 @@
+{
+ "id": "42-0125",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](616,27,877,91) Autografaml.\n\n![text](28,242,946,371) Silfverstolpe, Gudmund Leonard (1815–1853), Kanslist\n\n![text](29,367,394,431) En samling dikter."
+}

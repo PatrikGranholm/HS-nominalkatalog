@@ -1,0 +1,16 @@
+{
+ "id": "20-0293",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](55,125,888,242) [H o r r n, Johan Laurentius (1683-1741) boktryckare]\n\n![text](53,300,504,354) Bliberg, Peter Andersson\n\n![text](52,411,868,526) Kvitto på bokex. för 72 kr., betalat av boktryckaren Joh. Laur. Horn 1738\n\n![text](109,587,405,642) i: Autografsaml."
+}

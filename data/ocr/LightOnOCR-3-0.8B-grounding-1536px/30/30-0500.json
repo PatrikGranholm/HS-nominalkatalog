@@ -1,0 +1,16 @@
+{
+ "id": "30-0500",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](759,26,894,98) L 65:11\n\n![text](35,139,933,212) Matthias, Lisa (1894-1982) journalist\n\n![text](40,259,557,319) Ich war Tucholskys Lottchen."
+}

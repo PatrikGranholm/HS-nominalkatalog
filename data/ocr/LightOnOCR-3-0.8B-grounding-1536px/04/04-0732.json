@@ -1,0 +1,16 @@
+{
+ "id": "04-0732",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/732",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](140,311,411,379) Biskopskulla.\n\n![text](140,424,959,491) Biskopskulla kyrka;gravar och vapen m.m.\n\n![text](138,531,507,599) F.b.12. sid.41-44."
+}

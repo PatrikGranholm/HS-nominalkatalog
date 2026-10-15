@@ -1,0 +1,16 @@
+{
+ "id": "20-0558",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](848,64,974,134) S 46 a\n\n![text](55,176,669,243) Hårleman, Carl (1700-1753)\n\n![text](55,294,816,406) Skissbok med fransk text. Vattenbyggnadskonstruktioner.\n\n![text](56,411,890,466) Innehåller även teckningar av Jean Eric Rehn."
+}

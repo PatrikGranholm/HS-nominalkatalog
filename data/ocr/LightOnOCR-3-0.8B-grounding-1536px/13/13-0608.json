@@ -1,0 +1,16 @@
+{
+ "id": "13-0608",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](42,156,681,220) Fleming, Maria Elisabeth\n\n![text](42,267,998,451) Huskurer införda i Major Prytzes läkebok 1678.- i: Reuterholm, N.E-n.: Samling i läkekonsten.2, sid.316-348. = X. 64:2."
+}

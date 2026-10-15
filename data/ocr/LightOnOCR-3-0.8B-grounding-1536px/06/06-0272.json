@@ -1,0 +1,16 @@
+{
+ "id": "06-0272",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](694,18,938,87) i: Vt.128:1.\n\n![text](42,161,738,230) B r e d i n g , Jonas , kyrkoherde\n\n![text](42,274,861,397) Verser vid hans bröllop 1766 med Johanna Brodd. - 4:0."
+}

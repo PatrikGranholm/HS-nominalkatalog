@@ -1,0 +1,16 @@
+{
+ "id": "32-0191",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,248,342,317) # Mässling\n\n![text](27,357,992,544) Underrättelse ... af thet Kongl. Colleg. Med. är utgiwen huru den nu gängse fläcksiukan eller s.k. messlingen igenkännes, skiötes ... 1722.\n\n![text](111,585,987,655) Smskr.m.: Martini, O., Läkarebok. X. 29."
+}

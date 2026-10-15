@@ -1,0 +1,16 @@
+{
+ "id": "16-0488",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,169,577,232) Gustaf II Adolf\n\n![text](38,282,918,409) Bref till Axel Oxenstjerna, afskr. af Gust. Benzelstjerna.- 4:0.\n\n![text](224,460,611,522) = Engestr. B.I.2.5."
+}

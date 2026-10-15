@@ -1,0 +1,16 @@
+{
+ "id": "07-0558",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](61,137,861,247) Cederström, Jakob (1737-1795) vice amiral\n\n![text](61,311,861,426) Resepass för italienske handlanden Laurentz Raggio 1785\n\n![text](119,486,414,540) i: Autografsaml."
+}

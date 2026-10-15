@@ -1,0 +1,16 @@
+{
+ "id": "04-0352",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](738,44,922,106) I.5:1-21.\n\n![text](44,207,901,279) Bergström, Otto Wilhelm (d.1915)\n\n![text](45,329,942,508) Biografiska anteckningar ur kyrkoböcker m.m. (Stockholms församlingar och andra orters.) Med register i kvar del. - 21 Vol. 8:0."
+}

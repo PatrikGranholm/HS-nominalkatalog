@@ -1,0 +1,16 @@
+{
+ "id": "41-0443",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](577,19,957,83) H 38 a:1:1-8 - 2:1-5\n\n![text](60,131,675,249) S e h l b e r g, Erik (1794-1842) hemmansägare\n\n![text](60,304,935,416) Gefle och dess slägter. Kopia, utförd av stads-arkitekten i Gävle E.A. Hedin.\n\n![text](61,722,196,799) 1969/20"
+}

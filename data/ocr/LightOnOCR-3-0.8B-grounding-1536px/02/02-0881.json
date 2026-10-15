@@ -1,0 +1,16 @@
+{
+ "id": "02-0881",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/881",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](816,56,946,129) Vo. 8.\n\n![text](42,227,724,293) Avazu och Wallassis\n\n![text](42,342,941,462) Handlingar (kallelser o.protokollskoncepter) 1732-1737.- 1 Vol. Fol."
+}

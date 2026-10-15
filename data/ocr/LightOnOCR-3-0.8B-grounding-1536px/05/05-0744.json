@@ -1,0 +1,16 @@
+{
+ "id": "05-0744",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/744",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  994
+ ],
+ "text": "![header](816,34,942,98) 0. 31.\n\n![text](44,194,377,256) Borg, Ossian\n\n![text](44,294,801,407) Handlingar rörande Bildningscirkeln i Stockholm."
+}

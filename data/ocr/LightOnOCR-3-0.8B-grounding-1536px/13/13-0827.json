@@ -1,0 +1,16 @@
+{
+ "id": "13-0827",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/827",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.03,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](118,116,348,170) Fornfranska\n\n![text](116,211,842,289) böner på fornfranska i Huseby 6 [A]"
+}

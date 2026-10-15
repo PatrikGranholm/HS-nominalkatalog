@@ -1,0 +1,16 @@
+{
+ "id": "21-0489",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](750,10,956,75) i: Vo. 49.\n\n![text](39,181,675,245) Johanniter-orden\n\n![text](38,292,918,417) Dokument av år 1796, undert. av Jacob De La Gardie.-"
+}

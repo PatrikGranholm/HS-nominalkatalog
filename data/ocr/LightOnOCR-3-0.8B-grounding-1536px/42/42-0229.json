@@ -1,0 +1,16 @@
+{
+ "id": "42-0229",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](633,63,805,128) L 96:29:4\n\n![text](53,148,763,264) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](57,322,674,384) \"Mina damer och herrar av De Nio\"\n\n![text](55,408,785,468) Tal hållet för Samfundet De Nio år 1927"
+}

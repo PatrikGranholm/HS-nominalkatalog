@@ -1,0 +1,16 @@
+{
+ "id": "01-0409",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](57,242,574,317) Agrel 1, Nils (1885-\n\n![text](57,360,977,492) Se: Kungl.biblioteket. Författaruppgifter i Kungl.bibliotekets skillingtryckskatalog.\n\n![text](809,534,921,609) U 187"
+}

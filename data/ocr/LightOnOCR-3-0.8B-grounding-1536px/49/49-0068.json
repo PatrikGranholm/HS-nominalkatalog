@@ -1,0 +1,16 @@
+{
+ "id": "49-0068",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](749,54,888,121) A 134 c\n\n![text](137,217,792,287) Vadstena kloster (?)\n\n![text](137,337,919,455) Lista över själamässor i Vadstena kloster. Fragment av en pergamentlista.\n\n![page_number](701,807,875,884) 290 67"
+}

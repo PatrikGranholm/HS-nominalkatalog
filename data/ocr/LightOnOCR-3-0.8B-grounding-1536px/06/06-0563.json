@@ -1,0 +1,16 @@
+{
+ "id": "06-0563",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](40,159,601,237) Brogård (Bro sn, Upps.)\n\n![text](98,281,326,346) i: L 70:55:5"
+}

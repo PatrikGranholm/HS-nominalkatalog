@@ -1,0 +1,16 @@
+{
+ "id": "35-0067",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/67",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](737,12,998,77) D.1112:33-35\n\n![text](39,235,864,303) Palmcrantz & Co, Aktiebolaget\n\n![text](39,351,990,474) Handlingar angående Ab Palmcrantz & Co. [Helge Palmcrantz’ kulspruta och slättermaskin m.m.]"
+}

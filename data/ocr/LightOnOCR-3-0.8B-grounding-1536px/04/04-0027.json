@@ -1,0 +1,16 @@
+{
+ "id": "04-0027",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.75,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](785,87,994,144) L 137: 1-40\n\n![text](71,187,698,305) Berg, Carl Natanael (1879-1957) tonsättare\n\n![text](72,368,702,427) Natanael Bergs efterlämnade papper\n\n![text](72,428,938,601) 5 avdelningar: 1. Personliga dokument. 2. Brev, telegram. 3. Tryckt material. 4. Förarbeten och dokumentation. 5. Musikalier (noter)\n\n![text](73,600,662,655) Se dokumentation i realkatalogen\n\n![text](73,658,993,772) Se även Katalog över brevskrivare och Katalog över brevmottagare"
+}

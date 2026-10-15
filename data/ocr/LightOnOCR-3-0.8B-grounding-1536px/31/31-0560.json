@@ -1,0 +1,16 @@
+{
+ "id": "31-0560",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](88,90,827,206) M o l a n d e r , Harald (1858-1900) regissör\n\n![text](88,261,951,368) Regiböcker, kostymskisser, teateraffischer m.m.\n\n![text](150,374,724,438) Se: L 178:9 i Realkatalogen!"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0183",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,254,260,317) O r d n a r\n\n![text](27,362,964,540) Se: Engeström, L.v.: Anteckningar rörande utl. ordnar och Svenskar, som erhållit dylika. D. 259."
+}

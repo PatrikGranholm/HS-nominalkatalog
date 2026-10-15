@@ -1,0 +1,16 @@
+{
+ "id": "10-0206",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](22,25,68,96) 2.\n\n![text](27,207,685,284) [Drakenhielm, Wilhelm]\n\n![text](28,327,990,409) [Rikzens rådz resolution ... 1678] [Annan avskr]\n\n![text](166,441,719,516) Engestr. B.II.1.5. (nr 24)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0258",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,196,472,262) Hofartiklar\n\n![text](39,311,627,442) Carl XI:s h- .1687.- = Rålamb. Fol.,nr.59.\n\n![text](37,471,977,621) Hofartiklar, som af ... Carl XI ... Åhr 1687 ... förnyade och stadgade äro... = B. 950,951."
+}

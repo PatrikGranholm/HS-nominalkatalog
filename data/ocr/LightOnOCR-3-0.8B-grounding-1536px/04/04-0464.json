@@ -1,0 +1,16 @@
+{
+ "id": "04-0464",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/464",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](772,44,940,117) * D.796.\n\n![title](38,210,433,279) Berättelse\n\n![text](35,327,961,563) Kort och sanferdig berättelse om...Gref Magni Stenbocks besvärliga Fälttåg på tysk bottn, emot Danskär Ryssar och Saxer på åhren 1712, 1713."
+}

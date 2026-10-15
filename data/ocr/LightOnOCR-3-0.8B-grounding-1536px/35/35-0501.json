@@ -1,0 +1,16 @@
+{
+ "id": "35-0501",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](761,27,968,98) i: X. 773.\n\n![text](25,247,629,314) Petrus de Dacia\n\n![text](29,361,946,427) Tabula de loco lune inveniendo a media nocte."
+}

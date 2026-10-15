@@ -1,0 +1,16 @@
+{
+ "id": "27-0062",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](51,222,606,283) L a s k e härad, Skaraborgs län\n\n![text](50,392,756,461) Jordeboksutdrag från förra h. av 1600-t.,\n\n![text](272,506,942,576) I: Isl. papp. 4:o nr 72, bl. 164-165."
+}

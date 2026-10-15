@@ -1,0 +1,16 @@
+{
+ "id": "40-0442",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](660,33,949,99) i: I. s. 2: 2.\n\n![text](27,248,627,316) S c h e e l e , Adolph August\n\n![text](26,357,988,431) Bidrag till Scheeleska familjen historia. 1879."
+}

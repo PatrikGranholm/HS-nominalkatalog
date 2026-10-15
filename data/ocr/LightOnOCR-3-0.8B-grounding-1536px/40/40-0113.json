@@ -1,0 +1,16 @@
+{
+ "id": "40-0113",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](59,125,966,205) [S a l g r e n, Johan Fredric, boktryckerigesäll]\n\n![text](56,234,746,309) Foug, Elsa (1744-1826) bokförläggare\n\n![text](56,352,984,466) Intryck för boktryckerigesällen Johan Fredric Salgren, 1806\n\n![text](112,525,407,582) i: Autografsaml."
+}

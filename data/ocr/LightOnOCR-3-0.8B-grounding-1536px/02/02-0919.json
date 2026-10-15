@@ -1,0 +1,16 @@
+{
+ "id": "02-0919",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/919",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.09,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](48,103,898,227) A x e h i ä l m , Johan Henriksson (1608-1692) jurist, fornforskare\n\n![text](48,282,974,399) Absoletorum quorundam nominum sueticorum... catha- logus. M.fl. ordlistor o. likn.\n\n![text](103,454,403,512) i: Fd 2 och Fd 9"
+}

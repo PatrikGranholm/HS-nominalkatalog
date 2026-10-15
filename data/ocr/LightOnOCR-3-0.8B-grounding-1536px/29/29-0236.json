@@ -1,0 +1,16 @@
+{
+ "id": "29-0236",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,254,561,321) Lund, Helgeandshuset\n\n![text](24,367,983,488) Privilegier för Heiligen Geists Hospital uti Lund. Afskrifter af kungl. bref 1333-1668. Fol.\n\n![text](248,533,637,603) Engestr. B.IX.1.24."
+}

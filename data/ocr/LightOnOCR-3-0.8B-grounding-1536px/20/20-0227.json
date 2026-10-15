@@ -1,0 +1,16 @@
+{
+ "id": "20-0227",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](753,6,959,74) i: X. 583.\n\n![text](38,176,396,242) Horn, C F\n\n![text](39,293,939,474) Comment la forme d'un mobile modifie-t-elle la résistance qu'il éprouve dans un milieu.- 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0624",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](774,27,937,90) I.b. 29.\n\n![title](39,187,620,260) Billing, Lars Theodor\n\n![text](38,307,924,602) Acta biographica: \"Minnen och anteckningar af en gammal målare\"; -Studentbref m.m.; - Verser till B- 1877 af O.Wijkander och 1876 af E.Josephsson; - Bref till B- från Stäck m. fl. - Fol."
+}

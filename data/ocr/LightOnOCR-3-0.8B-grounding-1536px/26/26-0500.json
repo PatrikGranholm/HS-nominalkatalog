@@ -1,0 +1,16 @@
+{
+ "id": "26-0500",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](796,18,948,106) B. 174.\n\n![text](26,251,425,319) Landslagen\n\n![text](26,364,987,500) Kristoffers landslag. 296 bl. 4:o. - Schlyter, Uppl. XXXVII, K.11. XXXVIII."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0500",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](22,125,894,202) Cedersparre, Pehr (1691-1749) överste\n\n![text](19,230,997,418) Anhållan om resepass för skepparen Hinr. Frantzleben, båtsman Johan Kernow, matroserna Mats Jansson, Hans Jansson och Petter Lax 1736\n\n![text](74,468,369,527) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0206",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,34,938,99) I.a.3.\n\n![text](44,175,998,641) Adlerfelt, Carl Maximilian von Journal meiner Reise von Stockholm anno 1723.. nach S:t Petersburg, und anno 1724... nach Moscou...., darnach über Riga... nach Holstein. Orig. med kopparstick. Fol. 150 sid. Sammanb. m. Adlerfelt, C.M. Memoires de ma vie..... Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0511",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](451,33,983,102) i: Autogr. Adlerbeth, G.G.\n\n![text](25,237,501,324) [S t a e l , Mad<sup>me</sup> de]\n\n![text](24,357,983,437) Ett brev till Ma<sup>e</sup> de Stael från G.G. Adlerbeth.\n\n![text](705,803,876,879) 43 510"
+}

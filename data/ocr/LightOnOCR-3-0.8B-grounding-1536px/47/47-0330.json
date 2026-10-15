@@ -1,0 +1,16 @@
+{
+ "id": "47-0330",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](779,15,946,86) Vf. 212.\n\n![text](22,243,414,311) Thomée, G. H.\n\n![text](20,348,904,427) Resan till Drottningholm den 23 juni 1816.\n\n![text](709,794,881,869) 628 47"
+}

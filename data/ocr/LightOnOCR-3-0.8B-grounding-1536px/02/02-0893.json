@@ -1,0 +1,16 @@
+{
+ "id": "02-0893",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/893",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](46,224,357,296) [ A v e s t a ]\n\n![text](46,342,924,461) Se: Swab,A.: Berättelse om A. kronobruk, i: Rålamb. s. Fol. nr.143.\n\n![text](64,457,927,574) \": \" \" : En kort berättelse om A.Crono- Bruk... 1723. X.300.\n\n![text](64,570,929,688) \": \" \" : Berättelse om Fahlu grufva och Avesta bruk,1726. X.301.\n\n![text](66,687,968,816) \":Keventer,M.: Koppargårningen uti Avesta. X.286.\n\n![image](462,830,533,948) black circle with vertical line through center"
+}

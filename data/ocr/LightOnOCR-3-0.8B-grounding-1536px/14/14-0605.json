@@ -1,0 +1,16 @@
+{
+ "id": "14-0605",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](38,154,866,230) [F u n c k, Fredrik Jacob (1778-1864) lagman]\n\n![text](35,333,442,396) Meritförteckning 1807.\n\n![text](92,448,300,506) L 70:52:2:8"
+}

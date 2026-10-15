@@ -1,0 +1,16 @@
+{
+ "id": "11-0451",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,162,435,227) E i c h h o r n , C\n\n![text](40,271,837,393) Se: Apelblad ,J.: Anonymi et pseudonymi Sueciae. - = U:2-3."
+}

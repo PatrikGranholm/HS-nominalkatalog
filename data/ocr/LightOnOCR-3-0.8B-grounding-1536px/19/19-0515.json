@@ -1,0 +1,16 @@
+{
+ "id": "19-0515",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](746,11,881,77) L 55:61\n\n![text](30,148,768,217) H e s s e l g r e n, Kerstin (1872-1962)\n\n![text](30,269,951,387) Dagböcker m.m. Kopior av orig. i Gbg:s univ.-bibl. (\"Kvinnohistoriskt arkiv\")"
+}

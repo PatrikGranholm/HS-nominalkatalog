@@ -1,0 +1,16 @@
+{
+ "id": "42-0232",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](750,62,920,125) L 96:10:1\n\n![text](25,148,733,262) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](25,325,311,381) Noveller\n\n![text](25,412,991,527) Moränen, Skonerten Josefinas sällsamma resa, Kommin. Höjers anteckningar om mr Rundholm [tr. 1918]\n\n![text](25,556,217,611) Manuskript"
+}

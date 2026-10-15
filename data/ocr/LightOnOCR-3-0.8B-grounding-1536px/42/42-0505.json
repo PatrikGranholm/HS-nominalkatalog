@@ -1,0 +1,16 @@
+{
+ "id": "42-0505",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](777,17,946,101) $\\times$ A. 629.\n\n![text](27,242,457,307) \"Skevikarne\"\n\n![text](24,356,950,596) Handlingar rörande Schevikarne, innehållande bl.a. J.C. Cedersparres å deras uppsatta svar på prästen Granholms i Värmdö frågor. 1 vol. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0244",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](25,251,624,316) P e c h l i n , Carl Friedric\n\n![text](25,360,988,494) Ödmiukt memorial [om lagar och frihet], 28 dec. 1760.\n\n![text](190,533,761,605) Engestr. B.II.2.32.(N:o 21)."
+}

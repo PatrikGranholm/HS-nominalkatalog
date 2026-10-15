@@ -1,0 +1,16 @@
+{
+ "id": "27-0097",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,27,925,111) i: K. 47.\n\n![text](25,252,924,606) D v ä r g k u n g e n L a u r i n eller \"Om Thidrik af Bern\". Bl. 153$^v$ - 169$^r$ [Är ett utdrag ur Heinrich von Ofterdingens: \"König Laurin oder der kleine Rosengarten\"]"
+}

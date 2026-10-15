@@ -1,0 +1,16 @@
+{
+ "id": "52-0633",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/633",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](155,247,937,324) Östra & Västra Eds socknar, Kalmar län.\n\n![text](155,366,446,438) F.h.8. avd.33.\n\n![page_number](698,816,870,891) CC9 75"
+}

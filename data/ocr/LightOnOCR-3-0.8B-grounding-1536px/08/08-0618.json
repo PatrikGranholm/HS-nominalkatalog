@@ -1,0 +1,16 @@
+{
+ "id": "08-0618",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/618",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](696,62,851,130) Vp 11h:7\n\n![text](81,142,590,207) Cullemark, Gunilla\n\n![text](80,314,737,384) Luskokarna. [Duplic. pjäshäfte.]"
+}

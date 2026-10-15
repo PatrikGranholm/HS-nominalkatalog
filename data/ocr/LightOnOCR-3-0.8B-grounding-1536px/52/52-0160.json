@@ -1,0 +1,16 @@
+{
+ "id": "52-0160",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](157,184,572,274) Å socken, Österg. län.\n\n![text](159,309,449,381) F.h.7. avd.12.\n\n![text](692,818,864,897) 091 75"
+}

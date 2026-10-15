@@ -1,0 +1,16 @@
+{
+ "id": "02-0755",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/755",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](768,33,938,107) Vp.37 a.\n\n![title](38,214,312,280) Atalida\n\n![text](39,321,918,451) Atalida eller skönhetens triumf. Lyrisk balett ,dat.1814. - Ett konv. liten 4:0."
+}

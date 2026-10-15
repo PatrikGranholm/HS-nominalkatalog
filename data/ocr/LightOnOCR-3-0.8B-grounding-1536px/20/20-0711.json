@@ -1,0 +1,16 @@
+{
+ "id": "20-0711",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](46,124,732,192) [H ö g s t e n i u s, Zachris, dräng]\n\n![text](44,242,679,303) Frölich, David (1682-1748) överste\n\n![text](44,359,999,594) Anhållan om resepass för sig, hustrun Elisabet Pahl, jungfrun Brita Buuth, jungfrun Susanna Åberg, kocker Johan Menlös, drängarna Nils Åberg, Johan Söderbeck o. Zachris Högstenius, 1744\n\n![text](101,654,396,708) i: Autografsaml."
+}

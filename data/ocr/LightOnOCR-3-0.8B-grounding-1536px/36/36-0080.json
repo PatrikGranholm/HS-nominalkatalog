@@ -1,0 +1,16 @@
+{
+ "id": "36-0080",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](20,248,604,318) Piper, Sophi, f. Fersen\n\n![text](22,354,999,431) 4 bref till L.v. Engeström om H.A.v.Fersen.1810.\n\n![text](105,451,925,580) Se: [Fersen, H.A.] Samling af bref m.m.. Engestr. Osign. N:o 25."
+}

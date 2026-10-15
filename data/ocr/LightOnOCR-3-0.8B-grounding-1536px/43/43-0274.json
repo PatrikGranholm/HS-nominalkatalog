@@ -1,0 +1,16 @@
+{
+ "id": "43-0274",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](25,243,627,314) Spanska Amerika\n\n![text](27,357,992,480) Insurrectionen uti Spanska America. Fol. Sammelband. Mäst afskr.\n\n![text](209,521,681,600) Engestr. Osign. N:o 42.\n\n![text](705,801,877,877) $\\mathcal{E}27 \\quad \\mathcal{E}7$"
+}

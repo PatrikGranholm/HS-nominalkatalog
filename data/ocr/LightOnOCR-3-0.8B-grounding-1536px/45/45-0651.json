@@ -1,0 +1,16 @@
+{
+ "id": "45-0651",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/651",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](761,19,988,91) i: Vt. 128.\n\n![text](25,237,685,314) [S t r ö m b e r g , Johan Emil]\n\n![text](25,353,537,427) Verser vid hans död 1875.\n\n![page_number](703,801,875,879) 649 Sb"
+}

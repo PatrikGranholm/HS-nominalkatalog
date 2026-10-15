@@ -1,0 +1,16 @@
+{
+ "id": "42-0705",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](157,258,725,324) Skäfthammars socken, Ups. län.\n\n![text](155,369,442,439) F.h.2:119,130."
+}

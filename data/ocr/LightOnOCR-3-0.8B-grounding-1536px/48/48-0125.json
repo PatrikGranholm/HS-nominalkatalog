@@ -1,0 +1,16 @@
+{
+ "id": "48-0125",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](129,118,698,522) St. Trond, klostret i Ordinarium monasterii S. Trudonis inkl. graduale i Huseby 22 [A]\n\n![text](704,800,877,870) 48 124"
+}

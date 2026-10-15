@@ -1,0 +1,16 @@
+{
+ "id": "02-0330",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](759,12,898,77) L 55:38\n\n![text](41,157,999,272) Arbetsmarknadskommissionens utredningar\n\n![text](40,325,916,450) Handlingar och protokoll (i: Kerstin Hesselgren efterlämnade papper)"
+}

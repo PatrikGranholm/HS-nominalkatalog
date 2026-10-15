@@ -1,0 +1,16 @@
+{
+ "id": "08-0225",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](753,42,920,115) I.c. 13.\n\n![text](44,125,501,207) [C o l l i n , Anders]\n\n![text](42,248,881,375) Biografi öfver aflidne hof-bibliotekarien A- C- . - 4:0."
+}

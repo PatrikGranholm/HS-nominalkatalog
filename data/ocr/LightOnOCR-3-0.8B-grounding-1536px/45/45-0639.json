@@ -1,0 +1,16 @@
+{
+ "id": "45-0639",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,244,220,307) S t r ö m\n\n![text](28,354,926,421) Se: Hellman; \"I ungdomens dar den vise man,\"\n\n![page_number](705,801,875,879) 45 637"
+}

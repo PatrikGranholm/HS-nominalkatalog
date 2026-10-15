@@ -1,0 +1,16 @@
+{
+ "id": "35-0126",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](27,254,303,324) P a p i l i o\n\n![text](30,364,803,434) Handskrifven tidning i Mönsterås. Fol.\n\n![text](133,456,540,522) Se: Kjöhlström, P.G.\n\n![text](801,454,967,529) Vf. 131."
+}

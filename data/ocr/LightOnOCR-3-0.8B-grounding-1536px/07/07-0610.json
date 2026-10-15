@@ -1,0 +1,16 @@
+{
+ "id": "07-0610",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](816,29,946,106) R. 29.\n\n![text](46,154,500,227) C e l s e , Magnus von\n\n![text](44,269,944,397) Notitia literaria scriptorum historice Svio-Gothice. Tomus 1.- Fol."
+}

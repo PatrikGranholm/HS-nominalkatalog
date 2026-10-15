@@ -1,0 +1,16 @@
+{
+ "id": "09-0064",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.21,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](55,130,650,200) [Dahlepil, Beata g. Rast]\n\n![text](53,237,984,359) Budberg, Gotthard Vilhelm von (1644-1710) överste, vice guvernör\n\n![text](53,409,988,532) Resepass för Beata Dahlpijhl och Christina Kopping 1709\n\n![text](112,584,409,640) i: Autografsaml."
+}

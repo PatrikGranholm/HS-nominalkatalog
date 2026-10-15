@@ -1,0 +1,16 @@
+{
+ "id": "07-0412",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](782,57,938,122) Vf 238:7\n\n![text](60,167,822,283) Cederborgh, Fredric (1784-1835) författare\n\n![text](59,342,617,454) Manuskript till självbiografi. 27 bl. fol."
+}

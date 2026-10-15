@@ -1,0 +1,16 @@
+{
+ "id": "30-0240",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.51,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,249,429,322) Manderfelt\n\n![text](29,371,242,440) Se: Ingman"
+}

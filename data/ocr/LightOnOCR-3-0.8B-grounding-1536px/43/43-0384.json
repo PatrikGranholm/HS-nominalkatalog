@@ -1,0 +1,16 @@
+{
+ "id": "43-0384",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](57,108,764,181) [S p e n g l e r, Oswald (1880-1936) ]\n\n![text](55,342,730,457) E k, Emy, Excerpter och anteckningar i: L 147:142\n\n![text](707,804,879,879) $\\mathcal{E}\\mathcal{E}\\mathcal{C} \\quad \\mathcal{E}\\mathcal{b}$"
+}

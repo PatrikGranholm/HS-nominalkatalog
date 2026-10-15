@@ -1,0 +1,16 @@
+{
+ "id": "01-0592",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](135,101,461,151) Alkemistisk traktat\n\n![text](134,207,599,271) Italien, 1500-talets början\n\n![text](733,98,988,159) Til. lat. 3 [x]"
+}

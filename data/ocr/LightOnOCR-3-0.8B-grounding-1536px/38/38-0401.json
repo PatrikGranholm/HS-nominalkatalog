@@ -1,0 +1,16 @@
+{
+ "id": "38-0401",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,29,382,87) ROMANTIKEN\n\n![text](31,108,364,182) Anteckning [1971]\n\n![text](31,198,725,262) i: L 128:4 B – Olle Holmbergs papper"
+}

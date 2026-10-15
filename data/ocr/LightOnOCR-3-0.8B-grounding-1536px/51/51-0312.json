@@ -1,0 +1,16 @@
+{
+ "id": "51-0312",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,122,994,247) [Wrangel, Herman (1584-1643) riksråd, generalguvernör]\n\n![text](37,293,948,418) Fleming, Hans ( -1622) fästningsbyggare, arkitekt, bildhuggare\n\n![text](37,470,911,537) Löfte av Herman Wrangel att betala pengar, 1620\n\n![text](92,588,388,645) i: Autografsaml.\n\n![image](461,811,531,931) black circle with vertical gray line\n\n![text](700,798,872,872) LLE LS"
+}

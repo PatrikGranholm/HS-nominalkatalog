@@ -1,0 +1,16 @@
+{
+ "id": "34-0020",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,234,648,316) O l a i , Nicolaus [Övers.]\n\n![text](28,352,970,429) Se: Extract, ett kort. 1643. *A. 448."
+}

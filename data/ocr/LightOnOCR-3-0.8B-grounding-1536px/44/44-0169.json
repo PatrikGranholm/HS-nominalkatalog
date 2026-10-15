@@ -1,0 +1,16 @@
+{
+ "id": "44-0169",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/169",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](718,50,829,122) X 774\n\n![text](66,144,501,212) S t e n r i n g, Knut\n\n![text](64,234,883,307) Den kringgärdade lustgården. 1938. 1 bd.\n\n![text](711,793,883,870) 44 167"
+}

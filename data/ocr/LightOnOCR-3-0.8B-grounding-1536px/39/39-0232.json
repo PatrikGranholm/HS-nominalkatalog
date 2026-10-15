@@ -1,0 +1,16 @@
+{
+ "id": "39-0232",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,100,899,220) [R y d é n, Klas Värner (1878-1930) statsråd, generalkrigskommissarie]\n\n![text](45,271,903,444) Undén, Östen, Tal [på vers] vid statsminister Edéns middag [1919] med karakteristik av Rydén och de andra statsråden.\n\n![text](139,504,328,566) i: L 54:56"
+}

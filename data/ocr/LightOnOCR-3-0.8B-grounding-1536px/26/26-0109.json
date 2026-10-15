@@ -1,0 +1,16 @@
+{
+ "id": "26-0109",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](835,22,968,106) N. 39.\n\n![text](22,244,685,324) Lagergren, Johan Edvard\n\n![text](27,381,374,444) Småländsk ordbok."
+}

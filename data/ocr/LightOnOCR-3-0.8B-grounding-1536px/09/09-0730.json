@@ -1,0 +1,16 @@
+{
+ "id": "09-0730",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,251,992,331) Delavigne, Germain (1790-1868) fr. förf.\n\n![text](51,368,729,444) Muraren. [Övers. av F.A.Dahlgren]\n\n![text](95,458,748,528) Se: Scribe, A.E. & Delavigne, G.\n\n![text](762,511,931,575) L.13:4f."
+}

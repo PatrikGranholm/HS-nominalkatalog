@@ -1,0 +1,16 @@
+{
+ "id": "30-0364",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](25,250,381,317) Mariestad\n\n![text](27,362,779,435) Läroverkskataloger 1870-89, spr.term.\n\n![text](89,481,984,607) i: Läroverkskataloger insända af rektorerna. I. 132."
+}

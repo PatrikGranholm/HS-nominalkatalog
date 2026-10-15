@@ -1,0 +1,16 @@
+{
+ "id": "02-0303",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](35,150,822,240) [Apokryfiska böcker]\n\n![text](38,271,901,466) Om vår Herres Jesu Christi pina, död, uppståndelse och frödefulla himmelsfärd; i bref om, till och från Jesus m.m. - 8:0\n\n![text](264,561,675,635) = Engestr. B.X.1.84."
+}

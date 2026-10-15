@@ -1,0 +1,16 @@
+{
+ "id": "31-0561",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/561",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.25,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](640,54,868,109) L 178:1-100\n\n![text](87,161,927,280) M o l a n d e r , Harald (1858-1900) regissör, förf., övers.\n\n![text](87,276,990,393) Molander, Olof (1892-1966) regissör, teaterchef, fil dr\n\n![text](88,391,314,453) Övrig släkt\n\n![text](87,509,1000,684) Brev- och manuskriptsamling. Regiböcker, anteckningar, fotografier, biographica, tidningsurklipp, tryck m.m.\n\n![text](90,689,477,754) (Se realkatalogen!)"
+}

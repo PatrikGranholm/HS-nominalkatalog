@@ -1,0 +1,16 @@
+{
+ "id": "02-0032",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](742,0,977,79) Biogr.(Br.)\n\n![text](38,155,962,270) Anckarsvård, Michael Cosswa, (1742-1838)\n\n![text](40,324,984,501) Dictamen till försvar mot anklagelsen för hög- förräderi, dat. Fredricshof d. 1 April 1789. - 4:0. 3 sid. Afskrift."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0046",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](1,210,512,281) +[ C a l o n i u s, Mattias ]\n\n![text](35,392,937,509) Se: Svedelius, C.F., Utkast och materialier till lefnadsteckning öfver M. Calonius. J.c.l.\n\n![image](462,820,535,938) black circular stamp with vertical white stripe"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0522",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](50,112,907,227) [De Besche, Margareta Beata (1667-1749) f. Grundel]\n\n![text](50,266,983,331) Cronstedt, Jacob (1668-1751) landshövding, riksråd\n\n![text](50,386,944,501) Räkning till kammarherre Erland Broman, uppgjord på svärmodern Margareta Beata de Besches vägnar\n\n![text](107,559,405,612) i: Autografsaml."
+}

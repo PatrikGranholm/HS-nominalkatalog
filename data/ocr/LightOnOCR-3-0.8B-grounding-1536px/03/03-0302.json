@@ -1,0 +1,16 @@
+{
+ "id": "03-0302",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](788,36,938,113) Vp.111.\n\n![text](34,212,596,292) Bayard, J F A\n\n![text](39,324,957,401) Glacéhandskarne, komedi i 1 akt. - Fol. 60 s."
+}

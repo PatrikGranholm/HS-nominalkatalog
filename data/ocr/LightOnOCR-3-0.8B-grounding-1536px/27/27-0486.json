@@ -1,0 +1,16 @@
+{
+ "id": "27-0486",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](785,24,925,87) U 372 h\n\n![text](83,133,807,197) Lewenhaupt, Eugène (1849–1927)\n\n![text](83,248,922,424) Katalog över Claes de Frietzckys bibliotek på Säbylund, upprättad av Eugène Lewenhaupt (omkr 1900)"
+}

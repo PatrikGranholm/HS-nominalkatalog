@@ -1,0 +1,16 @@
+{
+ "id": "08-0224",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](764,25,935,99) Ep.C. 2.\n\n![text](39,183,451,249) Collin, Anders\n\n![text](38,290,894,420) Brev till dess vänner jämte en anteckning om Erik Tolstadius. Avskr. - 1 Vol. 4:0."
+}

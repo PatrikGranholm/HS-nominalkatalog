@@ -1,0 +1,16 @@
+{
+ "id": "36-0228",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,250,221,314) Polen\n\n![text](27,350,988,481) Loisnitii literæ et alia Polonica 1631-32. 4:o. Afskr. ur G. Benzelstiernas saml.\n\n![text](214,531,620,597) Engestr. C.XIII.1.9."
+}

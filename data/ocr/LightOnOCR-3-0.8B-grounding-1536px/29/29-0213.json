@@ -1,0 +1,16 @@
+{
+ "id": "29-0213",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](51,240,244,311) Luleå\n\n![text](51,361,629,419) H.allm.läroverkets bibliotek\n\n![text](114,474,996,652) Se: Läroverks- och landsbibliotek. Material och förarbeten t. betänkande 1923. U 87 b:8."
+}

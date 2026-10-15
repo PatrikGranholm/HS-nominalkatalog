@@ -1,0 +1,16 @@
+{
+ "id": "25-0111",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](840,25,992,103) U. 144.\n\n![text](27,251,711,324) Kungl. bibliotek\n\n![text](29,380,992,557) Förteckning över Likpredikningar och minnestalm.m. Skriven af vaktmästaren Flink i slutet av 1840-talet. 1 vol. folio."
+}

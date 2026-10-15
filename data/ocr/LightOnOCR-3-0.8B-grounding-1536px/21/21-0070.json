@@ -1,0 +1,16 @@
+{
+ "id": "21-0070",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](822,29,953,103) N. 54.\n\n![text](51,202,404,267) I h r e , Thomas\n\n![text](49,316,909,435) Syntaxis Latina in lingvam Svecanam versa. Handskrift från 1700-talet.-"
+}

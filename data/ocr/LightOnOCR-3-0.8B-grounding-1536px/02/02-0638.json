@@ -1,0 +1,16 @@
+{
+ "id": "02-0638",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/638",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](811,29,979,95) F.b. 15.\n\n![text](38,197,630,261) Aschaneus, Martin L.\n\n![text](38,307,998,542) Siggetuna olim R.S.metropolis. Stadzens heela omgang... närwarande tilståndh, förfarenhet ålder, häfd och grund. - Orig. 4:o. sid. (Ant. Ark. F.b.15)\n\n![text](40,538,999,656) Afskr. vidim. af A.A.v.Stjernman. 4:o. 24 sid.\n\n![text](281,644,835,710) i Rålamb. saml. 4:o. nr. 6."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0361",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](666,16,955,84) Kempes autogr.\n\n![text](55,237,836,362) S c h ö l d s t r ö m, Birger Fredrik (1840–1910) förf:a\n\n![text](53,407,831,474) Till Sw---rt. [Dikt.] 1890. 8:o. 1 bl."
+}

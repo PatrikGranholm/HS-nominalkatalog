@@ -1,0 +1,16 @@
+{
+ "id": "06-0514",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](770,39,938,110) * A.926.\n\n![text](38,162,637,227) Brocman, Nils Reinhold\n\n![text](39,274,921,401) Anteckningar till Rhyzelius, Monasteriologia Sviogothica...1740. - 8:o. Interfol. ex."
+}

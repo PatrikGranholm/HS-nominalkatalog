@@ -1,0 +1,16 @@
+{
+ "id": "45-0604",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,18,968,92) I. a. 18.\n\n![text](28,246,563,313) S t r å l e , Gustaf Holdo\n\n![text](27,357,931,482) Utkast till en biografi öfver hofrådet Johan Archenholtz. Koncept m.m. Fol.\n\n![page_number](701,804,872,882) 45 602"
+}

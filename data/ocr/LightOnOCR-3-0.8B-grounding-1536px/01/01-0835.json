@@ -1,0 +1,16 @@
+{
+ "id": "01-0835",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/835",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](805,31,955,92) X.805:1\n\n![text](50,242,897,311) Amiralitets-collegium\n\n![text](51,357,938,482) Förteckning på Amiral.Collegii praesidenter och bisittare 1720-65. (sid.107-9)\n\n![text](255,530,914,654) i : Klercker,C.N. af.: Anteckningar om Svenska Flottan."
+}

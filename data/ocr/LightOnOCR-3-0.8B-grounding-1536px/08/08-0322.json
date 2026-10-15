@@ -1,0 +1,16 @@
+{
+ "id": "08-0322",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![title](46,158,401,224) Convivium\n\n![text](48,266,964,392) corporis Christi, Acta 1393-1530. - Hög Fol. Se: Helga lekama gille."
+}

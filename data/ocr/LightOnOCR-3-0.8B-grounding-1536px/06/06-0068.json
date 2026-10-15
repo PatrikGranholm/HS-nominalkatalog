@@ -1,0 +1,16 @@
+{
+ "id": "06-0068",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](742,64,981,140) i: M. 37:1.α.\n\n![text](44,170,537,247) [Brandalsund]\n\n![text](42,288,988,474) Om ett jordfall...på Brandalsunds ägor i Öfver Jerna socken och Södermanland. - 4:0. 9 sid. Afskrift."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0421",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](22,242,462,317) Söderköping\n\n![text](22,357,999,482) Bref från kaplanen till riksföreståndaren. U.å. 1 blad. 4:o. Afskr. Orig. chart. in R.Arch.Hafn.\n\n![text](128,526,985,596) i: Brocmans samlingar. 6. M. 10.\n\n![text](707,801,880,875) 617 97"
+}

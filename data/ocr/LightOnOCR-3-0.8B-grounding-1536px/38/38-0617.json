@@ -1,0 +1,16 @@
+{
+ "id": "38-0617",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](787,58,920,132) R 48:1\n\n![text](75,229,978,309) [Rousseau, Jean Jacques] (1712–1778)\n\n![text](75,357,259,423) Lamm, M.,\n\n![text](74,464,918,532) Rousseau och Rousseaismen. Föreläsningar\n\n![text](74,577,179,651) 1923."
+}

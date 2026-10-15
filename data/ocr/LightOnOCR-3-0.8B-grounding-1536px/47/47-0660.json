@@ -1,0 +1,16 @@
+{
+ "id": "47-0660",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/660",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](50,77,327,159) TORARULLE\n\n![list](55,254,964,361)\n- TORARULLE → ESTERS BOK, DEP. 308\n\n![list](55,408,968,607)\n- TORARULLE → MED SILVER- STAVAR, DEP. 317\n\n![page_number](707,801,880,872) 659 47"
+}

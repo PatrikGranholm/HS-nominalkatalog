@@ -1,0 +1,16 @@
+{
+ "id": "47-0273",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](81,144,600,209) Thesleff, Arthur (1871-1920)\n\n![text](81,261,531,322) Anteckningar om zigenare\n\n![text](194,347,364,404) i: L 11:4\n\n![page_number](703,807,875,887) 272 47"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0239",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](757,17,907,92) B. 373.\n\n![text](48,171,583,247) C o l l i n g , Lars Johan\n\n![text](48,288,701,357) Föreläsningar öfwer jordabalken."
+}

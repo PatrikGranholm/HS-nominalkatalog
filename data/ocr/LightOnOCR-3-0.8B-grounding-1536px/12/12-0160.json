@@ -1,0 +1,16 @@
+{
+ "id": "12-0160",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](646,41,981,112) Ep. Z 1 a: 23-39\n\n![text](53,234,999,306) Enbloom, Lars Gustaf (1793-1841) förvaltare\n\n![text](55,351,911,471) Almanackor med anteckningar, 1821-25, 1827, 1829-32, 1834-39. 16 st."
+}

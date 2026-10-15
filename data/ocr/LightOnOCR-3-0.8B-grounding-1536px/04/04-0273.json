@@ -1,0 +1,16 @@
+{
+ "id": "04-0273",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,61,85,128) 1.\n\n![text](46,144,401,207) Bergsbruk\n\n![text](46,254,942,376) Se: Bergskollegium., Underålig berättelse... 1773. X.331.\n\n![text](64,391,881,512) \": Bergverk., Om rikets bergverk...1600-1700-t. X.327.\n\n![text](64,524,966,649) \": Bergverk., Om rikets bergverk...mitten af 1700-t. X.291.\n\n![text](64,657,901,781) \": Bergverk. Strödda uppsatser från 1600-1700-t. X.333.\n\n![text](620,751,778,821) (Forts.)"
+}

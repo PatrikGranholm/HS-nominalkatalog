@@ -1,0 +1,16 @@
+{
+ "id": "34-0013",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  999
+ ],
+ "text": "![header](838,15,970,86) N. 91.\n\n![title](18,183,588,292) $\\delta$ láf s o n , Gudmundur\n\n![text](25,324,999,487) Egenhändiga anteckningar i ett ex. av Hårianus Junius, Nomenclator omnium rerum proprio nomina septem linguis explicata indicans. Francof.1611."
+}

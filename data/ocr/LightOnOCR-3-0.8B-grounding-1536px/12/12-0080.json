@@ -1,0 +1,16 @@
+{
+ "id": "12-0080",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](71,117,879,271) [E l k a n, Sophie, f. Salomon (1853-1921)] författarinna\n\n![text](90,327,301,385) Biographica\n\n![text](91,458,264,521) i: L 84:9"
+}

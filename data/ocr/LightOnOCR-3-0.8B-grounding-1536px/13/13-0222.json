@@ -1,0 +1,16 @@
+{
+ "id": "13-0222",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,157,438,234) [ F a r s o t e r ]\n\n![text](42,280,924,469) Se: Engström, P.: Berättelse om de uti Stora Kopparbergs län gängse smittosamma farsoter 1773. - 2 bl. = X. 12.\n\n![text](59,488,979,612) \": Reuterholm, N. E-n.: Kungl. Förordningar om farsot... 1712-1752. - 1 Vol. 4:0. = X. 21."
+}

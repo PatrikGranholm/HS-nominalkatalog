@@ -1,0 +1,16 @@
+{
+ "id": "09-0609",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](30,118,904,238) De la Gardie, Axel Gabriel (1772-1838) överste, landshövding\n\n![text](34,297,297,361) Autograf, 1808\n\n![text](89,416,387,474) i: Autografsaml."
+}

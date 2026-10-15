@@ -1,0 +1,16 @@
+{
+ "id": "08-0603",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](84,133,535,195) Crusius, Philippus\n\n![text](84,246,979,361) Nachricht wie die Russische Handlung von Archangel nach Reval könne gezogen werden.\n\n![text](83,418,981,531) Förkommen. Handskriften utlånades till UB i Kiev 1912 och har sedan ej kunnat återfås."
+}

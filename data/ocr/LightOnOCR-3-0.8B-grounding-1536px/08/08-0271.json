@@ -1,0 +1,16 @@
+{
+ "id": "08-0271",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](48,131,542,202) Columbus, Samuel\n\n![text](48,242,994,367) Skämte book rörande Stjernhjelm. [Utdrag ur encod.Lincop.]\n\n![text](148,361,999,487) i: Hammarsköld, L., Efterlämnade handskrifter. III. - 4:0. - Vf.112:3."
+}

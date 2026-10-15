@@ -1,0 +1,16 @@
+{
+ "id": "32-0468",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](744,32,970,106) i: Vf. 159.\n\n![text](27,251,568,317) Nicander, K A\n\n![text](29,354,992,431) Stern. Gedicht. Övers. av N. efter Tegnér. 4 s."
+}

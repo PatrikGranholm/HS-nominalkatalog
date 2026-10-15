@@ -1,0 +1,16 @@
+{
+ "id": "23-0209",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](16,33,955,137) 2. Dep.166:1-2. Kempes autogr.\n\n![text](40,266,650,326) Bernhard Kempes autograf- och.....\n\n![text](79,352,609,411) 3-4. Kart- och planschavd.\n\n![list](98,407,831,474)\n3. Handteckningssamlingen; 2 reg.bd.\n\n![list](101,466,411,526)\n4. Skissböcker.\n\n![list](99,523,446,585)\n5. Herbarium m.m.\n\n![image](467,809,538,931) black circular stamp with vertical white line"
+}

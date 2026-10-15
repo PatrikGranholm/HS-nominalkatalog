@@ -1,0 +1,16 @@
+{
+ "id": "09-0514",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](90,92,399,147) Bedoire, Jan de\n\n![text](90,202,479,256) Sköldebrev 6/5 1777\n\n![text](90,312,741,372) i: Sköldebrevssamlingen, skåp 1."
+}

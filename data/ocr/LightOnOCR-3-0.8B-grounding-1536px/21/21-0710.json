@@ -1,0 +1,16 @@
+{
+ "id": "21-0710",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/710",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](816,24,944,96) T. 19.\n\n![text](83,183,744,258) Josephson, Ludvig Oskar\n\n![text](42,298,962,428) Kristiania teater. Handskrivet och tidningsurklipp.- Fol. 1 Portf."
+}

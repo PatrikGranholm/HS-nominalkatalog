@@ -1,0 +1,16 @@
+{
+ "id": "06-0681",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/681",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](775,29,931,103) Ib 68:1\n\n![text](57,140,920,212) Brunius, Carl Georg (1792–1859)\n\n![text](58,257,887,377) Levnadsteckning, författad av honom själv efter 75 år. 1 bd."
+}

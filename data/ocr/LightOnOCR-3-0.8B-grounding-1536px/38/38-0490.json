@@ -1,0 +1,16 @@
+{
+ "id": "38-0490",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](762,56,931,134) I. r. 9.\n\n![text](27,257,999,464) [R o s e n b l a d , Mathias (1758-1847), Grefve Just.st.min.] Kungabref och fullmakter för M- R- Orig. Fol."
+}

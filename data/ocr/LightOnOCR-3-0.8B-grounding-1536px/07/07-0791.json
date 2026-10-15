@@ -1,0 +1,16 @@
+{
+ "id": "07-0791",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/791",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](618,48,922,124) Vp 11e:1975/76:5\n\n![text](66,168,511,282) C h u r c h i l l, Caryl förf.\n\n![text](65,337,900,401) Ägare. Övers.: Cecilia Önfelt. 2:a versionen.\n\n![text](68,534,998,610) Pjäshäfte Stadsteatern spelåret 1975/76. [Duplic.]\n\n![image](467,814,538,941) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0523",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](26,242,524,311) Kronberg, Julius\n\n![text](29,361,342,427) Blyertsteckning\n\n![text](194,471,990,541) i: Eichhorn, Konsthist. saml. 5. I.15."
+}

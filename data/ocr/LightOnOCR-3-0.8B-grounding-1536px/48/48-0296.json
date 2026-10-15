@@ -1,0 +1,16 @@
+{
+ "id": "48-0296",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/296",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](768,33,903,103) H t 10\n\n![text](57,231,700,302) Törnbloom, Anders (1878-\n\n![text](58,349,977,416) Släkten Törneblom (Törnbloom). 1932. 1 bd.Fol.\n\n![text](180,470,879,597) 1 duplic.ex. med något ändrad text är bifogat.\n\n![page_number](700,803,872,883) 562 87"
+}

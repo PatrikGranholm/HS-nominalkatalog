@@ -1,0 +1,16 @@
+{
+ "id": "11-0593",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](207,230,803,307) Ekebyborna socken, Österg. län.\n\n![text](207,343,374,417) F.1.9:3."
+}

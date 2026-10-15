@@ -1,0 +1,16 @@
+{
+ "id": "42-0075",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](22,220,746,324) Sigurðarrímur fóts\n\n![text](25,353,594,434) Sigurd fots saga [i utdrag].\n\n![text](144,464,718,548) Engestr. B.III.1.19.(N:o 4)."
+}

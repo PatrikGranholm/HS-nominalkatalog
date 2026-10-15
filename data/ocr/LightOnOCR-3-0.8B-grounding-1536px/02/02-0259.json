@@ -1,0 +1,16 @@
+{
+ "id": "02-0259",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,219,505,287) Anteckningar\n\n![text](27,329,912,464) Åtskilliga chronologiska anteckningar ifrån 1500-1551.\n\n![text](231,498,762,572) Engestr. B.III.1.5.(nr 6)."
+}

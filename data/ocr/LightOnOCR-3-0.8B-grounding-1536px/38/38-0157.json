@@ -1,0 +1,16 @@
+{
+ "id": "38-0157",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,237,946,324) Riksdagarna 1723, 27, 34, 39, 41.\n\n![text](27,364,987,491) Se: Spens, Axel, Anföranden vid riksdagarna ... *D. 897."
+}

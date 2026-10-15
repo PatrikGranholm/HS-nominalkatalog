@@ -1,0 +1,16 @@
+{
+ "id": "23-0315",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](607,31,960,148) i: Ellen Keys saml. 76\n\n![text](78,197,914,267) K e y, Sophie Ottiliana, f. Posse (1824-1884)\n\n![text](80,324,304,384) Dagbok 1848."
+}

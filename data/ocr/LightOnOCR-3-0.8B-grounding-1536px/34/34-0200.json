@@ -1,0 +1,16 @@
+{
+ "id": "34-0200",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](164,257,694,317) Orkesta socken, Sthlms län.\n\n![text](162,364,925,487) F.m.18 n:o 23 (\"Ättebacken på Wartuna Skatteägor\").\n\n![text](390,497,816,568) 24. d:o kopparstick.\n\n![text](164,607,511,679) F.h.3 bl.104-108."
+}

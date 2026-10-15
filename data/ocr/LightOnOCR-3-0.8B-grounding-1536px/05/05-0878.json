@@ -1,0 +1,16 @@
+{
+ "id": "05-0878",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/878",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](761,48,942,114) L.17:5 c\n\n![text](29,262,444,333) Bouts rimés\n\n![text](29,374,966,511) Bouts rimés m.m. [frân] 1880-talet. Lit.8:o. 1 hft."
+}

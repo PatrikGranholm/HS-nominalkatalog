@@ -1,0 +1,16 @@
+{
+ "id": "14-0209",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,157,661,227) Fredrik VII av Danmark\n\n![text](40,270,921,401) Se: Bock: Kong Frederik den Syvendes sidste Dage. - = K. 76."
+}

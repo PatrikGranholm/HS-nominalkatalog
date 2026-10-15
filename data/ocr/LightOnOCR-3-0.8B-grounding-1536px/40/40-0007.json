@@ -1,0 +1,16 @@
+{
+ "id": "40-0007",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,236,688,316) [S a b e l s t r ö m , släkten]\n\n![text](29,357,988,481) Se: Wijkström, F., Genealogiska utredningar. H. 31 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0616",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](575,77,879,145) Vp 11e:1982/83:9\n\n![text](57,188,857,258) Shakespeare, William (1564–1616)\n\n![text](57,309,318,370) Rosornas krig.\n\n![text](56,590,985,715) Pjäshäfte Stockholms Stadsteater spelåret 1982/83. [Duplic.]"
+}

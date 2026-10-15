@@ -1,0 +1,16 @@
+{
+ "id": "52-0643",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](148,191,720,262) Överjärna socken, Sthlms län.\n\n![text](144,301,435,379) F.h.6. avd.45.\n\n![text](146,423,312,490) F.1.9:2.\n\n![page_number](694,808,866,886) 52 643"
+}

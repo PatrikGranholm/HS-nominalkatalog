@@ -1,0 +1,16 @@
+{
+ "id": "20-0141",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,19,924,90) X. 568.\n\n![text](44,164,560,227) Holmstedt, Johan\n\n![text](44,277,985,451) De mechanica vel Scientia statica eller Driftkonsten. Hennickehammar d.17 Febr.1763. - Fol."
+}

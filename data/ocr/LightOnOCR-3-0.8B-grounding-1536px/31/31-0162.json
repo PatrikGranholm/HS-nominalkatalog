@@ -1,0 +1,16 @@
+{
+ "id": "31-0162",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](796,22,944,96) X. 937.\n\n![text](25,241,964,317) M e n t , Bartolemaus (President i Landskrona)\n\n![text](25,350,999,432) Grüner Commercien Zweig. Orig. 1673. 1 vol. 4:o.\n\n![text](90,476,942,543) Smb.m. Beschreibung der Stadt Lands-Crona."
+}

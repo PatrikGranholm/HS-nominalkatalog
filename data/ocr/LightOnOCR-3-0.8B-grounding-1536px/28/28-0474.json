@@ -1,0 +1,16 @@
+{
+ "id": "28-0474",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](16,218,344,281) + Lindlöf, S\n\n![text](63,392,607,458) Se: Böhme, J., Psychologia vera ...\n\n![text](631,327,788,414) A.632 a."
+}

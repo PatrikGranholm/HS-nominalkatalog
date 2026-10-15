@@ -1,0 +1,16 @@
+{
+ "id": "48-0245",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](605,11,911,81) Vp 11e:1988/89:9\n\n![text](51,130,353,190) T w a i n , Mark\n\n![text](50,242,907,304) Se: Norgård, Dag. HUCKLEBERRY FINN. Pjäshäfte.\n\n![text](712,798,885,876) 48 244"
+}

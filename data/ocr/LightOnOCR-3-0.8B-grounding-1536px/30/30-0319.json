@@ -1,0 +1,16 @@
+{
+ "id": "30-0319",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](46,106,221,160) Manus\n\n![text](50,207,624,271) och föredrag av andra personer.\n\n![text](103,319,845,442) Ahnlund, N., Excerpter och anteckningar. 1 portf.\n\n![text](658,427,812,491) L 69:187"
+}

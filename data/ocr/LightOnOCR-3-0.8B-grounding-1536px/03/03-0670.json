@@ -1,0 +1,16 @@
+{
+ "id": "03-0670",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/670",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,218,537,287) Benzelius, Nils\n\n![text](40,336,471,401) Se: Benzelstierna, N."
+}

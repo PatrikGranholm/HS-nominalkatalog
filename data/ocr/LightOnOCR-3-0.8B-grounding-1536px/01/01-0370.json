@@ -1,0 +1,16 @@
+{
+ "id": "01-0370",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](84,135,905,246) A f z e l i u s, Johan Arvid von (1790-1845) generalkonsul\n\n![text](87,304,962,422) \"Sång i anledning af Hans Kongl Höghet Arffurstens Carl Ludvig Eugenès födelse\", 1826\n\n![text](143,480,440,534) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0759",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/759",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](835,41,946,116) K.90.\n\n![text](40,214,537,287) Atlas Danois.\n\n![text](42,330,311,398) T. 1. - Fol."
+}

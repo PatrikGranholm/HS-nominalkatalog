@@ -1,0 +1,16 @@
+{
+ "id": "43-0391",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,142,423,206) Sperber, Alice\n\n![text](808,134,924,211) (Wien)\n\n![text](42,252,601,322) Das Sternenmädchen. [En saga].\n\n![text](118,369,717,439) i: L 41:63 (Sperber, A., s. 239)\n\n![text](709,796,882,874) 063 43"
+}

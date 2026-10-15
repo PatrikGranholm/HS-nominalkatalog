@@ -1,0 +1,16 @@
+{
+ "id": "15-0382",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](31,210,467,277) Georgi, Johannes\n\n![text](31,318,955,442) Ehn lithen underwisningh full medh the papis- ters Wilfarelse ..."
+}

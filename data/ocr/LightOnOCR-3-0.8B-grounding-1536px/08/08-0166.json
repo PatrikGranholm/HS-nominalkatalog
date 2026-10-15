@@ -1,0 +1,16 @@
+{
+ "id": "08-0166",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](138,118,672,183) Coldinu-Orden.\n\n![text](140,281,779,357) Subskriptionslista d. 30/4 1825\n\n![text](142,402,979,470) se Klerckers genealog. samling: Forssell."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0045",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](25,251,301,321) Sacklén\n\n![text](27,362,996,492) Sveriges Apotekare- och Läkarehistorier. Ytterligare register.\n\n![text](129,509,477,575) Se: Wedberg, J.O.\n\n![list](801,493,990,571)\nI. 77:44."
+}

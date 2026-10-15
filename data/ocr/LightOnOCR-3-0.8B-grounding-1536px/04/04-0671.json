@@ -1,0 +1,16 @@
+{
+ "id": "04-0671",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/671",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](837,18,970,90) A. 90.\n\n![text](44,181,396,249) Birgitta.\n\n![text](44,287,946,414) Quindecem orationes på tyska jämte flera andra böner. - Perg. 1 Vol. 8:0."
+}

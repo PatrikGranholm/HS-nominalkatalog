@@ -1,0 +1,16 @@
+{
+ "id": "38-0196",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](727,15,996,103) *D. 948: 1-3.\n\n![text](25,237,907,424) Riksdags-Memoraler och skrifter för åren 1760, 1761 och 1762."
+}

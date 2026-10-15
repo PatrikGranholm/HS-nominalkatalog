@@ -1,0 +1,16 @@
+{
+ "id": "44-0502",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.12,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](168,240,372,299) Stockholm.\n\n![text](166,352,533,414) Riddarholmskyrkan.\n\n![text](164,464,737,534) Gravinskriptioner och vapen.\n\n![text](162,574,983,651) F.b.2. sid.7 v; 11 r - 21 r;29 r - 35 v;\n\n![text](307,685,514,766) 81 r - 83.\n\n![image](463,801,534,927) black circular mark with vertical stripe\n\n![text](714,801,885,876) 66b bb"
+}

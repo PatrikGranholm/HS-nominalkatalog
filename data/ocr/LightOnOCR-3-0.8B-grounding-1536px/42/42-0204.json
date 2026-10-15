@@ -1,0 +1,16 @@
+{
+ "id": "42-0204",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](666,74,803,142) L 96:24\n\n![text](53,157,762,272) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](54,333,984,454) Andromedatur och retur. Roman. [Tr.1964]\n\n![text](57,477,209,537) 399 blad\n\n![text](54,618,818,679) Ofullst. manuskript, 2/3 av kap. I fattas"
+}

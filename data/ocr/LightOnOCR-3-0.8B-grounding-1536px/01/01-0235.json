@@ -1,0 +1,16 @@
+{
+ "id": "01-0235",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](716,25,859,87) I.a. 7.\n\n![text](40,170,860,249) Adlersparre, Axel (1763-1868)\n\n![text](42,285,903,537) Förklaring till .... Göta Hofrätt år 1800, rörande hans förhållande såsom ledamot af Riksens Ständer ; jämte yttrande \"till protokollet\" d. 11 Aug. 1800. Afskr. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0662",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](757,52,944,122) I. m. 22.\n\n![text](11,244,664,321) [Momma, boktryckarsläkten]\n\n![text](9,376,618,493) Handlingar rörande Momma. Fol. Aflämmade från Riksbanken."
+}

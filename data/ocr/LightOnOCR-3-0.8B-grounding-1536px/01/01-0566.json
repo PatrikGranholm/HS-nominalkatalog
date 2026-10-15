@@ -1,0 +1,16 @@
+{
+ "id": "01-0566",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,29,900,99) Vo. 2.\n\n![text](25,203,720,269) Alexandrinerorden.\n\n![text](25,314,885,503) Namnrulla på den Stora Alexandriner Ordens ledamöter. År 1802 & 1803. 1 hft. 8:0, inom pappersskivor."
+}

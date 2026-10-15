@@ -1,0 +1,16 @@
+{
+ "id": "06-0363",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](737,29,924,99) * D. 319.\n\n![text](47,172,481,234) Brenner, Elias\n\n![text](47,283,908,517) Kort förteckning uppå de namnkunnigaste pestilentz tijder i Sverige...Sträcker sig från 1315 till 1711. - 1 Vol. Fol. Katonerad.\n\n![text](166,545,904,667) — Annat exempl. i: D.24 — Annat exempl. = Engestr. B.VIII.2.9."
+}

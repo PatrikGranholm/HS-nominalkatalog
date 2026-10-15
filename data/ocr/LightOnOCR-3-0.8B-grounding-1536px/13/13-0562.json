@@ -1,0 +1,16 @@
+{
+ "id": "13-0562",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,137,499,216) Flemming, Hans\n\n![text](44,254,922,391) Biograf. handl. i: Eichhorn: Konsthist.saml.2. = I.15."
+}

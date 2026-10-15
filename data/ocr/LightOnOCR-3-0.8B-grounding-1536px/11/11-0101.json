@@ -1,0 +1,16 @@
+{
+ "id": "11-0101",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,185,622,262) E d e n b e r g boksamling\n\n![text](42,299,983,376) Se: Förteckningar... Edenbergs boksamlingar...\n\n![text](185,421,592,483) = Engestr. C.VI.1.7."
+}

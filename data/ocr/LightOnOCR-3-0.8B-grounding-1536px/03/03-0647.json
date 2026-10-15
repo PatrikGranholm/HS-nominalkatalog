@@ -1,0 +1,16 @@
+{
+ "id": "03-0647",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/647",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,193,999,333) Benzelius, Eric, & Aurivillius, Magnus\n\n![text](27,304,972,448) Memorial uppläst i preteståndet 16 april 1739 ang. \"politiska måhls rörande i predikningar\".\n\n![text](188,483,720,557) Engestr. B.IV.1.8.(nr 52)."
+}

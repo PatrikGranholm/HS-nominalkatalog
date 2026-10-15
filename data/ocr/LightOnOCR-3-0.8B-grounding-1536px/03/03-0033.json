@@ -1,0 +1,16 @@
+{
+ "id": "03-0033",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](757,56,925,128) * B.474.\n\n![text](44,231,419,293) Bager, Haquin\n\n![text](42,339,946,574) Handlingar i revisionssaken emellan handelsmannen H. Bager å ena samt handelsfiskalen Eric Wred å andra sidan, ömsom kärande och svarande.-1770-talet."
+}

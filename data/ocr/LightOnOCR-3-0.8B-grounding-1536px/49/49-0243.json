@@ -1,0 +1,16 @@
+{
+ "id": "49-0243",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,240,707,312) Wallander, Josef Wilhelm\n\n![text](22,351,988,427) Se: Scrap-book ... 3 vol. S. 57,58,59.\n\n![text](705,800,875,871) 897 67"
+}

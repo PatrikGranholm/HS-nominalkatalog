@@ -1,0 +1,16 @@
+{
+ "id": "21-0370",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](775,13,925,92) I. j. 2.\n\n![text](42,207,985,442) Jenssen, Mårten ( ) Rådman Almanachsanteckningar 1679-85, 87-1703.- Orig. 12:0."
+}

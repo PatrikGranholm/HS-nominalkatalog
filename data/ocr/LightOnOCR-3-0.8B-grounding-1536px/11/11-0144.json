@@ -1,0 +1,16 @@
+{
+ "id": "11-0144",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/144",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](85,177,810,239) Edshammar, Lena sn, Uppsala län\n\n![text](86,292,958,464) Se: Jacobsson, N. v., Anteckningar om Edshammar från 1814, dat. 14 sept. 1820. l s. i: I j 12:18"
+}

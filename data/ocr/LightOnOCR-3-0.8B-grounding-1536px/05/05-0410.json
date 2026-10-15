@@ -1,0 +1,16 @@
+{
+ "id": "05-0410",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](772,10,961,84) * D. 315.\n\n![text](41,177,453,248) Blomgren, J.\n\n![text](42,282,992,361) Krigarspegel för Svenska soldaten. - Orig. Fol."
+}

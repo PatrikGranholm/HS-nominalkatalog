@@ -1,0 +1,16 @@
+{
+ "id": "09-0715",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/715",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](1,200,550,270) +[ Deland, Pierre Joseph ]\n\n![text](37,374,888,437) Se: Josephson, L., Pierre Deland vid Kgl. teatern.\n\n![text](803,429,898,620) Broy. Sv. Pfs."
+}

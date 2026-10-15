@@ -1,0 +1,16 @@
+{
+ "id": "45-0917",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/917",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,244,446,314) Svanbeck, A\n\n![text](27,354,538,429) Se: Lidbeck, A., Ästetik.\n\n![list](838,354,968,436)\nP. 59.\n\n![text](711,794,883,874) 45 914"
+}

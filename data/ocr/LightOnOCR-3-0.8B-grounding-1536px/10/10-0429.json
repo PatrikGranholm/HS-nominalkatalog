@@ -1,0 +1,16 @@
+{
+ "id": "10-0429",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](36,131,985,202) Dybeek, Richard (1811-1877) fornforskare, red.\n\n![text](37,247,709,310) Anmälan av givandet av konsert, 1868\n\n![text](92,364,390,419) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0402",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,166,490,232) Erichson, Joh.\n\n![text](40,281,979,459) Einige nachricht von dem Deutschen Lyceo und dessen Lehren. Afskr. af tryck med tillägg. 4:0. 30 s.\n\n![text](144,453,964,574) i: Tilas: Svenska topografiska samlingar 1.- 4:0. = M. 23."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0067",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/67",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](170,257,338,324) Sigtuna.\n\n![text](170,370,952,434) Antiquitatis uti S:te Oloffs soken uti\n\n![text](170,484,496,547) Siggetuna Stadh.\n\n![text](168,594,496,664) F.b.12. sid. 53."
+}

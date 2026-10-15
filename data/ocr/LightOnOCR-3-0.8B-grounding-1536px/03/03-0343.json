@@ -1,0 +1,16 @@
+{
+ "id": "03-0343",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.62,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](38,272,999,452) Beckman, Ernst Johan, f.1850. d.i Amerikas Förenta stater, politiker, tidningsman.\n\n![text](38,449,980,685) E. Beckmans efterlämnade papper, som tidigare uppgivits skola skänkas till Kungl.Biblioteket har sedermera överlämnats till Uppsala Universitetsbibliotek.\n\n![text](224,677,792,744) UUB:s årsberättelse 1940/41."
+}

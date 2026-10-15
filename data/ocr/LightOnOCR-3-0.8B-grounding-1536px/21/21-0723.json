@@ -1,0 +1,16 @@
+{
+ "id": "21-0723",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](35,196,531,267) Josephus, Flavius\n\n![text](35,341,938,494) Antiquitatum Hebraicarum libri 20, latine. - De bello iudaico libri 8, latine.\n\n![text](112,517,951,700) I: A. 148, bl. 118$^a$, sp. 2 - bl. 178$^b$; bl. 178$^b$, sp. 1 - 200$^b$."
+}

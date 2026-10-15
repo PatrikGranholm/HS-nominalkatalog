@@ -1,0 +1,16 @@
+{
+ "id": "39-0304",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.64,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](153,254,481,327) Rågberga socken.\n\n![text](154,372,405,441) Se: Rogberga"
+}

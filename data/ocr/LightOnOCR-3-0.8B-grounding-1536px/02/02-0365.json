@@ -1,0 +1,16 @@
+{
+ "id": "02-0365",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](792,25,940,94) S.30 a.\n\n![text](38,198,698,264) Architecture civile\n\n![text](38,308,999,494) L'Architecture civile ( Handbok i byggnadskonsten med teckningar m.m. ) - 4:0, halvfranskt band."
+}

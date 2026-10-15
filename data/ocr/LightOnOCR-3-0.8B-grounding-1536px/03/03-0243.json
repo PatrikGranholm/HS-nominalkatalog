@@ -1,0 +1,16 @@
+{
+ "id": "03-0243",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.07,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](44,219,520,300) [ Barn staple ]\n\n![text](43,339,761,414) Se: Ehrensvärd, C.A.: Resejournaler."
+}

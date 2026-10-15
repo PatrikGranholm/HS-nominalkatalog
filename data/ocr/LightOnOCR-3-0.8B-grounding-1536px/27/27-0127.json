@@ -1,0 +1,16 @@
+{
+ "id": "27-0127",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,237,427,319) \" L e a \" [pseud.]\n\n![text](29,356,579,427) Se: Wettergrund, Josephine."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0632",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/632",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](48,170,357,236) Jordanes\n\n![text](44,281,988,518) Uppgiften att i Kungl. biblioteket i Stockholm skulle finnas en Jordanes handskrift är felaktig.- (Jfr. Mon. Germ. hist. Auct. ant. T.5, P. 1)."
+}

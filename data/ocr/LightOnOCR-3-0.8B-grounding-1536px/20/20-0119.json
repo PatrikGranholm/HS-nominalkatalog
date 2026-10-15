@@ -1,0 +1,16 @@
+{
+ "id": "20-0119",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](714,34,868,116) B 414 i\n\n![text](56,214,944,292) Holmbergsson, Johan (1764–1842)\n\n![text](57,324,907,457) Giftermålsbalken. Kollegieanteckningar av Carl Hoffman. 1834. 1 pbd."
+}

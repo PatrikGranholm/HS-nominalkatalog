@@ -1,0 +1,16 @@
+{
+ "id": "37-0288",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](28,251,264,316) R e c e s s\n\n![text](28,351,850,431) Konung Kristian IV:s Recess. 4:o. Afskr.\n\n![text](194,472,583,543) Engestr. B.IX.2.10."
+}

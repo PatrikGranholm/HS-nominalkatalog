@@ -1,0 +1,16 @@
+{
+ "id": "40-0060",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](27,252,220,319) Sagan\n\n![text](30,364,619,427) om Katten som philosopherade.\n\n![text](70,476,988,600) i: Norin, J., Strödda anteckningar och samlingar 1746-86. Fol. bl. 14.b. Vs. 51."
+}

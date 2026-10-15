@@ -1,0 +1,16 @@
+{
+ "id": "11-0501",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,163,800,241) Ekeblad, Christopher Johansson\n\n![text](40,274,981,474) Manuale militantium af S.Schererzinum, psalmer m.m. skrifvet af C- J- E- 1632,38. - 4:o. Orig.\n\n![text](204,451,609,517) = Engestr. C.IV.1.7."
+}

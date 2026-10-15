@@ -1,0 +1,16 @@
+{
+ "id": "42-0200",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](58,118,964,196) [Siwers von Bocken, Anna Magdalena]\n\n![text](55,235,966,307) Behn, Andreas von (1650-omkr.1715) miniatyrmålare\n\n![text](57,352,911,468) Intyg för fru Anna Magdalena Siwers von Bocken 1695\n\n![text](113,526,407,580) i: Autografsaml."
+}

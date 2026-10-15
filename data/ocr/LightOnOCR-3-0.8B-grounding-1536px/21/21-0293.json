@@ -1,0 +1,16 @@
+{
+ "id": "21-0293",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](779,42,914,103) Vu. 18.\n\n![text](61,216,563,272) Jacobus de Cessolis\n\n![text](61,325,970,505) Övers. av hans latinska avh. om schack till fornfranska \"Le liure des eschais\" transl. p. Jehan de Vigny."
+}

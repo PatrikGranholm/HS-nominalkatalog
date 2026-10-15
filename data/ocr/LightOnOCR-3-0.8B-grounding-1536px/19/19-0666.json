@@ -1,0 +1,16 @@
+{
+ "id": "19-0666",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/666",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,167,766,250) H j e l m s t j e r n a , C L\n\n![text](44,284,985,419) Bref till E.v.Vegesack,1808.- i: Vegesack,E.v.: Bref till ... = Ep.V. 6."
+}

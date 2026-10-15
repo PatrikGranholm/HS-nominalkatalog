@@ -1,0 +1,16 @@
+{
+ "id": "33-0043",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](703,23,970,99) $\\times$ D. 808: 1-2.\n\n![title](27,249,344,318) Nordberg\n\n![text](30,359,952,544) Konung Carl den XII:s historia; D.1,2, tr. Stockholm 1940. Jemte förf:s egenhändiga till- lägg på infästade mindre blad."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0264",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](811,25,907,109) T 38\n\n![text](39,162,999,239) Carlsten, Rune (f.1890), förste regissör\n\n![text](38,277,894,351) Om regi. Föredrag för A. B. F. 1 vol. 4:o.\n\n![text](40,337,346,401) [Maskinskrift.]"
+}

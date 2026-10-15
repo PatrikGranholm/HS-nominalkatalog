@@ -1,0 +1,16 @@
+{
+ "id": "21-0372",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.46,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](46,188,460,260) Jepsen, Albert\n\n![text](44,301,844,369) Se: Acta der Ambasiatorn ... = K. 63."
+}

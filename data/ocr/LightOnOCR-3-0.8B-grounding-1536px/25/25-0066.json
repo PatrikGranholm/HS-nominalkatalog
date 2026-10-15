@@ -1,0 +1,16 @@
+{
+ "id": "25-0066",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,257,385,327) Kungabrev\n\n![text](28,374,355,439) Se: Konungabrev."
+}

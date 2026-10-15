@@ -1,0 +1,16 @@
+{
+ "id": "33-0015",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,244,987,431) Norberg, Anders, kyrkoherde i Söderköping. Predikningar av honom finnas i A. 644 a."
+}

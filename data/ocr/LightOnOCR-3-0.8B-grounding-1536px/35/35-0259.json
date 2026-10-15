@@ -1,0 +1,16 @@
+{
+ "id": "35-0259",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](801,23,951,103) B. 670.\n\n![title](24,249,548,319) Ped er Månsson\n\n![text](27,364,992,658) Öfversättning af den gamla Syd-europeiska Sjö-Rätten \"Il Consolato del Mare\" (Sjökonsulatet, Konsulats-Rätten) gjord i Rom år 1522. Afskrift ifrån öfversättarens egenhändiga handskrift af N.R. Broocman."
+}

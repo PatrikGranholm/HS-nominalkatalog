@@ -1,0 +1,16 @@
+{
+ "id": "42-0603",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](35,204,335,272) Skråväsen\n\n![text](37,383,871,442) Guldsmedernis laugss- skraae offuer ald Danmarck.\n\n![text](256,498,447,561) I: B. 90 a."
+}

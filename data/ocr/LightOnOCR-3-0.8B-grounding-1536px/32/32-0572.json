@@ -1,0 +1,16 @@
+{
+ "id": "32-0572",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/572",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](703,52,831,122) Vp 315\n\n![text](109,167,563,231) Nilsson, Magnus\n\n![text](110,279,931,345) Engeln og Jaguarn. Övers.: Sverre Rødahl\n\n![text](111,454,911,513) Duplic. pjäsex. National-Theatret, Oslo"
+}

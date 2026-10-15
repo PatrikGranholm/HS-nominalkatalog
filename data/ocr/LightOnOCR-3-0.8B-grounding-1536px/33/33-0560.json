@@ -1,0 +1,16 @@
+{
+ "id": "33-0560",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,252,564,319) O b s e q u e n s , Julius\n\n![text](27,367,438,433) Bok om järtecken ...\n\n![text](88,438,955,568) Se: Melander, S.E., Övers. ... av romerska författare. Vol. 37. Vö. 16:37"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0803",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/803",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,167,859,234) Destouches, Philippe Néricault\n\n![text](41,277,898,344) De af kärlek betagne Philosopher, comedie.\n\n![text](44,337,455,397) Öfvers. af J. Elers. -\n\n![text](164,397,998,516) i: Elers, J.: Vittra skrifter.- Orig. Fol. = Vf. 96."
+}

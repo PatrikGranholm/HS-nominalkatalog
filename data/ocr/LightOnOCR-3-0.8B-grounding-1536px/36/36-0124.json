@@ -1,0 +1,16 @@
+{
+ "id": "36-0124",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.49,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](822,18,951,103) S. 42.\n\n![text](26,266,179,329) P l a n\n\n![text](27,359,934,561) de l'hôtel occupé par M<sup>I</sup> le B<sup>O</sup>n Mandersström rue d'Anjou S<sup>L</sup> Honoré 74. Tv.fol. 5 bl. inom pappskivor."
+}

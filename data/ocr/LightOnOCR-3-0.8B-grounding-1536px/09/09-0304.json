@@ -1,0 +1,16 @@
+{
+ "id": "09-0304",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](753,17,924,101) * D.627.\n\n![text](41,144,456,214) D a l i n , Olof von\n\n![text](39,257,983,397) Swea Rikes Historia ifrån dess begynnelse till våra tider. Fortsatt af I.Hallenberg."
+}

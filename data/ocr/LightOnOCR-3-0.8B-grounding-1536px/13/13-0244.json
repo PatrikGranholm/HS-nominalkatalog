@@ -1,0 +1,16 @@
+{
+ "id": "13-0244",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,224,300,289) F a x e, Wilh\n\n![text](31,329,880,404) Anmärkningar rörande slaget vid Lund 1676.\n\n![text](91,447,405,521) i: D. 329:6:3 g"
+}

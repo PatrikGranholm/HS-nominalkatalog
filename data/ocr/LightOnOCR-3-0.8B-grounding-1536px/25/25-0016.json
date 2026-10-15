@@ -1,0 +1,16 @@
+{
+ "id": "25-0016",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](26,248,342,319) Kullberg\n\n![text](28,364,475,429) Till fru Löfvenskjöld.\n\n![text](151,474,988,541) i: Vitterhetsstycken. M.S. Vs. 128."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0092",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,94,773,209) Berger, Henning Johan (1872-1924) förf.\n\n![text](48,264,697,325) Brev till Anders Eje, 6 sid., odat.\n\n![text](105,381,381,437) i: Autografsaml."
+}

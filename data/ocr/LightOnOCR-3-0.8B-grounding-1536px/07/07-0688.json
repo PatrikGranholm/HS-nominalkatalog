@@ -1,0 +1,16 @@
+{
+ "id": "07-0688",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/688",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](83,134,568,261) [C h a r, René (1907- ) fr. poet]\n\n![text](80,314,975,491) Lasse Söderbergs tolkning av 1 dikt av René Char i: R 58:1(Söderberg, Lasse)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0359",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](788,62,937,129) A. 734.\n\n![text](42,173,594,244) Courtigis, A de\n\n![text](40,287,917,469) Notices sur les modifications apportées au Sextant. Ouvrage dédié au prince royale de Suède. (Karl XV.)"
+}

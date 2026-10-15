@@ -1,0 +1,16 @@
+{
+ "id": "04-0420",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](796,22,924,92) X.870.\n\n![title](46,214,357,281) Bertelot\n\n![text](42,324,940,564) Manière de fortifier les places selon les maximes des plus célèbres ingenieures de ce siècle. - 4:0, talr. planritningar. Sk.-bd. 1 Vol."
+}

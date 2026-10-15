@@ -1,0 +1,16 @@
+{
+ "id": "41-0102",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](703,21,912,86) I s 11:6:67\n\n![text](57,133,914,257) [ S c h o l a n d e r, Catharina (Carin) Sofia f. Nyström (1830-1912)\n\n![text](55,311,948,587) Carin Scholanders 80-årsdag. 49 telegram, 3 ark med uppklistrade visitkort, 2 foton, tidningsurklipp, gratulationsvers undertecknad J.B., 1 koncept till tackbrev till drottningen, lyckönskningsbrev från diverse personer, 24 st.,"
+}

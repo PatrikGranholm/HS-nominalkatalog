@@ -1,0 +1,16 @@
+{
+ "id": "03-0746",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/746",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,211,746,277) Benzestierna, Gustaf\n\n![text](47,329,988,506) Utdrag af utrikes vistande Svenska ministrars bref 1718-20. Mémoire au sujet du commerce de Suède. - 4:0.\n\n![text](230,556,638,622) = Engestr. B.IV.2.7."
+}

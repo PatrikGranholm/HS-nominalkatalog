@@ -1,0 +1,16 @@
+{
+ "id": "09-0428",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](35,145,561,205) Danielson, Margareta\n\n![text](36,318,948,436) Gunnar Mascoll Silfverstolpe & tiden. En studie i Gunnar Mascoll Silfverstolpes diktning\n\n![text](130,548,337,605) i: L 111:33"
+}

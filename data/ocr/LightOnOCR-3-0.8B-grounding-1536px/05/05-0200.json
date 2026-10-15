@@ -1,0 +1,16 @@
+{
+ "id": "05-0200",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](118,103,861,231) [B j ö r c k, Albert Wilhelm (1850-1912) bokförläggare ]\n\n![text](118,303,839,370) Geijerstam, Gustaf af (1858-1912) förf.\n\n![text](114,389,992,457) Kvitto på pengar, mottagna av A.W. Björck, 1882\n\n![text](228,537,522,593) i: Autografsaml."
+}

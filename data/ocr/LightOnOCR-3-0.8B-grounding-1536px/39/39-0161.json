@@ -1,0 +1,16 @@
+{
+ "id": "39-0161",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,250,383,312) Runstenar\n\n![text](27,357,953,483) i Sverige, förteckningar af J. Hadorph; Helin m.fl.\n\n![text](111,522,989,643) i: Peringskiöld, J.: Monumenta Sveo-Goth.l. F. h. l."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0316",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](757,17,929,96) $\\times$ B. 944.\n\n![text](27,247,709,311) Reduktions-werket\n\n![text](27,359,972,479) Handlingar rörande Reduktions-werket, Liquidations-verket och rikets penning-förhållanden."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0938",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/938",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](587,33,888,101) Vp 11e:1987/88:1\n\n![text](67,143,519,204) A y c k b o u r n , Alan\n\n![text](66,254,290,314) EN FÖR ALLA.\n\n![text](65,371,994,493) Pjäshäfte Stockholms Stadsteater spelåret 1987/88. [Duplic.]"
+}

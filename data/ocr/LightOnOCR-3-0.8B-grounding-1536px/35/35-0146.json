@@ -1,0 +1,16 @@
+{
+ "id": "35-0146",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,135,220,197) Paris\n\n![text](29,244,988,836) Se: Benzestierna, G.: Anteckningar under vistelsen i P- och Holland 1721. M. 221. \" : Celse, M.v.: Anteckningar om sitt vistande i Bruxelles och P-. M. 232. \" : Almanaksanteckn. 1699 under vistelse i P-. I.x.6. \" : Crusell, B.H.: Dagboksanteckningar. 1803. M. 234. \" : Ehrensvärd, C.A.: Resejournaler. 1784. M. 237."
+}

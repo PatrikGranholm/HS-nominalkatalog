@@ -1,0 +1,16 @@
+{
+ "id": "17-0423",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](751,13,981,90) i: Vt. 128.\n\n![text](37,204,307,279) H a g e l l ,\n\n![text](40,314,572,387) Verser, supvisa, öfver H-. -"
+}

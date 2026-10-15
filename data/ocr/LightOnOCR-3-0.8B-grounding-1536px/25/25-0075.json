@@ -1,0 +1,16 @@
+{
+ "id": "25-0075",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](796,22,946,98) U. 114.\n\n![text](24,246,720,317) K u n g l. b i b l i o t e k e t.\n\n![text](25,372,988,492) Utkast, reglementen m.m. rörande Kongl. Bibliotekets reorganisation 1877."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0505",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](22,244,997,362) Petrus Freytag, monachos in Trebić\n\n![text](29,360,999,591) Se: Psalterium cum canticis ferialibus et festivis per manus cuiusdam Johannis de Noua Plzna ad comparationem ... Petri Freytag... 1472. A. 187."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0326",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.46,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,168,679,240) Blekinge, antikviteter\n\n![text](42,282,757,401) Se: Gynther, S.W.: B-s fornminnen. F.m. 48."
+}

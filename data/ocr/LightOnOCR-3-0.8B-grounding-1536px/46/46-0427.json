@@ -1,0 +1,16 @@
+{
+ "id": "46-0427",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,239,464,314) Söderköping\n\n![text](27,357,968,478) Ett antal predikningar av kyrkoherden i S. Anders Norberg finnes i: A. 644 a.\n\n![page_number](711,803,881,875) 46 425"
+}

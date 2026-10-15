@@ -1,0 +1,16 @@
+{
+ "id": "08-0532",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.26,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](37,107,948,221) [Cronstedt, Jakob (1668-1751) hovjunkare, riksråd, landshövding]\n\n![text](35,277,783,341) De Besche, Georg (1641-1711) brukspatron\n\n![text](35,396,985,743) Inlaga till hovrätten med anhållan om att Anna von Emersen må få bli nytt vittne i saken om det testamente, som Georg de Besches syster upprättat för sin dotterdotter friherrinnan Margareta Beata Grundel och hennes make hovjunkaren Jakob Cronstedt 1711\n\n![text](91,799,389,854) i: Autografsaml."
+}

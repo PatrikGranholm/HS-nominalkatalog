@@ -1,0 +1,16 @@
+{
+ "id": "03-0410",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,15,948,90) Vf 38 k\n\n![text](54,174,737,288) Bellman, Carl Michael (1740-95) förf.\n\n![text](53,321,941,491) Ansökan om konfirmationsfullmakt på sekreterarebeställningen i Nummerlotteriet, skriven senast 1781. Egenhändig. Fol. 2 s.\n\n![footer](61,856,203,919) 1974/37"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "29-0323",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](48,122,533,209) [L u n d g r e n, volont.]\n\n![text](48,237,847,317) Cronstedt, Carl Olof (1756-1820) kommendant\n\n![text](46,354,736,431) Permission für volont. Lundgreen 1788\n\n![text](101,471,398,533) i: Autografsaml."
+}

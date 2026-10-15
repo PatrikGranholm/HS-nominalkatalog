@@ -1,0 +1,16 @@
+{
+ "id": "02-0909",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/909",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,215,423,284) # Avskedstal\n\n![text](27,331,942,573) En lärares afskedstal och samvetsfrågor tilltwanne syskon, efter det förhör ... innan de första gången begingo Herrens högv. nattvard. 6 bl. fol.\n\n![text](68,624,922,752) i: Samf:s Pro fide et christianismo arkiv, 3:1:35."
+}

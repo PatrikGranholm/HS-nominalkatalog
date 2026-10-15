@@ -1,0 +1,16 @@
+{
+ "id": "46-0018",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,12,946,102) $^x$A. 517.\n\n![text](27,244,540,307) Sw e b i l i u s , Olaus\n\n![text](26,357,988,480) Erklärung des Klein. Catechismus D. Martin Lut- hers in Fragen und Antworten abgefasst. 69 bl.\n\n![text](707,804,877,879) 46 017"
+}

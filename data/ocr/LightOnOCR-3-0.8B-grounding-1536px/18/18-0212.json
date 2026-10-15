@@ -1,0 +1,16 @@
+{
+ "id": "18-0212",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](835,31,967,110) P. 50.\n\n![text](46,184,781,362) Hammarsköld, Lorenzo Anteckningar i Aesthetiken.- Fol."
+}

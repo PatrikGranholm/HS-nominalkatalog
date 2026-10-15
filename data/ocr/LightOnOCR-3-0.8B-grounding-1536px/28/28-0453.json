@@ -1,0 +1,16 @@
+{
+ "id": "28-0453",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](520,71,822,142) Vp 11e:1985/86:4\n\n![text](40,179,818,366) Lindgren, Torgny (1905- ) förf. & Åkerlund, Eric (1943- ) förf.\n\n![text](42,414,503,471) Fadershanden. Version II.\n\n![text](41,579,964,704) Pjäshäfte Stockholms Stadsteater spelåret 1985/86. [Duplic.]"
+}

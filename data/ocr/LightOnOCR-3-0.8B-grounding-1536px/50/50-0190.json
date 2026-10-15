@@ -1,0 +1,16 @@
+{
+ "id": "50-0190",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](807,43,959,120) D. 4 a.\n\n![title](20,183,662,251) Codex Verelianus\n\n![text](20,298,999,772) Handskrift innehållande fornsvenska texter av 1) Större rimkrönikan, 2) Aff Karlla magnus konungh ..., 3) Flores och Blandzaflor, 4) Aff abotum ..., 5) Huru jull och fasta the trättæ, 7) Aff nampulos och falantin, 6) Iwan och Gauran, 8) Hertig Fredrik af Normandie, 9) Tungulus, 10) fragment av Lilla rimkrönikan, 11) Pro-saiska krönikan. – 1 vol. lit. folio.\n\n![text](707,801,881,874) 681 05"
+}

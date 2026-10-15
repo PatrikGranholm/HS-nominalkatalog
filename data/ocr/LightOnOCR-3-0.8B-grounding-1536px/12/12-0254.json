@@ -1,0 +1,16 @@
+{
+ "id": "12-0254",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](798,62,966,135) I.t. 15.\n\n![text](40,157,622,237) Engeström, Lars von\n\n![text](40,276,904,471) Anteckningar rörande fältmarskalken grefve Johan Christopher Toll (1743-1817). - Orig. 4:0."
+}

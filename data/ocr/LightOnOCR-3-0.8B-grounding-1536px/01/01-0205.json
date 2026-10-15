@@ -1,0 +1,16 @@
+{
+ "id": "01-0205",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](796,54,922,123) I.a.3.\n\n![text](38,212,761,280) Adlerfelt, Carl Maximilian\n\n![text](37,329,961,511) Memoires de ma vie, depuis ma naissance jusqu'à l'année 1723. Ecrites à Stockholm et rédigées.... à Kiel 1733. - Fol. 209 sid."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0142",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](62,94,939,162) A d e l s w ä r d, Johan (1718-1785) landshövding\n\n![text](64,214,301,275) Autograf 1758\n\n![text](118,321,403,389) i: Autografsam."
+}

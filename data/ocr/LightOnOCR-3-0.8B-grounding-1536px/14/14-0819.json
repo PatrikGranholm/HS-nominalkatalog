@@ -1,0 +1,16 @@
+{
+ "id": "14-0819",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/819",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,77,437,148) Förvaltning\n\n![text](41,197,337,253) etc. 1800-talet.\n\n![text](40,311,501,372) Ahnlund, Nils, excerpter.\n\n![text](94,424,266,487) i: L 69:7"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0536",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,38,892,118) I d 9 s\n\n![text](24,207,999,509) De Carnall, Ferdinand Ernst (1681-1752) & De Carnall, Carl Constantin (1757-1832) Anteckningar om släkten De Carnall (von Carnall). 1 vol. 8:0."
+}

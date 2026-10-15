@@ -1,0 +1,16 @@
+{
+ "id": "06-0431",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](777,44,924,110) A. 102.\n\n![text](44,175,439,239) Breviarium\n\n![text](44,289,987,412) avsett att nyttjas i Sverige. Hs. från senare häften av 1400-t. - Papper, 1 Vol. 8:0."
+}

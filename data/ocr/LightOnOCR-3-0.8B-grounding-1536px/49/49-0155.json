@@ -1,0 +1,16 @@
+{
+ "id": "49-0155",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](762,35,978,101) L 38: 24-25\n\n![text](37,143,901,267) Wahlström, Lydia Katarina (1869-1954) historiker, pedagog, förf:a\n\n![text](38,316,896,381) Tidningsurklipp (artiklar av Lydia Wahlström).\n\n![text](705,803,877,876) 08L 67"
+}

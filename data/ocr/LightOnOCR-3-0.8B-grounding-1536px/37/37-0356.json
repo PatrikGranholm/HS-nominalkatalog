@@ -1,0 +1,16 @@
+{
+ "id": "37-0356",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](59,93,750,157) Regeringsföreningen\n\n![text](61,206,525,266) Ahnlund, Nils, excerpter.\n\n![text](118,314,304,376) i: L 69:81"
+}

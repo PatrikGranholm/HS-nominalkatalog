@@ -1,0 +1,16 @@
+{
+ "id": "36-0277",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](800,10,950,92) x. 410.\n\n![text](25,244,543,311) Polhem, Christopher\n\n![text](27,355,912,481) Samtahl emellan en Physicus och en Bonde om åkerbruk och dylikt. 4:0. 20 s. Afskr."
+}

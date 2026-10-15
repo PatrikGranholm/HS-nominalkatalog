@@ -1,0 +1,16 @@
+{
+ "id": "24-0300",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](22,244,478,316) Krakau. (stiftet)\n\n![text](27,367,311,431) Se: Missale...\n\n![text](820,364,968,440) A. 177."
+}

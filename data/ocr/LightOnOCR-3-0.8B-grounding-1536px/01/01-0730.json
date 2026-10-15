@@ -1,0 +1,16 @@
+{
+ "id": "01-0730",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](87,111,956,227) Almroth, Nils Wilhelm (1797-1857) kemist, myntdir.\n\n![text](88,282,924,400) Anhållan om resepass för egen familj samt för mekanikern Theofron Munktell, 1832\n\n![text](147,461,442,514) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0212",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](757,25,911,97) * D.843\n\n![text](42,194,318,260) Annaler\n\n![text](42,307,985,436) Svea Rikes Se : Gjörwell, C.C. : Svea Rikes Annaler."
+}

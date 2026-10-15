@@ -1,0 +1,16 @@
+{
+ "id": "35-0188",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](614,22,918,91) Vp 11e:1980/81:9\n\n![text](57,137,490,195) Pastor, Alexandre\n\n![text](57,247,355,307) MÄN OCH MINIMÄN.\n\n![text](57,364,988,431) Pjäshäfte Stadsteatern spelåret 1980/81. [Duplic.]"
+}

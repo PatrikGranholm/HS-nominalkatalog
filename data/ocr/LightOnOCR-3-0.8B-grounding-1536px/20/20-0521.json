@@ -1,0 +1,16 @@
+{
+ "id": "20-0521",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](16,142,231,209) Hymner\n\n![text](17,254,444,322) och sekvenser på latin.\n\n![text](12,367,301,444) I: Huseby 25 [A]"
+}

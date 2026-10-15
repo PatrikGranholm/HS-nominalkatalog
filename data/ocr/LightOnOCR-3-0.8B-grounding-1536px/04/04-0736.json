@@ -1,0 +1,16 @@
+{
+ "id": "04-0736",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/736",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](38,193,518,271) Biskopsvalen\n\n![text](41,308,879,429) i Karlstad 1829, Linköping 1839 och Växiö 1846.\n\n![text](181,425,855,557) Se: Verser vid biskopsvalen... Vs. 122 a."
+}

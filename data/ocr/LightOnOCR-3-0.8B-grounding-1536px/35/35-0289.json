@@ -1,0 +1,16 @@
+{
+ "id": "35-0289",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](57,181,805,262) Pergolese, Giovanni Battista\n\n![text](61,337,398,399) La serva padrona\n\n![text](146,401,951,483) Se: Huskors, Ett litet. V.p. 11 b : 4"
+}

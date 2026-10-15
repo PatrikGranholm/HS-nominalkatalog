@@ -1,0 +1,16 @@
+{
+ "id": "23-0427",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](742,31,954,98) X.715: 1-2\n\n![text](24,190,546,266) Kjellin, Carl Erik\n\n![text](27,314,905,558) De Sex Första samt 11e och 12e Böckerna af Euclidis Elementa... med förbättringar och tilläggningar... 1822. 2 band. 4:0. Orig."
+}

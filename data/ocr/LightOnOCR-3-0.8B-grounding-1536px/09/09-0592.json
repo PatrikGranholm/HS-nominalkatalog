@@ -1,0 +1,16 @@
+{
+ "id": "09-0592",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](716,31,918,99) I.d. 10 a.\n\n![text](41,164,638,233) De la Brache, Helga\n\n![text](41,277,859,457) En samling avskrifter och tryck om Helga De la Brache och striden om henne. - 1 Pf. Fol."
+}

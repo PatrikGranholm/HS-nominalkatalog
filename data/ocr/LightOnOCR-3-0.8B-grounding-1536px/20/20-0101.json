@@ -1,0 +1,16 @@
+{
+ "id": "20-0101",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,15,859,141) Holmberg, Axel Olof (Ølle) (1893–1974) prof., litteraturhistoriker\n\n![text](39,164,963,274) Dossier ang. Hjalmar Gullberg. Innehållet specificerat på omslaget.\n\n![text](41,306,264,362) i: L 128:2 C\n\n![image](464,827,535,946) page number 1 in a black circle"
+}

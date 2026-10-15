@@ -1,0 +1,16 @@
+{
+ "id": "43-0278",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/278",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,242,629,318) Sparfwnfelt, Johan\n\n![text](25,357,988,484) Ett brev till onämnd \"sur les loix des Gothes\", odat.\n\n![text](190,524,600,597) Engestr. B.III.1.24.\n\n![text](711,800,883,875) 222 Eb"
+}

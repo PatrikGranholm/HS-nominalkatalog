@@ -1,0 +1,16 @@
+{
+ "id": "06-1067",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1067",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](60,134,974,244) Böcker, Carl Christian (1786-1841) sekr. vid fi. hushållningssällskapet, prof.\n\n![text](60,303,931,418) Fullmakt för juveleraren Sahlbom att ifrån mag. Arvidsson uttaga prof. Böckers skrifter 1826\n\n![text](118,477,414,531) i: Autografsaml."
+}

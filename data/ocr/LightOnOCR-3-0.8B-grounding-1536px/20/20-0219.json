@@ -1,0 +1,16 @@
+{
+ "id": "20-0219",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](759,11,948,84) * D. 944.\n\n![text](47,198,423,262) Horn, Christer\n\n![text](48,299,949,424) Tal vid Riksens ständers banks 100-års jubileum. Koncept med rättelser.- 4 bl.\n\n![text](89,431,337,492) Tryckt 1768."
+}

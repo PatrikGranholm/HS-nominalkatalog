@@ -1,0 +1,16 @@
+{
+ "id": "51-0601",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,241,420,312) Växtfärger\n\n![text](24,357,331,424) Se: Färgväxter.\n\n![text](701,792,872,871) 51 600"
+}

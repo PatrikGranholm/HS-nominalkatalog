@@ -1,0 +1,16 @@
+{
+ "id": "38-0386",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](735,132,835,193) A 14b\n\n![text](90,172,192,229) R o m\n\n![text](93,284,429,337) Vatikanbiblioteket\n\n![text](90,400,941,568) Acta et processus canonizationis S. Birgittae. Fotografisk kopia av Cod. Ottob. lat. 90 i Vatikanbiblioteket i Rom."
+}

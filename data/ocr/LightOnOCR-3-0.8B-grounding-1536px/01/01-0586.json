@@ -1,0 +1,16 @@
+{
+ "id": "01-0586",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/586",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](742,41,933,116) * A.433.\n\n![text](29,219,303,291) A l i n , Nic\n\n![text](31,331,931,401) Diss. creationis explicatrix. 4:0. 58 bd."
+}

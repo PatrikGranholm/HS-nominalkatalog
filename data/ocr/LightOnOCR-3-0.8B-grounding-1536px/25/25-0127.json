@@ -1,0 +1,16 @@
+{
+ "id": "25-0127",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](818,64,968,143) U. 163.\n\n![text](24,227,709,300) K u n g l. b i b l i o t e k e t\n\n![text](27,330,992,461) Spridda fack-och realkataloger öfver Kongl. Bi-bliotekets samlingar. 1 pf folio."
+}

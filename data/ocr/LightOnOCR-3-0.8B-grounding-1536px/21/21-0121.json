@@ -1,0 +1,16 @@
+{
+ "id": "21-0121",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](751,0,941,72) * D. 962.\n\n![text](44,197,537,264) I n g m a n - Manderfelt\n\n![text](40,304,959,433) Mémoire sur l'état actuel de la Norvège. Dat. 16 oct. 1779. -"
+}

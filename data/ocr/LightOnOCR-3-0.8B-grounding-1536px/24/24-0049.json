@@ -1,0 +1,16 @@
+{
+ "id": "24-0049",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](81,137,790,207) Koch, Martin (1882-1940) författare\n\n![text](83,250,751,321) Blomman. [Tidningsurklipp.] 1 s. Fol.\n\n![text](177,370,348,433) i: L 64:4"
+}

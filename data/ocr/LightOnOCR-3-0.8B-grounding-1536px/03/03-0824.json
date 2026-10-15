@@ -1,0 +1,16 @@
+{
+ "id": "03-0824",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/824",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,229,875,347) Berch, Carl Reinhold, numismatiker, f.1706, d.1777.\n\n![text](44,402,981,525) Svenska gångbare mynt, äldre och nyare, beskref- ne. - 4:0. Vacker renskrift.\n\n![text](212,575,638,644) = Engestr. C.IX.1.13."
+}

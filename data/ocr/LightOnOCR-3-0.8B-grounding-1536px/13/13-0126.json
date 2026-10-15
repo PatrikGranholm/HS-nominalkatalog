@@ -1,0 +1,16 @@
+{
+ "id": "13-0126",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,172,956,292) Falkengren, Germund Abraham, major, 1792-1880.\n\n![text](38,324,938,444) Fullmacher m.m. i: Falkengreniana.- Fol. = I.f. 3."
+}

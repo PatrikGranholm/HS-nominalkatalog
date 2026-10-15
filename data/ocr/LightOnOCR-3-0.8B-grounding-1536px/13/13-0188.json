@@ -1,0 +1,16 @@
+{
+ "id": "13-0188",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,25,948,95) X. 323.\n\n![text](44,148,423,219) Falugruva\n\n![text](44,262,904,392) Relation om Stora Kopparbergs grufva 1729. Oavslutad. - 1 h. in 4:o."
+}

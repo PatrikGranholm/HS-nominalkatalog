@@ -1,0 +1,16 @@
+{
+ "id": "17-0461",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.94,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](716,13,962,83) i: X. 215:1.\n\n![text](41,190,438,259) Hagen, Lorentz\n\n![text](42,304,961,428) Berättelse om Generalen Pattkulls afrättning. (s.85-101). -"
+}

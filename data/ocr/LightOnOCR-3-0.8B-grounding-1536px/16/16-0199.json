@@ -1,0 +1,16 @@
+{
+ "id": "16-0199",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,19,940,91) i: Vs. 143.\n\n![text](44,154,559,224) Gripenhie lm, C\n\n![text](42,267,777,337) Aurorae Beröm och Iphigenies Opfer.-"
+}

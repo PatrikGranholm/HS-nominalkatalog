@@ -1,0 +1,16 @@
+{
+ "id": "27-0235",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](718,19,946,96) i: Vt. 128.\n\n![text](11,233,522,327) [L e i j e l , Margareta]\n\n![text](22,366,517,442) På hennes namnsdag 1782."
+}

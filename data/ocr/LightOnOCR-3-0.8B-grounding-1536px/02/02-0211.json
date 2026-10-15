@@ -1,0 +1,16 @@
+{
+ "id": "02-0211",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![page_number](835,46,931,117) Vr.3\n\n![text](38,221,316,284) Annaler\n\n![text](41,335,368,397) Lugnets annaler.\n\n![text](161,390,974,461) Se : Asp, P.O.V.; Lugnets annaler. XXX\n\n![image](464,831,536,948) black circular stamp with vertical line"
+}

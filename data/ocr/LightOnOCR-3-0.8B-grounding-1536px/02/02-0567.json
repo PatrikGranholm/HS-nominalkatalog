@@ -1,0 +1,16 @@
+{
+ "id": "02-0567",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,209,393,274) Artilleri\n\n![text](46,324,997,393) Se: Sjö-artillerie-wettenskapen. - 1 Vol.Fol."
+}

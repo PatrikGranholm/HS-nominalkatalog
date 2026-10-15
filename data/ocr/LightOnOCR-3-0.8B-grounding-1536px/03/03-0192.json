@@ -1,0 +1,16 @@
+{
+ "id": "03-0192",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](53,135,514,202) [B a r e t t o, Gonzales]\n\n![text](50,247,961,366) Axelson, Axel von (1729-1790) slottsfogde, underståthållare\n\n![text](51,418,905,482) Anhållan om resepass för Gonzales Baretto 1786\n\n![text](109,543,404,595) i: Autografsaml."
+}

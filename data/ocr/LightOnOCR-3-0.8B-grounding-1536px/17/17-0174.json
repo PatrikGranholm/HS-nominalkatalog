@@ -1,0 +1,16 @@
+{
+ "id": "17-0174",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](207,227,538,292) Gälakvists borg.\n\n![text](209,344,394,403) Se: Skara."
+}

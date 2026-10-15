@@ -1,0 +1,16 @@
+{
+ "id": "32-0483",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,244,790,317) Nicodemi evangelium\n\n![text](27,363,159,434) Utdrag\n\n![text](131,474,496,541) i: Klosterläsning.\n\n![text](818,463,929,546) A. 3."
+}

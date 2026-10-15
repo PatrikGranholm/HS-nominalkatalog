@@ -1,0 +1,16 @@
+{
+ "id": "01-0404",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](651,64,857,132) i: X.653.\n\n![text](42,187,357,254) Agrelius\n\n![text](43,294,927,424) 2 originalteckningar till Band II av Svensk Botanik (Stockholm 1843)"
+}

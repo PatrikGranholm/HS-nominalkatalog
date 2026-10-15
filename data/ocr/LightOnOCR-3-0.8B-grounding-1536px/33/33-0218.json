@@ -1,0 +1,16 @@
+{
+ "id": "33-0218",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](614,34,937,103) Vp 11e:1982/83:6a\n\n![text](55,148,581,219) N o r é n , Lars (1944- )\n\n![text](58,271,430,324) UNDERJORDENS LEENDE.\n\n![text](57,376,987,443) Pjäshäfte Stockholms Stadsteater spelåret 1982/83.\n\n![text](58,441,231,508) [Duplic.]"
+}

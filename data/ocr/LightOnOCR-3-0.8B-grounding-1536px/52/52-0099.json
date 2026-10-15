@@ -1,0 +1,16 @@
+{
+ "id": "52-0099",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](796,22,948,106) U. 373.\n\n![text](22,247,461,312) Zetterström\n\n![text](22,354,946,429) Anteckningar om hans bibliotek. 8:o. 70 blad.\n\n![footer](696,811,872,888) 660 75"
+}

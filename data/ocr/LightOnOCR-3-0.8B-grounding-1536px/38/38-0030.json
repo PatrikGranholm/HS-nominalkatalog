@@ -1,0 +1,16 @@
+{
+ "id": "38-0030",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,25,929,101) A. 927.\n\n![text](28,249,601,321) Rhyzelius, A. O.\n\n![text](29,366,974,545) Om Svenska klöster och munkorden. Saml. och anteckn. från förra hälften av 1700-t. Koncept till den tryckta Monosteriologia."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0568",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](166,241,962,424) Klosters socken, Söderm.län. (inkorp.med Eskilstuna)\n\n![text](164,433,533,504) F.h.6. avd.96,106.\n\n![text](162,544,331,612) F.1.9:2.\n\n![text](162,660,472,735) F.1.5:5 bl.4,5."
+}

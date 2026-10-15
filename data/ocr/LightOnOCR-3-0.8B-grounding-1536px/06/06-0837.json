@@ -1,0 +1,16 @@
+{
+ "id": "06-0837",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/837",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,137,371,210) [B u r e , Fale]\n\n![text](42,251,919,377) Se: Burman, N.: Stamtafla öfver F- B-s ättlingar. - Atl.Fol."
+}

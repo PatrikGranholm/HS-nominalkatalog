@@ -1,0 +1,16 @@
+{
+ "id": "06-0443",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.25,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](706,77,878,142) U 378:1-4\n\n![text](59,168,375,227) Brezan, W.\n\n![text](59,282,876,513) Bibliotheca Rosenbergica, id est Consignatio accurata omnium librorum & auctorum, ordine alphabetico... domini Petri Vokonis Ursini à Rosenberg. Pars I-V. 4 vol. fol.\n\n![text](60,564,414,632) Även MfH 315 (neg.)\n\n![image](467,824,539,944) black circular stamp with vertical white line"
+}

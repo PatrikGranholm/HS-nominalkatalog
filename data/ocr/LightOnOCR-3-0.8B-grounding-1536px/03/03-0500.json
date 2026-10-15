@@ -1,0 +1,16 @@
+{
+ "id": "03-0500",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](768,16,935,87) I.b. 11.\n\n![text](41,247,392,322) [ Bellman ]\n\n![text](40,356,935,491) Bellmaniana, avlämnade från Riksbanken 1910. - Fol."
+}

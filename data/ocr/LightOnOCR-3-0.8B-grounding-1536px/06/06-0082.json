@@ -1,0 +1,16 @@
+{
+ "id": "06-0082",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](762,54,950,128) * D. 145.\n\n![text](35,172,640,239) Brandelius, C M\n\n![text](35,284,979,409) Collectanea in historiam Svecanam (1199-1797). Afskrift. - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0639",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](746,44,933,214) F.b.15 c F.b.15 b. F.b.15 a\n\n![text](38,216,631,284) Aschaneus, Martin L.\n\n![text](40,327,917,740) Siggetuna stadz... beläglighetz och widdz sampt lägenheters och härligheters beskrifning. Afskrift. Fol. 37.sid. - - - Afskrift från 1700-t. Fol. 56 sid. Relation om Sigtuna stadh och landet dher näst om kringh. Afsk. af Cl.Prytz. 4:o. bl. 248-269."
+}

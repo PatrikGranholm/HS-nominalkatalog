@@ -1,0 +1,16 @@
+{
+ "id": "30-0437",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](661,33,834,92) L 95:2:24\n\n![text](44,141,848,256) Martinson, Harry Edmund (1904-1978) författare\n\n![text](46,287,457,346) Vägen ut. Sthlm 1936.\n\n![text](45,404,720,457) Med ded. till Tore och Erik och Olle\n\n![image](472,804,544,927) black circular stamp with vertical white line"
+}

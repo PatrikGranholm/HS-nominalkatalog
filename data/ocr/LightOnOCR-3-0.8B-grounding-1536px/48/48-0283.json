@@ -1,0 +1,16 @@
+{
+ "id": "48-0283",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](41,106,810,170) Tälje-överskeppningen\n\n![text](44,220,194,281) 1531 ff.\n\n![text](43,336,507,396) Ahnlund, Nils, excerpter.\n\n![text](99,448,269,511) i: L 69:1\n\n![page_number](696,801,868,881) 282 8b"
+}

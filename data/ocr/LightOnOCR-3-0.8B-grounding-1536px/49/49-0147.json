@@ -1,0 +1,16 @@
+{
+ "id": "49-0147",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.98,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](677,11,883,137) $\\mathcal{T}.34:1-7.$\n\n![text](31,209,935,282) Wahlström, J J d. 1871\n\n![text](33,361,975,511) Anteckningar om repertoaren vid Kungl. Teatern i Stockholm 1836–1870. 7 vol. 8:0.\n\n![footer](31,872,181,951) 1945/26\n\n![text](698,801,872,884) Sbl 67"
+}

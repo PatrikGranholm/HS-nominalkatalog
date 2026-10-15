@@ -1,0 +1,16 @@
+{
+ "id": "45-0242",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](849,33,953,110) SgA:4\n\n![text](73,148,579,217) S t r i n d b e r g, August\n\n![text](73,264,500,327) Inferno. Ms på franska.\n\n![text](73,356,518,414) Titelbl. + 11 bl. 1 vol.\n\n![text](72,469,463,531) Publ. SOS II s. 71ff.\n\n![page_number](704,801,876,883) 45 240"
+}

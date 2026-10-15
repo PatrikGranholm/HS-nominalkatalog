@@ -1,0 +1,16 @@
+{
+ "id": "43-0416",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](742,25,992,106) i: B. 269 a.\n\n![text](28,249,425,430) Spole, Andreas Collegium publicum.\n\n![text](720,251,912,318) professor\n\n![text](711,800,883,877) 43 415"
+}

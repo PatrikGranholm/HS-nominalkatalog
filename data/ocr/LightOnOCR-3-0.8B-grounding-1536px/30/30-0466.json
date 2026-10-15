@@ -1,0 +1,16 @@
+{
+ "id": "30-0466",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](781,12,929,95) S. 247.\n\n![title](25,239,425,307) Massé, Victor\n\n![text](27,344,999,587) Souvenir du Mariage de S.A.R. Mme la Princesse Louise. Choeur-Cantate pour voix d'hommes, sans accompagnement. Composé au mois de Juillet 1869. 1 vol. avl. fol."
+}

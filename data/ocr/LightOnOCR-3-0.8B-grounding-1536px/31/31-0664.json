@@ -1,0 +1,16 @@
+{
+ "id": "31-0664",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,247,425,324) [Momma, Peter]\n\n![text](27,361,951,549) Utdrag af protokollet hållit i ... cancelli collegio den 4 dec. 1741 [ang. Mommas franska Gazette].\n\n![text](214,588,781,663) Engestr. B.II.2.20.(N:o 51)."
+}

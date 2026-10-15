@@ -1,0 +1,16 @@
+{
+ "id": "13-0969",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/969",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,167,767,252) F o s s , Anders , biskop i Bergen\n\n![text](45,289,357,359) Se: Fos, Anders"
+}

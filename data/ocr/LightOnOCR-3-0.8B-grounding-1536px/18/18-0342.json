@@ -1,0 +1,16 @@
+{
+ "id": "18-0342",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/342",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](751,11,890,103) D.1044.\n\n![title](50,229,383,292) Handlingar\n\n![text](50,402,890,572) Strödda handlingar och uppsatser till Sveriges historia under förmyndareregeringen och Gustaf IV Adolf."
+}

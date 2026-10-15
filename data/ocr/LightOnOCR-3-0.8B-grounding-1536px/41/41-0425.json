@@ -1,0 +1,16 @@
+{
+ "id": "41-0425",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](760,24,985,95) i: Vt. 128.\n\n![text](24,244,927,312) Sedlien, Erik, guldsmed\n\n![text](24,355,985,422) Verser vid hans bröllop 1726 med Aerena Frenck."
+}

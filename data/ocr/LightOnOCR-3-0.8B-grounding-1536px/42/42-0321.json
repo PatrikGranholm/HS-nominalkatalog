@@ -1,0 +1,16 @@
+{
+ "id": "42-0321",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,248,584,319) S j ö b o r g , Nils Henrik\n\n![text](26,364,890,486) Anteckningar hörande till historien om S:t Knutsgillet i Lund. 4:0.\n\n![text](111,531,987,599) Se: S:t Knutsgillet i Lund. i: Vo. 49."
+}

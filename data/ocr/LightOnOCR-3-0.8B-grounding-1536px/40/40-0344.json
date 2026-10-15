@@ -1,0 +1,16 @@
+{
+ "id": "40-0344",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,244,987,314) S:t G ö r a n s G i l l e vid Kopparberget.\n\n![text](27,357,967,429) Se: Skråväsen. ^B. 588."
+}

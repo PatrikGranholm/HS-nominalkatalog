@@ -1,0 +1,16 @@
+{
+ "id": "36-0430",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](746,29,933,101) D. 1072.\n\n![title](27,244,262,311) P r é c i s\n\n![text](29,357,899,481) historique des campagnes du 1 Corps de la Grande Armée ans 1806 et 1807."
+}

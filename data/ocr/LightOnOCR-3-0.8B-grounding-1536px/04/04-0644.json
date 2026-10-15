@@ -1,0 +1,16 @@
+{
+ "id": "04-0644",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/644",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](32,107,431,171) Biographica\n\n![text](35,222,441,280) Stockholm. 1500-talet.\n\n![text](33,337,496,398) Ahnlund, Nils, excerpter.\n\n![text](88,450,278,513) i: L 69:38"
+}

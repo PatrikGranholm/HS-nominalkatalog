@@ -1,0 +1,16 @@
+{
+ "id": "10-0002",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.43,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](51,195,248,261) Dialog\n\n![text](53,362,962,543) [Dialog ang. den politiska situationen år 1700 i form av kortspel mellan \"Hertzog von Holstein\", \"König in Schweden\", \"König in Pohlen\", \"Pattkul\" m. fl.]\n\n![text](272,587,668,661) I: V.s.33 a (nr 16 c)."
+}

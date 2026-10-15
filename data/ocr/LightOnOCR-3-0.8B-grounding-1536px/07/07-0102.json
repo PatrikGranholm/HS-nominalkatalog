@@ -1,0 +1,16 @@
+{
+ "id": "07-0102",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](42,136,860,282) [C a r d e l l, Carl Fredrik von (1764-1821) generellöjtnant]\n\n![text](41,318,748,400) Boije, Gustaf (1770-1834) generalmajor\n\n![text](38,434,948,688) Order till generaladjutant Carl Fredrik von Car- dell att tillställa eskvadronen kvarterlistor och brigadordres vid ankomsten till alten Fehr samt att avgiva rapport om truppernas förläggnning 1807\n\n![text](92,719,388,781) i: Autografsaml.\n\n![image](463,811,536,928) black circle with vertical gray line"
+}

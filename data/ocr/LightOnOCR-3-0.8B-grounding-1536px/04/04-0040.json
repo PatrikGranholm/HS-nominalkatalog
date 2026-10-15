@@ -1,0 +1,16 @@
+{
+ "id": "04-0040",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](770,15,898,88) Vp.45.\n\n![text](42,182,779,255) Bergakungen på Kinekulle\n\n![text](42,295,902,534) Romantiskt skådespel i fem akter af Gustaf Henrik Mellin. Fragment. Egenh. m:skript med rättelser och ändringar af förf. - 1 Vol. 4:o., kart."
+}

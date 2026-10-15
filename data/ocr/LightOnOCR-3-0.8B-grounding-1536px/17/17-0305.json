@@ -1,0 +1,16 @@
+{
+ "id": "17-0305",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](214,227,764,288) Götlunda socken, Skarab.län.\n\n![text](214,341,499,404) F.h.9. avd.27.\n\n![text](212,450,642,519) F.h.9. avd.[II]:9,18."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0316",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](26,246,768,431) S t i e r n m a n , Anders Anton von Bibliografiska annotationer. 8:o.\n\n![text](168,470,558,541) Engestr. C.IV.1.46.\n\n![text](709,804,880,879) 44 314"
+}

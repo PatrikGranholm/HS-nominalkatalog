@@ -1,0 +1,16 @@
+{
+ "id": "07-0572",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/572",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](62,133,999,252) Cederström, Sven (1710-1781) generalmajor, landshövding\n\n![text](61,304,861,424) Rekommendationsintyg för drängen Johan Carl Siulth 1763\n\n![text](120,482,416,538) i: Autografsaml."
+}

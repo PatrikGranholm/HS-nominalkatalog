@@ -1,0 +1,16 @@
+{
+ "id": "01-0410",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,107,755,227) A g r e l l, Per Sigurd (1881-1937) slavist, univ.lär., skald\n\n![text](44,272,901,407) 5 dikter (Till en sjuk blomma. - Morgonfest. - Maria. - Du är mig en annan ... - Ångest.)\n\n![text](103,456,312,517) i: Ep. R 10"
+}

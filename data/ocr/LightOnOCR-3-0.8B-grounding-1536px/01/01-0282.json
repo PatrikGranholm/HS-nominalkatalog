@@ -1,0 +1,16 @@
+{
+ "id": "01-0282",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](98,162,977,279) Adlerstam, Magnus (1717-1803) kommerse-råd\n\n![text](99,339,900,397) Intyg rörande musicus Andreas Dornros, 1752\n\n![text](155,454,452,508) i: Autografsaml."
+}

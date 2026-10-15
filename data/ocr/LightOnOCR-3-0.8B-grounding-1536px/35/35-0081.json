@@ -1,0 +1,16 @@
+{
+ "id": "35-0081",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](55,207,974,331) [ P a l m q v i s t, Lars Gustaf, prost i Tullstorp (1797-18 ) ]\n\n![text](57,383,666,442) Schönbeck, H. O., Anteckningar om P.\n\n![text](274,494,665,561) I: I. 68:1, bl. 57-58."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0613",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](670,50,900,117) i:H.10c:49.\n\n![text](41,237,962,424) [Fleming, Otto Nils] (1792-1863) löjtn. Rättegångshandling. 1822."
+}

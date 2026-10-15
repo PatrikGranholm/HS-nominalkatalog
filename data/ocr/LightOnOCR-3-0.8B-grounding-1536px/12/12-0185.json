@@ -1,0 +1,16 @@
+{
+ "id": "12-0185",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](7,246,287,311) + E n e w a l d,\n\n![header](707,239,953,311) åboteolog 1663\n\n![text](46,415,999,540) Se: Terserus, J.E., En sanfärdig relation. A.987a(nr 15) - - -, Swar till dhe beskyllningar. A.987a(nr 14)."
+}

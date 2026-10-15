@@ -1,0 +1,16 @@
+{
+ "id": "37-0358",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](800,19,950,103) B. 786.\n\n![text](28,247,631,317) R e g e r i n g s f o r m e n\n\n![text](28,352,927,429) af d. 3 nov. 1660. - D:o af d. 29 juli 1634.\n\n![text](29,421,459,484) Fol. 140 s. Svart pb."
+}

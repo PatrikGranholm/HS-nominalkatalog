@@ -1,0 +1,16 @@
+{
+ "id": "31-0446",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](704,36,893,96) L 113:3:14\n\n![text](44,169,842,290) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](50,348,877,469) Jungfrukammare. Lustspel i fyra akter. 94 bl. [Tr. 1938; utg. 1939.]\n\n![text](50,494,656,555) Genomslagskopia. Blått papphäfte."
+}

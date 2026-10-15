@@ -1,0 +1,16 @@
+{
+ "id": "29-0141",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](58,96,271,154) Lübeck\n\n![text](59,205,394,269) Handel på Sverige.\n\n![text](59,321,521,382) Ahnlund, Nils, excerpter.\n\n![text](116,431,303,494) i: L 69:67"
+}

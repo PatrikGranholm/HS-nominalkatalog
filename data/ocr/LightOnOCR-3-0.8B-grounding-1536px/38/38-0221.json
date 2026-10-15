@@ -1,0 +1,16 @@
+{
+ "id": "38-0221",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](26,247,384,314) Riksrådet\n\n![text](27,360,925,601) Instruction och underrättelse hwarefter kgl. m:t will at rijkzens råd sig i kongl. m:tz frånwahru rätta och sakerne skole dirigera. Dat. 19 maj 1629.\n\n![text](170,637,703,712) Engestr. B.I.1.1.(N:o 66)."
+}

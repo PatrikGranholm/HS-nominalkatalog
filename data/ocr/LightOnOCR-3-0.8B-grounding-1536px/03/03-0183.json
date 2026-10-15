@@ -1,0 +1,16 @@
+{
+ "id": "03-0183",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](54,111,968,214) B a r c k, Samuel Larsson (1662-1743) statssekr., riksråd\n\n![text](57,277,857,341) Avskedsintyg för lakejen Eric Lindberg 1734\n\n![text](113,397,409,450) i: Autografsaml."
+}

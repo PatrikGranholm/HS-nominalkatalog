@@ -1,0 +1,16 @@
+{
+ "id": "04-0571",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](48,130,366,187) B i l l, Marianne\n\n![text](46,239,787,305) Dikter. [Manuskript, tidningsklipp m.m.]\n\n![text](81,357,717,418) = Erik Lindegrens papper L 105:977"
+}

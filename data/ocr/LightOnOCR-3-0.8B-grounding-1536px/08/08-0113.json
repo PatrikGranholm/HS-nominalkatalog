@@ -1,0 +1,16 @@
+{
+ "id": "08-0113",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,87,480,154) C o d e x Cederhielm\n\n![text](43,199,213,269) Se: A 57"
+}

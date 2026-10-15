@@ -1,0 +1,16 @@
+{
+ "id": "11-0589",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/589",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](196,227,625,296) Ekeby socken, Ups. län.\n\n![text](194,334,442,404) F.h.2:114 b."
+}

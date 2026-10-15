@@ -1,0 +1,16 @@
+{
+ "id": "45-0630",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](768,51,868,118) U 392\n\n![text](70,141,629,254) S t r ä n g n ä s stifts- och läroverksbibliotek\n\n![text](68,314,685,373) Katalog över handskriftssamlingen\n\n![text](72,431,182,487) 1 vol.\n\n![text](701,801,870,875) 829 Sb"
+}

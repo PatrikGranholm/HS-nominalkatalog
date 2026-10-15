@@ -1,0 +1,16 @@
+{
+ "id": "42-0088",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](796,27,943,103) Vt. 73.\n\n![title](25,244,501,309) Silfverhielm\n\n![text](26,355,983,540) Tal hållit i St. Brunns-salen wid Medevi uppå Hans Kongl. Höghet ... Prints Gustafs namnsdag den 6 Julii 1764 ... af Öfwersten Baron S. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0462",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.83,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](703,41,861,125) $\\# b 5 d$\n\n![text](53,254,940,382) Bodman, Gösta (= Anders Gustaf) (1875- professor\n\n![text](51,427,994,547) Släkten Bodman. Tillägg. 1-7. 3 pf. maskinskr. 4:o.\n\n![text](71,541,992,833) (2: Erik Anders Bodman, 1745-1822. - 3: Carl Anders Bodman, 1794-1856. Däribland hans Dagboksanteckningar under vår resa på Seland... - i: 6: Silhouetter fr.Gysinge bruk våren 1860 af Gustaf Lorentz Bodman, 1831-79.)"
+}

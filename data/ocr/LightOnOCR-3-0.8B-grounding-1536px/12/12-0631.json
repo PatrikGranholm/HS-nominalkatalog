@@ -1,0 +1,16 @@
+{
+ "id": "12-0631",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](24,131,912,244) E s t e n b e r g, Pehr (1772-1848) byggmästare, prof.\n\n![text](25,298,930,414) Resetillstånd och resepass för timmerdrängen And. Danielsson Öhman, 1804\n\n![text](80,474,375,527) i: Autografsaml."
+}

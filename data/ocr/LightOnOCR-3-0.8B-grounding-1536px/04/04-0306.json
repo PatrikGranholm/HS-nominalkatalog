@@ -1,0 +1,16 @@
+{
+ "id": "04-0306",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](53,204,387,269) Bergslagen\n\n![text](55,372,974,551) Förordning om kolhandlen i Bergslagen, utfärdad 1654 25/9 av landshövdingen i Kopparbergs län Erik Fleming. [Original, ställt till Gagnefs socken.]\n\n![text](274,600,600,667) I: D. 151, s. 147."
+}

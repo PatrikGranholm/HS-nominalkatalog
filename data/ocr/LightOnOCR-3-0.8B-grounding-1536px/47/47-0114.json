@@ -1,0 +1,16 @@
+{
+ "id": "47-0114",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](779,13,946,98) $^{\\text{D.}}$ 572.\n\n![text](24,247,499,309) Terserus, Claus\n\n![text](24,357,949,483) Egenhändig relation om Näf-tåget och derefter följande rörelser i Dalarne 1598.\n\n![text](24,479,698,537) Obs. På latin. Autogr. autoris.\n\n![footer](705,804,875,876) $\\text{ELL}$ $\\text{Lb}$"
+}

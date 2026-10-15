@@ -1,0 +1,16 @@
+{
+ "id": "30-0505",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.58,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](801,27,949,106) S. 244.\n\n![text](27,250,770,315) Matthison-Hansen, H\n\n![text](27,366,999,546) Johannes Aabenbaring Cap V. Oratorium. Partitur. Deres Majestæt Kong Carl XV ... tillegnet. 1 vol. stor 4:0. Rött maroquinbd. m. guldpres.\n\n![image](464,831,537,949) black circle with vertical white stripe"
+}

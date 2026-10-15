@@ -1,0 +1,16 @@
+{
+ "id": "39-0032",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](16,234,572,322) [R u d b e c k , Olof d.ä.]\n\n![text](27,361,931,484) Se: Böcker, L., Bref till O- R- ang. svenska antikviteter. Engestr. B.IX.1.29."
+}

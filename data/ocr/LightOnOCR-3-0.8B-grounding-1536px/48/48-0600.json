@@ -1,0 +1,16 @@
+{
+ "id": "48-0600",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](831,64,917,130) R 57\n\n![text](53,179,931,352) Uppsala. Litteraturvetenskapliga institutionen vid Uppsala Universitet, Avd. för litteratursociologi.\n\n![text](53,354,761,408) Se: Litteratur och samhälle.\n\n![text](52,412,985,470) Se även: Barn och ungdomslitteratur i Sverige.\n\n![text](53,694,280,763) Acc. 1969/59\n\n![text](709,801,881,872) 669 87"
+}

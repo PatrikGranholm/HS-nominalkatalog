@@ -1,0 +1,16 @@
+{
+ "id": "50-0133",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/133",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](0,242,192,321) + H v e m\n\n![text](42,407,755,481) var räddast? Se Leffler, A.-Ch.\n\n![text](798,340,1000,487) V. f. 133 b.\n\n![text](701,801,875,881) 50 132"
+}

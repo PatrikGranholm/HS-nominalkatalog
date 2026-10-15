@@ -1,0 +1,16 @@
+{
+ "id": "05-0704",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/704",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](800,54,901,120) Ib 78\n\n![text](101,108,695,231) [B o n n i e r, Kaj (1901-1970)] förläggare\n\n![text](98,284,953,514) Moberg, Vilhelm Kaj Bonnier såsom fysisk person. Maskinskrivet manuskript med talrika handskrivna ändringar av författaren. 5 s., [1951]."
+}

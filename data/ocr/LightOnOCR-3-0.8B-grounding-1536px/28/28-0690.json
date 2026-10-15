@@ -1,0 +1,16 @@
+{
+ "id": "28-0690",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/690",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](701,22,950,98) B. 644: 1-2.\n\n![text](30,254,405,322) Livijn, Clas\n\n![text](33,366,996,488) Realregister över författningar rörande svenska indelningsverket."
+}

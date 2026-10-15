@@ -1,0 +1,16 @@
+{
+ "id": "14-0390",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,166,961,241) [ F r ä n k e l , målare. ]\n\n![text](38,286,940,469) Biografiska notiser om F- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

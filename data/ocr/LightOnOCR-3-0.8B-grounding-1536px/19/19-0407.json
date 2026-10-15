@@ -1,0 +1,16 @@
+{
+ "id": "19-0407",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](702,64,893,125) L 107:1-45\n\n![text](52,171,911,287) Henrikson, Alf Ragnar Sten (1905- ) författare\n\n![text](51,346,931,466) Manuskript och tidningsurklipp. [Se förteckning i realkatalogen.]"
+}

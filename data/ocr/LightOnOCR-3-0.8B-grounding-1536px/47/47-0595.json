@@ -1,0 +1,16 @@
+{
+ "id": "47-0595",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/595",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,88,492,157) Tobaksodling\n\n![text](56,206,333,262) Tobaksfabriker.\n\n![text](54,321,517,383) Ahnlund, Nils, excerpter.\n\n![text](111,434,300,497) i: L 69:48\n\n![page_number](703,801,875,876) 594 47"
+}

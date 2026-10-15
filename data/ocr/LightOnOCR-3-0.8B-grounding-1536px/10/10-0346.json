@@ -1,0 +1,16 @@
+{
+ "id": "10-0346",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](835,39,965,114) S. 32.\n\n![text](42,148,378,220) Du Fourny\n\n![text](42,262,965,390) Description d'un temple à construire dans les jardins d'Haga... - Fol."
+}

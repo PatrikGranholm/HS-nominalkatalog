@@ -1,0 +1,16 @@
+{
+ "id": "45-0310",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,31,562,242) [Strindberg, August]\n\n![text](692,1,970,187) SgKB 2003/9\n\n![text](25,254,959,724) Kortregister til staven i Strindbergs samlede slutter som vor musik.\n\n![text](707,792,883,880) 45 308"
+}

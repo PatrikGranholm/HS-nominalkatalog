@@ -1,0 +1,16 @@
+{
+ "id": "16-0431",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](41,162,824,240) Gustafsson, Magnus Zetterman\n\n![text](41,280,453,351) Se: Zetterman, M. G."
+}

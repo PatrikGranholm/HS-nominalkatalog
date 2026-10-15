@@ -1,0 +1,16 @@
+{
+ "id": "22-0115",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,184,333,249) Jär, härad\n\n![text](40,294,696,363) Sockenbeskrifning. - Fol. Orig.\n\n![text](183,406,653,476) = Engestr. B.VIII.2.38."
+}

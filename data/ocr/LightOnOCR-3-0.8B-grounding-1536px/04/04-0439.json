@@ -1,0 +1,16 @@
+{
+ "id": "04-0439",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](811,25,939,90) M. 225.\n\n![text](38,200,678,267) Berzelius, Johan Jacob\n\n![text](38,311,944,439) Dagbok under mitt vistande i London sommaren 1812. - Orig. 4:0."
+}

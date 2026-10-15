@@ -1,0 +1,16 @@
+{
+ "id": "26-0162",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](531,66,858,127) Vp11e:1998/99:15\n\n![text](99,235,651,294) Lagerkvist, Pär (1891-1974)\n\n![text](99,411,839,523) Dvärgen. Dramatiserad för teater med dockor av Inger Jalmert-Moritz\n\n![text](99,666,979,724) Pjäshäfte Stockholms Stadsteater. (Duplic.)"
+}

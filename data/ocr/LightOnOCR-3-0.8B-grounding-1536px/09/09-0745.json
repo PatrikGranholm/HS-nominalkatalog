@@ -1,0 +1,16 @@
+{
+ "id": "09-0745",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/745",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](755,27,941,94) * A. 404.\n\n![text](40,169,369,242) Deléen, C.\n\n![text](40,287,938,414) Boktr. C. Deléens övers. av Gaml.Test. (enl. Swedenborg) kanoniska böcker. 1-3. - Fol."
+}

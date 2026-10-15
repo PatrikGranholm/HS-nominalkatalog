@@ -1,0 +1,16 @@
+{
+ "id": "19-0371",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](41,130,929,190) Hemmer, Saga, f. Söderman (Borgå, Finland)\n\n![text](40,241,730,305) Till minne av Jarl Hemmer (tr.), 1944\n\n![text](134,356,377,414) i: Ep. S 68:2\n\n![text](133,472,800,584) Bil. till brev från Saga Hemmer till Sten Selander."
+}

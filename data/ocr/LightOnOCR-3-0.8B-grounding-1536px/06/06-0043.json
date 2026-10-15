@@ -1,0 +1,16 @@
+{
+ "id": "06-0043",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](48,207,477,279) Brahe, Per, d.ä.\n\n![text](47,327,455,391) Krönika om Gustaf I.\n\n![text](108,388,999,568) Se: Ludvigsson, Rasmus, En historia om gamla konung Gustaf...förbättrad och tillökt af herr Peder Brahe.\n\n![list](224,608,798,691)\nD. 480, D. 501, Rål.fol. 43."
+}

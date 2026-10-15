@@ -1,0 +1,16 @@
+{
+ "id": "20-0324",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,215,585,284) H r y g g i a r s t y k k i\n\n![text](27,333,972,509) Skaldavisorna ur H- som icke äro uptagne i Pe- ringskiölds uppl. af Norrska konungasagorna, efter msc. på kgl. bibl.\n\n![text](170,556,720,623) Engestr. B.III.1.20.(nr 1)."
+}

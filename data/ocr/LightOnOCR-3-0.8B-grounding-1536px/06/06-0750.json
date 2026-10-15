@@ -1,0 +1,16 @@
+{
+ "id": "06-0750",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/750",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](44,149,375,224) [B r ä n v i n ]\n\n![text](44,264,878,392) Sett att distillera åthskillige brenwijn. (s.136-140)\n\n![text](187,376,883,498) i: Isaeus, E.L.: Rerum memorabilium notariatz-boock. - I.i.l."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0202",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](803,27,951,106) A. 125.\n\n![text](25,244,466,317) Legendarium\n\n![text](27,357,581,435) Fragment. Perg. 2 bl. 4:0."
+}

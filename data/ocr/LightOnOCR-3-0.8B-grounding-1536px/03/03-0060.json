@@ -1,0 +1,16 @@
+{
+ "id": "03-0060",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](753,53,920,122) * B.485.\n\n![text](40,225,538,290) Bagge junior, Peter\n\n![text](38,340,945,516) Handlingar i revisionssaken emellan handelsmannen Peter Bagge junior och superkagöraren Ulric Martin Adlerstam."
+}

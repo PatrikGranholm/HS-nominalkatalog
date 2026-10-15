@@ -1,0 +1,16 @@
+{
+ "id": "02-0425",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](667,56,876,113) L 178:24:2\n\n![text](53,172,627,230) Aristophanes (445-385 f.Kr.)\n\n![text](53,285,914,403) LYSISTRATE. Bearb. för Dramaten av Hjalmar Gullberg & Ivar Harrie. Läsex.\n\n![text](57,458,403,519) (Duplic. pjäsex.)"
+}

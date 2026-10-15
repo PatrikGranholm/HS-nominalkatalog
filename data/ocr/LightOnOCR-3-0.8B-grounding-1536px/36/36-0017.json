@@ -1,0 +1,16 @@
+{
+ "id": "36-0017",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](670,6,938,98) Huseby 24 [A]\n\n![text](24,113,840,237) P h i l i p p e l e C h a n c e l i e r [omkr. 1160/1185-1236]\n\n![text](26,261,783,317) Sermones festivales. 183 fol. 1400-talet."
+}

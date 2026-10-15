@@ -1,0 +1,16 @@
+{
+ "id": "13-0406",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](787,27,916,94) X. 18.\n\n![text](39,161,657,230) Figrelius, Nicolaus B\n\n![text](39,274,998,457) Recept och medicinska annotationer i ett exemplar af Joh. Andreae Schmitzi...Medicinae practicae compendium. Hardervici 1653. - 12:0."
+}

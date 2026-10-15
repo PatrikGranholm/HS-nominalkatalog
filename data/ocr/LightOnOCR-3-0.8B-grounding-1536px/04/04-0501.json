@@ -1,0 +1,16 @@
+{
+ "id": "04-0501",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.38,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](40,215,577,294) [Besvärjelser]\n\n![text](40,339,855,457) Se: Recept och besvärjelser - i: Arvid Trolles Lagbok.13.4."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0734",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/734",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](46,168,520,250) [ B i s k o p s v a l ]\n\n![text](46,284,942,464) Se: Sibylliske orden vid biskopsvalet i Hernösand, d. 13 okt. 1830. - 8:0. Vt. 115."
+}

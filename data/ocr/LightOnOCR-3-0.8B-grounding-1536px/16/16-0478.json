@@ -1,0 +1,16 @@
+{
+ "id": "16-0478",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/478",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,224,566,293) Gustav II Adolf\n\n![text](27,345,740,409) Brev till fröken Ebba Brahe. Avskr.\n\n![text](129,454,721,531) Engestr. B.IV.1.7.(nr 29-30)."
+}

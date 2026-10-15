@@ -1,0 +1,16 @@
+{
+ "id": "51-0086",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](155,182,648,260) Virserums socken, Kalmar.\n\n![text](155,294,448,376) F.h.8. avd.34.\n\n![text](703,798,877,874) 580 L5"
+}

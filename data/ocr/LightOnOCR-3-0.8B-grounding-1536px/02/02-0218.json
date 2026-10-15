@@ -1,0 +1,16 @@
+{
+ "id": "02-0218",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](785,15,933,94) D. 142 c.\n\n![title](64,232,514,290) Annerstedt, Claes\n\n![text](64,344,938,572) Anteckningar från docenten Cl. Annerstedts föreläsningar öfver Nyare allmänna historien med särskilt afseende på den katolska reaktionen, höstterminen 1870. [Av] Axel Raphael. 8:o.\n\n![text](101,628,954,747) [Innehåller även smärre anteckningar i filosofi och litteraturhistoria; föreläsarna ej namngivna.]\n\n![image](466,814,537,935) black circular stamp with vertical white line"
+}

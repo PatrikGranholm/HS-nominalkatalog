@@ -1,0 +1,16 @@
+{
+ "id": "52-0210",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,234,422,317) Åhlström, O\n\n![text](20,359,329,424) Se: \"Eremiten\".\n\n![list](796,351,946,436)\nS. 143.\n\n![text](698,814,870,890) 012 25"
+}

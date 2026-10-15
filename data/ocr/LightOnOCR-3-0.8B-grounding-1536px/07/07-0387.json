@@ -1,0 +1,16 @@
+{
+ "id": "07-0387",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](30,219,668,295) [C e d e r, Johan, bergmästare]\n\n![text](30,337,968,469) Se: Gunsing, J., Återkallande av en attest ... 1687. Engestr.B.II.1.12.(nr 63)."
+}

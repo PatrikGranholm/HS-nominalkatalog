@@ -1,0 +1,16 @@
+{
+ "id": "16-0131",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](166,199,394,263) Greifswald.\n\n![text](164,314,696,384) Fiskar med järtecken 1588.\n\n![text](164,431,432,494) F.b.3. Bl.21."
+}

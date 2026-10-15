@@ -1,0 +1,16 @@
+{
+ "id": "02-0449",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](835,31,946,103) Vp.35\n\n![text](44,204,357,272) Arleqvin\n\n![text](46,311,940,435) galanterie krämare. Comoedia af 3 ypningar. - Fol. 65 s. Afskr. från 1700-talet."
+}

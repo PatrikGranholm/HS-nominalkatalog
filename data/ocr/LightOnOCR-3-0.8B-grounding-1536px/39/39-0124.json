@@ -1,0 +1,16 @@
+{
+ "id": "39-0124",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](737,5,890,90) R 48:15\n\n![text](68,231,987,317) [Runeberg, Johan Ludvig] [1804–1877]\n\n![text](68,355,250,424) Lamm, M.,\n\n![text](64,468,901,592) Runebergs senare liv och diktning (epik). Föreläsningar 1928."
+}

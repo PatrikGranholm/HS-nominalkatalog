@@ -1,0 +1,16 @@
+{
+ "id": "20-0363",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,130,974,247) H u l t m a n, Carl (1699-1788) statssekr., lands- hövding, adlad Carlsköld\n\n![text](45,303,399,358) Se: Carlsköld, Carl"
+}

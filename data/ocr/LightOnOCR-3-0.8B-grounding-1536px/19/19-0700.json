@@ -1,0 +1,16 @@
+{
+ "id": "19-0700",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](37,166,454,237) H j ä r n e , Harald\n\n![text](37,286,983,467) Föreläsningar över Rysslands historia 1611-; i: Nyström, J. F.: Anteckningar efter förel: r vid Upps. Univ. - = D. 142 a."
+}

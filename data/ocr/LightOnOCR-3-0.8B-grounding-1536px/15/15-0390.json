@@ -1,0 +1,16 @@
+{
+ "id": "15-0390",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](50,186,360,251) G e r a , J ö r a n\n\n![text](49,299,911,481) Se: Ödberg, F.: Om riksrådet friherre J ö r a n G e r a , den siste Geran, och hans tid 1520-88).- 1 Vol. 4:o. = I.g. 2."
+}

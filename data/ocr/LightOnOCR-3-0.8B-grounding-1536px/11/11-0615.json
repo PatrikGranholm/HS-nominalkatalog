@@ -1,0 +1,16 @@
+{
+ "id": "11-0615",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](816,31,964,103) Vf. 93.\n\n![text](42,150,967,224) Ekelund, Peter P-n, kyrkoherde\n\n![text](46,267,967,337) Verser i original och afskrift. Lösa blad. -\n\n![text](798,550,948,624) 1906/25"
+}

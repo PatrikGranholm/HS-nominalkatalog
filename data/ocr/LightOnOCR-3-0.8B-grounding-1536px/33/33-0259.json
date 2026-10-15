@@ -1,0 +1,16 @@
+{
+ "id": "33-0259",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](18,162,355,237) Norling, G\n\n![text](507,168,966,294) C kamererare i Riksgäldskontoret\n\n![text](20,331,975,407) Se Schiller, J.C.F., Moses' sändning. V.u. 856."
+}

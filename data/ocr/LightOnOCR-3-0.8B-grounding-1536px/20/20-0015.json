@@ -1,0 +1,16 @@
+{
+ "id": "20-0015",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](733,25,961,103) i: Vt. 128.\n\n![text](37,176,291,247) H o f , Sven\n\n![text](38,290,468,357) Verser till H- 1786.-"
+}

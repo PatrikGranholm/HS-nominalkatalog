@@ -1,0 +1,16 @@
+{
+ "id": "38-0388",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.84,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](31,254,141,316) Rom\n\n![text](33,364,998,534) Se: Boissart, J.J.: Inscriptionum antiquarum quæ tam Romæ, quam ... videntur ... 1559. Orig. 8:o. S. 68.\n\n![text](33,534,998,598) \" : Erizzo, N.A.1:e: Dispacci 1699-1701. D.1204.\n\n![text](33,584,998,710) \" : \" N. 2:e : Registro de dispacci 1767-1769. D. 1213:1-3.\n\n![text](33,716,998,836) \" : \" N.A. : Relazione al senato di Venezia. 29/10 1702. D. 1207."
+}

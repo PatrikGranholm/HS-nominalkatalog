@@ -1,0 +1,16 @@
+{
+ "id": "15-0433",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,161,620,224) Gesta Romanorum\n\n![text](40,266,980,402) Stycken ur Gesta Romanorum, med allegorisk utläggning. Bl.109 r - 152 r.\n\n![text](305,419,694,488) = Engestr.0sign.93."
+}

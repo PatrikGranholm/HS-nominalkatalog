@@ -1,0 +1,16 @@
+{
+ "id": "42-0664",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](188,169,277,247) Skå.\n\n![text](188,289,974,473) Konung Gustaf I:s kvittens på från Skå och Sånga kyrkor indraget kyrksilver.\n\n![text](187,509,294,591) 1545.\n\n![text](188,625,577,695) F.b.6. sid.241-242."
+}

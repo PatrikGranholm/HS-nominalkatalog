@@ -1,0 +1,16 @@
+{
+ "id": "18-0130",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,244,503,307) Hamilton, Ralph\n\n![text](48,357,971,472) Se: Letters, Intercepted, from an illustrious traveller to his sister...1802-3.\n\n![text](779,524,926,588) L.24:6."
+}

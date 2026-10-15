@@ -1,0 +1,16 @@
+{
+ "id": "22-0002",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](22,199,114,269) \"J u\n\n![text](42,306,964,437) flere kockar, ju värre soppa\". Proverbe dramatique.-\n\n![text](83,422,879,544) Se: Oxenstierna, J.G.& De la Gardie, J.G. i: = Vp. 3."
+}

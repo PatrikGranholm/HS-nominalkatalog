@@ -1,0 +1,16 @@
+{
+ "id": "04-0502",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](718,42,974,121) V.p. 11 b 34\n\n![text](64,207,259,272) Besök\n\n![text](64,376,966,627) Sångarens besök. Skärgårdsscen med sång. Efter en tysk idé bearbetad af W. I. 1871. 8:0."
+}

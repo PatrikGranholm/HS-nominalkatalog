@@ -1,0 +1,16 @@
+{
+ "id": "23-0097",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,111,653,171) Kasimir, Johan, pfalzgreve\n\n![text](57,215,927,277) Johan Kasimir till Gustav II Adolf. (Avskrift.)\n\n![text](112,333,463,393) Registraturet 1629.\n\n![text](57,450,519,506) Ahnlund, Nils, excerpter.\n\n![text](112,558,320,621) i: L 69:189"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0005",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](761,24,953,101) D. 517 b.\n\n![text](28,247,710,312) S a b e l l i c u s , M. Antonius\n\n![text](28,362,887,427) Opera ... med anteckningar av Erik XIV ...\n\n![text](29,427,275,487) Fol. Prgmbd."
+}

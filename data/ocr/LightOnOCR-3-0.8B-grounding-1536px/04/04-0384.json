@@ -1,0 +1,16 @@
+{
+ "id": "04-0384",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](59,114,859,237) B e r l i n g, Daniel Johansson (1726-1790) komminister\n\n![text](60,284,214,343) Autograf\n\n![text](116,398,413,461) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0032",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,167,494,237) Dijkman, Petter\n\n![text](36,277,959,351) Kort anmärkningh om nampnet Upsala. - Orig.\n\n![text](180,396,632,464) = Rålamb. 4:o., nr,71."
+}

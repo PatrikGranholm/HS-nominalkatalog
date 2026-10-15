@@ -1,0 +1,16 @@
+{
+ "id": "22-0171",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](58,106,840,177) [J ö n s s o n, Gabriel (1892- ) förf.]\n\n![text](55,338,731,454) E k, Emy, Excerpter och anteckningar i: L 147:69"
+}

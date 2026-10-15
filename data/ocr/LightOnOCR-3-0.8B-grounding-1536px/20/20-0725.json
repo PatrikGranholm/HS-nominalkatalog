@@ -1,0 +1,16 @@
+{
+ "id": "20-0725",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](755,29,964,96) P. 54:1-5.\n\n![text](44,206,498,279) Höjer, Benjamin\n\n![text](44,324,946,511) Föreläsningar öfver philosophiens historia 1-5. 1807-1808. Afskrifter efter anteckn. av sedermera prof. J.E. Boethius m.fl. - Fol."
+}

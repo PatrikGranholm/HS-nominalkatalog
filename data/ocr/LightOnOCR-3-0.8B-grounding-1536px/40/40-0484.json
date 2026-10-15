@@ -1,0 +1,16 @@
+{
+ "id": "40-0484",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,247,971,314) S c h e n b e r g , Petrus, lektor i Linköping\n\n![text](26,360,970,483) Om orsakerne till missförståndet emellan Johan III., Sigismund och hertig Carl. Afskr.\n\n![text](229,527,618,593) Rålamb. 4:o N:o 10."
+}

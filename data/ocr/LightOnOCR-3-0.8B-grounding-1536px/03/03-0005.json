@@ -1,0 +1,16 @@
+{
+ "id": "03-0005",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](24,224,443,292) Baazius, Johan\n\n![text](24,331,992,645) Riksens råd försvarelse bref gifwit M. Johanni Baaz, juli 1629 [samt:] Johannis Baazii swar, skrifwit till episcopum och consistorium Wexionense om citation att swara uti theras consistorio tanquam foro competenti ...\n\n![text](168,697,764,776) Engestr. B.IV.1.7.(nr 31-32)."
+}

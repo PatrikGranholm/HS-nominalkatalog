@@ -1,0 +1,16 @@
+{
+ "id": "04-0085",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](571,39,870,106) Vp 11e:1990/91:1\n\n![text](51,147,892,329) Bergenstråhle, Johan (1935- ) & Eriksson, Göran O. (1929- )\n\n![text](53,379,387,436) MINNS DU DEN STAD.\n\n![text](52,493,979,614) Pjäshäfte Stockholms Stadsteater spelåret 1990/91. [Duplic.]"
+}

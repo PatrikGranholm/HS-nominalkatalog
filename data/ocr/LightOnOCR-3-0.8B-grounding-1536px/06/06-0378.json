@@ -1,0 +1,16 @@
+{
+ "id": "06-0378",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/378",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](777,48,925,119) D. 224.\n\n![text](48,177,517,252) [Brenner, Elias]\n\n![text](42,296,983,536) Inventarium öfver Elias Brenners Svenska myntsamling, underskrivet av Urban Hjärne, N.K. Törnhielem och N.Keder. (Avskrift av Keders hand.) - 4:0., 1 häfte."
+}

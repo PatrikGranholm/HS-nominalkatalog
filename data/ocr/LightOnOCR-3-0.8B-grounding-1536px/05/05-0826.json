@@ -1,0 +1,16 @@
+{
+ "id": "05-0826",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/826",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](50,67,424,142) Bosättning,\n\n![text](51,183,385,247) Adlig, 1500-talet.\n\n![text](51,298,511,364) Ahnlund, Nils, excerpter.\n\n![text](104,409,274,476) i: L 69:4"
+}

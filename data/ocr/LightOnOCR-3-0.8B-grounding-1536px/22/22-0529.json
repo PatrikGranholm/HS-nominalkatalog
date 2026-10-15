@@ -1,0 +1,16 @@
+{
+ "id": "22-0529",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](907,54,950,119) 1.\n\n![text](35,120,721,196) [K a r l XII (1682-1718) sv. konung]\n\n![text](32,234,999,301) Falkenklo, Jakob (1649-1716) assessor i Svea hovrätt\n\n![text](30,355,999,707) Memorial ang. skuldförbindelse från häradshövd. Hans Bergman till tygmästaren Arfved von Runneberg, Hans Bergmans obligationskopia för lån av Arfved von Runneberg 1686, Brev till konung Karl XII från Hans Bergman om överleverering 1700, Likvidationskommissionens räkning för Hans Bergman 1682"
+}

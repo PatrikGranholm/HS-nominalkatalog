@@ -1,0 +1,16 @@
+{
+ "id": "06-0933",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/933",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](825,58,955,129) M. 61.\n\n![text](38,185,474,252) Busser, H B\n\n![text](39,288,940,428) Utkast till beskrifning om Upsala. D.l: Om Upsala academie. - Orig. 4:0. 196 s."
+}

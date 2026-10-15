@@ -1,0 +1,16 @@
+{
+ "id": "35-0427",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](701,19,927,90) i: Vt. 128.\n\n![text](14,224,505,322) [Petræus, Joseph]\n\n![text](27,354,933,475) Verser vid hans bröllop 1732 med Annika Sigfridsdotter.\n\n![text](27,466,993,653) Verser vid hans begrafning 1735. Båda på finsk-svenska, afskrifna 1805 af A.J.Arvidsson."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0234",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](162,262,653,327) Rimbo socken, Sthlms län.\n\n![text](161,368,471,444) F.h.3 bl.84,85."
+}

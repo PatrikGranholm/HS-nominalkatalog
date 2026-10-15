@@ -1,0 +1,16 @@
+{
+ "id": "31-0614",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](822,16,974,106) Vp. 44.\n\n![text](29,247,788,316) M o l i è r e, Jean Baptiste Poquelin\n\n![text](29,361,994,486) Den bedragne Sicilianen. Komedi i 1 akt. Öfversatt af P.A.Borg. Fol."
+}

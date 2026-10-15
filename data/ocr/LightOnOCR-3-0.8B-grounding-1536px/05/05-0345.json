@@ -1,0 +1,16 @@
+{
+ "id": "05-0345",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](812,27,961,103) Vf. 49.\n\n![title](41,184,375,252) B li x , Magnus\n\n![text](43,287,963,579) Svar på den af Vitterhetssällskapet i Göteborg framställda frågan Hvad värkan skådespel hafva på et Folks seder ? Afskrift, felaktigt tillagd Samuel Ödman. - 4 bl. 8:0, i kart."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0007",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](800,19,951,106) x. 536.\n\n![text](26,235,381,306) Tractatus\n\n![text](26,347,576,421) de mutacionibus auræ. 1487.\n\n![text](701,801,872,879) 900 87"
+}

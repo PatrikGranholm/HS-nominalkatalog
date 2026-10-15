@@ -1,0 +1,16 @@
+{
+ "id": "28-0589",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/589",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](51,192,644,259) Linköpings blodbad\n\n![text](55,362,996,596) [Relation om Linköpings blodbad. Börjar: \"Anno 1600, d. 20 martii blefwo desse högwälborne herrar... utförde af Lindkiöpings hus till att aflijfwas, ...\" ] - Avskr., 1700-t.\n\n![text](274,644,636,714) I: V.s.33 a (nr 21)."
+}

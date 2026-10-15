@@ -1,0 +1,16 @@
+{
+ "id": "17-0033",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,213,541,285) G y l l e n b o r g, Carl\n\n![text](27,332,968,457) Brev till Ch. E. Lewenhaupt ang. drottning Ulrika Eleonoras död, 1741.\n\n![text](149,497,700,572) Engestr. B.II.2.21. (nr 5)."
+}

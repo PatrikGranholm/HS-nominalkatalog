@@ -1,0 +1,16 @@
+{
+ "id": "50-0047",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](583,49,838,122) V.p. 11 b 12\n\n![text](40,146,746,217) d e Vega, Lope (1562-1635) spa. förf.\n\n![text](24,242,527,324) ( L o p e d e V e g a )\n\n![text](62,412,972,744) Konung och bonde. Lustspel i fyra akter. Fri öfvers. efter den af Anton Förster för tyska scehen verkställda bearbetningen. Af Ludvig Josephson.\n\n![text](65,764,288,829) 1880-talet.\n\n![text](703,803,965,875) 970 05 Fol."
+}

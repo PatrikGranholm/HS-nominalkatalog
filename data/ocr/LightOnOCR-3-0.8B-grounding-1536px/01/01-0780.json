@@ -1,0 +1,16 @@
+{
+ "id": "01-0780",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/780",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](46,211,603,290) [ Altranstädt ]\n\n![text](46,334,969,514) Se : Lundstedt, B. : Redogörelse ang. insamlingen af bidrag för en minnesvård över konung Carl XII."
+}

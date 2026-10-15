@@ -1,0 +1,16 @@
+{
+ "id": "49-0308",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](631,1,861,127) $\\text{U. 373.}$\n\n![text](40,207,684,275) Waller, Per Komminister\n\n![text](42,376,964,446) Anteckningar om den Wallerska släktsamlingen.\n\n![text](40,487,248,560) 1 bl. 4:0.\n\n![footer](701,801,875,879) CCE 67"
+}

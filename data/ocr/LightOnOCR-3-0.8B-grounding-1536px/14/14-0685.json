@@ -1,0 +1,16 @@
+{
+ "id": "14-0685",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/685",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](174,303,562,367) \"Fárbrevet\"\n\n![text](151,414,887,593) Seyðabrævið, den äldsta färöiska urkunden: Isl. perg. nr 33 4:o, fol. 73v-74r."
+}

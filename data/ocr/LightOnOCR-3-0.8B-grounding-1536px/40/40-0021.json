@@ -1,0 +1,16 @@
+{
+ "id": "40-0021",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](548,25,940,82) NS 1974/98:10 Edfelt\n\n![text](20,128,772,246) S a c h s, Nelly (Leonie) (1891-1970) förf.\n\n![text](18,304,996,532) Und niemand weiss weiter. Auswahl aus dem Lyrikmanuskript \"Und niemand weiss weiter\". 12 s. [Maskinskr., genomslagskop.] Ded. till Brita och Johannes Edfelt, nov. 1956"
+}

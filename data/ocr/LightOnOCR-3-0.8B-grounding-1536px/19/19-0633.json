@@ -1,0 +1,16 @@
+{
+ "id": "19-0633",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/633",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](787,5,979,82) * A. 418.\n\n![text](37,184,387,249) Historia.\n\n![text](38,297,900,419) The 4 evang. historia ... om vår frelseres lefvende. - Fol. 289 s."
+}

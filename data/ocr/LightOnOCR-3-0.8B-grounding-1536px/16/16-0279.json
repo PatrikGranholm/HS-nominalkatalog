@@ -1,0 +1,16 @@
+{
+ "id": "16-0279",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/279",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](753,53,979,117) i: P. 43 a.\n\n![text](40,188,978,255) G r u b b e , Samuel, professor, f.1786, d.1853.\n\n![text](40,301,961,427) Utdrag ur Prof.Grubbes föreläsningar i philosophiens historia.- 1 Vol. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0172",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.11,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](775,17,946,108) $\\times$ D. 534.\n\n![text](27,247,561,312) Simonsson, Anders\n\n![text](25,361,999,541) Kort doch uthförlig berättelse huru det ynckelige mordet med grefve Svante Sture ... hr Niels och Erich Sture ... hafver sig rätt tilldragit.\n\n![page_number](466,822,542,950) 1"
+}

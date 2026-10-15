@@ -1,0 +1,16 @@
+{
+ "id": "28-0202",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](703,33,929,106) i: Vt. 128.\n\n![text](25,241,872,318) [L i l l i e h ö ö k , Mårten, Krigsråd]\n\n![text](27,357,517,431) Verser öfver honom 1714."
+}

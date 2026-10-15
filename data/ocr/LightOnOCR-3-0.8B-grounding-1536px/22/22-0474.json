@@ -1,0 +1,16 @@
+{
+ "id": "22-0474",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,212,303,294) [Karl XI]\n\n![text](29,333,931,461) Se: Heinsius, N., In decimum tertium natalem Engestr. B.I.2.33.(nr 7)."
+}

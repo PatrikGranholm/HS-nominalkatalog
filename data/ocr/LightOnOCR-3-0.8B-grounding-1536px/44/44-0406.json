@@ -1,0 +1,16 @@
+{
+ "id": "44-0406",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,252,383,314) Stockholm\n\n![text](27,362,968,429) Stockholms stads privilegier. Fol. 1600-talet.\n\n![text](212,477,620,544) Engestr. B.VIII.2.2.\n\n![text](709,797,881,874) 44 403"
+}

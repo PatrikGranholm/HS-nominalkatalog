@@ -1,0 +1,16 @@
+{
+ "id": "03-0022",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,172,759,247) [ Backmansson, Andreas]\n\n![text](40,290,535,352) Se: Nordencrantz, Andreas"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1075",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1075",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](718,25,907,101) * D. 652.\n\n![text](46,172,688,240) Boecler, Johann Heinrich\n\n![text](48,287,994,352) Historia belli Danici.- Renskr.från 1600-talet."
+}

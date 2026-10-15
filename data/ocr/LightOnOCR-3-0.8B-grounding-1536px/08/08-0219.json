@@ -1,0 +1,16 @@
+{
+ "id": "08-0219",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](717,19,960,82) U 387:42:1-11\n\n![text](37,214,864,280) C o l l i j n, Isak Gustaf Alfred (1875-1949)\n\n![text](36,358,907,477) Samlingar till Lübecks boktryckerihistoria. [Se förteckn. i realkat.]"
+}

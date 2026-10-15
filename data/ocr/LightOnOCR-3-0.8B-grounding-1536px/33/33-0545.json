@@ -1,0 +1,16 @@
+{
+ "id": "33-0545",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,81,933,159) R. 25.\n\n![text](27,241,262,303) Nätter\n\n![text](29,354,906,421) Anteckningar till Markalls sömnlösa nätter."
+}

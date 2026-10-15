@@ -1,0 +1,16 @@
+{
+ "id": "33-0026",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,244,588,319) Norbergs kyrka\n\n![text](31,362,622,429) Antifonarium i N. kyrkas ägo.\n\n![text](72,448,422,511) Se: Antifonarium.\n\n![text](762,438,931,512) A. 96 b."
+}

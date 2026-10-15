@@ -1,0 +1,16 @@
+{
+ "id": "47-0547",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](153,257,664,329) Timmele socken, Älvsb. län.\n\n![text](153,371,543,446) F.h.9. avd.[II]:65.\n\n![page_number](698,801,872,881) 47 546"
+}

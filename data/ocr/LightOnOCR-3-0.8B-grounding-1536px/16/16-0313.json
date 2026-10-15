@@ -1,0 +1,16 @@
+{
+ "id": "16-0313",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.73,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](40,171,307,233) Gräna.\n\n![text](40,274,994,347) Se: Helin, J.: Jubel-qväde ... 1752.- = Vt.131."
+}

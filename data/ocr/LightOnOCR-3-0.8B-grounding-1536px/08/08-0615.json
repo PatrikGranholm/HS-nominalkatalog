@@ -1,0 +1,16 @@
+{
+ "id": "08-0615",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](694,25,940,96) i: Vt.128:1.\n\n![text](42,162,235,229) C r u u s\n\n![text](42,272,348,340) Verser till C-."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0157",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](741,10,878,74) L 55:39\n\n![text](41,154,820,212) Internationellt hjälparbete\n\n![text](39,266,914,387) Föredrag och handlingar (i: Kerstin Hesselgrens efterlämnade papper)"
+}

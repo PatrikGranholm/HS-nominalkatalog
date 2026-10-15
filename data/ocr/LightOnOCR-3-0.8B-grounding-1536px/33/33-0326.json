@@ -1,0 +1,16 @@
+{
+ "id": "33-0326",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](31,137,317,199) Normalm\n\n![text](31,254,459,316) Norrbro, Norrström m.m.\n\n![text](31,368,494,433) Ahnlund, Nils, excerpter.\n\n![text](87,483,275,548) i: L 69:34"
+}

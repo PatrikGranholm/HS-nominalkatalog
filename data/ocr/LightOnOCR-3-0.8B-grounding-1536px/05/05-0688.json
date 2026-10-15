@@ -1,0 +1,16 @@
+{
+ "id": "05-0688",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/688",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,112,972,224) Boneau, Gustaf (1683-1754) kansliråd, statssekr., adlad Boneauschiöld\n\n![text](60,281,527,339) Se: Boneauschiöld, Gustaf"
+}

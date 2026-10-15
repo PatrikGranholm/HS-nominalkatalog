@@ -1,0 +1,16 @@
+{
+ "id": "24-0499",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](51,187,86,243) $\\mathcal{K}$\n\n![text](29,244,881,311) Christina, Biörn Nielsons hustru.\n\n![text](27,361,965,427) Bekostade utskrivn. av hs Klosterläsning= A.3."
+}

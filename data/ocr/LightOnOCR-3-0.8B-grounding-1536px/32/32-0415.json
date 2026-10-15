@@ -1,0 +1,16 @@
+{
+ "id": "32-0415",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](25,246,607,322) Nescher, Daniel Georg\n\n![text](27,361,966,486) Se: Visbok af 68 visor ... afskrifne af N-r a:o 1768. 4:o Vs. 66.\n\n![text](27,479,965,547) \" : Samling af visor. Afskrifne af N-r. 4:o. Vs. 67.\n\n![text](27,592,965,724) \" : Afhandlingar uti vitterheten o. poësien samt åtskill. poëmer. 55 st. 4:o. Vs. 68.\n\n![text](27,714,964,842) \" : Visor och verser, de fleste Bacchanaliske 70 st. Fol. Vs. 69."
+}

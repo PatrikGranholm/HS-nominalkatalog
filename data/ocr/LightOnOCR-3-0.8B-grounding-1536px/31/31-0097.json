@@ -1,0 +1,16 @@
+{
+ "id": "31-0097",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](779,27,948,102) Vf. 152.\n\n![text](24,248,584,316) Mellin, Gustaf Henrik\n\n![text](25,361,933,545) Wisburs saga. Författad på Stigslund vintern 1821-22. Egenh. ms. med talrika rättelser af förf.\n\n![text](127,531,989,660) Gåfva till KB af red. Helge Sandberg 30.9. 1924."
+}

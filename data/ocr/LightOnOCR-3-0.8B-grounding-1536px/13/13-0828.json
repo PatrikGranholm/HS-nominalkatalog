@@ -1,0 +1,16 @@
+{
+ "id": "13-0828",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/828",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](30,114,316,175) Fornfynd\n\n![text](34,229,328,284) i Stockholm m.m.\n\n![text](33,341,493,401) Ahnlund, Nils, excerpter.\n\n![text](88,454,277,519) i: L 69:39"
+}

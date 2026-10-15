@@ -1,0 +1,16 @@
+{
+ "id": "16-0173",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,144,664,209) Gribner, Michael Henrik\n\n![text](46,257,722,327) Se: Nelander, Johan.- = * B.398."
+}

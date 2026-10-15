@@ -1,0 +1,16 @@
+{
+ "id": "52-0062",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](744,16,949,94) i: B. 963.\n\n![text](28,241,382,306) Z e d r i t z , G\n\n![text](27,356,953,480) Underdåligt ödmjukt memorial med bemötande av myntmästaren Lorentz Careelbergs inlagor.\n\n![footer](696,818,867,891) 290 ZS"
+}

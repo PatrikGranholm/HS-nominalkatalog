@@ -1,0 +1,16 @@
+{
+ "id": "31-0025",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,250,385,314) Meditatio\n\n![text](29,358,949,432) super moderna pace, habita 2. Maji 1721. 4:o.\n\n![text](192,476,580,543) Engestr. B.II.2.22."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0166",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,205,659,277) J ö n s B u d d e . [Övers.]\n\n![text](44,324,655,604) Se: Judits bok.- i: = A. 1. \": Esters bok.- i: = A. 1. \": Ruts bok.- i: = A. 1. \": Machabeernas bok. = A. 1."
+}

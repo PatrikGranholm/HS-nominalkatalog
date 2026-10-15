@@ -1,0 +1,16 @@
+{
+ "id": "37-0009",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](120,111,999,168) Psalmi penitentiales Italien, 1475-1500\n\n![text](118,214,421,287) i Huseby 19 [A]"
+}

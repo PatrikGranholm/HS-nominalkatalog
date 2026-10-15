@@ -1,0 +1,16 @@
+{
+ "id": "28-0360",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,83,853,148) L 157\n\n![text](51,190,796,314) Lindbom, Tage Leonard (1909- ) fil.dr, arkivman, förf.\n\n![text](53,364,941,484) 1.433 brev till och från Tage Lindbom. Övriga brev 6. Diverse. Se förteckning i realkatalogen!"
+}

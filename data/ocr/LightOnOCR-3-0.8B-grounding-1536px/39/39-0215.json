@@ -1,0 +1,16 @@
+{
+ "id": "39-0215",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](818,25,948,98) P. 10.\n\n![text](29,251,498,322) Rydelius, Andr.\n\n![text](29,361,974,493) Logica. Föreläsningskollegium antecknadt af en ynglings hand. 4:0."
+}

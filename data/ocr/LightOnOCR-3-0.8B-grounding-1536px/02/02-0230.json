@@ -1,0 +1,16 @@
+{
+ "id": "02-0230",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.51,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](735,27,959,95) i:H.10c:49.\n\n![text](40,251,450,324) [Anrep, släkten]\n\n![text](37,369,964,494) Biographica och genealogica m.m. ang. släkten Anrep."
+}

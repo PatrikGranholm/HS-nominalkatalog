@@ -1,0 +1,16 @@
+{
+ "id": "19-0590",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,190,700,257) H i l l e s t r ö m , Karl Peter\n\n![text](42,307,437,375) Biograf. handlingar\n\n![text](124,369,938,431) i: Eichhorn: Konsthist.saml.4. = I. 15."
+}

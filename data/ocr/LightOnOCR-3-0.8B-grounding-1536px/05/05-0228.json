@@ -1,0 +1,16 @@
+{
+ "id": "05-0228",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](787,58,938,128) i: R. 7.\n\n![text](40,180,594,244) Biörnk lou ,Matthias\n\n![text](40,287,999,477) Quaestiones ex historia et chronologia. (Regler för den historiska undervisningen uppställda av M. B., i Wien.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0113",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](725,84,974,146) SgKB 88/25;2\n\n![text](108,241,927,311) Strindberg, August (1949–1912)\n\n![text](107,362,911,539) Carl XII. Slaktat ex. av orig.uppl. med ändringar och strykningar av Sg. Bearbetning för kammarspel.\n\n![page_number](714,800,887,876) 45 112"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0400",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,240,664,312) Kristina, sv. drottning\n\n![text](26,358,948,481) Drottning Kristinas abdikationsakt och underhållsrecess, 1 juni 1654.\n\n![text](230,524,798,594) Engestr. B.I.2.12. (N:o 14)."
+}

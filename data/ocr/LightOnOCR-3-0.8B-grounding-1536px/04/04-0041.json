@@ -1,0 +1,16 @@
+{
+ "id": "04-0041",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](753,34,920,112) * D.101.\n\n![text](48,201,644,267) Bergkmann, Severin\n\n![text](44,314,957,447) Jarzettel oder Cronicktafel... von Anbeginn der Welt bis auf das 1564 Jars... - Orig.Fol."
+}

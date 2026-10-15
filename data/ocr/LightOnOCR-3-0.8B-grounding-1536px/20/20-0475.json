@@ -1,0 +1,16 @@
+{
+ "id": "20-0475",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/475",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](768,13,919,91) X. 565.\n\n![text](35,164,477,237) Hydrostatik\n\n![text](37,279,838,351) Föreläsningar i Hydrostatiken.- 4:0."
+}

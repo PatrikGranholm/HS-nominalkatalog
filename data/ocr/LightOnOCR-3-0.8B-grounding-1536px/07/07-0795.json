@@ -1,0 +1,16 @@
+{
+ "id": "07-0795",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/795",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](812,32,944,106) K. 43.\n\n![text](41,150,578,216) Chytraeus, Herman\n\n![text](42,262,985,440) Hermanni Chytraei Wejani Rerum Danicarum opusculum, in decem libros distinctum 1598... - 4:0."
+}

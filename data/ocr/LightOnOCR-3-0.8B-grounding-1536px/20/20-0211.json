@@ -1,0 +1,16 @@
+{
+ "id": "20-0211",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](768,15,961,90) * D. 134.\n\n![text](41,181,416,244) Horn, Christer\n\n![text](41,296,941,474) Anteckningar och samlingar rörande främmande länders historia under nyare tiden.- Orig. 4:0."
+}

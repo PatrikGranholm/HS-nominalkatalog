@@ -1,0 +1,16 @@
+{
+ "id": "28-0617",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](29,251,559,317) Linné, Carl von, d.ä.\n\n![text](31,362,904,434) Tankar om ordsaken till frossan 1734, 1735.\n\n![text](135,477,966,546) i: Nyman, Hans: Läkare-book. X. 60."
+}

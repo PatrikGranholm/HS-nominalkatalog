@@ -1,0 +1,16 @@
+{
+ "id": "16-0018",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](133,106,272,158) Graduale\n\n![text](131,211,783,337) Åtta blad ur ett graduale är inhäftade i vol. Huseby 22 [A]"
+}

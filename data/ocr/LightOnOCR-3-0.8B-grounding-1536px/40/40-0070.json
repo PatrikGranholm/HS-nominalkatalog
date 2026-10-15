@@ -1,0 +1,16 @@
+{
+ "id": "40-0070",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](781,24,934,109) D. 849.\n\n![text](27,254,429,324) Sagu-Brott\n\n![text](27,364,664,440) av 1734 års riksdag. 1 bd. fol."
+}

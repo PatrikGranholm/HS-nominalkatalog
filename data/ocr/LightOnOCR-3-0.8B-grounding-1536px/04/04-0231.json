@@ -1,0 +1,16 @@
+{
+ "id": "04-0231",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](805,47,870,117) Q 1\n\n![text](122,162,774,284) Bergman, E Ingmar (1918- regissör\n\n![text](120,339,882,524) Ormens ägg en film av I.B. Cinematograph, Fårö 1976. [Duplic.]"
+}

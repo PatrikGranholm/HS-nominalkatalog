@@ -1,0 +1,16 @@
+{
+ "id": "12-0540",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,169,683,237) Erlinghundra härad\n\n![text](42,281,927,401) Ärfeligen...bortgifne Gods uti... E- härad 1655. -\n\n![text](207,431,657,494) = Engestr. C.VII.1.18."
+}

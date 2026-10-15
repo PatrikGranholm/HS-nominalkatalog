@@ -1,0 +1,16 @@
+{
+ "id": "30-0199",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,251,605,314) Malmström, Johannes\n\n![text](27,364,999,546) Se: Reftelius, Johannes och Malmström, Johannes, Prolegomena ad codicem communem juris patrii ... *B. 366.\n\n![image](464,827,537,948) black circle with vertical white line inside"
+}

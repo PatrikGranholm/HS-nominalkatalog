@@ -1,0 +1,16 @@
+{
+ "id": "52-0631",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](159,191,814,271) Östra Tunhems socken, Skarab.län.\n\n![text](157,308,446,383) F.h.9. avd.57.\n\n![text](698,818,869,894) LC9 25"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0599",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/599",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](791,46,949,112) R 34:165\n\n![text](12,144,962,274) [C r u s e n s t o l p e, Magnus Jacob (1795-1865), förf.]\n\n![text](28,326,814,451) Warburg, Karl (1852-1918) Föreläsning vid Göteborgs högskola år 1890"
+}

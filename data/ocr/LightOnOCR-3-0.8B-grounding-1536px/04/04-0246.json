@@ -1,0 +1,16 @@
+{
+ "id": "04-0246",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,18,903,94) i: X.378.\n\n![text](44,188,622,257) Bergman, Torbern Olof\n\n![text](44,303,942,431) Yttrande vid Vetenskapsakademiens berättelse ang. bränvinsämnen...1775. - Orig."
+}

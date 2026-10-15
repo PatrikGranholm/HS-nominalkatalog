@@ -1,0 +1,16 @@
+{
+ "id": "48-0729",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](25,248,478,314) U t t i n i , François\n\n![text](29,358,966,543) Se: Wellander, J., Skaldestycken till Deras Kongl. Maj:s krönings-act. Satte i musique av U. Vt. 83.\n\n![text](705,804,875,879) 82L 8b"
+}

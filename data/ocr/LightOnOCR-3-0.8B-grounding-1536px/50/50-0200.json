@@ -1,0 +1,16 @@
+{
+ "id": "50-0200",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,0,968,90) xF. m. 42.\n\n![text](24,232,455,300) Verelius, Ol.\n\n![text](23,349,889,474) Nota in epistolam Jo. Schefferi de situ et vocabulo Upsaliæ 1687. fol.\n\n![text](704,803,877,877) 661 09"
+}

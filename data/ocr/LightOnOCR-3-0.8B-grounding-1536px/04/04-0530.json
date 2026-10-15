@@ -1,0 +1,16 @@
+{
+ "id": "04-0530",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  953
+ ],
+ "text": "![header](796,41,944,104) B. 956.\n\n![text](46,204,688,269) Bibeltrycktunn an\n\n![text](48,312,907,431) [Specification] huru mycket betalas skulle för bibeltryckstunn an. - Fol. 54 bl."
+}

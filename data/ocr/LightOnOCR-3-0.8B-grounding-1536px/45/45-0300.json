@@ -1,0 +1,16 @@
+{
+ "id": "45-0300",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](622,19,977,222) SgKB:2002/50 pf\n\n![text](68,118,390,297) STRINDBERG\n\n![text](67,280,662,451) Mesopotamica, Ms.\n\n![text](111,457,924,625) uppsats ämnad på En Bå°Bör\n\n![page_number](696,797,872,884) 45 298"
+}

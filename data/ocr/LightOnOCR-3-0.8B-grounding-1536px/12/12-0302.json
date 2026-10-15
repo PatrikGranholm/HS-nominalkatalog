@@ -1,0 +1,16 @@
+{
+ "id": "12-0302",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](38,161,391,237) [ England ]\n\n![text](37,279,975,400) Afhandlingar, dels tryckta, dels handskrifna, hörande till Engelska historien. - Fol. Afskr.\n\n![text](159,448,608,512) = Engestr. C.XII.1.13."
+}

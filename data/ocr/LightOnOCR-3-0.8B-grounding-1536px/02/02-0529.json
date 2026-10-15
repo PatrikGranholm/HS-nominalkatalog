@@ -1,0 +1,16 @@
+{
+ "id": "02-0529",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](116,207,224,274) Aros.\n\n![text](116,304,731,383) Om the tvänne arus 1 Sverighe.\n\n![text](118,422,427,497) F.b.12. sid.26."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0136",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](777,22,944,96) $^{\\times}$ D. 110.\n\n![text](25,246,685,317) Silfverstråle, Isac\n\n![text](26,362,948,491) Inledning till Europaiske staterne. Afskr. af Olav Chr. Anzelio 1716. 4:0."
+}

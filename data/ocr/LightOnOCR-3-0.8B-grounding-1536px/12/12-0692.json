@@ -1,0 +1,16 @@
+{
+ "id": "12-0692",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/692",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](529,42,833,112) Vp 11e:1968/69:4\n\n![text](62,131,388,194) Euripides\n\n![text](61,240,661,306) MEDEA. Övers.: Hjalmar Gullberg.\n\n![text](62,354,998,420) Pjäshäfte Stadsteatern spelåret 1968/69. [Duplic.]"
+}

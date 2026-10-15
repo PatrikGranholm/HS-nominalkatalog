@@ -1,0 +1,16 @@
+{
+ "id": "20-0118",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](762,44,916,128) B 414 j\n\n![text](53,247,912,322) Holmbergson, Johan (1754–1842)\n\n![text](53,362,975,541) Föreläsningar öfver ärfda balken. Anteckningar av Carl Magnus David Hall från början av 1830-talet. 1 bd. 4:0."
+}

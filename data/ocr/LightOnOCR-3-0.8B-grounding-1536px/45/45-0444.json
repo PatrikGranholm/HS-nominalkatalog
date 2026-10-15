@@ -1,0 +1,16 @@
+{
+ "id": "45-0444",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](637,11,1000,162) S<sub>KB</sub>:2002/54p<sub>e</sub>\n\n![title](75,70,411,190) STRINDBERG\n\n![text](71,197,999,642) ~ Oppen brev til Intima Teatern. Det første avset av knektmet. Heustrden av Kon. i KB = S<sub>KB</sub>:78/95\n\n![text](712,800,881,877) 45 442"
+}

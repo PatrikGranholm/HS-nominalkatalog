@@ -1,0 +1,16 @@
+{
+ "id": "06-0907",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/907",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](91,107,546,169) Burghausen, Herman von\n\n![text](91,217,524,282) Sköldebrev 20/10 1652\n\n![text](90,337,729,402) i: Sköldebrevssamlingen, skåp 1"
+}

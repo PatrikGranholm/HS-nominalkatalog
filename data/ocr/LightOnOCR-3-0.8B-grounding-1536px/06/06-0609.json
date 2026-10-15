@@ -1,0 +1,16 @@
+{
+ "id": "06-0609",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](44,119,509,197) [B r o m s, lärftkrämare]\n\n![text](43,237,843,307) Essen, Gustaf Johan von (1700-1774) överste\n\n![text](41,351,974,582) Inlaga till kungl. hovrätten med besvär över domen i rådhusrätten 22 febr 1766 emellan lärftkrämaren Broms borgenärer och hans änka An Cath. Backman, 1767\n\n![text](96,638,393,695) i: Autografsaml.\n\n![image](455,819,528,937) black circle with vertical gray line inside"
+}

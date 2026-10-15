@@ -1,0 +1,16 @@
+{
+ "id": "47-0340",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.52,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](66,127,583,203) Thord - Gray, Ivor\n\n![text](66,304,583,370) se: Hallström, Ivar Thord\n\n![page_number](707,797,881,874) 47 339"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0646",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/646",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.83,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](740,11,935,84) i A. 452 a.\n\n![text](45,219,240,276) E t h i c a\n\n![text](46,379,968,501) Ethica christiana, det är med then Hel: Skrift enlige lefwernes regler ... [Anon.]\n\n![text](46,831,187,905) 1948/31."
+}

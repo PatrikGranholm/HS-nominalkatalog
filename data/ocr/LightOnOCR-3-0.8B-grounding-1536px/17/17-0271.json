@@ -1,0 +1,16 @@
+{
+ "id": "17-0271",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](27,214,346,287) Göteborg\n\n![text](27,312,929,451) Göteborgs stadsprivilegier, på tyska, 4 juni 1621.\n\n![text](132,486,662,564) Engestr. B.I.2.2. (nr 29)."
+}

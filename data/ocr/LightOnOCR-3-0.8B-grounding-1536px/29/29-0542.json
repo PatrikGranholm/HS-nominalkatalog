@@ -1,0 +1,16 @@
+{
+ "id": "29-0542",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](718,27,909,101) U. 372 a.\n\n![text](27,248,425,316) Läsesalong\n\n![text](28,361,931,487) Styrelseprotokoll från Stockholms läsesalong 1883–1927. En portf. fol."
+}

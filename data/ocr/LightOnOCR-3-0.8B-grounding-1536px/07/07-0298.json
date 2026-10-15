@@ -1,0 +1,16 @@
+{
+ "id": "07-0298",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,172,311,236) Carrion\n\n![text](37,282,999,352) Se: Merindades, las, de Carrion... - M. 163 a."
+}

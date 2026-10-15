@@ -1,0 +1,16 @@
+{
+ "id": "48-0174",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](738,18,963,94) i: V.a. 25.\n\n![text](24,244,641,311) T u d e r t i n u s , Antonius\n\n![text](24,357,948,484) Övers. till latin av Plutarchus Teseus, till- ägnad kondottieren Braccio di Montone.\n\n![page_number](701,803,874,881) 48 173"
+}

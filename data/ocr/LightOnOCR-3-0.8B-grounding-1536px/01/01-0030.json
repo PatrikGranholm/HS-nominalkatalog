@@ -1,13 +1,16 @@
 {
  "id": "01-0030",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/30",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 20.81,
+ "temperature": 0.0,
+ "seconds": 5.07,
  "image_size": [
   1536,
   911
  ],
- "text": "![title](27,111,510,182) [A c h l e k, Carl, dräng]\n\n![text](27,220,920,286) Creutz, Gustaf (1683–1746) överste, landshövding\n\n![text](27,336,919,511) Anhållan om resepass för grevinnan Hedvig Helena Creutz och två fröknar, drängen Carl Achlek och pigan Stina Lang 1734\n\n![text](82,568,379,621) i: Autografsaml."
+ "text": "![title](27,111,511,181) [A c h l e k, Carl, dräng]\n\n![text](27,219,920,285) Creutz, Gustaf (1683–1746) överste, landshövding\n\n![text](27,336,918,511) Anhållan om resepass för grevinnan Hedvig Helena Creutz och två fröknar, drängen Carl Achlek och pigan Stina Lang 1734\n\n![text](82,567,379,621) i: Autografsaml."
 }

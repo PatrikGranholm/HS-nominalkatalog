@@ -1,0 +1,16 @@
+{
+ "id": "06-1082",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1082",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,197,399,262) Boeclerus\n\n![text](44,311,962,374) De officiis tractatus med flera afhandlingar.\n\n![text](187,422,577,487) = Rålamb. 4:0 49."
+}

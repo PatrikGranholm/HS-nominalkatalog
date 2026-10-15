@@ -1,0 +1,16 @@
+{
+ "id": "48-0264",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](725,68,846,139) D 1335\n\n![text](117,143,527,224) [Tyska Orden]\n\n![text](114,265,843,392) Se: Chronik des Teutschen Ritter-Ordens in Preussen [1226 - c:a 1460].\n\n![text](712,800,885,877) E9Z 8b"
+}

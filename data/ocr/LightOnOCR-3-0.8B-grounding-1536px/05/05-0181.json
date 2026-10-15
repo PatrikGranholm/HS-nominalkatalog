@@ -1,0 +1,16 @@
+{
+ "id": "05-0181",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](72,134,931,246) Björling, Emanuel Gabriel (1808-1872) docent i mekanik o. matematik\n\n![text](72,303,911,369) Fullmakt för J. Ramstedt att uttaga pass 1832\n\n![text](133,424,428,477) i: Autografsaml."
+}

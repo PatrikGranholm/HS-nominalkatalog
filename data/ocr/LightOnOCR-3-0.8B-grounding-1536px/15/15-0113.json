@@ -1,0 +1,16 @@
+{
+ "id": "15-0113",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](625,70,927,136) Vp 11d:1988/89:5\n\n![text](90,181,464,244) Gardner, Herb\n\n![text](88,294,958,362) Jag är inte Rappaport. Övers.: Bengt Anderberg.\n\n![text](85,580,775,651) Päshäfte Dramaten 1988/89. [Duplic.]"
+}

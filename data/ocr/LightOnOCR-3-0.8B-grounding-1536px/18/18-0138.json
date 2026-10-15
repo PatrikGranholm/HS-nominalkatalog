@@ -1,0 +1,16 @@
+{
+ "id": "18-0138",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](80,136,581,204) [H a m m a .r, Eric, matros]\n\n![text](79,247,974,317) Björnmarck, Abraham von (1698-1776) generalmajor\n\n![text](75,362,955,598) Resepass för skepparen Anders Åberg, matroserna Nils Forsberg, Eric Bergman, Eric Hammar och gossen Friedrich Åberg, undertecknat av bl.a. Abraham von Björnmarck 1741\n\n![text](134,657,430,710) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0116",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](19,191,448,254) El vius, Pehr, d.y.\n\n![text](20,304,896,421) Extract af P. Elvii annotationer vid Sahlberget anno 1735.\n\n![text](77,475,266,536) i: L 70:15"
+}

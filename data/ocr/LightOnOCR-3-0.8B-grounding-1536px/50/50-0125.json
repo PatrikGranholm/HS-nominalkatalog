@@ -1,0 +1,16 @@
+{
+ "id": "50-0125",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](18,237,475,311) V e l l i n g k , Otto\n\n![text](18,352,877,427) Brev 5 april 1700 ang. saxarna i Littauen.\n\n![text](161,464,714,540) Engestr. B.II.2.2.(N:o 31).\n\n![text](705,803,877,879) bZL 05"
+}

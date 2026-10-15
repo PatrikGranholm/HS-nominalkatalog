@@ -1,0 +1,16 @@
+{
+ "id": "15-0209",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](111,129,779,252) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](111,306,499,366) Blyertsskisser, 2 st.\n\n![text](222,451,517,507) i: Autografsaml."
+}

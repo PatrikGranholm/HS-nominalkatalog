@@ -1,0 +1,16 @@
+{
+ "id": "19-0247",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](48,207,603,272) Heinsius, Nicolaus\n\n![text](48,328,279,388) Hans lefnad\n\n![text](150,384,968,506) i: Celse nr.12: Lärde och berömmelige swenske mäns minnen, sid.14. = 1. 9."
+}

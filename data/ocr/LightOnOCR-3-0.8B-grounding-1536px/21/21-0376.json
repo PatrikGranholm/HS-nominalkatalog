@@ -1,0 +1,16 @@
+{
+ "id": "21-0376",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](705,33,952,106) i: V.s. 143.\n\n![text](31,221,487,287) J e r n , Johan Henrik\n\n![text](31,331,914,458) [Verser av J-.] Utdrag ur Marmontel, jämte dikter av J.H.J- m.fl. -"
+}

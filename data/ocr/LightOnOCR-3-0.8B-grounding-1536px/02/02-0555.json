@@ -1,0 +1,16 @@
+{
+ "id": "02-0555",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/555",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](770,21,916,90) S. 161.\n\n![title](42,242,353,314) \" Ars é ne \"\n\n![text](43,356,940,654) Ur Operan Arsene. (Feerikomedie af Favart, övers. af Anna Maria Lenngren, musik af Monsigny lämpad till svenskan af Per Frigel. Spelad på Drottningholm 1779 och i Bollhuset 1780.) - 1 tunn Vol. avl.liten Fol."
+}

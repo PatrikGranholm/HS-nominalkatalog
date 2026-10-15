@@ -1,0 +1,16 @@
+{
+ "id": "04-0622",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,130,924,251) Billing, Johan Samuel (1795-1851) läkare, prof.\n\n![text](53,300,908,422) Anhållan om resepass för veterinäreleven Jacob Andersson 1835\n\n![text](109,477,404,536) i: Autografsaml."
+}

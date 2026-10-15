@@ -1,0 +1,16 @@
+{
+ "id": "31-0072",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](792,57,898,124) M 195\n\n![text](56,168,618,231) Meldercreutz, Jonas\n\n![text](57,288,896,462) Beskrifning om then resa som J.Meldercreutz gjordt till Lappland och Norrska hafvet öfwer sommaren 1736\n\n![text](57,461,264,518) Afskr. 1751\n\n![text](57,517,229,577) 8:0 63 s."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0502",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,224,630,297) Nyström, Johan Fredrik\n\n![text](27,341,996,467) Kollegium öfver allmän statsförfattning. (Pärmtitel: Statskunskap.)\n\n![text](131,517,988,653) i: Nyström, J.F., Anteckningar efter förel:r m.m. vid Upps. univ. D. 142a."
+}

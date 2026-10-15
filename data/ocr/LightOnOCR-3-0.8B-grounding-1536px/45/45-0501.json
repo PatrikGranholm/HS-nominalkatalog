@@ -1,0 +1,16 @@
+{
+ "id": "45-0501",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.01,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](707,46,918,112) SgKBdoss.1\n\n![text](114,96,662,156) $\\left\\{ \\text{Strindberg, August} \\right\\}$\n\n![text](116,211,437,263) Nordiska museet.\n\n![text](114,261,920,491) Styrelsen i samfundet för Nordiska museets främjande ...kallar härmed amanuensen A. Strindberg att såsom stiftande ledamot inträda i samfundet...\n\n![text](117,494,216,549) 1882.\n\n![text](116,545,462,612) gåva från dep.110\n\n![text](107,604,418,739) $\\text{acc. 1993/167}$\n\n![text](711,801,879,871) 45 499"
+}

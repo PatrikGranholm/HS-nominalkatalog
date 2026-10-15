@@ -1,0 +1,16 @@
+{
+ "id": "51-0324",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](22,240,935,316) W r e d e , Fabian (1760-1824), fältmarskalk\n\n![text](25,355,787,426) Bref till A. N. Edelcrantz, odat. (2)\n\n![text](85,469,990,541) Se: Edelcrantz, Bref till. D.4. Ep. E. 1.\n\n![text](694,804,868,879) CZE LS"
+}

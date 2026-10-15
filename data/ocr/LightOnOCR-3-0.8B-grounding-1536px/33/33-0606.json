@@ -1,0 +1,16 @@
+{
+ "id": "33-0606",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](762,80,994,154) i: Vt. 128.\n\n![text](25,235,812,318) [O d h e l i u s , Theodor, prost]\n\n![text](26,355,418,427) Vid hans graf 1777."
+}

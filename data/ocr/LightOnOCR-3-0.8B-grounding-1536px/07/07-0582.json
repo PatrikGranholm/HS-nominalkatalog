@@ -1,0 +1,16 @@
+{
+ "id": "07-0582",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/582",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,138,939,212) [Cederwall, Aina, f. Görling (1890-1956)]\n\n![text](26,321,774,380) Hagen, Ellen, Aina Cederwall in memoriam\n\n![text](155,492,329,552) i: L 87:8"
+}

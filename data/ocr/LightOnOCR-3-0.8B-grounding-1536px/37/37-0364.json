@@ -1,0 +1,16 @@
+{
+ "id": "37-0364",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](779,24,931,113) B. 787.\n\n![text](27,244,762,433) Regeringsformen af d. 15 augusti 1693. Fol. 46 s. H."
+}

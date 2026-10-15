@@ -1,0 +1,16 @@
+{
+ "id": "27-0376",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,244,644,314) Leopold, Carl Gustaf af\n\n![text](27,361,474,423) Epistel till vännerna.\n\n![text](109,471,988,603) i: Samlingar ifrån den Gustavianska skalde- perioden. (s.140) Vs. 75."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0471",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](35,172,921,254) Hassenstein, Bohuslaus Lobhowitz\n\n![text](38,289,761,366) Se: Lobhowitz und Hassenstein, B. von"
+}

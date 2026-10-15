@@ -1,0 +1,16 @@
+{
+ "id": "05-0821",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/821",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,206,722,271) B o s t r ö m , Christopher Jacob\n\n![text](42,317,941,439) Se: Ribbing, S.: Schema till Prof.B:s föreläsn...\n\n![list](712,431,840,496)\nP. 36."
+}

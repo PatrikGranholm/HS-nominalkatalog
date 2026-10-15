@@ -1,0 +1,16 @@
+{
+ "id": "44-0018",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](718,21,924,101) i: B. 827.\n\n![text](28,244,542,307) Statskontoret\n\n![text](27,358,921,427) Kungl. Maj:ts instruktion för Statskontoret.\n\n![text](698,804,868,881) 44 017"
+}

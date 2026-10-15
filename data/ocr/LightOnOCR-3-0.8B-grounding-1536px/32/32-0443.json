@@ -1,0 +1,16 @@
+{
+ "id": "32-0443",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](764,22,931,101) *D. 539.\n\n![text](31,248,527,311) N h o r m a n , Heinrich\n\n![text](31,361,990,544) Schwedische Reyse zwe Konn. Kronung, so gethan durch den pomerischen Legaten Herrn H. Nhorman. Anno 61 a j Maij usque 15 augusti."
+}

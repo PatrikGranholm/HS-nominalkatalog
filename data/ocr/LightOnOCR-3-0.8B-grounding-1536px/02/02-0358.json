@@ -1,0 +1,16 @@
+{
+ "id": "02-0358",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](38,202,960,270) Archenholtz, Johan, f.1695, d.1777.\n\n![text](41,316,838,384) Om Europeiska staterna. - Fol. Afskr.\n\n![text](264,487,695,554) = Engestr. C.XI.1.25."
+}

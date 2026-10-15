@@ -1,0 +1,16 @@
+{
+ "id": "48-0140",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,244,337,312) Tryckeri\n\n![text](24,357,988,481) Beskrifning öfver tryckeriinrättning i Konstantinopel samt des nuvarande tilstånd 1735. 4:o.\n\n![text](227,522,594,595) Engestr. C.XV.1.4.\n\n![footer](705,801,875,872) 681 87"
+}

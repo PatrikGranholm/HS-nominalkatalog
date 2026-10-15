@@ -1,0 +1,16 @@
+{
+ "id": "04-0239",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](600,42,903,112) Vp 11e:1986/87:5\n\n![text](64,158,477,217) Bergman, Silvia\n\n![text](64,269,977,384) JORDEN OCH VINGARNA. Stycke för dockteatern efter Yrjö Kokkos diktverk.\n\n![text](62,442,990,564) Päshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]\n\n![image](470,835,542,954) black circle with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0532",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,22,970,103) $\\times$ D. 1067.\n\n![text](31,247,542,315) Skogman, K. D.\n\n![text](28,357,999,656) Handlingar från år 1812 rörande afskrifning af den svenska statsskulden; jämte förslag till affärens ordnande af åren 1845/46 och 1861/1862.- Handlingarna af år 1812 hafva tillhört presidenten K. D. Skogman."
+}

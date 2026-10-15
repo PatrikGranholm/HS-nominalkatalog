@@ -1,0 +1,16 @@
+{
+ "id": "13-0836",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/836",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](214,257,707,327) Forsa socken, Gävleb.län.\n\n![text](211,367,380,441) F.1.9:5."
+}

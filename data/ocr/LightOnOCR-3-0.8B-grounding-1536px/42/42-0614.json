@@ -1,0 +1,16 @@
+{
+ "id": "42-0614",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](803,23,953,106) B. 605.\n\n![text](31,250,387,314) Skråväsen\n\n![text](29,361,977,484) \"Skråå huar efter Skinnare Embetet sigh rätta och regulera skall\"."
+}

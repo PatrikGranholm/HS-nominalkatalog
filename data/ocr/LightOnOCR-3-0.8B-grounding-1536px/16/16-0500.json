@@ -1,0 +1,16 @@
+{
+ "id": "16-0500",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![title](42,154,578,222) Gustaf II Adolf\n\n![text](44,272,837,576) Se: Remarques etc.- = * D. 641. \" : Schreiben etc.- = * D. 642. \" : Samlingar, En bundt = * D. 643. \" : Handlingar, Strödda = * D. 647.\n\n![image](462,836,535,960) black circle with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0004",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.27,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](599,79,931,142) Vp 11e:1999/00:3\n\n![text](85,249,803,309) Dickens, Charles (1812-1870)\n\n![text](85,424,890,544) NICHOLAS NICKLEBY. Dramatisering: David Edgar. Övers.: Klas Östergren, 1989.\n\n![text](87,598,948,659) Pjäshäfte Stockholms Stadsteater (duplic.)\n\n![text](88,704,520,767) Se även Realkatalogen\n\n![image](460,831,531,953) black circular stamp with vertical white line"
+}

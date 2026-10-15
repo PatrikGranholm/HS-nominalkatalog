@@ -1,0 +1,16 @@
+{
+ "id": "02-0629",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](38,224,616,287) Aschaneus, Martinus\n\n![text](37,337,960,573) Liber collectane. 1) De monumentis sarcophagicio in Estonia et Livonia... 2) De documentis.... Swecorum in Estonia et Livornia... 3) De rebus aliis.... 4:0. A A F.b.9.\n\n![image](466,836,538,954) black circle with vertical line through center"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0709",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](33,167,342,234) E v e r w i n .\n\n![text](37,259,999,492) [ Tjeckisk konstnär, levde på 1100-talet.] - Se: Cod. A.144 [ Lectionarium Olomucense.] Litt. hänv. på katalogbladet."
+}

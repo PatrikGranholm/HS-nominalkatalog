@@ -1,0 +1,16 @@
+{
+ "id": "27-0194",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](40,198,996,319) L e f f l e r, Johan Anders (1845-1912) nationalekonom, fil.dr\n\n![text](42,344,952,459) \"Hildebrandssång 28/4 1894\", vid Hans Hildebrands inträde i S.H.T.\n\n![text](116,518,916,640) i: L 63:22 (tills.med brev från J.A.Leffler till Frits Laffler, 1894)."
+}

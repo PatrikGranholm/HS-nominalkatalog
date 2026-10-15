@@ -1,0 +1,16 @@
+{
+ "id": "42-0426",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](509,42,842,103) Kinesiskt ms. 14\n\n![text](61,124,539,192) S j ö t u l l s p a s s\n\n![text](61,224,961,468) \"En Chinesisk Tsiapp eller Siö Tulls-Pass, utan hvilket intet Skepp från Canton får af-segla\"."
+}

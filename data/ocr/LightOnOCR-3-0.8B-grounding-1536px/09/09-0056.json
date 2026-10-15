@@ -1,0 +1,16 @@
+{
+ "id": "09-0056",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](92,94,461,150) Dahlcrona, Gabriel\n\n![text](92,204,483,273) Sköldebrev 3/8 1720\n\n![text](91,326,727,392) i: Sköldebrevssamlingen, skåp 1"
+}

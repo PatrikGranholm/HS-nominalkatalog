@@ -1,0 +1,16 @@
+{
+ "id": "36-0195",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/195",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,247,385,316) Plån boken\n\n![text](29,363,357,431) Drame i 3 akter.\n\n![text](111,452,479,518) Se: Kotzebue, A.v.\n\n![text](783,451,950,524) Vp. 199."
+}

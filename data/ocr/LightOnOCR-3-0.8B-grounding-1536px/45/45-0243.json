@@ -1,0 +1,16 @@
+{
+ "id": "45-0243",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](568,55,837,167) DEP. 298\n\n![text](61,206,383,332) STRINDBERG\n\n![text](66,358,664,450) INFERNO o. LEGENDER\n\n![text](64,464,760,657) Maskinavskrift som innehört Eugène Faustedt\n\n![text](68,661,861,789) $\\sim$ Frimas i Strindbergsrummet\n\n![page_number](709,804,876,881) 45 241"
+}

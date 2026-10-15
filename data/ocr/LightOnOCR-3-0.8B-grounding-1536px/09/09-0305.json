@@ -1,0 +1,16 @@
+{
+ "id": "09-0305",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,139,902,252) D a l i n, Olof von (1708-1763) bibliotekarie, kansliråd, skald\n\n![text](50,311,551,371) Uppgifter om sig själv 1751\n\n![text](107,427,403,481) i: Autografsaml."
+}

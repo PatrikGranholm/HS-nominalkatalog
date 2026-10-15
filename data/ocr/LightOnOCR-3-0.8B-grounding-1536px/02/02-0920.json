@@ -1,0 +1,16 @@
+{
+ "id": "02-0920",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/920",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.36,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,45,970,114) F.d.10 a.\n\n![text](48,206,748,268) Axehiälm, Johan Henriksson\n\n![text](48,319,948,549) Annotatio et explicatio vocabulorum usu moderno non usitatorum phrasium et modorum loquendi, ex jure Sueoghothico [et jure Vestrogothico]. - Fol.\n\n![text](210,548,908,664) Sammanbunden med: Axehiälm, Utkast till svenskt lexikon....\n\n![image](463,831,535,948) black circle with vertical white line inside"
+}

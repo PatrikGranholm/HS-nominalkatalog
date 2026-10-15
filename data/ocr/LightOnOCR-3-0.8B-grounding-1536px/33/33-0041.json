@@ -1,0 +1,16 @@
+{
+ "id": "33-0041",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.77,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](766,72,937,152) $\\times$ D. 813.\n\n![text](27,246,506,314) Nordberg, Göran\n\n![list](27,360,975,482)\n1. Anmärkningar wid ... kon. Carl XII:s historia. Afskr. fr. 1700-talet.\n\n![list](27,476,888,600)\n2. Kort berättelse om domstolarne i riket. Afskr. af år 1765.\n\n![text](88,616,993,794) Smnbd med: Frost, L. Excerpta quædam ex Speculo synoptico variarum rerum curiosarum."
+}

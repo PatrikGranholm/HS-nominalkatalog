@@ -1,0 +1,16 @@
+{
+ "id": "38-0554",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/554",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](792,22,942,102) B. 283.\n\n![title](27,244,562,312) Rosenstolpe, J\n\n![text](27,357,999,654) Register med extrakt öfver allt det som uti de ifrån Kongl. Svea hoff-rätts första inrättande år 1614 till ... rätt ankomne ... kongl. bref och rescripter ... uti concept förf. och uppsatt Anno 1706 och sedan årl. continuerat. 1 vol.4:o."
+}

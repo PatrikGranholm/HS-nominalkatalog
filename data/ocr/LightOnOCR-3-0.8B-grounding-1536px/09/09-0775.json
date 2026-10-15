@@ -1,0 +1,16 @@
+{
+ "id": "09-0775",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/775",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](724,17,959,111) L 170:1-14 $^{2}$\n\n![text](38,125,968,190) D e r k e r t , Siri g. Lybeck (1888-1973) konstn.\n\n![text](39,241,972,359) 2.882 brev till och från Siri Derkert. Övriga brev 52 st. Dagböcker, anteckningar, oident. brev m.m.\n\n![text](40,407,672,474) [Se förteckning i realkatalogen :]\n\n![image](461,824,533,942) black circular stamp with vertical white line"
+}

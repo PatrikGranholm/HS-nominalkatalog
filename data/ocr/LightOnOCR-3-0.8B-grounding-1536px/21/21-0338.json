@@ -1,0 +1,16 @@
+{
+ "id": "21-0338",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](20,125,411,199) [Jansson, Lars]\n\n![text](17,237,984,312) Fleming, Jöran (1628-1667) rikskammarråd, ambassadör\n\n![text](17,356,890,426) Kontrakt med Lars Jansson om Norrnäs gård, 1646\n\n![text](73,471,368,528) i: Autografsaml."
+}

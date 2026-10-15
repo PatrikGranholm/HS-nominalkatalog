@@ -1,0 +1,16 @@
+{
+ "id": "05-0369",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](581,33,883,103) Vp 11d:1976/77:3\n\n![text](122,152,386,266) Blom, Anita förf.\n\n![text](121,321,862,434) Första gången Eva dog. Ett mask-spel för människor från 10 år.\n\n![text](123,500,938,568) Päshäfte Dramaten spelåret 1976/77. [Dupl.]"
+}

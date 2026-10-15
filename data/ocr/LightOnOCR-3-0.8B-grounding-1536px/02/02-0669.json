@@ -1,0 +1,16 @@
+{
+ "id": "02-0669",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/669",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,211,661,282) Aska härad, Östergötland\n\n![text](40,326,983,503) Bref från häradshöfdingen, 1461, 1463. 2 blad. 4:0. Afskrift. i: Brocmans saml. 6. M.10:6."
+}

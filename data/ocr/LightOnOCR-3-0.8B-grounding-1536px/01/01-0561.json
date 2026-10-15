@@ -1,0 +1,16 @@
+{
+ "id": "01-0561",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/561",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.14,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](799,33,926,102) Vu.16.\n\n![text](661,115,887,185) vinne goralan 4°\n\n![text](29,202,731,272) Alexander de Bernay\n\n![text](29,312,891,447) Le roman d'Athis et de Prophilias. Ms. från år 1299. Perg, 140 bl. Fol. Läderband.\n\n![text](192,488,912,620) Har tillhört Loys de la Vernade och presidenten Fauchet."
+}

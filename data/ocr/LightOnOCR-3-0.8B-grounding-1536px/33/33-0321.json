@@ -1,0 +1,16 @@
+{
+ "id": "33-0321",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](27,96,312,153) Norrland\n\n![text](27,207,217,269) Nyare tid.\n\n![text](81,321,824,441) Ahnlund, N., Excerpter och anteckningar. 1 kapsel.\n\n![text](711,428,885,497) L 69:57 c"
+}

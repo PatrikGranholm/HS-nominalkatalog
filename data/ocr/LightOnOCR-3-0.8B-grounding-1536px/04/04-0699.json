@@ -1,0 +1,16 @@
+{
+ "id": "04-0699",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/699",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](811,54,981,139) A. 22 a.\n\n![text](38,167,368,239) Birgitta.\n\n![text](40,281,977,406) Vadstena klosterregel. Fragm. 2 perg. bl.Fol. uttagna ur A. 22.\n\n![text](129,493,482,569) Även MfH 423 (neg.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0679",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/679",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](785,67,937,135) Vf 3:29\n\n![text](51,234,772,302) A l m q v i s t , Carl Jonas Ludvig\n\n![text](49,350,971,529) Historisk minnesbok för svenska bonden i allmänhet och för svenske soldaten i synnerhet - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0483",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.63,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](794,46,961,113) H.b. 11.\n\n![text](37,152,434,217) Hagman, Einar\n\n![text](37,261,941,386) Släkten Busck utarb. till minne av ... Ellen Hagman ... 1939-40.-\n\n![text](237,424,911,611) För fullständigare uppgifter hänvisar till \"Släkten samlas\" del 7."
+}

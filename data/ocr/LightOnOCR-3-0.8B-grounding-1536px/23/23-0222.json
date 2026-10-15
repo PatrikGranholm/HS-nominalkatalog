@@ -1,0 +1,16 @@
+{
+ "id": "23-0222",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](731,33,904,109) * D. 230\n\n![text](40,201,596,383) Kennzell, Lorentz Beschreibung von Thalern. -"
+}

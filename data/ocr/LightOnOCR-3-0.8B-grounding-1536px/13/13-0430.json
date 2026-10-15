@@ -1,0 +1,16 @@
+{
+ "id": "13-0430",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](89,153,338,212) Finland\n\n![text](89,257,574,327) Anderson, Ivar (1891- )\n\n![text](87,361,994,537) Finland 21/3 1939 - 6/4 1940 och Norge 9/4 1940 - 3/7 1940. Anteckningar från sammanträden i utrikesnämnden.\n\n![text](144,593,275,656) i: L 91"
+}

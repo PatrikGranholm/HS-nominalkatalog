@@ -1,0 +1,16 @@
+{
+ "id": "06-0830",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/830",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](574,51,878,122) Vp 11e:1982/83:3\n\n![text](57,164,414,227) Bunyan, Carol\n\n![text](57,276,613,341) Sorry. Övers.: Kåre Santesson.\n\n![text](56,448,983,575) Päshäfte Stockholms Stadsteater spelåret 1982/83. [Duplic.]"
+}

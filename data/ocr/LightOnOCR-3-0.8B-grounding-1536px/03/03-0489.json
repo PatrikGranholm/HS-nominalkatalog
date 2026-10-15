@@ -1,0 +1,16 @@
+{
+ "id": "03-0489",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](27,219,581,287) Bellman, Carl Michael\n\n![text](29,321,946,402) Vid tidningen om en prestmans död. 1 bl. 8:o.\n\n![text](69,447,925,577) i: Samf:s Pro fide et christianismo arkiv, 22:3."
+}

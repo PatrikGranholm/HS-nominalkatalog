@@ -1,0 +1,16 @@
+{
+ "id": "28-0524",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](737,27,983,102) A.987a (nr 37)\n\n![text](42,264,440,321) Lindsköld, Erik\n\n![text](42,431,983,558) [Svar på prästerskapets påminnelser angående prästernas ed] d. 23 martii a:o 1689."
+}

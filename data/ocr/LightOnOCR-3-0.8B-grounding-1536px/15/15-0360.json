@@ -1,0 +1,16 @@
+{
+ "id": "15-0360",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](792,15,940,82) B. 884.\n\n![text](44,141,966,474) Generaltullarrende- contract mellan kronan och Johan August Grevesmühlen, Johan Abraham Grill och Christian Conrad Dassau, dat. 4 dec. 1776.- 1 Vol., 8:0."
+}

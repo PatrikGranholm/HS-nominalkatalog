@@ -1,0 +1,16 @@
+{
+ "id": "04-0443",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](816,12,964,82) I.b.23.\n\n![text](42,187,681,257) Berzelius, Johan Jacob\n\n![text](44,303,596,374) Journal 1794, 95. - 8:0."
+}

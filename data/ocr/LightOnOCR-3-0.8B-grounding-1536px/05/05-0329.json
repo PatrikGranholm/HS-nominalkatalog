@@ -1,0 +1,16 @@
+{
+ "id": "05-0329",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](44,234,362,307) Blekinge\n\n![text](48,352,999,471) Se: Fredholm, J.H.G., Ur J.H.G.Fredholms efterlämnade papper. 18. Blekingestatistik.\n\n![text](617,522,824,583) D.1112:18."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0550",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,96,298,157) Unnarör\n\n![text](51,207,183,264) Underö.\n\n![text](50,319,514,383) Ahnlund, Nils, excerpter.\n\n![text](105,433,295,496) i: L 69:60\n\n![text](703,807,873,883) 48 549"
+}

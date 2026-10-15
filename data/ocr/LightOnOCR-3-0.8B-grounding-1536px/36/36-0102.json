@@ -1,0 +1,16 @@
+{
+ "id": "36-0102",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](528,123,717,195) Vp 11h:34\n\n![text](219,257,771,331) Pirinen, Joakim (1961- )\n\n![text](223,381,777,567) Familien bra. Til norsk ved Yngve Sundvor.\n\n![text](237,685,579,752) (Dupl. pjäshäfte)\n\n![image](459,837,531,956) black circular icon with vertical white line"
+}

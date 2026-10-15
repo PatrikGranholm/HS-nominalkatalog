@@ -1,0 +1,16 @@
+{
+ "id": "22-0405",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](727,11,916,84) * D. 638.\n\n![text](40,179,535,242) Carl X Gustaf\n\n![text](39,294,938,648) Rese-Journal. [Kön. Carl Gustafs Reise Beschreibung Worin seine kgl.May.Höchstseligsten Andenckens das Jenige was auff dero damaligen Peregrination A. 1638 und 1639 bis zum 1640 täglich passiret ... Ins Teutsche übersetzt 1689. -\n\n![image](464,835,537,954) black circular stamp with vertical white line"
+}

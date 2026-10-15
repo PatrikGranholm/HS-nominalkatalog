@@ -1,0 +1,16 @@
+{
+ "id": "24-0082",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](96,140,801,207) Koch, Martin (1882-1940) författare\n\n![text](97,257,521,319) Visor och sånger. 33 s.\n\n![text](208,370,378,433) i: L 64:4"
+}

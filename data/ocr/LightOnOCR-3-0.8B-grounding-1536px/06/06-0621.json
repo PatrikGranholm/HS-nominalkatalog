@@ -1,0 +1,16 @@
+{
+ "id": "06-0621",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](712,12,960,82) i: V.s. 143.\n\n![text](38,168,575,240) Brooman, Johan Eric\n\n![text](40,281,616,357) Samling af andeliga sånger.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0127",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](70,130,578,196) Strindberg, August\n\n![text](71,246,389,300) Dedikationer etc.\n\n![text](72,301,226,370) (Kopior)\n\n![text](129,418,427,480) i: SgKB: doss. 1\n\n![page_number](703,801,877,884) 45 126"
+}

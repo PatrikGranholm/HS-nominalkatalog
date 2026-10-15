@@ -1,0 +1,16 @@
+{
+ "id": "43-0325",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](740,23,966,98) i: Vt. 128.\n\n![text](24,241,483,321) [Sparre, Gustaf]\n\n![text](25,360,720,431) Till honom 1895 af Ragnar Lodbrok.\n\n![text](700,806,872,887) 43 324"
+}

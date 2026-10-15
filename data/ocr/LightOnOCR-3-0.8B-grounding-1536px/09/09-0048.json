@@ -1,0 +1,16 @@
+{
+ "id": "09-0048",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](799,22,949,91) X. 852.\n\n![text](31,133,362,205) [Dahlberg\n\n![text](48,252,948,490) Konungarne Gustaf II Adolfs, Carl X Gustafs och Carl XI:s egenhändiga concepter och planer till Deras bataljer, samlade av Greve Dahlberg."
+}

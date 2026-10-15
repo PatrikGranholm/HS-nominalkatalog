@@ -1,0 +1,16 @@
+{
+ "id": "06-0446",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,127,931,240) B r i n g, Ebbe Gustaf (1814-1884) biskop, teol. förf.\n\n![text](42,298,196,357) Autograf\n\n![text](98,414,394,469) i: Autografaml."
+}

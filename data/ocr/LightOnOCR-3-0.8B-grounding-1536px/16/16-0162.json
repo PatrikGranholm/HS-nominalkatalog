@@ -1,0 +1,16 @@
+{
+ "id": "16-0162",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](751,27,940,101) Ep.G. 22.\n\n![text](41,167,720,237) Grewesmöhlen, C A\n\n![text](40,279,943,455) Brev från C.A.Grewesmöhlen till Johan Christian Henrik Ulrich från 1813-14. - 5 cahiers i Portf. 4:0."
+}

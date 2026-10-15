@@ -1,0 +1,16 @@
+{
+ "id": "31-0020",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](29,252,264,319) Medevi\n\n![text](31,357,787,436) Longitud och latitud för Medevi 1748.\n\n![text](216,474,807,548) Engestr. B.II.2.18.(N:o 102)."
+}

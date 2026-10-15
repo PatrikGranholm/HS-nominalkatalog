@@ -1,0 +1,16 @@
+{
+ "id": "10-0161",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,148,492,222) [D o r p a t: hofrätt]\n\n![text](40,267,267,337) Handlingar.\n\n![text](142,380,588,447) = Rålamb. Fol., nr.150."
+}

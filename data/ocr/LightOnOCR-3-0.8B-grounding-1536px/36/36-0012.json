@@ -1,0 +1,16 @@
+{
+ "id": "36-0012",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](742,18,970,94) i: Vt. 128.\n\n![text](18,237,833,327) [P h e i s t e r , M a t e r n , ] pastor\n\n![text](27,354,999,429) Verser vid hans bröllop 1736 med Catharina Holm"
+}

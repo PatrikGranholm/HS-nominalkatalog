@@ -1,0 +1,16 @@
+{
+ "id": "25-0207",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](53,240,327,309) K u r l a n d\n\n![text](55,354,942,480) Se: Landtägliche- und Conferential-Schlüsse von Anno 1618 bis Anno 1736. 1.\n\n![text](827,466,961,538) D 1466"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0395",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](12,135,812,254) Gullberg, Hjalmar Robert (1898-1961) förf.\n\n![text](12,340,945,464) Till Anders Österling. En skål i Sv. Akad:s sekr.-rum [1944].\n\n![text](107,539,999,657) i: L 120:1 Bil. till brev från Hj. Gullberg till Pär Lagerkvist."
+}

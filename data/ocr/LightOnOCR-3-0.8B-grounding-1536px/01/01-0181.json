@@ -1,0 +1,16 @@
+{
+ "id": "01-0181",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](753,29,900,99) Ep V.6.\n\n![text](42,190,742,254) Adlereutz, Carl Johan\n\n![text](42,299,981,421) Bref till generalmajoren E. v. Vegesack, 2 st. 1808.\n\n![text](187,417,740,481) i: Vegesack,E.v., Bref till"
+}

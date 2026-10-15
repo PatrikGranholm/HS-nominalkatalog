@@ -1,0 +1,16 @@
+{
+ "id": "07-0313",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](605,86,698,142) L 190\n\n![text](98,198,814,257) Casparsson, Anna Charlotta Sophia\n\n![text](98,297,967,414) f. von Feilitzen (1861-1961) målarinna, textilkonstnärinna.\n\n![text](96,416,950,710) Brevsamling. I huvudsak brevväxling mellan Anna Casparsson och Lotten von Feilitzen (1890 brev). En del av Edvard Casparssons mottagna brev, betyg och manuskript. Släktkorrespondens och brev mellan släktingar. (Se förteckning i realkatalogen!)"
+}

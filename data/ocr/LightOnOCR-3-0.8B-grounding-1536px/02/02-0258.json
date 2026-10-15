@@ -1,0 +1,16 @@
+{
+ "id": "02-0258",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![page_number](777,51,862,121) T 46\n\n![text](59,139,876,284) ANTECKNINGAR RÖRANDE THEATER OCH THEATERFÖR- HÅLLANDEN\n\n![text](60,348,341,400) 1 brun skrivbok"
+}

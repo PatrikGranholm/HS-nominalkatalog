@@ -1,0 +1,16 @@
+{
+ "id": "07-0763",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/763",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](694,42,922,116) i: * B.456.\n\n![text](40,151,761,222) Christiern, Pehr Niclas\n\n![text](37,263,983,452) Tankar i svenska lagstiftningswetenskapen om Witen, brått och straff. Ak. avh.[tryckt.], ventil. 25.5.1772. Resp. D.M.Diedrichsson."
+}

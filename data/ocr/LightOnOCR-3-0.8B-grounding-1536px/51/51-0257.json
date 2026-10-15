@@ -1,0 +1,16 @@
+{
+ "id": "51-0257",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.63,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](781,19,950,93) Vt. 130.\n\n![text](25,242,627,304) Wolthersson, Johan\n\n![text](25,354,974,645) Fågne-tahl af Fahlu Stora Koppar Bergslags Societet, lyckel. ingångne och stadfästade förening i pennan fattad och på Fahl. grufwestuga i hela Bergslagens närvaro pronuncierad. Orig. 1 häfte 4:0.\n\n![footer_image](462,827,533,946) black circle with vertical white stripe\n\n![page_number](696,800,869,874) 952 LS"
+}

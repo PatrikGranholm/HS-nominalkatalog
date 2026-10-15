@@ -1,0 +1,16 @@
+{
+ "id": "45-0720",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](724,0,929,77) V. s. 143.\n\n![text](36,166,873,233) Sturzen-Becker, Oscar Patrik\n\n![text](33,272,846,345) En redactions comitté, af O[rvar] O[dd].\n\n![text](34,341,240,401) Fol. 1 bl.\n\n![text](35,824,186,907) 1956/56\n\n![text](701,800,871,879) 44 57"
+}

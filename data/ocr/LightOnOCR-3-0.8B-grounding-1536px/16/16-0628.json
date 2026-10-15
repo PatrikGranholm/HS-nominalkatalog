@@ -1,0 +1,16 @@
+{
+ "id": "16-0628",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,158,859,237) [ Gustaf, prins, härtig af Upland.]\n\n![text](42,279,996,464) Spiritistiska meddelanden från Prins Gustaf.- Se: Sätherberg, H.: Biographica.- 4:0. 1 Portf. = I.s.60."
+}

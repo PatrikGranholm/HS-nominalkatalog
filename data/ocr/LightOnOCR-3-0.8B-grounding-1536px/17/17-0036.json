@@ -1,0 +1,16 @@
+{
+ "id": "17-0036",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](731,15,938,90) i: Vt.128.\n\n![text](37,187,638,257) G y l l e n b o r g , Fredrik\n\n![text](38,303,470,367) Verser öfver honom. -"
+}

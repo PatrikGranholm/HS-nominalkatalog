@@ -1,0 +1,16 @@
+{
+ "id": "06-0103",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,139,872,207) [B r a n d t, C F T, boktryckerikonstförvant]\n\n![text](39,247,912,369) Borg, Ossian Edmund (1812-1892) blind- och döv-stumpedagog\n\n![text](38,419,966,537) Anhållan om resepass för boktryckerikonstförvanten C F T Brandt 1840\n\n![text](94,597,389,651) i: Autografsaml."
+}

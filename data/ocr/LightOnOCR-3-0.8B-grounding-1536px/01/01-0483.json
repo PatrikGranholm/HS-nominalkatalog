@@ -1,0 +1,16 @@
+{
+ "id": "01-0483",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](711,43,957,108) i: M.122:5.\n\n![text](38,209,987,333) Ahlström, Carl Diedricksson (1757-1830) kyrkoherde i Kristianstad.)\n\n![text](40,382,978,448) Christianopels historia och beskrifning. Orig. 4:0. 162 sid.\n\n![text](203,494,919,622) i : Gynther, S.W.: Saml.rör.Blekinge län.7."
+}

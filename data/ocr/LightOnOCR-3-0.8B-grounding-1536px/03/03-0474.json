@@ -1,0 +1,16 @@
+{
+ "id": "03-0474",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](812,39,939,109) Vt.92.\n\n![text](40,210,614,274) Bellman, Carl Michael\n\n![text](40,324,977,503) Tal på H.K.Maj:ts födelsedag den 24 jan.1783 i underdånighet tolkat inom Ordenssamfundet av den 19 aug. 1772. Afskr. Rött marokängband."
+}

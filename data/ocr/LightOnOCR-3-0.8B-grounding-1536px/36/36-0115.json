@@ -1,0 +1,16 @@
+{
+ "id": "36-0115",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](90,92,357,148) Plaan, Daniel\n\n![text](90,203,500,261) Sköldebrev 16/8 1668\n\n![text](88,317,727,381) i: Sköldebrevssamlingen, skåp 2"
+}

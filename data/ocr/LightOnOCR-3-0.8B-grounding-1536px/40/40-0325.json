@@ -1,0 +1,16 @@
+{
+ "id": "40-0325",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](78,118,879,234) S a n d m a r k, Johan Wilhelm (1809- ) kyrkoherde\n\n![text](78,287,933,404) Tal hållet öfver Herr J.A. Hägg d. 19 Oct 1859 i Danviks Kyrka. Handskriven avskrift.\n\n![text](211,464,416,519) i: L 97:3:5"
+}

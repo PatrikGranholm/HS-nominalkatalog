@@ -1,0 +1,16 @@
+{
+ "id": "50-0749",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/749",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](164,125,638,180) William-Olsson, William\n\n![text](164,234,431,289) Acc. 1989/ 71\n\n![text](162,354,885,469) Provisoriskt ordnad, se förteckning i realkatalogen [L] William-Olsson\n\n![text](700,804,871,879) 50 748"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0222",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,144,940,264) Engeström, Jacob von, kansliråd, f.1735, d.1802.\n\n![text](42,294,961,419) Anteckningar i Numismatiken. På lösa papper, samlade af Lars von Engeström. - Fol. Orig.\n\n![text](185,466,614,531) = Engestr. C.IX.1.16.\n\n![text](207,598,674,717) Även MfH 700 (neg.)"
+}

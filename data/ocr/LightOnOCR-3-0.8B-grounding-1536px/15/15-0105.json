@@ -1,0 +1,16 @@
+{
+ "id": "15-0105",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](79,137,914,267) [García Lorea, Federico (1898-1936) sp. förf.]\n\n![text](75,321,861,434) Lasse Söderbergs tolkningar av 2 dikter av Federico García Lorea\n\n![text](187,487,703,554) i: R 58:1 (Söderberg, Lasse)"
+}

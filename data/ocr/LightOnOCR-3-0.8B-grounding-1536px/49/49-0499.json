@@ -1,0 +1,16 @@
+{
+ "id": "49-0499",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](811,12,942,92) U. 48.\n\n![text](20,247,660,312) Warmholtz, Carl Gustaf\n\n![text](22,360,966,482) Dissertation des livres rares particulièrement en Suède. 1 vol. 4:0.\n\n![text](701,801,872,875) CZS 67"
+}

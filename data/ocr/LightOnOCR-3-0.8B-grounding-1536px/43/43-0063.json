@@ -1,0 +1,16 @@
+{
+ "id": "43-0063",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,244,381,311) Smid, Hindrik\n\n![text](27,359,312,422) Se: Herbarium.\n\n![text](840,349,968,427) x. 28.\n\n![text](703,803,875,882) 43 062"
+}

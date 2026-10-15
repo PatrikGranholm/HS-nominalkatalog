@@ -1,0 +1,16 @@
+{
+ "id": "23-0162",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](740,10,931,87) * D. 905.\n\n![text](29,197,303,269) Keith, J\n\n![text](31,302,933,374) Russische Armee 1736, und Journal von 1741.-"
+}

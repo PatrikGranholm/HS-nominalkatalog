@@ -1,0 +1,16 @@
+{
+ "id": "06-1009",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1009",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,222,357,287) Bäck, Abraham\n\n![text](25,333,999,462) [Anmärkningar om barnapsalmer, kärnspråk, bibelexempel för barn &c]. 3 bl. fol. 1771.\n\n![text](61,506,921,633) i: Samf:s Pro fide et christianismo arkiv, 3:1:12."
+}

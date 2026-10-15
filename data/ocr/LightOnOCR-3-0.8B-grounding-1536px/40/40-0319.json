@@ -1,0 +1,16 @@
+{
+ "id": "40-0319",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](94,116,444,175) Sandersson, Thore\n\n![text](92,230,909,289) se Realkatalogen: Heraldik (efter D 299)"
+}

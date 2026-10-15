@@ -1,0 +1,16 @@
+{
+ "id": "33-0489",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,237,566,321) [N y s t r ö m , Per Axel]\n\n![text](28,363,425,431) Biograf. handlingar\n\n![text](111,471,968,542) i: Eichhorn, Konsthist. saml. 2. I. 15."
+}

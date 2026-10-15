@@ -1,0 +1,16 @@
+{
+ "id": "20-0748",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/748",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,164,599,240) Höpken, And. Joh. von\n\n![text](42,287,274,353) Hans lefnad\n\n![text](144,324,964,451) i: Bjurbäck: Biographier etc. 1, s.145. = I. 6:1."
+}

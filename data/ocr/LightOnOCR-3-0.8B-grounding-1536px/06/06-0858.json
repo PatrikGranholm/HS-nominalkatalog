@@ -1,0 +1,16 @@
+{
+ "id": "06-0858",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/858",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](751,18,939,92) * D. 952.\n\n![text](40,152,818,218) Burensköld, Fale Henrik Lohe\n\n![text](38,267,920,394) Memorial och konceptanteckningar från riksdagarna under frihetstiden. - Orig."
+}

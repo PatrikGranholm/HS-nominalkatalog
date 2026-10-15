@@ -1,0 +1,16 @@
+{
+ "id": "40-0262",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](796,25,927,112) U. 83.\n\n![title](24,252,424,319) Sammandrag\n\n![text](24,364,990,602) Systematiskt sammandrag af alla om tryckfriheten och boktryckerierna utfärdade äldre och nyare nu gällande författningar ... Utarb. af P. A. Wallmark 1806 1. 1807. 1 vol. 4:o."
+}

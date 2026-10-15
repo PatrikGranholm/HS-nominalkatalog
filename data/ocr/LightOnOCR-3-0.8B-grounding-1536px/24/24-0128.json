@@ -1,0 +1,16 @@
+{
+ "id": "24-0128",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](33,106,428,172) \"Kolleget\"\n\n![text](32,220,789,285) i Stockholm under Johan III. - Skepperus.\n\n![text](32,337,494,398) Ahnlund, Nils, excerpter.\n\n![text](87,451,275,513) i: L 69:41"
+}

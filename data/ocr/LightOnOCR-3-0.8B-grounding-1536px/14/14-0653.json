@@ -1,0 +1,16 @@
+{
+ "id": "14-0653",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/653",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](111,164,724,276) F u r s t, Carl Johan (1791-1855) överfältläkare\n\n![text](112,336,339,394) Recept, 1833\n\n![text](224,479,517,535) i: Autografsaml."
+}

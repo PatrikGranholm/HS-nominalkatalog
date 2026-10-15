@@ -1,0 +1,16 @@
+{
+ "id": "20-0500",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.32,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](753,58,961,123) L.26:10 i.\n\n![text](40,254,948,379) Hyltén-Cavallius, Gunnar Olof (1818-1889)\n\n![text](42,422,840,497) [Två predikningar av G-O-H-C-. 1-2.]\n\n![list](98,513,859,631)\n1. Passions Predikan öfver 4:e akten. Kila d.16 Mars 1836. 8:o.4 bl.\n\n![list](100,652,928,776)\n2. Ottesångs Predikan på andra Bönedagen d. 15 Maj 1836 uti Lunda. 8:o. 4 bl."
+}

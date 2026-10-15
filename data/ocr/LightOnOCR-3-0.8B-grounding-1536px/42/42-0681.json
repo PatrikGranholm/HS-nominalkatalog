@@ -1,0 +1,16 @@
+{
+ "id": "42-0681",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/681",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](29,254,220,319) Skåne\n\n![text](30,367,887,431) Skånska Runstenar, en del efter Worm. Fol.\n\n![text](194,481,621,546) Engestr. B.VIII.2.30."
+}

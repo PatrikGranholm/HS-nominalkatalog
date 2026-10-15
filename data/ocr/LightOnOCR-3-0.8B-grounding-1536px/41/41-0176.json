@@ -1,0 +1,16 @@
+{
+ "id": "41-0176",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.78,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,248,586,324) [S c h o l t e n , Alethea]\n\n![text](27,364,907,439) Se: Luther, M., Rålamb. 4:o N:o 16 och 18."
+}

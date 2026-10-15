@@ -1,0 +1,16 @@
+{
+ "id": "09-0194",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](111,137,759,207) Dahlgren, Lotten (1851-1934)\n\n![text](111,277,652,433) Avskrifter av brev och dikter (Bremer, Geijer, m.fl.)\n\n![text](332,571,502,635) i: L 50:9"
+}

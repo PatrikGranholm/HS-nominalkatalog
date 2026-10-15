@@ -1,0 +1,16 @@
+{
+ "id": "03-0072",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](572,38,924,111) Bil. till Ep.S.42.\n\n![text](43,271,497,336) Bakunin, Mikael\n\n![text](43,377,966,507) Société internationale secrète de l'émancipation de l'humanité. - Fol., 80 s."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0441",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,240,703,319) S e g u i e r , Nicolas (ägare)\n\n![text](27,360,496,480) Se: Terentius; Comediæ. \" :\n\n![text](816,352,964,484) Va. 27. B. 705."
+}

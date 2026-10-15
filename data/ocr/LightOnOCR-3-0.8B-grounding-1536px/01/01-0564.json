@@ -1,0 +1,16 @@
+{
+ "id": "01-0564",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/564",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](709,10,955,80) A.987a (nr 19)\n\n![text](46,232,681,302) [ Alexander VIII, påve ]\n\n![text](44,412,934,532) Oratio in comitiis pontificiis post obitum Alexandri VIII P. M. ad sacrum senatum. Romae 11 aug. 1692."
+}

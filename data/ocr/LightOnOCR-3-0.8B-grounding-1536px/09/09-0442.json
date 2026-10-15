@@ -1,0 +1,16 @@
+{
+ "id": "09-0442",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](729,35,914,106) * D. 253.\n\n![text](42,183,537,252) Danmark, Vapenbok\n\n![text](42,290,939,422) Dannemarkis Rigers Stenders...Greffuedömmers oc Herreskabs Wapner...1614. - 4:0."
+}

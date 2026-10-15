@@ -1,0 +1,16 @@
+{
+ "id": "28-0601",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](785,25,931,101) X. 660.\n\n![text](29,244,446,311) Linné, Carl von\n\n![text](29,360,906,537) Caroli Linnæi Flora Lapponica ... Amstelod. 1737. 8:0, Ex., som ägts av Ewald Ährling, försett med anteckningar."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0598",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](788,0,968,122) M. 237a.\n\n![text](38,237,689,303) E s s e n, Hans Henrik von (1820-1894)\n\n![text](39,411,948,654) Resedagbok 1841-1842 (Elfsborg-Gibraltar, Italien) samt minnesanteckningar [fr. 1880-90-t.?] fr. Medelhavsresa 1841-42, resa till Franzensbad 1859 och resa till Spanien 1863."
+}

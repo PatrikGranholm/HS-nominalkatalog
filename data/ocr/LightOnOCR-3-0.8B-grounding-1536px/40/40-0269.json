@@ -1,0 +1,16 @@
+{
+ "id": "40-0269",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/269",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](744,22,907,103) *D. 921.\n\n![text](28,251,298,313) Samtahl\n\n![text](29,366,924,487) emellan Philotas och Arbas öfwer närwarande tiders rychten. (1737-38.) Samtida afskrift."
+}

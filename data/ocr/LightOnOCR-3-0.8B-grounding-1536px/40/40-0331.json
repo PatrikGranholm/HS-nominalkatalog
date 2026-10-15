@@ -1,0 +1,16 @@
+{
+ "id": "40-0331",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.19,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](700,68,768,130) Q 6\n\n![text](88,175,925,306) S a n d s t r ö m , Carl Ivar (1914-1987) psykolog\n\n![text](455,296,481,348) &\n\n![text](88,350,376,410) Bolander, Hugo\n\n![text](88,521,881,636) HAN FANN SIN MELODI. Scenarioversion 1. (Duplic. filmanus.)"
+}

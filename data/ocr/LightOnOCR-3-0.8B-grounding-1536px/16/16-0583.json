@@ -1,0 +1,16 @@
+{
+ "id": "16-0583",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,142,454,219) [ Gustaf III ]\n\n![text](37,257,918,335) Äreminne öfver k. G.III (på tyska).- 4:0.\n\n![text](159,381,588,444) = Engestr. B.II.2.42."
+}

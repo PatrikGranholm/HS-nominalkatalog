@@ -1,0 +1,16 @@
+{
+ "id": "21-0131",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](0,240,677,319) + [ Innocentius XII, pâve ]\n\n![text](42,413,999,484) Se: Mabegonellis, A. de, Casus principis ... A.987a(nr18"
+}

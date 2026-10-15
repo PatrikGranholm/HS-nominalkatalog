@@ -1,0 +1,16 @@
+{
+ "id": "46-0437",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](31,84,797,154) Södermalmsutredningen\n\n![text](33,201,495,264) Ahnlund, Nils, excerpter.\n\n![text](87,314,276,379) i: L 69:35\n\n![page_number](709,801,881,877) 46 435"
+}

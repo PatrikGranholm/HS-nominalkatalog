@@ -1,0 +1,16 @@
+{
+ "id": "18-0030",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](22,210,500,279) Hallander, Eric\n\n![text](27,327,959,569) Se: Desideria, Pia, Eller strödda ... tankar till christendomens befrämjande ... i: Samf:s Pro fide et christianismo arkiv, 3:1:36."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0518",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](812,36,940,106) A. 53.\n\n![title](40,170,396,239) Hymnarium\n\n![text](40,283,994,587) för olika kyrkliga högtider. I äldre tid även benämnd Scho-Klosters hymnale och Liber Hymnifer. Troligen från Skokloster, därefter tillhörig M. Aschaneus. Perg. handskr. från slutet av 1300- el. början av 1400-t. - 1 Vol.4:o."
+}

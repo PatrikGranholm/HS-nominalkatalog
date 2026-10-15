@@ -1,0 +1,16 @@
+{
+ "id": "13-0213",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](737,22,935,103) * B. 748.\n\n![text](46,177,499,248) Fant, Erik Michael\n\n![text](45,292,998,375) Svenska lagarnes historia. - 4:0. 16 s. Afskr.\n\n![text](146,379,575,449) Därmed sammanbunden :\n\n![text](45,441,822,572) Geijer, E. G.: Svenska constitutionens historia.- 4:0."
+}

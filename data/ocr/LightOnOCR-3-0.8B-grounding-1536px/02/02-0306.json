@@ -1,0 +1,16 @@
+{
+ "id": "02-0306",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](29,235,388,307) Apotekare\n\n![text](31,345,999,472) Se: Reuterholm, N.E-n, Kongl. förordningar om far-soot ... 1710-1752. 4:o. 1 vol. X. 21"
+}

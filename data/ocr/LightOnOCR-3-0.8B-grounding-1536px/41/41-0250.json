@@ -1,0 +1,16 @@
+{
+ "id": "41-0250",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,29,969,104) Vp. 232.\n\n![text](27,252,444,317) S c h ü c k , Henrik\n\n![text](27,362,988,546) Stora Mogul. Sångspel i en akt af Meilhac och Halévy. Musiken af O. F. Hagman. (Pseud.). Fol. Afskr."
+}

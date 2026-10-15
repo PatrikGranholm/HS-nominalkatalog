@@ -1,0 +1,16 @@
+{
+ "id": "20-0576",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.12,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](98,127,744,201) [Hägerberg, Magnus, kassör]\n\n![text](96,244,931,360) Anckarström, Jacob Johan (1729-1777) överstelöjtnant\n\n![text](92,417,892,597) Inlaga till hovrätten rörande penningtvist mellan Jacob Johan Anckarström och kassören Magnus Hägerberg 1769\n\n![text](150,647,448,709) i: Autografsaml."
+}

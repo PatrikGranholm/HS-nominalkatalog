@@ -1,0 +1,16 @@
+{
+ "id": "33-0624",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](742,74,968,151) Huseby 20 [A]\n\n![text](131,195,459,249) Officia et ritualia\n\n![text](131,360,425,421) Tyskland 1400-tal"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0598",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](543,27,844,92) Vp 11e:1986/87:2\n\n![text](61,138,550,196) A L L A - U T O M J A G\n\n![text](60,251,975,370) Av Eva Ström samt texter av Olof Lagercrantz, Siv Widerberg, Nils Gredeby och ensemblen.\n\n![text](59,424,988,544) Pjäshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]"
+}

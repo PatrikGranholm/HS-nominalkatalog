@@ -1,0 +1,16 @@
+{
+ "id": "12-0123",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](55,124,524,198) [Emersen, Anna von]\n\n![text](55,241,803,307) De Besche, Georg (1641-1711) brukspatron\n\n![text](55,360,989,703) Inlaga till hovrätten med anhållan om att Anna von Emersen må få bli nytt vittne i saken om det testamente, som Georg de Besches syster upprättat för sin dotterdotter friherrinnan Margareta Beata Grundel och hennes make hovjunkaren Jakob Cronstedt, 1711\n\n![text](112,762,409,816) i: Autografsaml.\n\n![image](468,814,540,936) black circular stamp with vertical white line"
+}

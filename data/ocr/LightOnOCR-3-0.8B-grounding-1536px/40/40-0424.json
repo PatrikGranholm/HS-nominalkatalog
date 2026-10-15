@@ -1,0 +1,16 @@
+{
+ "id": "40-0424",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](790,22,962,109) $\\times$ B. 463.\n\n![text](26,193,746,260) S c h a n t z , J C von\n\n![text](25,307,998,661) Handlingar rörande rättegången mellan premierlöjtnanten vid Kgl. flottan J.C. von Schantz och elfva premierlöjtnanter vid flottan. 1836-37. Afskrifter och några koncepter dels af greve B.v.Platens hand, dels af andra händer. (Inneh. fem olika akter i målet.)"
+}

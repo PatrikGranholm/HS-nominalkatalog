@@ -1,0 +1,16 @@
+{
+ "id": "11-0362",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.64,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](757,39,948,111) B. 352 g.\n\n![text](46,157,890,281) Ehrenstrale, David Nehrman och Colling, Lars Johan\n\n![text](46,331,988,511) Förklaring öfwer terminis technicis juris prudentiae. Utdragen af föreläsningar, hålne af David Nehrman[och] Lars Johan Colling.-"
+}

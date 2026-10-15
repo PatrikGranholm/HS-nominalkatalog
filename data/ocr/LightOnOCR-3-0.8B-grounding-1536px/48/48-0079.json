@@ -1,0 +1,16 @@
+{
+ "id": "48-0079",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](777,11,948,106) $^{\\times}$ D. 151.\n\n![text](24,241,501,311) Troilius, Jacob\n\n![text](24,359,290,424) Acta publica.\n\n![text](703,802,874,880) 820 87"
+}

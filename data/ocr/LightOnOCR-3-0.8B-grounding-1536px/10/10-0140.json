@@ -1,0 +1,16 @@
+{
+ "id": "10-0140",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](16,148,396,212) Dollerup, Cay\n\n![header](744,142,912,210) (Danmark)\n\n![text](18,290,987,406) Forsøg på objektivt at bestemme \"spænding\" i noveller - elementer og vurderinger i læseprocessen.\n\n![text](93,487,987,604) i: L 120:1 Bil. till brev från Cay Dollerup till Pär Lagerkvist."
+}

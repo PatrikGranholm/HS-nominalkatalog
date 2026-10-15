@@ -1,0 +1,16 @@
+{
+ "id": "42-0686",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,140,218,209) Skåne\n\n![text](29,254,988,372) Se: Wessmann, N., Origines scaniae. Engestr. B. VIII.2.18.\n\n![text](29,367,994,550) \" : Benzelius, J., Anteckningar till Skånes topographie och historia. Engestr.B.VIII.2. 19-32.\n\n![text](29,545,988,661) \" : Ichsell, J., Skånes höfdingaminne. Engestr. B.VIII.2.23.\n\n![text](29,654,992,779) \" : Lidbeck, E.G., Relation om plantagerne i S-Engestr. B.VIII.2.26."
+}

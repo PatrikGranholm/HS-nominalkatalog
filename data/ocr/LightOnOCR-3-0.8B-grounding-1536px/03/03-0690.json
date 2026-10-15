@@ -1,0 +1,16 @@
+{
+ "id": "03-0690",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/690",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](37,217,738,294) Benzeltierna, Gustaf\n\n![text](38,327,898,470) Annotationer i flere ämnen, hvaribland åtskillige rörande Sverige. - Orig. 8:0."
+}

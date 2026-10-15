@@ -1,0 +1,16 @@
+{
+ "id": "05-0045",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](48,114,996,224) B i e l k e, Nils Adam (1724-1792) riksråd, överste marskalk, pres. i bergskoll.\n\n![text](48,280,846,347) Resebevis för lakejen Anders Hagelberg 1744\n\n![text](105,400,401,454) i: Autografsaml."
+}

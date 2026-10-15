@@ -1,0 +1,16 @@
+{
+ "id": "01-0475",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/475",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](718,21,927,92) I.a. 9.a.\n\n![text](48,227,947,414) [ Ahlstrand, Johan August, f. 1822 d. 1896, bibliotekarie vid K. V. A.\n\n![text](48,466,970,654) Bouppteckning jämte brev och andra handlingar ang. kvarlåtenskapens fördelning. Ur E. W. Dahlgrens efterlämnade papper."
+}

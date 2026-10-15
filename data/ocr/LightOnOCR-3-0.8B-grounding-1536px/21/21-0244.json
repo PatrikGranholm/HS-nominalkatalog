@@ -1,0 +1,16 @@
+{
+ "id": "21-0244",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](750,19,942,96) * A. 443.\n\n![text](41,219,434,282) I v e r u s , Johan\n\n![text](40,334,961,634) Trenne akad. collegier i Theologien, saml.- 1). Annotatio nonnullae in Aug. Confessionem ... G. Wallin.- 2). Observationes nonnullae circa juris prudentiam naturalem ... A. Rydelius ... 3). De theologia in genere.-"
+}

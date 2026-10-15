@@ -1,0 +1,16 @@
+{
+ "id": "24-0429",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,240,664,309) Kristina, sv. drottning\n\n![text](25,350,944,424) Drottning Christina obligation, 29 nov. 1660.\n\n![text](209,464,779,533) Engestr. B.II.1.10. (N:o 2)."
+}

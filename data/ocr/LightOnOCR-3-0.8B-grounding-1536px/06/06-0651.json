@@ -1,0 +1,16 @@
+{
+ "id": "06-0651",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/651",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](690,19,807,84) L 42:6\n\n![text](80,219,901,338) Brulin, Johan Olof Herman (1875-1960) arkivråd, historiker\n\n![text](81,397,940,573) Visitkort, fotografier för diverse okända personer; en ask med autografer från Gbg, Lund och Malmö på 1830-talet."
+}

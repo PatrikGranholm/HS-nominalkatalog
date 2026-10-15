@@ -1,0 +1,16 @@
+{
+ "id": "31-0562",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](592,54,883,120) L 178a Tillägg\n\n![text](87,132,819,248) Molander, Harald (1858-1900) regissör, förf.\n\n![text](88,249,759,364) Molander, Olof (1892-1966) regissör, förf., fil dr\n\n![text](87,419,984,533) Tryckta böcker och småtryck som har tillhört Harald och Olof Molander (Se realkatalogen!)"
+}

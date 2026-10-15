@@ -1,0 +1,16 @@
+{
+ "id": "43-0258",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,32,946,107) B. 530.\n\n![title](28,255,298,324) Spaak, I\n\n![text](26,363,991,724) Sveriges Rikes Skatt- och Ränte-Cammar-Handbook, som innehåller ... [vidlyftig specifikation på 20 särskilde titlar] ... Till Konungens och Fäderneslandsens tjenst allerunderdånigst sammanfattat med stoor flijt aff I. Spaak ... 1689.\n\n![text](703,803,872,877) 43 257"
+}

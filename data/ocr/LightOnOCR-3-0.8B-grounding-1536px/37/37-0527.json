@@ -1,0 +1,16 @@
+{
+ "id": "37-0527",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.46,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](162,199,698,267) Revsunds socken, Jämtl.län.\n\n![text](162,306,331,381) F.1.9:5."
+}

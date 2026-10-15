@@ -1,0 +1,16 @@
+{
+ "id": "34-0196",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](717,72,908,135) L 107:42:3\n\n![text](53,181,760,306) O r f f, Carl (1895- ) tysk kompositör o. författare\n\n![text](53,355,928,476) Julberättelsen. Ett spel för barn. Översättning av Alf Henrikson. (Kopia.)"
+}

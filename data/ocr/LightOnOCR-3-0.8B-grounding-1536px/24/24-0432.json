@@ -1,0 +1,16 @@
+{
+ "id": "24-0432",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](672,25,924,101) $\\times$ D. 682-683.\n\n![text](27,257,342,320) Kristina\n\n![text](27,374,992,614) L’ouvrage de loisir de la Reine Christine. (Sentenser på franska; ... Med egenhändiga rätels- ser och marginaltillägg af Drottningen.) - Ofullständig afskrift."
+}

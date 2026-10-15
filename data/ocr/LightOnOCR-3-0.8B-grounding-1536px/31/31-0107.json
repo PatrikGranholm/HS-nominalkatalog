@@ -1,0 +1,16 @@
+{
+ "id": "31-0107",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,247,607,324) [M e l l i j n , Theophilus]\n\n![text](29,362,974,550) Se: [Ehrenstierna], Sköldebref - i: Gahm Pers- son, S.L.: Egenhänd. afskr. af handl. 1. N:o 32. I. 30."
+}

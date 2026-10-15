@@ -1,0 +1,16 @@
+{
+ "id": "52-0566",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,237,505,314) Östergötland\n\n![text](27,357,947,429) I: Tilas, Sokneskrifvare 1.2. M. 25.\n\n![text](696,817,868,891) 995 25"
+}

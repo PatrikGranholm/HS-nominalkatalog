@@ -1,0 +1,16 @@
+{
+ "id": "04-0462",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](775,17,944,96) * D.492.\n\n![title](40,176,437,250) Berättelse\n\n![text](39,292,983,533) Kort berättelse om konung Gustaffs then Förstes berömmelige regemente, och hwadh sig med then omilde konungh Christiern tilldragit hafwer."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0721",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](162,192,653,266) Torsö socken, Skarab.län.\n\n![text](161,307,633,379) F.h.9. avd.5 (Viksala).\n\n![text](160,418,551,490) F.h.9. avd.[II]:14.\n\n![text](155,534,450,609) F.1.9:3 bl.55.\n\n![page_number](709,794,881,874) 47 724"
+}

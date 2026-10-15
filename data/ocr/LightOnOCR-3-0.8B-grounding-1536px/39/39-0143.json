@@ -1,0 +1,16 @@
+{
+ "id": "39-0143",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](53,217,364,273) Runius, Johan\n\n![text](54,382,798,444) Wid et bärg uti en dal, ... [Anon.] Avskr.\n\n![text](272,493,664,561) I: V.s.33 a (nr 27 b)."
+}

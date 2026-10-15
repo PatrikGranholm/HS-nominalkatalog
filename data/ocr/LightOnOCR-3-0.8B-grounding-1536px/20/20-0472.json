@@ -1,0 +1,16 @@
+{
+ "id": "20-0472",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](166,197,638,270) Hyby socken, Malmöh.län.\n\n![text](162,299,557,383) F.1.9:4 [II] bl.40."
+}

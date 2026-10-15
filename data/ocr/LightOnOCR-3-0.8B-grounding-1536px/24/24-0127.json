@@ -1,0 +1,16 @@
+{
+ "id": "24-0127",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.23,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header_image](753,19,931,148) stamp \"O. 86.\"\n\n![title](25,187,464,260) O. 86.\n\nKollegiebok\n\n![text](25,352,931,541) förd av en - troligen adlig - studerande vid Uppsala akademie på 1680-talet. 1 vol., 4:0, 150 bl., perg.-bd.\n\n![footer](27,859,160,944) 1947/4"
+}

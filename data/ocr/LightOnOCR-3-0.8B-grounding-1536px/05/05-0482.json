@@ -1,0 +1,16 @@
+{
+ "id": "05-0482",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,122,942,231) Boëthius, Jacob (1647-1718) rektor, prost f. Boëthius\n\n![text](46,290,386,347) Se: Boëthius, Jacob"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0141",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](790,22,940,92) M. 128.\n\n![text](42,168,538,239) G yn t h e r , S W\n\n![text](40,287,901,409) Strödda samlingar rörande Wester-Norrlands län. - 4:0. 227 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0721",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](685,26,916,90) L 178:24:11\n\n![text](53,142,647,209) Josephson, Ragnar (1891-1966)\n\n![text](51,260,870,319) FARLIG OSKULD. Teaterstycke i fem akter.\n\n![text](57,377,403,440) (Duplic. pjäsex.)"
+}

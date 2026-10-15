@@ -1,0 +1,16 @@
+{
+ "id": "22-0004",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](42,168,964,251) Jubileumsfesten 1693 i Upsala.\n\n![text](42,283,862,357) Se: Samlingar till Karl XI:s historia. -\n\n![text](674,386,827,452) i: D 757"
+}

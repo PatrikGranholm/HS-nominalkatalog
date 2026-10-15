@@ -1,0 +1,16 @@
+{
+ "id": "02-0600",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,214,531,281) Arvidsson, A.J.\n\n![text](38,324,922,454) Se : [ Dahlgren, C.F.]: Bidrag till C-F-D:s lefnadsteckning."
+}

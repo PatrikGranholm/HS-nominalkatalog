@@ -1,0 +1,16 @@
+{
+ "id": "08-0025",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](572,57,877,131) Vp 11e:1992/93:3\n\n![text](37,141,299,200) CITY OF ANGELS\n\n![text](35,229,814,293) Lorry Gelbart – Cy Coleman – David Zippel.\n\n![text](34,309,988,379) Övers.: Klas Östergren & Sångtexter: Ture Rangström\n\n![text](34,429,835,495) Pjäshäfte Stockholms Stadsteater. [Duplic.]"
+}

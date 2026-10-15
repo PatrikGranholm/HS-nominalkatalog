@@ -1,0 +1,16 @@
+{
+ "id": "16-0344",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](772,18,979,90) i: Vt.128.\n\n![text](38,176,551,241) Grönlunda, Gabriel\n\n![text](37,287,959,410) Verser vid hans bröllop 1744 med Maria Engel Friedlein. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0186",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](29,237,505,304) Ordo canendi\n\n![text](29,348,992,422) Se: Sångbok; Ordo canendi in templo ... S.106.\n\n![text](33,500,896,674) Orig. Wlāras eṣ - Microfilm m/h 595."
+}

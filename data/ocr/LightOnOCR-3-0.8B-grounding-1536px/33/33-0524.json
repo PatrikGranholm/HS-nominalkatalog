@@ -1,0 +1,16 @@
+{
+ "id": "33-0524",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](774,74,950,162) $\\times$ D. 571.\n\n![text](27,246,428,317) Näaf-tåget\n\n![text](27,352,907,428) Relation om Näaf-tåget, tilldragit år 1598."
+}

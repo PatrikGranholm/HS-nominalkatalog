@@ -1,0 +1,16 @@
+{
+ "id": "44-0563",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](57,94,894,157) Stockholm - Visby - Gotland\n\n![text](59,207,519,267) Ahnlund, Nils, excerpter.\n\n![text](114,318,302,382) i: L 69:72\n\n![page_number](712,794,883,872) 44 559"
+}

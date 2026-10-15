@@ -1,0 +1,16 @@
+{
+ "id": "01-0463",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,132,601,199) [A h l m a n, Jöran, hovlakej]\n\n![text](46,246,951,366) Cederström, Thure Gustaf (1765-1812) ståthållare, generaladjutant\n\n![text](45,421,938,539) Anhållan om resepass för hovlakejen Jöran Ahlman 1793\n\n![text](102,592,396,646) i: Autografsaml."
+}

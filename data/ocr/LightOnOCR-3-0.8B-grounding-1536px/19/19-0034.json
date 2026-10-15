@@ -1,0 +1,16 @@
+{
+ "id": "19-0034",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/34",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](733,31,925,88) H h 2a:1-2\n\n![text](107,140,740,198) Hedberg, släkt från Värmland\n\n![text](107,252,994,312) Släktkrönika över släkten Hedberg från Värmland."
+}

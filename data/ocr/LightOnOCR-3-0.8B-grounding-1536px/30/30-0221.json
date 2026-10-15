@@ -1,0 +1,16 @@
+{
+ "id": "30-0221",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](25,251,220,317) Malmö\n\n![text](27,363,913,490) S:i Peders kiyrckes i Malmoe epitaphier och grafstenar. Afskr. 4:o.\n\n![text](233,529,661,599) Engestr. B.VIII.2.62."
+}

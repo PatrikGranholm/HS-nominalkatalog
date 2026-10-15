@@ -1,13 +1,16 @@
 {
  "id": "01-0001",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/1",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 12.43,
+ "temperature": 0.0,
+ "seconds": 3.75,
  "image_size": [
   1536,
   908
  ],
- "text": "![text](280,0,868,350) START\n\n![text](49,437,791,760) I A-Am"
+ "text": "![text](283,0,868,348) START\n\n![text](53,448,790,760) I A-Am"
 }

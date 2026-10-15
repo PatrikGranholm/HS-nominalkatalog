@@ -1,0 +1,16 @@
+{
+ "id": "30-0217",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](27,254,220,318) Malmö\n\n![text](27,357,994,488) Relation om den i Malmö på Trettonde dagen 1711 håldna lustighet. Afskr. 4:0.\n\n![text](212,531,642,602) Engestr. B.VIII.2.62."
+}

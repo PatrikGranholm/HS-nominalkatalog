@@ -1,0 +1,16 @@
+{
+ "id": "02-0680",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/680",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](688,19,959,92) Ep.A. 13:1-4.\n\n![text](38,151,701,222) Askelöf, Johan Christofer\n\n![text](38,259,944,436) Brev till J-C-A-. Orig. jämte åtskilliga breven medföljande tidningsartiklar. - 4 Vol. Stor-4:0."
+}

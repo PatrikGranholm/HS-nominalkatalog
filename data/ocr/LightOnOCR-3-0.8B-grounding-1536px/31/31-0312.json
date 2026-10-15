@@ -1,0 +1,16 @@
+{
+ "id": "31-0312",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,239,546,314) [M i l l i c h , Nicolaus bildhuggare]\n\n![text](29,362,135,424) Om M.\n\n![text](111,474,968,602) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. I. 52."
+}

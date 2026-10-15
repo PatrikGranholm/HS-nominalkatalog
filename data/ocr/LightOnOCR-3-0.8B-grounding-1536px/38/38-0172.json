@@ -1,0 +1,16 @@
+{
+ "id": "38-0172",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](787,19,950,94) $\\times$ D. 888.\n\n![text](27,240,629,319) Riksdagen 1746 - 47\n\n![text](29,364,974,540) Kortfattade anteckningar över förhandlingarna i presterståndet vid riksdagen 1746-47. Afskrift."
+}

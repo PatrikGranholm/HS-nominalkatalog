@@ -1,0 +1,16 @@
+{
+ "id": "17-0149",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](207,307,740,381) Gårdsby socken, Kronob.län.\n\n![text](205,419,555,494) F.h.8. avd.34,26."
+}

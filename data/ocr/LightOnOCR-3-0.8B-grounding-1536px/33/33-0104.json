@@ -1,0 +1,16 @@
+{
+ "id": "33-0104",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/104",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](738,0,922,106) U. 34a\n\n![text](31,196,777,272) Nordström, E I F\n\n![text](34,371,812,441) Anonymförteckning. 1 vol., fol. Pp.-bd"
+}

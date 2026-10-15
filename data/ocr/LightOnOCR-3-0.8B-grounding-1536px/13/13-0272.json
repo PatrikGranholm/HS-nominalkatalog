@@ -1,0 +1,16 @@
+{
+ "id": "13-0272",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](735,23,962,96) U. 303:1-7.\n\n![text](41,156,397,221) F e h r , Fredrik\n\n![text](40,271,919,522) Nominalförteckning över Pastor primarius F. Fehrs boksamling. Övertogs - till större delen ? - av Kungl. Biblioteket. - 7 kartonger in 8:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0672",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/672",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](790,31,960,106) D.924:3.\n\n![text](37,147,677,224) [ F ä g l a r n a s m ö t e ]\n\n![text](35,266,960,338) Saga. En gång stämbde Foglarna möthe.- 4:0."
+}

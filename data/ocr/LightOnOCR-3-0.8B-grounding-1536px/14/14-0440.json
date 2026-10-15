@@ -1,0 +1,16 @@
+{
+ "id": "14-0440",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.4,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![page_number](38,34,60,84) 1\n\n![header](577,0,683,79) $\\text{RA}$\n\n![header](831,26,914,88) LA 1\n\n![title](35,144,999,259) Frisinnade Landsföreningens arkiv\n\n![text](38,342,999,799) LA 1:A 1-116 Protokoll & bilagor B 1-81 Koncept och kopior av utgångna handl. C 1-11 Diarier D 1-48 Liggare, register, matriklar m.m. E 1-113 Inkomna handlingar: brev, rapporter... F 1-20 Handlingar ordnade efter ämne (dossier G 1-79 Huvudböcker, kassaböcker, verifikationer\n\n![image](462,821,533,937) black circular stamp with vertical black stripe"
+}

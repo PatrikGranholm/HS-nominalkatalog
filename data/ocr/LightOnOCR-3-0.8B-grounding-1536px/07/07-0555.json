@@ -1,0 +1,16 @@
+{
+ "id": "07-0555",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/555",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](67,127,941,247) Cederström, Jakob (1782-1857) generalmajor, pres. i kammarkoll.\n\n![text](64,294,940,412) Permissionsintyg för kamreraren Pehr Adolf Norberg 1842\n\n![text](122,471,418,527) i: Autografaml."
+}

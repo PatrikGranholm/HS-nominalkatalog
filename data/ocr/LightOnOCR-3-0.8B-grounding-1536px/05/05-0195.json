@@ -1,0 +1,16 @@
+{
+ "id": "05-0195",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/195",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](66,116,890,224) Björnberg, Carl (1696-1775) general-löjtnant\n\n![text](68,279,908,346) Intyg för kaptenen Olof Leonhard Stråhle 1743\n\n![text](126,397,422,452) i: Autografsaml."
+}

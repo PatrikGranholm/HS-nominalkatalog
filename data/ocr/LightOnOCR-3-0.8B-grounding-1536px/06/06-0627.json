@@ -1,0 +1,16 @@
+{
+ "id": "06-0627",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](809,46,938,118) S. 89.\n\n![text](40,168,353,229) Brouhn, R\n\n![text](40,277,897,401) Ritningar efter den i Tidö Slott förvarade vapensamlingen. 1855,1854."
+}

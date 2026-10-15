@@ -1,0 +1,16 @@
+{
+ "id": "48-0092",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](760,27,1000,99) i: Vt. 128.\n\n![text](25,246,537,318) Troilius, Magnus, prost\n\n![text](25,357,912,483) Verser vid hans bröllop 1747 med Greta Lisa Swedelius.\n\n![text](705,803,875,879) L60 87"
+}

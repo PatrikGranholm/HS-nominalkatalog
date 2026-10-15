@@ -1,0 +1,16 @@
+{
+ "id": "12-0115",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](762,66,912,139) H.f. 6.\n\n![text](88,183,846,252) Elvers, Johan (1866-1943) redaktör\n\n![text](90,299,998,481) Stamtavlor över Fryxell-släktens utgreningar från och med prosten Elof Fryxell (d. 1751).\n\n![text](90,533,460,601) En portfölj folio."
+}

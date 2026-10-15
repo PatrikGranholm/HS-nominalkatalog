@@ -1,0 +1,16 @@
+{
+ "id": "03-0082",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](822,39,925,108) A 799\n\n![text](50,121,854,184) Balsamon, Theodoros (1140-c:a 1195)\n\n![text](51,240,972,473) Theodori Balsami Hermeneia septem oecumenicarum synodarum. [Commentarii in Canones ecclesiasticos. Graece. Ex officina Andreae Darmarii 1582.-Olim Cod. Palatinus graecus 405.]\n\n![text](50,526,457,584) Fol. Papper. Perg.-bd.\n\n![text](50,636,677,698) Sedan 1600-talet (före 1695) i KB.\n\n![image](460,824,531,942) black circle with vertical gray stripe"
+}

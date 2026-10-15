@@ -1,0 +1,16 @@
+{
+ "id": "03-0413",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](59,137,894,215) Bellman, Carl Michael (1740-1795) förf.\n\n![text](58,247,912,430) \"Bacchi Tempel öppnad vid en hieltes död\"1783. Fotostat av dedikationsex. som försälts från Göteborgs stadsbibliotek\n\n![text](114,484,411,541) i: Autografsaml."
+}

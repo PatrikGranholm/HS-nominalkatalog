@@ -1,0 +1,16 @@
+{
+ "id": "41-0590",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](627,40,855,94) L 178:24:23\n\n![text](53,151,709,212) Shakespeare, William (1564-1616)\n\n![text](53,269,787,382) HAMLET. Bearb.: Olof Molander. 1932. Dramaten 1932/33.\n\n![text](57,442,403,502) (Duplic. pjäsex.)"
+}

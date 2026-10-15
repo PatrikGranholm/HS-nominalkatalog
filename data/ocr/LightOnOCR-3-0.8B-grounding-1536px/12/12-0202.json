@@ -1,0 +1,16 @@
+{
+ "id": "12-0202",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](46,151,709,222) E n g e l f e l t s k a släkten\n\n![text](48,267,970,401) Se: Wijkström, N.: Spele Memorial & Copiebok. - = H.v. 2."
+}

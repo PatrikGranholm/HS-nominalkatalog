@@ -1,0 +1,16 @@
+{
+ "id": "41-0527",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](783,27,947,106) $\\mathcal{A}. 570.$\n\n![text](26,249,561,317) Serlachius, Carl\n\n![text](25,362,910,490) Wåhrblomman ... Sthlm 1750, med handskrivna tillägg. 1 vol. 4:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0592",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,25,950,99) B. 590.\n\n![text](27,251,385,321) Skråväsen\n\n![text](27,357,955,492) Bagare skrå [för Stockholm.] – Från början av 1500-talet."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0237",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.17,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](798,29,947,103) M. 3-5.\n\n![text](26,254,521,324) Lagerlöf, Petrus\n\n![text](29,369,999,444) Collegium geographico-politicum ... 1688-89.4:o.\n\n![text](111,493,990,682) Smnb.m: Nordenhjelm, A., Collegium geographico-historico-politicum ... 1685. Annan utskrift. 4:o. 168 sid.\n\n![text](272,707,993,837) Annan utskrift, särskildt vidlyftig om England. 4:o."
+}

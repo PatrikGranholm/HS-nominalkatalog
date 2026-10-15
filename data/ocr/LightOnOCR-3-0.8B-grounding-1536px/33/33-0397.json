@@ -1,0 +1,16 @@
+{
+ "id": "33-0397",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](572,23,859,87) Kempes autogr.\n\n![text](42,244,905,319) N y b l o m, Carl Rupert (1832-1907) prof.\n\n![text](45,362,988,602) Bildande konst. [Uppsats.U.å.] 8:o. 3 bl. - Skål för Qvinnan. [Dikt.U.å.] 8:o. 2 bl. - Underlig historia. [övers.från] Robert Reinick. [Dikt.U.å.] 8:o. 1 bl."
+}

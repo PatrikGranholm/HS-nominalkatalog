@@ -1,0 +1,16 @@
+{
+ "id": "02-0070",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.59,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](48,111,533,181) [Andersson, Erich]\n\n![text](47,224,883,338) Dahlbergh, Erik Jönsson (1625-1703) tecknare, arkitekt, fältmarskalk\n\n![text](45,398,980,574) Kvitto på leveranser av gråstenslass från kassören Jochim Willmoth till Måns och Erich Andersson, 1695\n\n![text](103,629,399,683) i: Autografsaml."
+}

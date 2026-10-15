@@ -1,0 +1,16 @@
+{
+ "id": "24-0601",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,244,383,317) Kröningar\n\n![text](27,356,516,427) Se: Rålamb. Fol. N:o 52."
+}

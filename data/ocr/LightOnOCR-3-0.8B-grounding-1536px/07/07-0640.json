@@ -1,0 +1,16 @@
+{
+ "id": "07-0640",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](44,146,557,222) Celsius, Olof d.y.\n\n![text](42,264,948,446) Anmärkningar gjorda vid O- C- enskilde föreläsningar i jure publico suecano Vårt.1749 i Upsala. - 4:o. Afskrift.\n\n![text](164,496,574,557) = Engestr. B.X.1.12."
+}

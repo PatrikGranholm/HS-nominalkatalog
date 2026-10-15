@@ -1,0 +1,16 @@
+{
+ "id": "31-0696",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/696",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](22,246,466,318) Montpellier\n\n![text](27,361,988,491) Se: Kristina. Catalogue des manuscrits. U.204. \" : \" Katalog öfver ... U.205."
+}

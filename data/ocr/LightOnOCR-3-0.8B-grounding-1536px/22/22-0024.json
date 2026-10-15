@@ -1,0 +1,16 @@
+{
+ "id": "22-0024",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,12,944,92) Vp. 147.\n\n![text](44,158,435,227) Juklappen.\n\n![text](42,267,657,397) Komedi i l akt. 1846. - Fol. Se: Norling, G.C."
+}

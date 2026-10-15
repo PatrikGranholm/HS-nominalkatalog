@@ -1,0 +1,16 @@
+{
+ "id": "04-0537",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/537",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](835,22,985,98) A. 167.\n\n![text](42,194,311,263) Biblia.\n\n![text](44,307,960,431) Latinsk text. Hs.från 1300-t. - Perg. 1 Vol. Fol.\n\n![text](125,426,798,491) Hs. möjl. tillhörig Olivakloster."
+}

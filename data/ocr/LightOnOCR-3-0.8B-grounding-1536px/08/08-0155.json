@@ -1,0 +1,16 @@
+{
+ "id": "08-0155",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](753,52,981,122) i: H. 38:1.\n\n![text](40,152,577,222) Coijet, Carl Fredrik\n\n![text](37,263,994,448) Stantafla öfver adl. och friherrl. ätten Coijet. Med bilagor: Anteckningar ur en bibel och psalmbok. - Orig. Atl.-Fol."
+}

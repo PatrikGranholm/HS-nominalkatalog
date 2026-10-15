@@ -1,0 +1,16 @@
+{
+ "id": "38-0263",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.68,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](833,16,964,101) N. 64.\n\n![text](24,247,644,427) Ringsström, Johan Erik Chinesisk Orda Bok. 1813."
+}

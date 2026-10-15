@@ -1,0 +1,16 @@
+{
+ "id": "40-0051",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](720,49,946,167) Cod.orient. 108\n\n![text](44,203,216,274) Sad$^{\\text{a}}$i\n\n![text](46,362,925,496) Sad$^{\\text{a}}$i. Gulistan. Persien (eller Turkiet?) 968 H.= 1561 e.Kr."
+}

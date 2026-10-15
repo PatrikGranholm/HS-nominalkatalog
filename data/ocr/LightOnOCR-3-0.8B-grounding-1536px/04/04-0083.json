@@ -1,0 +1,16 @@
+{
+ "id": "04-0083",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](91,132,944,247) Bergenstråhle, Erik Gösta Clément Gillis Rudman (1925- ) konstnär, fil. kand.\n\n![text](91,302,998,414) Dikter insända till Sällskapet Bokvännerna, 2 st. odat.\n\n![text](220,470,694,535) i: R 58:1 (brevsamlingen)"
+}

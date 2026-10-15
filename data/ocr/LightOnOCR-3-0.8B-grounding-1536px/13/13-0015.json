@@ -1,0 +1,16 @@
+{
+ "id": "13-0015",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.09,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](740,34,905,125) A. 241.\n\n![text](57,244,572,312) Facius, Bartholomeus\n\n![text](57,400,977,593) Dialogus de vitae felicitate. 1 vol., 8:o, Perg. Skinnbd, med Alfons' av Aragonien, kon. 1 Neapel, pärmex-libris."
+}

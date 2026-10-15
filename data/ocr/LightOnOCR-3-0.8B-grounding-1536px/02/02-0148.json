@@ -1,0 +1,16 @@
+{
+ "id": "02-0148",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](207,259,798,327) Angelstads socken, Kronob.län.\n\n![text](203,364,372,441) F.1.9:4."
+}

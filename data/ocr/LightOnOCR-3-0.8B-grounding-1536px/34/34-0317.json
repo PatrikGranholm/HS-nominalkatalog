@@ -1,0 +1,16 @@
+{
+ "id": "34-0317",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,202,614,270) Ova socken, Skarab.län.\n\n![text](164,314,472,381) F.h.9. avd.130."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0165",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,224,842,352) [Åberg, Inga Elisabeth] ( -1837) skådesp:a\n\n![text](42,414,981,537) Se: Kexél, O., [Inlagor:] Den 6 mars & 19 febr. 1789 ang.aktrisen Inga Elisabeth Åberg.\n\n![text](651,586,938,648) Kempes autogr.\n\n![text](696,812,870,887) 591 75"
+}

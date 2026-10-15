@@ -1,0 +1,16 @@
+{
+ "id": "31-0412",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.57,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](724,16,914,74) L 113:1:12\n\n![text](51,157,851,280) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](55,329,999,569) Brudarnas källa. En legend om de bofasta. Påbörjad den 14 maj 1945. Första versionen avslutad den 13 juli. Sista versionen avslutad d. 21 sept. 1946. 158 bl. [Tr. 1946.]\n\n![text](57,601,242,652) Maskinskr."
+}

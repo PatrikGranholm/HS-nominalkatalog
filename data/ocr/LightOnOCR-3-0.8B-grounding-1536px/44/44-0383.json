@@ -1,0 +1,16 @@
+{
+ "id": "44-0383",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  993
+ ],
+ "text": "![text](27,230,384,287) Stockholm\n\n![text](29,334,335,390) Grundritningar.\n\n![text](88,432,999,644) Se: Björnstierna, J., Förteckning på en samling av chartor i kopparstick, som föreställa grundritningar av Stockholms stad. U.6.\n\n![text](714,724,888,800) 08E 44"
+}

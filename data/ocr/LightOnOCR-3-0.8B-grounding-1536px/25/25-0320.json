@@ -1,0 +1,16 @@
+{
+ "id": "25-0320",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](822,31,950,118) S. 36.\n\n![text](27,254,504,324) König, Carl Henrik\n\n![text](28,379,783,454) Grunderne till Bygnings Konsten. 4:0."
+}

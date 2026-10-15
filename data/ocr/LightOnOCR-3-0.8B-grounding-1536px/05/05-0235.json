@@ -1,0 +1,16 @@
+{
+ "id": "05-0235",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,202,994,287) [B j ö r n r a m, Andreas Laurentii, ärkebisk.]\n\n![text](27,322,953,457) Anders Laurentii, kyrkoherde i Gävle, utnämnd t.f. biskop i Växjö 2 aug. 1576.\n\n![text](131,488,681,571) Engestr. B.I.1.11. (nr 16)."
+}

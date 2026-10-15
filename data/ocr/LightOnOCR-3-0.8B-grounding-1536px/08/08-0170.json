@@ -1,0 +1,16 @@
+{
+ "id": "08-0170",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](662,11,988,70) efter A.247:London.\n\n![title](66,204,328,262) C o l l a c i o\n\n![text](64,377,974,607) proposita coram collegio Brigittini ordinis in Suecia per generalem et primum confessorem de sancta Syon in Anglia. (Ur British museum Arundel ms. nr. 11.) - Fotostatkopia, 15 bl.\n\n![image](457,837,528,954) circular black stamp with vertical white line"
+}

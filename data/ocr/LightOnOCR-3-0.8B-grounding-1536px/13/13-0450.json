@@ -1,0 +1,16 @@
+{
+ "id": "13-0450",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,184,498,255) Finsta, Uppland\n\n![text](44,301,996,596) Se: Leijonmarck, S.: Underdåniga ... Remonstration om den uhrgambla sätegården Finsta, och huru dess Råå och rörs Rätt under Souverainiteten aldeles olyckeligen är borttagen och afhänd worden. = M. 57."
+}

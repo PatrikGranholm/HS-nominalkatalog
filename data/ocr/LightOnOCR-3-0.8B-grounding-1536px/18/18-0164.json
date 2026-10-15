@@ -1,0 +1,16 @@
+{
+ "id": "18-0164",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.09,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](771,52,881,112) L 175\n\n![text](79,137,980,202) Hammarskiöld, Michael (1732-1802)\n\n![text](83,271,491,339) Efterlämnade papper.\n\n![text](83,357,701,427) Se förteckning i realkatalogen\n\n![text](85,440,681,506) \"Övriga arkivbildare\" Pärm 13"
+}

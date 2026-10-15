@@ -1,0 +1,16 @@
+{
+ "id": "18-0495",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](685,46,994,117) Vp 11e:1965/66:5\n\n![text](52,128,397,198) H a v e l , Våclav\n\n![text](55,247,762,312) TRÄDGÅRDSFESTEN. Övers.: Bertil Bodén.\n\n![text](53,364,988,431) Pjäshäfte Stadsteatern spelåret 1965/66. (Duplic.)"
+}

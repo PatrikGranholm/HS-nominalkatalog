@@ -1,0 +1,16 @@
+{
+ "id": "46-0126",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.39,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](805,64,931,145) x. 341\n\n![text](81,181,374,243) Swensk, John\n\n![text](79,354,929,421) Stockholms tändsticksfabriker. Några anteckningar.\n\n![text](81,474,301,528) Illustrerad.\n\n![text](80,587,335,647) Stockholm 1951.\n\n![page_number](701,803,872,881) 1 125 96"
+}

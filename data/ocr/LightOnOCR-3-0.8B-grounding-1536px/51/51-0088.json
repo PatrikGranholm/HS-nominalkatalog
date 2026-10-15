@@ -1,0 +1,16 @@
+{
+ "id": "51-0088",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](17,43,122,119) 1584.\n\n![header](777,13,927,94) Vs. 24.\n\n![text](27,247,260,314) Visbok\n\n![text](27,352,661,431) Drottning Sofias v-. 1584. 4:0.\n\n![text](683,801,861,887) 280 15"
+}

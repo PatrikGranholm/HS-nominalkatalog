@@ -1,0 +1,16 @@
+{
+ "id": "21-0423",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,214,320,280) Johan III\n\n![text](29,328,972,512) Hertig Johans försäkran gifwen kon. Gustaf då han bekom donationen på furstendömet i Finland 7 sept. 1557.\n\n![text](131,554,659,624) Engestr. B.I.1.11. (nr 1)."
+}

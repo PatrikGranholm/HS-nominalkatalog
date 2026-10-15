@@ -1,0 +1,16 @@
+{
+ "id": "45-0597",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](157,247,627,327) Strå socken, Österg.län.\n\n![text](157,367,425,441) F.m.30 bl.33.\n\n![page_number](711,792,883,874) 45 595"
+}

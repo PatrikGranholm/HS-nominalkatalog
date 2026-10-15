@@ -1,0 +1,16 @@
+{
+ "id": "08-0425",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](822,29,969,98) A. 563.\n\n![text](49,162,544,234) Cronberg, Magnus\n\n![text](48,280,968,458) En gudelig tancka som hwar Christen bör märkia uppå, så lärer han wisserligen hafwa en styggelse til synden.-"
+}

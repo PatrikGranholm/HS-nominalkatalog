@@ -1,0 +1,16 @@
+{
+ "id": "41-0164",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](707,57,918,122) I.s 11:13 a\n\n![text](57,137,747,262) S c h o l a n d e r, Sven (1860-1936) lutsångare\n\n![text](57,314,932,492) Festspel på Mor Carins sjuttioårsdag d. 21 okt. 1900. (Tryck) 1 pf fol."
+}

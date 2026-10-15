@@ -1,0 +1,16 @@
+{
+ "id": "46-0273",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](568,27,871,97) Vp 11e:1984/85:9\n\n![text](51,129,738,207) \"SÅ INN I NORDEN!\" – en blåyd revy-.\n\n![text](50,253,555,426) Jan Bergquist – Sverige Bengt Calmeyer – Norge Jesper Jensen – Danmark\n\n![text](48,477,977,601) Pjäshäfte Stockholms Stadsteater spelåret 1984/85. [Duplic.]\n\n![page_number](703,800,875,877) LZZ 9b"
+}

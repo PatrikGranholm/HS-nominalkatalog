@@ -1,0 +1,16 @@
+{
+ "id": "12-0339",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](762,51,949,119) i: X. 12.\n\n![text](46,164,485,230) Engström, Per\n\n![text](46,276,911,398) Berättelse om de uti Stora Kopparbergs längsse smittosamma farsoter 1773. - 2 bl."
+}

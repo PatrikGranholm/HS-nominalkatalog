@@ -1,0 +1,16 @@
+{
+ "id": "12-0493",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/493",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](29,221,325,300) [E r i k XIV]\n\n![text](31,340,927,465) Se: Remonstrances et offres des conjuréz ... de l'assassinat ... Engestr. B.I.1.16."
+}

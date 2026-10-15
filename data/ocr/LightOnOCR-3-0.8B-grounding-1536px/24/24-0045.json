@@ -1,0 +1,16 @@
+{
+ "id": "24-0045",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](75,140,785,210) Koch, Martin (1882-1940) författare\n\n![text](78,262,471,322) Adjutanten. 18 s. 4:0\n\n![text](171,375,342,440) i: L 64:4"
+}

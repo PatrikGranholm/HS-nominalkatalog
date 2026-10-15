@@ -1,0 +1,16 @@
+{
+ "id": "35-0293",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,244,605,314) Peringskiöld, J\n\n![text](29,358,909,483) Anteckningar på adelige personer begrafne i Södermanlands kyrkor. Orig.\n\n![text](111,527,947,657) i: Peringskiöld, J., Monum. Sveo-Goth. 6, 107 a. F. h. 6."
+}

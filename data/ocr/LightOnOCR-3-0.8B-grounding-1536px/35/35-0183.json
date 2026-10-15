@@ -1,0 +1,16 @@
+{
+ "id": "35-0183",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](803,31,948,103) S. 132.\n\n![title](27,256,546,321) Passio Domini\n\n![text](30,370,992,659) Vår herres Christi pinas historia, efter de fyra evangelierna. Tonsatt för reciterande soli och fyrstämmig kör. Avfattningen företer de största likheter med S. 131. Från början av 1600-talet."
+}

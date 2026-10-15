@@ -1,0 +1,16 @@
+{
+ "id": "42-0503",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](137,183,344,260) Skepptuna.\n\n![text](134,304,999,603) Om reparation av navigations- och båtleden från Garnsbroo och Saltsjön till Skepptuna. 1635.\n\n![text](133,647,441,717) F.b.5. sid.123."
+}

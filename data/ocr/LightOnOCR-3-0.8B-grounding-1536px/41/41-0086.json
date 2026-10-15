@@ -1,0 +1,16 @@
+{
+ "id": "41-0086",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](734,57,962,117) L 107:42:1-2\n\n![text](48,165,848,282) S c h n i t z l e r, Arthur (1862-1931) österrikisk författare\n\n![text](49,339,869,461) Liebelei 1 och 2. Skådespel. Översättning av Alf Henrikson. (Kopia.)"
+}

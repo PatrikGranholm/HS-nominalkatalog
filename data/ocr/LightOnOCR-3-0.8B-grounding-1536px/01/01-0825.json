@@ -1,0 +1,16 @@
+{
+ "id": "01-0825",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/825",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](764,52,911,118) I. 123.\n\n![text](46,221,542,287) A m i r a l i t e t e t.\n\n![text](46,333,911,461) Anciennité rulla uppå Kongl. A-s officers- corpsen 1792. - 4:0."
+}

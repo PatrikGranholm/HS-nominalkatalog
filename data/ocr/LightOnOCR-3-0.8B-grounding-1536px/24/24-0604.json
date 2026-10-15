@@ -1,0 +1,16 @@
+{
+ "id": "24-0604",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](10,246,570,322) [K r ö n i g s w ä r d , Z]\n\n![text](25,354,966,487) Bref och handlingar om K-d. 26 Jan. 1733. 4:o. Afskr.\n\n![text](231,533,598,599) Engestr. B.X.1.71."
+}

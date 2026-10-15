@@ -1,0 +1,16 @@
+{
+ "id": "30-0245",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](824,19,951,96) N. 18.\n\n![text](28,247,750,312) Manderström, Christoffer\n\n![text](31,361,997,479) Svenskt rim-lexicon. Andra uplagan, ansenligen tilökt och förbättrad."
+}

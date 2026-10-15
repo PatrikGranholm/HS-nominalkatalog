@@ -1,0 +1,16 @@
+{
+ "id": "05-0597",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](685,18,990,87) Vp 11e:1987/88:2\n\n![text](72,129,505,192) Boldemann, Karin\n\n![text](73,244,333,307) ISAK. Julspel.\n\n![text](71,358,999,482) Pjäshäfte Stockholms Stadsteater spelåret 1987/88. [Duplic:]\n\n![image](457,831,529,949) circular black stamp with vertical white stripe"
+}

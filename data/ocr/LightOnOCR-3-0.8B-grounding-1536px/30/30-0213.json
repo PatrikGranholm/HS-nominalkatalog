@@ -1,0 +1,16 @@
+{
+ "id": "30-0213",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](696,13,998,79) efter A.247:Malmö.\n\n![text](64,209,226,264) Malmö\n\n![text](64,377,938,497) Erik av Pommerns brev 1437 angående vapen för Malmö stad. - Facsimile."
+}

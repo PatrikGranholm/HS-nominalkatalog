@@ -1,0 +1,16 @@
+{
+ "id": "44-0500",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.52,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](24,142,381,207) Stockholm\n\n![text](25,257,394,318) Riddarholmskyrkan.\n\n![text](64,341,999,630) Se: Ludvigsson, Rasmus: Graffscrifter och wap- ner vthugne och förmålede vdi Gramuncke clöster i S-. Orig.- i: Aschaneus, M.: Collectio et connectio. 1629. fol. bl. 83. F. b. 2.\n\n![text](64,629,988,747) \" : Rothlieb, C.Fr., Beskrifning öfver Kgl. Riddarholmskyrkan. 1822. M. 52.\n\n![text](712,794,885,871) 467 bb"
+}

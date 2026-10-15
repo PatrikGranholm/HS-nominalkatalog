@@ -1,0 +1,16 @@
+{
+ "id": "18-0274",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](40,181,351,255) [ Handel ]\n\n![text](38,301,962,537) Handlingar hörande till historien om Englands Handel med Sverige (1695,1696.)- Fol. Samtida afskrifter. = Engestr. C.X.1.9."
+}

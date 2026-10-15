@@ -1,0 +1,16 @@
+{
+ "id": "06-0375",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/375",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](49,198,518,272) [Brenner, Elias]\n\n![text](44,314,942,495) Auctarium Thesauri Brenneriani in Musaeo Er. Benzelii 1733. - 4:o. G. Benzelstiernas hand.\n\n![text](164,546,594,612) = Engestr. C.IX.1.12."
+}

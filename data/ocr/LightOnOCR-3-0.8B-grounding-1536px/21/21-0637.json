@@ -1,0 +1,16 @@
+{
+ "id": "21-0637",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/637",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](751,31,901,104) X. 978.\n\n![text](46,169,357,234) Jordebok\n\n![text](42,272,944,404) Kongl. Bergs-Collegii Jordebok utöfver Rijkens Bergslager 1661. (1682).- Fol."
+}

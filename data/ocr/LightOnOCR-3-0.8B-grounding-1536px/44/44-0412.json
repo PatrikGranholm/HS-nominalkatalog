@@ -1,0 +1,16 @@
+{
+ "id": "44-0412",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](740,25,948,98) i: B. 573.\n\n![text](22,251,381,314) Stockholm\n\n![text](22,355,999,481) Stockholms stadz privilegia, vthgifne anno 1529. - Afskr. från 1700-talet. 4:0.\n\n![text](709,794,882,870) 60b bb"
+}

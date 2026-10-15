@@ -1,0 +1,16 @@
+{
+ "id": "20-0150",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,207,542,275) Holmström, Israel\n\n![text](29,316,974,454) Grafskrift öf:r K. Carl XII:s hund Pompe [med följdikter].\n\n![text](131,486,702,566) Engestr. B.II.2.1. (nr 114)."
+}

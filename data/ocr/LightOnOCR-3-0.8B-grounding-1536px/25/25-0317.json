@@ -1,0 +1,16 @@
+{
+ "id": "25-0317",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](22,244,398,321) Köln (stiftet)\n\n![text](27,364,394,429) Se: Breviarium ...\n\n![text](818,352,966,429) A. 181."
+}

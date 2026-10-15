@@ -1,0 +1,16 @@
+{
+ "id": "51-0438",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](29,140,766,206) Vänsterpressförening\n\n![text](31,286,636,346) Se Sveriges vänsterpressförening\n\n![page_number](696,801,870,874) 51 437"
+}

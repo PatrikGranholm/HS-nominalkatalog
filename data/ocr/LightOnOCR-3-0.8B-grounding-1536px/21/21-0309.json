@@ -1,0 +1,16 @@
+{
+ "id": "21-0309",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](601,71,931,132) $\\mathcal{V}p\\ 11e:1999/00:9$\n\n![text](88,187,931,248) J a l m e r t - Moritz, Inger (1942- )\n\n![text](87,361,969,474) FLODHÄSTAR, FINNS DOM? Efter boken om Flodhästen av Arne Norlin. Spelvers. 3, 1999.\n\n![text](88,593,949,728) Pjäshäfte (duplic.), Stockhoms Stadsteater Se även Realkatalogen\n\n![image](460,835,532,953) black circular stamp with vertical gray stripe"
+}

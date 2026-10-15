@@ -1,0 +1,16 @@
+{
+ "id": "01-0690",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/690",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](781,43,953,110) Vf. 3:28\n\n![text](46,154,768,237) A l m q v i s t , Carl Jonas Ludvig\n\n![text](49,274,787,352) Scandinavisk ynglingasång. - 4:0."
+}

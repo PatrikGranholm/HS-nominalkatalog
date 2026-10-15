@@ -1,0 +1,16 @@
+{
+ "id": "51-0011",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](801,22,951,107) x. 384.\n\n![text](25,254,137,317) V i n\n\n![text](25,366,934,543) Strödda Samlingar, förnämligast om Winer och deras behandling m.m. (Ur f.d. vinhandlaren Ekströms samlingar.) 4:0.\n\n![text](694,803,868,877) OLO LS"
+}

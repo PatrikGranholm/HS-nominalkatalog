@@ -1,0 +1,16 @@
+{
+ "id": "23-0573",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](841,26,948,101) A.27.\n\n![title](27,181,730,261) [Klosterläsning] III\n\n![text](27,309,994,797) Perg.4:0 1 vol. Skriven under senare delen av 1400-t., sannolikt i Vadstena. Innehåll: H. Birgittas fyra större böner, bl.2-9; H. Bernhards \"Kännedom\"om\"renlivnad i kloster\"bl.11-21; Om ödmjukhet, lydnad, bön och vaka m.m.[av Bernhard av Clairvaux],bl.21-37; Suso, Gudeliga Snilles väckare,bl.37-92; H. Bernhards thankil- se. bl.93-116."
+}

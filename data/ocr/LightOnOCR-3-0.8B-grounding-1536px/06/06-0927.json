@@ -1,0 +1,16 @@
+{
+ "id": "06-0927",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/927",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.59,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](816,48,944,120) X. 338.\n\n![text](51,157,500,215) Busch, J. A. W.\n\n![text](29,267,999,507) Profilkarta öfver den räta linien mellan Pahtawaara och Taipala, upprättad enligt verkställd avvägning den 29 augusti 1843. Skalan $\\frac{1}{300}$ av naturliga storleken. 1 rulle, 15 cm hög.\n\n![footer](29,881,194,957) 1944/12."
+}

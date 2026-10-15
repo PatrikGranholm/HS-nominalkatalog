@@ -1,0 +1,16 @@
+{
+ "id": "10-0324",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](77,135,879,247) D ü b e n, Joachim von (1708-1786) riksråd, kanslipres.\n\n![text](80,306,655,364) Autografer, 2 st., 1744 & odat.\n\n![text](138,425,434,479) i: Autografaml."
+}

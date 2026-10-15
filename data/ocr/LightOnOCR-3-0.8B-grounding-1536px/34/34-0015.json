@@ -1,0 +1,16 @@
+{
+ "id": "34-0015",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](29,244,444,307) Ola i, Benedictus\n\n![text](31,362,950,484) Se: Nativiteter ställda för barn och barnbarn af Gustaf Wasa. X. 758."
+}

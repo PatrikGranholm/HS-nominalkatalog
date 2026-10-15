@@ -1,0 +1,16 @@
+{
+ "id": "17-0328",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header_image](742,0,912,154) F.f. 10\n\n![text](46,150,501,214) H a d o r p h , Johan\n\n![text](46,262,887,390) Annotationskladd rörande kyrkor och fornminnen i Uppland.- Orig.\n\n![text](131,379,985,444) i: Peringskiöld, J.: Monum. Svee-Goth. 3, 300.\n\n![text](701,437,892,494) = F.h. 3."
+}

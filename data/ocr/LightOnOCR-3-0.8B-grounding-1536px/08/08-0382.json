@@ -1,0 +1,16 @@
+{
+ "id": "08-0382",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](733,39,980,109) i: Vt.128:1.\n\n![text](38,169,475,240) C re u t z . C G\n\n![text](39,283,672,351) Verser till honom. - 4:0 & 8:0."
+}

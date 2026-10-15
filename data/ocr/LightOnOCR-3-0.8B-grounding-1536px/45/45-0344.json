@@ -1,0 +1,16 @@
+{
+ "id": "45-0344",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](592,57,911,130) Vp 11d:1967/68:91\n\n![text](74,172,910,291) S t r i n d b e r g, Johan August (1849-1912) förf.\n\n![text](75,352,483,407) Pelikanen. Kammarspel.\n\n![text](77,515,898,587) Pjäshäfte Dramaten spelåret 1967/68. [Dupl.]\n\n![text](704,801,875,874) 342 54"
+}

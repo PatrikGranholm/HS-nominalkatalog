@@ -1,0 +1,16 @@
+{
+ "id": "32-0026",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](766,31,931,101) +B. 910.\n\n![text](29,252,319,312) Mun, Thomas\n\n![text](29,361,994,596) Engelandz Skatt Cammar, bestående uthi den uthlenska kiöphandells Balance och öfwerwicht, är Reglen och medlet, till Landzens förkofring, skattar och ä gode hwar."
+}

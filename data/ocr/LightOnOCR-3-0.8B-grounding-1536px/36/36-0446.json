@@ -1,0 +1,16 @@
+{
+ "id": "36-0446",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,17,933,106) *A. 645.\n\n![title](29,252,550,318) Predikoutkast\n\n![text](31,364,977,548) af seminar. pref. prosten Nils Kellström, professorn doct. Sam. Ödman, seminar. prof. C.G. Rogberg."
+}

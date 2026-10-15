@@ -1,0 +1,16 @@
+{
+ "id": "13-0640",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](212,197,703,263) Floda socken, Söderm.län.\n\n![text](211,307,580,377) F.h.6. avd.37,106.\n\n![text](211,422,377,488) F.1.9:2.\n\n![text](211,533,580,606) F.1.5:6. bl.13,14."
+}

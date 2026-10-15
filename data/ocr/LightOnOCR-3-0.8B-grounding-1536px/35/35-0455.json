@@ -1,0 +1,16 @@
+{
+ "id": "35-0455",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](761,15,931,106) *D. 403.\n\n![title](29,254,483,317) Petri, Laurentius\n\n![text](31,364,999,658) Kärt extract med några få rijm på allae Sweriges konungar ... som mäster Lars erkiebiskop i Upsala i sin krönika, hwardera beskrifwit hafwer. Tillsammandragen af M[åns] O[lsson] S[ecreterare]. 1587. Avskr. från 1600-talet."
+}

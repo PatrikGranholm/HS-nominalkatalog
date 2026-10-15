@@ -1,0 +1,16 @@
+{
+ "id": "30-0014",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.84,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](803,23,970,101) Vp. 167.\n\n![title](27,249,712,318) Madame Aprilwäder\n\n![text](30,364,988,662) Comédie af 5 acter. På svenska öfwersatt ifrån Danscan. Petter Stenborg. Fol. 4 opag. 94 sid. Spräckligt pappbd. Afskrift af Magnus Lagerströms år 1736 tryckta öfvers. af \"Den Vægel-sindede\"."
+}

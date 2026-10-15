@@ -1,0 +1,16 @@
+{
+ "id": "44-0455",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,249,382,311) Stockholm\n\n![text](27,361,907,480) Finska kyrkan. Angående kyrkans bibliotek. (Palmskölds Saml.)\n\n![text](230,524,640,593) Rålamb. 4:o N:o 108.\n\n![page_number](711,801,883,876) 44 452"
+}

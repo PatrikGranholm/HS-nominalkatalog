@@ -1,0 +1,16 @@
+{
+ "id": "11-0350",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,173,780,242) Ehrenstråle, David Nehrman\n\n![text](46,293,696,357) Juris prudentia ecclesiastica...\n\n![text](125,344,959,416) i: Kort utdrag af landslagen... = B.300."
+}

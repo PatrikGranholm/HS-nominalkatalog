@@ -1,0 +1,16 @@
+{
+ "id": "24-0550",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,22,872,102) x.406\n\n![text](25,242,987,367) K r u s e , Jonas Gunnarsson (stadsmedicus i Alingsås † 1734).\n\n![text](26,361,987,604) Beskrifning öfver åtskilliga slags färggräsväxter, hvaraf en del med god nytta planteras uti manufacturiets [vid Alingsås] färgplantage. 1742. 1 vol. fol."
+}

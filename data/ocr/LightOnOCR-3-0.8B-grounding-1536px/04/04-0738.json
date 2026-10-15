@@ -1,0 +1,16 @@
+{
+ "id": "04-0738",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/738",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.62,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](59,128,488,201) [B i ü g g, handelsman]\n\n![text](57,241,675,357) Brunell, Christoffer Johan Stefan generaladjutant\n\n![text](54,414,949,754) Kungörelse om Stockholms Rådhusrätts dom av den 25/9 1701 i målet mellan handelsmännen Anders Barck, Biugg och Reuter å den ena sidan och vin- handlaren Joachim Frick å den andra, ang. Barcks fordran på 354 rd. 161 kopparmynt + 264 rd. för utfört arbete\n\n![text](111,816,406,872) i: Autografsaml.\n\n![image](461,809,534,941) circular stamp with black center and vertical white line"
+}

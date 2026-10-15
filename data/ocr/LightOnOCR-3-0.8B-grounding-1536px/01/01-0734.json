@@ -1,0 +1,16 @@
+{
+ "id": "01-0734",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/734",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](814,77,925,137) L 175\n\n![text](81,161,961,297) A l m q u i s t, Victor Emanuel (1860-1951) Överdirektör\n\n![text](82,418,489,477) Efterlämnade papper.\n\n![text](83,506,700,648) Se förteckning i realkatalogen \"Övriga arkivbildare\" Pärm 13"
+}

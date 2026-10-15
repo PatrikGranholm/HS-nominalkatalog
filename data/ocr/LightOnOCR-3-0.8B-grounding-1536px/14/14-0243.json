@@ -1,0 +1,16 @@
+{
+ "id": "14-0243",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](814,11,962,80) Vu. 46.\n\n![text](40,181,781,259) \" Les Frères ennemis \"\n\n![text](42,301,962,372) Opera. 3 acter. Avskrift 1700-talet.- 4:0."
+}

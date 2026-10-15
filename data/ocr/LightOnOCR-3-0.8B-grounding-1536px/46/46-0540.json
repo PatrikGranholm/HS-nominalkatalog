@@ -1,0 +1,16 @@
+{
+ "id": "46-0540",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](785,21,953,101) Vp. 238.\n\n![text](33,250,385,310) T a l e s t r i s\n\n![text](31,361,975,482) Amazonernas drottning. Opera öfvers. från italienskan år 1776. Fol.\n\n![page_number](707,800,879,877) 885 9b"
+}

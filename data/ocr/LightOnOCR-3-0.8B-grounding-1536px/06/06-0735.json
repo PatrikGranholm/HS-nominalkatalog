@@ -1,0 +1,16 @@
+{
+ "id": "06-0735",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/735",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](44,142,622,222) [Brämer, Henric, skeppare]\n\n![text](42,257,897,381) Burensköld, Jakob (1655-1738) generallöjtnant, landshövding\n\n![text](41,436,803,503) Resepass för skepparen Henric Brämer 1711\n\n![text](98,551,394,607) i: Autografsaml."
+}

@@ -1,13 +1,16 @@
 {
  "id": "01-0033",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/33",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 51.68,
+ "temperature": 0.0,
+ "seconds": 3.4,
  "image_size": [
   1536,
   908
  ],
- "text": "![header](754,64,940,128) Vt.135 a.\n\n![text](41,240,597,300) Achrenius, Abraham\n\n![text](40,346,920,534) Sanningens witnessesbörd och bestyrckande om Herrans underwerck och tidsens tekn j jordbäfningen j Lisabon.. 1756. - Fol."
+ "text": "![header](753,62,939,128) Vt.135 a.\n\n![text](40,237,596,301) A c h r e n i u s , Abraham\n\n![text](40,347,919,532) Sanningens witnesbörd och bestyrckande om Herrans underwerck och tidsens tekn j jordbäfningen j Lisabon.. 1756. - Fol."
 }

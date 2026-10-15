@@ -1,0 +1,16 @@
+{
+ "id": "37-0405",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](7,224,366,287) + Reichenau\n\n![text](68,396,977,524) Se: Broderskapsbok från klostret Reichenau. *efter A. 247: Zürich."
+}

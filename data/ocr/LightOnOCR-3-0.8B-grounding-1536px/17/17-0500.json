@@ -1,0 +1,16 @@
+{
+ "id": "17-0500",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](38,161,837,233) H a g t o r p (Skönberga sn, Östergötland)\n\n![text](98,277,323,341) i: L 70:55:5"
+}

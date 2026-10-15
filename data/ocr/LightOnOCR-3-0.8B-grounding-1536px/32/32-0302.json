@@ -1,0 +1,16 @@
+{
+ "id": "32-0302",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,34,946,103) Vö. 20.\n\n![text](25,251,562,311) N a r s s i u s , Johannes\n\n![text](27,364,992,542) Latinska verser över huvudsakligen svenska historiska ämnen, jämte till konung Gustaf Adolf ställd klagoskrift ... Orig. 1 konv. fol."
+}

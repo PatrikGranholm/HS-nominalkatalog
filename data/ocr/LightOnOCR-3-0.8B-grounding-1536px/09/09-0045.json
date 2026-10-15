@@ -1,0 +1,16 @@
+{
+ "id": "09-0045",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,146,496,212) Dahlberg, Erik\n\n![text](39,257,694,324) Se: Cronhjort, A.: Bref till D- . -\n\n![text](222,367,674,439) = Engestr. B.VIII.2.9."
+}

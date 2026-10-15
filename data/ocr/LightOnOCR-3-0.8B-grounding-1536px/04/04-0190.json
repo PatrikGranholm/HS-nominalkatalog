@@ -1,0 +1,16 @@
+{
+ "id": "04-0190",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](53,122,890,231) Bergman, Carl Johan (1817-1895) lektor, förf.\n\n![text](57,292,945,351) Cecilia. Egenhändigt manuskript till dikt. 1 bl.\n\n![text](112,412,411,466) i: Autografsaml."
+}

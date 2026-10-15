@@ -1,0 +1,16 @@
+{
+ "id": "38-0085",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.26,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](804,18,980,80) Depos. 80.\n\n![text](40,188,862,257) Riddarordnar, Kungl. svenska\n\n![text](40,340,982,514) Excerpter rörande de Kungl. svenska riddarordnarna.\n\n![list](39,537,983,690)\n1. De Kungl. svenska riddarordnarnas protokoll 1748–1929. 9 vol.\n\n![list](40,711,999,838)\n2. Excerpter ur svenska offentliga arkiv. 2 vol Tillstånd av ordensmyndigheterna för begagnande.\n\n![image](466,836,537,948) black circle with vertical white line"
+}

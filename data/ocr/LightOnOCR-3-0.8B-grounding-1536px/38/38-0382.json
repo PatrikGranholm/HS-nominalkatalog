@@ -1,0 +1,16 @@
+{
+ "id": "38-0382",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,22,948,101) A. 14 e.\n\n![text](27,257,178,318) Roma\n\n![text](25,367,972,552) Biblioteca Casanatense. Ms. 2048. fol. 61$^{ro}$ – 74$^{ro}$. Fotostatkopia ta- gen okt. 1934. 4:o, mod. ppbd, perg.-rygg."
+}

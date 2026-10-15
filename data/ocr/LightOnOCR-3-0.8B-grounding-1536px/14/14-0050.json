@@ -1,0 +1,16 @@
+{
+ "id": "14-0050",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,21,944,90) K. 35.\n\n![text](44,157,437,222) Fragmenta.\n\n![text](44,271,964,454) Rerum Danicarum fragmenta, ex vetustissimis Norvegorum Commentariis historicis (sive mavis Islandorum) translata. - 4:0.\n\n![text](126,451,594,511) Anno D.1594 (=CICICIVC)."
+}

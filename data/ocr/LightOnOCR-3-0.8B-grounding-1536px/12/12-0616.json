@@ -1,0 +1,16 @@
+{
+ "id": "12-0616",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](67,106,483,179) [von Essen, Siri]\n\n![text](68,222,831,394) Lindauer Tageblatt 29 mars 1887. Innehåller omnämnde av sångframträdande av Siri von Essen vid konsert i Lindau.\n\n![text](237,450,627,511) i: SgKB: SMIRNOFF, 3.\n\n![image](462,826,534,944) black circle with vertical white line"
+}

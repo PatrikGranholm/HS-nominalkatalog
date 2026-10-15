@@ -1,0 +1,16 @@
+{
+ "id": "05-0576",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](37,187,577,274) [Bokkataloger]\n\n![text](37,311,977,440) Se: Klemming, G. E.: Bibliograf. anteckn. 1:2. U. 20."
+}

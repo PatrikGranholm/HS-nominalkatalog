@@ -1,0 +1,16 @@
+{
+ "id": "14-0115",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,27,946,96) M. 180.\n\n![text](48,144,748,209) Fredenheim, Carl Fredrik\n\n![text](48,257,990,494) Anteckningar under resor i Sverige: 1): Journal öfver resan till Åbo 1785; 2): Carlskrona 1787; 3): Norrköpingsresan 1800.-(Allt egenhändigt). - Fol."
+}

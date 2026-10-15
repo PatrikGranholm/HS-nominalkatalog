@@ -1,0 +1,16 @@
+{
+ "id": "04-0288",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](50,159,588,237) [Bergshantering]\n\n![text](51,273,994,456) \"Åtskilliga Tyska Manuscripter uti Bergskundskapen och sist om Svenska jernet och dess handel.\" - Har tillhört Alexander Funck. 1 vol. 4:0.\n\n![text](103,513,238,575) L 70:69"
+}

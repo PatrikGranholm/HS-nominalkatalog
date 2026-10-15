@@ -1,0 +1,16 @@
+{
+ "id": "41-0014",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](575,54,896,127) Vp 11d:1966/67:67\n\n![text](77,174,952,295) S c h i l l e r, Johann Christoph Friedrich von (1759-1805)\n\n![text](325,292,487,352) ty. förf.\n\n![text](75,401,988,465) Maria Stuart. Sorgespel. Övers.: Bertil Malmberg.\n\n![text](77,544,898,621) Pjäshäfte Dramaten spelåret 1966/67. [Dupl.]"
+}

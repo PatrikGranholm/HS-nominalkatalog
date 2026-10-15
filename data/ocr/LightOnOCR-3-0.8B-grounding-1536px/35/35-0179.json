@@ -1,0 +1,16 @@
+{
+ "id": "35-0179",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](640,94,962,165) Vp 11d:1979/80:10\n\n![text](48,262,424,324) P a s s e u r, Steve\n\n![text](46,432,899,547) Kärleksköpet. Övers.: Thomas Helander. Bearb.: Gunnel Lindblom.\n\n![text](46,630,884,703) Pjäshäfte Dramaten spelåret 1979/80 [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0100",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.43,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](824,51,968,120) U 339 a\n\n![text](12,124,999,307) [R i d d e r s t o l p e, Fredrik Wilhelm (1730-1816)] överkammarherre, riksråd, president\n\n![text](11,346,957,648) [1] Catalogus Librorum Bibliothecae in Tidö ... Frederici Ridderstolpe Regni Sveciae Senatoris. [2] Index Librorum Bibliothecae Tidöensis juxta Ordinem Scientiarum Dispositorum. 194 s. [s. 193-194 blanka]. 1 vol. fol."
+}

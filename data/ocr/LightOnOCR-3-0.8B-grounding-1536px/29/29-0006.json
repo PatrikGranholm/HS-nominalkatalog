@@ -1,0 +1,16 @@
+{
+ "id": "29-0006",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](12,244,531,322) [L j u n g , Sven Petter ]\n\n![text](14,371,410,437) Biografi över honom\n\n![text](98,477,994,554) i: Biogr. saml. rör. sv. konstnärer. I.65 a."
+}

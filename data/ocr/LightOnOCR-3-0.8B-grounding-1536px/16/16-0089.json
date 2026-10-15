@@ -1,0 +1,16 @@
+{
+ "id": "16-0089",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](16,132,328,185) Grave, Elsa\n\n![text](16,236,835,297) Dikter övers. till tyska av Nelly Sachs\n\n![text](80,343,594,403) i: NS 1970/107: 11 Edfelt"
+}

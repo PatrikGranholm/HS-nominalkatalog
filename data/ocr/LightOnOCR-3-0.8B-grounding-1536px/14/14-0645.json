@@ -1,0 +1,16 @@
+{
+ "id": "14-0645",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/645",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](807,21,938,94) P. 73.\n\n![title](35,166,435,230) Fundamenta\n\n![text](37,276,982,512) Juris Naturae Gentium ex Sensu communi deducta ... prodiit en usum Auditorii Thomasiani. Hald & Lipsae 1713. - 4:0. Afskrift. Har tillhört Henrik Braad. Rosenblad.-Gordon."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0003",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.42,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](35,167,533,237) D a c i u s , Augustinus\n\n![text](48,288,481,356) Se: Datus, Augustinus"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0365",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](731,31,959,97) Autogr. Sv.\n\n![text](40,179,759,250) Ehrenström, Johan Albrekt\n\n![text](40,290,962,524) Afskedsbrev till fadern, skrivet i fängelset 1794 (sept.-okt.?) kort före den beramade avrättningen, som emellertid uteblev. - 10 bl. 4:0."
+}

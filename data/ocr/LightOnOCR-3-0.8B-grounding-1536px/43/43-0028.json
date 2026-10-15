@@ -1,0 +1,16 @@
+{
+ "id": "43-0028",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,120,660,187) Slottsförvaltning\n\n![text](42,235,172,298) Fogdar.\n\n![text](42,352,503,411) Ahnlund, Nils, excerpter.\n\n![text](96,466,285,530) i: L 69:47\n\n![page_number](703,796,875,874) 43 026"
+}

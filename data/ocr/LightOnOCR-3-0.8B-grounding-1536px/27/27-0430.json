@@ -1,0 +1,16 @@
+{
+ "id": "27-0430",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](27,246,690,322) [Leopold, Carl Gustaf af]\n\n![text](29,363,999,657) Se: Brinkman, C.G.v., Diktens öar. Till Leopold. 4:0. Vf. 135. \" : Wallmark, P.A., Till Hr Statssekret. af Leopold i anl. af en dess Biljett. Fol.Vf.135. \" : Regnér, G., Verser mot Leopold. i: Vt.128."
+}

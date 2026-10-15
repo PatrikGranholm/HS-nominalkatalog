@@ -1,0 +1,16 @@
+{
+ "id": "02-0420",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](177,230,731,295) Arilds fiskläge, Malmöh.län.\n\n![text](172,337,631,409) F.1.9:4. avd.II bl.12."
+}

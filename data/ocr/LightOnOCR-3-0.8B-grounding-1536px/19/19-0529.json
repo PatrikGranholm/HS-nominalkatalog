@@ -1,0 +1,16 @@
+{
+ "id": "19-0529",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,177,840,260) [ H e s s e l i u s , P - A r r h e n i u s , J . ]\n\n![text](40,295,903,474) Se: Oxenstierna, B.: Bref ... ang. disp. De Templo Upsala et ejus antiqua sede ... i: = R. 28."
+}

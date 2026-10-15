@@ -1,0 +1,16 @@
+{
+ "id": "51-0273",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](824,23,953,96) N. 66.\n\n![text](27,251,629,314) V o s s i u s , Gerhard Johan\n\n![text](27,364,957,543) De vitiis sermonis et glossematis latino-barbaris libri qvatuor. 1645. Med handskrifna marginalanteckningar af Georg Stjernhjelm.\n\n![text](694,803,866,876) 222 LS"
+}

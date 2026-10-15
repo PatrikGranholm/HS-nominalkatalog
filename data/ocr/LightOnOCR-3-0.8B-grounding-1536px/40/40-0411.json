@@ -1,0 +1,16 @@
+{
+ "id": "40-0411",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](838,28,961,93) T. 11.\n\n![title](25,240,542,306) Schalén, Per Ulrik\n\n![text](25,356,987,653) Anteckningar till Stockholms teatrars historia 1821-47. Ett bundet exemplar av Teateralmanack för 1821, med handskrivna rättelser och fortsättning; inom bokens band 1821-33, i löst häfte 1834-47. 1 konv. 8:0."
+}

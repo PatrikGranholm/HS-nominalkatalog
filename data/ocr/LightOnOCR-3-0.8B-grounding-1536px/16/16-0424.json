@@ -1,0 +1,16 @@
+{
+ "id": "16-0424",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,152,514,229) Guntersdorp.\n\n![text](44,271,861,397) Capella S:tae Gertrudae.- Se: Indulgensbref ... i: = A. 912."
+}

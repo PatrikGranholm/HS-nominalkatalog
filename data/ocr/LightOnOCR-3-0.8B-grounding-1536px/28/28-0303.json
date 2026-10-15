@@ -1,0 +1,16 @@
+{
+ "id": "28-0303",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](31,240,999,314) [L i n d b e r g , C G viktualiehandlande]\n\n![text](32,354,540,429) Tal öfver L- . 26/7 1851.\n\n![text](92,467,990,544) i: Ekström, K.P., Minnesord ... 4:0. I.19."
+}

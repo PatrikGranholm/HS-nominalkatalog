@@ -1,0 +1,16 @@
+{
+ "id": "21-0074",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](92,84,480,143) Ikorn, Alf Eriksson\n\n![text](90,198,498,254) Sköldebrev 1/10 1582\n\n![text](88,311,723,374) i: Sköldebrevssamlingen, skåp 1"
+}

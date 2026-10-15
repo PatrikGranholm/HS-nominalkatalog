@@ -1,0 +1,16 @@
+{
+ "id": "02-0872",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/872",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](43,202,236,264) Aurum\n\n![text](44,314,698,435) potabile. Quatre recepts choisis. Se: Ulrika Eleonora"
+}

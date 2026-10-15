@@ -1,0 +1,16 @@
+{
+ "id": "02-0522",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,111,831,174) Arnoldsson, Lars August, kanslist\n\n![text](50,218,996,346) Askelöf, Johan Christoffer (1787-1848) expeditionsekr., publicist\n\n![text](50,390,980,628) Förteckning över kansli- och vaktbetjäning vid ett riksdagens särskilda utskott 1818: kanslisten C.M. af Lehnberg, vaktmästaren Berggren, extraordinarie kanslisten L.A. Arnoldsson\n\n![text](110,686,405,742) i: Autografsaml.\n\n![image](462,811,531,929) black circle with vertical white stripe"
+}

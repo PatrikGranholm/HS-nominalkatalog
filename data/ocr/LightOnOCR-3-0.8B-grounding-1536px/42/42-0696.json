@@ -1,0 +1,16 @@
+{
+ "id": "42-0696",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/696",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![page_number](31,25,77,94) 2.\n\n![title](29,244,445,309) Skåne: Städerna\n\n![text](29,357,892,481) Anteckningar o. handlingar rör. städerna i Skåne ...\n\n![table](27,474,969,707) <table>\n  <tr>\n    <td>7. Christianstad. Fol.</td>\n    <td>Engestr. B.IX.1.7.</td>\n  </tr>\n  <tr>\n    <td>8. Helsingborg. Fol.</td>\n    <td>\" \" \" 8.</td>\n  </tr>\n  <tr>\n    <td>9. Landskrona. Fol.</td>\n    <td>\" \" \" 9.</td>\n  </tr>\n  <tr>\n    <td>10. Ystad. Fol.</td>\n    <td>\" \" \" 10.</td>\n  </tr>\n</table>"
+}

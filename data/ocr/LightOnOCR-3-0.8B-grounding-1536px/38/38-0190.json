@@ -1,0 +1,16 @@
+{
+ "id": "38-0190",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,252,751,320) Riksdagshandlingar\n\n![text](29,359,999,490) Åtskilliga samlade R-, t.ex. Kgl. Propositioner, Ständ. Frågopuncter m.m. 1678, 1682. Fol.\n\n![text](172,531,560,604) Engestr. B.IV.1.26."
+}

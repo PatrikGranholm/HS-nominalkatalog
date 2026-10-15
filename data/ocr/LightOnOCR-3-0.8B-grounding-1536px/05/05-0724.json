@@ -1,0 +1,16 @@
+{
+ "id": "05-0724",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/724",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.72,
+ "image_size": [
+  1536,
+  995
+ ],
+ "text": "![text](33,118,570,188) [B o o t h, Herman, löjtnant]\n\n![text](31,216,941,318) Duwall, Jacob (omkr. 1589-1634) general, överkommendant\n\n![text](29,372,939,480) Kvitto för löjtnant Herman Booth på 20 par pistoler, 1633\n\n![text](85,531,381,583) i: Autografaml."
+}

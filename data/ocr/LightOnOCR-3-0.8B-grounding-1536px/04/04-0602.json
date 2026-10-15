@@ -1,0 +1,16 @@
+{
+ "id": "04-0602",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](46,130,961,262) Billberg, Gustaf Johan (1772-1844) kammar-rättsråd, naturforskare\n\n![text](46,299,978,419) Anhållan om resepass för dottern Fredrika Billberg 1824\n\n![text](100,477,398,538) i: Autografsaml."
+}

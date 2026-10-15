@@ -1,0 +1,16 @@
+{
+ "id": "13-0420",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](768,25,938,99) Ep.F. 2.\n\n![text](37,185,472,254) Fincke, Göstaff\n\n![text](37,289,959,474) Brev till riddaren G- F-, ståthållare på Viborgs slott och Nyslott 1845-65.- Orig. 1 Konvol. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0570",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](38,79,286,140) T i o n d e n\n\n![text](38,194,374,257) Kyrkliga avgifter.\n\n![text](38,311,503,372) Ahnlund, Nils, excerpter.\n\n![text](94,427,284,488) i: L 69:48\n\n![page_number](699,801,872,881) 695 47"
+}

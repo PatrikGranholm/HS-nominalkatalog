@@ -1,0 +1,16 @@
+{
+ "id": "20-0162",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](818,31,949,102) H. 45.\n\n![text](42,159,543,232) Holstein, Pieter\n\n![text](44,277,439,346) Teckningar av honom\n\n![text](187,341,864,461) i: Rosenhane: Drottning Kristinas stamträd.-"
+}

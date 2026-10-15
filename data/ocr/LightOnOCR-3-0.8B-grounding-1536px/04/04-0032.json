@@ -1,0 +1,16 @@
+{
+ "id": "04-0032",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.83,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](37,175,920,264) Be e r g, Per Gustaf, boktryckare (1805-89)\n\n![text](37,294,962,607) P- G- B:s efterlämnade papper, innehållande brev till B. från skilda korrespondenter, det av B. utg. Svenskt konversationslexikons arkiv (inneh. bl.a. talrika sockenbeskrivningar av resp. kyrkoherdar) m.m.\n\n![text](324,647,551,713) R. 40: 1-2."
+}

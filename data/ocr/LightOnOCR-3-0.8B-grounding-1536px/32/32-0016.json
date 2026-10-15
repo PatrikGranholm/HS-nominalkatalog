@@ -1,0 +1,16 @@
+{
+ "id": "32-0016",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](822,22,931,101) X. 9.\n\n![text](22,244,485,317) Müller, J H\n\n![text](25,354,949,491) Anteckningar ur J. H. M-s physiologi af P. A. Borg. 1 vol. fol."
+}

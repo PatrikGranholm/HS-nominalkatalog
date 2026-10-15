@@ -1,0 +1,16 @@
+{
+ "id": "12-0182",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,142,516,207) Eneroth, Teresia\n\n![text](43,253,657,322) Se: Eurén, Teresia, f. Eneroth"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0413",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,132,948,269) Frondberg, Johan (1668-1748) assessor, bergsråd, adlad Bergenstierna\n\n![text](50,301,501,370) Se: Bergenstierna, Johan"
+}

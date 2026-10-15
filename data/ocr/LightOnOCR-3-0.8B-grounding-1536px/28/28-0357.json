@@ -1,0 +1,16 @@
+{
+ "id": "28-0357",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](779,17,951,106) x A. 412.\n\n![text](27,244,461,316) Lindbom, C. J.\n\n![text](27,352,999,488) Övers. av Jobs bok 109 s., övers. av prof. Micha. 32 s."
+}

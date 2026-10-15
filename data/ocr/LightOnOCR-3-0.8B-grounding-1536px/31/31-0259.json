@@ -1,0 +1,16 @@
+{
+ "id": "31-0259",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](0,224,999,317) \"Michaël Cervantes porträtt\"\n\n![text](0,342,287,416) Se: Dieulafoy."
+}

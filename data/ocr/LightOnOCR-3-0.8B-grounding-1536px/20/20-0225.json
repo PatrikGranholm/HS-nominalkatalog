@@ -1,0 +1,16 @@
+{
+ "id": "20-0225",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](803,22,972,95) Vf. 118.\n\n![text](48,187,762,254) Horn, Claes Fredric (1763-1823)\n\n![text](50,301,999,367) Vittra skrifter. Originalutkast.- 1 Konv. 4:0."
+}

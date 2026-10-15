@@ -1,0 +1,16 @@
+{
+ "id": "40-0048",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](0,207,862,279) +Sadelmakareskrået i Stockholm\n\n![text](37,379,805,454) Se: Skråväsen, Beltara-swenana skra ... 1437.\n\n![text](781,317,907,397) B.92a."
+}

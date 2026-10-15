@@ -1,0 +1,16 @@
+{
+ "id": "19-0703",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](42,167,800,287) H j ä r n e, Urban (1641-1724) läkare, naturforskare, förf.\n\n![text](42,339,948,572) En ganska liten berglychta. [Förf. 1687, men tryckt först 1909 av Carl Sahlin.] I samma häfte: Georg Brandt, Copia af Doct: Georg Brantz Manuscript uti Chymien. Avskrifter. 1 vol. 8:6.\n\n![text](98,628,233,687) L 70:60"
+}

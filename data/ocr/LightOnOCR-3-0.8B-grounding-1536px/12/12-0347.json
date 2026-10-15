@@ -1,0 +1,16 @@
+{
+ "id": "12-0347",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/347",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](212,257,401,327) Enköping.\n\n![text](212,366,601,441) F.h.4: XIII, XIV, XV."
+}

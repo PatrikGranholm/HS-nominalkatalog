@@ -1,0 +1,16 @@
+{
+ "id": "19-0473",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](712,18,938,87) i: M. 37:1.\n\n![text](36,170,656,237) Hernadius, Olof Jacob\n\n![text](37,281,938,403) Wästra Ryds kiörckia. Undert.1763.- Orig. Fol. 2 bl."
+}

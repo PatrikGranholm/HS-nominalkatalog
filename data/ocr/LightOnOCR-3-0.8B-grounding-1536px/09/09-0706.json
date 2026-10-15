@@ -1,0 +1,16 @@
+{
+ "id": "09-0706",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/706",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](61,143,971,252) D e l a G r a n g e, Johan Georg (1774-1844) generalmajor, landshövding\n\n![text](61,306,915,364) Resepass för styrmannen Johan Pettersson, 1820\n\n![text](120,424,414,476) i: Autografsaml."
+}

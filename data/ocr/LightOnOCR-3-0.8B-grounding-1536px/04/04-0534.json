@@ -1,0 +1,16 @@
+{
+ "id": "04-0534",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/534",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  960
+ ],
+ "text": "![title](37,197,268,266) Biblia\n\n![text](33,333,981,493) Biblia sacra latina, in versione Hieronymi cum eiusdem proemiis et prologis.\n\n![text](111,518,975,757) I: A. 148, Bl. 0-118$^a$, sp. 1 (Vetus testamentum); Bl. 253$^b$ -286$^a$ (Novum testamentum)."
+}

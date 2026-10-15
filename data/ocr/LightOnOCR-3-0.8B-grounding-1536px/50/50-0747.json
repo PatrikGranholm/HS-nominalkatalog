@@ -1,0 +1,16 @@
+{
+ "id": "50-0747",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/747",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](503,54,664,123) Vp 11h:31\n\n![text](77,182,870,501) Willgren, Olof Pappaer. (Farsor, 1994). Översättning av Kyrre Haugen Bakke. Duplic. pjäsexemplar\n\n![page_number](704,801,878,877) 50 746"
+}

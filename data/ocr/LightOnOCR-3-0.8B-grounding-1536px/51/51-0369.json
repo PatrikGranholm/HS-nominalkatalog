@@ -1,0 +1,16 @@
+{
+ "id": "51-0369",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.69,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](757,44,955,116) L 56: 1-17\n\n![text](34,164,857,289) Vult von Steyern, Nils Henrik (1839-1899) jurist, statsråd\n\n![text](34,338,999,574) 74 brev till Nils Vult von Steyern från 44 brev- skrivare. Övriga brev 8 st. Manuskript, anteckningar biographica, dikter, räkenskaper m. m. [Se förteckning i realkatalogen!]\n\n![text](703,804,875,874) 89C LS"
+}

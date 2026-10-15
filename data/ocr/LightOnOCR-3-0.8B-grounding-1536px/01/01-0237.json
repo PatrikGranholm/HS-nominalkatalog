@@ -1,0 +1,16 @@
+{
+ "id": "01-0237",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,218,581,287) Adlersparre, Axel\n\n![text](25,327,972,460) Se: Carlsund, O.E., Bref ... rörande nybyggnader vid flottan 1865-70. x. 803\n\n![text](47,504,999,631) \": Sjölförvar, Sveriges, Handlingar rörande ombildningen af ... 1865. x. 809\n\n![image](465,827,537,944) black circular stamp with vertical line"
+}

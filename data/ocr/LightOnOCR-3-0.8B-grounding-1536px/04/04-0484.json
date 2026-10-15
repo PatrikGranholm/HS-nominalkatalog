@@ -1,0 +1,16 @@
+{
+ "id": "04-0484",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](670,25,916,94) i: Vt.128:1.\n\n![text](37,206,575,274) Beskow, Bernhard von\n\n![text](38,313,918,384) Verser i ett sällskap af förtroliga vänner.\n\n![text](39,387,144,448) 1826."
+}

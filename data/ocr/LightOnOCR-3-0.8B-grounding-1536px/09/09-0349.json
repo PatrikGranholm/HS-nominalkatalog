@@ -1,0 +1,16 @@
+{
+ "id": "09-0349",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](188,132,674,214) D a l l e, Peter (1956- )\n\n![text](194,314,524,385) Se: Alfredson, Hans\n\n![text](196,424,524,504) i: Vp 11d:2000/01:1"
+}

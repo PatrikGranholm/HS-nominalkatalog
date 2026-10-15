@@ -1,0 +1,16 @@
+{
+ "id": "50-0002",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,244,153,311) \" W B\"\n\n![text](25,354,881,430) Äldre benämning på nuvarande hs. V.s. 21.\n\n![text](711,798,885,875) 50 001"
+}

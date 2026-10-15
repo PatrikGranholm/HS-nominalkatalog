@@ -1,0 +1,16 @@
+{
+ "id": "26-0049",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,130,886,245) Lagerberg, Sven Magnusson (1880-1946) konsul\n\n![text](44,362,403,419) Dagböcker 1890-1910\n\n![text](138,532,421,590) i: L 106:50:1-9"
+}

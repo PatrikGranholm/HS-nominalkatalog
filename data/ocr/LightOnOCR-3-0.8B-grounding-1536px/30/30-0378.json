@@ -1,0 +1,16 @@
+{
+ "id": "30-0378",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/378",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,199,696,266) Markims socken, Sthlms län.\n\n![text](162,307,512,381) F.h.3.bl.109-113."
+}

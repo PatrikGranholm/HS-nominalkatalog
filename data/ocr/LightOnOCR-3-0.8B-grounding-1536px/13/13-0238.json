@@ -1,0 +1,16 @@
+{
+ "id": "13-0238",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/238",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,162,274,227) Favart\n\n![text](40,269,985,359) Se: \"Arsène.\" Ur operan Arsène. = S. 161."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0953",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/953",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,107,698,170) Bygnadsverksamhet\n\n![text](42,218,433,279) Statistik 1660-talet.\n\n![text](42,335,504,398) Ahnlund, Nils, excerpter.\n\n![text](96,448,269,511) i: L 69:6"
+}

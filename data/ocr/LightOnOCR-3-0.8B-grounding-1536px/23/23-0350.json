@@ -1,0 +1,16 @@
+{
+ "id": "23-0350",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](811,23,957,94) I.k. 3.\n\n![text](54,224,956,409) Kihlman, Eric A (1708- ) Borgmästare Lefvernesbeskrifning.1772. Afskr.?"
+}

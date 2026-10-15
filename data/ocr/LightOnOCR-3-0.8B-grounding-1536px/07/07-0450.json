@@ -1,0 +1,16 @@
+{
+ "id": "07-0450",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](49,158,885,277) Cederhielm, Carl Wilhelm (1705-1769) kammarherre\n\n![text](48,335,829,393) Fullmakt för stadssekr. Gustav Rinman 1760\n\n![text](105,451,401,503) i: Autografaml."
+}

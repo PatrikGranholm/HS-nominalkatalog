@@ -1,0 +1,16 @@
+{
+ "id": "16-0383",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,188,944,269) Guirardus Cremonensis (övers.)\n\n![text](40,303,961,509) Se: Avicenna.: Canon i latinsk övers. ... = X. 85. \" : Liber canonis.- = X. 86:1-2."
+}

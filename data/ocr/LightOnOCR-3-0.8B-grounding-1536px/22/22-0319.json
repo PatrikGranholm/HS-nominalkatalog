@@ -1,0 +1,16 @@
+{
+ "id": "22-0319",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](788,19,935,87) C. 109.\n\n![text](35,191,797,260) Kanutus, Episcopus Viburgensis\n\n![text](35,307,900,548) Expositiones circa leges Juciae. Hafinae, Gotfred de Gehmen 1508. Ex. med handskriftliga tillägg. Ark a, 4 bl., och slutarket G, 6 bl., saknas."
+}

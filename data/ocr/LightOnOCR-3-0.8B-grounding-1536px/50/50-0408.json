@@ -1,0 +1,16 @@
+{
+ "id": "50-0408",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,86,457,145) Westin, Per Gunnar\n\n![text](79,197,420,256) Se: Westin, Gunnar\n\n![page_number](703,801,876,876) 50 407"
+}

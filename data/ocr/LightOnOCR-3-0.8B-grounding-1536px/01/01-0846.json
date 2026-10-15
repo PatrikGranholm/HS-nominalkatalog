@@ -1,0 +1,16 @@
+{
+ "id": "01-0846",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/846",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](799,46,948,109) M. 275.\n\n![text](48,203,405,267) Amsterdam\n\n![text](49,313,954,438) Två vyer, den ena af hamnen, den andra af en kanal, samt en plan af staden,\n\n![text](251,425,971,660) i: Frans B. Österberg, Journal öfver resan från Stockholm till Holland och Amsterdam... 1823. - 1 Vol. 4:0."
+}

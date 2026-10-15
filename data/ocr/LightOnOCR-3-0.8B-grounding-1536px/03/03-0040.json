@@ -1,0 +1,16 @@
+{
+ "id": "03-0040",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](91,96,459,155) Bagge till Söderby\n\n![text](90,207,926,267) se: Realkatalogen, Heraldik (efter D 299)"
+}

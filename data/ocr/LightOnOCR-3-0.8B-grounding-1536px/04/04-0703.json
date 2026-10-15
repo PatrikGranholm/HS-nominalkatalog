@@ -1,0 +1,16 @@
+{
+ "id": "04-0703",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](735,112,854,172) A 14 b\n\n![text](94,212,411,284) [Birgitta]\n\n![text](90,340,940,509) Acta et processus canonizationis S. Birgittae. Fotografisk kopia av Cod. Ottob. lat. 90 i Vatikanbiblioteket i Rom."
+}

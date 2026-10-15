@@ -1,0 +1,16 @@
+{
+ "id": "43-0241",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](31,172,672,247) S o o p, Hans Åkesson, till Bjurum\n\n![text](88,352,651,417) Se: Fastebrev ... = B 500 a: 6\n\n![text](703,806,872,881) 43 240"
+}

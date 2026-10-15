@@ -1,0 +1,16 @@
+{
+ "id": "15-0432",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](814,39,961,106) Vu. 80.\n\n![text](48,168,540,233) Gessner, Salomon\n\n![text](49,277,981,577) Idyllen. Der Tod Abels. Daphnis.- 8:0. Smnb.m. Pfefferl, G.C.: Poetische Versuche, Nicolai, L.H.v.: Fabeln... , Blum, J.Chr.: Lyrische Gedichte... Afskrifter av Stechaus hand. -\n\n![image](462,830,535,949) black circle with vertical line through center"
+}

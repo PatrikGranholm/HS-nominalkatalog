@@ -1,0 +1,16 @@
+{
+ "id": "06-0407",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](764,33,914,103) B. 539.\n\n![title](36,182,187,245) Brev\n\n![text](35,292,977,534) Breff och förordning sampt methode byten angående. Utfärdade åren 1687-1690. - Atskilliga bref om skatteläggnings-methoden, åren 1690-91. - Fol."
+}

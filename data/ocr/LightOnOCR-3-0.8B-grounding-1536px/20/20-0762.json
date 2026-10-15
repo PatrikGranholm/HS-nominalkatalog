@@ -1,0 +1,16 @@
+{
+ "id": "20-0762",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/762",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](722,21,968,92) i: V.s. 143.\n\n![text](27,212,590,289) Höppener, P J\n\n![text](33,326,970,396) [Verser av H-.] Till N.N. d. 18 Martii 1788.-"
+}

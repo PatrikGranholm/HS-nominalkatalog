@@ -1,0 +1,16 @@
+{
+ "id": "14-0111",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,133,875,242) F r e d e n h e i m, Carl Fredrik (1748–1803) kanslråd, överintendent\n\n![text](37,293,985,469) \"Om Riddarhuset\" i Stockholm. Manuskript. 6 s. fol. \"Om Grefwar och grefwestånd i Swea och Götha rike.\" Manuskript. 4 s. fol.\n\n![text](94,528,390,583) i: Autografsaml."
+}

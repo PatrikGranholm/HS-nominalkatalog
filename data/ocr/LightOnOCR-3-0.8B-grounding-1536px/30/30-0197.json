@@ -1,0 +1,16 @@
+{
+ "id": "30-0197",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](705,54,931,128) i: Vt. 128.\n\n![text](10,242,546,317) [Malmström, fru]\n\n![text](7,364,888,448) Vid Prosten Lars M:s makas begrafning 1804."
+}

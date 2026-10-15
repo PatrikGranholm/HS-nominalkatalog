@@ -1,0 +1,16 @@
+{
+ "id": "23-0175",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](772,36,938,106) Vf. 130.\n\n![text](35,201,655,267) K e l l g r e n , Johan Henrik\n\n![text](35,317,935,503) Kellgreniana, autografer och afskrifter. - 4:0. 26 bl. ( Gåfva 1882 af adj.J.F.Pettersson, Skara)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0954",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/954",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](801,16,969,90) I.f. 15.\n\n![text](48,182,685,371) Fortelius, Israel Olai Album, 1598, 99. - 12:0."
+}

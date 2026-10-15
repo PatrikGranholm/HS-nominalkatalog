@@ -1,0 +1,16 @@
+{
+ "id": "30-0039",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,252,401,322) Magni, Petrus\n\n![text](27,354,968,488) Se: Rekommandationsbrev (på latin) ... 1594. i: Vs. 25."
+}

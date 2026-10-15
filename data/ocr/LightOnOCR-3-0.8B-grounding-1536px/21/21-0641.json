@@ -1,0 +1,16 @@
+{
+ "id": "21-0641",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/641",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](794,17,925,86) A. 244\n\n![text](42,179,353,242) Jordebok\n\n![text](40,292,968,472) Fragment av Roskildebiskopens jordebok (ursprungl. tillhörigt cod D.G.51 i Upsala U.B.). Ett konvolut 4:0."
+}

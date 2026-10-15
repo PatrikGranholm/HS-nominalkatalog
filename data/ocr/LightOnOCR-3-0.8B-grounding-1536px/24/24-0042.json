@@ -1,0 +1,16 @@
+{
+ "id": "24-0042",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,12,950,107) D. 382.\n\n![text](25,247,444,317) Koch, Jean Georg\n\n![text](27,367,970,492) Reflexions sur l'histoire ancienne de la Suède 1801. Orig. Fol."
+}

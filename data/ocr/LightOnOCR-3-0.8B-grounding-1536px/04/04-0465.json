@@ -1,0 +1,16 @@
+{
+ "id": "04-0465",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/465",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,221,422,287) # Berättelse\n\n![text](26,333,991,755) Oveldug berettelse om det, som sig i Jemteland tildragit, nemliga, huru de danske, under hr general majorens Reinholt von Hovens anförande, den 16 augusti år 1677 utur Norige der infallit ... På tyska af trycket utg. ... men på svenska öfvers., för eget behoof 1743. [Jämte ett brev av R. v. Hoven 14 sept. 1677. Orig.]\n\n![text](211,769,594,837) Engestr. B.II.1.17."
+}

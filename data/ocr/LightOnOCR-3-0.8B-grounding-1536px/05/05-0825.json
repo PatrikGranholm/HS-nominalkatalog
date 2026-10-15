@@ -1,0 +1,16 @@
+{
+ "id": "05-0825",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/825",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,196,962,331) [B o s t r ö m , Johan (Jöns( f. 1798 målare o.gravör]\n\n![text](44,341,983,584) Biografiska notiser om B- i: Mandelgren,N.M.: Samlingar om Svenska konstnärer. Målare. I. 52."
+}

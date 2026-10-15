@@ -1,0 +1,16 @@
+{
+ "id": "22-0542",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,188,317,254) Carl XIII\n\n![text](46,303,887,460) Brev till grevinnan Augusta von Fersen. - = Engestr. Osign.29."
+}

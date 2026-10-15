@@ -1,0 +1,16 @@
+{
+ "id": "04-0706",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/706",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](38,172,388,245) Birgitta.\n\n![text](40,292,409,357) Fyra större böner.\n\n![text](140,340,961,412) i: Klosterläsning, 3, bl.2-9. - A. 27.\n\n![text](142,429,964,496) i: Klosterläsning, 4, bl.28-38.- A. 29."
+}

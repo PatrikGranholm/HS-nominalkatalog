@@ -1,0 +1,16 @@
+{
+ "id": "07-0004",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](96,220,911,295) [C a b r é, Frans ( -1871) musikdirektör]\n\n![text](96,342,898,517) \"Öppet brev på musik directeurs namn, heder och värdighet för F. Cabré.\" Undertecknat: Carl Johan 1827.\n\n![text](207,570,454,633) i: M 171 a 26"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0102",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](562,64,864,135) Vp 11e:1985/86:2\n\n![text](46,172,955,244) G a r c í a Lorca, Federico (1898–1936) sp. förf.\n\n![text](44,290,977,410) Fröken Rosita eller Blommornas språk. Övers.: Lars Bjurman.\n\n![text](44,516,970,637) Pjäshäfte Stockholms Stadsteater spelåret 1985/86. [Duplic.]"
+}

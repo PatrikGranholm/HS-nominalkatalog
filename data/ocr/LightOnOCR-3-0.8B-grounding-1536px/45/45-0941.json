@@ -1,0 +1,16 @@
+{
+ "id": "45-0941",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/941",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](788,25,896,101) D 464\n\n![text](54,90,356,150) S w a r t, Peder\n\n![text](52,183,817,377) Konung Gustaf den 1stes Krönika. Original-exemplar. (Swarts krön. KB no 1) utg. av Klemming 1870\n\n![text](701,800,872,879) 8E6 Sb"
+}

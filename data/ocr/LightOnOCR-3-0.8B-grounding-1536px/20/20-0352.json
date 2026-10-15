@@ -1,0 +1,16 @@
+{
+ "id": "20-0352",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,224,388,292) Hultgren,\n\n![text](38,332,531,404) Tal öfver H- . /3 1849.-\n\n![text](140,387,901,506) i: Ekström,K.P.: Minnesord ....- 4:0. = I. 19."
+}

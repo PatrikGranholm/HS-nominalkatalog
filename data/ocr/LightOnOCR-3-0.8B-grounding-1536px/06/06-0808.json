@@ -1,0 +1,16 @@
+{
+ "id": "06-0808",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/808",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,137,631,211) [B u n d y, Hans Petter, stud.]\n\n![text](54,247,832,370) Borg, Per Aron (1776-1839) protokollsekr., blind- och dövstumspedagog\n\n![text](55,421,946,539) Anhållan om resepass för stud. Hans Petter Bundy 1822\n\n![text](114,597,409,654) i: Autografsaml."
+}

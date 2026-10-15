@@ -1,0 +1,16 @@
+{
+ "id": "32-0116",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  967
+ ],
+ "text": "![text](37,101,175,160) M y n t\n\n![text](38,206,443,262) mått, vikt: medeltida.\n\n![text](38,314,497,372) Ahnlund, Nils, excerpter.\n\n![text](91,417,282,479) i: L 69:44"
+}

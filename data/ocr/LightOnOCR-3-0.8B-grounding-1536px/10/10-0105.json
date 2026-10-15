@@ -1,0 +1,16 @@
+{
+ "id": "10-0105",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](57,135,778,244) D j u r k l o u, Nils Adolf (1775-1826) överstelöjtnant\n\n![text](58,294,999,414) Anhållan om resepass för gardisthustrun Anna Forsberg, 1872\n\n![text](114,471,409,527) i: Autografsaml."
+}

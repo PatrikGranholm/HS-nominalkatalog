@@ -1,0 +1,16 @@
+{
+ "id": "32-0013",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](81,112,838,181) [Müller, H. ty. bildhuggare]\n\n![text](80,221,916,287) Ahlborn, Carl (1819-1895) ornamentbildhuggare\n\n![text](80,338,824,401) Anhållan om resepass för H. Müller, 1869\n\n![text](138,458,434,513) i: Autografsaml."
+}

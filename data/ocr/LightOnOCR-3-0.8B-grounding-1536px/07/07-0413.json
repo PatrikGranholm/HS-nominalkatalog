@@ -1,0 +1,16 @@
+{
+ "id": "07-0413",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](781,77,937,137) Vf 238:8\n\n![text](59,188,820,305) Cederborgh, Fredric (1784-1835) författare\n\n![text](59,361,949,590) Tidskriften Anmärkaren (1816-1818 och 1820-1823) 6 vol. 7 årg. i vilka Cederborgh egenhändigt antecknat vilka artiklar han själv och andra medarbetare skrivit."
+}

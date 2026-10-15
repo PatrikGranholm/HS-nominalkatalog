@@ -1,0 +1,16 @@
+{
+ "id": "06-1111",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](800,27,958,103) A 598 a\n\n![text](28,153,541,314) Bön bok och psalmer. 16 bl., 8:0."
+}

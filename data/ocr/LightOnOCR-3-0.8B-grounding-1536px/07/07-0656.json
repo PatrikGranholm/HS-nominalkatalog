@@ -1,0 +1,16 @@
+{
+ "id": "07-0656",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/656",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.48,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](55,221,992,348) [ C e n t e r w a l l, Frans Jonas Gustaf, häradshövding (1810-1884) ]\n\n![text](55,398,666,457) Schönbeck, H. O., Anteckningar om C.\n\n![text](270,506,700,577) I: I. 68:2, bl. 310-313."
+}

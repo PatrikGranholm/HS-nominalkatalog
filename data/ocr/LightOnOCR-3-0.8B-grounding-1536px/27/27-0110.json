@@ -1,0 +1,16 @@
+{
+ "id": "27-0110",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](112,140,852,217) [L a w, Petter ( -1697) rossmästare]\n\n![text](111,260,817,327) Appelgreén, Anders (1670-1716) överste\n\n![text](111,377,651,437) Intyg rörande Petter Law 1698\n\n![text](165,493,462,549) i: Autografsaml."
+}

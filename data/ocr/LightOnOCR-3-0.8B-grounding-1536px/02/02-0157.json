@@ -1,0 +1,16 @@
+{
+ "id": "02-0157",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](85,111,924,227) Angermannus, Abraham Andreae (1540-1607) ärkebiskop\n\n![text](85,280,627,338) Kvittens, egenh. undertecknad\n\n![text](144,398,438,453) i: Autografsaml."
+}

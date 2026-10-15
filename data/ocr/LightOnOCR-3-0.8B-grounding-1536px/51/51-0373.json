@@ -1,0 +1,16 @@
+{
+ "id": "51-0373",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](807,24,948,94) L 56: 6\n\n![text](49,111,851,236) Vult von Steyern, Nils Henrik (1839-1899) jurist, statsråd\n\n![text](50,287,925,409) Försök till teckning af Sveriges inre tillstånd under Gustaf II Adolfs regering. [Otryckt].\n\n![text](696,801,868,874) 228 15"
+}

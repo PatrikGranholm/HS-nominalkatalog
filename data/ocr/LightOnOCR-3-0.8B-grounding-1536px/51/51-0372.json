@@ -1,0 +1,16 @@
+{
+ "id": "51-0372",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](729,31,887,101) L 56: 12\n\n![text](35,118,856,244) Vult von Steyern, Nils Henrik (1839-1899) jurist, statsråd\n\n![text](37,287,631,356) Biographica (utnämningar m. m.).\n\n![text](696,803,866,879) L28 51 371"
+}

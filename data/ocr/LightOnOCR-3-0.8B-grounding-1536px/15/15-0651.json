@@ -1,0 +1,16 @@
+{
+ "id": "15-0651",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/651",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](746,22,938,94) * D. 778.\n\n![text](40,145,717,211) G o l l o v i n , Feodor Alexewiz\n\n![text](40,257,982,381) Translata von Bojaren F.A.G-s Brief an Herrn Commissarium Chronas Kniper. Dat.1700.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0100",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](333,46,663,111) Vp 11d:1993/94:3\n\n![text](85,155,887,217) G a r c i a Lorca, Federico (1898-1936)\n\n![text](86,272,863,332) Blodsbrölopp. Övers.: Jens Nordenhök.\n\n![text](89,551,927,666) [Dramatens pjäsexemplar spelåret 1993/94. Duplic. Se realkatalogen!]"
+}

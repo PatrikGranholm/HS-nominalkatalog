@@ -1,0 +1,16 @@
+{
+ "id": "15-0088",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](81,134,957,248) G a m m a l, Paul (1700-1777) kansliråd, stats, sekr., adlad Ehrencrona\n\n![text](83,309,585,364) Se: Ehrencrona, Paul Gammal"
+}

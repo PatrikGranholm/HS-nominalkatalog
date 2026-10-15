@@ -1,0 +1,16 @@
+{
+ "id": "41-0079",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](30,247,464,310) S c h n a c k , Jonas\n\n![text](29,361,994,482) Korta begrepp om probere konstens rätta sammanhangh ... Afskr.\n\n![text](214,524,622,597) Rålamb. 4:o N:o 153."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0253",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](744,29,996,106) i: D. 281 a.\n\n![title](28,244,468,326) [Ped er Knag]\n\n![text](29,367,997,551) Sköldebref för Pedher Knagh utfärdadt af Sveriges rikes råd 1483. 1 bl. perg. med 1 vidhängande sigill."
+}

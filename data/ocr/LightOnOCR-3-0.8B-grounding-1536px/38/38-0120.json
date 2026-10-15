@@ -1,0 +1,16 @@
+{
+ "id": "38-0120",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](57,124,892,191) [R i j s h o l m, Eric Larsson, brandvaktman]\n\n![text](54,237,709,302) Berco, Johan von (1682-1748) kapten\n\n![text](56,352,914,414) Äktenskapsintyg för Eric Larsson Rijsholm 1737\n\n![text](113,472,411,528) i: Autografsaml."
+}

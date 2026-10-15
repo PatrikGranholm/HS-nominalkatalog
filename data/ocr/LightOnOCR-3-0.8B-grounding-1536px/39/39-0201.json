@@ -1,0 +1,16 @@
+{
+ "id": "39-0201",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](457,27,992,98) Rydbergska saml. 159: 1-4.\n\n![text](29,247,485,314) Rydberg, Viktor\n\n![text](29,361,972,594) Viktor Rydbergs brev. ... i urval utg. av Emil Haverman. Sthlm 1923-26. Ms för tryckningen samt vid tryckningen ej medtagna brev; dupl. till Rydbergska saml. 155. 4 pf. 4:0."
+}

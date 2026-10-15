@@ -1,0 +1,16 @@
+{
+ "id": "28-0319",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](712,63,796,129) L 48\n\n![text](50,202,862,265) Lindblad, Adolf Fredrik (1801-1878)\n\n![text](52,297,239,347) tonsättare\n\n![text](50,377,977,724) 2.513 brev från 66 brevskrivare till A.F. Lindblad och hans familj. Notblad, utkast till operor, avskrifter etc. Dagböcker förda under resor, biografer över A.F.Lindblad. Per Kernells predikningar. Per Ulrik Kernells dagbok under resa 1823. [Se förteckning i realkatalogen.]\n\n![footer](56,897,190,970) 1964/52"
+}

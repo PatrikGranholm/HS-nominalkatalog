@@ -1,0 +1,16 @@
+{
+ "id": "03-0534",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/534",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](614,47,920,161) Vp 11e:1971/72:5 6\n\n![text](59,220,437,279) B e n d r i k , Hans\n\n![text](59,337,671,394) Se: Bergquist, Jan. Mr President.\n\n![text](431,422,874,479) 2172- A kind of cabaret.\n\n![image](468,836,539,953) black circular stamp with vertical white line"
+}

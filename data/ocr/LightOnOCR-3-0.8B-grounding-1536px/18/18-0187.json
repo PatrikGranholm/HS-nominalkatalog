@@ -1,0 +1,16 @@
+{
+ "id": "18-0187",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,234,953,352) Hammarskjöld, Emilie Augusta Christina\n\n![text](111,412,522,476) Se: Holmberg, Emilie"
+}

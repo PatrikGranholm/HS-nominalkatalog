@@ -1,0 +1,16 @@
+{
+ "id": "05-0233",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](206,254,796,321) Björnlunda socken, Söderm. län.\n\n![text](205,364,553,436) F.h.6 avd.56,107.\n\n![text](206,479,371,547) F.1.9:2.\n\n![text](205,592,370,662) F.1.5:2."
+}

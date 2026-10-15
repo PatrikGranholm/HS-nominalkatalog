@@ -1,0 +1,16 @@
+{
+ "id": "03-0634",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/634",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](46,279,544,349) Benzelius, Eric\n\n![text](49,398,946,577) I.N.I.Hacne sequentia annotata sunt in praellect. Historiae eccles. E.Benzeliis a.... Johanne Alm... 20 Febr.1750.\n\n![text](192,574,929,754) i: Rechenberg,A.: Annotationes circa A.Rechenbergi Lineamenta Philosophiae civilis... P.60."
+}

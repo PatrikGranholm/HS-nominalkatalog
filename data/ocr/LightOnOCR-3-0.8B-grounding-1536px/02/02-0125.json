@@ -1,0 +1,16 @@
+{
+ "id": "02-0125",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,229,962,306) Andreae, Ericus, kyrkoh.i Säby (d.1609)\n\n![text](44,348,942,481) Anteckningar om samtida händelser.... forts. af Nicol. Erici Byringius (d.1666). - Afskr.\n\n![text](248,518,863,591) i : Rålamb. saml. Fol. nr.111"
+}

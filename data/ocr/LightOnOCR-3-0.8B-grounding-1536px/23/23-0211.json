@@ -1,0 +1,16 @@
+{
+ "id": "23-0211",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header_image](748,27,948,135) stamp \"L. k. 2 c.\"\n\n![text](22,167,968,245) K e m p e, Janne Bergsingenius, disponent\n\n![text](20,337,989,524) Eriksbergssläkten och dess troliga fortsättning på Graninge. 1 vol., 4:0.\n\n![text](18,827,150,909) 1947/1"
+}

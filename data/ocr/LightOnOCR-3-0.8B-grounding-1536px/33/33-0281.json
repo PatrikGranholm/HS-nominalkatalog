@@ -1,0 +1,16 @@
+{
+ "id": "33-0281",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/281",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](153,251,683,314) Norrala socken, Gävleb.län.\n\n![text](152,357,907,431) F.m.18 n:o 87,88.(S:t Staffans grav)."
+}

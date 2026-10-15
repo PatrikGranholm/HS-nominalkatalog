@@ -1,0 +1,16 @@
+{
+ "id": "07-0245",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,216,859,282) [Carlson, Fredrik Ferdinand (1811-1887)]\n\n![text](54,394,666,454) Schönbeck, H. O., Anteckningar om C.\n\n![text](272,503,666,570) I: I. 68:1, bl. 62-65."
+}

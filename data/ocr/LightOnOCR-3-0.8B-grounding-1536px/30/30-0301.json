@@ -1,0 +1,16 @@
+{
+ "id": "30-0301",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](779,27,949,95) H. m. 2.\n\n![text](668,114,957,294) ( $\\tilde{r}: H38-1$ )\n\n![text](29,239,547,319) [Mannerskantz]\n\n![text](29,359,948,485) En genealogie öfver adel. ätten Mannerskantz. 1 bl. Atl. fol."
+}

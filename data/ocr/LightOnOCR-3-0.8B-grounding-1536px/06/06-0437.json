@@ -1,0 +1,16 @@
+{
+ "id": "06-0437",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](774,18,922,87) A. 127.\n\n![text](38,187,718,257) Breviarium Lincopense.\n\n![text](39,304,777,427) Fragment av ett exemplar 1493. - Papper, 4 bl. 8:0."
+}

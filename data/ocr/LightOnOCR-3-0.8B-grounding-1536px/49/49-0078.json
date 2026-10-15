@@ -1,0 +1,16 @@
+{
+ "id": "49-0078",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](18,236,866,309) V ad sten a klosterregel\n\n![text](22,356,391,421) Se även: Birgitta.\n\n![page_number](703,803,875,880) 220 6b"
+}

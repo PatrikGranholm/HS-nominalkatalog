@@ -1,0 +1,16 @@
+{
+ "id": "07-0152",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,213,647,284) Carlberg, Bengt Wilhelm\n\n![text](25,329,988,649) Sanfärdig berättelse af några få omständigheter som sig tildrogo den natten, då högstsalig ... konung Carl XII, uti trancheen för Friedrichshall i Norge, olyckligen blef skuten ... Orig.\n\n![text](166,699,677,770) Engestr. B.IV.1.9.(nr 1)."
+}

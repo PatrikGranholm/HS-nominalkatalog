@@ -1,0 +1,16 @@
+{
+ "id": "14-0471",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,175,962,288) [ Frökenberg, f.omkr.1776, d.1845, målare.]\n\n![text](40,318,967,498) Biografiska notiser om F- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

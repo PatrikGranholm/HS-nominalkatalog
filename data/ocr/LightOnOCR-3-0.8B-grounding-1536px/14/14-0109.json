@@ -1,0 +1,16 @@
+{
+ "id": "14-0109",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,36,961,106) i: Vt.128.\n\n![text](37,183,435,252) F r e d e n f e l t\n\n![text](38,301,756,370) Verser öfver en F- , som drunknat.-"
+}

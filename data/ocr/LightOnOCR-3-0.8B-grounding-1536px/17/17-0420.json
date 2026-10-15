@@ -1,0 +1,16 @@
+{
+ "id": "17-0420",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](811,17,940,86) H. 15.\n\n![text](40,197,396,265) Hagelberg\n\n![text](40,306,944,431) Strödda genealogiska samlingar öfver Svenska frälse och ofrälse slägter. - Orig. Fol."
+}

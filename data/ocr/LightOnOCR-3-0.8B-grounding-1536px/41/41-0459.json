@@ -1,0 +1,16 @@
+{
+ "id": "41-0459",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/459",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](718,27,987,109) i: V. s. 143.\n\n![text](25,244,583,312) S e l a n d e r, Nils Haqvin\n\n![text](24,357,948,487) Stjernsång på Stockholms observatorium d. 22 maj 1844."
+}

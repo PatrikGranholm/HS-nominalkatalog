@@ -1,0 +1,16 @@
+{
+ "id": "38-0369",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](748,27,974,96) i: Vt. 128.\n\n![text](12,242,592,321) [Roland, Brita Sophia]\n\n![text](14,361,585,434) Verser vid hennes graf 1762."
+}

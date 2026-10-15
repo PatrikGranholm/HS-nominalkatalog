@@ -1,0 +1,16 @@
+{
+ "id": "12-0301",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,155,401,231) [ England ]\n\n![text](46,272,987,344) Descriptio status Anglici 1640. - 4:o. Afskr.\n\n![text](167,389,618,456) = Engestr. C.XII.1.12."
+}

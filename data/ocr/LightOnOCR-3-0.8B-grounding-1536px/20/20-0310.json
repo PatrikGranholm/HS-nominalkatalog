@@ -1,0 +1,16 @@
+{
+ "id": "20-0310",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](34,128,757,196) [H o r n a e u s, Samuel, notarie, mag.]\n\n![text](31,237,979,357) Fahlenius, Jonas (1674-1748) prof. i teol. logik o. metafysik, biskop\n\n![text](31,417,981,646) Protokollsutdrag ang. notarius mag. Samuel Hornaeus förordnande som konsistorie fullmäktig vid husesyn i Marie sockens prästgård och vid häradstinget i Marie socken, 1727\n\n![text](88,706,385,760) i: Autografsaml.\n\n![image](456,829,529,946) black circle with vertical white stripe"
+}

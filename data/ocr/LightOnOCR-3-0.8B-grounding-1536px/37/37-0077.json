@@ -1,0 +1,16 @@
+{
+ "id": "37-0077",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](22,251,425,322) På f v e d ö m e t\n\n![text](22,354,498,437) De l’état du pape. 4:0.\n\n![text](211,477,618,547) Engestr. C.XIV.1.32."
+}

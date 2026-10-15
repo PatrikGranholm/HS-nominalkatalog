@@ -1,0 +1,16 @@
+{
+ "id": "02-0141",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](750,61,900,124) * D.736\n\n![text](38,224,718,300) Anecdotes de Suède\n\n![text](40,341,880,529) Hemlige underrättelser om Svenska håfvets tillstånd under Kon. Carl XI:s regering . Försvänskad af H.C.W. 1758."
+}

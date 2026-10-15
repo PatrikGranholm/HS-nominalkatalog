@@ -1,0 +1,16 @@
+{
+ "id": "02-0644",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/644",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](812,22,942,95) F.b.3.\n\n![text](38,202,577,381) Aschaneus, Martin Varia Historica."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0491",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/491",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](164,261,796,329) Södra Unnaryds socken, Jönk.län.\n\n![text](161,364,331,441) F11.9:4.\n\n![text](714,797,887,874) 46 489"
+}

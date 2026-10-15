@@ -1,13 +1,16 @@
 {
  "id": "01-0003",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/3",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 16.81,
+ "temperature": 0.0,
+ "seconds": 4.15,
  "image_size": [
   1536,
   912
  ],
- "text": "![header](0,215,416,295) + [ A a l b e r g, Ida ]\n\n![text](35,396,957,519) Se: Josephson, L., Studier och kritiker. 2. Eleonora Duse och Ida Aalberg. J.16:2."
+ "text": "![text](0,214,414,292) + [ A a l b e r g, Ida ]\n\n![text](35,396,957,518) Se: Josephson, L., Studier och kritiker. 2. Eleonora Duse och Ida Aalberg. J.16:2."
 }

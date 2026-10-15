@@ -1,0 +1,16 @@
+{
+ "id": "37-0395",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](800,70,946,140) Vs. 27.\n\n![header_image](468,51,529,161) stamp with handwritten '2'\n\n![title](29,246,466,312) Regula vita\n\n![text](31,359,992,593) Thet är: några synnerlige lijfz regler och rettesnöre ... på rijm stelt. (Fragm.) Inc.: \"Holth Gudh för öghon, honom elske och fruchte\". (1600-t.)\n\n![text](111,579,905,651) Smnb.m. Regula pietatis. 4:o. S. 12-21."
+}

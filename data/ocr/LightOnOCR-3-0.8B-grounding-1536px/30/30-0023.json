@@ -1,0 +1,16 @@
+{
+ "id": "30-0023",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.69,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,241,831,317) Magdalena Pauholtzin\n\n![text](27,361,967,427) Se: Postilla ... A. 194."
+}

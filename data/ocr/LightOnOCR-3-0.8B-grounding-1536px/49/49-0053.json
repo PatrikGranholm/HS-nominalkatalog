@@ -1,0 +1,16 @@
+{
+ "id": "49-0053",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,239,342,302) V ad s t e n a\n\n![text](27,352,822,418) Se: Karlsson, K.H., Medeltidsvapen i V.\n\n![page_number](703,801,875,880) 250 67"
+}

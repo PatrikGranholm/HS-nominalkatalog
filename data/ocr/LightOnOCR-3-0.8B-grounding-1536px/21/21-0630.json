@@ -1,0 +1,16 @@
+{
+ "id": "21-0630",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](51,207,487,274) Jordaläggning\n\n![text](54,379,599,447) Hertig Karls jordaläggning 1584.\n\n![text](274,554,566,617) I: D. 151, s. 2."
+}

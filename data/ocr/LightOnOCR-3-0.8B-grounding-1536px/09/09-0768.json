@@ -1,0 +1,16 @@
+{
+ "id": "09-0768",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/768",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,181,735,249) Denhardt, Hermann (övers.)\n\n![text](40,293,919,421) Se: Runeberg, J.L.: Kungarna på Salamis. Die Könige... = Vp. 155:1-2."
+}

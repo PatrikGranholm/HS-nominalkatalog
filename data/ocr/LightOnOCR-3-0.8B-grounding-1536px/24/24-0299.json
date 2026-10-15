@@ -1,0 +1,16 @@
+{
+ "id": "24-0299",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](838,22,968,103) K. 88.\n\n![text](27,254,441,318) Kragh, Nicolaus\n\n![text](27,374,962,500) Album nobilissimi juvenis Nicolai Kragh, Dani. Ais 1592-1595. 8:o."
+}

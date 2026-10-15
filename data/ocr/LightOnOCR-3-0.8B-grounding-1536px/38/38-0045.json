@@ -1,0 +1,16 @@
+{
+ "id": "38-0045",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,237,587,317) [R i b b i n g , Elisabeth]\n\n![text](28,357,975,541) Se: Karl Filip, Hertig Carl Philips och Elisabeth Ribbing's förlofningsbref 5 mars 1620 m.m. Engestr. B.I.2.2.(N:o 32)."
+}

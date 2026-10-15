@@ -1,0 +1,16 @@
+{
+ "id": "07-0221",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](90,135,871,211) [ Carlmark, Lars Gustav (1803-1867)\n\n![text](127,284,929,442) och hans hustru Juliana Amalia, f. Dahlgren (1808-1884)]\n\n![text](127,461,336,520) Biographica\n\n![text](274,596,446,658) i: L 50:5"
+}

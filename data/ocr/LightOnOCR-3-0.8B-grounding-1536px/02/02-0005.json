@@ -1,0 +1,16 @@
+{
+ "id": "02-0005",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,44,938,109) I.a. 14.\n\n![text](40,188,574,264) [ Anander, Daniel ]\n\n![text](38,304,962,490) Hofrättens doomb öfwer herr D- A-, afsagd i Stockholm d. 16 September anno 1689.- Samtida afskrift. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0276",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](720,49,906,106) Vr 62:1-3\n\n![text](127,127,636,240) Sædn d, Arne (1927-1963) förf.\n\n![text](146,299,904,414) Originalmanuskript till \"Trollkarlens lärling\"\n\n![text](124,789,283,851) 1978/101"
+}

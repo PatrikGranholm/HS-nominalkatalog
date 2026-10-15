@@ -1,0 +1,16 @@
+{
+ "id": "45-0053",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](807,11,974,106) $^{\\times}$ A. 722.\n\n![text](25,244,546,311) S t r e n g b o m , Jacob\n\n![text](25,354,911,480) En enfaldig catechismi predikan ... 19 maji 1738. 1 h. folio.\n\n![text](703,801,875,875) 45 052"
+}

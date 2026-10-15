@@ -1,0 +1,16 @@
+{
+ "id": "01-0582",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/582",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![page_number](803,14,911,82) Vr.9.\n\n![text](29,182,851,252) Alidarckus och Felinde\n\n![text](29,294,891,419) Historia om Alidarcko och Felinde. Öfversättn. 1 Vol. 8:0. Skinnbd."
+}

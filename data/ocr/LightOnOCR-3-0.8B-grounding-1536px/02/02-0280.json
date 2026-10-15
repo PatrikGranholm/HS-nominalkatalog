@@ -1,0 +1,16 @@
+{
+ "id": "02-0280",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,229,999,294) Antikvitetsarkivet: samlingarna\n\n![text](31,341,975,526) Se: Broocman, N.R., Berättelse om åtskilliga ... till Antiquitets-archivum överlämnade samlingar ... 1767. F.e. 25"
+}

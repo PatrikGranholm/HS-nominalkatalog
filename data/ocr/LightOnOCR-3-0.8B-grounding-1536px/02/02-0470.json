@@ -1,0 +1,16 @@
+{
+ "id": "02-0470",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.07,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](729,34,856,98) Ia 19\n\n![text](38,105,670,165) Ar m f e l d t, Gustaf Mauritz\n\n![text](37,215,999,452) Brev och handlingar från olika tider. Samlingen har uppkommit genom sammanförandet av lösa papper ur Autogr., Biogr., Lindströms autograf- saml. mm)\n\n![footer_image](477,826,548,944) black circular stamp with vertical white line\n\n![footer](777,927,952,997) 17/10-03 K. E."
+}

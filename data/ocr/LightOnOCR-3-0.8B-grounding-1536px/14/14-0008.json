@@ -1,0 +1,16 @@
+{
+ "id": "14-0008",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](716,11,898,71) R.32:35d.\n\n![text](46,235,825,311) Franz, Agnes (1794–1843) ty.förf:a\n\n![text](48,352,999,477) Kronsmycket. Parabel af Agnes Frans. 8:0. 8 s.- Avskrift av Johan Flodmark."
+}

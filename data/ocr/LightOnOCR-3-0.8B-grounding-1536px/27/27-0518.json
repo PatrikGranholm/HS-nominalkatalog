@@ -1,0 +1,16 @@
+{
+ "id": "27-0518",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](14,244,242,322) [L e w i n]\n\n![text](16,366,481,436) Tal öfver L- . /4 1848.\n\n![text](116,487,992,561) i: Ekström, K.P., Minnesord ... 4:o. I.19."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0227",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](818,48,948,118) U. 46.\n\n![text](42,159,998,511) Engeström, Jacob von Warmholtz Bibliotheca historica sueogothica, Vol.3, med egenhändiga anteckningar af Johan von Engeström. - 1 Vol. 4:o., brun skinnrygg, blått pappersöfverdrag."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0544",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,34,883,90) L 195\n\n![text](49,116,942,229) Lindström, Rikard Magnus (1882–1943) konstnär, författare\n\n![text](48,293,944,467) Efterlämnade papper. Brev, manuskript, dagböcker, skissböcker, teckningar, foton, tidningsurklipp mm\n\n![text](88,518,970,579) Se förteckning i Realkatalogen: L, Lindström"
+}

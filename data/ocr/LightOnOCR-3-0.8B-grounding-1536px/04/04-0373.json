@@ -1,0 +1,16 @@
+{
+ "id": "04-0373",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](811,54,939,125) U.190.\n\n![text](39,259,818,318) Berlin: Deutsche Staatsbibliothek\n\n![text](39,372,999,553) [Adress från Deutsche Staatsbibliothek i Berlin med anledning av Kungl.bibliotekets 300-års jubileum den 22 sept.1961]. – 4:0.1 bl.i pärm.\n\n![footer](37,848,188,919) 1961/92"
+}

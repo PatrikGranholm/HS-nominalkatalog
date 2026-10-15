@@ -1,0 +1,16 @@
+{
+ "id": "42-0551",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/551",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,244,792,318) Skoklosters hymnale\n\n![text](31,364,972,431) Se: Hymnarium ... A. 53."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0522",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](53,134,977,301) C e d e r s t r ö m, Bror (1754-1816) generallöjtnant, pres. i krigskoll., ståthållare\n\n![text](51,364,905,476) Resepass för betjänterna Johan Petter Ingström och Magnus Johansson 1776\n\n![text](109,537,403,590) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0784",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/784",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.48,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](760,18,909,75) L 33:10\n\n![text](18,117,849,251) [B o r g l u n d, Per Niklas (1806-1850)] präst\n\n![text](11,299,973,526) Material rörande prästmannen P.N. Borglund. Brev till CM Carlander rör. Borglund, Borglunds \"Afskedsqväde till Herrar Consistorialis ...\", tidningsurklipp, tryck m.m. 1 vol. 8:0"
+}

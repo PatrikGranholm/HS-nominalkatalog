@@ -1,0 +1,16 @@
+{
+ "id": "42-0632",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/632",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](166,224,511,292) Skyllinge socken.\n\n![text](166,337,451,403) Se: Sköldinge."
+}

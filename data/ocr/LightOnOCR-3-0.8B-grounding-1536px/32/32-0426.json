@@ -1,0 +1,16 @@
+{
+ "id": "32-0426",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](107,120,549,187) [Neuer Züricher Zeitung]\n\n![text](104,264,981,416) Se Ivar Andersons papper, 2 st., intervjuer med Eugen Gerstenmeier, 1945\n\n![image](465,827,536,944) black circular stamp with vertical white line"
+}

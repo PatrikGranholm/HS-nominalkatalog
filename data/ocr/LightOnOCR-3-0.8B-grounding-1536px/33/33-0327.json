@@ -1,0 +1,16 @@
+{
+ "id": "33-0327",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](36,101,322,157) Normalm\n\n![text](38,212,297,270) och Södermalm.\n\n![text](36,329,500,391) Ahnlund, Nils, excerpter.\n\n![text](91,443,281,506) i: L 69:34"
+}

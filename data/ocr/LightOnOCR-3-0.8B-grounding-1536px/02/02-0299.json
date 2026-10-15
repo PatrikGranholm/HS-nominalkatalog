@@ -1,0 +1,16 @@
+{
+ "id": "02-0299",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](88,112,906,229) A p e l q v i s t, Carl (1748-1824) överste- löjtnant, mekanikus\n\n![text](91,287,981,471) Anhållan om resepass för smedsgesällen Lars Sve- din 1789 och för secilleuren Jean Pierre Prevost 1794\n\n![text](149,519,444,576) i: Autografsaml."
+}

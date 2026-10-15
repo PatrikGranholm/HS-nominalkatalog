@@ -1,0 +1,16 @@
+{
+ "id": "14-0071",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/71",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](40,162,907,240) \"Franciscus, prins af Finland\"\n\n![text](40,281,986,531) Ett bref till k.Fredrik I, ifrån en som kallade sig Fr- von Finl. och föregifver sig varason af Carl XII. Dat.Aussig i Böhmen d.20 aug. 1746. - Fol. Orig.\n\n![text](168,577,596,648) = Engestr. B.II.2.28."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0146",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.62,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](20,234,418,327) [Myrin, Svante]\n\n![text](31,364,988,491) Se: Myrin, E., 27 brev från löjtnanten E-M-till ... S-M- 1767-82. Ep. M. 11."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0489",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,162,657,230) H a g s t r ö m , Anders Johan\n\n![text](38,277,469,342) Se: Hagströmer, A. J."
+}

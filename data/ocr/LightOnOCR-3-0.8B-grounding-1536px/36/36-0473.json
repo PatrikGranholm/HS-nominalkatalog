@@ -1,0 +1,16 @@
+{
+ "id": "36-0473",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](759,17,929,100) D. 1249.\n\n![text](25,247,462,314) P r i o l o , Antonio\n\n![text](27,350,866,484) Instruktion für Ferigo Dolfin. Perg. 4:0. (Sparfwenfeldt nr 25)"
+}

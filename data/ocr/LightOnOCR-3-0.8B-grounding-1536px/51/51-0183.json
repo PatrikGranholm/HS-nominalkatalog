@@ -1,0 +1,16 @@
+{
+ "id": "51-0183",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](757,29,966,106) V.o. 35 a.\n\n![text](24,247,581,317) Vittra samfund\n\n![text](22,362,944,437) Protokoll i samfundet Sjustjärnan 1851-52 ...\n\n![text](694,801,867,879) 281 LS"
+}

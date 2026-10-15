@@ -1,0 +1,16 @@
+{
+ "id": "36-0078",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](759,27,931,102) H. p. 1.\n\n![text](27,240,264,322) [P i p e r]\n\n![text](29,354,807,431) Anteckningar rörande ätten Piper. 4:0."
+}

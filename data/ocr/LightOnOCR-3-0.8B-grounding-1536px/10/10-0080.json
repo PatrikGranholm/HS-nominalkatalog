@@ -1,0 +1,16 @@
+{
+ "id": "10-0080",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](38,167,353,232) Discours\n\n![text](40,279,942,403) sur l'interest present de la Suede (du temps de Charles XI). - 8:0.\n\n![text](181,452,611,516) = Engestr. B.II.1.27."
+}

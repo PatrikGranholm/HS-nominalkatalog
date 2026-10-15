@@ -1,0 +1,16 @@
+{
+ "id": "43-0201",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,241,521,309) Solander, Daniel\n\n![text](29,352,967,424) Se: Ehrenheim, Ludvig Johan von. $^{xB.}$ 376.\n\n![text](703,801,874,881) 002 43"
+}

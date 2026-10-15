@@ -1,0 +1,16 @@
+{
+ "id": "19-0561",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/561",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](818,12,948,86) I. 39.\n\n![text](46,177,707,249) Hildebrand, Bror Albin\n\n![text](49,290,948,363) Clerus Holmiensis.1-22. 22 kartonger, 8:0."
+}

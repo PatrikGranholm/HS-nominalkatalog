@@ -1,0 +1,16 @@
+{
+ "id": "16-0205",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](48,164,961,284) Gripenhie lm, Nils, f.1653, d.1706 president i bergskollegium.\n\n![text](48,317,925,488) Index Numismatum tam antiquorum quam recentiorum temporum de Musaeo Dni N- G- 1705. Avl.-12:o.\n\n![text](211,510,638,572) = Engestr. C.IX.1.11."
+}

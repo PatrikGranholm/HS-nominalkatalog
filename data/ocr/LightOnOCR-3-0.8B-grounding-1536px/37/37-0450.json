@@ -1,0 +1,16 @@
+{
+ "id": "37-0450",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.22,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](17,106,351,175) Renner, Der\n\n![text](17,221,476,294) Se: Trimberg, Hugo von"
+}

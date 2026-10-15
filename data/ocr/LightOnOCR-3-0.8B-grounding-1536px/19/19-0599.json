@@ -1,0 +1,16 @@
+{
+ "id": "19-0599",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/599",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,174,644,239) Hindrichson, Jon\n\n![text](44,287,683,355) Se: Hinrichsson, Jon, af Meldorp"
+}

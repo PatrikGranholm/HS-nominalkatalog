@@ -1,0 +1,16 @@
+{
+ "id": "52-0008",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](60,157,635,229) [Y h l e n, Hedda Gustafva von]\n\n![text](59,324,935,445) Papper rör. F.A. Funcks förmynderskap för Hedda Gustafva von Yhlen.\n\n![text](113,501,283,564) L 70:51:7\n\n![text](698,816,870,893) 800 ZS"
+}

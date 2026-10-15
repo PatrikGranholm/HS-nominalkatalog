@@ -1,0 +1,16 @@
+{
+ "id": "23-0165",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](3,133,574,207) +K e l l a n d e r, Släkten\n\n![text](37,274,914,436) Se Löwenadler, H., \"Släkten Kellander samt deras [!] efterkommande.\" H. k. 2 b."
+}

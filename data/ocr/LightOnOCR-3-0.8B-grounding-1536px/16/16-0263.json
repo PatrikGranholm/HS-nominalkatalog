@@ -1,0 +1,16 @@
+{
+ "id": "16-0263",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](733,21,957,90) i: X.215:1.\n\n![text](44,160,454,230) [ Grubb , Nils ]\n\n![text](43,274,880,397) Tacksägelse vid Probsten och Kyrkioherden Nils Grubbs Död.(s.168-174).-"
+}

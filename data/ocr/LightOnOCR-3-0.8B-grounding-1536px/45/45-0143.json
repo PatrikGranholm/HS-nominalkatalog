@@ -1,0 +1,16 @@
+{
+ "id": "45-0143",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](66,91,552,152) S t r i n d b e r g , August\n\n![text](66,224,463,285) Diktutkast [till Philp]\n\n![text](66,311,483,372) Kopia av ms i privat ägo\n\n![page_number](703,807,877,882) 45 142"
+}

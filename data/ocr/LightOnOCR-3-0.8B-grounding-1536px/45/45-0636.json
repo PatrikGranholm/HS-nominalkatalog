@@ -1,0 +1,16 @@
+{
+ "id": "45-0636",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](159,201,627,271) Strö socken, Skarab.län.\n\n![text](157,309,546,381) F.h.9. avd.114-117.\n\n![page_number](707,801,879,879) 45 634"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0331",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](705,39,992,106) Autogr. G.III.\n\n![text](27,254,688,324) Mark, de la, grevinna\n\n![text](27,363,999,493) Brev [jämte egenhändig tillskrift av Gustaf III] dat. 19 aug. 1780 i Spa, till prinsen av Condé."
+}

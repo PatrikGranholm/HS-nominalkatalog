@@ -1,0 +1,16 @@
+{
+ "id": "30-0424",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,246,462,312) Martini, Claus\n\n![text](29,363,298,424) Läkiärebook.-\n\n![text](131,471,966,596) Smnskr. m. Herbarium efter Hindrik Smid. X. 28."
+}

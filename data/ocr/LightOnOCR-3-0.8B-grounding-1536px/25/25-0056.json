@@ -1,0 +1,16 @@
+{
+ "id": "25-0056",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.47,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](35,11,922,130) 2. I.k.13 b: 1-4.\n\n![text](38,260,964,335) K u m l i e n, Axel (Akke) Ragnar (1884-1949)\n\n![text](40,390,183,447) Brev...\n\n![list](81,493,911,612)\n4. Fotografiporträtt av Akke Kumlien som student.\n\n![footer_image](462,811,533,929) black circle with vertical white line\n\n![footer](38,866,191,939) 1950/26"
+}

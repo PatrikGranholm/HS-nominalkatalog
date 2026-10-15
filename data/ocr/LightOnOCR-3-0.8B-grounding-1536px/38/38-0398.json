@@ -1,0 +1,16 @@
+{
+ "id": "38-0398",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](746,39,974,113) i: Vt. 128.\n\n![text](29,247,568,329) [R o m a n , Maria Noring]\n\n![text](29,367,579,439) Verser vid hennes död 1720."
+}

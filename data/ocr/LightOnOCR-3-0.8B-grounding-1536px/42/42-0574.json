@@ -1,0 +1,16 @@
+{
+ "id": "42-0574",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/574",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](766,11,933,103) $^xA. 456.$\n\n![text](30,244,344,309) Skrifter\n\n![text](29,350,999,427) af Böhme och Gichtel. Övers. 4:o. 30, 134, 40 s."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0076",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.67,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](820,17,950,97) A. 61.\n\n![text](22,242,868,313) V ad sten a klosterregel\n\n![text](22,350,968,431) Fragment från början av 1500-t.(?) 1 vol. 4:o.\n\n![text](136,496,491,567) Även MfH 423 (neg.)\n\n![page_number](698,804,872,881) 520 67"
+}

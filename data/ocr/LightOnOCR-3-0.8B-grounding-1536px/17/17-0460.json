@@ -1,0 +1,16 @@
+{
+ "id": "17-0460",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.97,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](837,19,985,96) I.p. 9.\n\n![text](41,167,438,234) Hagen, Lorentz\n\n![text](42,281,961,404) Relation om Otto[o:Johan] Reinholdt Pattkull. Anno 1707. Afskr. - 4:0."
+}

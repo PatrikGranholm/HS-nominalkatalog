@@ -1,0 +1,16 @@
+{
+ "id": "13-0458",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](712,17,961,141) i: I.r. 7 b: Konvolut 1.\n\n![text](38,192,474,257) Fischer, Jakob\n\n![text](39,306,962,486) Originalkontrakt avslutet med Sven Rinman angående meddelande av fullständig undervisning i Proberarekonsten. -"
+}

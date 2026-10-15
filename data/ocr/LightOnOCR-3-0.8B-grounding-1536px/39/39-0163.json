@@ -1,0 +1,16 @@
+{
+ "id": "39-0163",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](162,256,694,322) Runtuna socken, Söderm.län.\n\n![text](161,364,531,437) F.h.6. avd.15,106.\n\n![text](161,479,329,547) F.1.9:2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0477",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,242,848,319) [Kristina, drottning av Sverige]\n\n![text](25,360,803,429) Porträtt av henne (stående, i helfig.)\n\n![text](192,481,999,602) i: Rosenhane, Schering, Hortus regius... H.45."
+}

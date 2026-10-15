@@ -1,0 +1,16 @@
+{
+ "id": "11-0537",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/537",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](50,172,987,299) [ E k e b l a d, Claes Claesson (1708-71) Grefve, Kanslipresident]\n\n![text](47,316,988,440) Handlingar hörande till grefve E-s förvaltning af Öfverste Marskalks-embetet. - Orig. Fol.\n\n![text](190,487,638,551) = Engestr. B.VII.1.20."
+}

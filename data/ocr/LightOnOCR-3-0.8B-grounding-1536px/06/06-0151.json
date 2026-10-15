@@ -1,0 +1,16 @@
+{
+ "id": "06-0151",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](568,42,869,112) Vp 11e:1970/71:1\n\n![text](48,125,500,307) Bratt, Bengt (1937- ) & Andersson, Kent (1933- )\n\n![text](50,361,569,418) Se: Andersson, Kent. Hemmet."
+}

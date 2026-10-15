@@ -1,0 +1,16 @@
+{
+ "id": "01-0360",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](60,117,859,234) A f z e l i u s, Arvid August (1785-1871) kontraktsprost, författare\n\n![text](60,264,912,321) Skandal-Tidnings-Redacteurens Syndabekännelse.\n\n![text](62,321,468,381) [Avskrift av manuskr.]\n\n![text](117,434,338,492) i: R 52:s.11"
+}

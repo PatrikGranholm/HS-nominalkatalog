@@ -1,0 +1,16 @@
+{
+ "id": "13-0061",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](790,27,959,106) * B.927.\n\n![text](38,177,640,254) Fahnehjelm, P G\n\n![text](38,287,961,371) Några werckande medel till Sweriges wälmåga.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0097",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.13,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](804,29,950,104) S. 103.\n\n![title](29,254,385,314) St. Severin\n\n![text](27,367,992,717) Plans de toutes les figures d'une contredanse à cheval executée par vingt quatre chevaliers à la présence de S.M. Suédoise et de M.aa rr. devant le palais du jardin royal de Parme le 26 avril, et le 1 de may 1784. Inventé et dirigé par M. le chevalier S.S."
+}

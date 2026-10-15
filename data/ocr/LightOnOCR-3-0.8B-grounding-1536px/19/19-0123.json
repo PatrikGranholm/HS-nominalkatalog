@@ -1,0 +1,16 @@
+{
+ "id": "19-0123",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.21,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](107,148,740,259) H e d i n, Sven Anders (1865-1952) forskningsresande\n\n![text](108,314,983,544) Teckningar i Alice Trolles gästbok: I. En ti- betan på krigsstigen, 1913, bl. 24r. II. Fransk soldat från östra pyrenéerna, 1915, bl. 30r. III. Självporträtt, 1931, bl. 127r\n\n![text](162,651,331,709) i: L 92:1"
+}

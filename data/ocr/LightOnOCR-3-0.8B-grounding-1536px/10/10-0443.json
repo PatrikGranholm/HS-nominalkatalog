@@ -1,0 +1,16 @@
+{
+ "id": "10-0443",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](653,19,940,86) Kempes autogr.\n\n![text](42,237,916,349) Dævel, Carl Ludvig (1784–1854) överste, kommendant\n\n![text](46,400,999,581) [Text till insändarartikel (1820-talet; egenh?) med påklistrad namnteckning]. 8:o. 1 bl. samt en liten handteckning av D. (9 x 10,7)."
+}

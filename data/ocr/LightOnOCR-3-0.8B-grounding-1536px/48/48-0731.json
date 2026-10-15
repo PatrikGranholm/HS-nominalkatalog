@@ -1,0 +1,16 @@
+{
+ "id": "48-0731",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](774,11,942,96) $^{\\times}$ D. 364.\n\n![text](22,231,248,304) \"U t t o g\"\n\n![text](21,346,987,474) Ett kårt vttog vthaff alle dij känunger och regenter som hafua regerad här i Sverige ....\n\n![text](22,464,551,527) Carl IX. Från 1600-t. Fol.\n\n![text](264,524,611,587) Något olika. Fol.\n\n![page_number](704,803,874,879) 082 87"
+}

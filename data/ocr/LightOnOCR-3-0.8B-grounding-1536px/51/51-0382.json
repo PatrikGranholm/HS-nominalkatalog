@@ -1,0 +1,16 @@
+{
+ "id": "51-0382",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,244,581,314) Wåhlin, Anders Magnus\n\n![text](27,361,987,484) Se: Alenius, Anders: Scarificatio membranæ interna palpebrarum. X. 44.\n\n![text](696,801,868,877) 18C LS"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0140",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](827,48,916,122) L 97\n\n![text](86,110,635,172) K a t t h a m r a gårsarkiv\n\n![text](85,219,778,287) Se: Häggska familjepapper (1747-1945)"
+}

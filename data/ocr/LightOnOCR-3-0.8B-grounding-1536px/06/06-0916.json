@@ -1,0 +1,16 @@
+{
+ "id": "06-0916",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/916",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](20,124,774,240) [B u r m a n, Fahle Olof (1741-1816)] lantmätare\n\n![text](16,298,942,416) Faxell, Kristoffer, Tjänstgöringsintyg, Sthlm d. 26 jan. 1770\n\n![text](79,471,491,530) i: Autografsamlingen\n\n![text](18,735,142,799) 1963/7"
+}

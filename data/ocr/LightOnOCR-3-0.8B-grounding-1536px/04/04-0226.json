@@ -1,0 +1,16 @@
+{
+ "id": "04-0226",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](750,102,909,167) S 78 c 3\n\n![text](85,181,851,297) Bergman, Holger Herman (1909- ) konstnär\n\n![text](86,354,846,472) Hymn till orgeln. Tuschteckningar. 1 vol. 1971-72."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0612",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](729,52,894,125) * D.303.\n\n![text](38,227,533,290) Benzelius, Eric\n\n![text](39,340,975,515) Bibliotheca Reg. Acad. Upsal. Collegium Historico-Criticum de antiquioribus rebus Svegothicishabitum... Afskrifven 1728."
+}

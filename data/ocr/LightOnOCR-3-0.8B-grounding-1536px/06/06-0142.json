@@ -1,0 +1,16 @@
+{
+ "id": "06-0142",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.36,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](742,36,868,142) M 10:6\n\n![text](40,158,372,224) Brask, Hans\n\n![text](40,271,900,394) Biskop Brasks hofordning. - 58 sid. 4:0. Afskrift.\n\n![text](122,387,612,454) i: Brocmans samlingar.6.\n\n![text](625,436,814,511) M. 10:6\n\n![image](461,834,533,954) black circular stamp with vertical line"
+}

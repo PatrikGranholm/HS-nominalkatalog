@@ -1,0 +1,16 @@
+{
+ "id": "08-0301",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.55,
+ "image_size": [
+  1536,
+  1026
+ ],
+ "text": "![text](24,106,990,174) [C o n r a d i, Georg Johan (1752-1808) superkargör]\n\n![text](25,211,862,270) Conradi, Georg Henrik (1718-1795) kommerserad\n\n![text](25,316,768,372) Intyg för sonen Georg Johan Conradi 1784\n\n![text](79,418,377,469) i: Autografsaml."
+}

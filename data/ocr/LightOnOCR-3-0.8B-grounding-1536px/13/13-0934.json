@@ -1,0 +1,16 @@
+{
+ "id": "13-0934",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/934",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](85,242,517,307) Forsstrand, Carl\n\n![text](87,352,514,422) Axel Klinckowström 60 år.\n\n![text](139,466,906,593) Tryckmanus, Svenska Dagbladet, december 1927, i: Autografsamlingen."
+}

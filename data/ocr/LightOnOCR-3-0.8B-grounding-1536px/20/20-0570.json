@@ -1,0 +1,16 @@
+{
+ "id": "20-0570",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](27,137,820,266) [H a e c k e l, Ernst Heinrich (1834-1919)] ty. zoolog, prof.\n\n![text](27,351,951,464) Leche Löfgren, Mia, Om Ernst Haeckel och Franziska von Altenhausen.\n\n![text](137,553,361,612) i: L 54:43:5"
+}

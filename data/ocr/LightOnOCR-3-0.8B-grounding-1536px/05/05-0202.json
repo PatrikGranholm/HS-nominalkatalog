@@ -1,0 +1,16 @@
+{
+ "id": "05-0202",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](100,124,548,190) [Bookgren, Maria]\n\n![text](100,269,936,413) Funck, Carl (1708-1783) överste, riksråd Anhållan om resepass för Maria Bookgren, 1742\n\n![text](231,472,525,526) i: Autografsaml."
+}

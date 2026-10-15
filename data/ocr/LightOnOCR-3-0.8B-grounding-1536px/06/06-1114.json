@@ -1,0 +1,16 @@
+{
+ "id": "06-1114",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](38,172,272,235) B ö n b o k\n\n![text](39,272,964,524) Skrifven i Vadstena 1490-1510(?). Pergament. Samt bönbok på papper, skrifven 1490-1520 och 1530-40. Bokstäfverna C N hvar sin sida om Gyllenstiernska vapnet.\n\n![text](183,567,592,635) = Rålamb. 8:0, nr.4."
+}

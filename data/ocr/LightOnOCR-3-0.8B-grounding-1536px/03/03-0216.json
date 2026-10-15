@@ -1,0 +1,16 @@
+{
+ "id": "03-0216",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](37,118,948,246) [B a r k m a n, Lars Jonsson ( -1697) räntmästare, slottsfogde]\n\n![text](33,292,946,414) Ehrenschantz, Gerhard Ernest (1663-1703) generalkvartermästare, löjtnant\n\n![text](32,467,906,591) Kvitto på pengar ställda till räntmästaren Lars Jonsson Barkman för Ehrenschantz’ räkning 1692\n\n![text](87,643,384,699) i: Autografsaml."
+}

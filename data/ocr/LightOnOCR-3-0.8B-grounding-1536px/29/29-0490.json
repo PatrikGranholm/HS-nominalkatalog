@@ -1,0 +1,16 @@
+{
+ "id": "29-0490",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](146,251,457,322) Långlöts kyrka.\n\n![text](146,364,516,432) Gravinskriptioner.\n\n![text](142,454,518,554) F.b.$^{22}$. sid.36-37."
+}

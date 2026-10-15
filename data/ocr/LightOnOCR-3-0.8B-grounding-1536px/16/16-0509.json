@@ -1,0 +1,16 @@
+{
+ "id": "16-0509",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](760,39,968,111) i: X. 852.\n\n![text](46,172,583,247) Gustaf II Adolf\n\n![text](44,289,985,424) Concept och planer till hans bataljer.- Orig. Samlade av Greve Dahlberg. -"
+}

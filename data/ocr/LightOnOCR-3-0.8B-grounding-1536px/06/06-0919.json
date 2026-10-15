@@ -1,0 +1,16 @@
+{
+ "id": "06-0919",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/919",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.87,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](790,41,942,111) H.b. 7.\n\n![text](44,181,414,254) Burman, Nils\n\n![text](44,294,942,541) Bure-ätten. Fortsatt af K. M. af Klercker till 1823. - Orig. Fol. C. W. *Originalet utlänas ej.*\n\n![text](57,494,414,630) Även MfH 466 (pos.) \" 467 (neg.)\n\n![text](40,657,748,760) ånen mikrofisk med samma nr."
+}

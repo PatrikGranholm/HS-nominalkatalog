@@ -1,0 +1,16 @@
+{
+ "id": "01-0672",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/672",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](598,44,790,113) Vp 292:1-2\n\n![text](42,154,880,221) A l m q v i s t , Carl Jonas Love (1793-1866)\n\n![text](43,274,692,328) DROTTNINGENS JUVELSMYCKE. Del I-VI.\n\n![text](42,384,898,450) Pjäshäfte Sveriges Radio TV-teatern. [Duplic.]"
+}

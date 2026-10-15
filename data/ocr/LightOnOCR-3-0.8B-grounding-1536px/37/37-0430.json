@@ -1,0 +1,16 @@
+{
+ "id": "37-0430",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](55,211,321,269) # Relation\n\n![text](55,383,964,550) Kort relation öfwer det som emellan cronan Pohlen och republiqven dersammästades ifrån nouember [1700] passerat.\n\n![text](275,603,635,670) I: V.s.33 a (nr 12)."
+}

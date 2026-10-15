@@ -1,0 +1,16 @@
+{
+ "id": "22-0001",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](257,1,794,340) START\n\n![title](16,317,938,727) 22 Ju-Karl"
+}

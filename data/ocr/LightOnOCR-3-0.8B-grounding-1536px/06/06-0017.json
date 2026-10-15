@@ -1,0 +1,16 @@
+{
+ "id": "06-0017",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,111,818,179) [B r a h e, Christina g. Tott (1609-1681)]\n\n![text](40,213,910,327) Brahe, Nils (1633-1699) amiral, amiralitetsråd, riksråd\n\n![text](40,389,951,557) Skrivelse ang. fru Barbro Margareta Banérs önskan att få byta till sig de gårdar som fallit på fru Christina Brahes lott 1688\n\n![text](97,620,392,674) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0323",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](151,284,662,357) Karaby socken, Skarab. län.\n\n![text](151,401,461,470) F.h.9. avd.122."
+}

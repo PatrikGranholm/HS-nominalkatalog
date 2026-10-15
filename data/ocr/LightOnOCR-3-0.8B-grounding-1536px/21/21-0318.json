@@ -1,0 +1,16 @@
+{
+ "id": "21-0318",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,139,818,211) [J a m e s, Henry (1843-1916)] amer. förf.\n\n![text](42,293,927,351) Leche Löfgren, Mia, Anteckningar om Henry James.\n\n![text](209,496,435,554) i: L 54:43:4"
+}

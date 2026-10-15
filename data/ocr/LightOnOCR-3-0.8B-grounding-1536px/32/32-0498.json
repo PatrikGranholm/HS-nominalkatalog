@@ -1,0 +1,16 @@
+{
+ "id": "32-0498",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,255,629,321) Nicolaus Andrea\n\n![text](27,362,948,548) nämner sig 1618 som skrivare av den hs. av Peder Swarts krönika som ur Reuterholms saml. kommit till KB och där är sign. D. 477 a."
+}

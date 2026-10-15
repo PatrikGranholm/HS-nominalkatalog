@@ -1,0 +1,16 @@
+{
+ "id": "36-0562",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](794,27,928,103) Dep.75\n\n![text](38,127,999,202) Prästföreningen, Allmänna svenska\n\n![text](40,250,999,429) Arkivhandlingar deponerade i KB 15/6 1944. Förteckning, se Handskriftsavdelningens handlingar 19/6 1944.\n\n![text](126,501,843,622) Ovanstående deposition överlämnades den 30/3 1953 till Riksarkivet."
+}

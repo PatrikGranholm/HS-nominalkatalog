@@ -1,0 +1,16 @@
+{
+ "id": "16-0040",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](833,24,964,109) N. 76.\n\n![text](44,191,438,260) Gramatica\n\n![text](44,301,490,374) Turcica.- (Latina.) -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0324",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,27,994,99) i: Vt. 128.\n\n![text](27,239,770,317) [S t i e r m a n , Andreas Antonius]\n\n![text](29,357,999,431) Verser på nyårsdagen 1739 af Joh. Fr. Fogelberg.\n\n![page_number](707,801,879,876) 44 322"
+}

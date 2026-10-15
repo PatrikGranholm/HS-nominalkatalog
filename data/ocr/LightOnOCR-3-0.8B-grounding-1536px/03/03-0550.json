@@ -1,0 +1,16 @@
+{
+ "id": "03-0550",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](61,110,564,191) [Bengtsson, Amalia]\n\n![text](58,230,947,354) Bergström, David Kristian (1858-1946) politiker, riksdagsman, envoyé\n\n![text](57,404,891,534) Fullmakt för fröken Amalia Bengtsson att i D. Bergströms namn få utkvittera boklån 1895\n\n![text](114,578,411,637) i: Autografsaml."
+}

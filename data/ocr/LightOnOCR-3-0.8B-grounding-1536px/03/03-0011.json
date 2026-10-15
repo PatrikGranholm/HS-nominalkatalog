@@ -1,0 +1,16 @@
+{
+ "id": "03-0011",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,224,657,293) Bachmansson, Anders\n\n![text](39,340,512,404) Se: Nordencrantz, A- B-"
+}

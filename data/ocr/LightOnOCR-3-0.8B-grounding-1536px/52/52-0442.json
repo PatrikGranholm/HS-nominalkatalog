@@ -1,0 +1,16 @@
+{
+ "id": "52-0442",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](150,192,281,272) Öland.\n\n![text](148,306,605,390) F.m.18 n:o 53 (a,b,c.)\n\n![page_number](696,818,868,898) 442 52"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0560",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](737,25,946,106) * D. 1069.\n\n![text](48,199,785,270) [ Carl, hertig af Södermanland ]\n\n![text](46,316,988,496) Diverse handlingar rörande hertig Carls enskilda hushållning Rosersbergs slott,m.m. mest från åren 1798-99.-"
+}

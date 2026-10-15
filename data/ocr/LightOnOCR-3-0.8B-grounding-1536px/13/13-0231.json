@@ -1,0 +1,16 @@
+{
+ "id": "13-0231",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](720,113,856,172) B 500 a\n\n![title](33,181,357,242) F a s t e b r e v\n\n![text](31,298,927,533) Fastebrev, köpe- och gåvobrev, testamenten, lagfartsbevis m.fl. handlingar från olika tider (1439-1791), mestadels på pergament, härrörande från skilda håll. Fortsättes."
+}

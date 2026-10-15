@@ -1,0 +1,16 @@
+{
+ "id": "04-0319",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](764,42,938,116) I b 20 e\n\n![text](35,154,914,232) Bergstedt, Carl Fredrik (1817-1903)\n\n![text](33,294,418,356) Mina studentminnen."
+}

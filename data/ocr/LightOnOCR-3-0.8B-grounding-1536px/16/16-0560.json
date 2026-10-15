@@ -1,0 +1,16 @@
+{
+ "id": "16-0560",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](53,100,890,169) [G u s t a f III] D 989\n\n![text](69,188,977,421) Förbön för konung Gustaf III, som på helgdagar och sabatter föredrogs i judiska synagogan i Stockholm. Hebreisk text med svensk översättning."
+}

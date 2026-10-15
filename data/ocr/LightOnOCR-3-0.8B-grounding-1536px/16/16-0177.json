@@ -1,0 +1,16 @@
+{
+ "id": "16-0177",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/177",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](24,210,462,290) [G r i i s s, Ariill]\n\n![text](27,332,964,460) Se: Matsen, G., Köpebrev ... 1530. i: Engestr. B.III.2.19.(nr 15)."
+}

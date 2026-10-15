@@ -1,0 +1,16 @@
+{
+ "id": "03-0621",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](788,46,957,122) * D.306.\n\n![text](40,227,533,290) Benzelius, Eric\n\n![text](41,337,976,457) Collegium uti Svenska historien ; De antiquitatibus Sviogothicis [1720].- Afskrift 1769.\n\n![page_number](464,827,540,954) 1"
+}

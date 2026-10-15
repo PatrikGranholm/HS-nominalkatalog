@@ -1,0 +1,16 @@
+{
+ "id": "14-0647",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/647",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](205,254,652,317) Fundbo socken, Ups.län.\n\n![text](205,361,510,431) F.m.18. n:o 28.\n\n![text](203,476,489,550) F.h.2:145-155.\n\n![text](203,589,510,663) F.1.5:6. bl.50."
+}

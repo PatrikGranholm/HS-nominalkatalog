@@ -1,0 +1,16 @@
+{
+ "id": "20-0053",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](622,51,926,121) Vp 11e:1968/69:7\n\n![text](62,131,702,199) Holberg, Ludvig (1684–1754)\n\n![text](64,247,926,391) DEN RASTLÖSE HERRN. Komedi i fem akter. Svensk version: Per Erik Wahlund.\n\n![text](64,442,998,509) Pjäshäfte Stadsteatern spelåret 1968/69. [Duplic.]"
+}

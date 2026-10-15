@@ -1,0 +1,16 @@
+{
+ "id": "28-0462",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](770,61,879,120) L 175\n\n![text](79,148,957,212) Lindhagen, Anna Emilia (1833-1880)\n\n![list](81,235,328,299)\nf. Schönmyer\n\n![text](81,411,487,470) Efterlämnade papper.\n\n![text](81,494,970,642) Se förteckning i realkatalogen (Hammer - Skjöld) \"Övriga arkivbildare\" Pärm 13"
+}

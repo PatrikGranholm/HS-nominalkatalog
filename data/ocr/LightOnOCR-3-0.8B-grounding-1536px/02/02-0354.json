@@ -1,0 +1,16 @@
+{
+ "id": "02-0354",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](751,25,901,90) * B.754\n\n![text](41,200,642,267) Arckenholtz, Johan\n\n![text](42,306,927,554) Om Sveriges närvarande tilstånd, i anseende til dess grannar och dem som det eljest kan hafva någon connexion med. - Avskr. från 1700-talet.\n\n![text](125,531,948,667) I samma band : Kammecker ,M.: Collegium uti Svenska Staterne....\n\n![image](466,829,537,948) circular black stamp with vertical white line"
+}

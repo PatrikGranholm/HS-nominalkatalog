@@ -1,13 +1,16 @@
 {
  "id": "01-0012",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/12",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 18.27,
+ "temperature": 0.0,
+ "seconds": 5.49,
  "image_size": [
   1536,
   914
  ],
- "text": "![text](50,228,835,361) Abenius, Vera Margareta (1890- banktjänsteman\n\n![text](49,403,972,478) Se: Kjellberg, K., Andliga rikedomar.1920-21.\n\n![page_number](842,523,952,594) P.92."
+ "text": "![text](50,227,835,361) A b e n i u s, Vera Margareta (1890- banktjänsteman\n\n![text](49,402,971,476) Se: Kjellberg, K., Andliga rikedomar.1920-21.\n\n![page_number](842,523,951,592) P.92."
 }

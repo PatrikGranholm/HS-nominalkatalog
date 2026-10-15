@@ -1,0 +1,16 @@
+{
+ "id": "17-0210",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](611,54,963,165) Utl. trycksaml. Jur. Ty. Kriminalr.\n\n![text](53,216,927,342) G ö n n e r , Nicolaus Thaddäus von (1764-1827) ty. jurist, statsråd\n\n![text](52,398,984,686) Motive zur Revision des Königl. baierischen Straf-Gesetz-Buches über Verbrechen und Vergehen. M.fl. kriminalrättsliga skrifter och föredrag. 1-2. Litografiskt övertryck 1820-21. Med marginal-anteckningar."
+}

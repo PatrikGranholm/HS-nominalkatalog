@@ -1,0 +1,16 @@
+{
+ "id": "42-0316",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,252,483,324) S j ö b l o m , Niklas\n\n![text](27,360,996,492) Se: Wingård, C.F.af, Brev från C- F- af W- till N- S- 1827-51. Ep. V. 23 a"
+}

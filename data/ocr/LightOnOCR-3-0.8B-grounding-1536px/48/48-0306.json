@@ -1,0 +1,16 @@
+{
+ "id": "48-0306",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,236,911,314) [Törner, C G, kamrer]\n\n![text](27,357,988,491) Se: Josephson, L., Biografier över teaterfolk. I. 43.\n\n![text](705,804,877,880) 508 87"
+}

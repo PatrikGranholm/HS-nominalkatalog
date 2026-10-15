@@ -1,0 +1,16 @@
+{
+ "id": "37-0063",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](133,91,821,148) Purgatorium Sancti Patricii Hiberniensis\n\n![text](133,196,409,262) i: Huseby 28 [A]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0154",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/154",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.73,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](44,156,922,287) Malmer, Olof (1693-1771) kammarråd, landshövding, adlad Malmerfelt\n\n![text](46,332,421,394) Se: Malmerfelt, Olof"
+}

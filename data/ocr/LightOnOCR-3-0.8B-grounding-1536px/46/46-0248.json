@@ -1,0 +1,16 @@
+{
+ "id": "46-0248",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](759,19,987,92) i: Vt. 128.\n\n![text](25,236,969,312) [S y l w e n , Olof, kontraktsprost]\n\n![text](25,354,555,422) Verser vid hans graf 1791.\n\n![text](703,803,874,879) 962 96"
+}

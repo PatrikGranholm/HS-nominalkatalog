@@ -1,0 +1,16 @@
+{
+ "id": "12-0050",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.33,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](33,23,894,92) 2. H.10c:1-62.\n\n![text](55,251,837,372) Elgenstierna, Gustaf Magnus (1871-1948)\n\n![text](59,427,935,488) Gustaf Elgenstiernas efterlämnade papper...\n\n![text](96,511,955,750) 35. Elgenstiernska familjepapper. 36. Strödda geneal. samlingar. 37. Strödda, icke genealogiska handlingar. 38. Vapenbok."
+}

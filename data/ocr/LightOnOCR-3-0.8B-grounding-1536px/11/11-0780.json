@@ -1,0 +1,16 @@
+{
+ "id": "11-0780",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/780",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](82,107,903,224) E k s t r ö m, Lars (1660-1735) hovrättsråd, adlad Adlermarck\n\n![text](85,277,461,339) Se: Adlermarck, Lars"
+}

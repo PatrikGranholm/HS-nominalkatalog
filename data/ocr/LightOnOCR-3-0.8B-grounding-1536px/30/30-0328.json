@@ -1,0 +1,16 @@
+{
+ "id": "30-0328",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,252,688,321) Marcellinus, Ammianus\n\n![text](27,372,375,432) Romersk historia.\n\n![text](66,420,988,554) Se: Melander, S.E., Övers. ... av romerska författare. Vol. 34-35. Vö. 16: 34-35."
+}

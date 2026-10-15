@@ -1,0 +1,16 @@
+{
+ "id": "06-1088",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1088",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](779,44,969,172) * A. 631. * A. 632.\n\n![text](48,167,403,229) B ö h m e , Jacob\n\n![text](49,279,927,463) Christosophia eller Vägen till evigheten... Övers. från tyskan. [ 2 ex. fr. 1741 och senare hälften av 1700-talet.]"
+}

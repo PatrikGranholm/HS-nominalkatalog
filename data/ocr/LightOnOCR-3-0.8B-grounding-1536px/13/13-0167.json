@@ -1,0 +1,16 @@
+{
+ "id": "13-0167",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/167",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,24,961,94) Vf 100 b\n\n![text](57,129,960,257) Fallström, Carl Daniel (1858–1937), författare\n\n![text](60,276,962,402) \"Små skaldestycken\". Dikter och prosastycken från ungdomsåren. 1 vol., 8:0."
+}

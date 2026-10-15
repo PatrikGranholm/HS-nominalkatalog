@@ -1,0 +1,16 @@
+{
+ "id": "03-0810",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/810",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,58,961,137) * D.240.\n\n![text](40,218,853,348) B e r c h , Carl Reinhold (1706-1777) Kansliråd.\n\n![text](40,393,940,524) Angående heraldiquen, ad protocollum 1775. - Afskr. 4:0."
+}

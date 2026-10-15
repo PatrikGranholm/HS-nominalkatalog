@@ -1,0 +1,16 @@
+{
+ "id": "05-0740",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/740",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  999
+ ],
+ "text": "![text](38,191,398,261) Borg, E G\n\n![text](38,293,998,462) Se: Finska kriget 1788-90. Handlingar röran- de... * D. 1014."
+}

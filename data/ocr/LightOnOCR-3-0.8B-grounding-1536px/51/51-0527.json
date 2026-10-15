@@ -1,0 +1,16 @@
+{
+ "id": "51-0527",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](814,12,948,94) M. 76.\n\n![text](18,240,505,309) Westerås län\n\n![text](18,352,992,481) Höjdbestämmelser inom Westerås län. Från medlet af 1800-t. Orig. 8:o. 36 bl.\n\n![footer](698,798,870,872) 929 LS"
+}

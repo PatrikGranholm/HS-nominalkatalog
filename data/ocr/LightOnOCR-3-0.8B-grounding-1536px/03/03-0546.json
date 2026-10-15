@@ -1,0 +1,16 @@
+{
+ "id": "03-0546",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/546",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](33,79,938,154) [B e n e s, Edvard (1884- ) tjeckisk statsman]\n\n![text](34,203,531,262) Benesj och Tjeckoslovakien.\n\n![text](33,319,494,377) Ahnlund, Nils, excerpter.\n\n![text](88,431,294,491) i: L 69:112"
+}

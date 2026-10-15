@@ -1,0 +1,16 @@
+{
+ "id": "28-0608",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](779,31,924,106) X. 505.\n\n![text](27,254,442,317) Linné, Carl von\n\n![text](27,364,990,603) Akademiska Föreläsningar i Upsala, öfver Gramina, Insecta, Amphibia, Vermes, Intestina, och Lithophyta & Zoophyta. Antecknade af I. Refte- lius åren 1771 och 1772. 1 bd. 4:o."
+}

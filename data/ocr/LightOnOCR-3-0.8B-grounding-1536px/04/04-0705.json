@@ -1,0 +1,16 @@
+{
+ "id": "04-0705",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,34,962,106) A. 90 a.\n\n![text](49,175,440,252) [ Birgitta ]\n\n![text](46,292,999,422) Bön till den heliga B. på tyska. \" O Du heilige Sancta Brigitta...\" 19 bl. 16:o."
+}

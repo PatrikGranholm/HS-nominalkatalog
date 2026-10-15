@@ -1,0 +1,16 @@
+{
+ "id": "26-0040",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](25,247,829,321) Lagerberg, Magnus, kammarherre\n\n![text](27,364,966,491) Se: Gustaf, prins af Vasa, Brevväxling mellan G- och M- L- 1870-77. Ep. G. 25."
+}

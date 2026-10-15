@@ -1,0 +1,16 @@
+{
+ "id": "37-0174",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](683,29,933,106) A. 972, 973.\n\n![text](27,244,999,424) R a i m u n d i i , Laurentius, Past. Turingen sis Historia liturgica ... Avskr. Fol."
+}

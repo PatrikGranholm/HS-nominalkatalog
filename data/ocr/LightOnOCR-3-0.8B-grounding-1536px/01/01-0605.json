@@ -1,0 +1,16 @@
+{
+ "id": "01-0605",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](192,195,785,270) Allhelgona socken, Österg. län.\n\n![text](192,311,540,383) F.h.7. avd.90,91."
+}

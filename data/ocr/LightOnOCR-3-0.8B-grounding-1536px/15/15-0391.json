@@ -1,0 +1,16 @@
+{
+ "id": "15-0391",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](133,106,545,156) Gerardus de Vliederhoven\n\n![text](132,215,648,272) Cordiale de quatuor novissimis\n\n![text](130,316,407,393) i: Huseby 28 [A]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0018",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](694,12,918,77) i: Vt. 128.\n\n![text](38,179,638,247) Dahl, Erik Christopherson\n\n![text](40,297,938,359) Verser af honom vid en ansökan 1772. - Fol."
+}

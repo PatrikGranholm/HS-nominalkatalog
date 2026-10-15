@@ -1,0 +1,16 @@
+{
+ "id": "20-0580",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](164,199,759,274) Hägerstads socken, Österg. län.\n\n![text](164,308,454,384) F.h.8. avd.34."
+}

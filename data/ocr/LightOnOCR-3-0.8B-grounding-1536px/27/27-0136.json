@@ -1,0 +1,16 @@
+{
+ "id": "27-0136",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  892
+ ],
+ "text": "![header](716,36,920,97) L 54:48:2:1\n\n![text](27,127,859,198) [L e c h e, Gunnar (1891-1954)] stadsarkitekt\n\n![text](27,279,541,337) Biographica: div. fotos m.m."
+}

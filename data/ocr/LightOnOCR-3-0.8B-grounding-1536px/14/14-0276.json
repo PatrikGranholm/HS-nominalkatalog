@@ -1,0 +1,16 @@
+{
+ "id": "14-0276",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  925
+ ],
+ "text": "![text](214,194,750,254) Fridene socken, Skarab.län.\n\n![text](212,299,500,370) F.h.9. avd.84."
+}

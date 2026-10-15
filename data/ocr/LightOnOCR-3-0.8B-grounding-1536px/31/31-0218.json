@@ -1,0 +1,16 @@
+{
+ "id": "31-0218",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](26,248,606,314) Messenius, Johannes\n\n![text](31,354,987,709) Theatrum nobilitatis Svecanae ... Holmie 1616. (Tryckt) med rättelser, anmärkningar och sköldemärken af Johan Peringsköld. Orig. Fol. H.24. Interfol. ex. med tillägg af Jonas Burre. Fol. H.22."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0747",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/747",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![title](77,81,474,148) Aspner, Ludvig\n\n![text](80,195,963,307) Samling av bokbindareetiketter. Alfabetiskt ordnade efter ort och bokbindare.\n\n![text](80,364,328,418) Acc. 2001/74"
+}

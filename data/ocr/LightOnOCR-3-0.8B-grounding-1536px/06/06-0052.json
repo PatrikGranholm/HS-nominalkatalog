@@ -1,0 +1,16 @@
+{
+ "id": "06-0052",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,129,662,197) B r a h e, Per (1746-1772) kapten\n\n![text](45,240,862,310) Intyg för riksrådet Göran Gyllenstierna 1767\n\n![text](101,358,397,414) i: Autografsaml."
+}

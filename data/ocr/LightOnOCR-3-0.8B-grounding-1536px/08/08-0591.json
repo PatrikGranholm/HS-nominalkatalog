@@ -1,0 +1,16 @@
+{
+ "id": "08-0591",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/591",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](735,39,981,111) i: Vt.128:1.\n\n![text](38,172,537,248) Crusells papper\n\n![text](37,288,611,359) Beskow, Crusell, Hans Järta."
+}

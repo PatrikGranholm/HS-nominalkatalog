@@ -1,0 +1,16 @@
+{
+ "id": "11-0449",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](31,128,998,227) E i c h h o r n, Christopher (1837-1889) biblioteks-amanuens\n\n![text](31,288,870,356) Utdrag ur Ole Jörgensen Richters brev 1849-63\n\n![text](88,409,385,464) i: Autografsaml."
+}

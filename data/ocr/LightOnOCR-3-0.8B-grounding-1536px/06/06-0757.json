@@ -1,0 +1,16 @@
+{
+ "id": "06-0757",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/757",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](739,39,925,109) I.d. 2 a.\n\n![text](46,157,922,282) Brödraförsamlingen i Stockholm.\n\n![text](44,289,987,472) Åtskilliga medlemmar av denna finnas antecknade i G.G.Dahlcronas stambok från slutet af 1700-talet."
+}

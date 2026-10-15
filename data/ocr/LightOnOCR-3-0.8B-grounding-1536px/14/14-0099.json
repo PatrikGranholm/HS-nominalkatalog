@@ -1,0 +1,16 @@
+{
+ "id": "14-0099",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.68,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](57,10,105,75) 1.\n\n![text](42,166,655,237) [ Frankrike, Resor ]\n\n![text](40,281,962,403) Se: Alströmer, J.: Resa i England. - Resejournal i Frankrike 1723. - = M. 218.\n\n![text](61,422,924,543) \": Anckarström, J.J.: Anteckningsbok ... på 1740-talet. - = I.a.15.\n\n![text](61,564,981,681) \": Berzelius, J.J.: Resejournal .... 1818-19.- = M. 224.\n\n![text](759,727,918,794) (Forts.)\n\n![image](464,827,537,944) black circle with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0241",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](737,25,964,96) I.h. 27,28.\n\n![text](41,201,498,264) Horn, Johan Gustaf\n\n![text](44,317,924,441) Grefve Arvid Horns historia.1-2. Renskrift söndertagen för tryckning 1852.- Fol.\n\n![text](246,466,796,527) Renskrift.1-2.- 2-Vol. Fol."
+}

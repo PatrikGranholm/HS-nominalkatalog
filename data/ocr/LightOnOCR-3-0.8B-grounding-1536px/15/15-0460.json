@@ -1,0 +1,16 @@
+{
+ "id": "15-0460",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](555,52,874,127) Vp 11d:1967/68:81\n\n![text](73,165,853,284) G h e l d e r o d e, Michel de (1898-1962) belg. förf.\n\n![text](74,340,669,399) Röd magi. Övers.: Jan Johansson.\n\n![text](75,494,896,562) Pjäshäfte Dramaten spelåret 1967/68. [Dupl.]"
+}

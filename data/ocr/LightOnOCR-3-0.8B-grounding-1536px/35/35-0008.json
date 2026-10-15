@@ -1,0 +1,16 @@
+{
+ "id": "35-0008",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,170,825,234) Pahtawaara Norrbotten\n\n![text](42,284,968,474) Se Busch, J.A.W., Profilkarta öfver den räta linien mellan Pahtawaara och Taipala... 1843. x. 338."
+}

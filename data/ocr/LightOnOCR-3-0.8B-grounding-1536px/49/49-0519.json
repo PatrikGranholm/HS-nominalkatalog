@@ -1,0 +1,16 @@
+{
+ "id": "49-0519",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](148,193,642,271) Varvs socken, Österg. län.\n\n![text](148,307,418,383) F.m.30 bl.39.\n\n![text](705,800,879,875) 49 543"
+}

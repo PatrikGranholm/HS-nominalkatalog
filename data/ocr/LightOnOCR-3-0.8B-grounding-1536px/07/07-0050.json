@@ -1,0 +1,16 @@
+{
+ "id": "07-0050",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.29,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](55,214,260,271) Cameen,\n\n![header](698,207,807,266) kapten\n\n![text](53,374,942,554) En swänsk vers giord öfwer himmels tecknet [i Dorpat 1701 15/3] af capit:n Cameen. [Förf. trol. Svante Cameen, f. 1669, d. 1703, premiärkapt. vid Dalreg.]\n\n![text](274,598,600,665) I: D. 151, s. 447."
+}

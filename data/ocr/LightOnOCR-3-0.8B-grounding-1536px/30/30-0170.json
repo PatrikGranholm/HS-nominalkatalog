@@ -1,0 +1,16 @@
+{
+ "id": "30-0170",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,254,562,322) Malmstedt, Magnus\n\n![text](27,371,930,494) \"Professor Malmstedts sista wisa\", skrifven på hans dödsdag.\n\n![text](87,484,990,666) Se: pag. 336 i: \"Evangelii och Christendomens Hemlighet ...\", 1 vol. 4:o, mörkbrunt, ngt skadadt hlfr.bd. A. 460."
+}

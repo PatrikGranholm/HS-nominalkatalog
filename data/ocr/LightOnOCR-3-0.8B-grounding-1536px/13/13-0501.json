@@ -1,0 +1,16 @@
+{
+ "id": "13-0501",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.66,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](69,166,942,274) F j æ s t a d, Gustaf Adolf Christensen (1868-1948) konstnär\n\n![text](74,337,351,394) 1 odat. autograf\n\n![text](157,449,419,570) i: acc. 1987/10 [L]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0163",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](54,135,912,244) B r a u n, Samuel (1704-1758) kammarråd, adlad Braunerhjelm\n\n![text](56,304,502,360) Se: Braunerhjelm, Samuel"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0407",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.06,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](750,42,889,106) S 160 b\n\n![text](38,150,784,269) Blomdahl, Karl-Birger (1916-1968) tonsättare\n\n![text](37,326,988,446) Danssvit nr 2. För klarinett, violoncell och slaginstrument. Partitur.\n\n![text](40,466,914,536) [Öga, Sömn i Dröm. Koreografi: Birgit Åkesson.]\n\n![text](35,741,170,814) 1973/28\n\n![text](583,649,999,906) [Huvudparten av Blomdahls manuskript finns i Musikbibl., Sveriges Radio.]"
+}

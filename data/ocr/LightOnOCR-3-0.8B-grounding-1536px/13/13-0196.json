@@ -1,0 +1,16 @@
+{
+ "id": "13-0196",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](41,164,311,237) [ Falun ]\n\n![text](40,281,961,347) Se: Fahlman, N.S.: Oratio. 1667. - = M. 79.\n\n![text](60,366,961,564) \": Hedenblad, P.: Om stadsrättigheten i F-... i: [Lillienberg]: Lilljenbergiana. 4. = I.1.12."
+}

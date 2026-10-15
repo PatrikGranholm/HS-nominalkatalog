@@ -1,0 +1,16 @@
+{
+ "id": "03-0717",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,217,701,282) Benzelsjerna, Gustaf\n\n![text](27,334,979,461) Afhandling i svenska historien vid unionstiden. (def.)\n\n![text](148,500,675,572) Engestr. B.III.2.3.(nr 1)."
+}

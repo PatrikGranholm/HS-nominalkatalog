@@ -1,0 +1,16 @@
+{
+ "id": "06-0136",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](88,130,855,260) B r a n t i n g, Karl Hjalmar (1860-1925) publicist, politiker\n\n![text](92,310,633,372) Strindberg fäld. 3 bl., 1884.\n\n![text](129,421,358,490) Sg KB 74/129"
+}

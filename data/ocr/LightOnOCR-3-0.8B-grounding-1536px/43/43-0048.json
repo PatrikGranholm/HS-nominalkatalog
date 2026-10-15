@@ -1,0 +1,16 @@
+{
+ "id": "43-0048",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](157,197,426,266) Smedby kyrka.\n\n![text](157,311,342,376) Gravsten.\n\n![text](153,416,464,491) F.b. 22. sid. 43.\n\n![text](701,800,872,881) 43 047"
+}

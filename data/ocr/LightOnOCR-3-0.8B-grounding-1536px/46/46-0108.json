@@ -1,0 +1,16 @@
+{
+ "id": "46-0108",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](177,254,688,324) Svedjesta. (\"Svijestadh\")\n\n![text](177,368,868,441) Se: Västra Ryd. F.b.3. Bl.174–175.\n\n![text](705,799,875,875) 46 107"
+}

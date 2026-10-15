@@ -1,0 +1,16 @@
+{
+ "id": "01-0539",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](822,58,953,129) Vp. 244\n\n![text](48,224,968,296) Alboize, Lafont, Ch. & Sauvage, E.\n\n![text](48,339,999,400) Tornet i Ferrara. Skådespel i 4 akter. Öfvers.\n\n![text](48,397,294,461) Fol. 36 bl."
+}

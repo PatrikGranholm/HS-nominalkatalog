@@ -1,0 +1,16 @@
+{
+ "id": "12-0581",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](777,11,968,90) * Fm. 31.\n\n![text](48,136,603,202) Espman, Caspar Magnus\n\n![text](48,247,903,370) Herrestad Härads Minningsmärken uti Skåne. Landskrona 1753. -"
+}

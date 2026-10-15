@@ -1,0 +1,16 @@
+{
+ "id": "05-0854",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/854",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,190,353,257) Botvidus\n\n![text](40,304,753,372) Epitaphia. Förslag till inskrifter.\n\n![text](161,361,959,536) i: Aschaneus, M.: Collectanea et connectio, 1629. - 1 Vol. Fol. Ant. Ark. F.b.2.-"
+}

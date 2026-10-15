@@ -1,0 +1,16 @@
+{
+ "id": "09-0237",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](740,0,905,135) V.t. 104.\n\n![text](24,224,496,292) Dahlström, Olof\n\n![text](24,393,907,514) Till Hans Majestät Konungen, d. 1. November 1800. 1 häfte, 4:0."
+}

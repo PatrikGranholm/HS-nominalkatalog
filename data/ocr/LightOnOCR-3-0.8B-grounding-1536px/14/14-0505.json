@@ -1,0 +1,16 @@
+{
+ "id": "14-0505",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](209,254,720,322) Frösve socken, Skarab.län.\n\n![text](206,362,494,437) F.h.9. avd.34."
+}

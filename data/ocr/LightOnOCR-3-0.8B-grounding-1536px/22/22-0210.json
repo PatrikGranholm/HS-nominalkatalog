@@ -1,0 +1,16 @@
+{
+ "id": "22-0210",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](775,31,944,106) Vp. 255.\n\n![text](47,197,400,261) Kalidasas\n\n![text](47,314,944,496) Urvasi eller Hjeltekraftens lön. Romantiskt skådespel i fem akter. Öfversättning från Sanskrit af C.J.Blomberg.- Häft 1. 8:0."
+}

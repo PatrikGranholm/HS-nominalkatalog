@@ -1,0 +1,16 @@
+{
+ "id": "40-0224",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](800,17,951,95) Vs. 80.\n\n![text](29,252,324,320) \"Samling\n\n![text](27,351,992,599) af visor och strödda vers. D. 19 Octob. 1794.\" Omväxlande svenska, franska o. eng. poemer. Afskrifter fr. senare delen af 1700-talet. 4:o. 44 bl. (Skänkt af fru H. Egges sterbhus.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0073",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,18,927,109) $\\times$ B. 470.\n\n![title](25,247,483,316) Sahlgren, Eric\n\n![text](25,362,999,657) Handlingar i revisionssaken mellan advokatfiskalen i Svea hovrätt Pehr Rangel å ämbetets vägnar för Ryds prästebohl och borgaren i Norad stad Johan Bulich å sin avledne svärfaders kyrkoherdens Eric Sahlgrens sterbhus vägnar."
+}

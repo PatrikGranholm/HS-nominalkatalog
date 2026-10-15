@@ -1,0 +1,16 @@
+{
+ "id": "51-0397",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](160,194,411,266) Wåla socken.\n\n![text](160,306,429,377) Se: Östrvåla.\n\n![text](696,800,868,877) 51 396"
+}

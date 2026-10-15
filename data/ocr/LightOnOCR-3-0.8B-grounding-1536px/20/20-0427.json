@@ -1,0 +1,16 @@
+{
+ "id": "20-0427",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](161,229,792,296) Husby-Sjutolfts socken, Ups.län.\n\n![text](161,337,348,406) F.h.4:IV."
+}

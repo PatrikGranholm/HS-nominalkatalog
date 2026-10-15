@@ -1,0 +1,16 @@
+{
+ "id": "02-0149",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](688,38,983,112) Ep. A 9 b:1-2.\n\n![text](34,210,903,287) Angered - Strandberg, Hilma\n\n![text](31,319,920,447) Brev till och från Hilma Angered-Strandberg m.m. 2 pf 4:0."
+}

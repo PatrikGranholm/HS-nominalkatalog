@@ -1,0 +1,16 @@
+{
+ "id": "01-0732",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/732",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![page_number](769,54,880,117) L 175\n\n![text](77,137,964,288) A l m q u i s t, Torsten Carl Gustaf (1924- ) Pol mag\n\n![text](81,387,488,447) Efterlämnade papper.\n\n![text](82,474,698,530) Se förteckning i realkatalogen\n\n![text](84,557,679,617) \"Övriga arkivbildare\" Pärm 13"
+}

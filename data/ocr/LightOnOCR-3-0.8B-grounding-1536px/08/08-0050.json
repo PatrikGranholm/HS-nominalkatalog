@@ -1,0 +1,16 @@
+{
+ "id": "08-0050",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](58,128,637,202) [Clason, Hans, bokhållare]\n\n![text](57,249,914,368) De la Gardie, Magnus Gabriel (1622-1686) rikskansler, riksdrots, pres. i Svea hovrätt\n\n![text](56,424,914,539) Kvitto på pengar utbetalade av bokhållare Hans Clason till Anders Larsson, 1676\n\n![text](114,596,411,652) i: Autografsaml."
+}

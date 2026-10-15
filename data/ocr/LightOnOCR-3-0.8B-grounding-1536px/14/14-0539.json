@@ -1,0 +1,16 @@
+{
+ "id": "14-0539",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](62,181,696,314) [Funck, Alexander (1716-1797)] friherre, bergsråd\n\n![text](62,353,896,421) Bröllopsgratulation av Josef Israelsson 1756.\n\n![text](120,482,327,540) i: L 70:2:2"
+}

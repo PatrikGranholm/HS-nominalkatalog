@@ -1,0 +1,16 @@
+{
+ "id": "20-0684",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/684",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,192,153,267) H ö g\n\n![text](44,304,942,450) \"Masseboken från Hög\" finnes numera i foto-statisk kopia i Upsala U-B. -"
+}

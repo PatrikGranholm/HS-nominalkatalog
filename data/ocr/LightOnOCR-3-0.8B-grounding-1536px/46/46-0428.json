@@ -1,0 +1,16 @@
+{
+ "id": "46-0428",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,244,464,319) Söderköping\n\n![text](27,361,985,481) Se: Austronius, J.P-n : S- stads beskaffenhet [1682]. Orig. 4:o. M. 91.\n\n![text](27,477,861,596) \" : Block, G.: Sörköpingz stadz beskrifn. Engestr. B.VIII.2.6.\n\n![text](27,590,983,711) \" : Cedemark, J.: En kort description och beskrifn. om S- M. 92.\n\n![page_number](711,797,883,874) 92b 9b"
+}

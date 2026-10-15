@@ -1,0 +1,16 @@
+{
+ "id": "52-0187",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](738,12,950,92) i: U. 86.\n\n![title](18,224,503,312) Åbo domkyrka\n\n![text](20,347,999,475) Register på de acter, som finnas i Åbo domkyrkas svartbok. Af C. F. Mennander. 1 häfte folio.\n\n![page_number](698,814,872,891) 52 187"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0516",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](803,27,952,109) x. 382.\n\n![text](28,250,711,317) Reuterholm-Liwin\n\n![text](29,363,999,541) Samling af Blandade ämnen Hörande till Hushålls-Wettenskapen. Första delen. Handstil från 1500-talet. 1 bd. 4:0."
+}

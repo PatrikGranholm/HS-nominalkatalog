@@ -1,0 +1,16 @@
+{
+ "id": "21-0120",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![page_number](795,71,896,138) A 781\n\n![text](57,161,437,221) I n g l i s , Esther\n\n![text](55,241,935,303) Les Pseavmes de David. Escrit par Esther Inglis\n\n![text](57,327,431,387) le XV de Sept: 1612."
+}

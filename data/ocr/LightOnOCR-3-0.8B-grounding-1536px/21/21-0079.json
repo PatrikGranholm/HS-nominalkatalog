@@ -1,0 +1,16 @@
+{
+ "id": "21-0079",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](48,195,642,264) I l l e r , Jacob , Skrivare\n\n![text](46,311,416,379) Skrev = B. 121 b."
+}

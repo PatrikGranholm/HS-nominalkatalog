@@ -1,0 +1,16 @@
+{
+ "id": "22-0215",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.52,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,222,382,292) Kalleboda\n\n![text](68,340,351,401) Se: Bredesund."
+}

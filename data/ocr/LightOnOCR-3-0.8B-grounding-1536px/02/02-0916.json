@@ -1,0 +1,16 @@
+{
+ "id": "02-0916",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/916",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](759,46,948,116) * D. 594.\n\n![title](48,158,729,222) Aff sä i e l s e s k r i f f t\n\n![text](48,271,999,515) uthi hvilken sanfärdelig warder tillkänna giffvit, for hwadh lagliga rättmätige och skälige orsakers skull Sweriges rijkes ständer haffve affsatt konung Sigismundum... Tryckt... 1505."
+}

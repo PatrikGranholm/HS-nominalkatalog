@@ -1,0 +1,16 @@
+{
+ "id": "40-0406",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,244,722,312) Schagerström, Johan O.\n\n![text](27,357,999,481) Se: Bellman, Carl Michael, Skrifter, dels afskr. af J.O.S-. 1 vol. 4:o. Vf. 14."
+}

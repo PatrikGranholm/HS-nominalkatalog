@@ -1,0 +1,16 @@
+{
+ "id": "51-0052",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,245,438,312) Wirenius, S.\n\n![text](27,350,966,484) Se: Predikningar, Tre, 1690, 1695 och 1724. A. 640.\n\n![text](700,796,872,874) LSO LS"
+}

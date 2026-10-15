@@ -1,0 +1,16 @@
+{
+ "id": "44-0481",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/481",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,251,381,313) Stockholm\n\n![text](25,366,270,427) Kungsholmen.\n\n![text](64,474,931,594) Se: Biörn, A., Een kort relation om kongzholmen. Rålamb. 4:o N:o 144,166.\n\n![text](709,801,880,874) 44 478"
+}

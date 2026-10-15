@@ -1,0 +1,16 @@
+{
+ "id": "04-0100",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,25,918,95) B.502.\n\n![text](40,192,597,261) Bergfalk, Pehr Erik\n\n![text](40,306,713,377) Föreläsningar över politirätten."
+}

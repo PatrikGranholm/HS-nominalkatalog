@@ -1,0 +1,16 @@
+{
+ "id": "42-0070",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](155,292,324,361) Sigtuna.\n\n![text](153,399,933,581) Brev från rektorn i Uppsala skola till pastorn i Sigtuna.\n\n![text](151,625,460,694) F.b.3. sid.189."
+}

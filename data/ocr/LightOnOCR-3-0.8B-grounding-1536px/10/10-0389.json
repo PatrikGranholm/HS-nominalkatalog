@@ -1,0 +1,16 @@
+{
+ "id": "10-0389",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](720,25,877,84) Ia 21 a\n\n![text](39,137,396,193) D ü r e r, Albrecht\n\n![text](39,251,949,362) Alberti Dureri Noriberg. German. Icones sacrae in historiam salutis humanae ...\n\n![text](38,364,318,419) U.o. 1604. 4:o.\n\n![text](39,420,912,534) (Interfolierat album som använts som stambok av J. Arnoldi.)"
+}

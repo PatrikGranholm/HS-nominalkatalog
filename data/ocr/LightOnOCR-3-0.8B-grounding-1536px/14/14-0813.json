@@ -1,0 +1,16 @@
+{
+ "id": "14-0813",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/813",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](37,90,476,173) Förteckning\n\n![text](38,207,937,337) öfwer qvarteren och egendomarne i Stockholms stad och dess förstäder 1782 d.28 novemberis.\n\n![text](566,379,875,452) i: Fm 18 (nr 3)"
+}

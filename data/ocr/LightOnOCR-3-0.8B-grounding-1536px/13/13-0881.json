@@ -1,0 +1,16 @@
+{
+ "id": "13-0881",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/881",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](41,174,440,244) Forslind, C\n\n![text](42,279,990,360) Se: Järta, H.: Brev till C- F- ... = Ep. J. 8."
+}

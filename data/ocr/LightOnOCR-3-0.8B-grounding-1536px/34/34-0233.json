@@ -1,0 +1,16 @@
+{
+ "id": "34-0233",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](740,23,994,103) M. 287: 1-2.\n\n![text](31,249,407,314) O s b e c k , Pehr\n\n![text](29,357,929,484) Dagbok öfver en Ostindisk resa åren 1750-52. Del 1-2. Orig. Smal fol."
+}

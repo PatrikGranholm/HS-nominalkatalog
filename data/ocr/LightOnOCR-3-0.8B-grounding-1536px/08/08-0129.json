@@ -1,0 +1,17 @@
+{
+ "id": "08-0129",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/129",
+ "engine": "lightonocr",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "NVIDIA GeForce RTX 3060",
+ "workers": 1,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1280,
+  746
+ ],
+ "fallback_side": 1280,
+ "text": "![header](809,29,956,99) S. 248.\n\n![text](43,157,393,220) Cohen, Jules\n\n![text](40,257,934,439) Marche triomphale, dédiée à S.M. le Roi de Suède et Norvège... Partitur full orkester. - 1 Vol. Stor-4:0."
+}

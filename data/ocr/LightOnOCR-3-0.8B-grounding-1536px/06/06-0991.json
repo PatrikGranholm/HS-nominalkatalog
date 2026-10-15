@@ -1,0 +1,16 @@
+{
+ "id": "06-0991",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/991",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](62,113,925,178) B å å t, Carl Gabriel (1650-1698) landshövding\n\n![text](63,217,274,277) Kvitto 1693\n\n![text](122,336,419,390) i: Autografsaml."
+}

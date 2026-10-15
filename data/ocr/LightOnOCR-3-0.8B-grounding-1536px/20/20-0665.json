@@ -1,0 +1,16 @@
+{
+ "id": "20-0665",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/665",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](24,216,339,282) H a r o l d e r\n\n![text](24,327,988,508) De officio heraldorum brevis quædam commonefac- tio ad Reg. M:is Dni mei clementissimi, bene- placitum conscripta (1563).\n\n![text](166,547,999,679) Engestr. B.I.1.1.(nr 10) & B.I.1.2. (nr 63)."
+}

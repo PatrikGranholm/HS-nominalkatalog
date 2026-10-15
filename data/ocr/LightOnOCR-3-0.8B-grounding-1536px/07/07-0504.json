@@ -1,0 +1,16 @@
+{
+ "id": "07-0504",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](50,133,927,202) Cederstedt, Jonas (1659-1730) bergsråd\n\n![text](51,248,295,310) Autograf 1712\n\n![text](108,367,405,422) i: Autografsaml."
+}

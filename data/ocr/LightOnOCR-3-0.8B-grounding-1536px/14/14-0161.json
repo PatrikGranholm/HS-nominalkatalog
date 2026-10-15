@@ -1,0 +1,16 @@
+{
+ "id": "14-0161",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](699,40,909,103) i: L.16:4c\n\n![text](42,237,944,311) F r e d i n, [Nils] Edvard (1857–1889) förf.\n\n![text](44,357,985,480) Republikanerne. Efter Johan S.Welhaven. – Dat. Hanebo, 5 okt.1887. – 8:o. 5 bl.– Egenh."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0597",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](40,181,471,247) Bromell, M v.\n\n![text](42,297,942,474) Anatomiskt kollegium. 1717.- Smnb.m. Neuman, M.: Chirurgia framställd i frågor och svar. - X. 36."
+}

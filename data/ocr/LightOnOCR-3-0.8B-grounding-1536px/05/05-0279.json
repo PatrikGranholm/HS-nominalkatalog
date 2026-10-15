@@ -1,0 +1,16 @@
+{
+ "id": "05-0279",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/279",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](794,68,959,135) I.b. 48.\n\n![text](43,170,775,251) [ Björnståhl, Jacob Jonas]\n\n![text](42,281,999,590) Bref och handlingar rörande J- J- B. (Bref till B.1775-78 från C.C.Gjörwell; Bref från B.1773-79, jämte åtskilliga bref till G. rörande B-s angelägenheter, Strödda handlingar, bref m. m. rörande B-.) - Orig. och afskr. 4:0."
+}

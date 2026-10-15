@@ -1,0 +1,16 @@
+{
+ "id": "06-0518",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](766,58,933,128) * D.102.\n\n![text](37,179,514,244) Broeman, N R\n\n![text](37,290,979,469) Strödda anteckningar rörande främmande länders historia och geografi (ur tryckta källor). - 4:0."
+}

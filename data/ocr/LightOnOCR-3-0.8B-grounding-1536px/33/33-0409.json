@@ -1,0 +1,16 @@
+{
+ "id": "33-0409",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](705,27,914,90) Is 11:14 d\n\n![text](38,137,559,254) N y b o m, Johan (1815-1889) skald\n\n![text](40,311,932,433) Visa (\"egenhändigt och i fyllan skrifven\" enligt anteckning av Henrik B. Reinholdson), 1839\n\n![image](467,807,539,930) black circle with vertical white line inside"
+}

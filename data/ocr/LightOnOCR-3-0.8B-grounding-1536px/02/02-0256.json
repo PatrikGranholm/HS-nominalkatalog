@@ -1,0 +1,16 @@
+{
+ "id": "02-0256",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](787,15,942,84) * D.562\n\n![text](37,184,514,252) Anteckningar\n\n![text](39,290,985,424) Orig. anteckn. om syner och merckel. händelser 1585, 1594."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0662",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](40,131,985,244) C e r v i n, Frans (1705-1789) justitieborgmästare, politiker\n\n![text](38,296,967,372) Förpassning för stadsbetjänten Petter Räfberg 1765\n\n![text](94,412,391,470) i: Autografaml."
+}

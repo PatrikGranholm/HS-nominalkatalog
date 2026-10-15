@@ -1,0 +1,16 @@
+{
+ "id": "51-0001",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](0,0,842,637) START 51 Vim-Vö\n\n![text](696,804,868,880) 51 000"
+}

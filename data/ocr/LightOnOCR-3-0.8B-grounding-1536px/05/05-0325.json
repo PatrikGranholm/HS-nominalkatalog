@@ -1,0 +1,16 @@
+{
+ "id": "05-0325",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.78,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](39,164,352,236) Blekinge\n\n![text](42,277,451,351) Samlingar. - Fol.\n\n![text](183,390,612,462) = Engestr. B.IX.1.27."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0422",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](51,122,661,201) [Hagelbergh, Lars, kock]\n\n![text](48,239,880,366) Bielke, Carl Gustaf (1683-1754) generalmajor, landshövding, pres. i statskontoret\n\n![text](46,412,957,587) Anhållan om resepass för sig, kammartjänare Peter Kistner, kocken Lars Hagelbergh och lakejen Jöran Herenbergh 1724\n\n![text](102,642,398,698) i: Autografsaml."
+}

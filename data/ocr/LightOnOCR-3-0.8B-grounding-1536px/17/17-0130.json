@@ -1,0 +1,16 @@
+{
+ "id": "17-0130",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](48,171,444,242) Gyltha, Georg\n\n![text](48,277,985,464) Georgius Gyltha Suecus literae D:no Clementi Johannis Seren. Reg. Maiestati a Secretis. Dat. Lubecae 17 Oct. 1542. - Orig.\n\n![text](191,506,775,580) = Engestr. B.IV.1.6. (nr 35)."
+}

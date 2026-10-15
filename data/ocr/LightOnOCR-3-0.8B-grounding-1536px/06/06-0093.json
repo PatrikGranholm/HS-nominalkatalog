@@ -1,0 +1,16 @@
+{
+ "id": "06-0093",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,111,687,174) [B r a n d e r, Petter, bokbindare]\n\n![text](37,217,833,336) Edenhjelm, Gillis (1778-1862) generalmajor, landshövding\n\n![text](37,392,869,505) Resepass för bokbindaren Petter Brander 1797, undertecknat av bl.a. G. Edenhjelm\n\n![text](94,568,390,621) i: Autografsaml.\n\n![image](462,809,534,933) black circular stamp with vertical white line"
+}

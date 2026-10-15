@@ -1,0 +1,16 @@
+{
+ "id": "42-0002",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](681,29,911,94) L.33:8 a-c.\n\n![text](48,252,959,376) S i b e r g, Maria Brata (Betty), f. Carlander (1810-96)\n\n![text](51,421,933,490) [Anteckningsbok]. Tillhörig M- B- C-. 1831."
+}

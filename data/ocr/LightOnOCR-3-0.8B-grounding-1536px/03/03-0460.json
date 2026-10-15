@@ -1,0 +1,16 @@
+{
+ "id": "03-0460",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](774,29,902,101) Vf.38.\n\n![text](38,190,614,254) Bellman, Carl Michael\n\n![text](38,303,999,538) Originalteckningar af B-, 2 st., jämte text, bestående af 2 bref egenhändigt skrifna af B.till \"min gunstiga Fru\" (Elisab.Westman), dat.31/8 o. 7/9 1793. - Folioportf."
+}

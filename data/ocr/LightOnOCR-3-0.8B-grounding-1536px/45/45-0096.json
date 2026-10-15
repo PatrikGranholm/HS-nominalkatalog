@@ -1,0 +1,16 @@
+{
+ "id": "45-0096",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](731,57,957,122) SgKB 96/20 pf\n\n![text](51,125,514,186) S t r i n d b e r g, August\n\n![text](51,256,685,318) Bland franska bönder. Tredje avd. p.5\n\n![text](51,344,819,403) Kopiebokskopia, 1 bl. motsv. SV 23 s. 165-166\n\n![page_number](704,804,875,881) 560 Sb"
+}

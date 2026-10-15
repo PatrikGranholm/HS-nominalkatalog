@@ -1,0 +1,16 @@
+{
+ "id": "33-0437",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](24,224,342,297) Nyköping\n\n![text](26,340,992,575) Se: Lithman, L.G., Anteckningar om Nyköpings stad, slott, kyrkor och kyrkogårdar med inventarier (afskr. af grafvårdars inskrifter o.d.) M. 68."
+}

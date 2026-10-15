@@ -1,0 +1,16 @@
+{
+ "id": "07-0414",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](774,38,939,104) I.s. 10.\n\n![text](40,166,639,232) Cederborgh, Fredrik\n\n![text](38,280,960,461) Kontrakt mellan C. och Georg Scheutz ang. utgivandet av tidningen Anmärkaren, dat. Sthlmden 21 okt. 1819."
+}

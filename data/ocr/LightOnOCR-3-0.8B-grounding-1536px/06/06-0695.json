@@ -1,0 +1,16 @@
+{
+ "id": "06-0695",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/695",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](196,258,729,323) Brunnbysocken, Malmöh.län.\n\n![text](196,364,648,436) F.1.9:4. avd.II bl.11."
+}

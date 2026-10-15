@@ -1,0 +1,16 @@
+{
+ "id": "06-0228",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](577,42,903,120) Vp 11d:1967/68:76\n\n![text](77,160,675,284) B r e c h t, Bertolt (1898-1956) ty. förf.\n\n![text](80,340,879,453) Informatorn efter J.M.R. Lenz' Informatorn. Övers.: Per Erik Wahlund.\n\n![text](77,560,901,637) Pjäshäfte Dramaten spelåret 1967/68. [Dupl.]"
+}

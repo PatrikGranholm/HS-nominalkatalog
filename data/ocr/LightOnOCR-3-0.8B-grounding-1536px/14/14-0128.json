@@ -1,0 +1,16 @@
+{
+ "id": "14-0128",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,156,917,221) F r e d e n h e i m , Carl Fredrik (övers.)\n\n![text](44,269,941,387) Se: Tessin, N.: Drottn. Kristinas samlingar i Rom 1688.- = S. 3."
+}

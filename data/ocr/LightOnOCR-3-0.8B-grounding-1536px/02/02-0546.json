@@ -1,0 +1,16 @@
+{
+ "id": "02-0546",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/546",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,49,964,127) * D.116.\n\n![text](42,229,559,292) Arrhenius, Jacob\n\n![text](42,341,982,406) Notitia quatuor monarchiarum, tradita... 1690.\n\n![text](127,404,251,464) - 4:0."
+}

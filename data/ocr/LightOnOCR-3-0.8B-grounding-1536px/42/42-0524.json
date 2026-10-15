@@ -1,0 +1,16 @@
+{
+ "id": "42-0524",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](26,190,136,254) Sko\n\n![text](27,303,999,651) Se: Celse, Magnus v.: Monasterium S- M.60. \" : \" : Samlingar t. en beskrifn. \" : Drysenius, I.M. : Et grönskande Skougbolandh i: Tilas, D.: Sv. topogr.Saml. 4:o.2. M.23:2 \" : Nyreen, C., Sko-Kloster. i: Tilas, D.: Sv. topogr.Saml.2. M.23:2\n\n![image](464,831,533,948) black circular stamp with vertical white stripe"
+}

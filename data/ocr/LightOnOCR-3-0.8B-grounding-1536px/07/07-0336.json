@@ -1,0 +1,16 @@
+{
+ "id": "07-0336",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](816,107,954,167) U 253 a\n\n![title](75,224,400,283) Catalogue\n\n![text](74,335,972,560) de la Musique de Son Altesse Royalle Monseigne [ur] le Prince Charle par alfabet. 1 vol. 8:o. Katalog och utl.journal över hertig Carls musikbibliotek."
+}

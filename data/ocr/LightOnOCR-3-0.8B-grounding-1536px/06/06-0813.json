@@ -1,0 +1,16 @@
+{
+ "id": "06-0813",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/813",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](61,106,709,177) [B u n g e, Carl Jacob (1720-1733)]\n\n![text](58,220,725,284) Bunge, Henrik (1672-1737) statssekr.\n\n![text](56,336,986,569) Anhållan om resepass för sig, sönerna Henrik Bunge och Carl Jacob Bunge, informatorn Joachim Jacob Pommeresche, skrivaren Anders Rüdman och drängen Christian Heitmüller 1729\n\n![text](114,627,409,679) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0278",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/278",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](40,170,679,232) Comenius, Johannes Amos\n\n![text](40,274,964,401) Se: De Geer, L.: Brev till L. de Geer från och om J- A- C- 1641-49. - = Ep.D. 6."
+}

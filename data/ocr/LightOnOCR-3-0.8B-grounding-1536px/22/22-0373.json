@@ -1,0 +1,16 @@
+{
+ "id": "22-0373",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](31,86,803,160) [K a r l I X (1550-1611) svensk konung]\n\n![text](29,207,488,269) Ahnlund, Nils, excerpter.\n\n![text](83,321,289,383) i: L 69:119"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0099",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](14,42,121,109) 1768.\n\n![header](816,52,964,129) Vs. 66.\n\n![text](22,227,255,290) Visbok\n\n![text](22,334,988,520) af 68 visor, med alphab. register. Afskrifne af N[esche]r a:o 1768. 4:o. Vb. (f.d. Neschers saml. N:o 208, 4:o).\n\n![text](703,793,875,869) 860 LS"
+}

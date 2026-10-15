@@ -1,0 +1,16 @@
+{
+ "id": "27-0200",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](22,234,525,307) Legenda aurea\n\n![text](24,350,515,419) Se: Jacobus de Voragine."
+}

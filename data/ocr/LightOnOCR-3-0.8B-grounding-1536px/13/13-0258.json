@@ -1,0 +1,16 @@
+{
+ "id": "13-0258",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](64,112,792,233) Faxén, Christina Ulrica (1840-1921) g. Wenngren\n\n![text](66,281,961,407) Betyg för Christina Faxén, underskrivet av Johan Carl Silliander och Ch Ch Granell, 1854\n\n![text](124,455,474,512) i: Biographicasaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0905",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/905",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,184,479,254) Burgendsijk\n\n![text](46,301,491,364) Institutiones logicas.\n\n![text](44,357,979,477) Se: Kyper, A.: Annotata ad inst...Burgersdici. i: P.81."
+}

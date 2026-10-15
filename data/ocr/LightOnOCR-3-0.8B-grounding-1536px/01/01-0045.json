@@ -1,13 +1,16 @@
 {
  "id": "01-0045",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/45",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 52.56,
+ "temperature": 0.0,
+ "seconds": 3.48,
  "image_size": [
   1536,
   908
  ],
- "text": "![header](751,54,923,117) X.43:1-8\n\n![text](39,221,774,288) A c r e l , Johan Gustaf (1741-1801)\n\n![text](39,336,938,460) Pathologia specialis. 1:1-7, 2:1-4, = 8 Vol., 4:o, 1798, tillhörande St.Westman."
+ "text": "![header](751,53,922,116) X.43:1-8\n\n![text](39,220,773,287) A c r e l , Johan Gustaf (1741-1801)\n\n![text](39,336,938,460) Pathologia specialis. 1:1-7, 2:1-4,= 8 Vol., 4:o, 1798, tillhörande St.Westman."
 }

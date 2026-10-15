@@ -1,0 +1,16 @@
+{
+ "id": "45-0731",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](164,224,757,301) Styrestads socken, Österg. län.\n\n![text](164,339,451,411) F.h.7. avd.19.\n\n![text](703,801,874,879) 45 728"
+}

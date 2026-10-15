@@ -1,0 +1,16 @@
+{
+ "id": "45-0005",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  972
+ ],
+ "text": "![header](762,52,903,116) D 127 e\n\n![text](42,155,953,217) S t r a d a von Rosberg, Ottavio de (1550-1607)\n\n![text](42,264,840,377) Simbola - II Tomi - Magnorum Ducum, Ducum, Principum, Marchionum, Archiepiscoporum ...\n\n![text](46,401,249,452) 1 vol. fol.\n\n![text](707,742,879,812) 45 004"
+}

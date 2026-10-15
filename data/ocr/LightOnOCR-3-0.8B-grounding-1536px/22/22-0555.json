@@ -1,0 +1,16 @@
+{
+ "id": "22-0555",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/555",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,179,311,245) Carl XIII\n\n![text](40,292,957,469) Se: Armfelt, G.M.: Brev till A- från statssekreteraren Franc, Carl XIII etc. = * D. 1024.\n\n![text](61,474,957,650) \": Handlingar, Autentika, rörande Svenska Regerings-förändringen ... 1809. - = * D. 1048."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0207",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](731,54,881,125) Im 27 d\n\n![text](53,241,979,375) M ö l l e r, Dagmar Henriette, f.Bosse (1866-1956)\n\n![text](53,421,977,537) Biografiska anteckningar om henne själv, hennes man och hennes vänner. 1 bd. 4:o.\n\n![text](94,590,968,761) Samlingen inneh.dels biogr.ant.av D.Möller, dels brev från, portr.av och tidn.-urklipp om de biograferade."
+}

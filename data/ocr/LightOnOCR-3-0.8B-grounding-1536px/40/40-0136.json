@@ -1,0 +1,16 @@
+{
+ "id": "40-0136",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  981
+ ],
+ "text": "![header](798,29,948,98) B. 559.\n\n![text](25,233,625,298) Salpetersjuderi\n\n![text](25,339,951,452) Konglige och flere wederbörandes förordningar om saltpetersiuderiet och krutbruken. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0249",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](0,212,462,356) + [Lagerlöf, Petrus]\n\n![text](48,409,983,536) Se: Norrmannus, L., Laudatio funebris ... 1699. A.987a (nr 20)"
+}

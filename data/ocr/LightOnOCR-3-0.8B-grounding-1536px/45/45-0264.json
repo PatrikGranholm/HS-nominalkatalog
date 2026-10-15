@@ -1,0 +1,16 @@
+{
+ "id": "45-0264",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](687,53,950,120) SgKB 45/32:2 pf\n\n![text](55,131,533,383) S t r i n d b e r g, August Kinesiska Språkets Härkomst. Titelomslag.\n\n![text](694,809,866,890) 292 54"
+}

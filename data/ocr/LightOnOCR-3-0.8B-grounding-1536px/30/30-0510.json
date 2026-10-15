@@ -1,0 +1,16 @@
+{
+ "id": "30-0510",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](53,140,611,207) [Mattsson, Carl, bonde]\n\n![text](50,242,837,317) Adlerbaum, Hans (1675-1735), häradshövding\n\n![text](51,335,909,454) Inlaga till Svea hovrätt 1725 ang. C.Mattsons jord i Kumla by och Norrby socken\n\n![text](107,512,404,567) i: Autografsaml."
+}

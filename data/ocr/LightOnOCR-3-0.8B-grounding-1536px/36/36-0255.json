@@ -1,0 +1,16 @@
+{
+ "id": "36-0255",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](805,18,951,92) X. 262.\n\n![text](25,244,546,311) Polhem, Christopher\n\n![text](28,360,955,481) Strödda handlingar och papper rörande Stiernsunds manufakturwerk. Orig. Fol."
+}

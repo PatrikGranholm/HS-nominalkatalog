@@ -1,0 +1,16 @@
+{
+ "id": "01-0166",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](672,39,921,107) i: H.l. 4a:2\n\n![text](42,217,720,284) Adlerbeth, Gudmund Göran\n\n![text](44,326,958,457) Personalier öfver prosten I. Lönnvall i Svartorp, 1786. 4:0 Orig.? 16 sid."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0124",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](729,54,924,118) M 171 a 19\n\n![text](83,187,846,307) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](86,366,922,490) Excerptur ur Bergskollegii protokoll angående Upplandsbruken Dannemora m. m. 1642-1709."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0045",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](792,33,940,102) B. 668.\n\n![text](44,150,557,213) Calonius, Mathias\n\n![text](44,263,897,329) Föreläsningar öfwer Sweriges Sjö-Lag.1811."
+}

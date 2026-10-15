@@ -1,0 +1,16 @@
+{
+ "id": "03-0389",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](734,27,980,96) i: Vt.128:1.\n\n![text](37,206,367,274) Beijer, G.\n\n![text](38,314,982,443) Samtal hållet mellan min hustru och undertecknad G.Beijer. - 4:0."
+}

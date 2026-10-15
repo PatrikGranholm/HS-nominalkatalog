@@ -1,0 +1,16 @@
+{
+ "id": "36-0520",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](761,62,935,145) x B. 769.\n\n![text](28,237,224,304) P r y t z\n\n![text](31,347,972,414) Jus Publicum på Svenska. Författarens concept."
+}

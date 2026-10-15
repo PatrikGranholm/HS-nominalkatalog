@@ -1,0 +1,16 @@
+{
+ "id": "05-0057",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](779,51,925,122) i: D 875\n\n![text](27,162,680,229) B i e l k e, Thure Gabriel (1684-1763)\n\n![text](29,281,920,398) Berättelse om det som passerat emellan 1731 och 1738 års riksdagar."
+}

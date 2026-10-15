@@ -1,0 +1,16 @@
+{
+ "id": "05-0818",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/818",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](740,31,877,107) P 35 a\n\n![text](46,181,948,264) B o s t r ö m, Christopher Jacob (1797–1866)\n\n![text](48,352,891,479) Philosophisk statslära. [Anteckningar af] H[jalmar] C[asimir] Öhnell (1839–1882)."
+}

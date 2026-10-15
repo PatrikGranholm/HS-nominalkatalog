@@ -1,0 +1,16 @@
+{
+ "id": "26-0554",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/554",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](51,100,561,161) Lantmarskalken\n\n![text](55,213,518,274) Ahnlund, Nils, excerpter.\n\n![text](111,324,299,388) i: L 69:97"
+}

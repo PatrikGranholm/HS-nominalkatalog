@@ -1,0 +1,16 @@
+{
+ "id": "36-0226",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](72,94,250,154) Polen\n\n![text](72,204,537,269) Ahnlund, Nils, excerpter.\n\n![text](131,314,319,381) i: L 69:69"
+}

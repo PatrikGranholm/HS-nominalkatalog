@@ -1,0 +1,16 @@
+{
+ "id": "15-0050",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](98,131,975,251) G a h m P e r s s o n, Sigfrid Lorentz (1725-1794) lärdomshistoriker\n\n![text](98,307,974,481) Intyg på emottagandet av Petri Jonae Angermanni likpredikningar, som varit i Eric Rudas ägo, 1767\n\n![text](211,535,505,588) i: Autografsaml."
+}

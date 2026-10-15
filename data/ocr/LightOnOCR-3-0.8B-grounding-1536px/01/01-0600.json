@@ -1,0 +1,16 @@
+{
+ "id": "01-0600",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](85,140,259,196) Allo\n\n![text](84,247,956,364) Agrell, Carl Magnus (1764-1840) kontraktsprost, teol.dr.\n\n![text](83,424,923,538) Folkbokföring från Stenbrohults pastorat samt förteckning över socknarna i Allo härad\n\n![text](141,596,437,649) i: Autografsaml."
+}

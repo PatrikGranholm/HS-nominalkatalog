@@ -1,0 +1,16 @@
+{
+ "id": "41-0531",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](133,92,273,145) Sermones\n\n![header](694,84,951,157) Til. lat. 7 [A]\n\n![text](133,254,854,322) Sermones varii, Serm. topicales de tempore"
+}

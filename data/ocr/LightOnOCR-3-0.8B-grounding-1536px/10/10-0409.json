@@ -1,0 +1,16 @@
+{
+ "id": "10-0409",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](700,39,946,110) Vp.109, 110.\n\n![text](48,153,482,213) Duval, Alexander\n\n![text](48,262,948,384) Giftermålsförslagen. Komedie i en akt af A. Duvall. - Fol. 45 s. [Öfv. af D.Grönlund ?]\n\n![text](250,404,964,523) Utskrifna roller till d:o.5 häften. 4:o.\n\n![text](239,519,861,579) (Kallas här: Giftermålsvurmen)."
+}

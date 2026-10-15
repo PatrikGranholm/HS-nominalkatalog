@@ -1,0 +1,16 @@
+{
+ "id": "04-0195",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/195",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,212,977,333) [ Bergman, Elisabet (Elise), f.1842 målarinna.]\n\n![text](40,351,974,524) Biografiska notiser om B. i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. I.52."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0025",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,116,911,221) B r a h e, Erik (1552-1614) riksråd, överståthållare\n\n![text](56,280,265,340) Kvitto 1594\n\n![text](114,396,409,450) i: Autografsaml."
+}

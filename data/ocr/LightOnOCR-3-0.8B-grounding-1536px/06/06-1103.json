@@ -1,0 +1,16 @@
+{
+ "id": "06-1103",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](694,21,966,99) Ep.B. 13 a:3.\n\n![text](44,177,542,252) B ö k l i n , P J\n\n![text](43,294,883,418) Brev från Fredrika Bremer till P.J.Böklin 1832-1862.-"
+}

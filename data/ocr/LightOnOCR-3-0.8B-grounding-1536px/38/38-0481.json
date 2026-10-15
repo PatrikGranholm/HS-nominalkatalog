@@ -1,0 +1,16 @@
+{
+ "id": "38-0481",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/481",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,244,985,372) Rosenblad, Mathias (1758-1847) statsråd.\n\n![text](25,364,972,488) Bref till (Hedren ?) 1796. Ryggt. Carl, Hertig af Södermanland. P.1.\n\n![text](170,536,640,604) Engestr. Osign. N:o 17."
+}

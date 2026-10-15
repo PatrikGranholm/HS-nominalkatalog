@@ -1,0 +1,16 @@
+{
+ "id": "34-0377",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,246,544,317) Oxenstjerna, B\n\n![text](25,361,949,482) Ett kort raisonnement över Sveriges alliantzverk. 1680. Fol. (Afskr.)\n\n![text](190,530,577,597) Engestr. B.II.1.19."
+}

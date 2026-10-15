@@ -1,0 +1,16 @@
+{
+ "id": "30-0300",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,244,744,321) Mannerhjerta, U. E.\n\n![text](29,357,968,488) Se: Handlingar ang. rätten att trycka musikalier. U. 79 a."
+}

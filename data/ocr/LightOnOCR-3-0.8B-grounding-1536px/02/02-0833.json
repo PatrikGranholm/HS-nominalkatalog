@@ -1,0 +1,16 @@
+{
+ "id": "02-0833",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/833",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](703,23,993,142) Kempes autogr. Patkull\n\n![text](52,257,714,324) August II, konung av Polen\n\n![text](54,372,999,490) [Skrivelse dat.13 maj 1701 och egenhändigt på- tecknad av Johan Reinhold Patkull]. Tv.8:0.1bl."
+}

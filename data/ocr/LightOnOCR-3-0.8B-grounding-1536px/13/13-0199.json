@@ -1,0 +1,16 @@
+{
+ "id": "13-0199",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](37,232,186,294) Fama\n\n![text](35,347,929,521) La Fama addormentata e risvegliata... nella Volta della Galleria superiore di Drottningholm.\n\n![text](33,572,784,693) Se: Drottningholm, La Fama... M.56 a."
+}

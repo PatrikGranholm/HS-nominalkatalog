@@ -1,0 +1,16 @@
+{
+ "id": "35-0358",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![page_number](690,54,810,127) Vp 299\n\n![text](42,137,806,207) P e r s o n n e , Nils Edvard (1850–1928)\n\n![text](44,254,804,319) Se: Shakespeare, William. Som ni behagar."
+}

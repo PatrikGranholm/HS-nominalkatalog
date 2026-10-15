@@ -1,0 +1,16 @@
+{
+ "id": "25-0119",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](820,15,971,98) U. 154.\n\n![text](25,185,711,266) Kungl. biblioteket\n\n![text](27,311,990,487) Förteckning över Prestmöteshandlingar i Kungl. Biblioteket. Upprättad e. 1860 af Hellman. 1 konv. folio."
+}

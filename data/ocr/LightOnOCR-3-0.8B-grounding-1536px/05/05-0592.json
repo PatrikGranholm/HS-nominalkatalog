@@ -1,0 +1,16 @@
+{
+ "id": "05-0592",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](720,12,875,82) U 387:49\n\n![text](39,240,618,303) Bokutställningar\n\n![text](40,384,590,444) Spanska bokutställningen 1935."
+}

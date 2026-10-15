@@ -1,0 +1,16 @@
+{
+ "id": "23-0304",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](596,36,953,96) Ellen Keys saml. 75\n\n![text](77,198,934,318) K e y, Carl Fredrik Edvin Emil (1822-1892) godsägare, politiker\n\n![text](77,376,952,545) Diverse tidningsurklipp samt årsberättelser för Fröbergska stiftelsen och Norra Kalmar läns folkhögskola."
+}

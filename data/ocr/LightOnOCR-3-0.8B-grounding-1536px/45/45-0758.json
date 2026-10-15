@@ -1,0 +1,16 @@
+{
+ "id": "45-0758",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/758",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](116,93,667,221) Ståhle Sjönell, Barbro se: Strindberg, August\n\n![text](696,801,869,884) 45 755"
+}

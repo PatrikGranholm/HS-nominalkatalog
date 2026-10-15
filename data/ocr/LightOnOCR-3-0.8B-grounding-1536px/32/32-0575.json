@@ -1,0 +1,16 @@
+{
+ "id": "32-0575",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/575",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,239,427,319) [Nilsson, N]\n\n![text](27,350,518,429) Tal öfver N-. 4/11 1838.\n\n![text](107,462,990,544) i: Ekström, K.P., Minnesord ... 4:0. I.19."
+}

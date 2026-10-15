@@ -1,0 +1,16 @@
+{
+ "id": "33-0118",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.59,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](29,242,668,312) N o r d s t r ö m , Jacob Johan\n\n![text](31,360,337,424) Se: I. n. 2 a."
+}

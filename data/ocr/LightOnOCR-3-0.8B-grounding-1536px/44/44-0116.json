@@ -1,0 +1,16 @@
+{
+ "id": "44-0116",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,251,524,317) S t e n b o c k , Magnus\n\n![text](30,366,397,427) Testamente. Afskr.\n\n![text](194,474,599,539) Rålamb. Fol. N:o 22.\n\n![page_number](703,804,874,881) 44 115"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0663",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/663",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![header](751,56,938,124) A. 505 a.\n\n![text](31,227,531,288) Benzelius, Jacob\n\n![text](31,342,983,754) Repetitio theologica summa doctrinae christianae capita ad verbi normam sistens in usum iuventutis patriae collecta. Holmiae 1735. - Ex. med extra breda marger och egenhändiga anteckningar av biskop Lars Benzelstierna.\n\n![text](33,793,181,861) 1962/66"
+}

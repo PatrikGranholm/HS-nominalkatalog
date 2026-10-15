@@ -1,0 +1,16 @@
+{
+ "id": "04-0557",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/557",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,203,317,282) B i e l e p s\n\n![text](43,322,901,510) Tells kapell, vid Vierwaldstätersjön. Se: Humble, Chr.N-son.: Svenska övers. från olika språk...\n\n![text](672,503,800,570) Vö.27."
+}

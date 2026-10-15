@@ -1,0 +1,16 @@
+{
+ "id": "02-0344",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](591,21,924,90) D.934. D.934 a.\n\n![text](40,188,396,254) A r c h a r d , A\n\n![text](42,303,637,364) Brev till Lovisa Ulrica 1772.\n\n![text](185,369,758,431) i : Brev till Lovisa Ulrica."
+}

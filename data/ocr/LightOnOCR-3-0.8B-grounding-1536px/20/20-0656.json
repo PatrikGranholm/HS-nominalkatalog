@@ -1,0 +1,16 @@
+{
+ "id": "20-0656",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/656",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,161,881,240) Hårads skrivare ämbetet\n\n![text](38,274,940,407) Se: Bering, C.: Annotationer angående hårads- skrifvareembetet.- = B. 525."
+}

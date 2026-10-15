@@ -1,0 +1,16 @@
+{
+ "id": "03-0356",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](792,39,981,113) i: X.767.\n\n![text](37,214,227,402) B e ã a Compotus."
+}

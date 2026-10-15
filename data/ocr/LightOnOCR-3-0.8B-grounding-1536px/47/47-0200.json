@@ -1,0 +1,16 @@
+{
+ "id": "47-0200",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](31,130,903,206) [T e s s i n, Carl Gustaf (1695-1770) statsman]\n\n![text](30,279,905,347) Hagen, Ellen, Carl Gustaf Tessin vid sin dagbok\n\n![text](159,432,333,490) i: L 87:8\n\n![text](703,794,875,871) 66L 47"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0568",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.97,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](35,190,592,261) Bokförläggare.\n\n![text](37,301,737,374) Se: Privilegium... - U. 74."
+}

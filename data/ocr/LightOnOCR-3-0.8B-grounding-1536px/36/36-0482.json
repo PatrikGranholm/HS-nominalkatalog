@@ -1,0 +1,16 @@
+{
+ "id": "36-0482",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,254,546,316) Proberkonsten\n\n![text](25,357,887,434) En kort beskrifning om proberkonsten. 4:0.\n\n![text](212,479,578,547) Engestr. C.X.1.32."
+}

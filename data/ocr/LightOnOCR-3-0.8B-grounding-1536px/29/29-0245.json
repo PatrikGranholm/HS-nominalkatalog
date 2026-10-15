@@ -1,0 +1,16 @@
+{
+ "id": "29-0245",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](605,18,933,102) i: D. 329:6:3 h.\n\n![text](30,222,527,300) Lund, Universitetet\n\n![text](30,341,681,419) Lunds universitets stathistoria."
+}

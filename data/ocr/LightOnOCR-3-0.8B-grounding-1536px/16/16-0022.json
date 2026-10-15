@@ -1,0 +1,16 @@
+{
+ "id": "16-0022",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](829,13,915,80) S 48\n\n![text](34,180,777,299) G r a f f m a n, Carl Samuel (1802-1862) målare\n\n![text](33,328,929,446) 48 planscher tecknade och coulorerade efter målningarne uti Lofta samt åtskillige andra kyrkor."
+}

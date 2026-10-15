@@ -1,0 +1,16 @@
+{
+ "id": "19-0240",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](782,64,885,128) Vö 38\n\n![text](74,146,656,211) H e i n e, Heinrich (1797-1856)\n\n![text](449,234,544,292) förf.\n\n![text](75,318,933,552) Översättn. från tyska till svenska av Hjalmar Söderberg: Tyskland, en vintersaga (1844) utk. 1919, samt kopia av kpt. 1, 1:a manus."
+}

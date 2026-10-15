@@ -1,0 +1,16 @@
+{
+ "id": "49-0150",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](733,31,892,101) L 38: 15\n\n![text](85,142,948,264) Wahlström, Lydia Katarina (1869-1954) historiker, pedagog, förf:\n\n![text](89,319,627,380) Koncept till föredrag e. dyl.\n\n![page_number](698,807,872,887) 175 67"
+}

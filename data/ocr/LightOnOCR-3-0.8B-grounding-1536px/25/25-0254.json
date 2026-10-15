@@ -1,0 +1,16 @@
+{
+ "id": "25-0254",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](775,22,950,103) $\\times$ A. 527.\n\n![title](27,245,505,314) Kyrkohandbok\n\n![text](28,372,988,612) hvaruti stadgas huru Gudstjensten med Christliga kyrkseder i Sv. församl. skall hållas. Övers ... vid riksd. i Sthlm 1809 ... Interfol. ex. av 1799 års kyrkohandbok."
+}

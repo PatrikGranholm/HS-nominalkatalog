@@ -1,0 +1,16 @@
+{
+ "id": "19-0494",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](38,157,920,232) Hertig Fredrik av Normandie.\n\n![text](40,272,922,345) Se: Stycken af en Diaetetik ... = K. 45."
+}

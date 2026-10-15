@@ -1,0 +1,16 @@
+{
+ "id": "06-1062",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1062",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](211,284,698,347) Bärbo socken, Söderm. län.\n\n![text](211,369,375,436) F. 1. 9: 2.\n\n![text](209,476,515,550) F. 1. 5: 6. bl. 24."
+}

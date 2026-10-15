@@ -1,0 +1,16 @@
+{
+ "id": "10-0046",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.51,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,169,494,248) [Dimberg, C.J.]\n\n![text](40,287,999,469) Se: Handlingar rörande arf efter Jonas Alström. - Fol. = H.a. 2."
+}

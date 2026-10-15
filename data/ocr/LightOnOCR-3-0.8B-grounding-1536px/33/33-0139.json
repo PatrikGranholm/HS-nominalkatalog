@@ -1,0 +1,16 @@
+{
+ "id": "33-0139",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](762,77,920,147) Vf 166:5\n\n![text](44,193,751,314) Nordström, Ludvig (1882-1942) författare\n\n![text](47,372,768,435) Strövtåg i hembygden. Kopia. 1 bl. 4:0."
+}

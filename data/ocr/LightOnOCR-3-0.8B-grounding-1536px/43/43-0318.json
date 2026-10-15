@@ -1,0 +1,16 @@
+{
+ "id": "43-0318",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](800,27,992,103) I. s. 32.\n\n![text](25,244,925,319) Sparre, Fredrik (Fredr:son) 1731-1803.\n\n![text](25,357,951,488) Inventarium på min lösa egendom vid Åkeröö [i Bettna s:n] uprättadt Aug. 1772. 146 bl. fol.\n\n![text](707,801,879,877) $\\angle \\angle \\angle \\quad \\angle \\angle$"
+}

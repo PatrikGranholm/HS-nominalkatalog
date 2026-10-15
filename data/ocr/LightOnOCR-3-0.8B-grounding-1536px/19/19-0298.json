@@ -1,0 +1,16 @@
+{
+ "id": "19-0298",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](737,15,962,86) i: M. 37:2.\n\n![text](39,174,388,239) H e l l e k i s .\n\n![text](38,287,964,414) Wälment svar uppå några frågor rörande Helle- kis säteri. - Orig. 4:0. 9 s."
+}

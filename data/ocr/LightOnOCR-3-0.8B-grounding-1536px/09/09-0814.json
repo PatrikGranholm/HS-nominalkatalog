@@ -1,0 +1,16 @@
+{
+ "id": "09-0814",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/814",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](122,135,716,256) d e W a h l, Anders (1869-1956) skådespelare\n\n![text](121,331,881,456) Autograf i Alice Trolles gästbok, [1918], bl. 50r\n\n![text](179,566,347,626) i: L 92:1"
+}

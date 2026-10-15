@@ -1,0 +1,16 @@
+{
+ "id": "28-0030",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.86,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](792,50,914,116) Va 4 a\n\n![text](54,145,228,201) Libro\n\n![text](53,254,964,547) di varie figure alla greca con lettere greche. [Bysantinsk handskrift från mitten av 1500-talet innehållande profetior som enligt traditionen tillskrivits Leo den vise (866-912) om Konstantinopels erövring 1453.] 1 vol. 4:o.\n\n![text](100,584,455,656) Även MfH 285 (neg.)\n\n![text](64,841,200,918) 1957/30"
+}

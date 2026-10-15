@@ -1,0 +1,16 @@
+{
+ "id": "13-0919",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/919",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](631,25,938,94) Vp 11e:1977/78:6\n\n![text](57,136,696,206) F o r s s e l l , Lars (1928- )\n\n![text](59,259,577,314) Wårdshuset Haren och Vråken.\n\n![text](57,371,988,436) Pjäshäfte Stadsteatern spelåret 1977/78. [Duplic.]\n\n![image](458,838,530,958) black circular stamp with vertical gray line"
+}

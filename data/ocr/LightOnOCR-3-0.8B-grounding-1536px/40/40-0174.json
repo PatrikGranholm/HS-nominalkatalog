@@ -1,0 +1,16 @@
+{
+ "id": "40-0174",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](705,33,840,94) J 10:15\n\n![text](114,201,931,320) Samvä m för kvinnor från olika yrkesområden (\"Tolfterna\")\n\n![text](87,379,337,438) Fotografier."
+}

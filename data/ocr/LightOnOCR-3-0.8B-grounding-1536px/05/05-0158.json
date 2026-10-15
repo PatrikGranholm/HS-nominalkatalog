@@ -1,0 +1,16 @@
+{
+ "id": "05-0158",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](742,31,948,98) i: L.26:7.\n\n![text](48,249,925,324) [B j ö r k m a n, släkten] (från Jönköping)\n\n![text](48,368,961,490) Genealogiska tabeller över... Björkman från Jönköping."
+}

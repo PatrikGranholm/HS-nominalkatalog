@@ -1,0 +1,16 @@
+{
+ "id": "05-0496",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](792,27,938,96) Vr. 26.\n\n![text](38,192,574,261) Boheman, Carl Adolf\n\n![text](38,308,938,431) Den hemsjukes resa från och till sitt fadernäsländ. - Renskrift. Fol.\n\n![text](138,426,648,488) Från Carl XV:s bibliotek."
+}

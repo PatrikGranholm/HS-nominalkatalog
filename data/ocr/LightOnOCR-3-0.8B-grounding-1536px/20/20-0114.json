@@ -1,0 +1,16 @@
+{
+ "id": "20-0114",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](42,140,781,209) [Holmberg, Petter Jonas, advokat]\n\n![text](40,251,767,315) Estenberg, Carl (1728-1815) hovrättsråd\n\n![text](41,367,950,486) Bevis och kvitto för advokaten Petter Jonas Holmberg 1764\n\n![text](98,541,394,596) i: Autografsaml."
+}

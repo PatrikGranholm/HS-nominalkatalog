@@ -1,0 +1,16 @@
+{
+ "id": "52-0255",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.74,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![page_number](829,62,933,128) Vf 23\n\n![text](51,114,520,181) Åkerman, Per Olof, kapten\n\n![text](50,229,949,410) Åkermans visbok: Bellman, Carl Michael. Poetiska arbeten till år 1772. Med melodier och pennritningar.\n\n![text](50,460,498,525) Även MfH 364, 365 (pos.)\n\n![image](466,804,538,927) circular black stamp with vertical white line\n\n![text](696,812,870,888) 552 75"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0152",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](38,146,796,222) [ G å r d s r ä t t , Konung Eriks ]\n\n![text](38,259,957,387) Se: Christophers Landslag (Cod.Silfverhjelm). 4:0. = B. 150."
+}

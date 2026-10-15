@@ -1,0 +1,16 @@
+{
+ "id": "05-0515",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.81,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](53,111,588,177) [B o h m a n, Jacob, betjänt]\n\n![text](51,224,868,286) Bjerkén, Per af (1731-1774) läkare, assessor\n\n![text](51,340,923,461) Anhållan om resepass för betjänten Jacob Bohman 1765\n\n![text](109,514,403,569) i: Autografsaml."
+}

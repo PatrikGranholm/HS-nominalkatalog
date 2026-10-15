@@ -1,0 +1,16 @@
+{
+ "id": "05-0476",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/476",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](725,18,970,94) A.987a (nr 36)\n\n![text](44,247,424,312) Boëthius, Jacob\n\n![text](43,425,950,541) Eenfaldigt och oförgripeligit betänkiande om det nya catechismi wärck [1686]."
+}

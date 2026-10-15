@@ -1,0 +1,16 @@
+{
+ "id": "20-0332",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](51,241,449,306) Hudiksvall\n\n![text](53,359,629,418) H.allm.läroverkets bibliotek\n\n![text](116,477,974,661) Se: Läroverks- och landsbibliotek. Material o.förarbeten t.betänk. 1923. U 87 b:4."
+}

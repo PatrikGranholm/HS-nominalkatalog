@@ -1,0 +1,16 @@
+{
+ "id": "50-0534",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/534",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,237,442,303) Vidbom, Andrea\n\n![text](26,351,987,480) Se: Halenius, Engelbert, Oratio gratulatoria... 1754. Vt. 118.\n\n![text](703,803,875,877) CCS 05"
+}

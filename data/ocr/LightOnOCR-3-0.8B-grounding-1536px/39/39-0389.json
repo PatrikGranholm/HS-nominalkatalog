@@ -1,0 +1,16 @@
+{
+ "id": "39-0389",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,237,385,314) Rålamb, Åke\n\n![text](29,354,970,431) Se: Lånehandlingar ... från 1670-1699. x.429."
+}

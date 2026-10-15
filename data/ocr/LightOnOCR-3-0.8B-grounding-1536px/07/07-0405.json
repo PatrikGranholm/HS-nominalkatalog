@@ -1,0 +1,16 @@
+{
+ "id": "07-0405",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.2,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](751,86,942,144) Vf 238:1-8\n\n![text](48,191,807,308) Cederborg, Fredric (1784-1835) författare\n\n![text](46,362,973,482) Manuskript till romaner, dikter och självbiografi; tidskriften Anmärkaren med C:s anteckningar.\n\n![list](48,530,492,810)\n1. Herman Bergström  \n2. Ottar Trallings lefnads-målning III  \n3. Uno von Trasenberg II  \n4. Riddarekandidaten\n\n![list+](527,536,827,767) 5. Trolluppen  \n6. Dikter  \n7. Självbiografi  \n8. Anmärkaren\n\n![text](50,861,273,926) Acc. 1975/29"
+}

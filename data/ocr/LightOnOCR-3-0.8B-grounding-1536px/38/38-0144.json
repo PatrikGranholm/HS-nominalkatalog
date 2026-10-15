@@ -1,0 +1,16 @@
+{
+ "id": "38-0144",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/144",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](22,214,503,296) Riksdagen 1660\n\n![text](25,334,992,528) Kort relation på det som anno 1660 wid rikzdagen i Giötheborg så förr, som efter Hans kongl. maij:ttz dödh slutet och förafskedat blef.\n\n![text](166,560,701,644) Engestr. B.IV.1.7.(nr 41)."
+}

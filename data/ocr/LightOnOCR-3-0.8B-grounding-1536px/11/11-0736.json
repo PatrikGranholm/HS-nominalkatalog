@@ -1,0 +1,16 @@
+{
+ "id": "11-0736",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/736",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](46,166,362,235) Ekolsund\n\n![text](48,284,870,466) Se: Tilas, Ekolsund i: Tilas: Topografiska saml. öfver Swerige. = M. 22."
+}

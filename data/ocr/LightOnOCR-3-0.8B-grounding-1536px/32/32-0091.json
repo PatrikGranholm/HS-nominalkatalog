@@ -1,0 +1,16 @@
+{
+ "id": "32-0091",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](803,29,952,111) S. 185.\n\n![title](27,250,507,317) Musikstycken\n\n![text](28,360,999,658) satta för harpa (harpa och piano, harpa och violin.) Innehåller utländska kompositioner av namngivna kompositörer. (Pollet, Mehul, Desargus, Hasenbalg etc.) samt Eggert, J.N., \"Krigssång\" (ur \"Svante Sture\")."
+}

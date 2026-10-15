@@ -1,0 +1,16 @@
+{
+ "id": "20-0533",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](37,197,574,263) H å k , Iwarus, Gestricius\n\n![text](38,312,816,380) Se: Liber Antiphonarius.- = S. 109."
+}

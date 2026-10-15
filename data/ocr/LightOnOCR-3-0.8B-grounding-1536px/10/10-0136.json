@@ -1,0 +1,16 @@
+{
+ "id": "10-0136",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](757,15,946,90) * D. 825.\n\n![text](40,155,472,229) Dokumenter,\n\n![text](38,269,962,582) Otryckta, i Svenska historien. Några K.Carl XII:s egenhändiga bref. Till princessan Ulrica Eleonora. Till änkedrottningen Hedvig Eleonora. - Afskrifter från 1700-talet af orig.-brefven å Drottningholm."
+}

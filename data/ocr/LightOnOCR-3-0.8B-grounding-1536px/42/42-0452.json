@@ -1,0 +1,16 @@
+{
+ "id": "42-0452",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](27,242,462,306) Skarastift\n\n![text](27,357,992,481) S- S-s herdaminne, af J.W. Warholm. Ytterligare register.\n\n![text](110,531,455,593) Se: Wedberg, J.O.\n\n![list](820,524,988,598)\nI. 77:3."
+}

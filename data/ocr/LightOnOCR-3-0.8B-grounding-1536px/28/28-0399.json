@@ -1,0 +1,16 @@
+{
+ "id": "28-0399",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](92,117,338,169) Lindenschöld\n\n![text](90,224,909,287) se Realkatalogen: Heraldik (efter D 299)"
+}

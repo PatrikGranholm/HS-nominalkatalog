@@ -1,0 +1,16 @@
+{
+ "id": "01-0654",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/654",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](746,58,909,129) *A.1005.\n\n![text](50,231,526,296) Almquist, Anders\n\n![text](50,341,973,630) Handlingar i domprosten Andreas Olai Rhyzelius mål emot handelsmannen Anders Almquist' för försummad kyrkogång, Linköping 1740. - 1 Vol. 4:o. Kart. Afskr. (Samtida.)"
+}

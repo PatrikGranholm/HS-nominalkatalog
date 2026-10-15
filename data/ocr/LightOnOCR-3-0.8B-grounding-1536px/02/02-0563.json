@@ -1,0 +1,16 @@
+{
+ "id": "02-0563",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.29,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](753,22,920,90) D.982 a.\n\n![text](44,193,985,603) Artaud de Montor, Alexis Francois, Histoire de l'assassinat de Gustave III, roi de Suède. Par un officier polonais, témoin oculaire, Paris 1797. - Exemplar med ett fåtal handskrivna anteckningar och tillägg \"d'un autre témoin oculaire\". - 1 Vol. 8:0."
+}

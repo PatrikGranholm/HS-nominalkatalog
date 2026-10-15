@@ -1,0 +1,16 @@
+{
+ "id": "38-0009",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](781,27,950,96) F. c. 5.\n\n![text](27,247,707,313) R he z e l i u s , Jonas Haqvini\n\n![text](28,357,912,481) Collectanea Antiquitatum in Oelandia & Smo- landia, A:o 1634."
+}

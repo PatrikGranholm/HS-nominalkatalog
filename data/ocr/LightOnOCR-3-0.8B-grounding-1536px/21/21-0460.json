@@ -1,0 +1,16 @@
+{
+ "id": "21-0460",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](133,98,427,151) Johannes Climacus\n\n![text](131,207,427,270) Scala paradisi IV\n\n![text](129,321,416,396) i: Huseby 28 [A]\n\n![image](460,827,532,945) circular hole with vertical gray and red stripes"
+}

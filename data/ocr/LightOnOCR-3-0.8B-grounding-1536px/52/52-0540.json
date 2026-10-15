@@ -1,0 +1,16 @@
+{
+ "id": "52-0540",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](11,182,894,264) Östen Holmstensson i Bjärn\n\n![text](10,357,969,433) Se: Fastebrev, köpe-o. gåvobrev ... B. 500 a:1.\n\n![text](694,814,867,890) 52 540"
+}

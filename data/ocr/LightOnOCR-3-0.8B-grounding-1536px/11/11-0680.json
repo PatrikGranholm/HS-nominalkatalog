@@ -1,0 +1,16 @@
+{
+ "id": "11-0680",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/680",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.67,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](79,106,287,177) [Ekman]\n\n![text](94,279,861,342) Se Ivar Andersons papper, Jordbruksfrågor\n\n![text](94,394,252,454) i L 91:2"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0711",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](825,29,957,113) X. 75.\n\n![text](28,250,222,316) Morbi\n\n![text](29,361,957,487) abdominis. Sectio IV. Från slutet af 1700-talet. 1 vol. 4:0."
+}

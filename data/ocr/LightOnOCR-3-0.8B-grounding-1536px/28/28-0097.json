@@ -1,0 +1,16 @@
+{
+ "id": "28-0097",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,250,525,318) Liedbeck, Jetta\n\n![text](27,360,988,434) Se: Ling, P.H., Dikter avskrivna ... Vf.145."
+}

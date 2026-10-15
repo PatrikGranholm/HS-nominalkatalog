@@ -1,0 +1,16 @@
+{
+ "id": "20-0687",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/687",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](42,80,625,197) Högberg, Olof (1855-1932) författare\n\n![page_number](859,77,946,146) R 55\n\n![text](46,252,925,481) Egenhändiga anteckningar i Hans Emil Larssons recension av Olof Högbergs roman Den stora vreden, tryckt i Nordisk tidskrift för vetenskap, konst och industri 1907:5, s. 366-373."
+}

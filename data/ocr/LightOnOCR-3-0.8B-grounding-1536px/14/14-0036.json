@@ -1,0 +1,16 @@
+{
+ "id": "14-0036",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](716,17,961,86) i: V.s. 143.\n\n![text](38,169,640,240) Franzén, Frans Michael\n\n![text](40,281,962,525) [Verser av F-.] Botpsalm (\"Ve mig arme, vilsegångne ...\") - \"Olycklig den som från sin låga hydda ...\" - Det nya Eden.- Filosofien af det 18:de seklet.-"
+}

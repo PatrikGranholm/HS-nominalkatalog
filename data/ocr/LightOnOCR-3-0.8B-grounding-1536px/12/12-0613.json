@@ -1,0 +1,16 @@
+{
+ "id": "12-0613",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](150,67,496,124) von Essen, Siri\n\n![text](149,179,901,324) I Kloster. Novell, delvis tryckt i Gazetten. med rättelser och tillägg av Strindberg\n\n![text](160,394,628,452) Kopia av orig. i privat ägo"
+}

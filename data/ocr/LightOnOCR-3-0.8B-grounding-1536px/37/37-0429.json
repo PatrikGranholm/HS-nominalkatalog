@@ -1,0 +1,16 @@
+{
+ "id": "37-0429",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](783,24,969,96) i: D. 24.\n\n![title](29,255,344,317) Relation\n\n![text](30,367,991,603) En kort relation ... om dän ochristelige handel som konung Erich och Jöran Pedersson ... befrefvo emot herr Svante Sture. Fragment, 1600-talet."
+}

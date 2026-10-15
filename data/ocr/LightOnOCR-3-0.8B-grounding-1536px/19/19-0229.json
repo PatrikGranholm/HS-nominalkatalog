@@ -1,0 +1,16 @@
+{
+ "id": "19-0229",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](685,23,870,94) I. h. 14.\n\n![text](40,169,977,289) [Heidenstam, Gerhard Johan Baltasar von] (1747-1803) diplomat\n\n![text](37,334,977,627) Biografiska anteckningar i ett ex. av Mémoire pour M. de Heidenstam ... samt ett Utdrag utur öfwerste Nils Rosenblads bref [om en viss Sigot eller Sigaud och hans förhållande mot H:s hustru m.m.] 3 handskr. bl. i 1 vol. 8:o."
+}

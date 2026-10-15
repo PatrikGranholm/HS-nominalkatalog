@@ -1,0 +1,16 @@
+{
+ "id": "39-0013",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](733,34,881,99) L.16:3e\n\n![text](39,235,854,301) R u d a, Elias Wilhelm (1807–1833) förf.\n\n![text](38,348,978,701) [Fyra dikter]. Xerxes vid Hellasporten.–U.å. 8:o. 2 bl.(Trol.egenh.) – Sko-kloster. Elegie. 7 junii 1827. 8:o. 2 bl.(Trol.egenh.) – Hymn på Axels dag d.23 mars 1830. 8:o. 4 bl.(Avskr. trol. av P.E.L.Thyselius) – D.16 Junii 1830. 8:o. 2 bl.(Avskr. trol. av P.E.L.Thyselius)"
+}

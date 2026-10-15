@@ -1,0 +1,16 @@
+{
+ "id": "43-0300",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.58,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](785,22,952,114) $^{x}$D. 575.\n\n![text](27,190,564,254) Sparre, Erik Larsson\n\n![text](25,306,994,715) Riksens råd, ridderskaps och menige ständers oration och wnderdånige skriftelige begiäran till ... Sigismund ... then tijd H.K.Mait. var hemkommen till Sverige att annamma sins fäder- nes afrijkes krono och regemente anno 1593 att ninthe theres gamble vrminnes frijheet och prij- vilegia ... öfverantvardatt then anno 1594.\n\n![text](701,806,872,880) 662 Eb"
+}

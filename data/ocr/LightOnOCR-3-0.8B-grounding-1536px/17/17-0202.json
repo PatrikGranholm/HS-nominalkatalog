@@ -1,0 +1,16 @@
+{
+ "id": "17-0202",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](21,30,905,95) 1. L.18:1-15\n\n![text](47,221,903,341) Gödecke, Peter August (1840-1890) seminarierektor\n\n![text](44,398,999,572) P.A. Gödeckes efterlämnade papper. Brev, vitterhet på vers och prosa, reseskildringar, Eddaöversättning m.m. samt biographica. 1-15.\n\n![list](104,568,964,806)\n1. Brev.\n2. Från universitetstiden. Kompendier m.m.\n3. Studentmöteshandlingar 1869.\n4. Alboin-Rosamunda och annan dramatik."
+}

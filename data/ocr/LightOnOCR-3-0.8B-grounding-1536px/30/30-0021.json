@@ -1,0 +1,16 @@
+{
+ "id": "30-0021",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.79,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](724,31,972,99) M. 192: 1-2.\n\n![text](27,249,587,321) Magalotti, Lorenzo\n\n![text](29,357,999,604) Relazione del Regno di Svezia nel 1674. (Af- skrift efter orig. i Florens, R. Archivio di Stato.) Fol. 268 s. 23 pl. (fotogr. på kartong) 2 bd.\n\n![image](464,828,537,949) black circle with vertical white line"
+}

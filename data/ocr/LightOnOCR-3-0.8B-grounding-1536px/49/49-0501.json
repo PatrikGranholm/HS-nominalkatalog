@@ -1,0 +1,16 @@
+{
+ "id": "49-0501",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,11,946,92) $\\times$ D. 662.\n\n![text](26,241,664,306) Warmholtz, Carl Gustaf\n\n![text](27,357,950,537) Supplement til Drotn. Christinas memoirer för åren 1681-1687, utur originale Bref och Handlingar sammandragen.\n\n![footer](703,801,875,875) 525 6b"
+}

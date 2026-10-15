@@ -1,0 +1,16 @@
+{
+ "id": "25-0150",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](718,22,970,102) U. 183: 1-2.\n\n![text](24,247,709,322) Kungl. biblioteket\n\n![text](27,369,954,497) Annotationsböcker på Kongl Bibliothequets utgifter 1723-1770. 2 voll. folio."
+}

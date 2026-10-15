@@ -1,0 +1,16 @@
+{
+ "id": "14-0745",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/745",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![page_number](829,16,961,90) P. 58.\n\n![text](38,169,920,417) Föreläsningsskollégium i rhetorik (efter Lidbeck?). Tranås 24 Okt 1704. Renskrift.- 4:0."
+}

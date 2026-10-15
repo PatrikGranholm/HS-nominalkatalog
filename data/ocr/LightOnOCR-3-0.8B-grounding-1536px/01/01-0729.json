@@ -1,0 +1,16 @@
+{
+ "id": "01-0729",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](92,136,929,251) A l m q v i s t, Ludvig Theodor (1818-1884) statsråd, pres., justitieråd\n\n![text](94,306,520,365) Tjänsteförteckning 1845\n\n![text](149,424,444,477) i: Autografsaml."
+}

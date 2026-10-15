@@ -1,0 +1,16 @@
+{
+ "id": "07-0148",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](774,39,942,111) U. 49 b.\n\n![text](46,178,594,252) Carlander, Chr. M.\n\n![text](44,293,944,485) Pseudonymlexikon, från flera källor och egna anteckningar utarbetadt. - 8:0, svart half-franskt skinnband. Rygg med guldpresseningar."
+}

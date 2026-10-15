@@ -1,0 +1,16 @@
+{
+ "id": "35-0069",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,11,953,101) $\\times A. 409.$\n\n![text](25,240,625,314) Palmcrona (Sparman)\n\n![text](27,356,338,429) Psaltaren. 4:0."
+}

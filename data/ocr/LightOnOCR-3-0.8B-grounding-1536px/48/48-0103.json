@@ -1,0 +1,16 @@
+{
+ "id": "48-0103",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](14,96,964,237) T r e i l i u s, Uno (1586-1664), prest i Lek-sand\n\n![text](17,269,812,352) Brev till Jacobus Guthraeus, 1, [1654].\n\n![text](666,390,996,472) i: D 151, s.151.\n\n![text](707,801,880,877) 201 8b"
+}

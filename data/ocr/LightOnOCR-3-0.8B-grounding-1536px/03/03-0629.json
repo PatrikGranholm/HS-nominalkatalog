@@ -1,0 +1,16 @@
+{
+ "id": "03-0629",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,199,536,267) Benzelius, Erik\n\n![text](42,306,914,375) En Svensk historia. (Praelectioner). - 4:0.\n\n![text](225,421,671,487) = Engestr. B.III.1.11."
+}

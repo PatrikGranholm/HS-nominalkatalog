@@ -1,0 +1,16 @@
+{
+ "id": "16-0185",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](23,131,640,189) G r i m m, Friedrich Melchior von\n\n![text](23,240,953,361) Se: Fredrik II av Preussen, Brev till Jean le Rond d'Alembert, 1 st., 1770.\n\n![text](98,356,252,415) i: Vu 63"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0160",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,144,270,202) Witt, Otto\n\n![text](25,286,920,406) Der politische Lebenslauf Dr Otto Strassers. Von O. W. [Maskinskr.]\n\n![text](99,482,842,550) i: L 54 (Brev fr. O.Witt till Mia L. L.)\n\n![text](696,796,869,872) 691 LS"
+}

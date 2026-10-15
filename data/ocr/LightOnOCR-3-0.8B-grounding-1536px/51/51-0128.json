@@ -1,0 +1,16 @@
+{
+ "id": "51-0128",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](764,21,954,100) U. 285 a.\n\n![title](25,243,464,319) Visingsborg\n\n![text](24,357,999,841) Registratur öppå dhe acter, documenter och bref, som uthi ... Per Brahes cantselij på Wijsingsborgh finnas ... här bifogar ett Catalogus öppå Högbe te H:G:N des Bibliotech dersammastädes Jempte dhe böker H:G:N de ... 1655 till Wijsingsborghs Schola ... förährte. Fotostatkopia, tagen 1934 efter original i Lewenhaupt ska arkivet på Sjöholm. Fol., ppbd, perg.-rygg 221 LG"
+}

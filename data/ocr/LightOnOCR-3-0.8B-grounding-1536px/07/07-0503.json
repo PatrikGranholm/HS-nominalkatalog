@@ -1,0 +1,16 @@
+{
+ "id": "07-0503",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,116,912,181) C e d e r s p a r r e, Pehr (1691-1749) överste\n\n![text](38,226,966,342) Resetillstånd för Anders Johan Löschern von Hertzfelt 1723\n\n![text](94,400,390,456) i: Autografsaml."
+}

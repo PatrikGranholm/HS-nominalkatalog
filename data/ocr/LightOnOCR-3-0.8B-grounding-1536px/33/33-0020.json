@@ -1,0 +1,16 @@
+{
+ "id": "33-0020",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](704,90,804,154) U 398\n\n![text](94,202,451,261) N o r b e r g, Olof\n\n![text](94,319,821,491) Katalog över Västerås Gymnasiebibliotek c. 1732. Xeroxkopia efter original i Västerås SLB 1968."
+}

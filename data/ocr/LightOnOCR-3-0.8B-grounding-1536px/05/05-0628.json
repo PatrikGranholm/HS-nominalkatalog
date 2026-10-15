@@ -1,0 +1,16 @@
+{
+ "id": "05-0628",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](522,27,841,97) Vp 11d:1968/69:92\n\n![text](78,146,488,262) B o n d, Edward (1934- eng. förf.\n\n![text](79,314,783,379) Tidig morgon. (Early morning.) Komedi.\n\n![text](81,441,900,510) Pjäshäfte Dramaten spelåret 1968/69. [Dupl.]"
+}

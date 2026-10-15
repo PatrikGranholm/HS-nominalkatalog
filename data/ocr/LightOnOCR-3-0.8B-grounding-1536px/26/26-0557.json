@@ -1,0 +1,16 @@
+{
+ "id": "26-0557",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/557",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](746,47,881,129) I 50 g\n\n![text](75,246,837,310) Lantmäteristyrelsen\n\n![text](72,358,992,538) Handlingar rörande Kungl.lantmäteristyrelsen, sammanförda av generaldirektör Gustaf Ernst Grefberg. 1 bd. Fol."
+}

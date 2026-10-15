@@ -1,0 +1,16 @@
+{
+ "id": "37-0344",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,16,948,103) B. 366.\n\n![text](25,242,604,427) Reftelius, Johannes Doctrina juris publici ..."
+}

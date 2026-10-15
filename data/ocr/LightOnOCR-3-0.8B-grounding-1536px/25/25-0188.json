@@ -1,0 +1,16 @@
+{
+ "id": "25-0188",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,245,644,319) Kungsörsstuteri\n\n![text](27,361,966,433) Se: Hästkultur, Handlingar rör ... X. 377."
+}

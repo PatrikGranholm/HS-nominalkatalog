@@ -1,0 +1,16 @@
+{
+ "id": "30-0203",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](803,33,970,102) I. m. 2.\n\n![text](27,240,975,318) [M a l m s t r ö m , Per ( ) Bibliotekarie]\n\n![text](27,361,953,491) Handlingar till K. bibliotekarien P- M- s biografi. Orig. o. afskr. Fol."
+}

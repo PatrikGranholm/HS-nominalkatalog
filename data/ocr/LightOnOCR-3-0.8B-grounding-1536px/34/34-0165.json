@@ -1,0 +1,16 @@
+{
+ "id": "34-0165",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.86,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](29,242,648,319) [O r a i s o n , d´, släkten]\n\n![text](30,364,946,489) Se: Wijkström, F., Genealogiska utredningar. H. 31 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0550",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![header](14,51,922,127) 3. L.27:1-12.\n\n![text](40,244,943,366) Cederström, Gustaf Olof (1845-1933) målare, skriftst.\n\n![text](40,418,676,480) Ur G- C- efterlämnade papper...\n\n![text](78,503,964,677) 10 a-e. Konceptsamling. 11 a-d. Anteckningsböcker. 1904-23. 4 st. 12. Revue des deux mondes, 1878:aug.\n\n![footer](39,867,194,940) 1954/37"
+}

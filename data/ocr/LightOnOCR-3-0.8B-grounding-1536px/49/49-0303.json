@@ -1,0 +1,16 @@
+{
+ "id": "49-0303",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](122,237,350,307) Vallentuna.\n\n![text](120,348,968,529) Om Vallentuna kyrka;böcker och runeskri- ter därstädes.\n\n![text](119,574,487,649) F.b.12. sid.89-91.\n\n![image](462,803,534,931) circular hole with vertical black stripe\n\n![text](701,804,872,881) 8ZE 6b"
+}

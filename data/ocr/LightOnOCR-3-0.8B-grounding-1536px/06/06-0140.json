@@ -1,0 +1,16 @@
+{
+ "id": "06-0140",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.46,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](48,112,585,181) [B r a s k, Daniel Erichsson]\n\n![text](46,224,881,348) Brasck, Samuel Petri (1613-1668) dram. förf., kyrkoherde\n\n![text](46,401,978,577) Ansökan om strandridaretjänst i Sölvesborg hos kungl. Generalkommersekollegiet för Daniel Erichsson Brask 1666\n\n![text](104,636,400,689) i: Autografsaml.\n\n![image](462,811,533,933) black circle with vertical white line"
+}

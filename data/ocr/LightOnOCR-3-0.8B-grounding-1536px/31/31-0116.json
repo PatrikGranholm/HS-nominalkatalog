@@ -1,0 +1,16 @@
+{
+ "id": "31-0116",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](724,22,952,102) V.f. 154 a.\n\n![text](28,247,588,314) Melsted, Henning von\n\n![text](29,362,998,493) \"Abrakadabra\". En Strindbergsartikel i kritiskt ljus.- Donationen. Svar till Per Hallström. 8:0\n\n![image](464,826,535,946) black circle with vertical gray line inside"
+}

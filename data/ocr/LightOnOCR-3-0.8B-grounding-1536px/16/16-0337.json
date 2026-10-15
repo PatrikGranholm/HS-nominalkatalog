@@ -1,0 +1,16 @@
+{
+ "id": "16-0337",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](41,151,388,217) Grönland.\n\n![text](38,261,922,510) De Grönlandher geztalt, som komme frå Grönlandh [1605]. Samtida afskr. - Smnb.m.: Karl Knutssons historie. - = K. 29."
+}

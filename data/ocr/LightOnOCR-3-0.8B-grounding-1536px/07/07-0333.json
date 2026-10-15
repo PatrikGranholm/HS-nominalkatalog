@@ -1,0 +1,16 @@
+{
+ "id": "07-0333",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](792,19,920,90) Vö. 6.\n\n![text](41,171,825,239) C a s t i l h o , Antonio Feliciano de\n\n![text](40,287,944,471) Bref mellan Echo och Narciss. Öfversättning från portugisiskan af P. A. Borg. - Fol.,pappband."
+}

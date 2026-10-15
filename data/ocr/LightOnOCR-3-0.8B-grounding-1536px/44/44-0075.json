@@ -1,0 +1,16 @@
+{
+ "id": "44-0075",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](759,27,985,101) i: Vt. 128.\n\n![text](26,251,340,316) S t e n b e c k\n\n![text](27,362,616,429) Verser till någon med namnet.\n\n![page_number](698,804,872,887) 44 074"
+}

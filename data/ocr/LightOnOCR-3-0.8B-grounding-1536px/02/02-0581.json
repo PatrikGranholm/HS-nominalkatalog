@@ -1,0 +1,16 @@
+{
+ "id": "02-0581",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](55,212,150,269) Arv\n\n![text](55,379,931,615) Ett Sweriges rikes råds doom breef, om broders och systers barns, sampt deras barne barnes arff, alt in till femte man, efter middelste lagen, som ther uthinnan af them approberas och gillas. ... 1507.\n\n![text](275,670,581,741) I: D. 151, s. 43."
+}

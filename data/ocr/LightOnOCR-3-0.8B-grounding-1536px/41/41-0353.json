@@ -1,0 +1,16 @@
+{
+ "id": "41-0353",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/353",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,248,544,314) Schöldström, B\n\n![text](25,364,459,424) Brev till Th. Ekelund\n\n![text](131,476,964,598) i: Böttiger, C.W., Sonette, deutsch von Schultz. Vf. 57."
+}

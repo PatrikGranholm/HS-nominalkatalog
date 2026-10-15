@@ -1,0 +1,16 @@
+{
+ "id": "05-0043",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.17,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](30,111,992,224) B i e l k e, Nils Adam (1724-1792) riksråd, överste-marskalk, pres. i bergskoll.\n\n![text](30,273,940,396) Petrifikater från Baleberget i Skåne, till vilken samling prof. Anders Jahan Retzius torde bidraga\n\n![text](85,446,381,501) i: Autografsaml."
+}

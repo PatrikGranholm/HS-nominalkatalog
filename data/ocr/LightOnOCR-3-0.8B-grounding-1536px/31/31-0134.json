@@ -1,0 +1,16 @@
+{
+ "id": "31-0134",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](775,15,951,110) $\\times$ A. 693.\n\n![text](24,247,383,316) Mencentius\n\n![text](25,347,664,431) Mencelli passional. 1 vol. 4:o."
+}

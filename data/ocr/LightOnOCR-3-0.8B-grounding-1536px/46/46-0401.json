@@ -1,0 +1,16 @@
+{
+ "id": "46-0401",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](35,147,944,224) [S ö d e r b l o m, Nathan (1866-1931)]ärkebiskop\n\n![text](35,301,924,421) Harnack, Adolf von, Erzbischof Nathan Soederblom [1926]\n\n![text](200,494,625,562) i: Ep. L 33 (Söderblom)\n\n![footer](707,800,879,876) 668 97"
+}

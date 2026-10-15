@@ -1,0 +1,16 @@
+{
+ "id": "18-0233",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,122,711,204) [H a m m a r s t r ö m, Olof, lakej]\n\n![text](40,237,988,354) De la Gardie, Carl Julius (1728-1786) kapten, överkammarherre\n\n![text](38,411,968,601) Anhållan om resepass för sig, dottern Maria Aurora De la Gardie, jungfrun Maja Lena Kilman, pigan Anna Sorander och lakejen Olof Hammarström, 1768\n\n![text](93,644,390,701) i: Autografsaml."
+}

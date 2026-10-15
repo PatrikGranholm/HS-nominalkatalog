@@ -1,0 +1,16 @@
+{
+ "id": "40-0412",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](740,18,968,96) i: Vt. 128.\n\n![text](25,247,500,312) S c h a l i i n , Jonas\n\n![text](24,354,699,424) Verser vid Tillmans bröllop 1681."
+}

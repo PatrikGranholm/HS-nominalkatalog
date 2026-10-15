@@ -1,0 +1,16 @@
+{
+ "id": "50-0558",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](775,10,927,86) B. 960.\n\n![text](19,233,376,302) Widén, Johan\n\n![text](19,349,964,467) Drätsel- och penningverkets förbättring. Fol., Avskrift.\n\n![page_number](705,806,879,880) 557 05"
+}

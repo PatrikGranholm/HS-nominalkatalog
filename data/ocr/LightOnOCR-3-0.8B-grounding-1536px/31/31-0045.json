@@ -1,0 +1,16 @@
+{
+ "id": "31-0045",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](742,29,951,103) Ep. M: 3b.\n\n![text](25,246,690,316) Meijerberg, Carl Jonas\n\n![text](25,357,996,544) Brev till och från samt handlingar m.m. rörande C. J. Meijerberg och andra medlemmar av familjen Meijerberg."
+}

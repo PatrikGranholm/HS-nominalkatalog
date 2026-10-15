@@ -1,0 +1,16 @@
+{
+ "id": "06-1006",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1006",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](772,31,961,106) * B. 403.\n\n![text](40,187,390,254) Bååth, I. M.\n\n![text](42,298,882,424) Tanckar om lagar och frihet, författade i januarii månad 1793."
+}

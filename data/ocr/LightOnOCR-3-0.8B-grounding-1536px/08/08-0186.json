@@ -1,0 +1,16 @@
+{
+ "id": "08-0186",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](794,36,940,106) Vo. 11.\n\n![text](42,125,737,196) Collegium Strengnaesense.\n\n![text](42,242,924,421) Utkast till beskrifning öfver C- S- för och efter antagande af detta namn. Dat.1822. - 8:0. 14 bl."
+}

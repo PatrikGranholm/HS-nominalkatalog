@@ -1,0 +1,16 @@
+{
+ "id": "36-0233",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](1,234,214,302) + Polen\n\n![text](51,398,805,471) Se: Relation, Kort, [1700]. (I: V.s.33 a.)"
+}

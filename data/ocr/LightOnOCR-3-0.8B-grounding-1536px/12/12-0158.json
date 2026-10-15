@@ -1,0 +1,16 @@
+{
+ "id": "12-0158",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](61,132,992,242) E n b e r g, Lars Magnus (1787-1865) lektor i fil. rektor, prof.\n\n![text](62,295,289,354) Kvitto, 1822\n\n![text](120,412,416,469) i: Autografsaml."
+}

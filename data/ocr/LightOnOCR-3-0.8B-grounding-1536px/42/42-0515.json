@@ -1,0 +1,16 @@
+{
+ "id": "42-0515",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](25,240,996,371) Skjöldebrand, Anders Fredrik (1757-1834)\n\n![text](27,357,803,423) Bref till Kronprinsen Carl Johan 1811.\n\n![text](27,414,622,486) Ryggt: Konung Carl XIII. 4:0.\n\n![text](231,527,703,594) Engestr. Osign. N:o 19."
+}

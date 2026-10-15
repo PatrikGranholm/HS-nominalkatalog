@@ -1,0 +1,16 @@
+{
+ "id": "27-0059",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.17,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](740,46,996,122) V.p. 11 b 19\n\n![text](63,203,582,274) La Salle, marquis de\n\n![text](64,376,970,533) Fjäsken eller Den beställsamme. Fritt öfversatt af Elis Schröderheim.\n\n![text](64,550,288,615) 1810-talet.\n\n![text](877,554,964,624) Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0683",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/683",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,240,788,315) Monte, Philippus de (1521-1603)\n\n![text](31,360,357,429) 6 kompositioner.\n\n![text](112,477,970,542) i: Cellectio motettorum ... S. 227."
+}

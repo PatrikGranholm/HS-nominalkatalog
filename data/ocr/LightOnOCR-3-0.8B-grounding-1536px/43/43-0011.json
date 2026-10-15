@@ -1,0 +1,16 @@
+{
+ "id": "43-0011",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,252,503,316) Slaktarebänk\n\n![text](25,367,618,433) Hertig Carls slachtare bänk.\n\n![text](166,474,700,547) Engestr. B.I.1.32.(N:o 5).\n\n![text](701,806,872,881) 43 010"
+}

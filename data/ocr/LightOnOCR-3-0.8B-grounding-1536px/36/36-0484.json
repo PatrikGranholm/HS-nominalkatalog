@@ -1,0 +1,16 @@
+{
+ "id": "36-0484",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](85,88,512,214) [P r o b s t, Adrian ty. med stud]\n\n![text](83,264,961,381) Se Ivar Anderssons papper Om oroligheterna vid universitetet i München 1943\n\n![text](140,437,312,495) i: L 91:2"
+}

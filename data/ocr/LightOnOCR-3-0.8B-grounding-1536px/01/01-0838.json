@@ -1,0 +1,16 @@
+{
+ "id": "01-0838",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/838",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](190,258,783,327) Amnehärads socken, Skarab.län.\n\n![text](188,364,438,437) F.h.9 avd.3."
+}

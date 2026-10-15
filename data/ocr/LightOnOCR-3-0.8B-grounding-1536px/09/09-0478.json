@@ -1,0 +1,16 @@
+{
+ "id": "09-0478",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/478",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,151,929,222) [D a r d e l , F. von , f.1817, d.1901. ]\n\n![text](48,269,987,447) Biografiska uppgifter om D- i: Mandelgren,N.M.: Samlingar om Svenska konstnärer. Målare. = I.52."
+}

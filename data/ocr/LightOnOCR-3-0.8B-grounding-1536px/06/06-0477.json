@@ -1,0 +1,16 @@
+{
+ "id": "06-0477",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](681,25,837,83) F d 10 b\n\n![text](33,167,538,224) Brinnerus, Osvaldus\n\n![text](32,279,981,398) Har ägt Sophocles, Tragoediae Sophoclis ... Antverpiae 1570."
+}

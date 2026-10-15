@@ -1,0 +1,16 @@
+{
+ "id": "15-0395",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](59,148,988,257) G e r d e s, Frans Joachim (1670-1735) statssekr., landshövding, adlad Ehrenstrahl\n\n![text](60,316,621,371) Se: Ehrenstrahl, Frans Joachim"
+}

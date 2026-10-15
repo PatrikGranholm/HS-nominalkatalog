@@ -1,0 +1,16 @@
+{
+ "id": "42-0714",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,194,342,425) ä Skeninge Grafstenar i S.\n\n![text](761,354,929,427) F.1.4.b."
+}

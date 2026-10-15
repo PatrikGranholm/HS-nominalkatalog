@@ -1,0 +1,16 @@
+{
+ "id": "35-0492",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](55,217,422,290) [P e t r i, Olaus]\n\n![text](53,336,972,462) Se: Stephens, G., Tobiae Comedia. [Anmälan av uppl. 1849.].\n\n![text](560,477,822,539) Autografsaml."
+}

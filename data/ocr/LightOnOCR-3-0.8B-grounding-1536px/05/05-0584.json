@@ -1,0 +1,16 @@
+{
+ "id": "05-0584",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/584",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,19,920,90) U. 82.\n\n![text](38,189,488,254) Boktryckeri.\n\n![text](40,306,983,484) Om boktryckeri, bokhandel och tryckfrihet. Utdrag ur Kungl. förordningar, gällande 1802 och följande före revolutionen."
+}

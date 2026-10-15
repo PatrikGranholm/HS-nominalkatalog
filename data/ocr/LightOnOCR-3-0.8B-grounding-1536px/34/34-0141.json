@@ -1,0 +1,16 @@
+{
+ "id": "34-0141",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](718,19,909,109) i: K. 47.\n\n![text](25,244,872,316) \"O m e n K o n u n g i P o l e n\n\n![text](25,359,994,488) och en konung i Böhmen\" eller \"Den kyska drottningens räddning\". Bl. 196 v.- 218 v."
+}

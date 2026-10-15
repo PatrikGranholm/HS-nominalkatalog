@@ -1,0 +1,16 @@
+{
+ "id": "36-0003",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,251,668,314) P f e f f e l , Gottlieb Conrad\n\n![text](29,366,420,425) Poetische Versuche.\n\n![text](91,424,990,487) Smb.m. Gessner, S., Idyllen ... Vu. 80."
+}

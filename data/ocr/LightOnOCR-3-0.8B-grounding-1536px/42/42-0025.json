@@ -1,0 +1,16 @@
+{
+ "id": "42-0025",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](777,19,963,90) I. s. 20.\n\n![text](24,237,765,311) [S i e g r o t h , Gustaf Adolf von]\n\n![text](23,356,967,476) Handlingar rör. general Gustaf Adolf von Sieg- roth. Fol. 1 vol."
+}

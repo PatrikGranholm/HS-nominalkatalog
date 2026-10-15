@@ -1,0 +1,16 @@
+{
+ "id": "33-0499",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](740,76,931,154) D. 142 a.\n\n![text](28,240,892,312) N y s t r ö m , Johan Fredrik (1855-1918)\n\n![text](29,360,956,540) Anteckningar efter föreläsningar vid Uppsala Universitet samt kollegier hållna därstädes. 2 portf., 8:o & lit. 8:o."
+}

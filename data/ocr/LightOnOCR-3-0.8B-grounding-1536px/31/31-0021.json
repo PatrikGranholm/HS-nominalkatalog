@@ -1,0 +1,16 @@
+{
+ "id": "31-0021",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](703,27,929,104) i: V.t. 63.\n\n![title](27,254,260,318) Medevi\n\n![text](28,362,999,550) Berättelse om ett vid Medevi brunn år 1725 till firande av konung Fredrik I:s namnsdag anställdt upptåg, förf. av Sam. Rogberg. 1 ark 4:0."
+}

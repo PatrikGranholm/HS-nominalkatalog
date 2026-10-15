@@ -1,0 +1,16 @@
+{
+ "id": "37-0241",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](53,221,248,276) Rasmus\n\n![text](53,390,979,562) Rasmus Pasqvinus, det är Swar uppå det öfwer Anders Riddermarks gratulation hijt sände pasqvill sammanfat- tat, af Giss man på.\n\n![text](274,611,635,678) I: V.s.33 a (nr 18)."
+}

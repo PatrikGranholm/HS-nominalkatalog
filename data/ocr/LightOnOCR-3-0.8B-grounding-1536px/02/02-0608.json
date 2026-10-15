@@ -1,0 +1,16 @@
+{
+ "id": "02-0608",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](70,87,520,147) Asarums källa\n\n![text](72,200,442,257) Ett svenskt Lourdes.\n\n![text](72,314,533,377) Ahnlund, Nils, excerpter.\n\n![text](129,429,316,490) i: L 69:60"
+}

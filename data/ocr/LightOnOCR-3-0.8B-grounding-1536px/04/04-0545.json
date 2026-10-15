@@ -1,0 +1,16 @@
+{
+ "id": "04-0545",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](44,185,525,259) Biblia Regia\n\n![text](46,299,988,537) eller Antwerpen-Polyglotten (1569) Se: Montanus, B. A. : . . . . . brevväxling rör... polyglott-bibeln. - A. 902."
+}

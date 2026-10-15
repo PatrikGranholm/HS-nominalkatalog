@@ -1,0 +1,16 @@
+{
+ "id": "08-0006",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](803,15,950,84) Va. 12.\n\n![text](48,174,624,239) Cicero, Marcus Tullius\n\n![text](46,288,273,351) De legibus.\n\n![text](130,348,948,468) Item: Excerptum ex Flavii Vegetii Renati libro 2 de re militari.\n\n![list](127,462,986,533)\n4. Papper. Träpärmar överdragna med skinn."
+}

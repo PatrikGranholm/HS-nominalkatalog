@@ -1,0 +1,16 @@
+{
+ "id": "01-0617",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](759,6,928,78) * A.435.\n\n![text](29,234,238,300) Alm, J.\n\n![text](31,347,947,471) Annotationes nonuullae circa Repetitionem Theologicam Benzelii.... & J.Alm editae. 8:0."
+}

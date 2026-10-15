@@ -1,0 +1,16 @@
+{
+ "id": "05-0220",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](757,12,946,96) * D. 708.\n\n![text](46,172,414,247) Biörnclou,\n\n![text](43,284,964,474) Literare viri ,cujusdam nobilis, ad amicum de moderno rerum statu ac modo formandorum hoc tempore in Svecia consitiorum.1664."
+}

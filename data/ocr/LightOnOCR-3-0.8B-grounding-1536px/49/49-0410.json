@@ -1,0 +1,16 @@
+{
+ "id": "49-0410",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](800,22,952,106) A. 733.\n\n![text](21,241,538,427) Wallquist, Olof Predikningar. 1 vol. 4:o.\n\n![text](701,807,875,881) SCb 6b"
+}

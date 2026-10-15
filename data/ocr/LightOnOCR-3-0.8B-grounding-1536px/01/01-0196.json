@@ -1,0 +1,16 @@
+{
+ "id": "01-0196",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](85,109,975,224) Adlercreutz, Thomas (1643-1710) kungl. räntmästare\n\n![text](87,281,811,340) Ansökan om resepass för husfolket, 1706\n\n![text](142,398,438,454) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0174",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](762,27,931,106) Vp. 125.\n\n![text](33,177,651,244) K e l l g r e n , Johan Henrik\n\n![text](34,292,990,472) Gustaf Vasa. Tragisk opera i tre acter. [Efter Gustaf III:s plan och utkast].- 4:o. 50 bl. ( G.III:s handbibl. Nr.137)."
+}

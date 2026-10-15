@@ -1,0 +1,16 @@
+{
+ "id": "42-0216",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.82,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](675,62,814,128) L 96:23\n\n![text](44,144,753,261) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](42,314,957,444) Fågänggå... Minnen, vandringar, utkast. [Tr.1959]\n\n![text](46,462,198,517) 182 blad\n\n![text](43,577,230,630) Maskinskr."
+}

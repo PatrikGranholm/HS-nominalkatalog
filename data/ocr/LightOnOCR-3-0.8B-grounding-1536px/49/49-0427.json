@@ -1,0 +1,16 @@
+{
+ "id": "49-0427",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,124,514,184) Valrörelsen 1902\n\n![text](30,269,771,330) Insamlingsupprop inför valrörelsen 1902.\n\n![text](140,415,387,471) i: LA 1: F 18\n\n![page_number](707,804,879,875) 49 452"
+}

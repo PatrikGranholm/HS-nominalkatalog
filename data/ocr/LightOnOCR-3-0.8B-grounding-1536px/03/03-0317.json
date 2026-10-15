@@ -1,0 +1,16 @@
+{
+ "id": "03-0317",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,218,481,295) [ Becker, von ]\n\n![text](46,339,720,407) Se: Becker, H.v.: Biograf. anteckn."
+}

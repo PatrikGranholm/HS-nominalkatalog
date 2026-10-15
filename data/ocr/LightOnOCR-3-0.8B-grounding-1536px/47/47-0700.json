@@ -1,0 +1,16 @@
+{
+ "id": "47-0700",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](814,12,949,109) U. 45.\n\n![text](24,247,520,312) T o r s s e l l , Gustaf\n\n![text](24,363,942,488) Strödda bibliografiska anteckningar. 3 hften. 8:o.\n\n![page_number](696,801,868,880) 002 47"
+}

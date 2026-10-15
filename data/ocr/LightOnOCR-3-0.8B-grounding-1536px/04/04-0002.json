@@ -1,0 +1,16 @@
+{
+ "id": "04-0002",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](50,136,222,214) [B e r g]\n\n![text](48,251,905,375) Boije, Otto Ernst (1719-1781) krigsråd, landshövding\n\n![text](48,429,922,543) Anmodan till herr Berg att anskaffa resepass åt herr Krall med sitt folk 1765\n\n![text](105,602,401,656) i: Autografsaml."
+}

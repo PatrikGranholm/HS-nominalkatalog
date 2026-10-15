@@ -1,0 +1,16 @@
+{
+ "id": "33-0579",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/579",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,243,527,314) O d e l b e r g , Herman\n\n![text](29,356,955,481) Se: Handlingar rör. medlemmar af Svenska Teatern. 1 vol. fol. T. 6."
+}

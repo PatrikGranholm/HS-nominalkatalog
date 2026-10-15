@@ -1,0 +1,16 @@
+{
+ "id": "05-0729",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  963
+ ],
+ "text": "![text](38,151,656,212) Bordesholms kloster\n\n![text](39,259,959,427) Se: Coronaeus, Martin.: Antiquiteten des Closters Bordesholm. K. 79."
+}

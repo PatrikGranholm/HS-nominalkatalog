@@ -1,0 +1,16 @@
+{
+ "id": "06-0370",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](39,172,475,241) Brenner, Elias\n\n![text](39,284,959,363) 45 ritningar af monumenter i Finland. - Orig.\n\n![text](161,383,917,511) i: Peringskiöld, J.: Monum.Sveo-Goth. 5,61 a.\n\n![text](729,527,862,596) F.h. 5"
+}

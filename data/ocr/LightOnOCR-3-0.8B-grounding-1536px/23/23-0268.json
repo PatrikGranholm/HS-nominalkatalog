@@ -1,0 +1,16 @@
+{
+ "id": "23-0268",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/268",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](514,51,909,116) Ellen Keys saml. 68:9\n\n![text](109,174,966,242) K e y, Ellen Karolina Sofia (1849-1926) förf:a\n\n![text](111,296,908,412) \"Minnesord om Carl Magnus Stenbock\", tryckt och i manuskript, 1923.\n\n![footer_image](462,802,533,922) black circle with vertical white line\n\n![footer](99,862,379,927) Acc.nr. 1964/82"
+}

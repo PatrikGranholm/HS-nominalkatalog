@@ -1,0 +1,16 @@
+{
+ "id": "11-0202",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.63,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](618,29,924,106) Vp 11e:1986/87:7\n\n![text](61,148,609,219) E h n m a a r k , Anders (1931- )\n\n![text](294,219,314,265) &\n\n![text](62,264,646,333) E n q u i s t , Per-Olov (1934- )\n\n![text](64,383,307,438) FURSTESPEGEL.\n\n![text](62,495,992,560) Pjäshäfte Stockholms Stadsteater spelåret 1986/87.\n\n![text](64,548,237,618) [Duplic.]"
+}

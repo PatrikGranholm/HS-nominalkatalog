@@ -1,0 +1,16 @@
+{
+ "id": "42-0346",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](735,58,911,128) U 386: 12\n\n![text](109,230,816,354) S j ö g r e n, Carl Arthur (1874-1951) bokkonstnär\n\n![text](111,416,463,476) Sjögrenbibliografi."
+}

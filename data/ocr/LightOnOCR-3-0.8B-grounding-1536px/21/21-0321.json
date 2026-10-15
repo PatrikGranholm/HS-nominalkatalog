@@ -1,0 +1,16 @@
+{
+ "id": "21-0321",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,197,396,262) J a n k o w i t z\n\n![text](46,309,574,379) ( slag d. 24 febr. 1645).-\n\n![text](79,374,961,448) Uppställningsplan i: = X. 852 a: nr.33-34."
+}

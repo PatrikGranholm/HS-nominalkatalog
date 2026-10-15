@@ -1,0 +1,16 @@
+{
+ "id": "21-0292",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/292",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.16,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](55,101,742,176) [Jacobsson, Samuel, bergsman]\n\n![text](55,211,928,281) Cronstedt, Axel Fredrik (1722-1765) bergmästare\n\n![text](51,326,983,557) Utdrag ur domboken, hållen vid Söderbärkes lagtima bergsting, ang. försäljning av bergsmannens Ewold Knutsens fasta egendom till bergsmannen Samuel Jacobsson i Perhindersbo 1762\n\n![text](108,612,404,669) i: Autografsaml."
+}

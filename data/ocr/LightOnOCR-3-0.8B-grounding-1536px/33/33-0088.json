@@ -1,0 +1,16 @@
+{
+ "id": "33-0088",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](809,16,1000,125) B.417a:12.\n\n![text](62,232,564,290) Nordling, Ernst Victor\n\n![text](62,342,900,521) Föreläsningar i konkurs-rätt af professor E.V. Nordling. [Anteckningar av] A.H. Looström. 1-2. 8:0.\n\n![list](98,574,338,694)\n1. H.T. 1872.\n2. V.T. 1873."
+}

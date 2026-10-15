@@ -1,0 +1,16 @@
+{
+ "id": "25-0135",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/135",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,25,948,94) U. 170.\n\n![title](25,242,711,316) Kungl. biblioteket\n\n![text](27,369,999,739) Kolsrud, Oluf, Katalog over blade og brudstykker av middelalderlige pergamentshaandskrifter, som er brugt til indbinding av norske og islandske codices, samt over palimpsester blandt de samme codices i Kgl bibl. i Stockholm. Lit.tv. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0256",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](822,18,950,96) X. 79.\n\n![text](27,244,504,310) Sympatikurer\n\n![text](26,357,931,480) Allehanda läkemedel och sympathie-curer. Ägd af Nescher. 1 vol. 4:0.\n\n![page_number](703,804,876,881) 254 96"
+}

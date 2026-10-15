@@ -1,0 +1,16 @@
+{
+ "id": "40-0122",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](720,29,968,98) Va. 25 a: 2.\n\n![text](25,247,577,312) S a l l u s t i u s , C. C.\n\n![text](24,362,990,657) L. Crispi Salustii liber de coniuratione L.Ser. Catiline. Impress. 1510. 1 vol. fol. Texten försedd med talrika anteckningar, utförda av samma hand i 1500-talskursiv. (Anteckningar av samma hand i Va. 25 a 1)."
+}

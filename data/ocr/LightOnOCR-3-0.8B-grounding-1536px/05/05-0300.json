@@ -1,0 +1,16 @@
+{
+ "id": "05-0300",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](569,62,869,128) Vp 11d:1989/90:2\n\n![text](67,168,702,237) B l a n c h e , August (1811–1868)\n\n![text](68,287,289,341) Hittebarnet.\n\n![text](66,664,922,737) Pjäshäfte Dramaten spelåret 1989/90. [Duplic.]"
+}

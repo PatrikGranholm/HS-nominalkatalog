@@ -1,0 +1,16 @@
+{
+ "id": "21-0173",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](62,116,677,177) Ironside, Durham, England\n\n![text](62,232,676,290) Papper rörande egendomen Ironside\n\n![text](192,343,360,406) i: L 92:4"
+}

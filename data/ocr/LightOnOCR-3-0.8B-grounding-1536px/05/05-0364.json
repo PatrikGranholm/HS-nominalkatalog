@@ -1,0 +1,16 @@
+{
+ "id": "05-0364",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](33,103,500,158) Blockhusudden\n\n![text](34,215,347,270) Dalarö. Landsort.\n\n![text](33,330,494,389) Ahnlund, Nils, excerpter.\n\n![text](89,444,277,506) i: L 69:32"
+}

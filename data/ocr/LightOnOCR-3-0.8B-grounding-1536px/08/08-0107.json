@@ -1,0 +1,16 @@
+{
+ "id": "08-0107",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.49,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](837,56,988,131) F.e. 5.\n\n![header](43,148,237,214) Codex\n\n![text](41,264,999,516) legum Regni Sveciae antiquarum, quales sunt Uplandicae, Westrogothicae, Ostrogothicae, Sudermannicae, Wessmannicae, Helsingicae, Dalicae a Johanne Loccenio Latine versae. - 4:0. Orig."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0085",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](400,64,751,130) Vp 11d:1998/99:13\n\n![text](54,179,424,238) Schnitzler, Arthur\n\n![text](51,287,765,356) Fröken Else. Övers.: Susanne Widén.\n\n![text](52,407,914,527) Duplic. pjäsmanuskript, Dramaten, spelåret 1998-1999. Se realkatalogen"
+}

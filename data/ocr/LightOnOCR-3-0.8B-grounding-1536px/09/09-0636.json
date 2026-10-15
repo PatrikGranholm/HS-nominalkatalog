@@ -1,0 +1,16 @@
+{
+ "id": "09-0636",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.74,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](54,137,968,251) De la Gardie, Gustaf Adolph (1647-1695) kanslråd, president\n\n![text](55,309,877,374) Bure, Jacob (16 -1709) lagman, landshövding\n\n![text](55,425,983,657) Betygande av titlarna hos fältmarskalk Claes Tott, kanslrådet Per Sparre, pres. Anders Gyldenclow, pres. Gustaf Adolph De la Gardie, generalguvernör Otto Wilhelm von Königsmark 1699\n\n![text](114,715,411,770) i: Autografsaml."
+}

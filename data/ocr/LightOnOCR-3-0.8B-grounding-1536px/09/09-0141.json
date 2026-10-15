@@ -1,0 +1,16 @@
+{
+ "id": "09-0141",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](654,58,924,122) M 171 a 16:1-8\n\n![text](85,191,846,312) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](88,375,981,492) Excerpter angående järnvräkeri och järnstämpling 1604-1856 & suppl. 1-2."
+}

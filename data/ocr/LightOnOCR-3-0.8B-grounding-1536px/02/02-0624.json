@@ -1,0 +1,16 @@
+{
+ "id": "02-0624",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](44,214,764,287) Aschaneus, Martin Laurentii\n\n![text](44,324,925,461) Een lithen hws regla... (på vers). Afskr. (Orig. dat.1614.)\n\n![list](46,441,929,567)\n1) i: Regula pietatis m.m. (sammelbd) 4:0. Blått pappbd. Teol. uppb. - Vs.27.\n\n![list](48,554,912,746)\n2) i: Åtskilliga gambla äfventyr, legender o. rim, afskr. af Wennaesius. 8:0. (Ant.Ark. D. 80.) Sammetsb. Vs.28.\n\n![image](468,834,538,953) black circle with vertical white line"
+}

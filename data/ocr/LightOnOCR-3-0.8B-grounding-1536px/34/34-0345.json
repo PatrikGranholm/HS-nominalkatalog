@@ -1,0 +1,16 @@
+{
+ "id": "34-0345",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,33,75,106) 1.\n\n![text](24,190,601,256) Oxenstierna, Axel\n\n![text](25,302,930,431) Rådet till dr. Kristina vid avträddandet från regeringen 12 aug. 1654.\n\n![text](188,469,740,542) Engestr. B.I.1.1.(N:o 139).\n\n![text](25,585,319,659) [Andra avskr.]\n\n![text](187,698,842,772) Engestr. B.I.2.11.(N:o 59 & 62)."
+}

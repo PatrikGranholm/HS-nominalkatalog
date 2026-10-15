@@ -1,0 +1,16 @@
+{
+ "id": "32-0555",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/555",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](614,43,918,114) Vp 11d:1978/79:6\n\n![text](112,154,564,215) Nilsson, Christina\n\n![text](112,266,855,331) Du måste förstå att jag älskar fantomen.\n\n![text](111,437,970,508) Pjäshäfte Dramaten spelåret 1978/79. [Duplic.]"
+}

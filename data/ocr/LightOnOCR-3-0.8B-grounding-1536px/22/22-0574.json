@@ -1,0 +1,16 @@
+{
+ "id": "22-0574",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/574",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,15,916,87) U. 222.\n\n![text](38,207,569,272) Karl XIII:s bibliotek.\n\n![text](40,318,957,494) Catalogue uppå boksamlingen, som finnes uti konungens (Carl XIII:s) små rum. - 1 Konvol. Fol."
+}

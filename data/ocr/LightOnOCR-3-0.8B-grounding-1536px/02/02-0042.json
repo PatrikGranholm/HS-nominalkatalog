@@ -1,0 +1,16 @@
+{
+ "id": "02-0042",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](688,52,935,120) i: Ep.R.9:3.\n\n![text](55,235,550,298) Anderberg, Annie\n\n![text+](688,288,977,359) tidn.-korresp.\n\n![text](55,407,983,525) Intryck från Folkförbundets möte i Genève den 15 nov. – 19 dec.1920."
+}

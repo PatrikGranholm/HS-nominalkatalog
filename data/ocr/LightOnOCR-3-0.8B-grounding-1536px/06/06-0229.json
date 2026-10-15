@@ -1,0 +1,16 @@
+{
+ "id": "06-0229",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](629,57,933,133) Vp 11d:1977/78:4\n\n![text](111,168,707,287) B r e c h t, Bertolt (1898-1956) ty. förf.\n\n![text](110,337,964,399) Kritcirkeln. Övers.: Brita & Johannes Edfeldt.\n\n![text](109,534,946,604) Pjäshäfte Dramaten spelåret 1977/78. [Dupl.]"
+}

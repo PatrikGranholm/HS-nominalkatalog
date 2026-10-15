@@ -1,0 +1,16 @@
+{
+ "id": "37-0274",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](825,25,975,110) x. 104.\n\n![text](27,250,262,321) R e c e p t\n\n![text](27,362,909,487) Samling av franska recept. Från 1600-talet. avl. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0185",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](737,58,985,125) i: Vt. 128:1\n\n![text](42,168,742,241) Björlingh, Olof, lagman\n\n![text](42,283,964,407) Nyårsgåfwa 1697 till B., undertecknad af dess son Johannes Björlingh. - Fol.\n\n![text](206,401,837,467) ——— Begräfningsverser, 1735. - Fol."
+}

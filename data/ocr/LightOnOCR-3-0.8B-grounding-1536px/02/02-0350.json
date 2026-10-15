@@ -1,0 +1,16 @@
+{
+ "id": "02-0350",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](768,6,905,82) D. 849.\n\n![text](54,217,535,277) Arckenholtz, Johan\n\n![text](54,384,801,507) Sagu-brott af 1734 års riksdag i Stockholm. 1 vol., fol."
+}

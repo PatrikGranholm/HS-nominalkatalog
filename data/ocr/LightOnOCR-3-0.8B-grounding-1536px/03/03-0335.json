@@ -1,0 +1,16 @@
+{
+ "id": "03-0335",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](51,112,959,227) Beck - Friis, Corfitz Ludvig (1724-1798) generalmajor\n\n![text](51,279,940,460) \"Uträkning på 3:e Quartalets Inquartering wid Kongl. Lifgardet och Herr Capitaine CGV Redekens Compagnie\", 1748\n\n![text](109,517,403,571) i: Autografsaml."
+}

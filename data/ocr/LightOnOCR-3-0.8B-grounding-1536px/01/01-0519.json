@@ -1,0 +1,16 @@
+{
+ "id": "01-0519",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,198,479,277) [ Albanien ]\n\n![text](42,312,962,557) Dispazzi pubblici al senato di Venezia del reggimento straordinario d'Albania de Nicolo 2:do Bartolommeo Erizzo provveditore straordinario á Catharo 1691-1694."
+}

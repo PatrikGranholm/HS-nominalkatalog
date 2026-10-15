@@ -1,0 +1,16 @@
+{
+ "id": "42-0322",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](759,22,966,94) $\\times$ F. m. 21.\n\n![text](26,240,475,311) Sjöborg, N. H.\n\n![text](26,357,988,477) Svenska fornlemningar granskade och afteckningar resor sommaren 1832. Fol."
+}

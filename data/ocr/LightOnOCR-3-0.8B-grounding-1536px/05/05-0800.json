@@ -1,0 +1,16 @@
+{
+ "id": "05-0800",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/800",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.01,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](833,31,937,96) X 444\n\n![text](71,222,991,401) B o r t k i e w i c z, Ladislaus von (1868-1931) statistiker och national-ekonom, professor i Berlin\n\n![text](72,460,988,690) Koncept till föreläsningar i statistik, national-ekonomi och försäkringsväsen, div. andra anteckningar i dessa ämnen, brev, l tryckt skrift. [Se innehålls- och brevförteckning i realkat.]\n\n![footer_image](470,807,542,928) black circle with vertical white stripe\n\n![footer](73,814,227,883) 1974/136"
+}

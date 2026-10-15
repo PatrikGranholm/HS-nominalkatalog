@@ -1,0 +1,16 @@
+{
+ "id": "04-0715",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/715",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](44,190,537,269) [ Birgitta, S:ta]\n\n![text](43,307,981,488) Se: Sermo anonymi de S. Birgitta ejusque Revelationibus. I: Ms.Bibl. Casanatense (Roma) 2048. - 4:0.\n\n![text](548,481,718,541) A. 14 e."
+}

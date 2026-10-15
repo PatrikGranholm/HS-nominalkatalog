@@ -1,0 +1,16 @@
+{
+ "id": "42-0453",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](798,12,950,99) I. 147.\n\n![text](26,247,219,310) Skara\n\n![text](25,349,990,425) stifts matrikel skrifven efter 1826. Orig. 4:0."
+}

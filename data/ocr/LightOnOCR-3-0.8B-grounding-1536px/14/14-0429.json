@@ -1,0 +1,16 @@
+{
+ "id": "14-0429",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](774,22,944,94) Vf. 104.\n\n![text](42,170,988,351) Friselius, J A f.d.student Vitra skrifter.- 1 Konv. Fol."
+}

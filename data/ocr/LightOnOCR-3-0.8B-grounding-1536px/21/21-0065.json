@@ -1,0 +1,16 @@
+{
+ "id": "21-0065",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](30,236,320,299) I h r e, Johan\n\n![text](29,346,968,527) Ett brev till \"Monsieur\", dat. Upsala 3 maj 1748 om bl.a. \"les loix des Gothes\" och Sparfwemfelt.\n\n![text](192,568,596,641) Engestr. B.III.1.24."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0142",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,113,885,240) [ M a l m b e r g, Karl Axel Emmanuel (1851- ) inspektor]\n\n![text](71,267,464,325) biografiska uppgifter\n\n![text](290,379,554,441) i: Ep. L 32:15"
+}

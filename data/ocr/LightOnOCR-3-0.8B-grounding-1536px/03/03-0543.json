@@ -1,0 +1,16 @@
+{
+ "id": "03-0543",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,133,911,246) Benedictus Olai (omkr. 1523-1582) läkare\n\n![text](55,301,835,363) Meteorologiska anteckningar 1572-73. 4 bl.\n\n![text](114,419,411,474) i: Autografsaml."
+}

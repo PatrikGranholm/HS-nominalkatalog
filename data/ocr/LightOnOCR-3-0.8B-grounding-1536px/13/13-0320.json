@@ -1,0 +1,16 @@
+{
+ "id": "13-0320",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,194,825,264) Ferdinand Maria av Bajern\n\n![text](27,309,657,382) Brev till k. m:t, 11 mars 1675.\n\n![text](148,421,698,497) Engestr. B.II.1.11.(nr 36)."
+}

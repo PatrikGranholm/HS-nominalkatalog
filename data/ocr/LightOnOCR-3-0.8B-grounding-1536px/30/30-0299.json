@@ -1,0 +1,16 @@
+{
+ "id": "30-0299",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](681,33,970,106) i: I. b. 25:2.\n\n![text](30,244,872,319) [Mannerhjerta, Ulric Emanuel]\n\n![text](30,364,975,491) Tjänstgöringsbetyg för M., utfärdadt av Beskow den 18.7. 1833."
+}

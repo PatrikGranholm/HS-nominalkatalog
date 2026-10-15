@@ -1,0 +1,16 @@
+{
+ "id": "02-0829",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/829",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,218,892,297) [ Augsburgiska bekännelsen ]\n\n![text](49,341,975,464) Then Augsburgiska bekännelsens Apologia eller försvarelse. - 4:0.\n\n![text](233,515,662,576) = Engestr. B.X.1.104."
+}

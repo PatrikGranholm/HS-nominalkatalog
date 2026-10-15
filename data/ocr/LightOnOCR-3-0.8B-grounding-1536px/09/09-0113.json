@@ -1,0 +1,16 @@
+{
+ "id": "09-0113",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](772,42,917,109) I.å. 4.\n\n![text](42,147,654,219) [Dahlgren, Carl Peter]\n\n![text](38,265,977,446) Tacksamhetsadress till bankokommissarien C-P-D- från Hedvig Eleonorae församlingsbor i Stockholm. Dat. Dec. 1879. - Orig. Fol."
+}

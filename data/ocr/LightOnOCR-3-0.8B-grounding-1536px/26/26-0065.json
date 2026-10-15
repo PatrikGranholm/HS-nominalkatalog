@@ -1,0 +1,16 @@
+{
+ "id": "26-0065",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](798,22,949,102) D. 242.\n\n![text](25,252,565,322) Lagerbring, Sven\n\n![text](27,381,966,504) Afhandling om heraldiquen eller vapen-konsten, af Sven Bring. 4:0."
+}

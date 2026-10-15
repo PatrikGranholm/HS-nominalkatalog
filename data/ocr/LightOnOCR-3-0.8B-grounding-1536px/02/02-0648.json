@@ -1,0 +1,16 @@
+{
+ "id": "02-0648",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](735,29,981,98) i: Vt.128:1.\n\n![text](40,192,592,374) Aschanius, Petrus, Se: Djurström, J.: Verser."
+}

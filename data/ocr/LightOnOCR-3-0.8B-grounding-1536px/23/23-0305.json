@@ -1,0 +1,16 @@
+{
+ "id": "23-0305",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](809,33,938,106) R. 16.\n\n![text](54,195,956,264) K e y, Emil (1822- )Politiker,Postmästare\n\n![text](55,307,992,497) Försök till Svenska tidningspressens historia. Andra delen (1719-1772). Avskrifter och utdrag ur tryckta och otryckta handlingar.-"
+}

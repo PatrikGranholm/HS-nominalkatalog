@@ -1,0 +1,16 @@
+{
+ "id": "03-0263",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.49,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](61,137,425,206) Barthélemy\n\n![text](64,251,440,317) Se: Saint-Barthélemy"
+}

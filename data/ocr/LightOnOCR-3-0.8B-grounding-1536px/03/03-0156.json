@@ -1,0 +1,16 @@
+{
+ "id": "03-0156",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](38,201,353,266) Bara härad\n\n![text](40,314,674,380) Sockenbeskrifning. - Fol. Orig.\n\n![text](204,419,737,488) = Engestr. B.VIII.2.46,59."
+}

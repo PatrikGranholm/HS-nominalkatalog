@@ -1,0 +1,16 @@
+{
+ "id": "21-0651",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/651",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](48,158,440,232) [ J o r d f a l l ]\n\n![text](44,276,966,348) Se:[Brandalsund]. Om ett jordfall ... = M.37."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0528",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,22,946,102) U. 287.\n\n![text](26,250,397,312) T i l a s , Daniel\n\n![text](24,360,990,538) Framledne landshöfdingens ... Baron Daniel Ti- las Heraldiske, Genealogiske, Topographiske ... manuscript etc ...\n\n![text](109,535,798,594) Smb.m. M. von Celses manuscript.\n\n![text](707,801,879,875) 225 27"
+}

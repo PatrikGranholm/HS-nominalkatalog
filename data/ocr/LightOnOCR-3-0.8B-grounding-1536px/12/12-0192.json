@@ -1,0 +1,16 @@
+{
+ "id": "12-0192",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,167,903,292) [ E n g e l , Abraham , Skeppskonstruktör. (1803-45).]\n\n![text](47,317,700,387) Se: Andersson, J.F. = I.e. 22."
+}

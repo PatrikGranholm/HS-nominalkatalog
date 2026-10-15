@@ -1,0 +1,16 @@
+{
+ "id": "08-0047",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](54,107,891,177) C l a s o n, Anna Lovisa g. Bunge (1740-1815)\n\n![text](55,227,468,286) Se: Bunge, Anna Lovisa\n\n![text](112,342,409,397) i: Autografsaml."
+}

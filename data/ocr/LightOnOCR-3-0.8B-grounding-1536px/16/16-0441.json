@@ -1,0 +1,16 @@
+{
+ "id": "16-0441",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](25,204,340,272) Gustav I\n\n![text](24,318,952,458) Konung Gustafs bröllops bref till Lasse Kafle på Hallarö. 1536. Avskr.\n\n![text](129,493,640,569) Engestr. B.IV.1.7.(nr 9)."
+}

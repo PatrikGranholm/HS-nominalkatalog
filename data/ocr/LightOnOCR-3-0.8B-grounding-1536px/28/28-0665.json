@@ -1,0 +1,16 @@
+{
+ "id": "28-0665",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/665",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.57,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](157,199,650,267) Litslena socken, Ups.län.\n\n![text](159,312,385,376) F.h.2: III."
+}

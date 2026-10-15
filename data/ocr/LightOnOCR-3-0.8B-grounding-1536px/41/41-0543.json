@@ -1,0 +1,16 @@
+{
+ "id": "41-0543",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,237,770,317) [S e t h , Gabriel von, (1690-1774)]\n\n![text](27,357,999,431) Se: Tessin; Gravskrift över Seth. i: Vs. 128."
+}

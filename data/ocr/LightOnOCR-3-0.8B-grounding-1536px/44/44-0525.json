@@ -1,0 +1,16 @@
+{
+ "id": "44-0525",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,247,383,311) Stockholm\n\n![text](29,362,477,426) Storkyrkoförsamlingen.\n\n![text](66,466,988,596) Se: Örnberg, L.V., Anteckningar och utdrag ur Stockholms kyrkoböcker. 3. I. 79:3.\n\n![text](707,797,879,872) 44 522"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0122",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](755,57,951,121) M 171 a 28\n\n![text](88,222,854,342) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](90,404,964,523) Erik Dahlgrens levnad, skildrad av honom själv, 1930. Originalmanus."
+}

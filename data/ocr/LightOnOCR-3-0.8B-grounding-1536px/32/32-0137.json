@@ -1,0 +1,16 @@
+{
+ "id": "32-0137",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](820,22,974,111) B. 554.\n\n![text](25,252,385,324) Myntväsen\n\n![text](27,370,974,494) Kongl. bref, placater och förordningar rörande rikets myntväsende. [Tryckta]. 4:0."
+}

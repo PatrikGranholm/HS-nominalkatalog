@@ -1,0 +1,16 @@
+{
+ "id": "04-0522",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](737,30,924,94) V.u.85 d.\n\n![text](41,224,521,290) Bhagavad gita\n\n![text](39,340,988,513) Die Srimad Bhagawad Gita. Das Glaubensbuch der Indier. [Übersetzung:] Erich Stirnemann. Am 16 September 1961. 209 s.\n\n![text](39,779,188,854) 1961/63"
+}

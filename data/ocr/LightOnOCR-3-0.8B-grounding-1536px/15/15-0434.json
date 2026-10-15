@@ -1,0 +1,16 @@
+{
+ "id": "15-0434",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](812,31,961,106) I.g. 3.\n\n![text](46,154,494,216) G e s t r i n , Samuel\n\n![text](44,261,981,509) Relation till professorn J[ohan] L[undström] om hvad som föranlåtit apologisten mag.S.G.. att aldraförst söka och nu på 6:te året begagna tjenstledighet. ... Orig. 4:0."
+}

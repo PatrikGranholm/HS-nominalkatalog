@@ -1,0 +1,16 @@
+{
+ "id": "30-0085",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](638,13,929,82) Kempes autogr.\n\n![text](44,240,968,367) M a l l a n d e r, Gustaf Richard (1840–1888) skådespelare\n\n![text](44,382,988,503) För qvinnan. [Tal på vers i W 6, 2 mars 1887.] 8:0. 2 bl."
+}

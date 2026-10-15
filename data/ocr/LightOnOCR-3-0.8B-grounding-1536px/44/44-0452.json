@@ -1,0 +1,16 @@
+{
+ "id": "44-0452",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,244,381,311) Stockholm\n\n![text](26,359,375,428) Djurgårdsteatern.\n\n![text](85,439,968,576) Se: [Josephson, L.O.] Södra och Djurgårds- teatern. T. 23.\n\n![text](698,817,868,896) 6bb bb"
+}

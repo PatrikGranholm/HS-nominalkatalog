@@ -1,0 +1,16 @@
+{
+ "id": "07-0400",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.35,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![page_number](36,35,82,106) 2.\n\n![text](37,235,912,307) Cederblad, Sven Tryggve (1890-1956)\n\n![text](40,370,996,439) Efterlämnade litteraturhistoriska manuskript...\n\n![list](77,456,999,583)\n3. Den svenska folkvisan och de fyra stora [Tegnér, Geijer, Atterbom, Stagnelius]. Fol.\n\n![list](77,600,996,668)\n4. Verklighetsintryck i Lycksalighetens Ö.4:0\n\n![list](77,685,974,822)\n5. Thorilds första kärlek och första dikter. 4:0.\n\n![image](463,809,534,927) black circular stamp with vertical gray stripe"
+}

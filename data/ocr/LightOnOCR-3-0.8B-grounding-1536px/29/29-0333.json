@@ -1,0 +1,16 @@
+{
+ "id": "29-0333",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](635,23,905,103) B. 346 f:1-2.\n\n![text](27,251,522,319) Lundius, Carolus\n\n![text](27,361,990,552) Anmärkningar öfwer landslagen, med prof. Castovii tillägning wid en del balkar. - Avskrift från 1724."
+}

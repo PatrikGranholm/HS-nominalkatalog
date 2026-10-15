@@ -1,0 +1,16 @@
+{
+ "id": "52-0556",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/556",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,197,431,269) Östergötland.\n\n![text](161,312,507,382) F.h.6. avd.2,110.\n\n![page_number](694,809,868,890) 556 52"
+}

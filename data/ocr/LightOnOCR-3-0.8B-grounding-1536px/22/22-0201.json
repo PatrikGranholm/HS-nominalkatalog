@@ -1,0 +1,16 @@
+{
+ "id": "22-0201",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](548,48,852,118) Vp 11d:1989/90:5\n\n![text](64,152,796,229) Kajenn [Lundgren, Caj (1931-)]\n\n![text](67,274,605,334) En kväll i det nya Stockholm.\n\n![text](66,664,942,734) Pjäshäfte Dramaten spelåret 1989/90: [Duplic.]\n\n![image](459,834,531,954) circular black stamp with vertical white line"
+}

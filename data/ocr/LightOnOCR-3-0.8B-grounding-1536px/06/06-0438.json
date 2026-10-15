@@ -1,0 +1,16 @@
+{
+ "id": "06-0438",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,22,944,103) A. 99.\n\n![text](38,158,433,221) Breviarium\n\n![text](38,267,997,337) Upsalense. N.188 Brocmanni. - Papp. 1 Vol. 4:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0750",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/750",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](33,135,944,245) E k s t e d t, Elias (1722-1789) överstelöjtnant, adlad von Eckstedt\n\n![text](36,309,466,364) Se: Eckstedt, Elias von"
+}

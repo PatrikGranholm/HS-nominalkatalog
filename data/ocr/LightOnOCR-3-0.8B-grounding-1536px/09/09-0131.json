@@ -1,0 +1,16 @@
+{
+ "id": "09-0131",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](696,64,944,125) M 171 a 1:1-2\n\n![text](68,197,831,314) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](69,375,997,606) De franska sjöfärderna till Söderhafvet i början af adertonde seklet. Sthlm 1900. Interfolierat ex. med talrika tillägg och ändringar till det ursprungliga arbetet."
+}

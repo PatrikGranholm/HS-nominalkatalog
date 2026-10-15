@@ -1,0 +1,16 @@
+{
+ "id": "23-0455",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](742,46,843,106) S 228\n\n![text](96,158,947,216) K lavierbuch in deutscher Tabulatur.\n\n![text](95,267,934,394) Slutet av 1600-talet. 1 vol. Avlång 4:0. Band med skinnygg.\n\n![text](151,442,504,512) Även MfH 363 (neg.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0614",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](604,64,907,133) Vp 11d:1963/64:4\n\n![text](84,172,756,289) B il l e t d o u x, François (1927- fr. förf.\n\n![text](85,344,753,407) Tchin-Tchin. Övers.: C.G. Bjurström.\n\n![text](88,551,909,625) Pjäshäfte Dramaten spelåret 1963/64. [Dupl.]"
+}

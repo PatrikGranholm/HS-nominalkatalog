@@ -1,0 +1,16 @@
+{
+ "id": "20-0772",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/772",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.51,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](29,229,183,295) Hörk\n\n![text](92,344,344,404) Se: Norrhörk"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0520",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](51,112,842,188) [Karl XII (1682-1718) svensk konung]\n\n![text](49,230,857,300) Karl XII i sägen och tradition (ej knappen).\n\n![text](105,351,840,472) Ahnlund, N., Excerpter och anteckningar. 1 portf.\n\n![text](729,458,882,521) L 69:120"
+}

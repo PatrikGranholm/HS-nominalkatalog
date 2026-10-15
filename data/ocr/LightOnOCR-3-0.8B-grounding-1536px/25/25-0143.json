@@ -1,0 +1,16 @@
+{
+ "id": "25-0143",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](801,17,951,92) U. 176.\n\n![text](29,237,711,307) Kungl. biblioteket\n\n![text](31,366,974,541) Diverse handlingar rörande Kongl. Bibliotekets införskrifningar af böcker 1800-1809. 1 konv. folio."
+}

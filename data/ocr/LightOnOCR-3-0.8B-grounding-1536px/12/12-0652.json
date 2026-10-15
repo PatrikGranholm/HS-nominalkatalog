@@ -1,0 +1,16 @@
+{
+ "id": "12-0652",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/652",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](44,166,642,237) Euclides \"Elementa\"\n\n![text](46,274,948,405) Se: Wimmermark, P.: De tre första böckerna af Euclides Elementa... = X. 713.\n\n![text](68,424,964,545) \": Kjellin, C.E.: De sex första böckerna ... af E-s Elementa. - = X. 715:1-2."
+}

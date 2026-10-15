@@ -1,0 +1,16 @@
+{
+ "id": "03-0539",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](687,42,975,111) Kempes autogr.\n\n![text](35,237,892,359) Benedictsson, Victoria Maria, f. Bruzelius (1850–1888)\n\n![text](36,409,709,471) Sommarbrev från Skåne. 8:0. 12 s."
+}

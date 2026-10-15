@@ -1,0 +1,16 @@
+{
+ "id": "35-0443",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](690,29,938,103) i: F. e. 25.\n\n![text](30,247,959,316) PetreIius (Prost i Västervik)\n\n![text](31,366,962,487) Om av honom gjorda samlingar av avskrifter av medeltidsbrev se uppg."
+}

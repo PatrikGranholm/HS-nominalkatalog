@@ -1,0 +1,16 @@
+{
+ "id": "11-0140",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,204,611,267) Eds socken, Sthlms län.\n\n![text](162,317,368,377) Runstenar.\n\n![text](161,421,712,494) F.b.18.sid.93-131; 138-147."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0189",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/189",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](105,127,579,187) Kung Waldemars jordebok\n\n![text](106,235,579,297) fotokopia av originalet\n\n![text](718,124,946,180) C 96 = A 41"
+}

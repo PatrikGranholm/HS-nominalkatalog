@@ -1,0 +1,16 @@
+{
+ "id": "42-0654",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/654",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](783,22,948,98) *B. 323.\n\n![text](27,244,424,307) Skytte, Johan\n\n![text](27,358,974,530) Extract uthaf sahlig herren Johan Skyttes explication öfwer Sweriges lagh, giordh af honom Anno Dni 1618. 1 vol. 4:0."
+}

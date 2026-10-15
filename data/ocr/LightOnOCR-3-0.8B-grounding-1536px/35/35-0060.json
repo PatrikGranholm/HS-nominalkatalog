@@ -1,0 +1,16 @@
+{
+ "id": "35-0060",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](740,31,928,104) Ep. P. 3.\n\n![text](27,247,707,311) P a l m b l a d , Vilhelm Fredrik\n\n![text](27,355,966,541) Bref till F.A. Brockhaus 1820-50. 128 st. Fol. (Afskrifter tagna 1909 i Leipzig af dr Ruben G:son Berg och hans fru.)"
+}

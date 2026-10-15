@@ -1,0 +1,16 @@
+{
+ "id": "02-0314",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](59,106,969,217) A p p e l b o m, Anders (1652-1721) amiral, pres. i amiralitetsrätten\n\n![text](60,263,714,330) Intyg för Oloph Jacobsson Berg 1706\n\n![text](118,392,414,449) i: Autografsaml."
+}

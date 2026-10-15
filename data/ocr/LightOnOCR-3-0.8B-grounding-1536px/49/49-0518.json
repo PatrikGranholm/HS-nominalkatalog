@@ -1,0 +1,16 @@
+{
+ "id": "49-0518",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](157,254,648,321) Varvs socken, Skarab.län.\n\n![text](155,361,446,433) F.h.9. avd.80.\n\n![page_number](705,800,879,877) 49 542"
+}

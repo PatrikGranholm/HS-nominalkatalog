@@ -1,0 +1,16 @@
+{
+ "id": "05-0089",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](33,128,961,296) Bjugg, Adolf Friedrich (1775-1824) borgmästare Meddelande om ankomst 1808\n\n![text](90,357,385,413) i: Autografsaml."
+}

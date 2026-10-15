@@ -1,0 +1,16 @@
+{
+ "id": "41-0149",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](708,41,918,104) I s 11:4:39\n\n![text](41,140,935,270) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](44,327,784,387) Ungdomsstudier. Diverse figurteckningar."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0321",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](742,34,970,112) i: Vt. 128.\n\n![text](46,162,485,241) Hacker, Oliver\n\n![text](48,279,498,351) Verser vid hans död. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0229",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](12,237,944,322) [Paulinus Gothus, Laurentius]\n\n![text](16,377,248,440) Hans lefnad\n\n![text](118,484,985,612) i: Celse nr 14, Berömmelige och lärde mäns minnen. sid. 149. I. 10."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0387",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  993
+ ],
+ "text": "![text](25,230,382,290) Stockholm\n\n![text](25,327,953,447) Handlingar hörande till Stockholms stads historia. Afskr. Fol.\n\n![text](234,485,642,549) Engestr. B.VIII.2.1.\n\n![text](714,722,888,800) 44 384"
+}

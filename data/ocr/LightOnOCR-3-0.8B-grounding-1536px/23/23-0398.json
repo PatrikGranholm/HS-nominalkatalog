@@ -1,0 +1,16 @@
+{
+ "id": "23-0398",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](24,247,297,321) Kirurgi\n\n![text](26,362,298,429) Se: Chirurgia"
+}

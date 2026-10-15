@@ -1,0 +1,16 @@
+{
+ "id": "47-0035",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](98,106,440,171) Tegnér, Alice\n\n![text](98,216,237,281) Samling\n\n![text](154,333,842,399) Se provisorisk förteckning i realkat.\n\n![text](637,450,827,518) [L] 1979/1\n\n![text](703,807,876,883) 47 034"
+}

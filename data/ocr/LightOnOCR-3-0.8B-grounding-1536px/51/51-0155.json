@@ -1,0 +1,16 @@
+{
+ "id": "51-0155",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,232,312,304) Vitalis\n\n![text](714,232,881,316) [Pseud.]\n\n![text](100,351,468,424) Se: Sjöberg, Erik.\n\n![text](685,801,859,887) 51 154"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0253",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,137,970,267) [Carlsson, Anna Katarina (Karin), g. Lindecrantz (1891-1966) småskollärare]\n\n![text](24,374,970,497) Lagerkvist, Pär, \"Kärlek-\" ded. till Karin [=Carlsson, Karin, g. Lindecrantz]. [Kop.]\n\n![text](116,600,538,661) i: L 125:1 Se Människor"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0469",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/469",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](651,27,940,92) Kempes autogr.\n\n![text](38,247,987,479) Nicander, Karl August (1799-1839) skald Till Fru generalskan Peyron. [Odat. dikt]. 8:02 bl."
+}

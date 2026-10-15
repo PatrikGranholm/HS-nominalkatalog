@@ -1,0 +1,16 @@
+{
+ "id": "03-0751",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/751",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,216,740,281) Benzelsjerna, Gustaf\n\n![text](42,327,918,394) Utdrag utur rådprotocollerna 1627-84. 1-4.\n\n![list](62,394,412,456)\n- Afskrift. 4:0.\n\n![text](183,503,633,569) = Engestr. B.IV.2.1-4."
+}

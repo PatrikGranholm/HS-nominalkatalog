@@ -1,0 +1,16 @@
+{
+ "id": "10-0023",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](40,139,355,207) Dietetik\n\n![text](40,254,841,381) Se: Linné, C. v.: Publique lectioner om diaeten, 1742. -\n\n![text](183,424,590,493) = Engestr. C.XI.1.9."
+}

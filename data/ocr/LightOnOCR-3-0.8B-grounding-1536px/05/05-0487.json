@@ -1,0 +1,16 @@
+{
+ "id": "05-0487",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/487",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](37,175,599,243) Boethius, J E\n\n![text](38,289,941,414) Se: Höijer, B.: Föreläsningar över philosophiens historia, 1807-08.\n\n![list](668,401,879,467)\nP. 54:1-5."
+}

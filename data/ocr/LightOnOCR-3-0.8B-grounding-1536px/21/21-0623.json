@@ -1,0 +1,16 @@
+{
+ "id": "21-0623",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/623",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](19,127,408,198) [Jonsson, Lars]\n\n![text](16,237,983,305) Fleming, Jöran (1628-1667) rikskammarråd, ambassadör\n\n![text](16,354,980,471) Föreskrift till Lars Jonsson om leverans av råg till de fattiga, 1664\n\n![text](73,529,367,584) i: Autografsaml."
+}

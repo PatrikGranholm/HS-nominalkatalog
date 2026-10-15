@@ -1,0 +1,16 @@
+{
+ "id": "45-0324",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](720,25,970,94) SgKB 88/25:3\n\n![text](105,140,926,214) Strindberg, August (1849–1912)\n\n![text](106,323,925,439) Näktergalen i Wittenberg. Slaktat ex. av Saml.dram.arb. 2:2, 1903.\n\n![text](107,484,967,618) Strykningar och ändringar av Sg, bearbetn. för kammarspel.\n\n![text](701,799,874,876) ZZC 5b"
+}

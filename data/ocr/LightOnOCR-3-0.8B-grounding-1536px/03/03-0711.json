@@ -1,0 +1,16 @@
+{
+ "id": "03-0711",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](772,62,939,132) * D.312.\n\n![text](40,233,740,299) Benzelsjerna, Gustaf\n\n![text](40,347,879,524) Historiska anteckningar och anmärkningar (Smnb. m. Hyphoffs : Kort inledning till svenska historien 1771). - Orig. 9:0."
+}

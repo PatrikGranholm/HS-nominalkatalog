@@ -1,0 +1,16 @@
+{
+ "id": "09-0473",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](692,57,962,127) I d 9 a: 1-10\n\n![text](56,251,511,312) D a r d e l, Fritz von\n\n![text](55,364,981,542) Memoarer. Egenhändig handskrift med pennteckningar av författaren. 10 vol. 8:o & fol. 10 = Biographica."
+}

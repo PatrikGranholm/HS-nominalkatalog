@@ -1,0 +1,16 @@
+{
+ "id": "50-0151",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](18,239,295,316) Venedig\n\n![text](20,354,961,483) Se: Priolo, A., Instruction für F. Dolfin ... (Sparfenfeldt nr 25.) D. 1249.\n\n![text](709,803,880,877) 051 05"
+}

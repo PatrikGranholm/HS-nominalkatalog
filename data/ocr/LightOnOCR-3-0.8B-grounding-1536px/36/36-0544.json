@@ -1,0 +1,16 @@
+{
+ "id": "36-0544",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](5,240,338,310) + [ Prästed ]\n\n![text](44,412,970,541) Se: Lindsköld, E., [Svar på prästerskapets påminnelser ...] 1699. A.987a (nr 37)."
+}

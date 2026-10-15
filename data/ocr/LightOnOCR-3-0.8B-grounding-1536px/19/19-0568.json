@@ -1,0 +1,16 @@
+{
+ "id": "19-0568",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](716,27,966,106) * A. 1025 d.\n\n![text](42,199,519,272) Hildebrand, A\n\n![text](42,314,944,447) Utdrag ur Maria Magdalena församlings protokoller 1672-1778.- 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0046",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](609,54,929,117) Autografsamlingen\n\n![text](77,160,816,284) [A n d e r s d o t t e r, Maria] huspiga hos C.O. Strindberg\n\n![text](76,340,921,454) Avflyttningsbetyg för Maria Andersdotter 1864. Xeroxkopia."
+}

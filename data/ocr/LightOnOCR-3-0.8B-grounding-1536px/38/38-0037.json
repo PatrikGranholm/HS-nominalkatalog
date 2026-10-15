@@ -1,0 +1,16 @@
+{
+ "id": "38-0037",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/37",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](162,198,653,262) Riala socken, Sthlms län.\n\n![text](162,306,471,381) F.h.3.bl.39,40."
+}

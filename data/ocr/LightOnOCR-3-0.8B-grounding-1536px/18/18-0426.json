@@ -1,0 +1,16 @@
+{
+ "id": "18-0426",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](733,25,981,99) i: V.s. 143.\n\n![text](37,219,614,287) Harlingson, Samuel\n\n![text](39,337,922,464) 2:e epistlar till de jubileer, år 1793. [Om jubelfesten i Uppsala.] -"
+}

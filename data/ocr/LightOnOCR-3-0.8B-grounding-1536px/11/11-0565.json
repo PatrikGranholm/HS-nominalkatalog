@@ -1,0 +1,16 @@
+{
+ "id": "11-0565",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](20,115,654,236) [E k e b l a d, Johan (1629-1696)] kammarherre\n\n![text](18,287,895,361) \"Buller när busen var borta.\" [Tidningsurklipp]\n\n![text](74,407,281,465) i: L 81:5:2"
+}

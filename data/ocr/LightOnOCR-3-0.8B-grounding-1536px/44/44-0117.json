@@ -1,0 +1,16 @@
+{
+ "id": "44-0117",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](807,57,911,128) D 779\n\n![text](53,156,538,237) [ S t e n b o c k, Magnus ]\n\n![text](52,286,946,407) Stråle, G.H., Utkast till en skildring af Magnus m Stenbocks fälttåg 1712 och 1713\n\n![text](714,803,886,879) 44 176"
+}

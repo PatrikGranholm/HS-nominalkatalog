@@ -1,0 +1,16 @@
+{
+ "id": "39-0237",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](759,17,948,98) B. 633 a.\n\n![text](28,242,544,311) Rydin, Herman Ludvig\n\n![text](28,357,999,481) Anteckningar under Professor Rydins föreläsningar i kyrkorätt. 4:o. 86 s. pappbd."
+}

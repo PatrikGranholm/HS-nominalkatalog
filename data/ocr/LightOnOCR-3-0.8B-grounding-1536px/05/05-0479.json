@@ -1,0 +1,16 @@
+{
+ "id": "05-0479",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](33,158,761,258) [Boethius, Jakob (1647-1718)]\n\n![text](40,284,411,354) Högmål. Afskrift.\n\n![text](181,398,694,474) = Rålamb. s. Fol., nr. 61."
+}

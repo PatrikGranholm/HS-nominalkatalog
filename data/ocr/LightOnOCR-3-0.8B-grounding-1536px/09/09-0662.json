@@ -1,0 +1,16 @@
+{
+ "id": "09-0662",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](694,40,962,114) * D.716, 717.\n\n![text](48,187,640,255) de la Gardie, Magnus\n\n![text](48,304,962,427) Hederswar skrifwit af honom sielf uppå Höjentorps sätegård...\n\n![text](269,444,983,563) Vindiciae Veritatis eller sanningsförsvar. 1678."
+}

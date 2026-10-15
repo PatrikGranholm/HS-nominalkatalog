@@ -1,0 +1,16 @@
+{
+ "id": "17-0123",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](25,205,709,285) [G y l l e n s t i e r n a, Nils]\n\n![text](27,327,972,568) Se: Ferdinand I, Responsum datum D:o Nicolao Gullenstiern ... [de rebus in Livonia ges- tis]. Engestr. B.I.1.1. (nr 17) & B.I.1.2. (nr 62)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0209",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](27,254,481,317) Orosius, Paulus\n\n![text](29,363,803,434) Sju historiska böcker mot hedningarna.\n\n![text](88,446,999,573) Se: Melander, S.E., Övers. ... av romerska författare. Vol. 46. Vö. 16:1-55."
+}

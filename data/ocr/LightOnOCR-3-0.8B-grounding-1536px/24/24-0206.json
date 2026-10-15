@@ -1,0 +1,16 @@
+{
+ "id": "24-0206",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,193,466,262) Konungabrev\n\n![text](29,304,931,481) Se: Handlingar, Äldre svenska, deribland af- skrifter af gamla konungabref ... i: Engestr: B.III.2.19."
+}

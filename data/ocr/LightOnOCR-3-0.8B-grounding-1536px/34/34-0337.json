@@ -1,0 +1,16 @@
+{
+ "id": "34-0337",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,244,602,311) Oxenstierna, Axel\n\n![text](25,348,884,430) Brev till drottning Kristina, 4 aug. 1635.\n\n![text](169,465,722,540) Engestr. B.I.2.10.(N:o 27)."
+}

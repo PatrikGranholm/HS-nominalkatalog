@@ -1,0 +1,16 @@
+{
+ "id": "38-0116",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](31,142,770,211) [Riga: Bibliotheca Collegii... Rigensis]\n\n![text](27,292,974,410) Se: Collijn, I., Register över Bibliotheca Collegii ... Rigensi.\n\n![text](377,436,532,500) U 387:77"
+}

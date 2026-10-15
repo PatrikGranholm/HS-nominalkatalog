@@ -1,0 +1,16 @@
+{
+ "id": "48-0129",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](666,15,996,90) Vp 11e:1987/88:14\n\n![text](70,131,450,192) T r o s e l l , Aino\n\n![text](69,245,428,307) VI LEVER, VI LEVER.\n\n![text](68,359,999,484) Pjäshäfte Stockholms Stadsteater spelåret 1987/88. [Duplic.]\n\n![page_number](707,798,885,874) 82L 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0722",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](46,143,364,215) Färgning\n\n![text](48,254,890,327) Se: Recept för färgning ... = X. 423."
+}

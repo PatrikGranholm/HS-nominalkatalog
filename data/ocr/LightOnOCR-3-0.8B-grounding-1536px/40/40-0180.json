@@ -1,0 +1,16 @@
+{
+ "id": "40-0180",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](748,31,903,93) J 10:3-9\n\n![text](102,226,918,344) S a m k v ä m för kvinnor från olika yrkes- områden (\"Tolfterna\")\n\n![text](102,402,951,513) Protokollsböcker, kassaböcker och program m.m. tillhörande \"Tolfternas\" arkiv."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0397",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  977
+ ],
+ "text": "![text](44,92,364,149) Stockholm\n\n![text](44,191,250,250) Kyrkan m.m.\n\n![text](44,297,504,362) Ahnlund, Nils, excerpter.\n\n![text](96,401,235,466) L 69:24\n\n![text](704,737,876,807) 44 394"
+}

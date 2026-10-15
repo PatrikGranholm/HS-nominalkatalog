@@ -1,0 +1,16 @@
+{
+ "id": "52-0307",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](148,185,540,270) Ås socken, Jönk. län.\n\n![text](146,301,314,379) F. 1. 9: 4.\n\n![page_number](692,819,866,901) 307 52"
+}

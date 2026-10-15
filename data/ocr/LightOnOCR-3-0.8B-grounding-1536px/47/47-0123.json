@@ -1,0 +1,16 @@
+{
+ "id": "47-0123",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](738,11,983,80) A.987a (nr 15)\n\n![text](40,252,537,307) Terserus, Joannes Elai\n\n![text](40,424,964,660) En sanfärdig relation om det samtahl, som in consist. academico Aboënsi emellan mig och D: Enewald, uti alla profess: närvaro höltz nästförledne d: 27 martii och dagen efter uti disp. publica.\n\n![text](701,804,872,876) ZZL 4b"
+}

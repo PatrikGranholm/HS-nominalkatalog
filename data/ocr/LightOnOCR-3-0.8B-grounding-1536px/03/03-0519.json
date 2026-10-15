@@ -1,0 +1,16 @@
+{
+ "id": "03-0519",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](6,127,527,195) Bellmanspelen\n\n![text](12,230,938,301) 1941-1942. Foton, program, tidningsurklipp mm\n\n![text](71,347,979,476) i: L 218: 25 Hagerman, Helge. Övriga ämnesordnade handlingar"
+}

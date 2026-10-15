@@ -1,0 +1,16 @@
+{
+ "id": "17-0055",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](775,83,866,138) X 219\n\n![text](78,183,624,241) Gyllengrijp, Gabriel (1687-1753)\n\n![text](74,296,951,468) Samling av föreläsningsanteckningar i spridda ämnen från studietiden i Uppsala i början av 1700-talet. Föreläsningar av Harald Vallerius."
+}

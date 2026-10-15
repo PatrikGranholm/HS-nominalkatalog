@@ -1,0 +1,16 @@
+{
+ "id": "22-0585",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.87,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](664,112,741,164) E.S.\n\n![header](592,167,799,225) Osign. 20:3\n\n![text](39,257,505,312) Carl XIV Johan\n\n![text](37,370,983,486) Lars von Engeströms Rapporter till H. Kongl. Höghet KronPrinzen 1815 med Högbemälde Herres swar."
+}

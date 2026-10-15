@@ -1,0 +1,16 @@
+{
+ "id": "09-0543",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](792,0,953,74) A. 445 a.\n\n![text](46,201,445,257) D e f i n i t i o n e r\n\n![text](48,366,968,483) Theologiska definitioner. - Anonymt kompendium, 1700-talets senare del (?).\n\n![text](46,872,187,948) 1948/30."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0024",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,214,392,289) [Magdeburg]\n\n![text](35,367,999,483) Se: Collijn, I., Samlingar till Lübecks boktryckeri-historia.\n\n![text](331,484,558,544) U 387:42:4:2"
+}

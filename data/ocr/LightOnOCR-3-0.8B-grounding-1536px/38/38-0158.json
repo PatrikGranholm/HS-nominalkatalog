@@ -1,0 +1,16 @@
+{
+ "id": "38-0158",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](722,19,926,96) i: D. 873.\n\n![text](27,241,642,317) Riksdagen 1726 - 27.\n\n![text](29,360,951,487) Historisk och utförlig berättelse öfwer riksdagen åren 1726 och 1727. Fol. s.227-526."
+}

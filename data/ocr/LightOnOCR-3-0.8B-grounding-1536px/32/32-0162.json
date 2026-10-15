@@ -1,0 +1,16 @@
+{
+ "id": "32-0162",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](60,109,596,190) [M å n s s o n, Matz, soldat]\n\n![text](57,218,875,305) Dufva, Lars Andr. ( -1693) kontraktsprost\n\n![text](57,339,744,417) Intyg för soldaten Matz Månsson, 1677\n\n![text](111,457,408,518) i: Autografsaml."
+}

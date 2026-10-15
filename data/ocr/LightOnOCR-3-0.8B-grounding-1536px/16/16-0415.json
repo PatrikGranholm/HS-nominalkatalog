@@ -1,0 +1,16 @@
+{
+ "id": "16-0415",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,214,855,290) Gunnars páttr þidrandabana\n\n![text](29,329,784,406) Gunnar þidrand-banas saga [i utdrag].\n\n![text](170,444,725,519) Engestr. B.III.1.19.(nr 7)."
+}

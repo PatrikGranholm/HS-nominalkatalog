@@ -1,0 +1,16 @@
+{
+ "id": "09-0118",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](618,55,887,122) M 171 a 17:1-6\n\n![text](85,187,846,311) Dahlgren, Erik Wilhelm (1848-1934) riksbibli:ie\n\n![text](88,372,980,547) Excerpter angående Bergsregementet, 1644-45, 1655-58, 1658-60, 1674-80; biografi och register samt suppl. 1646-88."
+}

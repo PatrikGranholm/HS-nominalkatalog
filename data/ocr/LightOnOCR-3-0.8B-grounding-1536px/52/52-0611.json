@@ -1,0 +1,16 @@
+{
+ "id": "52-0611",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](685,25,912,91) i:B: 190 b.\n\n![text](28,247,507,321) Östgötalagen\n\n![text](26,361,935,542) Någre almenelige regler utdragene aff Östgöte lagen hvilke nytige ärre uti retgånger. s. 353-355.\n\n![text](694,814,866,890) LL9 75"
+}

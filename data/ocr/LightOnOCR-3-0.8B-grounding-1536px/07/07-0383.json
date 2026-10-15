@@ -1,0 +1,16 @@
+{
+ "id": "07-0383",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](33,88,827,162) [C e c i l i a Vasa (1540-1627) prinsessa]\n\n![text](34,209,531,267) Cecilia Vasas Englandsfärd.\n\n![text](32,324,494,384) Ahnlund, Nils, excerpter.\n\n![text](87,437,295,499) i: L 69:113"
+}

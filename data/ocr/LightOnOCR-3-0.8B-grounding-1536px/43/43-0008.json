@@ -1,0 +1,16 @@
+{
+ "id": "43-0008",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](735,18,1000,103) $\\times$ D. 584;-593.\n\n![title](26,248,546,312) Slacktarebänk\n\n![text](24,361,951,537) Hertig Carls slacktarebänk,... af Göran N:son Posse till Sjögerås. Flera exemplar delvis med avvikande titlar.\n\n![page_number](712,800,883,874) 200 Eb"
+}

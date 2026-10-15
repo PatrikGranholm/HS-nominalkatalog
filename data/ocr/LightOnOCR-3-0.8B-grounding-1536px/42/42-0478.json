@@ -1,0 +1,16 @@
+{
+ "id": "42-0478",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/478",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.25,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](155,258,642,324) Skeby socken, Skarab.län.\n\n![text](153,369,460,439) F.h.9. avd.132."
+}

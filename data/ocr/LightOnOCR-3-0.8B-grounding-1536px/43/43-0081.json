@@ -1,0 +1,16 @@
+{
+ "id": "43-0081",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.93,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](164,227,633,299) Smula socken, Älvsb.län.\n\n![text](162,339,570,411) F.h.9. avd. [II]:64.\n\n![page_number](716,800,888,879) 43 080"
+}

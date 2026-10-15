@@ -1,0 +1,16 @@
+{
+ "id": "15-0589",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/589",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,29,962,106) * D. 292.\n\n![text](45,156,599,222) G j ö r w e l l , Elisabeth\n\n![text](42,266,942,392) Kyrko-almanach, som utvisar de inom den allmäna kyrkan förekommande fester. -"
+}

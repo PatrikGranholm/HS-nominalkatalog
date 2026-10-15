@@ -1,0 +1,16 @@
+{
+ "id": "07-0265",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](735,39,999,102) Vp.164 a:1-2.\n\n![text](44,198,658,261) Carlsten, Rune Vilhelm\n\n![text](40,315,985,664) Regi-exemplar av Aug. Strindbergs Lycko-Pers resa med teckningar av Sandro Malmquist samt musik-bilaga av Erik Erling. Med skizzer över scenanordningarna på Oscarsteatern vid föreställningarna för skolteatern. - 2 Vol. 8:0., skinnbd."
+}

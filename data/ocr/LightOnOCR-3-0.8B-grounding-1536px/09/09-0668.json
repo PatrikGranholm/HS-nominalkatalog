@@ -1,0 +1,16 @@
+{
+ "id": "09-0668",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/668",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](848,43,959,113) P. 6.\n\n![text](42,207,818,272) de la Gardie, Magnus Gabriel\n\n![text](42,324,978,620) Liber locorum communium seu Florilegium ethicum, politicum et antiquitatum inchoatum anno salut: reparatae 1636 a Magno Gabriele de la Gardie Comite in Lecköö. Egenhändig handskr. av M.G.de la Gardie. - Fol.\n\n![image](462,826,533,944) black circle with vertical white line inside"
+}

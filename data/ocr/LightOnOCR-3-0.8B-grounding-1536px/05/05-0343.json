@@ -1,0 +1,16 @@
+{
+ "id": "05-0343",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.57,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](796,64,942,130) B. 959.\n\n![text](43,172,374,240) Blix, Magnus\n\n![text](43,284,999,581) Les révolutions et regléments d'économie de la Suède depuis l'année 1720 à l'année 1792 avec leurs causes et leurs motifs. Trad. du suédois par Christian Hebbe de la seconde éd. 1794. - Fol. 1 Vol., blått pappbd."
+}

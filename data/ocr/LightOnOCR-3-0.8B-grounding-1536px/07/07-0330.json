@@ -1,0 +1,16 @@
+{
+ "id": "07-0330",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](711,9,957,72) i: V.s. 143.\n\n![text](37,204,674,267) Cassröm, Samuel Niclas\n\n![text](36,318,858,441) Försynen. Skaldestycke som vunnit stora priset år 1787.-"
+}

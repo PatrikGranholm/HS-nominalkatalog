@@ -1,0 +1,16 @@
+{
+ "id": "05-0453",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](792,29,940,103) Vf. 50.\n\n![text](40,191,582,266) Bodinson, Claes U\n\n![text](39,303,935,491) Skallde-stycken, tillegnade H. K. H. prins Fredrik af Östergötland. [ Allt på prosa.] - 8:0. Blått sidenband m.guldsn."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0505",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](816,58,983,129) I.b. 54.\n\n![text](41,179,999,262) [B o h l i n , Abraham (1810-90), Bokförläggare]\n\n![text](38,301,962,427) Biografiska handlingar rörande bokförläggaren A- B- . - Orig. Fol.\n\n![text](118,448,999,635) Ann.! Biografiska handl. rörande A- B- finnas även bland Handlingar rörande bokförläggarefirman N.M.Lindh.\n\n![image](462,824,535,944) black circle with vertical white stripe"
+}

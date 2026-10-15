@@ -1,0 +1,16 @@
+{
+ "id": "07-0782",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/782",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,113,942,227) Chronander, Samuel (1719-1801) jur.dr., lektor, domprost\n\n![text](53,282,483,340) Kungörelse om husförhör\n\n![text](110,397,407,454) i: Autografsaml."
+}

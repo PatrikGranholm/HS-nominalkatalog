@@ -1,0 +1,16 @@
+{
+ "id": "33-0133",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/133",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](740,82,893,144) Vf 166:1\n\n![text](55,166,763,286) Nordström, Ludvig (1882-1942) författare\n\n![text](57,347,780,407) Anselmus. En novell. 1909. 240 bl. 4:o."
+}

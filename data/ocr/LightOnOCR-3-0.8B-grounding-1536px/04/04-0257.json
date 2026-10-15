@@ -1,0 +1,16 @@
+{
+ "id": "04-0257",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](518,42,824,114) Vp 11e:1977/78:3\n\n![text](55,155,620,224) Bergquist, Jan (1942- )\n\n![text](56,277,354,335) Dyra fosterland.\n\n![text](55,384,988,452) Pjäshäfte Stadsteatern spelåret 1977/78. [Duplic.]\n\n![image](457,837,529,958) black circular stamp with vertical black and green stripes"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0313",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,248,426,311) Manufaktur\n\n![text](27,357,762,428) Se: Floor ... Rålamb. Fol. N:o 117."
+}

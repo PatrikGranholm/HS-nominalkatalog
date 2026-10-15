@@ -1,0 +1,16 @@
+{
+ "id": "32-0014",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](614,25,918,96) Vp 11e:1987/88:9\n\n![text](72,137,490,199) Mueller, Harald\n\n![text](74,247,298,309) DÖDSFLOTTEN.\n\n![text](73,362,999,486) Pjäshäfte Stockholms Stadsteater spelåret 1987/88, [Duplic.]"
+}

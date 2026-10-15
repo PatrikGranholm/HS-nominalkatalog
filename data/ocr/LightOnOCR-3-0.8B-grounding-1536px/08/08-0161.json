@@ -1,0 +1,16 @@
+{
+ "id": "08-0161",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](785,34,935,101) M. 116.\n\n![text](40,153,612,217) Coijet, Wilhelm Julius\n\n![text](40,262,961,440) Relation om hornet och pipan på Ljungby gård i Skåne samt om Magla sten m.m. Utdrag af år 1722. - Afskrift. 4:0. (Nescher)"
+}

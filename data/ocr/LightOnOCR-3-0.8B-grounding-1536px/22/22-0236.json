@@ -1,0 +1,16 @@
+{
+ "id": "22-0236",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](138,248,572,317) Kalmar kyrka. (87-7)\n\n![text](138,372,733,437) Gravstenar och inskriptioner.\n\n![text](137,479,507,552) F.b.22. sid.46-47."
+}

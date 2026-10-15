@@ -1,0 +1,16 @@
+{
+ "id": "25-0356",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](157,222,690,297) Köpings socken, Kalmar län.\n\n![text](155,334,448,414) F.h.8. avd.38."
+}

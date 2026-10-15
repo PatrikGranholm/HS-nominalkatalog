@@ -1,0 +1,16 @@
+{
+ "id": "01-0482",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,71,994,140) Vt.128:1\n\n![text](40,240,959,311) Ahlström, Carl, handelsman i Arboga.\n\n![text](40,354,999,478) Verser vid dennes bröllop 1724 med Ebba Hjortsberg. 4 sid. kvart."
+}

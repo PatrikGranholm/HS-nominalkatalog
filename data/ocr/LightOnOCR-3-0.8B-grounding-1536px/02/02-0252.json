@@ -1,0 +1,16 @@
+{
+ "id": "02-0252",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](805,19,955,94) F.m.77.\n\n![text](31,177,512,247) Anteckningar\n\n![text](34,277,933,416) [Kalendariska och runologiska anteckningar]. 1 vol. 8:o.\n\n![text](35,447,934,527) [Innehållsförteckn. i handskr. o. realkat.].\n\n![text](35,824,303,903) acc. 1955/40."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0407",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,29,923,101) B. 5 b.\n\n![title](24,256,425,324) Landslagen\n\n![text](24,372,970,567) Magnus Erikssons landslag. Söderml:s kyrkobalk m.m. - Landsl. fr. slutet av 1300-t. 213 bl. perg. 4:0. - Schlyter, Söderml. XIII."
+}

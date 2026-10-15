@@ -1,0 +1,16 @@
+{
+ "id": "31-0062",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](25,244,425,312) M e l a , Pomponius\n\n![text](28,361,618,424) Jordbeskrivning i tre böcker.\n\n![text](64,431,964,568) Se: Melander, S.E., Övers.... av romerska författare. Vol. 37. Vö. 16:37."
+}

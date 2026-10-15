@@ -1,0 +1,16 @@
+{
+ "id": "21-0262",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](46,196,538,259) Jacobsson, John\n\n![text](44,307,962,544) Dikter av C. satta i musik: \"Hvar finns fri-den\". \"Vår\". \"Aftonröster\". - i: Carl XV: Musikkompositioner till K. Carl XV:s dikter.- = S. 220."
+}

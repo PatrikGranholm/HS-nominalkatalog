@@ -1,0 +1,16 @@
+{
+ "id": "03-0068",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](761,35,996,106) * D.909:1-2\n\n![text](46,202,646,270) Bahr, Johan Christian von\n\n![text](46,317,926,560) Bref från J.C.von Bahr till P.von Gedda, 1: 1725-1733; 2: 1733-1734, huvudsakligen rörande politiska förhållanden. - Afskrifter."
+}

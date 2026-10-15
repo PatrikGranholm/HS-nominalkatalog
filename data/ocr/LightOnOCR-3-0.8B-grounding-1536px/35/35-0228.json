@@ -1,0 +1,16 @@
+{
+ "id": "35-0228",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,252,894,552) Paulinus Gothus, Laurentius Orationes theologicae. 4:0. Orig. Engestr. C.IV.1.3."
+}

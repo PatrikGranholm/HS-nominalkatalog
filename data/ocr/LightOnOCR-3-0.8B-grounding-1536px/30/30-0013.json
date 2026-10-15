@@ -1,0 +1,16 @@
+{
+ "id": "30-0013",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](722,31,907,108) i: I. 88.\n\n![text](27,257,485,324) Macray, W D\n\n![text](29,371,951,611) Förteckning öfver Svenskär, hvilka antecknat sina namn i Bodleiska bibliotekets \"Admission book, Oxford\" mellan åren 1650 och 1720. 8:o. 2 bl."
+}

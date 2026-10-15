@@ -1,0 +1,16 @@
+{
+ "id": "04-0720",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](48,169,683,245) [ Birgitta - litteratur]\n\n![text](48,284,985,472) Se: Klemming, G.E.: Bibliograf. anteckn. II.6. \": Tessin, C.G. & Warmholtz, G.G.: Anteckningar till Birgitta-bibliog. - 1 Vol.Fol."
+}

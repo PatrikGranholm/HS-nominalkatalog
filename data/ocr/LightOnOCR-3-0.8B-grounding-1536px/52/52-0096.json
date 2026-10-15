@@ -1,0 +1,16 @@
+{
+ "id": "52-0096",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](819,19,968,99) Vt. 52.\n\n![text](19,244,805,309) Zetterman, Magnus, Gustafsson\n\n![text](17,354,929,537) Panegirique prononcé au jour de Naissance de Sa Majesté la Reine de Suède, le 23 Janvier 1738. 4:0.\n\n![footer](694,813,866,886) 960 ZS"
+}

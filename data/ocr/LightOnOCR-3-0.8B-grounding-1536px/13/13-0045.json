@@ -1,0 +1,16 @@
+{
+ "id": "13-0045",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,171,940,247) [ Fahlgren, f.1819, handlande och målare.]\n\n![text](40,328,309,392) Självbiografi\n\n![text](224,384,999,506) i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0108",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![page_number](812,10,902,77) I.52\n\n![text](40,227,898,350) [ Andersson, Nils, f.1817, d.1865. målare ]\n\n![text](40,407,938,596) Biografiska uppgifter om A. i : Mandelgren , N.M. : Samlingar om Svenska konstnärer. Målare."
+}

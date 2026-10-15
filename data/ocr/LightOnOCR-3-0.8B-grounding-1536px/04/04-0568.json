@@ -1,0 +1,16 @@
+{
+ "id": "04-0568",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,161,268,218) B i l l, Axel\n\n![text](25,276,396,333) Studentskriptum m.m.\n\n![text](59,387,694,448) = Erik Lindegrens papper L 105:974"
+}

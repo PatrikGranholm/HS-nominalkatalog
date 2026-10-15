@@ -1,0 +1,16 @@
+{
+ "id": "16-0625",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,130,514,199) Gustava Gök.\n\n![text](42,244,820,379) Lustig tragedia i 3 acter.- Fol. Se: Schröderheim, E. = Vp. 127."
+}

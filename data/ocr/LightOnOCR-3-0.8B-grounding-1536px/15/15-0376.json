@@ -1,0 +1,16 @@
+{
+ "id": "15-0376",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,171,356,236) Geometri\n\n![text](48,284,294,354) Öfningsbok.-\n\n![text](187,401,655,467) = Rålamb. Fol.,nr. 174."
+}

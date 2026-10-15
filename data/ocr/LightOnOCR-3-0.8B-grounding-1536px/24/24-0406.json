@@ -1,0 +1,16 @@
+{
+ "id": "24-0406",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](692,24,946,103) *D.671, 672.\n\n![text](779,124,992,317) (t. Chanut)\n\n![text](27,254,341,316) Kristina\n\n![text](27,371,968,552) Regina Suecia Littera scritta dalla Regina di Suetia ad un suo parziale sopra la sua abdicatione del regno."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0796",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/796",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.39,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](18,162,435,224) Folque de Candie\n\n![text](21,271,946,330) Se: Herbert le Duc de Danmartin. Folque de Candie."
+}

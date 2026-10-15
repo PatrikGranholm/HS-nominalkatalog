@@ -1,0 +1,16 @@
+{
+ "id": "06-0777",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/777",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](748,31,898,101) X. 857.\n\n![text](38,183,677,247) Buchsenmeisteri\n\n![text](38,299,942,419) Anteckningar och ritningar till undervisning i artilleri, från 1700-talet. På tyska."
+}

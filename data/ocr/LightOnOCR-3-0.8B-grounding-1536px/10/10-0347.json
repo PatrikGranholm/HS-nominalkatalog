@@ -1,0 +1,16 @@
+{
+ "id": "10-0347",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/347",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](833,62,940,127) S. 4.\n\n![text](44,157,738,217) Du Fresne, Raphael Trichet\n\n![text](44,271,961,444) Inventaire des raretez qui sont dans le cabinet des antiquitez de la Serenessime Reine de Suède fait l'an 1652. - 1 Vol. Fol. 128 s.\n\n![text](127,458,530,517) C.R.Berchs exemplar."
+}

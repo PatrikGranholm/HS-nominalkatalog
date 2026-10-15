@@ -1,0 +1,16 @@
+{
+ "id": "16-0477",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,174,540,241) Gustaf af Wasa\n\n![text](42,290,920,467) Se: Caumont de la Force, Charlotte Rose de: Den tappre och älskande Gustaf af Wasa. = Vr. 22."
+}

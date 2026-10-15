@@ -1,0 +1,16 @@
+{
+ "id": "48-0226",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,244,338,316) Tungulus\n\n![text](24,352,966,427) Se: Stycken af en Diætetik ... K. 45.\n\n![text](709,797,881,872) 522 87"
+}

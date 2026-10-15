@@ -1,0 +1,16 @@
+{
+ "id": "01-0241",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](698,29,986,94) Kempes autogr.\n\n![text](48,247,988,321) Adlersparre, Carl August (1810-1862)\n\n![text](50,367,999,603) Besöket hos Esaias Tegnér. 1835. 4:o. 8 bl. - Besöket hos Tegnér. 1836. 4:o. 7 bl. - Fragmenter ur mitt aesthetiska lif. Köpenhamn 1836. 4:o. 10 bl. - [Dikter]. 8:o. 4 bl."
+}

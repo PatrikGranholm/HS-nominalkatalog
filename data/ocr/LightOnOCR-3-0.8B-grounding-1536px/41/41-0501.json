@@ -1,0 +1,16 @@
+{
+ "id": "41-0501",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](740,31,966,106) i: Vt. 128.\n\n![text](796,242,950,316) [S e r e n i u s , Jakob, biskop]\n\n![text](5,364,679,429) Nidskrift i stenstil öfver honom."
+}

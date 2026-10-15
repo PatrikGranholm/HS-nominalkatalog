@@ -1,0 +1,16 @@
+{
+ "id": "01-0283",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](775,29,923,94) X. 201.\n\n![text](44,174,560,242) Adlerstam, Magnus\n\n![text](42,284,927,416) Miscellania, eller Blandning af hverjehanda Ämnen, samlade af M. A., 1802. 4:0."
+}

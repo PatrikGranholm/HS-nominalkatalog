@@ -1,0 +1,16 @@
+{
+ "id": "35-0001",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](0,0,962,707) START 35 P.P."
+}

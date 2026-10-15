@@ -1,0 +1,16 @@
+{
+ "id": "33-0567",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](166,255,698,322) Ockelbo socken, Gävleb.län.\n\n![text](164,366,333,441) F.1.9:5."
+}

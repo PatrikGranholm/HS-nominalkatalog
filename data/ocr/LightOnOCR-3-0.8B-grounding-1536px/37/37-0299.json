@@ -1,0 +1,16 @@
+{
+ "id": "37-0299",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](800,17,951,102) Vu. 34.\n\n![text](29,251,300,316) Recueil\n\n![text](29,361,888,429) de pièces manuscrites en vers et en prose.\n\n![text](29,424,257,488) 1 vol. 4:0.\n\n![text](109,524,764,604) Drottningholms Bibl. Kat.n:r 47."
+}

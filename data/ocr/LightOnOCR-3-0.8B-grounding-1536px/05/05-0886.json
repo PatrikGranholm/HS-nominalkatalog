@@ -1,0 +1,16 @@
+{
+ "id": "05-0886",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/886",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,174,340,244) B o y , Willem\n\n![text](46,287,931,414) Se: Odelberg, C.H.: Samlingar ang. byggnads- företag.\n\n![text](433,401,641,467) S. 39:1-2."
+}

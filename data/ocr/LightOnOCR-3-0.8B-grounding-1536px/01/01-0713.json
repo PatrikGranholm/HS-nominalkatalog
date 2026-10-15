@@ -1,0 +1,16 @@
+{
+ "id": "01-0713",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](38,121,896,244) [A l m q u i s t, Carl Jonas Love (1793-1866)] författare\n\n![text](37,301,951,473) Laurin, Carl Johan Oscar, Dagbok under resan från Stockholm till Rio de Janeiro [20/10] år 1852 [-13/5 1853].\n\n![text](94,525,377,585) i: M 314, s. 68"
+}

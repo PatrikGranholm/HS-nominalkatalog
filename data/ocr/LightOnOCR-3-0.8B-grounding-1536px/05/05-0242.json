@@ -1,0 +1,16 @@
+{
+ "id": "05-0242",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](624,34,879,116) V.p. 11 b 23\n\n![text](62,242,664,319) Björnson, Björnstjerne\n\n![text](65,421,270,483) En Fallit.\n\n![text](66,506,290,570) 1880-talet.\n\n![text](877,483,968,567) 4:0."
+}

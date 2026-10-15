@@ -1,0 +1,16 @@
+{
+ "id": "38-0111",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](761,23,966,98) i: B. 192.\n\n![text](26,251,180,322) R i g a\n\n![text](27,357,557,430) Statuta Rigensia. Libri 4."
+}

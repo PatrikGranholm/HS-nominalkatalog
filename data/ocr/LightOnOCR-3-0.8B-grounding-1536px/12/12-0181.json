@@ -1,0 +1,16 @@
+{
+ "id": "12-0181",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,170,638,235) E n e r o t h , Olof Olofsson\n\n![text](42,288,992,411) Se: Voltaire.: Alzir, eller Americanerne. Tragedie. - 4:o. (2 var. ex.). = Vp.29,30."
+}

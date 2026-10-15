@@ -1,0 +1,16 @@
+{
+ "id": "38-0624",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](577,71,879,137) Vp 11e:1981/82:9\n\n![text](59,181,509,242) Rozovskij . Mark\n\n![text](58,299,952,471) Historien om en häst. Övers.: Ulf Fredriksson & Bo Hallin. Genomgången och kompletterad av Bengt Jangfeldt.\n\n![text](57,584,985,707) Pjäshäfte Stockholms Stadsteater spelåret 1981/82. [Duplic.]"
+}

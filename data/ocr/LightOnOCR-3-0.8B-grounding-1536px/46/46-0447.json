@@ -1,0 +1,16 @@
+{
+ "id": "46-0447",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](816,12,948,96) M. 64.\n\n![text](27,244,501,311) Södermanland\n\n![text](27,362,902,484) Utkast till ett landaminne af Södermanland. (Fr. 1700-t.) Afskr. 4:o. 16 sid.\n\n![page_number](707,804,879,880) 46 445"
+}

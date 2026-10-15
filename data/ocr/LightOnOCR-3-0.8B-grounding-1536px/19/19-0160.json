@@ -1,0 +1,16 @@
+{
+ "id": "19-0160",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](687,68,875,130) L.13:4i:5\n\n![text](38,264,977,383) Hegel, Georg Wilhelm Friedrich (1770–1831) ty.filosof\n\n![text](37,429,938,559) Hegels föreläsningar öfver Aesthetiken. [Anteckningar av F.A.Dahlgren]. 8:0. 9 s."
+}

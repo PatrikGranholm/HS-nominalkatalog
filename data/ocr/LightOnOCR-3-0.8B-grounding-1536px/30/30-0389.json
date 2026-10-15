@@ -1,0 +1,16 @@
+{
+ "id": "30-0389",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](27,251,383,319) M a r m o n t e l\n\n![text](30,364,760,431) Brev till Lovisa Ulrika. Paris 1767.\n\n![text](91,474,999,547) i: Brev till Lovisa Ulrika. D.934, D.934a."
+}

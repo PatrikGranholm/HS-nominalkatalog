@@ -1,0 +1,16 @@
+{
+ "id": "04-0635",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/635",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](87,97,760,217) Billquist, Ulla (1907-1946) sångerska\n\n![text](90,274,537,332) Autografer, 2 st., odat.\n\n![text](148,389,425,443) i:Autografaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0445",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,133,827,251) Cronhielm, Carl Detlof (1781-1844) generalmajor\n\n![text](46,303,940,412) Permissionsintyg för kapten Charles Emil Rudbeck 1822\n\n![text](103,476,400,531) i: Autografsaml."
+}

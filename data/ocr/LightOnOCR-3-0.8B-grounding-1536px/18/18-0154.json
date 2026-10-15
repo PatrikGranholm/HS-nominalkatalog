@@ -1,0 +1,16 @@
+{
+ "id": "18-0154",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/154",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](712,19,960,99) i: * D. 944.\n\n![text](38,168,722,244) Hamarhjelm, J L\n\n![text](42,282,792,354) Ödmjukt memorial 4 nov. 1760. - 4 bl."
+}

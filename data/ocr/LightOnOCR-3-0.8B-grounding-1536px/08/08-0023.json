@@ -1,0 +1,16 @@
+{
+ "id": "08-0023",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](51,90,453,149) C I S H & C I P S H\n\n![text](107,199,848,319) Ahnlund, N., Excerpter och anteckningar. 1 portf.\n\n![text](679,307,834,375) L 69:156"
+}

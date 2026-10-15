@@ -1,0 +1,16 @@
+{
+ "id": "06-1126",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](630,6,974,66) efter A.247: Berlin.\n\n![text](63,227,227,282) Böner\n\n![text](63,392,936,571) Latinska och svenska böner. Vadstena c:a 1470. - Fotostatkopia efter Preuss. Staatsbibl. Cod. theol. lat. 8:o 71."
+}

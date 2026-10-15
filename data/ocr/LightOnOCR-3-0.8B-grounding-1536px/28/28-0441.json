@@ -1,0 +1,16 @@
+{
+ "id": "28-0441",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](620,31,924,106) Vp 11d:1973/74:6\n\n![text](88,151,646,270) Lindgren, Barbro (1937- ) förf.\n\n![text](90,331,405,387) Loranga, Loranga.\n\n![text](87,483,903,554) Pjäshäfte Dramaten spelåret 1973/74. [Dupl.]"
+}

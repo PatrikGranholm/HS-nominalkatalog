@@ -1,0 +1,16 @@
+{
+ "id": "12-0078",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](64,114,388,172) E l k a n, Sophie\n\n![text](66,225,556,282) Tidskrifter och trycksaker\n\n![text](67,333,259,391) i: L 84:13"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0726",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/726",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,57,937,124) I.b. 71.\n\n![text](42,168,596,237) Brynolfi, Arwidus\n\n![text](42,284,996,465) Anteckningsbok 1598 med alägtanteckningar, fortsatta af hans ättlingar till 1700; siste antecknaren var Arvid Karlsten. - 8:0."
+}

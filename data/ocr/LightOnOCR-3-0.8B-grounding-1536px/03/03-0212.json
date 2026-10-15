@@ -1,0 +1,16 @@
+{
+ "id": "03-0212",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](214,224,748,299) Barkeryds socken, Jönk. län.\n\n![text](212,333,461,414) F.1.9:4 s.5."
+}

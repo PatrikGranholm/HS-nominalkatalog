@@ -1,0 +1,16 @@
+{
+ "id": "07-0615",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](803,47,933,119) H. 10.\n\n![text](50,154,505,224) C e l s e , Magnus von\n\n![text](48,271,934,401) Genealogiska tabeller öfver Svenska adeliga familjer. - Smal Fol. Orig."
+}

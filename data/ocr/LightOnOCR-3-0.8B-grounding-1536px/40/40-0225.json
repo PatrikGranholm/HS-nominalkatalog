@@ -1,0 +1,16 @@
+{
+ "id": "40-0225",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](818,17,970,101) Vs. 83.\n\n![text](27,244,321,313) \"Samling\n\n![text](27,354,968,479) af witterhet.\" Afskrifter, de flesta af hofrättsrådet Jör. Schröderheims hand. 4:0 541 s."
+}

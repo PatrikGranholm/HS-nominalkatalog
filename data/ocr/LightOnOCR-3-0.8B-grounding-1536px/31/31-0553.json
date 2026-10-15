@@ -1,0 +1,16 @@
+{
+ "id": "31-0553",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,56,940,121) U 393:1-1\n\n![text](41,143,948,256) Mokhtar ould Hamidoun & Heymowski, Adam\n\n![text](42,321,988,712) Catalogue préliminaire des manuscrits mauritaniens en langue arabe préservés en Mauritanie. Répertoire confectionné à la Bibliothèque nationale de Mauritanie, déc. 1964-févr. 1965, par Mokhtar ould Hamidoun et Adam Heymowski; xérographié à la Bibliothèque royale de Suède. Nouakchott & Stockholm 1965-1966."
+}

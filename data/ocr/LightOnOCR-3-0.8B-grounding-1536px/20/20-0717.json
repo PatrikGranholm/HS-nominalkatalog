@@ -1,0 +1,16 @@
+{
+ "id": "20-0717",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  922
+ ],
+ "text": "![text](166,242,625,314) Höja socken, Krist.län.\n\n![text](166,348,625,426) F.1.9:4 [II] bl.12–13."
+}

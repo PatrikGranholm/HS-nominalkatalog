@@ -1,0 +1,16 @@
+{
+ "id": "09-0245",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](27,224,484,288) D a l, Nils Hufvudsson\n\n![text](27,339,999,467) Se: Ketils saga hængs. Ketil Hängs och Grim Ludilkindz saga. Engestr. B.III.1.18.(nr 5).\n\n![text](48,454,933,581) \": Ketils saga hængs. Ketil Hang`s och Grim Luditkinds saga. Rålamb. Fol. 97."
+}

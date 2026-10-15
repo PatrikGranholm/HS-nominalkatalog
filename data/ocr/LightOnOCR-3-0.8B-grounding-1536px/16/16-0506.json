@@ -1,0 +1,16 @@
+{
+ "id": "16-0506",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/506",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](29,13,76,87) 2.\n\n![text](27,197,609,281) Gustav II Adolf\n\n![text](27,309,988,612) Carmen in Gustavi Sveciae regisensem, qvi cum alijs natura aut artis miraculis in Borilli cujusdam arcano repositus asservatur [m.fl. latinska dikter].\n\n![text](186,662,716,742) Engestr. B.I.l.l. (nr 72)."
+}

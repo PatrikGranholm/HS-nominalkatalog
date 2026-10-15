@@ -1,0 +1,16 @@
+{
+ "id": "19-0622",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](810,34,960,111) Vp. 17.\n\n![text](37,210,353,273) Historia\n\n![text](38,317,979,449) Doctoris Simonis historia. Afskrift från (orig.?) i Ups. (Nordinska saml.). - 4:0. 16 s."
+}

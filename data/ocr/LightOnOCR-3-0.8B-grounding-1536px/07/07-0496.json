@@ -1,0 +1,16 @@
+{
+ "id": "07-0496",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](757,39,948,116) * B. 746.\n\n![text](46,142,990,224) C e d e r s c h i ö l d , Petrus Eliae Gavelius\n\n![text](44,255,987,445) Epitome trium librorum Hugonis Grotij de jure belli et pacis, cui praemissa est brevis introductio ad jurisprudentiam. -"
+}

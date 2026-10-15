@@ -1,0 +1,16 @@
+{
+ "id": "19-0282",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](753,15,964,92) * F.m. 33.\n\n![text](42,181,396,244) H e l i n , Johan\n\n![text](42,284,907,414) Anmärkningar vid Elias Brenners aftryck af Grafstenarne i Wadstena Kyrka. -"
+}

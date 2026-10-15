@@ -1,0 +1,16 @@
+{
+ "id": "32-0217",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,252,426,321) M ö l l e r , Johan\n\n![text](29,362,994,603) Se: Utkast till föreläsningar uti christendoms- kunskapen ... 1776. i: Samf:s Pro fide et christianismo arkiv, 19:1:4."
+}

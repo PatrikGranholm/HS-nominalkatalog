@@ -1,0 +1,16 @@
+{
+ "id": "49-0512",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,248,583,317) Varnhems kyrka\n\n![text](24,361,905,434) Latinsk dikt om eldsvådan i Varnhem år 1513\n\n![text](85,474,968,605) i: I. j: 1 a [Liber Svenonis Jacobi Scaren- sis.]\n\n![footer_image](464,827,537,948) black circular stamp with vertical white line\n\n![page_number](703,804,872,881) 985 67"
+}

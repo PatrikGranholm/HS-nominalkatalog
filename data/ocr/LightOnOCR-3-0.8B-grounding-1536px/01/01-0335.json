@@ -1,0 +1,16 @@
+{
+ "id": "01-0335",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,184,277,250) Adonis\n\n![text](46,299,514,364) och Proserpina. Opera.\n\n![text](48,361,475,424) Se : Kellgren, J. H."
+}

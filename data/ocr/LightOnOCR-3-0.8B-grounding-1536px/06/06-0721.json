@@ -1,0 +1,16 @@
+{
+ "id": "06-0721",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](49,86,331,147) Bryggeri\n\n![text](49,197,363,259) Bryggare 1550 ff.\n\n![text](49,311,510,371) Ahnlund, Nils, excerpter.\n\n![text](104,424,274,486) i: L 69:4"
+}

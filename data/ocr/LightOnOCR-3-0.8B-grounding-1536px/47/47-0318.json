@@ -1,0 +1,16 @@
+{
+ "id": "47-0318",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.92,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![page_number](783,54,868,124) A 63\n\n![text](60,198,642,254) Thomas de Tuderto\n\n![text](59,312,864,485) Tractatus de methodo colligendi sermones et collaciones scriptus Upsaliae per me Ericum Nicolai anno domini 1501. Fol. 8 bl.\n\n![text](53,522,416,664) 'Aven Mfh 374 (neg.) 375 (pos)\n\n![text](703,806,875,881) 47 47"
+}

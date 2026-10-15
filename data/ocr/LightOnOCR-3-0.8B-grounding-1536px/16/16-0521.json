@@ -1,0 +1,16 @@
+{
+ "id": "16-0521",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,217,607,301) [Gustav II Adolf]\n\n![text](25,333,996,467) Se: Hastendorff, H.v., [Rimmad beskrivning ...] i: Engestr. B.I.2.1. (nr 7)."
+}

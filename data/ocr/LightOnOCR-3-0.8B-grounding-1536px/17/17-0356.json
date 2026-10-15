@@ -1,0 +1,16 @@
+{
+ "id": "17-0356",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.83,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](716,19,905,88) * B. 749.\n\n![text](48,159,444,227) H a d o r p h , Joh\n\n![text](50,267,948,454) Om Jure Publico Regni och Riksens närvarande styrelse, hvad stadgan dertill förnämligast hörer att veta. -"
+}

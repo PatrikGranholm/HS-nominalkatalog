@@ -1,0 +1,16 @@
+{
+ "id": "01-0227",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](39,184,699,254) Adler Salvius, Johan\n\n![text](42,301,693,369) Oratio de eloquentia. Afskrift.\n\n![text](244,410,753,481) i: Rålams s. 4:0. nr.34."
+}

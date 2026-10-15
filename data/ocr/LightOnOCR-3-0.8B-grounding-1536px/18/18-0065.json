@@ -1,0 +1,16 @@
+{
+ "id": "18-0065",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](774,34,942,104) Vf. 111.\n\n![text](38,179,596,244) Hallman, Carl Israel\n\n![text](38,293,944,416) Poemer, till en del egenhändiga (och hitills otryckta). - Fol."
+}

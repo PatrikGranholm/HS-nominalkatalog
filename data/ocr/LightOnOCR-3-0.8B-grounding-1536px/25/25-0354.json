@@ -1,0 +1,16 @@
+{
+ "id": "25-0354",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](42,254,278,326) Köping\n\n![text](44,364,946,490) Se: Elgenstierna, G., Köpings stads tjänstemän 1605–1905.\n\n![text](534,509,719,572) H.10c:13."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0531",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](31,76,481,137) Bender, kalabaliken i\n\n![text](35,188,938,312) se: Fabrice, F.E.v., Konung Carl XII:s difference med turkarne och tartarerne wid Bender. *D. 799."
+}

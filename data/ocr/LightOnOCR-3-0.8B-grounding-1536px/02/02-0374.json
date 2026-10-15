@@ -1,0 +1,16 @@
+{
+ "id": "02-0374",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](735,62,944,125) I. a 33:1-2\n\n![text](51,152,571,232) [A r e n a n d e r, släkten]\n\n![text](48,274,811,391) Herrman, Nils Vilhelm Abraham (1895- ) syssloman\n\n![text](48,444,956,572) Några anteckningar om släkten Arenander från Uppland och Västmanland samt förarbeten till dessa."
+}

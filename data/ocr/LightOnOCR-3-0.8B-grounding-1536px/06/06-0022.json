@@ -1,0 +1,16 @@
+{
+ "id": "06-0022",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](61,134,948,202) [B r a h e, Ebba g. Banér (1601-1638) hovfröken]\n\n![text](60,246,928,359) Brahe, Nils (1633-1699) amiral, amiralitetsråd, riksråd\n\n![text](59,421,950,596) Befallning, att kungl. rådet Georg Gyllenstierna skall få sin halva del av de gods som lades på fru Ebba Brahes arvingar 1682\n\n![text](105,648,399,704) i: Autografsaml."
+}

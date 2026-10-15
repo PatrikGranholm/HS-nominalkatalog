@@ -1,0 +1,16 @@
+{
+ "id": "48-0512",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,18,964,92) B. 535 h.\n\n![title](19,242,664,311) Undervisningsbok\n\n![text](20,353,997,651) Undervijsningsbook på efterskrefne ränttor af ett mantal, som efter 1686 åhrs riksdagsbeslut ... åsättias böhra. - Undervisning på oköpte räntor efter 1686 års riksdagsbeslut. Jämte rän- tetabeller ...\n\n![text](700,803,872,881) LLS 87"
+}

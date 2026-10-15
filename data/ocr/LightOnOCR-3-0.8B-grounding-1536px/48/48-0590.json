@@ -1,0 +1,16 @@
+{
+ "id": "48-0590",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](155,257,303,324) Upsala.\n\n![text](154,364,979,497) F.h.13 n:o 10a,10b. (karta o.pl.över G:la Upsala).\n\n![text](196,531,627,612) \" 13 n:o 44a,b,c,d,e.\n\n![page_number](701,801,877,880) 685 87"
+}

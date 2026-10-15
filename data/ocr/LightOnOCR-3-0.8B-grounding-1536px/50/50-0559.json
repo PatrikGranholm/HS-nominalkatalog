@@ -1,0 +1,16 @@
+{
+ "id": "50-0559",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](70,140,581,202) Widerberg, Borghild\n\n![text](72,244,840,309) Brev till Waldemar Hammenhög, 1 st., 1943\n\n![text](131,359,318,419) i: L 124:1\n\n![footer](703,806,876,882) 855 05"
+}

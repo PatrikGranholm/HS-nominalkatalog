@@ -1,0 +1,16 @@
+{
+ "id": "11-0771",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/771",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.49,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](51,155,969,224) [ Ekström, E målare.]\n\n![text](51,276,968,451) Notis om E- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

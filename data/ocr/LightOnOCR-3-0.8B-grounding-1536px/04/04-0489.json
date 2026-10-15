@@ -1,0 +1,16 @@
+{
+ "id": "04-0489",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](752,51,909,116) R 34:178\n\n![text](11,144,888,227) [ B e s k o w, Bernhard von (1796-1868), förf. ]\n\n![text](45,267,514,334) Warburg, Karl (1852-1918)\n\n![text](46,332,831,391) Föreläsning vid Göteborgs högskola år 1896"
+}

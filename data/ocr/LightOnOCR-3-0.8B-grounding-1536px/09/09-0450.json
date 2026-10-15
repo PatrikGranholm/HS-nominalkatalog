@@ -1,0 +1,16 @@
+{
+ "id": "09-0450",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,162,870,280) [Dannfelt, Carl Christopher Herman von (1773-1841) överste]\n\n![text](37,335,741,397) Boije, Gustaf (1770-1834) generalmajor\n\n![text](35,448,887,510) Resepass för överadjutanten Carl Dannfelt 1805\n\n![text](92,568,386,622) i: Autografsaml."
+}

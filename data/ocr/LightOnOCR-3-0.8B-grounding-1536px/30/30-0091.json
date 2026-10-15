@@ -1,0 +1,16 @@
+{
+ "id": "30-0091",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,256,447,329) Mallet, Allain\n\n![text](29,364,955,501) Description de la Suède (1687). Med ritningar och kopparstick. 4:o. h.fr.b.\n\n![text](214,534,602,613) Engestr. B.VI.1.24."
+}

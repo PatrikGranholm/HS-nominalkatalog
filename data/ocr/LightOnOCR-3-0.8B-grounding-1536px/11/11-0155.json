@@ -1,0 +1,16 @@
+{
+ "id": "11-0155",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](572,44,875,113) Vp 11e:1980/81:4\n\n![text](53,152,635,222) E d w a l l , Allan (1924- )\n\n![text](54,271,241,327) Häxfisken.\n\n![text](53,384,983,450) Pjäshäfte Stadsteatern spelåret 1980/81. [Duplic.]"
+}

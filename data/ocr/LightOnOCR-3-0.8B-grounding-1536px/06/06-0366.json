@@ -1,0 +1,16 @@
+{
+ "id": "06-0366",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](729,36,937,109) * F.m. 30.\n\n![text](38,218,472,282) Brenner, Elias\n\n![text](38,334,961,631) Linköpings Dom=kyrka, Wadstena och Skeninge Kloster- och Stads=Kyrkor samt alla Sockne=Kyrkorne uti Wadstena=Län,eller...tillika med andre Minnesmärken...afritade anno 1670. - - 41 s. Fol.,Orig. (Nescher 89.)\n\n![text](201,665,922,783) Enl.Nescher ritade af Elias Brenner och Joh.Leitz."
+}

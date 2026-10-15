@@ -1,0 +1,16 @@
+{
+ "id": "31-0543",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](24,244,399,312) Modéer, Carl\n\n![text](28,357,964,487) Se: Polymnia, Handlingar rör. sällskapet. Fol. Vo. 33."
+}

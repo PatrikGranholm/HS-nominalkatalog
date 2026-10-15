@@ -1,0 +1,16 @@
+{
+ "id": "35-0406",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](764,62,923,127) L 119:30\n\n![text](43,141,826,264) P e t a n d e r, David Emanuel (1875-1914) präst\n\n![text](46,318,496,377) Biographica, 15 dokument\n\n![text](47,792,182,867) 1975/34"
+}

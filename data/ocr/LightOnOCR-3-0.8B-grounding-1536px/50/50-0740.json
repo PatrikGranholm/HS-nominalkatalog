@@ -1,0 +1,16 @@
+{
+ "id": "50-0740",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/740",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](40,119,562,182) Willebrand, Alice von\n\n![text](45,239,375,301) Se: Fahlbeck, Alice\n\n![text](701,804,875,881) 682 05"
+}

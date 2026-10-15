@@ -1,0 +1,16 @@
+{
+ "id": "02-0500",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](72,116,996,201) Arne11, Lars (1689-1742) kyrkoherde, teol.dr.\n\n![text](72,231,979,356) Ansökan om resepass för George Loudenius och hans broder Joh. Loudenius 1741\n\n![text](128,404,422,463) i: Autografsaml."
+}

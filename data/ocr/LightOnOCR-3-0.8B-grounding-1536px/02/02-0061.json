@@ -1,0 +1,16 @@
+{
+ "id": "02-0061",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](834,44,927,111) S.56\n\n![text](39,217,494,283) Anderson, Axel\n\n![text](31,333,961,514) Se : Lindegren, A. & Anderson, A & Erikson, H.: En splitter ny visa om riksdagsmännens minnesrika resa.... 1890."
+}

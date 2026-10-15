@@ -1,0 +1,16 @@
+{
+ "id": "01-0746",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/746",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](33,222,507,289) Aloysius, Petrus\n\n![text](34,336,956,457) Se: Valerius Maximus, Liber de memorabilibus. V.a. 28"
+}

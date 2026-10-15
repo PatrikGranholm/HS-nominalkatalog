@@ -1,0 +1,16 @@
+{
+ "id": "27-0360",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](699,23,924,96) i: Vt. 128.\n\n![text](27,248,681,316) Lenaus, Knut August, m.dr.\n\n![text](27,361,999,493) På Lenæi och Sara Charlotta Sahlstedts bröllopsdag."
+}

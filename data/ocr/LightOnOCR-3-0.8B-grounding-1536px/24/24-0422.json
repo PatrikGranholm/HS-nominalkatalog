@@ -1,0 +1,16 @@
+{
+ "id": "24-0422",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,251,666,317) Kristina, sv. drottning\n\n![text](27,361,948,486) Dr. Christina handskrifne bref til Axel Oxenstierna, 14 aug. 1652.\n\n![text](211,526,760,598) Engestr. B.I.2.12. (N:o 6)."
+}

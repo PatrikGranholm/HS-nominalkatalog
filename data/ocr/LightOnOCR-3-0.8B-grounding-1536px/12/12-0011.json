@@ -1,0 +1,16 @@
+{
+ "id": "12-0011",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](30,86,353,144) Eldsvådor\n\n![text](31,202,237,255) Medeltiden.\n\n![text](33,314,492,371) Ahnlund, Nils, excerpter.\n\n![text](87,427,276,488) i: L 69:39"
+}

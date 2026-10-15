@@ -1,0 +1,16 @@
+{
+ "id": "35-0148",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,240,801,313) P a r i s: Rue d'Anjou St. Honoré 74.\n\n![text](29,354,988,427) Se: Manderström; Plan de l'hôtel ... S. 42."
+}

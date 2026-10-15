@@ -1,0 +1,16 @@
+{
+ "id": "17-0129",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](41,164,394,234) G y l t a , Georg\n\n![text](40,266,922,458) Bref till bispen i Osnabrygge med information om regementets tillstånd och hvad till Sveriges välstånd länder. A:o 1560.- 4:o.\n\n![text](184,491,716,570) = Engestr. B.I.1.2.(Nr.17)"
+}

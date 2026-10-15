@@ -1,0 +1,16 @@
+{
+ "id": "12-0193",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/193",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](705,17,879,96) M. 174 a\n\n![text](37,157,999,282) Engelbrecht, Edgar (1883- ) Oberst leutnant\n\n![text](38,312,937,487) Meine Reise nach Kopenhagen-Stockholm-Arboga und Örebro. 13 bl. 4:o. - Maskinskr.; egenh. undert.\n\n![text](41,481,996,655) Om minnen av Engelbrekt Engelbrektsson, korta notiser ur hans historia; släkttabell från E:s farfar ned till författaren.\n\n![footer](39,839,188,918) 1958/46"
+}

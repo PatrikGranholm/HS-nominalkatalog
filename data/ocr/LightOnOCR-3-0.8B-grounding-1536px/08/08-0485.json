@@ -1,0 +1,16 @@
+{
+ "id": "08-0485",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/485",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](46,111,979,227) Cronholm, Abraham Peter (1809-1879) prof. i historia\n\n![text](48,276,549,336) Anteckningar om konst. 1 s.\n\n![text](103,391,401,448) i: Autografsaml."
+}

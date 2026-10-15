@@ -1,0 +1,16 @@
+{
+ "id": "28-0317",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](805,36,907,97) Ib 80\n\n![text](66,147,792,261) Lindberg, Sten G. (1914- ) fil. dr biblioteksman\n\n![text](66,318,959,432) Johannes Bureus. Språkman, fornforskare, kunglig bibliotekarie.\n\n![text](65,437,955,551) Material sammanställt i anledning av en utställning i KB maj 1968.\n\n![text](66,576,179,634) 1 vol."
+}

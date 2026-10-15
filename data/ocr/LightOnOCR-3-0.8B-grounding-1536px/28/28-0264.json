@@ -1,0 +1,16 @@
+{
+ "id": "28-0264",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](761,51,929,132) *A. 682.\n\n![text](27,280,340,346) Lind, Johan\n\n![text](28,398,998,581) Christelig predikan öfwer Det heliga evangelium, som infaller på 17 söndagen efter helga trefald ... 28 sept. 1735."
+}

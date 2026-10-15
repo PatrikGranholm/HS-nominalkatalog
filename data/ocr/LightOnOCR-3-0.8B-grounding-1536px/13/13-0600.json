@@ -1,0 +1,16 @@
+{
+ "id": "13-0600",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](46,174,462,247) Fleming, Lars\n\n![text](48,290,968,529) Jordebok öfver (adeliga) rättaredömen i Vestergötland, samt Vigby rettardöme i Östergötland. - 4:0. i: Cod.Isl.papp. - 4:0. Nr.72."
+}

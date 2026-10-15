@@ -1,0 +1,16 @@
+{
+ "id": "36-0517",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](64,84,462,142) Provincerna\n\n![text](66,192,677,254) De nya provinsernas införlivande.\n\n![text](66,307,529,367) Ahnlund, Nils, excerpter.\n\n![text](123,418,312,480) i: L 69:98"
+}

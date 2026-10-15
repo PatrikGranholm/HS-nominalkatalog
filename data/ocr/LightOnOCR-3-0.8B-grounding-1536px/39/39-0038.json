@@ -1,0 +1,16 @@
+{
+ "id": "39-0038",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/38",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](751,33,948,110) V.f.178 a\n\n![text](75,184,840,262) Rudbeck, Olof, f. 1750, d. 1777\n\n![text](75,297,944,421) Boråsiade. Utskrift från senare hälften av 1700-talet."
+}

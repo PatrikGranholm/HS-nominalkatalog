@@ -1,0 +1,16 @@
+{
+ "id": "11-0683",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/683",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.02,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](755,34,910,98) LA 3:1-5\n\n![text](36,142,934,207) Ekman, Carl Gustaf (1872-1945) statsminister\n\n![text](38,290,988,525) Carl Ekmans efterlämnade papper. Brev till och från Carl Ekman, koncept och manuskript till tal och föredrag, div. handlingar m.m. samt biographica och tidn.-urklipp. [Se förteckn. i realkat.]\n\n![text](38,807,266,877) acc. 1965/26"
+}

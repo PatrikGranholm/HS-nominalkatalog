@@ -1,0 +1,16 @@
+{
+ "id": "33-0025",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](11,222,283,290) + Norberg\n\n![text](53,339,666,400) Norbergs bergslags hembygdsförening.\n\n![text](55,448,703,511) Se: [Barr, K.A.], Handlingar rörande.\n\n![text](662,487,798,580) J.6.7 v."
+}

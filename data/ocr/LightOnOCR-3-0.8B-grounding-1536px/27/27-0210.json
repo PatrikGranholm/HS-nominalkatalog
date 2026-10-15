@@ -1,0 +1,16 @@
+{
+ "id": "27-0210",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](66,215,903,342) Legouvé, Gabriel Jean Baptiste Ernest Wilfrid (1807-1903) fra. förf.\n\n![text](68,390,405,447) \"Anne de Kerviler\"\n\n![text](64,504,903,622) Se: Molander, Harald \"Anne de Kerviler\" Översättning"
+}

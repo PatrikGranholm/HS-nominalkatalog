@@ -1,0 +1,16 @@
+{
+ "id": "13-0622",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](53,200,974,322) [ Flensburg, Wilhelm, biskop i Lund (1819-1897) ]\n\n![text](57,377,664,437) Schönbeck, H. O., Anteckningar om F.\n\n![text](272,487,699,554) I: I. 68:1, bl. 132-152."
+}

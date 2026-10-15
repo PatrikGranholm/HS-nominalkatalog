@@ -1,0 +1,16 @@
+{
+ "id": "06-0203",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](58,127,861,247) Braunerhjelm, Samuel (1704-1758) kammarråd\n\n![text](60,296,214,354) Autograf\n\n![text](115,409,414,469) i: Autografsaml."
+}

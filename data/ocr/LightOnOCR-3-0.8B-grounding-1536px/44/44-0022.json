@@ -1,0 +1,16 @@
+{
+ "id": "44-0022",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](812,15,942,94) P. 64.\n\n![title](24,250,540,312) S t a t s - M a x i m e r\n\n![text](23,355,988,542) Utdrag av en Europés Dagbok. Författade på Tyska, här försvenskade. Renskriven av Brukspatron Iverus på ?hulta. 4:0.\n\n![page_number](707,801,877,875) L20 bb"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0058",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](779,25,927,96) B. 136.\n\n![text](49,137,600,204) Cod. Gyllenhaal.\n\n![text](50,253,785,320) Christophers landslag skriven 1575.-"
+}

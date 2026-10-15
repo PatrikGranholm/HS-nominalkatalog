@@ -1,0 +1,16 @@
+{
+ "id": "48-0305",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](20,240,481,311) Törner, C G\n\n![text](20,353,677,424) Bref till G. M. Gyllenhoff 1869.\n\n![text](83,471,999,544) i: Gyllenhoff, G.M., Bref till, 3. Ep.G.27.\n\n![text](705,801,877,879) 304 87"
+}

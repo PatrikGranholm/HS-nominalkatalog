@@ -1,0 +1,16 @@
+{
+ "id": "42-0206",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](736,60,909,127) L 96:30:7\n\n![text](48,133,755,254) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](48,311,830,429) Anförande som opponent vid John Landquists disputation 1909\n\n![text](47,483,164,538) 8 blad\n\n![text](45,601,236,658) Manuskript"
+}

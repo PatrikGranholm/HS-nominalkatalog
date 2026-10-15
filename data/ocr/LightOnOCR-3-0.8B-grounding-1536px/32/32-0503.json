@@ -1,0 +1,16 @@
+{
+ "id": "32-0503",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,227,719,290) Nicolaus Hermanni\n\n![text](40,397,611,462) Historia de Sancta Birgitta.\n\n![text](408,509,611,578) i A. 75 a."
+}

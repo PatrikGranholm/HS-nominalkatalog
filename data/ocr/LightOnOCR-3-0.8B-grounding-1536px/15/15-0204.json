@@ -1,0 +1,16 @@
+{
+ "id": "15-0204",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](72,131,542,219) [ G e i j e r, Charlotte]\n\n![text](109,350,429,411) 1 anon. dikt 1827\n\n![text](274,552,446,616) i: L 50:5"
+}

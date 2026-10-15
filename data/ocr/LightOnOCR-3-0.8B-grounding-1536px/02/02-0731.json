@@ -1,0 +1,16 @@
+{
+ "id": "02-0731",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](28,144,607,219) A s p l u n d, Karl (1890-1978)\n\n![text+](753,148,977,210) förf., prof.\n\n![text](29,311,757,382) Helge Ax:son Johnson in memoriam [1941]\n\n![text](141,488,349,548) i: L 111:29"
+}

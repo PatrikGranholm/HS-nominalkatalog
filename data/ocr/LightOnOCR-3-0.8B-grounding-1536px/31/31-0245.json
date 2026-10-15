@@ -1,0 +1,16 @@
+{
+ "id": "31-0245",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,248,564,316) Meursius, Johannes\n\n![text](27,351,988,429) Brev till Gustav II Adolf, 14 jan. 1618. Avskr.\n\n![text](212,467,744,542) Engestr. B.I.2.5.(N:o 21)."
+}

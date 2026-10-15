@@ -1,0 +1,16 @@
+{
+ "id": "12-0122",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](829,25,959,94) H. 45.\n\n![text](38,167,818,247) \"Emblemata politica\"\n\n![text](40,281,998,414) Denna ofta blott med titeln citerade skrift är identisk med Schering Rosenhanes *Hortus regius*."
+}

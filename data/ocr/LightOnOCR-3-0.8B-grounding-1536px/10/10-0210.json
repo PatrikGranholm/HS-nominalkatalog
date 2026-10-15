@@ -1,0 +1,16 @@
+{
+ "id": "10-0210",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](44,148,437,224) [ Dramatik ]\n\n![text](48,260,948,381) Se: Klemming, G.E.: Bibliograf.anteckn. II. - 8:0. = U. 20.\n\n![text](68,414,988,537) \": Schöldström, B.E.: Svensk dramatisk bibliografi 1876-1900. - = U. 36."
+}

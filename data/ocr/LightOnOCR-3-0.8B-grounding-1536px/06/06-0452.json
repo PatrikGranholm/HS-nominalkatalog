@@ -1,0 +1,16 @@
+{
+ "id": "06-0452",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](774,34,925,103) X. 213.\n\n![text](39,196,375,266) B r i n g , Sven\n\n![text](39,311,943,490) Historia ecclesiastica novi testamenti. [Annotationes] ex praelectionibus professoris S.B.a G. Söderlind."
+}

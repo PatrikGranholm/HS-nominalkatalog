@@ -1,0 +1,16 @@
+{
+ "id": "35-0016",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,239,666,317) [P a i j k u l l , Otto Arnold]\n\n![text](29,359,944,426) Förvarsskrift för P. af Urban Hiärne. Afskr.\n\n![text](212,469,620,540) Rålamb. Fol. N:o 94."
+}

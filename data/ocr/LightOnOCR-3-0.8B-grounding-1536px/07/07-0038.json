@@ -1,0 +1,16 @@
+{
+ "id": "07-0038",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/38",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](774,31,923,102) B. 414.\n\n![text](45,134,560,204) Calonius, Mathias\n\n![text](43,247,859,327) Föreläsningar i Juris Prudentia Civilis. Åbo 1811. - 4:o. pappb."
+}

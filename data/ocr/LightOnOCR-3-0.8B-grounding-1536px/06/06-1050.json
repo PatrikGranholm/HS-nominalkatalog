@@ -1,0 +1,16 @@
+{
+ "id": "06-1050",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1050",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](807,31,957,99) M. 119.\n\n![text](37,188,614,257) Baeijer, Georg Henric\n\n![text](37,297,942,430) Beskrifning öfver staden Ystad, författad år 1795."
+}

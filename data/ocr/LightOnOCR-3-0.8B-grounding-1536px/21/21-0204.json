@@ -1,0 +1,16 @@
+{
+ "id": "21-0204",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](29,230,648,295) Isländska sagor\n\n![text](27,337,994,467) Utdrag af [isländska] sagor, troligen af assessor [Nicolaus] Wessman. 1 vol. fol.\n\n![text](170,516,578,582) Engestr. B.III.1.19."
+}

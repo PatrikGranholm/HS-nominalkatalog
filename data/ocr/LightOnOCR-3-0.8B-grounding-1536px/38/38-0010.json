@@ -1,0 +1,16 @@
+{
+ "id": "38-0010",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](30,244,385,307) R he z e l i u s\n\n![text](31,357,974,477) Collectaneum Monetale eller gammalt mynt i hop samlat af sina dolda rum i Småland och Öland.\n\n![text](801,468,970,536) F. c. 4.\n\n![text](31,531,975,650) Se: Aschaneus, M., Collectanea Monetale, eller Monetoscopia. F. b. 17."
+}

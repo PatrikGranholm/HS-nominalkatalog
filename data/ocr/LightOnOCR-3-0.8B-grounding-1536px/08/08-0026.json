@@ -1,0 +1,16 @@
+{
+ "id": "08-0026",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,214,457,289) [C i v i l r ä t t ]\n\n![text](40,337,981,459) Explicatio juris civilis suecani.- 1600-talet. 4:0.\n\n![text](220,508,650,575) = Engestr. B.IX.2.19."
+}

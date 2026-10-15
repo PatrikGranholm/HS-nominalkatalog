@@ -1,0 +1,16 @@
+{
+ "id": "12-0298",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](40,162,818,229) Engeströmska biblioteket.\n\n![text](42,277,961,453) Katalog öfver v. Engeströmska Bibliotheket. 1. Böckerna i första rummet. 2. Böckerna i andra rummet. Lokalkatalog. - Fol. 2 bd.\n\n![text](162,501,635,566) = Engestr. C.XVI.1.8,9."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0686",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](155,264,769,330) Hjortsberga socken, Kronob.län.\n\n![text](155,370,444,440) F.h.8. avd.28.\n\n![text](153,484,322,556) F.1.9:4."
+}

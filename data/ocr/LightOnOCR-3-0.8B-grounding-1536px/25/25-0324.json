@@ -1,0 +1,16 @@
+{
+ "id": "25-0324",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,23,987,96) X. 727 b.\n\n![text](24,244,541,314) König, E A de\n\n![text](24,364,999,660) Pour scavoir compter les interets depuis 1 à 12 pour cent aussi bien qu'une tablelle de l'interet sur l'interet... Cadeau pour Monsieur le professeur Wertmüller par ... E.A.de König. A Ependorff... 1800... Fol."
+}

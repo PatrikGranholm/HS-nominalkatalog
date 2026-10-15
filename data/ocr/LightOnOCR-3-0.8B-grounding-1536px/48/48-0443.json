@@ -1,0 +1,16 @@
+{
+ "id": "48-0443",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,239,812,314) [Ulrika Eleonora d.ä.]\n\n![text](25,357,994,484) Se: Bergenhjelm, J., Personalier över dr. U-E-d.ä. 1693. Engestr. B.II.1.12.(N:o 104).\n\n![page_number](703,806,875,881) 442 87"
+}

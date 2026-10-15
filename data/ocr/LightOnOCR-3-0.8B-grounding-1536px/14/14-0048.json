@@ -1,0 +1,16 @@
+{
+ "id": "14-0048",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](481,83,851,148) Vp 11d:1999/2000:4\n\n![text](174,197,462,257) Frayn, Michael\n\n![text](172,307,790,379) Köpenhamn. Övers.: Kent Sjöman\n\n![text](172,427,911,544) Duplic. pjäsmanus, Stockholms Stads- teater"
+}

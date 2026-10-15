@@ -1,0 +1,16 @@
+{
+ "id": "48-0291",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](701,72,934,137) L.13:3b:7-8\n\n![text](48,237,766,311) Töpf er, Rodolphe (1799–1846)\n\n![text](48,354,927,481) Arvet. Novell. Fol. 6 bl. [samt] Elisa och Widmer. Fol.2 bl. [Övers. av F.A.Dahlgren].\n\n![page_number](712,801,883,874) 06Z 8b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0800",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/800",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](50,165,299,239) [B u l l a ]\n\n![text](47,279,890,407) Anmärkningar rörande fem påfliga bullor i Celsii Bullarium. - Fol.\n\n![text](170,454,580,521) = Engestr. C.V.1.32."
+}

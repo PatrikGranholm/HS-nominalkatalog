@@ -1,0 +1,16 @@
+{
+ "id": "40-0040",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,254,812,324) [S a c k , Maria Brita, f. Adlerhielm]\n\n![text](26,364,957,494) Kungl. brev 28 april 1694 ang. nådårsassignment för M- B- S-, f. A-.\n\n![text](172,538,764,608) Engestr. B.II.1.12.(N:o 110)."
+}

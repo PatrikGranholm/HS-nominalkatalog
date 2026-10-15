@@ -1,0 +1,16 @@
+{
+ "id": "05-0204",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](94,127,451,254) [Byman, Håkan lakej]\n\n![text](94,300,983,533) Se: Gertten, Hans Christoffer von ( -1719) hovkvartermästare Hos Hedvig Sofia, hertiginna af Hollstein, betienta som warda defrayerade, nämligen ...\n\n![image](464,809,536,928) black circular mark with vertical line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0623",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/623",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,212,640,284) Benzelius, Erik d.y.\n\n![text](25,331,988,461) Utur D. Benzelii Collegio msto om swänska anti- quiteterna. [Gust. Benzelstiernas hand.]\n\n![text](209,506,738,576) Engestr. B.IV.2.6.(nr 15)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0424",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](766,43,869,122) Ib 76\n\n![text](121,160,901,287) Blumenberg, Robert (1841-1896) [pseud.: Muley Hassan], lärare, journalist\n\n![text](118,337,881,456) Minnen från skolan [och universitetet] af Muley Hassan. 168 s.\n\n![text](120,484,999,560) [1.] Vid det ofullständiga läroverket (s.3-130). [2.] Universitetsbilder (s.131-168).\n\n![image](463,825,534,943) black circular stamp with vertical gray stripe"
+}

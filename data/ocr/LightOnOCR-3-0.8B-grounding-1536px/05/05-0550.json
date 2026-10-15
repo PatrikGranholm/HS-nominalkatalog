@@ -1,0 +1,16 @@
+{
+ "id": "05-0550",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,116,986,180) Boije, Hedvig Ulrika (1732-1771) f. von Köhler\n\n![text](55,230,597,287) Se: Köhler, Hedvig Ulrika von"
+}

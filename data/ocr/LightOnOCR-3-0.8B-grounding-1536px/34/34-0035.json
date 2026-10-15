@@ -1,0 +1,16 @@
+{
+ "id": "34-0035",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](803,12,972,107) A. 479.\n\n![text](28,252,383,312) Oldermann\n\n![text](26,362,933,484) Professoris Oldermanni collegium Theologicum \"De conversione\". 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0033",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,17,940,87) I.d. 2.\n\n![text](40,131,496,194) Dahlberg, Erik\n\n![text](40,244,998,418) Sjelfbiografiska anteckningar 1625-82. - Orig. Med afritning af ett monument öfver D-, försedt med runinskrift af Rudbeck. - Orig.Fol."
+}

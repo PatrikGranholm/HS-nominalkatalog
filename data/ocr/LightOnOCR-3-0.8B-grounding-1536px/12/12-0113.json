@@ -1,0 +1,16 @@
+{
+ "id": "12-0113",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,172,601,292) Elster, Kristian (1881- no författare\n\n![text](42,317,492,377) manuskript \"Knut Hamsun\"\n\n![text](100,408,271,467) i: L 52:4"
+}

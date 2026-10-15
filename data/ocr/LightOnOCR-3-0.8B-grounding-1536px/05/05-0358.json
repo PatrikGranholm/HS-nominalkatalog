@@ -1,0 +1,16 @@
+{
+ "id": "05-0358",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](816,35,948,107) Vt. 84\n\n![text](43,183,238,249) Block\n\n![text](46,294,911,477) Ode auf die Krönung des Königs Gustafs des 3n. - In Fol. Gustaf III:s Hd. Bk. n:r 111."
+}

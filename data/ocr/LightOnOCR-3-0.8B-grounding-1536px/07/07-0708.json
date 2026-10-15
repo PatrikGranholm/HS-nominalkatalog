@@ -1,0 +1,16 @@
+{
+ "id": "07-0708",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/708",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](680,29,867,90) L.19:3s:3\n\n![text](52,252,870,377) Chateaubriand, François René (1768-1848) fr. förf., politiker\n\n![text](53,426,950,546) Fragmenter ur M. de Chateaubriand's Memoires d'outres tombe. Fol. 11 beskr. bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0629",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](787,24,937,95) D. 3 a.\n\n![text](37,183,677,249) Historia Trojana\n\n![text](37,296,937,417) Handskrift från 1529, möjligen utförd i Sig- tuna kloster.- 1 Vol. 4:0."
+}

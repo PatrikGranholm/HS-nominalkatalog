@@ -1,0 +1,16 @@
+{
+ "id": "20-0639",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](162,204,411,270) Hälsingland.\n\n![text](159,309,979,387) F.h.5. avd.10,11,12,13,14,15,16,19,19 b."
+}

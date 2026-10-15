@@ -1,0 +1,16 @@
+{
+ "id": "40-0118",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.14,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,248,383,317) Salisbury\n\n![text](29,361,377,429) Se: Psaltaren ...\n\n![text](801,347,950,421) A. 182."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0301",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](631,25,920,91) i: X. 281a: 11\n\n![text](38,137,999,261) Horneman, Leonhard (1733-1817) geschworenner\n\n![text](41,287,999,469) Utdrag af hr geschworen L. Hornemans bereitelse om Nasa silfververck d. 29 oct. 1802. Fol. bl. 55-60."
+}

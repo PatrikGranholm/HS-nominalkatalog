@@ -1,0 +1,16 @@
+{
+ "id": "13-0206",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](720,36,894,107) U 29 a 1\n\n![text](46,185,483,260) F a n t, Erik Michael\n\n![text](46,299,990,540) Annales typographici seculi decimi sexti in Suecia. P.1-6 & suppl. Upsaliae 1793-1800. Fol. Interfolierat ex. med anteckningar av Gustaf Edvard Klemming."
+}

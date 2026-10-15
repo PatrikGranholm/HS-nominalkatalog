@@ -1,0 +1,16 @@
+{
+ "id": "01-0170",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](755,39,960,103) i: U. 373.\n\n![text](42,215,479,287) Adlerbeth, G\n\n![text](42,324,998,512) Förteckning på några böcker som framl. Majoren Adlerbeths sterbhus önska låta försälja på Stockholms Bok-auktion. 1808 3/12. 1 blad, Fol."
+}

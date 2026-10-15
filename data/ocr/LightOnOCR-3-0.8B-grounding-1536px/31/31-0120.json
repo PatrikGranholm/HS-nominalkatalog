@@ -1,0 +1,16 @@
+{
+ "id": "31-0120",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](27,246,303,314) Mémoire\n\n![text](27,361,953,487) relativement aux négociations entre la France et la Hesse 1740. Fol. Orig.\n\n![text](212,530,600,597) Engestr. C.XI.1.22."
+}

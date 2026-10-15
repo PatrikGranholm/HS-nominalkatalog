@@ -1,0 +1,16 @@
+{
+ "id": "05-0451",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](85,132,981,207) [B o d i n, Maria Lovisa, f. Köpsen (1834- )]\n\n![text](83,247,976,364) Afzelius, Arvid August (1785-1871) hovpredikant, kontraktsprost, förf.\n\n![text](83,421,955,480) Betyg för fru Maria Lov. Bodin, f. Köpsen, 1860\n\n![text](141,538,437,590) i: Autografsaml."
+}

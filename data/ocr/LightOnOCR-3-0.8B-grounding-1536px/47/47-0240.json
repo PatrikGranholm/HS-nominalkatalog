@@ -1,0 +1,16 @@
+{
+ "id": "47-0240",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](26,246,380,311) Tharmouth\n\n![text](27,359,966,427) Se: Carlander, C.M., Slägten Th. H. t. l.\n\n![text](703,803,872,878) 687 47"
+}

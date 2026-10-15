@@ -1,0 +1,16 @@
+{
+ "id": "30-0427",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,27,929,106) Vt. 24.\n\n![text](27,254,606,316) Martinus, Matthias\n\n![text](27,364,999,606) Luctus Sueciae communis super obitum ... Caroli XII ... På latinsk vers med tillägnan på svenska till Ulrika Eleonora. Orig. 1 hft. fol. vitt p-omslag."
+}

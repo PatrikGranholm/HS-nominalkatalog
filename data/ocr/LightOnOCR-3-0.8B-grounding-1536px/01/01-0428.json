@@ -1,0 +1,16 @@
+{
+ "id": "01-0428",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](737,11,925,84) i: I.19.\n\n![text](42,171,516,242) Ahlbom, högare\n\n![text](43,287,961,424) Tal öfver A- . 26/7 1846. i: Ekströms ,K.P.: Minnesord..... 4:0."
+}

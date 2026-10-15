@@ -1,0 +1,16 @@
+{
+ "id": "22-0628",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](10,207,937,277) K a r l kammarsven, en av Erik XIV:s tjänare\n\n![text](11,370,625,451) Se: Fastebrev ... B. 500 a: 4."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0121",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,233,970,359) [Katherine Ulfsdotter, abbedissa i Vadstena]\n\n![text](40,441,967,554) Se: Collijn, I., Anteckningar rörande B. Katherine de Vadstena.\n\n![text](409,556,616,614) U 387:5:1-2"
+}

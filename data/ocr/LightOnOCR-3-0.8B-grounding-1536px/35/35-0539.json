@@ -1,0 +1,16 @@
+{
+ "id": "35-0539",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](32,112,957,237) [ P e t t e r s o n, Otto Sixten (1852- ) kyrkoherde ]\n\n![text](69,296,461,354) biografiska uppgifter\n\n![text](288,407,551,467) i: Ep. L 32:15"
+}

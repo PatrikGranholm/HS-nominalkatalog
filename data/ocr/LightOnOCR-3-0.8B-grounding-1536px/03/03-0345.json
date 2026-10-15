@@ -1,0 +1,16 @@
+{
+ "id": "03-0345",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](77,115,916,237) Beckman, Johan Wilhelm (1792-1873) komminister, hymnolog\n\n![text](78,272,916,406) Anhållan om förlängning av resepass för sonen studenten Bror Adolf Beckman 1853\n\n![text](134,451,430,509) i: Autografsaml."
+}

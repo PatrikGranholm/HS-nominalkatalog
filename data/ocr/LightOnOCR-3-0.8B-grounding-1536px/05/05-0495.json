@@ -1,0 +1,16 @@
+{
+ "id": "05-0495",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](777,34,929,110) I.b. 51\n\n![text](42,181,617,269) [Boheman, Carl Adolf]\n\n![text](39,302,961,393) Handlingar rörande mystikern C- A- B-. - 4:o."
+}

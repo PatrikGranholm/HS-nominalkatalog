@@ -1,0 +1,16 @@
+{
+ "id": "42-0588",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,19,931,106) B. 583.\n\n![text](27,251,385,317) Skråväsen\n\n![text](29,362,970,433) Tryckta Handlingar rörande Sveriges Skråväsen."
+}

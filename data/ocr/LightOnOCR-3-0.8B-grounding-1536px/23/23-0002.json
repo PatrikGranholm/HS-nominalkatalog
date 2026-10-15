@@ -1,0 +1,16 @@
+{
+ "id": "23-0002",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](20,217,624,289) Karlamagnussaga\n\n![text](24,336,959,457) Sagann af Karla Magnus keysara og hans köppum. fyrsti påttur af Karrel Kurteisa.\n\n![text](144,500,696,573) Engestr. B.III.1.20.(nr 4)."
+}

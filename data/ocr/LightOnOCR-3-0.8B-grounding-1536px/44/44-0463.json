@@ -1,0 +1,16 @@
+{
+ "id": "44-0463",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,246,381,309) Stockholm\n\n![text](25,361,416,424) Högskoleföreningen.\n\n![text](64,472,968,652) Se: Malmström, A., Handteckningar ... under ett sammanträde av S:s Högskoleförening. S. 65.\n\n![page_number](705,797,877,872) 44 460"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0111",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](155,232,624,301) Svegs socken, Jämtl. län.\n\n![text](153,342,320,417) F.1.9:5.\n\n![text](707,803,879,884) 46 110"
+}

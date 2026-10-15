@@ -1,0 +1,16 @@
+{
+ "id": "12-0569",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/569",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.21,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,53,933,117) Va 7:1-2\n\n![text](59,143,342,199) Escorial\n\n![text](60,257,342,311) Real Biblioteca\n\n![text](59,364,983,486) Cod. Escur. V. θ. 20: Chronicon paschale. [Graece. Ex officina Andreae Darmarii 1573.]\n\n![text](60,540,650,598) Sedan början av 1700-talet i KB."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0345",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,246,807,312) Schöldström, Birger Fredrik\n\n![text](25,357,992,487) Anteckningar om Göteborgs teatrar 1720-1830-talet.\n\n![text](129,524,966,596) = Schöldströms Saml. 14. I. 67."
+}

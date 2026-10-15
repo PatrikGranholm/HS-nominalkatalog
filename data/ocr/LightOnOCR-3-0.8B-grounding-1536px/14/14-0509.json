@@ -1,0 +1,16 @@
+{
+ "id": "14-0509",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,127,929,206) F u c h s, Margareta f. Gyllenpistol (1683-1748)\n\n![text](37,235,542,304) Se: Gyllenpistol, Margareta"
+}

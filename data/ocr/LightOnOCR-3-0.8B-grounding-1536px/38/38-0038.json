@@ -1,0 +1,16 @@
+{
+ "id": "38-0038",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/38",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,25,928,96) M. 199 a.\n\n![text](28,248,583,316) R i a n t , Paul & Theodore\n\n![text](28,355,968,487) Lettres écrites du Nord pendant l'été de 1859 (mai-décembre). 8:o, helt skbd. m. guldpressn."
+}

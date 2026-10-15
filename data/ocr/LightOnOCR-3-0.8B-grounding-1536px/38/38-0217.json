@@ -1,0 +1,16 @@
+{
+ "id": "38-0217",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,22,929,101) I. 103.\n\n![text](27,250,301,319) R i k s r å d\n\n![text](29,359,974,491) Förteckning på Sweriges rikes råd sedan Christendomens början (intill år 1739). Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0201",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,131,971,247) [K u r c k, Knut (1622-1690) riksråd, pres. i kommerskoll. o. Svea hovrätt]\n\n![text](38,299,988,414) Ehrenstrahl, David (1629-1698) hovmålare, hovintendent\n\n![text](38,474,909,592) Kvitto på pemgar, mottagna av pres. Knut Kurck, 1674\n\n![text](95,648,390,701) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0241",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](820,15,948,98) S. 42.\n\n![title](24,247,466,312) Manderström\n\n![text](25,357,931,542) Plan de l'hôtel occupé par M.le Baron M. rue d'Anjou St Honoré 74. Tv. fol. Ur greve L. Mandeströms papper."
+}

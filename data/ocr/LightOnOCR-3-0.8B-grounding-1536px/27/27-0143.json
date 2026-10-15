@@ -1,0 +1,16 @@
+{
+ "id": "27-0143",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![header](735,35,946,102) L 54:33:1-6\n\n![text](19,146,927,271) Leche Löfgren, Ebba Maria (Mia) Lovisa (1878-1966) förf:a\n\n![text](19,353,976,414) Almanacksanteckningar: 1926; 1927; 1929; 1941; 1951."
+}

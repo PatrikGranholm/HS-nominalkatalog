@@ -1,0 +1,16 @@
+{
+ "id": "20-0433",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,193,630,267) Husesynsordning\n\n![text](27,288,905,369) Kongl. maij:ttz husesyns ordningh ... 1681.\n\n![text](130,406,661,482) Engestr. B.II.1.5.(nr 73)."
+}

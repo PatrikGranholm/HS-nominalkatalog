@@ -1,0 +1,16 @@
+{
+ "id": "02-0223",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](774,52,902,122) S.227.\n\n![text](38,222,555,290) Annibale, Padoano\n\n![text](40,341,312,404) 1 komposition\n\n![text](183,396,718,460) i: Collectio motettorum..."
+}

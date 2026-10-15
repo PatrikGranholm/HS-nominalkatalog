@@ -1,0 +1,16 @@
+{
+ "id": "49-0340",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![header](759,27,926,94) Vf. 221.\n\n![text](22,249,522,319) Wallin, Johan Olof\n\n![text](22,349,999,431) Dikter. Original och afskrifter. 1 portfölj 4:0\n\n![page_number](698,798,872,876) 365 67"
+}

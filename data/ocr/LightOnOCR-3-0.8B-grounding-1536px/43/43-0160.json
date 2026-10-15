@@ -1,0 +1,16 @@
+{
+ "id": "43-0160",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](42,137,770,207) Sockensjälvstyrelsen\n\n![text](42,251,505,319) Ahnlund, Nils, excerpter.\n\n![text](96,367,286,434) i: L 69:47\n\n![text](711,801,883,879) 691 43"
+}

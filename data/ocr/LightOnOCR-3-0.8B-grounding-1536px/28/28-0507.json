@@ -1,0 +1,16 @@
+{
+ "id": "28-0507",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](33,88,800,162) [Lindqvist, Jacob, landsfiskal]\n\n![text](50,265,893,383) Carpelan, W., Fribrevrättsregler för J. Lindqvist år 1826, 1st., 1825\n\n![text](142,491,353,555) i: Ep. S 72"
+}

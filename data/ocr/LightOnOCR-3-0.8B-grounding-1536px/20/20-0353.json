@@ -1,0 +1,16 @@
+{
+ "id": "20-0353",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/353",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](707,11,955,74) D. 1501:1-7.\n\n![text](33,175,571,244) Hultgren, Matthias\n\n![text](37,284,977,412) Anteckningar om America. 1-7.- 7 Vol. Fol., gråbla pappbd."
+}

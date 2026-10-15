@@ -1,0 +1,16 @@
+{
+ "id": "04-0676",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/676",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](788,10,937,72) A. 538.\n\n![text](39,185,616,257) Birgitta, Den Heliga\n\n![text](40,292,957,371) Regula Sancti Salvatoris. 16 bl., papper, 8:0.\n\n![text](162,498,518,627) Även MfH 416 (neg.) \" 417 (pos.)"
+}

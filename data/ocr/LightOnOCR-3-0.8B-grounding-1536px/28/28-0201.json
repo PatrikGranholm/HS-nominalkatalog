@@ -1,0 +1,16 @@
+{
+ "id": "28-0201",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](57,187,946,313) [Lilliehöök, Johan Fredrik (1834-1918)] generalmajor\n\n![text](55,362,981,541) Rekommendationsbrev utfärdat 27/5 1865 (1282 A.H.) av Muhammad Abduh as-Sadiq Basa Beg för generalmajor Johan Fredrik Lilliehöök."
+}

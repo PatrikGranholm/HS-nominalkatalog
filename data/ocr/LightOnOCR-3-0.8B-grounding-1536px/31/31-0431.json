@@ -1,0 +1,16 @@
+{
+ "id": "31-0431",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](727,32,917,94) L 113:1:15\n\n![text](51,164,852,284) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](54,346,947,462) Förrädarland. En berättelse om människor som historien har glömt. [Innehåller två versioner.]\n\n![list](56,465,999,632)\n1. Förrädarland. Roman. Ursprunglig version. 31 bl.\n2. Förrädarland. En berättelse om människor som historien har glömt. 103 bl.\n\n![text](57,629,244,694) [Tr. 1967.]\n\n![text](55,727,240,781) Maskinskr."
+}

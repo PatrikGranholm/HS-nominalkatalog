@@ -1,0 +1,16 @@
+{
+ "id": "40-0220",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](800,17,951,102) Vs. 67.\n\n![text](27,257,301,327) S a m l i n g\n\n![text](27,351,888,494) af visor. Afskrifne af N[esche]r. 4:o. Pb. (= f.d. Neschers saml. N:o 207, 4:o)"
+}

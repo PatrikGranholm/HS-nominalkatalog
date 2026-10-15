@@ -1,0 +1,16 @@
+{
+ "id": "35-0006",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](33,132,568,196) [P a h 1, Matthias, löjtnant]\n\n![text](31,246,976,360) Cederhielm, Germund (1661-1741) landshövding, pres. i Göta hovrätt\n\n![text](31,422,905,594) Inlaga till Kungl. hovrätten med bemötande av löjtnant Math. Pahls besvär över hovrättens dom av 8.5.1714\n\n![text](87,653,381,706) i: Autografsaml."
+}

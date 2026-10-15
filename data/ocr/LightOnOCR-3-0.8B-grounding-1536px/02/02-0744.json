@@ -1,0 +1,16 @@
+{
+ "id": "02-0744",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/744",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](38,142,625,212) A s p l u n d, Karl (1890-1978) förf., prof.\n\n![text](40,319,251,379) Anders Zorn\n\n![text](133,460,342,517) i: L 111:24"
+}

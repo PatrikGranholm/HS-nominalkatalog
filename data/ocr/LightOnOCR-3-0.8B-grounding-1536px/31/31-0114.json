@@ -1,0 +1,16 @@
+{
+ "id": "31-0114",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](783,27,931,103) S. 129.\n\n![text](25,247,427,311) Melodierna\n\n![text](29,354,935,484) till n° 1 – n° 118 uti Gamla Psalmboken, enstämmigt satta. Liten 12:o obl."
+}

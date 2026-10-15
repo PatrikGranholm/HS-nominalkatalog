@@ -1,0 +1,16 @@
+{
+ "id": "38-0622",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,242,761,317) Rover, Theoderik (avskrivare)\n\n![text](26,364,981,488) Se: Thukudides; Historia om det peleponnesiska kriget. Va. 17."
+}

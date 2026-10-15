@@ -1,0 +1,16 @@
+{
+ "id": "16-0496",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,167,578,237) Gustaf II Adolf\n\n![text](40,279,924,407) Sjö rätt eller Skeppsartiklar 1628. Samtida avskr. -\n\n![text](125,402,697,464) i: Mecellanea i militaeren.-\n\n![text](244,487,675,554) = Engestr. C.XIX.5.1.\n\n![text](516,537,994,609) (Avl. till Krigsarkivet)"
+}

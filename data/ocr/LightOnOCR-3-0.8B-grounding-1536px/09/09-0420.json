@@ -1,0 +1,16 @@
+{
+ "id": "09-0420",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](648,24,896,103) N. 100: 3 L.\n\n![text](40,167,980,242) Danielsson, [Olof] August (1852–1933)\n\n![text](40,282,959,466) Anteckningar [av Einar Löfstedt] till prof. Danielssons föreläsningar över Sofokles Oidipus Rex. [Upps.] 1898–1899."
+}

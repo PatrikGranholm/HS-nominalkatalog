@@ -1,0 +1,16 @@
+{
+ "id": "33-0596",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/596",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](28,251,344,316) O d h e l i u s\n\n![text](29,357,664,431) Collegium theologicum ... 1660.\n\n![text](90,477,955,604) i: Collegia logica, metaphysica et theolo- gica. P. 14."
+}

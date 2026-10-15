@@ -1,0 +1,16 @@
+{
+ "id": "43-0111",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,244,912,311) Snickareämbetet i Stockholm\n\n![text](30,358,312,424) Se: Skråväsen.\n\n![text](803,351,966,431) *B. 611.\n\n![text](711,803,880,877) 43 110"
+}

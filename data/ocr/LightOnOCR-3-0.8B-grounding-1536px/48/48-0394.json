@@ -1,0 +1,16 @@
+{
+ "id": "48-0394",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/394",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,242,503,322) [U l f e l å , Corfitz]\n\n![text](26,367,214,434) Om C- U-.\n\n![text](146,471,518,548) Engestr. B.IV.1.4.\n\n![page_number](709,801,883,876) E6E 87"
+}

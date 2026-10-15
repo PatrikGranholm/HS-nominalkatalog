@@ -1,0 +1,16 @@
+{
+ "id": "52-0413",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](777,11,946,102) *A. 423.\n\n![text](23,241,417,316) Ödmann, S. L.\n\n![text](23,350,881,482) Övers. av Pauli brev till romarna ... 4:0. 114 bl.\n\n![footer](694,816,866,891) 52 413"
+}

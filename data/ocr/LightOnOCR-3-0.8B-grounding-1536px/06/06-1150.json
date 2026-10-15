@@ -1,0 +1,16 @@
+{
+ "id": "06-1150",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](676,25,962,91) Kempes autogr.\n\n![text](50,247,910,372) B ö t t i g e r, Lars Fredrik Carl Wilhelm (1807-1878) litt.-hist., prof.\n\n![text](52,416,964,536) [Dikt:Inc.:] Dessa tre, I ömma två...U.å.4:o. 1 bl."
+}

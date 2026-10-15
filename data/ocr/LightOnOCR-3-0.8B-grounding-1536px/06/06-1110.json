@@ -1,0 +1,16 @@
+{
+ "id": "06-1110",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](807,13,956,83) A. 185.\n\n![title](35,180,269,244) B ö n b o k\n\n![text](38,281,898,410) för ett dominikankloster. Handskrift från slutet av 1400-talet. - Perg. 1 Vol. 8:0."
+}

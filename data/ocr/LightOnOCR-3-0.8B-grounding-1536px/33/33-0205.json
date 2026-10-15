@@ -1,0 +1,16 @@
+{
+ "id": "33-0205",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](698,103,887,168) Vp 296:1-2\n\n![text](48,210,681,279) N o r é n , Lars (1944- ) förf.\n\n![text](50,329,885,505) \"EI NATT LENGER ENN LIVET\". Eit skodespel om familien O'Neill. Omsett av Tormod Skagestad. Svensk titel: OCH GE OSS SKUGGORNA. [Duplic.]"
+}

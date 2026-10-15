@@ -1,0 +1,16 @@
+{
+ "id": "22-0495",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](698,36,944,106) i: X. 215:1.\n\n![text](42,187,296,256) Karl XII\n\n![text](42,294,988,427) Konung Carl den XII:s svar [på Aurora Königs- marks vers].-"
+}

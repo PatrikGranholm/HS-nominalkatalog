@@ -1,0 +1,16 @@
+{
+ "id": "28-0570",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](175,279,385,351) Linköping.\n\n![text](177,397,444,458) Gravskrifter.\n\n![text](177,505,831,570) F.b.14. J.Messenius.Collectanea."
+}

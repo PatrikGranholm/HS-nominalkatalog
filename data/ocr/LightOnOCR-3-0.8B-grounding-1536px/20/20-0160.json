@@ -1,0 +1,16 @@
+{
+ "id": "20-0160",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](38,207,354,277) Holstein\n\n![text](39,324,938,457) Se: Verträge zwischen Dänemark u.Holstein... = K. 68."
+}

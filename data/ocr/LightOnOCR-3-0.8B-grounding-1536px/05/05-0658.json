@@ -1,0 +1,16 @@
+{
+ "id": "05-0658",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/658",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,111,952,224) B o n d e, Gustaf (1682-1764) rikskanslråd, Uppsala akademis kansler, landshövding\n\n![text](43,279,803,340) Resepass för drängen Petter Holmgrén 1750\n\n![text](100,397,394,451) i: Autografsaml."
+}

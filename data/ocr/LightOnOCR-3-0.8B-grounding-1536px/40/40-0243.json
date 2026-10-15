@@ -1,0 +1,16 @@
+{
+ "id": "40-0243",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.62,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](731,13,835,84) B 399\n\n![text](22,42,69,110) 2.\n\n![text](25,269,381,337) S a m l i n g a r\n\n![text](27,382,598,446) av föreläsningsanteckningar.\n\n![text](27,434,974,623) 5: Observationes super librum de Puffendorfii ex ipsius auctoris ore ... A:o 1672 ... ex- cerpta."
+}

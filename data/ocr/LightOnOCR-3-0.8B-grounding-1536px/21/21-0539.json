@@ -1,0 +1,16 @@
+{
+ "id": "21-0539",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,195,548,270) J o h n s e n , H F\n\n![text](48,306,666,394) Se: \"Birger Jarl\".- = S.150."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0232",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](72,130,968,247) Biörnk lou, Mattias (1607-1671) minister, riksråd, kansliråd\n\n![text](73,297,653,364) Kvitto på emottagna pengar 1651\n\n![text](132,416,429,472) i: Autografsaml."
+}

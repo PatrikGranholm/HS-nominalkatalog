@@ -1,0 +1,16 @@
+{
+ "id": "29-0373",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](818,29,948,107) U. 27.\n\n![text](28,244,603,309) Lundstedt, Bernhard\n\n![text](27,354,999,483) Uppgifter angående Svenska tidningar, tidskrifter och tidningsmän insända 1885-1901. Orig. Fol."
+}

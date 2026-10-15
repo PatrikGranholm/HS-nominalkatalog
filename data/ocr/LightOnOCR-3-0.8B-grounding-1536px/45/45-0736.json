@@ -1,0 +1,16 @@
+{
+ "id": "45-0736",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/736",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,247,624,317) Ståhl, Magnus Laurentius\n\n![text](26,364,950,484) Biografiska data över serafimer-riddare, som aflidit sedan arbetet utgavs.\n\n![text](111,533,999,712) i: Rothlieb, C.Fr., Beskrifning över Kongl. Riddarholmskyrkan. Stockholm 1822. M. 52.\n\n![text](711,801,883,876) $\\mathbf{E E L} \\quad \\mathbf{S b}$"
+}

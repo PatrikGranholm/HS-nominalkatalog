@@ -1,0 +1,16 @@
+{
+ "id": "34-0110",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](56,114,559,198) [Olsbo, Sven, skeppare]\n\n![text](56,232,856,314) Clerk, Lorentz (1653-1720) generallöjtnant\n\n![text](51,351,892,475) Resepass för skepparen Sven Olsbo och drängen Michall Jurwelius 1714\n\n![text](109,526,406,587) i: Autografsaml."
+}

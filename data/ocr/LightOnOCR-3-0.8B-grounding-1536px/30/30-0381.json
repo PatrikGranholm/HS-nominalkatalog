@@ -1,0 +1,16 @@
+{
+ "id": "30-0381",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/381",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](720,27,968,103) U. 329: 1-3.\n\n![text](31,242,501,306) Marklin, Gabriel\n\n![text](30,357,972,478) Förteckningar över program vid universitet och skolor. 3 volymer 8:o."
+}

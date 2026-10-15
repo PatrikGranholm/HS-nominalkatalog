@@ -1,0 +1,16 @@
+{
+ "id": "23-0368",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](750,10,955,74) i: Vt.128.\n\n![text](54,207,654,274) K i n a n d e r , Lars Magnus\n\n![text](55,316,937,442) Verser vid hans bröllop med Catharina Charlotta Caleen 1779.-"
+}

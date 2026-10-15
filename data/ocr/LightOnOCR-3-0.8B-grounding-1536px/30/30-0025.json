@@ -1,0 +1,16 @@
+{
+ "id": "30-0025",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](798,15,928,107) S. 45.\n\n![text](27,250,480,322) Maggio, Giovanni\n\n![text](29,361,964,493) Architettura Civile Di tutti li cinque ordini. 1614. Orig. Fol.\n\n![text](150,533,987,603) Har tillhört Nic. Tessin och C.G. Tessin."
+}

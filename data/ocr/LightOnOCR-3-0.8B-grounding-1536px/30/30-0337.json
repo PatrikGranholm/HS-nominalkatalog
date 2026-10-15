@@ -1,0 +1,16 @@
+{
+ "id": "30-0337",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](27,157,309,217) Marcus, I.\n\n![text](29,293,999,362) Bödeln (Der Scharfrichter) von Pär Lagerqvist. (2 bl)\n\n![text](140,441,386,500) i: L 120:98:3"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0174",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](96,148,927,264) Adl erbeth, Jacob Fredrik (1719-1778), assessor\n\n![text](96,321,712,386) Fullmakt utfärdad av A., dat. 1756\n\n![text](153,444,896,503) i: Klerckers genealog. saml.: Preusmarck"
+}

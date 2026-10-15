@@ -1,0 +1,16 @@
+{
+ "id": "13-0242",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,135,940,247) F a x e, Hans Petter (1805-1881) häradsskrivare, juster.\n\n![text](51,301,924,419) \"Sundets bölja skiljer hastigt vän från vän...\" Diktfragment, 1827\n\n![text](108,481,403,534) i: Autografsaml."
+}

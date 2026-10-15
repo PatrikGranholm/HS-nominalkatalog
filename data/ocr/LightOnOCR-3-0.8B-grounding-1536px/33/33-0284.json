@@ -1,0 +1,16 @@
+{
+ "id": "33-0284",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/284",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](161,188,794,257) Norra Solberga socken, Jönk.län.\n\n![text](161,292,431,367) F.1.9:4 s.41."
+}

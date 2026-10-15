@@ -1,0 +1,16 @@
+{
+ "id": "21-0661",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/661",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](588,61,909,128) Vp 11d:1963/64:12\n\n![text](87,168,719,292) Josephson, Erland (1923-skådesp., förf.\n\n![text](87,314,719,376) Doktor Meyers sista dagar. Komedi.\n\n![text](88,452,909,519) Pjäshäfte Dramaten spelåret 1963/64. [Dupl.]"
+}

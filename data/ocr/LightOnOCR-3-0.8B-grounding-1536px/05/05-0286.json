@@ -1,0 +1,16 @@
+{
+ "id": "05-0286",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](203,257,796,324) Björsäters socken, Skarab.län.\n\n![text](203,366,471,437) F.h.9. avd.6."
+}

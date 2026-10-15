@@ -1,0 +1,16 @@
+{
+ "id": "10-0252",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.64,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,31,944,101) U. 235.\n\n![text](48,158,848,225) D r o t t n i n g h o l m s bibliotek\n\n![text](47,274,988,747) Förslag till ordnande af biblioteket vid Drotningholm. \"Projet pour l'arrangement de la bibliotheque du Roi á Drotningholm\"; - \"Projet pour l'arrangement de la bibliotheque, du coté á droit, en entrant par les apartemens du Roi\"; - \"Projet pour l'arrangement des livres de poësie et d'eloquence, dans la bibliotheque á Drotningholm!\" - 1 konv. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0455",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](55,132,972,249) Berzelius, Jöns Jacob (1779-1848) prof. i medicin o. farmakologi, kemist\n\n![text](60,307,324,369) Vågattest 1834\n\n![text](116,424,414,479) i: Autografsaml."
+}

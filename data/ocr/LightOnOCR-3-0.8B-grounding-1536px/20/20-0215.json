@@ -1,0 +1,16 @@
+{
+ "id": "20-0215",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](776,25,941,90) I.h. 24.\n\n![text](27,172,985,252) [H o r n , Christer (1672-1746), Frih. Öfverste]\n\n![text](40,288,985,544) Köpebref å Åminne och Kerckis säterier ... utfärdadt af Öfversten, frih. C- H-s enka Anna Regina, f. Sjöblad ... för Riksgrefvinnan Ebba Catharina Horn.- Orig."
+}

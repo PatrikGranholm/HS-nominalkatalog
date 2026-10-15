@@ -1,0 +1,16 @@
+{
+ "id": "02-0748",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/748",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](155,260,627,324) Aspö socken, Söderm.län.\n\n![text](153,366,524,438) F.h.6. avd.52,106.\n\n![text](152,482,307,550) F.1.9:2\n\n![text](151,594,320,665) F.1.5:2."
+}

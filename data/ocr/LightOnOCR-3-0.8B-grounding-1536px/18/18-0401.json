@@ -1,0 +1,16 @@
+{
+ "id": "18-0401",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](37,110,433,167) Hantverkare\n\n![text](39,221,298,280) 1600-talet ff.\n\n![text](38,341,500,400) Ahnlund, Nils, excerpter.\n\n![text](92,454,265,515) i: L 69:6"
+}

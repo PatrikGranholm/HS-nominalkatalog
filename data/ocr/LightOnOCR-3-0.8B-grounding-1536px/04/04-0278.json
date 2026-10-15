@@ -1,0 +1,16 @@
+{
+ "id": "04-0278",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/278",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.42,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](40,50,70,117) 6.\n\n![text](38,171,429,240) Bergsbruk.\n\n![text](38,287,979,411) Se: Plommenfelt. Charta öfver...Lovisa Ulricas grufva vid St.Kopparberget. - X.296.\n\n![text](58,438,997,561) \": Plommenfelt.:Försök till Sala bergmästardömes mineralhistoria...1770.- X.296 a.\n\n![text](59,568,918,690) \": Plommenfelt.:Kongsbergs silfververk uti Norrige. - X.296 b.\n\n![text](60,693,999,840) \": Reuterholm-Liwijn.: Handlingarna om Svenska Bergväsendet. - X.312. (Forts.)"
+}

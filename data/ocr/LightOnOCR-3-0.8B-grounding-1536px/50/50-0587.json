@@ -1,0 +1,16 @@
+{
+ "id": "50-0587",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/587",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,18,946,92) Vt. 72.\n\n![text](23,242,494,309) Wiebe, Johan Didr.\n\n![text](22,344,925,425) På Kronprinsen Gustafs födelsedag 1763. 4:0.\n\n![page_number](700,798,874,877) S85 05"
+}

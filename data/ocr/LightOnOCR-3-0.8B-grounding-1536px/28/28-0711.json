@@ -1,0 +1,16 @@
+{
+ "id": "28-0711",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](824,22,951,101) S. 14.\n\n![title](27,242,629,307) Livrustkammaren\n\n![text](28,357,994,594) Kungl. Livrustkammarens Inventarium, upprättadt av husgerådsskrivaren Petter Wirgman, enligt övermarskalkens förordnande af 31 mars 1748, dat. 2 nov. 1754. Med bilagor. Fol. pergbd."
+}

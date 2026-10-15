@@ -1,0 +1,16 @@
+{
+ "id": "46-0513",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](600,50,925,122) Vp 11e:1992/93:13\n\n![text](44,132,844,202) Tabori, George (1914- ) ung. förf.\n\n![text](43,244,900,311) WEISMAN OCH RÖDSKINNET. Övers.: Hanna Hartman.\n\n![text](44,359,846,426) Pjäshäfte Stockholms Stadsteater. [Duplic.]\n\n![page_number](711,800,885,879) 46 571"
+}

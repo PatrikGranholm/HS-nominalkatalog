@@ -1,0 +1,16 @@
+{
+ "id": "04-0563",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](62,137,916,247) Bilberg, Carl Gustaf (1690-1760) lektor, kammarrevisionsråd\n\n![text](64,309,223,367) Autograf\n\n![text](122,424,417,479) i: Autografsaml."
+}

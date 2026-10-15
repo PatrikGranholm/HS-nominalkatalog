@@ -1,0 +1,16 @@
+{
+ "id": "10-0132",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](57,127,890,254) [D o h n a, Ulrika Eleonora Esperence Anna g. Waldeck-Pyrmont (1689-1760)]\n\n![text](55,301,999,418) Dohna, Fredrik Christoffer (1664-1727) generallöjtn pres. i wismarska tribunalet\n\n![text](53,471,925,656) Anhållan om resepass för familjen med 5 barn, 2 jungfrur, 5 flickor, hovmästare, informator, kammartjänare, lakej, kökspojke samt borddukare\n\n![text](111,706,405,764) i: Autografsaml."
+}

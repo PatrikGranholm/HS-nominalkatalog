@@ -1,0 +1,16 @@
+{
+ "id": "02-0530",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![list](12,227,555,296)\n+ Arnö socken, Uppsala län\n\n![text](54,402,977,529) Se: Trodianus, J., En sanfärdig berättelse om ... uppenbarelse ... i Arnöö prästegård ... [1698].\n\n![text](51,574,396,641) I : D. 151, s. 441."
+}

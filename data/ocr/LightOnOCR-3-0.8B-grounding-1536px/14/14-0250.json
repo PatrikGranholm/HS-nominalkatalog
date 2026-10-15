@@ -1,0 +1,16 @@
+{
+ "id": "14-0250",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](153,312,301,377) Fresta.\n\n![text](153,417,688,486) Böcker 1 \"Fredstad\" kyrka.\n\n![text](154,530,464,602) F.b.12. sid.61."
+}

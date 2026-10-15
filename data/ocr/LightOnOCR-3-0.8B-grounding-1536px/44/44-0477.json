@@ -1,0 +1,16 @@
+{
+ "id": "44-0477",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](801,19,970,94) T. 8: 2.\n\n![title](27,247,383,311) Stockholm\n\n![text](27,359,972,651) Kungliga Teatern. Svenska Dramatiska Teaterns Kassabok för åren 1796, 1797, 1798. 1a quart. 1 band. fol. Däri löst inlagde: Kostpenningslistor för Teaterpersonalen vid tjenstgöring å Drottningholm 1795-99. 1 bd. fol.\n\n![text](707,800,880,872) bb bb"
+}

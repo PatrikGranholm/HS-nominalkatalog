@@ -1,0 +1,16 @@
+{
+ "id": "05-0696",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/696",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](110,220,475,274) Bonfanti, Eve\n\n![text](112,306,408,360) Se: Hunstad, Yves\n\n![text](146,414,492,476) i: Vp 11d:2000/01:05"
+}

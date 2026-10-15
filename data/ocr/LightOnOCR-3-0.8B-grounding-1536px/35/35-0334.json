@@ -1,0 +1,16 @@
+{
+ "id": "35-0334",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](25,244,833,312) Peringskiöld, Johan Fredrik\n\n![text](29,354,888,425) Se: Isländska sagor. Engestr. B.III.1.18."
+}

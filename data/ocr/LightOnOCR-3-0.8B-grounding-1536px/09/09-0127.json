@@ -1,0 +1,16 @@
+{
+ "id": "09-0127",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](742,57,938,125) M 171 a 27\n\n![text](98,193,862,314) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](102,374,712,430) Louis De Geers brev samt Flottan.\n\n![image](460,797,532,923) black circular stamp with vertical white line"
+}

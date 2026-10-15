@@ -1,0 +1,16 @@
+{
+ "id": "43-0178",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](575,46,874,113) Vp 11d:1980/81:1\n\n![text](109,152,671,222) S o f o k l e s (497-406 f Kr)\n\n![text](110,269,761,388) Se: Aischylos & Sofokles..Oidipussagan.\n\n![page_number](711,797,881,874) 43 177"
+}

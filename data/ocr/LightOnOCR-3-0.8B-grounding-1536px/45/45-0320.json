@@ -1,0 +1,16 @@
+{
+ "id": "45-0320",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](637,54,938,117) SgA:Börjesson 18\n\n![text](77,159,584,227) S t r i n d b e r g, August\n\n![text](75,272,598,337) Nya svenska öden. Orig.-ms.\n\n![text](75,387,490,447) = SS 43 Hövdingaminnen\n\n![page_number](707,804,879,881) 45 3/8"
+}

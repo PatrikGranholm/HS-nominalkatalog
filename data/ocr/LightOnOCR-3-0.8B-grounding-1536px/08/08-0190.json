@@ -1,0 +1,16 @@
+{
+ "id": "08-0190",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,31,968,103) * D.1080.\n\n![text](49,148,401,210) Collett, J\n\n![text](46,261,988,604) Trente-quatre rapports au Roi de M.le Conseiller d'état, J.Collett, président de la Régence de Norvège pendant l'absence en Suède de S. Excell. Mr. le Rigs-Statholder, Comte de Sandels, depuis la mi-Decembre 1822 jusques vers la fin de juillet 1823."
+}

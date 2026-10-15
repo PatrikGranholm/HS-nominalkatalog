@@ -1,0 +1,16 @@
+{
+ "id": "39-0401",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](53,111,379,176) Räkningar\n\n![text](111,222,851,339) Ahnlund, N., Excerpter och anteckningar. 1 portf.\n\n![text](701,331,854,394) L 69:200"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0208",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](770,66,879,124) L 175\n\n![text](74,137,980,282) Hammarsk [j]öld, Lorenzo (1785-1827) Bibliotekarie\n\n![text](81,349,488,426) Efterlämnade papper.\n\n![text](79,437,698,599) Se förteckning i realkatalogen \"Övriga arkivbildare\" Pärm 13"
+}

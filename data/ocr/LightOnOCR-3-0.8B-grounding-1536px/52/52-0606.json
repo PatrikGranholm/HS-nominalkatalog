@@ -1,0 +1,16 @@
+{
+ "id": "52-0606",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](153,188,703,264) Östervåla socken, Västm.län.\n\n![text](151,303,338,377) F.h.4: L.\n\n![page_number](696,812,868,890) 909 75"
+}

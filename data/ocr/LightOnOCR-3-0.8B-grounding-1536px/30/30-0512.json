@@ -1,0 +1,16 @@
+{
+ "id": "30-0512",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](29,240,729,314) [Mattsson, Willmans Matts]\n\n![text](31,358,966,601) Se: Fryxell, A., Om folkskolläraren W- M- M- ... 1837. i: Samf:s Pro fide et christianismo arkiv, 3:9:1."
+}

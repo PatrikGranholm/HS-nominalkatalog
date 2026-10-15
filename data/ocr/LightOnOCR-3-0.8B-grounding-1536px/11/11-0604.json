@@ -1,0 +1,16 @@
+{
+ "id": "11-0604",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,214,788,287) [E k e h i e l m, Maria, f. Furumark]\n\n![text](29,334,998,460) Ang. änkefru M- E-, f. F- och hennes kreditorer, kungl. brev 26 okt. 1685.\n\n![text](150,498,701,572) Engestr. B.II.1.23.(nr 16)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0249",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![header](648,11,998,137) Biographica. (Br.) L.\n\n![text](40,174,977,309) S c h ü e k, [Johan] Henrik [Emil] (1855–1947) professor\n\n![text](39,322,977,448) Johan Lamberts första resa. [Tryck-ms. för Jul 11(1898)]. Fol. 14 s.\n\n![text](37,461,957,593) [Sacklén, Sveriges apotekarehistoria, 1833, har huvudnamnformen: Lamberg]\n\n![footer](37,857,185,934) 1959/11"
+}

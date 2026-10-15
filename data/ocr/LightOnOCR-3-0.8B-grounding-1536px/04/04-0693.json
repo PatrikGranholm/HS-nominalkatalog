@@ -1,0 +1,16 @@
+{
+ "id": "04-0693",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/693",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,17,939,84) A. 5 a.\n\n![text](40,190,388,254) Birgitta.\n\n![text](41,299,981,542) Uppenbarelser. Bok.1-8. Bl.5-249. - Vita sancte Birgitte (Vita abbreviata). Bl.1-5. Vadstenahandskrift antagl. skriven mellan 1400-1425. - Perg. 1 Vol. Fol."
+}

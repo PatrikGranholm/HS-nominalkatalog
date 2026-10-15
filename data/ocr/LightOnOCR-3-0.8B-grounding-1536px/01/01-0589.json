@@ -1,0 +1,16 @@
+{
+ "id": "01-0589",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/589",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,10,933,77) X. 336.\n\n![text](31,172,346,247) Alingsås\n\n![text](32,287,828,416) Tabeller öfver Alingsåhs manufactorier. 4 blad i stor Fol."
+}

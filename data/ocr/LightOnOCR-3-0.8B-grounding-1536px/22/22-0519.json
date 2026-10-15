@@ -1,0 +1,16 @@
+{
+ "id": "22-0519",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](38,183,375,265) [ Carl XII ]\n\n![text](40,298,903,483) Den Yfwerborne Herculis saga ... Afskr. - = Rålamb. Fol., nr.120."
+}

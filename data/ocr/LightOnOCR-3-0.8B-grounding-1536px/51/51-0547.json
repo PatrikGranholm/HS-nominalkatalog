@@ -1,0 +1,16 @@
+{
+ "id": "51-0547",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](155,197,403,264) Västmanland.\n\n![text](153,303,404,379) F.h.4: XXXI.\n\n![text](701,797,875,876) 51 546"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0513",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.71,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](35,124,946,202) [A l a n u s, Henric (1700-1787) teol.dr., prost]\n\n![text](33,240,909,477) Ekeblad, Claes (1708-1771) kanslipres., kansler Resepass och intyg för fil.kand. Henric Alanus, 1725\n\n![text](88,533,385,588) i: Autografsaml."
+}

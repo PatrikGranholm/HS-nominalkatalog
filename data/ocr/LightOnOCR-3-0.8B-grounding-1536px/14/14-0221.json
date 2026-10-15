@@ -1,0 +1,16 @@
+{
+ "id": "14-0221",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](37,172,537,244) F r e d s b e r g , Olof\n\n![text](38,292,961,414) Biograf. handlingar i: Eichhorn: Konsthist.saml.4. = I. 15."
+}

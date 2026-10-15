@@ -1,0 +1,16 @@
+{
+ "id": "15-0649",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/649",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,142,637,209) Goldschmidt, Otto\n\n![text](42,252,981,493) Brev till hovrättsr. Carl Henr. Munthe (1888) (1), till fröken Gertrud Weber(1891,1901)(2) .- i: Lind, J.: Brev till hovrättsr. H. M. Munthe. - = Ep. L. 15."
+}

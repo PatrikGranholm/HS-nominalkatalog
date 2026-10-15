@@ -1,0 +1,16 @@
+{
+ "id": "04-0174",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](683,25,948,90) Autografsaml.\n\n![text](46,229,708,359) Bergman, Bo Hjalmar (1869-förf.\n\n![text](48,412,479,481) Pilgrimen. Fol. 1 bl.\n\n![text](50,862,200,939) 1940/23"
+}

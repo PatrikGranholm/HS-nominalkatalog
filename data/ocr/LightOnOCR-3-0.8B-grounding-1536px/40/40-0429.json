@@ -1,0 +1,16 @@
+{
+ "id": "40-0429",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,242,944,313) S c h a r f f , Florens Fredric (avskrivare)\n\n![text](25,352,999,484) Se: Raab, A.U., Skepps och Galere takkling. 4:o. X. 814."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0545",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](28,244,646,311) Rosenstein, Nils von\n\n![text](29,356,931,481) Samtal emellan döde personer, författadt för Gustaf IV Adolf. 4:0.\n\n![text](211,521,600,596) Engestr. C.IV.1.43."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0404",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](674,15,987,96) D. 84; 449;450.\n\n![text](25,253,499,316) Schönström, P\n\n![text](24,362,949,482) En kort anledning til Svenska historiens förbättrande. Afskr. Fol.\n\n![text](248,528,472,598) Afskr. 4:0.\n\n![text](248,625,860,698) Afskr. af C.H.Braad 1777. 4:0."
+}

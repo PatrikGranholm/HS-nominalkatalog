@@ -1,0 +1,16 @@
+{
+ "id": "19-0416",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](466,46,879,112) Kinesiska ms. 15:1-3\n\n![text](59,151,775,224) [Henschen, Folke, professor]\n\n![text](57,276,996,511) Kinesiska, annamitiska och palihandskrifter... Gåva av prof. Henschen 1952. tillsammans 15 volymer och 2 handskrifter på palmblad. 2 ptf. 4:0, 1 ptf. fol."
+}

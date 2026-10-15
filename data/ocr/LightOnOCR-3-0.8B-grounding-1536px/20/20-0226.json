@@ -1,0 +1,16 @@
+{
+ "id": "20-0226",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](731,29,937,102) i: X. 214.\n\n![text](31,229,490,295) Horn, Clas Fredrik\n\n![text](35,344,446,411) Ode till svalorna. -\n\n![text](272,451,974,519) ————· Ur Gjörwellska saml.- i: V.s. 143."
+}

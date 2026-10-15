@@ -1,0 +1,16 @@
+{
+ "id": "24-0159",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/159",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.46,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](629,31,890,92) Lagerlöf-saml.\n\n![text](38,174,982,321) Det Kongelige Bibliotek, København Översikt över Jørgen Ravns samling av Lagerlöfiana."
+}

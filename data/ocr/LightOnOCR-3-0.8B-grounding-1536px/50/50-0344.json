@@ -1,0 +1,16 @@
+{
+ "id": "50-0344",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,22,944,93) X. 217.\n\n![text](22,242,577,314) Westberg, B. G.\n\n![text](25,357,969,540) Strödda uppsatser, utkast till tidnings-artiklar, polemiska inlägg (bl.a. mot häradshövding Magnus Blix.) m.m. Fol.\n\n![text](703,802,875,875) EBE 05"
+}

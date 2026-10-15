@@ -1,0 +1,16 @@
+{
+ "id": "27-0013",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](35,137,431,207) Lappmarken\n\n![text](37,252,912,377) Se: Handlingar rörande ecklesiastikverket i Lappmarken.\n\n![list](601,370,752,437)\nA. 1017"
+}

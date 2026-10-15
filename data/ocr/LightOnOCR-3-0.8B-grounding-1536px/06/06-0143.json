@@ -1,0 +1,16 @@
+{
+ "id": "06-0143",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](775,39,942,109) I.b. 62.\n\n![text](43,177,414,252) [B r a s k , Hans]\n\n![text](40,289,924,419) Handlingar till biskop Joh.Brasks historia. Tryck o. Afskr. - 4:0."
+}

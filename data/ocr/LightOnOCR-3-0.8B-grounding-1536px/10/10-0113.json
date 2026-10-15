@@ -1,0 +1,16 @@
+{
+ "id": "10-0113",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](775,27,981,92) i: Vt.128.\n\n![text](40,183,557,249) D jurström, Johan\n\n![text](40,294,964,418) Verser vid dennes bröllop 1757 med Maria Ekelund af Petrus Aschanius. - 4:0."
+}

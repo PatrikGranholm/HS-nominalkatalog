@@ -1,0 +1,16 @@
+{
+ "id": "22-0572",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/572",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,34,920,103) U. 219.\n\n![text](40,196,570,261) Karl XIII:s bibliotek.\n\n![text](41,311,940,548) Catalogue des livres, gravures et estampes de la Bibliotheque de son Altesse Royale Monseigneur le Duc de Sudermannie.1792. - 2 Vol. Fol."
+}

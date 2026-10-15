@@ -1,0 +1,16 @@
+{
+ "id": "42-0718",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/718",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](103,193,133,247) ä\n\n![text](25,242,890,314) Skeninge, kloster- och stadskyrka\n\n![text](27,359,966,481) Se: Brenner, E., Linköpings domkyrka ... Nescher nr 89. F. m. 30."
+}

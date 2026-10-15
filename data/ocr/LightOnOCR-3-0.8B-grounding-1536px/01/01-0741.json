@@ -1,0 +1,16 @@
+{
+ "id": "01-0741",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/741",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](26,214,750,290) [A l n a n d e r, Samuel Johansson]\n\n![text](29,337,964,511) Se: Bergeström, H., Biographie öfver ... i: Samf:s Pro fide et christianismo arkiv, 18:4:24."
+}

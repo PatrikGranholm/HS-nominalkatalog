@@ -1,0 +1,16 @@
+{
+ "id": "45-0295",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](799,92,909,148) L 224\n\n![text](110,202,907,266) [Strindberg, August (1849-1912), förf.]\n\n![text](109,321,881,435) Björn Meidal och Alice Rasmussens forskningsmaterial rörande Strindberg.\n\n![text](707,803,877,877) 867 57"
+}

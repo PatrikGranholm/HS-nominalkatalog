@@ -1,0 +1,16 @@
+{
+ "id": "27-0223",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,246,423,314) Le Hoc, Sophie\n\n![text](11,340,997,491) \"Couplets adressés à Mlle Sophie Le Hoc par son père.\" med underlagda franska ord.\n\n![text](131,524,969,599) i: Tonstycken; Samling ... S. 180."
+}

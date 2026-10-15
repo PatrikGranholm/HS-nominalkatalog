@@ -1,0 +1,16 @@
+{
+ "id": "08-0556",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/556",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](790,42,981,114) * D. 958.\n\n![text](40,154,658,219) Cronstedt, Sven Jacob\n\n![text](38,266,962,501) Militairisk Journal hållen under Deras Kgl. Högheters Utländska resor, endast genom Danmark, Tyskland och Frankriket till Paris. A:o 1770-1771."
+}

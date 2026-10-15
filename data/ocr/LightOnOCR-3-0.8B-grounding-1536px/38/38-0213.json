@@ -1,0 +1,16 @@
+{
+ "id": "38-0213",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](38,109,807,172) Riksklämman Sankt Erik\n\n![text](40,288,246,347) i myntbild.\n\n![text](40,403,502,462) Ahnlund, Nils, excerpter.\n\n![text](96,517,285,578) i: L 69:45"
+}

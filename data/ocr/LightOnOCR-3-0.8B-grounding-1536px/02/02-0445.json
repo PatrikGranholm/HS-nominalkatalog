@@ -1,0 +1,16 @@
+{
+ "id": "02-0445",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](77,115,913,181) Arlberg, Fritz (1830-1896) operasångare\n\n![text](75,227,931,344) Inbjudan till vigseln mellan Fritz Arlberg och Maria Neruda 1868\n\n![text](136,404,431,460) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0340",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](722,24,907,96) Ep. L. 9.\n\n![text](20,232,361,324) [L a m m , Oscar]\n\n![text](30,362,892,491) Brev till C- L- från flera korrespondenter 1856-1889. 1 vol. 4:o."
+}

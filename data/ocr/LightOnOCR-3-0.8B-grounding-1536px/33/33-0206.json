@@ -1,0 +1,16 @@
+{
+ "id": "33-0206",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![header](598,39,901,107) Vp 11e:1980/81:8\n\n![text](59,150,585,224) N o r é n , Lars (1944- )\n\n![text](61,269,470,331) En fruktansvärd lycka.\n\n![text](61,384,990,448) Pjäshäfte Stadsteatern spelåret 1980/81. [Duplic.]\n\n![image](457,837,529,957) black circular stamp with vertical white line"
+}

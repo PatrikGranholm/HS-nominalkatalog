@@ -1,0 +1,16 @@
+{
+ "id": "07-0055",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](62,113,940,180) C a m é e n, Erland von (1670-1729) kommerseråd\n\n![text](62,227,809,289) Resepass för skepparen Erich Båsare 1718\n\n![text](121,348,418,401) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0364",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,249,444,317) Rålamb, Gustaf\n\n![text](27,357,925,494) Anteckningsbok från 1724, fortsatt 1736, 39. Orig.\n\n![text](231,496,618,564) Rålamb. 12:o N:o 4."
+}

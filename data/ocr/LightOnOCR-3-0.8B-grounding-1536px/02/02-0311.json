@@ -1,0 +1,16 @@
+{
+ "id": "02-0311",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](677,16,905,82) i: Vt.128:1\n\n![text](40,179,722,257) Appelblad, Jonas, lagman\n\n![text](41,292,906,480) Ett Aequivoquet snilleprof öfver lagmannen och informatorn för prins Carl, herr A-s bröllop med Mad:elle Martineau. 4:0"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0343",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](28,242,466,318) [Rålamb, Claes]\n\n![text](27,354,972,488) Kungabref till öfverståth. C. R. 1673-74 jämte bilagor. Orig.\n\n![text](233,530,642,595) Rålamb. Fol. N:o 10."
+}

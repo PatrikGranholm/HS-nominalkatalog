@@ -1,0 +1,16 @@
+{
+ "id": "36-0501",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.49,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](24,253,383,313) P r o m o t i o n\n\n![text](24,361,953,541) La promotion des maitres-es-arts. Divertissement au sujet du retablissement de Sa majesté la reine, 11 jan. 1766.\n\n![text](190,579,762,654) Engestr. B.II.2.31.(N:o 65).\n\n![image](469,827,542,946) black circle with vertical gray line"
+}

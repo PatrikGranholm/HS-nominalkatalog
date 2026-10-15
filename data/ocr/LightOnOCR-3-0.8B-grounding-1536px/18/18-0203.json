@@ -1,0 +1,16 @@
+{
+ "id": "18-0203",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![page_number](770,93,879,148) L 175\n\n![text](74,174,902,311) Hammarskjöld, Åke (1691-1765) Överstelöjtnant\n\n![text](77,399,487,474) Efterlämnade papper.\n\n![text](77,488,696,644) Se förteckning i realkatalogen \"Övriga arkivbildare\" Pärm 13"
+}

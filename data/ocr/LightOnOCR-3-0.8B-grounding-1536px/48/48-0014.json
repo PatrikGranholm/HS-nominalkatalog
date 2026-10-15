@@ -1,0 +1,16 @@
+{
+ "id": "48-0014",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,234,337,307) Traheryd\n\n![text](24,351,235,420) Se: Traryd\n\n![text](705,801,877,875) 48 013"
+}

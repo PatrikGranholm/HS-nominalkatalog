@@ -1,0 +1,16 @@
+{
+ "id": "02-0308",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](101,133,881,250) Appelberg, Carl Magnus (1826-1896) fältläkare\n\n![text](103,309,699,371) Dikt tillägnad August Redin 1894\n\n![text](160,428,455,482) i: Autografsaml."
+}

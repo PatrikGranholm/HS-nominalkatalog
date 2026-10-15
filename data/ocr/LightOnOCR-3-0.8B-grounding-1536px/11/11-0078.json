@@ -1,0 +1,16 @@
+{
+ "id": "11-0078",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,141,762,210) E d é n, Nils (1871-1945) statsminister\n\n![text](29,314,907,381) Det kungliga förslaget om rösträtt för kvinnor.\n\n![text](179,492,352,554) i: L 87:9"
+}

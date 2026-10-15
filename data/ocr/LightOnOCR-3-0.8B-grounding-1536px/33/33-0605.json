@@ -1,0 +1,16 @@
+{
+ "id": "33-0605",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](738,17,953,111) $\\times$ F. m. 43.\n\n![text](27,249,427,318) O å helius, O C\n\n![text](27,363,909,431) \"Vesterås och Munktorps kyrkors fornminne.\""
+}

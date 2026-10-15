@@ -1,0 +1,16 @@
+{
+ "id": "05-0844",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/844",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](135,112,875,240) [ Botticelli, Sandro Alesandro Filipepi (1444-5-1510) It. konstnär ]\n\n![text](131,409,804,532) E k, Emy. Excerpter och anteckningar i: L 147:18"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0277",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](777,22,948,96) Vs. 123.\n\n![text](20,244,707,311) W e r t m ü l l e r , Adolf Ulrik\n\n![text](19,357,905,482) Handskrivna och tryckta poem ur W:s papper. Fol. & 8:o. 87 bl. 1 pf.\n\n![footer](707,802,883,879) 922 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0504",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](24,248,989,488) Lindqvist, Carl Petter, Kammartjänare hos Carl XIV Johan 1827-44. Konung Carl XIV Johans hvardagslif, tecknadt af hans f.d. kammartjenare Lindqvist.\n\n![text](131,530,983,654) i: Svederus, G., Konung Carl XIV Johans historia D.2^ kap.26. D. 1090."
+}

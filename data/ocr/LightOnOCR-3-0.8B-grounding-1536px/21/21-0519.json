@@ -1,0 +1,16 @@
+{
+ "id": "21-0519",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](760,36,906,100) L.2:42.\n\n![text](52,227,946,296) J o h a n s o n, Klara Elisabeth (1875–1948)\n\n![text](51,342,968,579) Kvinnans mognad. Nationell samling i ett enda upptåg [af Huck Leber, pseud. f. Klara Johanson]. Fol. 24 s. jämte ett gruppfotografi av ensemblen vid urpremierer i Nya Idun 1908."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0043",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](27,247,950,366) Munck af Rosenschöld, Nils Rudolf\n\n![text](27,364,998,661) I Sam Ödmanns \"Minnen och anteckningar &c\" (1898) s. 290, uppgives att M. \"alltid lämnade avskrifter av sina uppsatser till Kungl. Biblioteket\". Denna uppgift är alldeles ogrundad. K.Biblioteket äger inga från M. härrörande samlingar."
+}

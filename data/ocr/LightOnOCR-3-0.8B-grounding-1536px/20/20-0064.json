@@ -1,0 +1,16 @@
+{
+ "id": "20-0064",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,135,467,204) [H o l l m, Anna, piga]\n\n![text](40,242,674,304) Elfcrona, Jean (1713-1790) överste\n\n![text](40,359,968,594) Anhållan om resepass åt sig, hustrun Johanna Starbus, barnen Maria Johanna och Hedvig Charlotta, pigorna Anna Hollm och Stina Berg samt minören Gutzeus och hantlangaren Elfström, 1752\n\n![text](98,651,393,707) i: Autografsaml."
+}

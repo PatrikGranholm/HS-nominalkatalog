@@ -1,0 +1,16 @@
+{
+ "id": "48-0060",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,234,520,306) Troféer, Svenska\n\n![text](22,350,1000,536) Se: Mentzer, Th.v., Sveriges troféer ... x.873:1 \" : \" \" , \" \" ... x.873:2 \" : D. 729 (Karl XI:s Tropheer).\n\n![text](703,801,872,877) 650 87"
+}

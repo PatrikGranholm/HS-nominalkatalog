@@ -1,0 +1,16 @@
+{
+ "id": "21-0355",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](611,27,937,142) i: Autografaml. JEDERHOLM\n\n![text](54,254,715,314) Jederholm, Frans Theodor\n\n![text](53,364,983,484) Die Schwindstückige. Gedicht von C.F.Dahlgren ins Deutsche übers.von Jederholm. 1 bl.4:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0365",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](824,27,974,102) Vt. 18.\n\n![text](27,251,445,320) S p e g e l , Haqvin\n\n![text](24,354,992,437) Konunga-Spegel. Ulrica Eleonoras ex. Stor 4:0.\n\n![text](711,796,883,872) 43 364"
+}

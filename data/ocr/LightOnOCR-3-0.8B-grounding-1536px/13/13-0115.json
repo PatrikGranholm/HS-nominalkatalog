@@ -1,0 +1,16 @@
+{
+ "id": "13-0115",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,154,883,297) Falkengren, Anders Siggesson, 1595-1655.\n\n![text](44,287,353,358) Fullmakter m.m.\n\n![text](166,350,946,431) i: Falkengreniana. - Fol. = I.f. 3."
+}

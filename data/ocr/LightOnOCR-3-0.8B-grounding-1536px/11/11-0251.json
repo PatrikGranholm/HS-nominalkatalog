@@ -1,0 +1,16 @@
+{
+ "id": "11-0251",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](794,31,942,101) H.e. 3.\n\n![text](48,166,518,237) [ Ehrenh j e l m ]\n\n![text](44,284,882,406) Anteckningar rörande adl.ätten Ehrenh j e l m Nr.846. - 4:0."
+}

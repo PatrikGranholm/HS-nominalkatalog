@@ -1,0 +1,16 @@
+{
+ "id": "08-0632",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/632",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,192,603,266) C u y p e r c r o n a , Per\n\n![text](42,306,738,434) Bref till Claes Ekeblad d.ä. - = Engestr. B.VI.1-45.\n\n![text](85,474,985,654) \" \" Nils Gyllenstierna. Jfr.Tegnérs kat. sid.19. - Överl. till R. A. 1883."
+}

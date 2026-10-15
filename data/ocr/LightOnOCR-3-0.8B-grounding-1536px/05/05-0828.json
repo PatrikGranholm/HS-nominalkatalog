@@ -1,0 +1,16 @@
+{
+ "id": "05-0828",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/828",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](39,207,699,281) B o t h n i e n s i s , Nicolaus\n\n![text](40,325,713,392) Relation om Upsala consilio 1593.\n\n![text](161,415,714,484) i: Rålamb. s. 4:o, nr. 133."
+}

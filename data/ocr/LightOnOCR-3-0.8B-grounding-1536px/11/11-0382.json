@@ -1,0 +1,16 @@
+{
+ "id": "11-0382",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](796,42,941,110) I.e. 8.\n\n![text](40,164,975,290) Ehrenström, Nils Fredrik (1756-1816) Kommendant\n\n![text](39,303,974,490) Hvilka äro orsakerne till den cabal, som nu i flere år arbetat emot öfverste Ehrenström ?... 1812. - Orig."
+}

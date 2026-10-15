@@ -1,0 +1,16 @@
+{
+ "id": "14-0132",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](88,133,853,257) F r e d e n h o l m, Per Axel (1881- förf.\n\n![text](92,311,303,369) Mina böcker\n\n![text](222,422,395,487) i: R 58:7"
+}

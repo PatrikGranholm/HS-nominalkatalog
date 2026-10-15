@@ -1,0 +1,16 @@
+{
+ "id": "20-0516",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](790,17,960,90) I.h. 39.\n\n![text](37,227,982,303) H y l t e n i u s , Erik P ( )kyrkoherde\n\n![text](38,343,960,474) Almanackor med egenhändiga anteckningar 1765-1806,1808,1824.- Orig."
+}

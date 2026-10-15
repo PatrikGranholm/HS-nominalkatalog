@@ -1,0 +1,16 @@
+{
+ "id": "20-0742",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/742",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,187,620,257) Höpken & Ekeblad\n\n![text](44,304,981,479) Tal i kanslikollegium.- i: Vittra samlingar ur de Hornska papperen. = Vs. 44."
+}

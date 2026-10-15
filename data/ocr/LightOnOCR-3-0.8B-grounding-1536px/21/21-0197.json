@@ -1,0 +1,16 @@
+{
+ "id": "21-0197",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](730,42,938,111) D. 1272 a.\n\n![text](43,203,353,269) Isidorus\n\n![text](42,314,957,387) Chronicorum liber primus et secundus. - Perg. Fol.\n\n![text](68,422,509,487) (Sparfwenfeldt nr.12)"
+}

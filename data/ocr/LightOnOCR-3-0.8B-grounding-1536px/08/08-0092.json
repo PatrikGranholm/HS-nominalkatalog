@@ -1,0 +1,16 @@
+{
+ "id": "08-0092",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](51,127,944,193) C l o, Jacob (1621-1700) sekr., underståthållare\n\n![text](51,237,889,355) \"Kiöpebreff öfwer Steenhuset på Södermalm den 3 Aprilis År: 1690\"\n\n![text](107,410,404,467) i: Autografsaml."
+}

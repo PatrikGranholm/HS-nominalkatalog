@@ -1,0 +1,16 @@
+{
+ "id": "29-0511",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](842,13,970,91) X. 26.\n\n![text](27,242,445,310) L ä k a r e b o o k\n\n![text](28,356,972,481) från medlet af 1500-talet, på latin, tillhörig Blasius Olsson. 1 vol. 4:0."
+}

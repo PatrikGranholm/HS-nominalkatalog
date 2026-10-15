@@ -1,0 +1,16 @@
+{
+ "id": "04-0687",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/687",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.1,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](739,84,869,145) A 70 b\n\n![text](68,142,541,202) Birgitta, helgon\n\n![text](67,306,997,379) Revelaciones celestes \"Ericsbergshandskrifter\"\n\n![text](67,424,965,597) bok 1 - 8 inkl. Sermo Angelicus, Quattor oraciones, Magister Mathias' prolog, Epistola Solitarii\n\n![text](72,651,457,710) [olim acc. 1995/20]"
+}

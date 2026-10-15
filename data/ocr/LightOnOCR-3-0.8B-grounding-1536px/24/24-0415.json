@@ -1,0 +1,16 @@
+{
+ "id": "24-0415",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](24,217,339,281) Kristina\n\n![text](24,322,964,394) Bref från och till Seved Bååt. 1660-67. Afskr.\n\n![text](288,434,700,506) Rålamb. Fol. N:o 40."
+}

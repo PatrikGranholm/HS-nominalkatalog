@@ -1,0 +1,16 @@
+{
+ "id": "22-0050",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](775,29,951,98) I j 13:13\n\n![text](25,142,840,209) Jungstedt, Kurt (1894-1963) konstnär\n\n![text](24,290,999,411) Fiskedag i Lofoten. Ms till artikel i Vecko-Journalen nr 41, 1951."
+}

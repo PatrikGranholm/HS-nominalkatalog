@@ -1,0 +1,16 @@
+{
+ "id": "23-0260",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](550,22,946,84) Ellen Keys saml. 69:3\n\n![text](70,212,960,391) K e y, Ellen Karolina Sofia (1849-1926) förf:a Dödsrunor över Ellen Key, svenska och utländska."
+}

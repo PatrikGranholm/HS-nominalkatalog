@@ -1,0 +1,16 @@
+{
+ "id": "18-0125",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![list](11,206,738,277)\n+ [ Hamilton, Henning (1814-1886) ]\n\n![text](55,381,750,444) Se: Schönbeck, H. O., Hamiltonska sagan.\n\n![text](53,492,497,560) I : I. 68:1, bl. 165-180."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0614",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,106,982,277) De la Gardie, Axel Julius (1637-1710) fältmarskalkslöjtnant, riksråd, generalguvernör\n\n![text](35,334,962,511) Magnus Wilhelm Nieroths svar med resolution till Andreas Schilli, undertecknat av A.J. De la Gardie 1699\n\n![text](92,566,388,621) i: Autografsaml."
+}

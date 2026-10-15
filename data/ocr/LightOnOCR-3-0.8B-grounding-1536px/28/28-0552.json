@@ -1,0 +1,16 @@
+{
+ "id": "28-0552",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/552",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](753,13,924,81) L.34:3d.\n\n![text](38,239,294,307) L i n é, Edv\n\n![text](37,352,861,424) Den 12 augusti 1844. 4:o. 2 bl. [Avskr.]"
+}

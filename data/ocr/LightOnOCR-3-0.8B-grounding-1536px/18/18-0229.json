@@ -1,0 +1,16 @@
+{
+ "id": "18-0229",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](729,56,848,127) L 98:6\n\n![text](44,169,916,287) Hammarsten, Ulla (1929- ) fil.lic., amanuens vid KB\n\n![text](46,317,826,431) Uppsats om diktsamlingen Höst av Anna Cederlund"
+}

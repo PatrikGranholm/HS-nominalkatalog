@@ -1,0 +1,16 @@
+{
+ "id": "17-0053",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](751,31,938,95) B. 717 a.\n\n![text](44,164,675,237) \"Gyllene Bullan\".\n\n![text](42,272,983,689) Handskrift av kejsar Karl IV:s gyllene bullang. kejsarvalet, kurfurstarna m.m., härrörande från mitten av 1500-talet. Prakthandskr. på perg. med miniatyrer. - Handskrifen inneh. även några andra aktstycken av rättslig karaktär, sammanhängande med Gyllene Bullan. - Fol. Prgmbd."
+}

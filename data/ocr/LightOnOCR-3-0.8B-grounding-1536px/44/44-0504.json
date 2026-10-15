@@ -1,0 +1,16 @@
+{
+ "id": "44-0504",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![title](27,251,387,314) Stockholm\n\n![text](28,362,998,481) Riddarhusförsamlingen. Anteckningar och utdrag ur kyrkoböcker.\n\n![text](67,527,997,652) Se: Örnberg, L.V., Anteckningar och utdrag ur Stockholms kyrkoböcker. 2. I. 79:2.\n\n![text](707,800,877,872) 44 501"
+}

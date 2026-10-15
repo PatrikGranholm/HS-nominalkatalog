@@ -1,0 +1,16 @@
+{
+ "id": "30-0184",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/184",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](35,160,816,234) Malmsten, Pehr Henrik (1811-83)\n\n![text](38,279,940,403) Se: [Malmsten, släkten], Dikter, tillfällighetsvers m.m. L 6 a"
+}

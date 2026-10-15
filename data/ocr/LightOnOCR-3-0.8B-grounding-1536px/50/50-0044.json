@@ -1,0 +1,16 @@
+{
+ "id": "50-0044",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,247,300,324) Vedevåg\n\n![text](27,361,994,491) Se: Harmens, L., Berättelse. Rålamb. Fo. N:o 42.\n\n![text](707,798,881,872) CbO 05"
+}

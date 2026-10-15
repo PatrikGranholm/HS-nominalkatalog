@@ -1,0 +1,16 @@
+{
+ "id": "12-0126",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,222,765,290) E m i l i e, landtgrevinna av Hessen\n\n![text](25,330,942,404) Brev till Karl X Gustaf, 8 april 1658. Avskr.\n\n![text](148,441,697,518) Engestr. B.I.2.24. (nr 28)."
+}

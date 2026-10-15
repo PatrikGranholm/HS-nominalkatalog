@@ -1,0 +1,16 @@
+{
+ "id": "35-0512",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](820,12,951,106) A. 45.\n\n![text](24,248,500,311) Petrus Olavi\n\n![text](25,362,999,540) Constitutiones seu addiciones ad Regulam Saluatoris per Petrum Olavi. Perg.handskr. från omkr. 1420, 1 vol. 4:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0337",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](777,21,948,103) x D. 723.\n\n![text](28,249,359,317) Rålamb, Cl\n\n![text](27,366,991,542) Historisk discours och anmärkning över riksens ständers stora Commission och dess afsagde domar 1681 och 1682."
+}

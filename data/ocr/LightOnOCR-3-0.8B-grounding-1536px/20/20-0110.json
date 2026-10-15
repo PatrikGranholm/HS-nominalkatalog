@@ -1,0 +1,16 @@
+{
+ "id": "20-0110",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](35,22,930,151) Holmberg, Axel Olof (Ølle) (1893–1974) prof., litt.historiker\n\n![text](37,175,926,289) MANUSKRIPT av andra författare, m. undantag för Hjalmar Gullberg.\n\n![text](39,324,985,381) i: L 128:5 B Spec. se realkatalog\n\n![text](37,460,931,577) Förvarade i en kapsel tills.m. sign. L 128:5 A o. sign. L 128:6\n\n![image](462,829,534,948) black circle with vertical white line"
+}

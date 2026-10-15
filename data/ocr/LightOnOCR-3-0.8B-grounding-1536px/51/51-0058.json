@@ -1,0 +1,16 @@
+{
+ "id": "51-0058",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](22,232,379,303) Virgilius\n\n![text](21,348,931,468) De sex första böckerna av P. Vergilius Maros æneid.\n\n![text](61,516,999,645) Se: Melander, S.E., Övers. ... av romerska författare. Vol. 20. Vö. 16: 20,\n\n![text](698,800,872,874) 250 LS"
+}

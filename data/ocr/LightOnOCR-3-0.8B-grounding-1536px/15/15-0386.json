@@ -1,0 +1,16 @@
+{
+ "id": "15-0386",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](98,133,916,251) Georgi, Peter Eberhard (1686? - 1725) hovapotekare\n\n![text](97,336,327,391) Kvitto, 1720\n\n![text](211,479,505,534) i: Autografsaml."
+}

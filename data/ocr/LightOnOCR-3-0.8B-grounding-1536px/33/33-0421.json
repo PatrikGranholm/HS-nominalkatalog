@@ -1,0 +1,16 @@
+{
+ "id": "33-0421",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,254,265,320) Nydala\n\n![text](31,367,994,771) Se: Ternerus, L., Sandfärdig berättelse om kyrkans beskaffenhet i Nydala, Wästra härad i Småland belägen. Datum 169[2 eller 1693]. Afskrift \"ex archivo Palmschiöldiano\" af S. L. Gahm Persson. i: Gahm Persson, S.L., Saml. om Småland och Öland. i: M. 102: 1."
+}

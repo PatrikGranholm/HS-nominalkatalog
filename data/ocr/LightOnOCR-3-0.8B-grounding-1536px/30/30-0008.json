@@ -1,0 +1,16 @@
+{
+ "id": "30-0008",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,253,670,321) Machault, Guillaume de\n\n![text](29,364,599,437) Le jugement du roy Behaigne.\n\n![text](134,470,993,594) i: Ballades et poemes diverses (fr. slutet av 1400-talet). Vu. 22."
+}

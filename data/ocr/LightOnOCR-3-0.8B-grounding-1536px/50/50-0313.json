@@ -1,0 +1,16 @@
+{
+ "id": "50-0313",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](577,45,903,117) Vp 11e:1990/91:14\n\n![text](56,151,566,221) Wesker, Arnold (1932- )\n\n![text](59,271,300,327) FYRA KVINNOR.\n\n![text](57,442,988,566) Pjäshäfte Stockholms Stadsteater spelåret 1990/91. [Duplic.]\n\n![text](703,804,875,877) ZLE 05"
+}

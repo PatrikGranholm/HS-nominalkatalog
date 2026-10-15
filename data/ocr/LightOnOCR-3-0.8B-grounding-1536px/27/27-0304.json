@@ -1,0 +1,16 @@
+{
+ "id": "27-0304",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,251,178,318) Leiz\n\n![text](27,364,333,431) Se: Leitz, Joh."
+}

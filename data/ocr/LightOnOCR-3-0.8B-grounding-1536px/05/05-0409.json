@@ -1,0 +1,16 @@
+{
+ "id": "05-0409",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](742,54,870,119) Vp 326\n\n![text](85,90,560,152) Blomgren, Bengt\n\n![text](85,169,992,347) PEHR HÅKAN - VARG I VEUM. Ett spel om en grym och märkelig händelse i Norrtälje stads historia. Duplicerat pjäshäfte"
+}

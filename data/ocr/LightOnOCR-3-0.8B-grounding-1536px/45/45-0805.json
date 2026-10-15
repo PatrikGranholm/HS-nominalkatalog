@@ -1,0 +1,16 @@
+{
+ "id": "45-0805",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/805",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](119,106,266,161) Subiaco\n\n![text](116,274,816,336) Directorium pro reperiendis hymnis\n\n![text](117,389,836,501) avsedd för bl.a. benediktinklostret i Subiaco\n\n![text](361,484,685,568) i: Huseby 3 [A]\n\n![page_number](704,804,875,880) 45 802"
+}

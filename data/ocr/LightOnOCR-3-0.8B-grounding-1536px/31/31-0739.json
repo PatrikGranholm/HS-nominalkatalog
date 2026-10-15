@@ -1,0 +1,16 @@
+{
+ "id": "31-0739",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/739",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](796,62,911,122) L 91:9\n\n![text](35,148,257,209) [Moskva]\n\n![text](30,261,925,320) Mitt besök i Moskva 24/4-17/5 1941. Dr Decks rapport"
+}

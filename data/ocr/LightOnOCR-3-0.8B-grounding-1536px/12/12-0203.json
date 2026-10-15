@@ -1,0 +1,16 @@
+{
+ "id": "12-0203",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.31,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](38,35,87,104) 1.\n\n![header](691,56,875,124) L.17:1-6.\n\n![text](51,254,654,328) [Engelhardt, släkten]\n\n![text](47,372,999,663) Handlingar, räenskaper, brev, dikter i avskrift m.m. ur Engelhardtska familjearkivet; även innehållande papper rör. de med Engelhardt befryndade släkterna Gyllensköld, af Schmidt m.fl 1 - 5. (Se spec.-förteckning i realkat.)\n\n![list](87,687,653,750)\n1. Engelhardtska handlingar.\n\n![image](468,811,538,938) black circular stamp with vertical white line"
+}

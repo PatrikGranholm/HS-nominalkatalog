@@ -1,0 +1,16 @@
+{
+ "id": "10-0351",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/351",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](666,31,892,93) Acc. 1984/10\n\n![text](74,142,468,197) Dufwa, Alfred Wilhelm\n\n![text](72,254,156,312) Brev\n\n![text](130,369,812,429) Se provisorisk förteckning i realkat.\n\n![text](753,448,855,524) [Ep.]\n\n![text](737,540,906,605) Dufwa, A."
+}

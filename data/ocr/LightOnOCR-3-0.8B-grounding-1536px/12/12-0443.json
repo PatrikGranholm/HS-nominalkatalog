@@ -1,0 +1,16 @@
+{
+ "id": "12-0443",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,165,657,232) E r i k av Pommerns skattebok\n\n![text](40,277,881,399) Avtr. av R. Hausen i Bidrag till Finlands historia, 1, s.301-319.\n\n![text](185,424,957,544) \" \" Klemming i Nyare bidrag till känne- dom om de sv. landsmålen... Bih.1:2.\n\n![text](224,563,942,690) Kompletterad av Historisk tidskrift 1916, s.117. -"
+}

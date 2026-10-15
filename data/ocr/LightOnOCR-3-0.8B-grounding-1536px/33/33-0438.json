@@ -1,0 +1,16 @@
+{
+ "id": "33-0438",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](29,248,346,319) N y k ö p i n g\n\n![text](30,361,909,484) Om förhållandena i Nyköpings skolväsen m.m. åtskilliga upplysningar.\n\n![text](190,528,579,604) Engestr. B.VI.1.18."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0042",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](764,22,954,101) x. 631 a.\n\n![text](28,249,427,312) S a c k a k u s c h\n\n![text](28,362,971,489) Teckning av fogeln Sackakusch (=Vattendragare, pelikan?)."
+}

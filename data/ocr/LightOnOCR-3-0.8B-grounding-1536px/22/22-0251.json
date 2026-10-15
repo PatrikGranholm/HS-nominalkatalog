@@ -1,0 +1,16 @@
+{
+ "id": "22-0251",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](172,259,707,331) Kalmar socken. (Uppland)\n\n![text](172,379,377,441) Runstenar.\n\n![text](172,486,580,557) F.b.18. sid.155-160."
+}

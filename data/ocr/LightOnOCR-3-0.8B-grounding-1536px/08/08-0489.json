@@ -1,0 +1,16 @@
+{
+ "id": "08-0489",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](31,232,407,297) Cronholm, B\n\n![text](29,341,979,474) Se: Cronholm, A., Strödda anteckningar = Cronholm, A., Handlingar. 4. I.c.17"
+}

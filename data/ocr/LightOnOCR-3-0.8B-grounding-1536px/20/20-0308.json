@@ -1,0 +1,16 @@
+{
+ "id": "20-0308",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](768,0,977,68) * A. 1031.\n\n![text](40,171,451,231) Hornaeus, J.\n\n![text](42,281,964,527) Sannfärdig berättelse om det för 100 år sedan förelupna grufeliga trulldomsväsendet i Sverige, isynnerhet lämpadt efter processen i Thorsåker och Angermanland...\n\n![image](461,829,533,948) black circle with vertical white line inside"
+}

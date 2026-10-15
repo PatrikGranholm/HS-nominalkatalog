@@ -1,0 +1,16 @@
+{
+ "id": "12-0210",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](800,31,966,101) I.e. 23.\n\n![text](51,161,603,232) [ Engeström, von ]\n\n![text](46,277,948,518) Anteckningar, handlingar och bref rörande Engeströmska släkten: Originalanteckningar af L.von Engeström; Acta biographica; Fullmakter och bref m.m. - Fol."
+}

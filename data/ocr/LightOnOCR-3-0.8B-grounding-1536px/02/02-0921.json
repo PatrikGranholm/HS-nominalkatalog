@@ -1,0 +1,16 @@
+{
+ "id": "02-0921",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/921",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](37,214,739,281) A x e h i ä l m , Johan Henriksson\n\n![text](38,329,457,391) Lexicon Sue-Gothicum....\n\n![text](405,388,877,454) I U. U. B. sign.R. 587."
+}

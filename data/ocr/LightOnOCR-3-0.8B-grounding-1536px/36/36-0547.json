@@ -1,0 +1,16 @@
+{
+ "id": "36-0547",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.03,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](35,100,357,160) Prästerna\n\n![text](37,210,498,271) Ahnlund, Nils, excerpter.\n\n![text](91,321,282,384) i: L 69:98"
+}

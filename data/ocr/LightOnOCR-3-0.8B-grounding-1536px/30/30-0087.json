@@ -1,0 +1,16 @@
+{
+ "id": "30-0087",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/87",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,259,563,330) M a l l a n d e r , Gustaf\n\n![text](26,368,968,497) Se: SyskonRingen, Handlingar rörande ordens- sällskapet. Fol. Vo. 37."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0442",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](116,247,784,363) B e l l m a n, Carl Michael (1740-1795) skald\n\n![text](116,423,733,481) Födelsedagsdikt 18/5 1784. Orig.-ms.\n\n![text](238,539,509,593) i: Autografsaml."
+}

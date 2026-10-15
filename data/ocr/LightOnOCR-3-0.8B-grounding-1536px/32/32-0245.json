@@ -1,0 +1,16 @@
+{
+ "id": "32-0245",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](20,237,605,324) [M ö r n e r , baron]\n\n![text](31,358,969,544) Se: Fersen, R.J.von, Utlåtande öfver gener. o. guvern. baron M-s förslag til en invasion uti Norge 1713. Engestr. B.II.2.11."
+}

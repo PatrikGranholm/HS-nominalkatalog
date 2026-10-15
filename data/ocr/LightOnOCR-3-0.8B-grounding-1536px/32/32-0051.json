@@ -1,0 +1,16 @@
+{
+ "id": "32-0051",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](701,27,927,102) i: Vt. 128.\n\n![text](16,234,738,324) [M u n c k t e l l , Johan Theofron]\n\n![text](27,362,913,488) Verser vid hans bröllop 1833 med Wilhelmina Hjertstedt."
+}

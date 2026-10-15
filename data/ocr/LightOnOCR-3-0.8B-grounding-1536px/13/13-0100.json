@@ -1,0 +1,16 @@
+{
+ "id": "13-0100",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,133,888,250) Falkenberg, Göran Henrik (1746-1803) landshövding\n\n![text](54,303,316,363) Autograf, 1790\n\n![text](111,422,405,476) i: Autografsaml."
+}

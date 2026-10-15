@@ -1,0 +1,16 @@
+{
+ "id": "05-0822",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/822",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](54,137,942,260) B o s t r ö m , Erik Gustaf Bernhard (1842-1907) politiker, godsägare\n\n![text](55,311,300,369) Fullmakt 1883\n\n![text](116,429,411,484) i: Autografaml."
+}

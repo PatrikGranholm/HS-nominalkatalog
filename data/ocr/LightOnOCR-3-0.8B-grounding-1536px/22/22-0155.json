@@ -1,0 +1,16 @@
+{
+ "id": "22-0155",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](11,202,351,265) + Järtecken\n\n![text](55,375,785,446) Se: Cameen, S., En swänsk vers ... [1701].\n\n![text](68,490,942,618) \": Kopparberget, En ... affritning på ... fosteret ... 1638.\n\n![text](68,668,478,742) I: D. 151, s. 447, 431."
+}

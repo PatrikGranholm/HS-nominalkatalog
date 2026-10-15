@@ -1,0 +1,16 @@
+{
+ "id": "22-0126",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](168,229,698,296) Järntorps socken, Jönk.län.\n\n![text](164,334,416,411) F.1.9:4 s.7."
+}

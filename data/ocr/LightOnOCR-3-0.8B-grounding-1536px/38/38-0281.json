@@ -1,0 +1,16 @@
+{
+ "id": "38-0281",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/281",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](803,28,972,103) S. 77 b.\n\n![text](48,192,399,262) [R i p a, Cesare]\n\n![text](47,362,946,542) Iconologie. [Endast text.] Förkortad övers. (efter en fransk version) enligt uppgift av en Jacob Lilljedahl. 1 vol., 8:o."
+}

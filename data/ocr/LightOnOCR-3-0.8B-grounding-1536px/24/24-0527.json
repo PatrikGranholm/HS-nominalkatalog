@@ -1,0 +1,16 @@
+{
+ "id": "24-0527",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](155,220,509,299) Kronobergs slott.\n\n![text](155,333,448,409) F.h.8. avä.15."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0322",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](57,217,868,344) J a n s e, Märta Sophia, f. Leijonhufvud, g.1: Eckhoff (1878-\n\n![text](61,390,870,455) Stenarna tala. Visby-skisser. 107 bl.\n\n![text](142,506,790,572) i: Leijonhufvud, S., Papper. 37.\n\n![text](627,602,776,679) L 43:37"
+}

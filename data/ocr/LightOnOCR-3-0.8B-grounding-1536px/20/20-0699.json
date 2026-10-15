@@ -1,0 +1,16 @@
+{
+ "id": "20-0699",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/699",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](127,127,523,195) Höglund, Erik\n\n![text](131,242,523,307) Strindbergiana I-II\n\n![text](194,334,748,402) Se: Sg KB doss. bibliografi"
+}

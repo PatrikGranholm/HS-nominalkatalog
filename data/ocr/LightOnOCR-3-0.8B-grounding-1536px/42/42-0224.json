@@ -1,0 +1,16 @@
+{
+ "id": "42-0224",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.34,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](675,57,885,124) L 96:16:2-3\n\n![text](41,144,751,259) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](42,319,992,438) Lilla fru Alibi Komedi i 4 akter. [Tr.1945]\n\n![text](44,436,197,493) 104 blad\n\n![text](43,552,698,608) 2 exemplar maskinskrivet manuskript\n\n![image](469,807,542,926) black circle with vertical white line"
+}

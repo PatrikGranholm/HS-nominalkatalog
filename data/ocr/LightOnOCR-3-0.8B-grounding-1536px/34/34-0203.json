@@ -1,0 +1,16 @@
+{
+ "id": "34-0203",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,247,727,312) O r l u n d a socken, Aska härad\n\n![text](25,354,944,481) Bref från häradshöfdingen i Aska härad. 1487. 1 blad. 4:o. Afskr.\n\n![text](131,527,968,595) i: Brocmans samlingar. 6. M. 10."
+}

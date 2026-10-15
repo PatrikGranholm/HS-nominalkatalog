@@ -1,0 +1,16 @@
+{
+ "id": "41-0227",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](540,31,972,114) i: Ep. S. 6. s.45-76.\n\n![text](27,239,659,421) Schröderheim, Elis Den Kongl. Produkten. Avskrift."
+}

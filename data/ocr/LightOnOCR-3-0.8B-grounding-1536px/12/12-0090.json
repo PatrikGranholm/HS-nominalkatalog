@@ -1,0 +1,16 @@
+{
+ "id": "12-0090",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](737,12,962,80) i: Vt. 128.\n\n![text](41,160,641,237) Elmqvist, Anna Barbro\n\n![text](46,277,538,348) Verser vid hennes bår. -"
+}

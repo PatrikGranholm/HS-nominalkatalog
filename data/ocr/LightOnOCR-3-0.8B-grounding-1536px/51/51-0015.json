@@ -1,0 +1,16 @@
+{
+ "id": "51-0015",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](722,23,971,101) i: Vt. 128.\n\n![text](22,241,361,324) [Winbom, ]\n\n![text](24,363,437,433) Verser till W. 1722.\n\n![text](698,806,872,879) 51 014"
+}

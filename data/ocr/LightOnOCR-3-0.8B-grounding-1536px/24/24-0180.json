@@ -1,0 +1,16 @@
+{
+ "id": "24-0180",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,144,680,202) Konstnärsförbundet\n\n![text](24,286,734,349) Div. papper rörande Konstnärsförbundet\n\n![text](118,436,325,490) i: L 100:27"
+}

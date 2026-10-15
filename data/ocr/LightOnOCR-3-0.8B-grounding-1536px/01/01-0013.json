@@ -1,13 +1,16 @@
 {
  "id": "01-0013",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/13",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 18.81,
+ "temperature": 0.0,
+ "seconds": 5.71,
  "image_size": [
   1536,
   905
  ],
- "text": "![text](40,144,925,267) [Aberdeen and Temair, Ishbel (1857-1939) President, Int. Council of Women]\n\n![text](38,347,908,467) Hagen, Ellen, Lady Aberdeen - en internationell märkeskvinna. [Dat.] den 31 maj 1939.\n\n![text](168,554,339,611) i: L 87:8"
+ "text": "![text](40,144,925,267) [Aberdeen and Temair, Ishbel (1857-1939) President, Int. Council of Women]\n\n![text](37,346,908,467) Hagen, Ellen, Lady Aberdeen - en internationell märkeskvinna. [Dat.] den 31 maj 1939.\n\n![text](168,554,339,611) i: L 87:8"
 }

@@ -1,0 +1,16 @@
+{
+ "id": "13-0336",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,162,555,227) F e r s e n , Augusta von\n\n![text](38,271,716,337) Brev till henne från Carl XIII. -\n\n![text](203,387,611,455) = Engestr. Osign.29."
+}

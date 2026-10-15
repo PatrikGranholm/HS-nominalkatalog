@@ -1,0 +1,16 @@
+{
+ "id": "12-0507",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](820,12,935,88) U 396\n\n![text](98,92,718,205) Eriksson, Erik (1906- ) bibliotekarie\n\n![text](99,263,975,381) Inledning till samlingsband med svenska 1500-talstryck i Botilsäters kyrka. Xeroxkopia.\n\n![image](466,827,538,948) black circular stamp with vertical white line"
+}

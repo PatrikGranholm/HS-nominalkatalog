@@ -1,0 +1,16 @@
+{
+ "id": "49-0086",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,139,999,261) [Wadström, Carl Bernhard Johannes (1864-1947). hovrättsnotarie\n\n![text](23,374,874,437) Hagen, Ellen, Vid Bernhard Wadströms bortgång.\n\n![text](153,548,325,607) i: L 87:8\n\n![text](701,804,872,880) S80 67"
+}

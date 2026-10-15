@@ -1,0 +1,16 @@
+{
+ "id": "14-0604",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](60,167,853,291) [F u n c k, Fredrik Alexander (1816-1874)] kabinettskammarherre, politiker\n\n![text](56,344,942,411) Handlingar rörande Östergötlands läns landsting.\n\n![text](111,458,248,522) L 70:43"
+}

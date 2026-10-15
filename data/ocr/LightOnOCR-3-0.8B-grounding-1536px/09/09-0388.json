@@ -1,0 +1,16 @@
+{
+ "id": "09-0388",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,129,883,241) D a n c k w a r d t, Magnus Georg (1788-1861) statssekr.\n\n![text](48,297,937,409) Intyg för protokollsekr. Anders Gustaf Westberg, 1828\n\n![text](104,472,401,529) i: Autografsaml."
+}

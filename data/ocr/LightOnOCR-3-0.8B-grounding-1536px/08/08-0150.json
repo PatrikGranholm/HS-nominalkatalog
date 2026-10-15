@@ -1,0 +1,16 @@
+{
+ "id": "08-0150",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](49,114,868,225) C o i j e t, Wilhelm Julius (1647-1709) vice pres., hovkansler\n\n![text](49,281,813,340) Resepass för betjänten Mårten Skreil 1708\n\n![text](108,399,404,454) i: Autografsaml."
+}

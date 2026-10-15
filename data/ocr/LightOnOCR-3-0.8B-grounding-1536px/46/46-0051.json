@@ -1,0 +1,16 @@
+{
+ "id": "46-0051",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](822,11,1000,118) B.967:1-2.\n\n![text](66,218,600,274) S v e d e l i u s, Wilhelm Erik\n\n![text](64,331,969,506) Antekningar från prof. Svedeli föreläsningar öfver Sveriges statistik. 1-2. Axel Raphael. 8:0.\n\n![text](101,554,288,622) [1.] 1869.\n\n![text](718,792,892,874) 050 9b"
+}

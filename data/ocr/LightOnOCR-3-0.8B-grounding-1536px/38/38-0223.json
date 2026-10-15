@@ -1,0 +1,16 @@
+{
+ "id": "38-0223",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](26,239,300,309) R i k s r å d\n\n![text](27,349,927,484) Se: Rålamb. G., Förteckning ...i:Rålamb. 4:o. N:o 9."
+}

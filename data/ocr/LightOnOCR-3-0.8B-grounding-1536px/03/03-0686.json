@@ -1,0 +1,16 @@
+{
+ "id": "03-0686",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,136,914,256) Benzelstierna, Eva Catharina (1722-1806) stiftsjungfru\n\n![text](41,303,285,364) Autograf 1736\n\n![text](39,416,859,536) Se: Benzelstierna, Olof (1678-1726) assessor Autografer"
+}

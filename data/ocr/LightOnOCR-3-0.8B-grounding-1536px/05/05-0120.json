@@ -1,0 +1,16 @@
+{
+ "id": "05-0120",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](711,54,894,116) L.18:11c.\n\n![text](38,219,935,349) Björck, Ernst Daniel (1838-1868) skald, präst\n\n![text](38,398,979,633) Honom hörer. Slutord efter en predikan på 7de söndagen efter Trefaldighet. - 8:o.(4)s. - Avsked till Lund från Upsala studenter. - 8:o. (3)s. - Egenh."
+}

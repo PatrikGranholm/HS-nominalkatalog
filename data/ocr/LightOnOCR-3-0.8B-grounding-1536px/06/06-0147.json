@@ -1,0 +1,16 @@
+{
+ "id": "06-0147",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,127,894,241) B r a t e, Erik Andersson (1857-1924) lektor, runolog\n\n![text](57,298,856,421) Intyg om tillträde till Kungl. Bibliotekets läsesal för stud. Bruno Lindblom 1897\n\n![text](112,471,409,527) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0472",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](177,199,951,264) Hassle socken, Frökinds h:d, Skarab.län.\n\n![text](177,307,566,379) F.h.9. avd.[II]:62."
+}

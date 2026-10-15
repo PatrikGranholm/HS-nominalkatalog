@@ -1,0 +1,16 @@
+{
+ "id": "29-0624",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  974
+ ],
+ "text": "![header](731,37,964,103) I 1 34: 8-13\n\n![text](48,120,868,233) Löwenhjelm, Harriet Augusta Dorotea förf:a (1887-1918)\n\n![text](48,279,888,446) 220 brev från Harriet Löwenhjelm. Övriga brev 9 st. Julhälsningar med teckningar m. m. [Se förteckning i realkatalogen!]"
+}

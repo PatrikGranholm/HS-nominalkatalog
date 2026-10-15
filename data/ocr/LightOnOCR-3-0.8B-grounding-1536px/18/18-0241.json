@@ -1,0 +1,16 @@
+{
+ "id": "18-0241",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](39,162,433,231) Hameskra.\n\n![text](40,274,981,440) K.Carl IX:s h- . 4:o. Afskr.fr. börj.1600-t. = Engestr. B.IX.2.6."
+}

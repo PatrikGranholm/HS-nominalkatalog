@@ -1,0 +1,16 @@
+{
+ "id": "35-0150",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](772,15,956,80) I.J.10:4.\n\n![text](36,242,618,310) P a r i s: Sångarfesten 1867\n\n![text](37,355,955,483) Handlingar rörande sångarfesten i Paris 1867. 9 st."
+}

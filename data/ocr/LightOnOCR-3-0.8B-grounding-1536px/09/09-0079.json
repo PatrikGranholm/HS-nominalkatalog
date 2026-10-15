@@ -1,0 +1,16 @@
+{
+ "id": "09-0079",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](692,52,944,118) i: L.13:1d:2\n\n![text](42,266,942,404) [Dahlgren, Anna Carolina, f. Svensson] (1783–1853)\n\n![text](39,444,999,575) Minnesord öfver enkefru Anna Carolina Dahlgren, f. Svensson. [F.A.Dahlgrens moder]. 1 bl.fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0723",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](38,220,999,352) [Chesterton, Gilbert Keith] (1874–1936) eng. förf.\n\n![text](37,401,847,546) Se: Krook, O., Monografier över... i: L.22:5."
+}

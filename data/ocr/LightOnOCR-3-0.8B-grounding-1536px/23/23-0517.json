@@ -1,0 +1,16 @@
+{
+ "id": "23-0517",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](740,19,929,94) i: H.38:1\n\n![text](24,186,748,256) Klercker, C U af\n\n![text](24,311,910,490) Stamtafla öfver adl. ätten af Klercker N:o 2132 A, 2132 B och öfver friherrl. ätten af Klercker N:o 334. Orig. Atlfol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0070",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.96,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](25,133,342,204) [B a h r, Marcus]\n\n![text](22,249,935,374) Friedenreich, Melchior (1678-1751) lagman, landshövding\n\n![text](22,428,933,601) Inlaga till kungl. hovrätten ang. tvist mellan Marcus Bahr och Jacob Olsson Stora Walla om plats vid Klintehamn, 1726\n\n![text](79,661,375,715) i: Autografsaml.\n\n![image](468,814,540,936) black circular stamp with vertical gray line"
+}

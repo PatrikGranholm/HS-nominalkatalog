@@ -1,0 +1,16 @@
+{
+ "id": "27-0404",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,242,648,314) Leopold, Carl Gustaf af\n\n![text](27,348,999,483) Till H<sup>r</sup> Baron m.m. Armfelt. Aug. 1806. 2 bl. 8:o. Afskr.?\n\n![text](112,527,967,599) i: Leopoldiana (Westbergs saml.) Vf.135."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0489",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,44,889,111) L 71:1-15\n\n![text](50,152,829,268) Levertin, Alfred Philip (1843-1919) läkare\n\n![text](50,322,979,503) Alfred Levertins efterlämnade papper. Brev, dagböcker, almanackor, manuskript och tryck. [Se förteckning i realkatalogen.]"
+}

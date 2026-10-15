@@ -1,0 +1,16 @@
+{
+ "id": "39-0188",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.21,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](652,103,899,158) L 120:104:1-2\n\n![text](61,212,937,329) Rydberg, Anders, *Pär Lagerkvist in translation*. A bibliography.\n\n![list](99,329,999,502)\n1. Förarbeten med P. Lagerkvists rättelser. 1963.\n2. Spaltkorrektur av partiet Translations of Pär Lagerkvist's work. 1964."
+}

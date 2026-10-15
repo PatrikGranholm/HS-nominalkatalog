@@ -1,0 +1,16 @@
+{
+ "id": "36-0107",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](55,112,303,168) Pistoia\n\n![text](56,216,832,333) Se: Armi di famiglie Pistoiesi. 1581. i: Arvid Berghmans heraldiska samling.\n\n![text](755,381,857,446) Y 109"
+}

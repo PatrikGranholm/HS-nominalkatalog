@@ -1,0 +1,16 @@
+{
+ "id": "33-0027",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](159,193,691,265) Norbergs socken, Västm.län.\n\n![text](157,303,488,376) F.h.4: LXVIII a."
+}

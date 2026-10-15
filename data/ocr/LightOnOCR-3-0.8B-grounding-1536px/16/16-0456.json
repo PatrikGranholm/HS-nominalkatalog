@@ -1,0 +1,16 @@
+{
+ "id": "16-0456",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,24,955,102) * D. 468.\n\n![text](37,152,329,216) Gustaf I\n\n![text](37,261,939,384) Krönika. Ofulländad afskrift till 1524; af flera händer från slutet af 1500-talet. -"
+}

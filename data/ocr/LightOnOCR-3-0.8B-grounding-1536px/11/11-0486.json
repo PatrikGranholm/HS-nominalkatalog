@@ -1,0 +1,16 @@
+{
+ "id": "11-0486",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](42,198,538,262) Ekeblad, släkten\n\n![text](44,314,979,496) Verser över medlemmar af släkten E- i: Handlingar och anteckningar rörande medlemmar af ätten Ekeblad.- = I.e.17."
+}

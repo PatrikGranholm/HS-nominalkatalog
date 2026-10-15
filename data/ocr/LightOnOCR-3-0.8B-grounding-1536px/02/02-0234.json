@@ -1,0 +1,16 @@
+{
+ "id": "02-0234",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](830,22,905,91) M.2\n\n![text](38,196,434,267) Anrep, Gabriel\n\n![text](38,298,942,494) Artiklar af geografiskt-statistiskt innehåll intagna i Hist.Geogr.Statist.Lexikon över Sverige. -Orig.msn. 1 Vol. Fol.\n\n![text](816,467,966,540) 1907/73"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0221",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](780,27,948,99) I. 75 a.\n\n![text](27,244,725,309) Tunelius, Laurentius Erici\n\n![text](26,361,992,597) Catalogus episcoporum, præpositorum et pastorum in diœcesi Arosiensis ... 1725; - jämte Catalogus ordinatorum in diœcesi Arosiensis ad sacrum verbi divini ministerium 1620-1702. 1 vol. 4:0.\n\n![text](22,797,207,871) 1907/102.\n\n![text](707,801,877,872) 022 8b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0196",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](34,158,284,216) Anmälan\n\n![text](34,303,931,416) Anmälan af böcker om vilka \"Censor librorum\" är tveksam... 1865.\n\n![text](128,503,318,561) i: L 87:40"
+}

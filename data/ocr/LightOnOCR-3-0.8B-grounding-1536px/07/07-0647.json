@@ -1,0 +1,16 @@
+{
+ "id": "07-0647",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/647",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,127,999,247) Celsius, Olof d.y. (1716-1794) prof. i hist., biskop\n\n![text](57,287,983,414) \"Vårhoppet i början af Mars 1780\". Diktmanuskript. 4 s.\n\n![text](112,468,409,528) i: Autografsaml."
+}

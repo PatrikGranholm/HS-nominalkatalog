@@ -1,0 +1,16 @@
+{
+ "id": "20-0664",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,240,404,303) Härnösand\n\n![text](52,357,707,413) Stifts- och läroverksbiblioteket\n\n![text](112,474,990,654) Se: Läroverks- och landsbibliotek. Material och förarbeten t. betänkande 1923. U 87 b:5."
+}

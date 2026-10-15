@@ -1,0 +1,16 @@
+{
+ "id": "02-0114",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](753,9,881,70) I.b.30\n\n![text](38,227,816,297) Andersson, Roloff (1744-1828)\n\n![text](40,340,931,474) Tal hållet vid Paulus Olof Billings (1755-1808) jordfästning i Ousby körcka... 1808.\n\n![list](103,468,512,534)\n- 1 tunn Vol. 4:0.\n\n![text](755,509,903,581) 1907/41"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0466",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](731,10,962,90) R 48:12-13.\n\n![text](81,229,835,317) [Fröding, Gustaf] (1860-1911)\n\n![text](81,354,264,427) Lamm, M.,\n\n![text](77,466,897,540) Frödings lyrik. Föreläsningar 1932,1943."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0003",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,244,444,306) Rubenius, N\n\n![text](28,357,991,533) Afskrift ur N. Rubenii resedagbok och brevkoncepter 1663-74, gjord av J. Troilius, jämte notiser om R.\n\n![text](111,587,999,701) i: Troilius, J., Latinska orationer ... samlade av T. II. Vö. 17:2."
+}

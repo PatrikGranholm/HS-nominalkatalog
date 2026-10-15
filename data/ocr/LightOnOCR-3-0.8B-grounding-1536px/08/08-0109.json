@@ -1,0 +1,16 @@
+{
+ "id": "08-0109",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](40,152,740,227) \"Codex Askabyensis\"\n\n![text](40,270,940,450) Denna i Kungl. Biblioteket ofta efterfrågade handskrift är identisk med Cod.Aramagn.fol. 191 i Universitetsbiblioteket i Köpenhamn."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0222",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](751,106,907,172) S 78 c 5\n\n![text](87,222,848,336) B e r g m a n, Holger Herman (1909- ) konstnär\n\n![text](87,394,862,516) Abstraler. Målningar i blandteknik. 1 vol. 1973."
+}

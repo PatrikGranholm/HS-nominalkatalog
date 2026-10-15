@@ -1,0 +1,16 @@
+{
+ "id": "45-0440",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](114,98,663,161) S t r i n d b e r g, August\n\n![text](116,211,624,325) Vid likvakan i Tistedalen se: Kopiebok\n\n![page_number](703,806,875,884) 45 438"
+}

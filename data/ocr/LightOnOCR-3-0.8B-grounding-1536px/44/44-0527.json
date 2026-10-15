@@ -1,0 +1,16 @@
+{
+ "id": "44-0527",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](840,27,950,102) T. 9.\n\n![text](28,252,382,312) Stockholm\n\n![text](27,366,990,602) Svenska Comiska Teatern. Förteckning och register av de på Svenska Comiska teatern uppförda Piecer ifrån den 31 Maji 1780. [Upphör med 1700-talet]. 1 vol. fol.\n\n![text](701,806,872,878) 44 524"
+}

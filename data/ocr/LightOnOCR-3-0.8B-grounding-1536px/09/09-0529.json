@@ -1,0 +1,16 @@
+{
+ "id": "09-0529",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,114,959,178) De Broen, Carl Gustaf (1794-1846) musikdir.\n\n![text](48,226,925,340) Musikalisk autograf av namnet - egenhändigt avlämnat nyåret 1827\n\n![text](107,401,404,456) i: Autografsaml."
+}

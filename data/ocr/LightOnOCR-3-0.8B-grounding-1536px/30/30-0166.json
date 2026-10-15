@@ -1,0 +1,16 @@
+{
+ "id": "30-0166",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](58,111,734,180) [M a l m r a u x, André (1901- )]\n\n![text](55,338,732,454) E k, Emy, Excerpter och anteckningar i: L 147:92"
+}

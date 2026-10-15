@@ -1,0 +1,16 @@
+{
+ "id": "32-0318",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](801,9,938,70) L 55:50\n\n![text](48,123,605,181) Nationernas Förbund\n\n![text](47,231,990,354) Föredrag & div. tryck med anteckn. (i: Kerstin Hesselgrens efterlämnade papper)\n\n![text](48,692,162,739) 341876"
+}

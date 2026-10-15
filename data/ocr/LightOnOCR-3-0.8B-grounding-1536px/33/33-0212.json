@@ -1,0 +1,16 @@
+{
+ "id": "33-0212",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](609,103,912,170) Vp 11d:1979/80:8\n\n![text](48,267,448,342) N o r é n, Lars(1944- )\n\n![text](51,451,201,509) Orestes.\n\n![text](49,727,911,801) Pjäshäfte Dramaten spelåret 1979/80 [Duplic.]"
+}

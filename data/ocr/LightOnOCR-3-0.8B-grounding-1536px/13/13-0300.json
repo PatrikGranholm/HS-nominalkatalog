@@ -1,0 +1,16 @@
+{
+ "id": "13-0300",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,167,901,283) Feilitzen, Clof Otto Urban (1834-1913) skriftställare\n\n![text](35,314,609,374) Afslag, tonsatt av A.F.Lindblad\n\n![text](127,401,296,461) i: L 48:5"
+}

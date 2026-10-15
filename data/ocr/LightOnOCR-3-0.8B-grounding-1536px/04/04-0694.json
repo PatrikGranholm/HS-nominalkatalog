@@ -1,0 +1,16 @@
+{
+ "id": "04-0694",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/694",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](790,12,917,80) A. 44.\n\n![text](39,174,388,244) Birgitta.\n\n![text](39,292,935,471) Uppenbarelser. Fragment av bok 8, kap.8-56. Handskrift från början av 1400-t. - Perg. 1 Vol. 4:0."
+}

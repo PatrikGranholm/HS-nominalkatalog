@@ -1,0 +1,16 @@
+{
+ "id": "48-0607",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/607",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](18,244,298,317) Uppsala\n\n![text](20,357,974,591) Upsala Domkyrkos jordegods. Registra prædiorum Ecclesiæ Upsalensis per diversos curatos conscripta. Ann. 1503-1509. Fol. G 6 (Riksarkivet).\n\n![page_number](703,806,875,879) 909 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0113",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](664,47,870,112) L.25:2f:8.\n\n![text](56,230,933,363) [Z e t t e r v a l l, Ida Anna Charlotta, f. Lagergren] (1840-1921)\n\n![text](53,407,848,484) Bouppteckning; testamente; div. papper.\n\n![text](694,816,866,888) CL 25"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0410",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](640,54,868,110) L 178:24:40\n\n![text](107,162,703,224) Strindberg, August (1849-1912)\n\n![text](109,277,887,390) TILL DAMASKUS I. Bearb.: Olof Molander 1959/60. Dramaten 1960.\n\n![text](111,448,455,509) (Duplic. pjäsex.)\n\n![page_number](705,804,877,877) 408 45"
+}

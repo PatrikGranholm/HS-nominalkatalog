@@ -1,0 +1,16 @@
+{
+ "id": "06-0008",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](64,133,790,257) [ B r a g, Jonas (1781-1875) prof. i astronomi o. fysik ]\n\n![text](64,314,940,492) Peter Wieselgren: Carolinska Academien Karaktäristiker av lärare vid Lunds universitet p. 352\n\n![text](122,544,273,603) i: X 223"
+}

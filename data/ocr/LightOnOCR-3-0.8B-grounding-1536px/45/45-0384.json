@@ -1,0 +1,16 @@
+{
+ "id": "45-0384",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](681,51,930,164) L 178:24:36 Fol\n\n![text](109,166,724,224) Strindberg, August (1849-1912)\n\n![text](109,277,931,397) STORA LANDSVÄGEN. Ett vandringsdrama med sju stationer. Regiex. Dramaten 1949.\n\n![text](112,451,456,512) (Duplic. pjäsex.)\n\n![page_number](704,804,876,879) 45 382"
+}

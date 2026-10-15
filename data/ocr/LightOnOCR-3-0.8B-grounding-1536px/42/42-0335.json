@@ -1,0 +1,16 @@
+{
+ "id": "42-0335",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](779,23,929,103) x. 960.\n\n![text](27,251,301,320) S j ö f a r t\n\n![text](25,361,892,486) Memoires pour l' etablissement du Trafic et Commerce de Mer en France ..."
+}

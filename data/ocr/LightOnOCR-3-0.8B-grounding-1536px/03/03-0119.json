@@ -1,0 +1,16 @@
+{
+ "id": "03-0119",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,172,494,241) Banér, Gustaf Adam\n\n![text](38,282,672,411) Brev till G.A.Banér, 1647-58.- i: Banérbrev.- = Ep.B. 1."
+}

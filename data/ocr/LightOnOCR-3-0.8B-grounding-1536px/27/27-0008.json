@@ -1,0 +1,16 @@
+{
+ "id": "27-0008",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,246,342,321) Lappland\n\n![text](27,356,968,491) Se: Niurenius, O.P., Lapplandia ... i: Rålamb. 4:0. N:o 39."
+}

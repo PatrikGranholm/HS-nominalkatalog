@@ -1,0 +1,16 @@
+{
+ "id": "21-0090",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](157,192,690,260) Indals socken, Västern.län.\n\n![text](157,304,325,377) F.1.9:5."
+}

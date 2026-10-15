@@ -1,0 +1,16 @@
+{
+ "id": "15-0562",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](790,15,918,83) Hu. 3.\n\n![text](44,168,618,236) G j ö r w e l l , Carl Chr:n\n\n![text](42,284,984,464) Det kongliga Bourbonska huset uti sex ätteta- lor förestäldt- 1807. Renskr. med tillägg och förord af C.C.G-. - Tv.-Fol."
+}

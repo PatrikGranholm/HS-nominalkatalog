@@ -1,0 +1,16 @@
+{
+ "id": "06-0117",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](728,27,914,91) L.24:2 b.\n\n![text](35,247,935,369) Brannius, Fredrik Wilhelm (1780-1845) stadsläkare, lektor\n\n![text](37,417,997,540) Jag vakar et par timmar...Den 13 jan.1818. 8:0. 1 bl."
+}

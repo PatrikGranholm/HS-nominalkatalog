@@ -1,0 +1,16 @@
+{
+ "id": "12-0608",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](637,0,975,195) SgKB:SMIRNOFF 99/87:18,8\n\n![text](55,62,512,197) [Siri von ESSEN]\n\n![text](62,274,825,512) Joton Siri von Essens vstad i Helsingfors\n\n![text](64,511,201,609) (+ Ka"
+}

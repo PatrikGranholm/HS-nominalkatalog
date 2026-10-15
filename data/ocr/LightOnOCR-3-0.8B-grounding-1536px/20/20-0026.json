@@ -1,0 +1,16 @@
+{
+ "id": "20-0026",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,16,942,90) S. 43 a.\n\n![text](39,181,396,250) Hoffman, G\n\n![text](38,294,942,480) Architectonisk Fremstilling af den Kongelige Börsbyggnning i Kjöbenhavn ... tillegnet ... Carl XV:e.-"
+}

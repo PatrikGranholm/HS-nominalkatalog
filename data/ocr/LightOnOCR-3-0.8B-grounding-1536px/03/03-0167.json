@@ -1,0 +1,16 @@
+{
+ "id": "03-0167",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/167",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](46,195,580,260) B a r c h i u s , Nicolaus\n\n![text](47,310,964,431) Oratio inauguralis de munere et officio episcopalis 1732. - Afskr.\n\n![text](227,480,760,545) = Rålamb. s. Fol., nr.142."
+}

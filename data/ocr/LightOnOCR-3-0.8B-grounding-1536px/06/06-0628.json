@@ -1,0 +1,16 @@
+{
+ "id": "06-0628",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,176,453,242) Broussin, du\n\n![text](37,284,961,414) Se: Bachaumont et Chapelle; Lettre á Merss.du Broussin... - Vu. 28."
+}

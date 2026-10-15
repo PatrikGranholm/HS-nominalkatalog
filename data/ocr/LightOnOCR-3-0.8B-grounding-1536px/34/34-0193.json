@@ -1,0 +1,16 @@
+{
+ "id": "34-0193",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/193",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](624,62,944,129) Vp 11d:1963/64:14\n\n![text](87,174,628,287) Oreglia, Giacomo (1924- it.förf.\n\n![text](88,348,883,404) Arlecchinos äventyr. La commedia dell'arte.\n\n![text](90,539,911,619) Pjäshäfte Dramaten spelåret 1963/64. [Dupl.]"
+}

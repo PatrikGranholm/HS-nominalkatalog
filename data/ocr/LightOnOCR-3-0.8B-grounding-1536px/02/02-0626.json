@@ -1,0 +1,16 @@
+{
+ "id": "02-0626",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/626",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,17,924,86) F.b.6.\n\n![text](44,193,581,262) Aschaneus, Martin\n\n![text](48,301,946,497) Investigatio antiquitatis. Wäcktiga kyrkiosaker, testamenta, jordabreff och hussaker. - Orig."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0930",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/930",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](36,84,920,160) [Axelsson (Tott), Ivar (1420-87) riddare]\n\n![text](35,207,496,269) Ahnlund, Nils, excerpter.\n\n![text](90,321,297,381) i: L 69:111"
+}

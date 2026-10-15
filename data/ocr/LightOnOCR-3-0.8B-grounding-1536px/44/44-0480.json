@@ -1,0 +1,16 @@
+{
+ "id": "44-0480",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](25,249,383,316) Stockholm\n\n![text](27,364,335,431) Kungl. Teatern.\n\n![text](66,467,990,598) Se: Reglemente för vårdaren af Comedie- och Operaklädmagasinet ... T. 25.\n\n![text](716,791,888,869) 44 477"
+}

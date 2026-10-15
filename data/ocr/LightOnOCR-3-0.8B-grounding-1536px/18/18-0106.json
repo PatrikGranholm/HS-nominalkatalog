@@ -1,0 +1,16 @@
+{
+ "id": "18-0106",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,155,437,231) [Hambraeus]\n\n![text](38,274,881,394) Berättelse om de katolskes tilltag mot H-1652. -\n\n![text](161,418,614,491) = Rålamb. Fol., nr. 74."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0088",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,114,484,180) [H o l m, Sophia Lovisa]\n\n![text](38,224,894,290) Bonde, Claes (1664-1726) landshövding, riksråd\n\n![text](40,342,967,513) Anhållan om resepass för kaptenskan Anna Catharina Stuk och hennes dotter Sophia Lovisa Holm samt fru Malin Hansdotter 1718\n\n![text](97,574,392,630) i: Autografaml."
+}

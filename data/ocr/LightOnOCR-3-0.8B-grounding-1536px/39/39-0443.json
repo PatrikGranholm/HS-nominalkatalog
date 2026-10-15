@@ -1,0 +1,16 @@
+{
+ "id": "39-0443",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](472,61,966,128) i:Ep.R.9:6:Rördam,V.Bil.\n\n![text](40,227,987,299) R ö r d a m, Valdemar (1872- da.förf.\n\n![text](39,343,924,414) De to somre av V-R- [Dikt.] 5 bl.fol.1914."
+}

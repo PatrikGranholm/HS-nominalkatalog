@@ -1,0 +1,16 @@
+{
+ "id": "46-0430",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](22,229,451,306) [S ö d e r k ö p i n g]\n\n![text](20,382,966,500) Se: Collijn, I., Samlingar till svensk boktryckeri-historia.\n\n![text](314,498,505,561) U 387:18:5\n\n![page_number](701,803,874,883) 46 428"
+}

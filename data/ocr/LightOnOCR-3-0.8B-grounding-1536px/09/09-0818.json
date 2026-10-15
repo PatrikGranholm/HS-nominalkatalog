@@ -1,0 +1,16 @@
+{
+ "id": "09-0818",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/818",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](37,201,577,274) Devienne, Francois\n\n![text](40,306,961,503) Coupletter utur \"Nunnorna\" av D- (spelad i Stockholm 1794 o. följ.) med underlagda svenska ord.\n\n![text](205,487,942,560) i: Tonstycken, Samling = S. 180."
+}

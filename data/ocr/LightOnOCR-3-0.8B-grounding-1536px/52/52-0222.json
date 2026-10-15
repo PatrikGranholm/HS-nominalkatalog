@@ -1,0 +1,16 @@
+{
+ "id": "52-0222",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](155,188,649,269) Åkers socken, Sthlms län.\n\n![text](157,307,444,377) Se: Österåker.\n\n![text](155,414,608,497) Åkers socken, Upps. län.\n\n![text](156,538,463,604) Se: Västeråker.\n\n![page_number](700,814,868,887) 222 25"
+}

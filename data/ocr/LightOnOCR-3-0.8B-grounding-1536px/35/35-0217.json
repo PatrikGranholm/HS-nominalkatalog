@@ -1,0 +1,16 @@
+{
+ "id": "35-0217",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.79,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](531,56,860,122) Vp11e:1998/99:22\n\n![text](101,236,552,407) Paulin, Anders & Celander, Johan (1958- )\n\n![text](100,572,918,751) Romeo och Julia fritt \"speedad\" efter Shakespeare och Hagberg för Soppteatern. 1996\n\n![text](99,764,982,837) Pjäshäfte Stockholms Stadsteater. (Duplic.)\n\n![image](459,839,530,954) black circular stamp with vertical white line"
+}

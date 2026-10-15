@@ -1,0 +1,16 @@
+{
+ "id": "19-0331",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](772,46,916,118) L 28:9\n\n![text](55,217,916,287) Hellström, Erik Gustaf (1882–1953)\n\n![text](58,333,943,516) Slutet och början. Manuskript. (Ej tr.såsom självständig roman, men ingår som del i Den gången.) 1 pf. 4:0. S.1–327."
+}

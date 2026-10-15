@@ -1,0 +1,16 @@
+{
+ "id": "01-0374",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](37,165,896,242) [A f z e l i u s, Lars Pëter] (1779-1847).\n\n![text](37,284,960,411) Se: Afzelius, A.A., Verser ... vid prosten L-P- A- och Tullia Bruns bröllop ... 1811.\n\n![text](118,454,897,610) 1: [Liedzén, S.M.]: Brev till ... m.m. Ep. L. 26."
+}

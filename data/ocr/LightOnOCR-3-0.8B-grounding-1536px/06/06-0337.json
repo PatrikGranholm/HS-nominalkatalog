@@ -1,0 +1,16 @@
+{
+ "id": "06-0337",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](60,104,842,172) [B r e m e r, Frederika (1801–1865) förf.]\n\n![text](57,279,733,392) E k, Emy, Excerpter och anteckningar i: L 147:21–22"
+}

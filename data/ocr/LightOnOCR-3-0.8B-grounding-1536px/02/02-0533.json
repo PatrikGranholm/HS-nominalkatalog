@@ -1,0 +1,16 @@
+{
+ "id": "02-0533",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](30,121,603,192) [A r o s e l, Johan, fältväbel]\n\n![text](29,233,920,309) Creutz, Gustaf (1683-1746) överste, landshövding\n\n![text](27,354,768,418) Resepass för fältväbel Johan Arosel 1727\n\n![text](82,470,379,527) i: Autografsaml."
+}

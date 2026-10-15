@@ -1,0 +1,16 @@
+{
+ "id": "30-0448",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](646,42,820,103) L 95:2:23\n\n![text](47,124,894,242) Martinson, Helga Maria (Moa), f. Swartz förf:a (1890-1964)\n\n![text](47,295,571,356) Mor gifter sig. Sthlm 1936.\n\n![text](47,413,612,466) Med kommentar av Moa Martinson"
+}

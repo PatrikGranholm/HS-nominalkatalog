@@ -1,0 +1,16 @@
+{
+ "id": "21-0713",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header_image](864,15,953,218) logo \"Biogr. Sv. Pts.\"\n\n![text](35,211,566,274) Josephson, Ludvig Oskar\n\n![text](37,381,935,444) Maria Westberg. Fol. 1 bl. hs.+1 bl. tidningsurkl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0526",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/526",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](764,38,899,99) L 87:31\n\n![text](25,148,862,211) B e n d a, Georg Anton (1722-1795) tonsättare\n\n![text](25,293,993,467) Pygmalion. Ein Monodrama von J. J. Rousseau... für das Clavier ausgezogen von Georg Benda. Leipzig 1780 [Avskr.]"
+}

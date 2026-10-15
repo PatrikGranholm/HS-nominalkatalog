@@ -1,0 +1,16 @@
+{
+ "id": "50-0157",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](22,244,521,312) Wennæsius, Erik\n\n![text](24,354,757,427) Se: B. 61 (avskr. av E. Wennæsius).\n\n![page_number](705,801,880,880) 951 05"
+}

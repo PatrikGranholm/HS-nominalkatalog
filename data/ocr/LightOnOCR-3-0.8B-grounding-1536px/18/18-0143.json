@@ -1,0 +1,16 @@
+{
+ "id": "18-0143",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](161,202,346,266) Hammarby.\n\n![text](160,314,918,487) Mantalslängd över Hammarby och Fresta socknar.\n\n![text](159,539,546,608) F.b.3. sid.165-167."
+}

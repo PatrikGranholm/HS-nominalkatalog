@@ -1,0 +1,16 @@
+{
+ "id": "36-0355",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](764,24,953,103) I. p. 28.\n\n![text](25,242,872,317) Pontin, Magnus (1623-91), Biskop\n\n![text](27,360,994,540) Undervisning om thet som framdeles vara mig ... nödigt till efterrättelse angående mitt lefverne, min kallelse ... 1680. Afskr. 4:0."
+}

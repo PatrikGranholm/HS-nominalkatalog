@@ -1,0 +1,16 @@
+{
+ "id": "06-0109",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](44,196,800,320) B r a n d t, Georg (1694-1768) bergsråd, led. av Vet. Akad.\n\n![text](46,373,916,550) Copia af Doct: Georg Brantz Manuscript uti Chymien. I samma häfte: Urban Hjärne, En ganska liten berglychta. Avskrifter. 1 vol. 8:o.\n\n![text](99,598,233,658) L 70:60"
+}

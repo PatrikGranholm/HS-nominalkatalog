@@ -1,0 +1,16 @@
+{
+ "id": "01-0342",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/342",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](799,27,964,92) I.h. 18.\n\n![text](48,191,562,256) Aerenius, Halvard\n\n![text](47,293,964,421) De meritis domini Michaelis Hisingi, mercatoris insignis Holmiensis... 1749. Orig. 4:0."
+}

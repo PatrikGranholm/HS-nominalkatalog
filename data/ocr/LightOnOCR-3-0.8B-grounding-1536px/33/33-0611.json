@@ -1,0 +1,16 @@
+{
+ "id": "33-0611",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](26,246,222,319) O e d i p\n\n![text](29,356,844,428) i Athen. Lyrisk tragedi i 3 akter. 38 s.\n\n![text](111,477,968,603) i: Recueil de pieces de theatre, soit operas, tragedies ... 4:0. Vp. 4."
+}

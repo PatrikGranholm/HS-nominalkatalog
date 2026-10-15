@@ -1,0 +1,16 @@
+{
+ "id": "20-0117",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](772,14,942,90) *B. 419.\n\n![text](38,150,659,222) Holmbergsson, Johan\n\n![text](38,260,942,329) Föreläsningar över missgärningsbalken.1829.-"
+}

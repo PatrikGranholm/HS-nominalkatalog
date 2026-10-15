@@ -1,0 +1,16 @@
+{
+ "id": "09-0717",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](601,34,904,104) Vp 11e:1980/81:2\n\n![text](44,142,477,209) Delaney, Shelagh\n\n![text](46,260,379,317) EN DOFT AV HONUNG.\n\n![text](44,431,972,497) Pjäshäfte Stockholms Stadsteater spelåret 1980/81.\n\n![text](44,484,216,554) [Duplic.]"
+}

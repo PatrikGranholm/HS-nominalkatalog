@@ -1,0 +1,16 @@
+{
+ "id": "50-0584",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/584",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](779,13,946,86) Vt. 108.\n\n![text](25,241,542,303) Wiebe, Johan Diedrik\n\n![text](24,351,799,475) Minnesstod uprest den 26 October 1772. (Stenstil till hertig Carls ära.)\n\n![page_number](709,800,883,874) 785 05"
+}

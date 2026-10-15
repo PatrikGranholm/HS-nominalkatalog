@@ -1,0 +1,16 @@
+{
+ "id": "42-0648",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](781,19,946,103) $\\times$ D. 632.\n\n![text](24,247,394,314) Skytte, Joh.\n\n![text](25,357,909,480) Epistolæ J. Skytte ad. R. Cancell. A. Oxenstierna."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0215",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](48,163,481,248) [ D r e f f l i n g ]\n\n![text](46,286,883,471) Se: Edelstein, G.: Slägten D-s härkomst. - i: Lilljenberg[Lillienbergiana] 1. = I.l. 12."
+}

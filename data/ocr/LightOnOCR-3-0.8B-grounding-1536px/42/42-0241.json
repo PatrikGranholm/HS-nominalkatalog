@@ -1,0 +1,16 @@
+{
+ "id": "42-0241",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](748,58,887,127) L 96:19\n\n![text](42,143,751,269) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](42,287,828,363) Slottsfinal. Roman. [Tr. 1950]\n\n![text](47,420,200,476) 622 blad\n\n![text](44,536,236,591) Manuskript"
+}

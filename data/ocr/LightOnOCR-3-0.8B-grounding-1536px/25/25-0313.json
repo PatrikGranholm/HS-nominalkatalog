@@ -1,0 +1,16 @@
+{
+ "id": "25-0313",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,77,225,140) Köln\n\n![text](51,188,514,250) Ahnlund, Nils, excerpter.\n\n![text](107,296,296,361) i: L 69:60"
+}

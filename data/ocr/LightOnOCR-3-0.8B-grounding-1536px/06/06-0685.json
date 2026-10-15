@@ -1,0 +1,16 @@
+{
+ "id": "06-0685",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/685",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](40,137,881,254) Brunius, Carl Georg (1792-1869) prof. i grek., konsthistoriker\n\n![text](40,306,840,377) Resepass för Charles Emil Löfvenskjöld 1832\n\n![text](96,426,392,481) i: Autografsaml."
+}

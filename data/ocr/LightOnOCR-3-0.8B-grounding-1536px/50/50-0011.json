@@ -1,0 +1,16 @@
+{
+ "id": "50-0011",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](22,249,379,320) V e c k o b l a d\n\n![text](27,364,818,430) Stockholms weckoblad, utg. av P. Momma.\n\n![text](64,439,990,631) Se: [Momma, P.], utdrag af protokollet, hål- lit uti ... Cantzli collegio 18 dec. 1744 ... Engestr. B.II.2.20.(N:o 26).\n\n![text](707,799,880,875) 010 05"
+}

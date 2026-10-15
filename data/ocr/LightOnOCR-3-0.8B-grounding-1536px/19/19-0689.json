@@ -1,0 +1,16 @@
+{
+ "id": "19-0689",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/689",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,140,975,207) H j ä l p k o m m i t t é n för Finlands invalider\n\n![text](27,286,640,348) Se Elof Ericssons samling. LA 4:6"
+}

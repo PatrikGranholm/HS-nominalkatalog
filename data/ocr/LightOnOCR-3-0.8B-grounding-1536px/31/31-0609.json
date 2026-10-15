@@ -1,0 +1,16 @@
+{
+ "id": "31-0609",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](531,87,821,156) L 178a Tillägg\n\n![text](85,171,920,293) M o l a n d e r , Olof (1892-1966) regissör, förf., fil dr\n\n![text](87,344,495,403) Se: Molander, Harald\n\n![text](147,454,494,522) i: L 178a Tillägg"
+}

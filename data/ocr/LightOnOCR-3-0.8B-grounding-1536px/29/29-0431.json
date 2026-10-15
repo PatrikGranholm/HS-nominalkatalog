@@ -1,0 +1,16 @@
+{
+ "id": "29-0431",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](803,19,972,109) ×A. 690.\n\n![text](27,247,606,317) Lütkenan, Thimotheus\n\n![text](25,352,950,492) Predigt um 14 Sonntage Trinitatis ... 4 sept. 1729."
+}

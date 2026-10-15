@@ -1,0 +1,16 @@
+{
+ "id": "16-0627",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](787,22,936,90) S. 214.\n\n![text](40,172,432,240) Gustaf, Prins\n\n![text](38,270,962,518) Marsch, komponerad af H. K. H. Hertigen af Upland för Kongl. 1:a och 2:dra Lif Grenadier Regementena. Partitur för militärorkester.- 1 tunnt häfte, 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0033",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,257,300,320) Sachsen\n\n![text](27,359,968,487) Se: Hiort, J., Beskrivning över bergverken i Sachsen. x. 435."
+}

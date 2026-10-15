@@ -1,0 +1,16 @@
+{
+ "id": "40-0181",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](749,31,867,94) J 10:3\n\n![text](140,229,957,346) S a m k v ä m för kvinnor från olika yrkesområden (\"Tolfterna\")\n\n![text](140,402,805,460) Protokollsböcker, 15 st., 1892-1964."
+}

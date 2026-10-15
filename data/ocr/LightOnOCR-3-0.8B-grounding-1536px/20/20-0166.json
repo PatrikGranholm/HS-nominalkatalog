@@ -1,0 +1,16 @@
+{
+ "id": "20-0166",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](794,15,944,92) Vp. 98.\n\n![text](40,201,642,264) Holtei, Karl Edward von\n\n![text](40,316,964,554) Far och son eller Den ena för den andra. Commedie vauderville i 2 akter. (Musiken ur \"die Wiener in Berlin\".) Öfvers. af C.Wildner( Enl.andra C.A.F.Berggren). - Fol. 60 s."
+}

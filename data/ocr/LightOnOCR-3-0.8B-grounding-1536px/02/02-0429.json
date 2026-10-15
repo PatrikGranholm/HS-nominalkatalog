@@ -1,0 +1,16 @@
+{
+ "id": "02-0429",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](809,17,895,79) Va 2\n\n![text](112,157,504,212) Aristoteles\n\n![text](112,241,924,647) Aristotelis Ethicorum Libri X etc. [Förmodl. böhmisk handskrift från 1400-talet, innehållande bl.a. Aristoteles, Platon, div. teologiska skrifter, Cicero, Persius, Horatius, Terentius samt 1 tryck: Historia Friderici ... magni.]. 496 blad, papper. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0125",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,264,181,329) Plan\n\n![text](29,404,927,531) de la route de Paris à Lille, par Senlis ... (Stephens 31). (Olim M. 308).\n\n![text](151,574,661,644) Överflyttad till kartavd."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0112",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](838,25,992,107) U. 143.\n\n![title](24,249,710,319) Kungl. biblioteket\n\n![text](26,371,951,607) Förteckning på Likpredikningar, som finnas på det Kongl. Bibliotheket i Stockholm inbundne, uppsatt af Nicol. Rabenius d. 27 Febr. 1757. 1 vol. folio."
+}

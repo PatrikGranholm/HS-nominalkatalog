@@ -1,0 +1,16 @@
+{
+ "id": "02-0729",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header_image](744,19,927,179) handwritten annotation \"Vf 6a\"\n\n![text](79,267,472,336) Asplund, Karl\n\n![text](79,381,959,506) Dikter, 1918–21, tryckta i Hjältarna, 1919, Daphne 1921 o. i Vers från väster.1.1922."
+}

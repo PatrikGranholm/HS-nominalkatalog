@@ -1,0 +1,16 @@
+{
+ "id": "17-0164",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,161,396,225) Gårdrätt\n\n![text](44,274,372,341) Se: Hirdskrå ...\n\n![text](207,357,614,424) = Engestr. B.IX.2.3."
+}

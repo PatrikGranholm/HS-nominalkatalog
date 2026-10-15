@@ -1,0 +1,16 @@
+{
+ "id": "51-0480",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](155,197,667,267) Värsås socken, Skarab.län.\n\n![text](155,306,446,383) F.h.9. avd.48.\n\n![text](156,424,566,494) F.h.9. \" [II]:20b.\n\n![page_number](696,801,870,881) 62b LS"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0760",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/760",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,199,748,269) Benzelsjerna, Gustaf\n\n![text](49,311,949,442) Se: [ De la Gardie, M.G. ], Handlingar rörande M- G- D- saml. af G- B- . Afskr. 4:0."
+}

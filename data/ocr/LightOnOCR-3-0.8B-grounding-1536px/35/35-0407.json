@@ -1,0 +1,16 @@
+{
+ "id": "35-0407",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](748,51,943,124) L 119:1-30\n\n![text](44,148,826,281) Petander, Karl Timoteus (1883-1974) folkhögskolerektor\n\n![text](42,324,862,625) 1-4 Dagböcker 1904-1911 5-27 Anteckningsböcker 28 Papper rörande Järfälla kommun 29 Papper rörande Jakobsbergs folkhögskola 30 Biographica rörande David Petander\n\n![text](42,830,174,907) 1975/34"
+}

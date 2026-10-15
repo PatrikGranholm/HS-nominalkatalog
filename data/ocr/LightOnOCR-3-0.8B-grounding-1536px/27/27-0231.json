@@ -1,0 +1,16 @@
+{
+ "id": "27-0231",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](26,250,444,316) Leijell, Adam\n\n![text](27,361,925,487) Den tappre och älskande Gustaf Wasa. Öfvers. från tyskan.\n\n![text](273,534,679,598) Rålamb. Fol. N:o 30."
+}

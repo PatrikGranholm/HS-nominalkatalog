@@ -1,0 +1,16 @@
+{
+ "id": "38-0082",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,210,731,276) R i d d a r d i k t e r på plattyska\n\n![text](44,331,527,387) Se: Plattyska riddardikter"
+}

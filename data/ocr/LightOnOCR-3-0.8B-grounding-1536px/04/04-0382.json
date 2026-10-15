@@ -1,0 +1,16 @@
+{
+ "id": "04-0382",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,29,946,94) B.479.\n\n![text](46,199,604,266) B e r l i n g , Carl Gustaf\n\n![text](44,314,968,493) Handlingar i revisionssaken emellan hovkamre- raren Carl Gustaf Berling o. avlidne handels- mannen La Roses arvingar.- 1770-talet."
+}

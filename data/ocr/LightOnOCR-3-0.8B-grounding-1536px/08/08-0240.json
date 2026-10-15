@@ -1,0 +1,16 @@
+{
+ "id": "08-0240",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](48,234,568,307) Colling, Lars Johan\n\n![text](49,346,997,472) Föreläsningar över Rättegångsbalken. Kollegie-anteckningar av C.B.Lunell. 1783.\n\n![text](153,522,968,590) i: Lunell, C.B., Anteckningar i juridik.\n\n![text](669,622,826,706) B 269 g"
+}

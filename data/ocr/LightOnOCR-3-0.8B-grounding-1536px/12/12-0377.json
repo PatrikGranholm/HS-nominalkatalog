@@ -1,0 +1,16 @@
+{
+ "id": "12-0377",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,166,726,240) Envallsson, Carl Magnus\n\n![text](46,284,987,411) Se: Möller, H.F.: Grefven af Walltron eller Subordinationen. Dram. Öfvers. = Vp.116."
+}

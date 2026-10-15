@@ -1,0 +1,16 @@
+{
+ "id": "31-0674",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/674",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](0,206,672,292) + \"Monsieur Frédéric\"\n\n![text](38,398,512,458) Se: Hedlund, Fredrik Julius."
+}

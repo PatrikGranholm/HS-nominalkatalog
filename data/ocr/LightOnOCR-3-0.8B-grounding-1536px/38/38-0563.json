@@ -1,0 +1,16 @@
+{
+ "id": "38-0563",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.03,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](775,17,924,96) U. 248.\n\n![title](27,248,871,320) Rosersbergs bibliotek\n\n![text](29,364,992,662) Catalogue uppå Bibliotek Samlingen vid Rosersbergs lustslott efter böckernas nummer, uti den ordning de tillkommit, och med anteckning enär de bok-samlingen ökadt. Börjad och egenhändigt författad af dess ägare åhr 1801. 1 vol. folio."
+}

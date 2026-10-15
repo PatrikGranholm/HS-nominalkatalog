@@ -1,0 +1,16 @@
+{
+ "id": "22-0030",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](747,101,972,214) Utl. autogr. Ty. Furstl.\n\n![text](81,202,903,329) Julius Friedrich (1588–1635) hertig av Württemberg\n\n![text](81,374,730,434) Blad ur en stambok från 1600-talet."
+}

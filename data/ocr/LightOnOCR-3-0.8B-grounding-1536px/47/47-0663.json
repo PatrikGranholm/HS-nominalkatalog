@@ -1,0 +1,16 @@
+{
+ "id": "47-0663",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/663",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](31,106,447,174) Tore hälsing\n\n![text](31,219,494,284) Ahnlund, Nils, excerpter.\n\n![text](86,333,292,397) i: L 69:151\n\n![page_number](704,801,877,877) 799 47"
+}

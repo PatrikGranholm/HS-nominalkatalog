@@ -1,0 +1,16 @@
+{
+ "id": "02-0007",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](748,27,894,94) Ep.A.9.\n\n![text](33,197,716,257) Anckarheim, Hans Henrik\n\n![text](33,309,875,486) Nio bref till H.H.Anckarheim från Michael Anckarsvärd. Brefven härröra från åren 1790-94. - 1 konvolut, 4:0."
+}

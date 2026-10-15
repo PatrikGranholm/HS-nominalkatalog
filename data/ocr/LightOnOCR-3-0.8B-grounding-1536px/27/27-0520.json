@@ -1,0 +1,16 @@
+{
+ "id": "27-0520",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](659,19,906,100) i: V.s. 143.\n\n![text](25,246,505,314) Levin, C H\n\n![text](27,366,952,548) [Verser av L-.] Till fosterbarnen vid Prins Carls inrättning d. 15 oktober 1879. - Tyrannen s död.-"
+}

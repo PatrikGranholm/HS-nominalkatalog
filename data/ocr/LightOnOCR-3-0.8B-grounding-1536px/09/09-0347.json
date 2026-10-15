@@ -1,0 +1,16 @@
+{
+ "id": "09-0347",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/347",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](718,34,942,103) i: Vt. 128.\n\n![text](44,181,662,250) D a l i u s , Sven Brynolphson\n\n![text](46,296,679,364) Verser öfver sig själf. - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0335",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,21,942,92) U. 291.\n\n![text](42,170,479,239) H a d o r p h , Johan\n\n![text](43,287,998,751) Apographum donationis qua ... Magnus Gabriel De la Gardie ... academiae Upsaliensis et collegio antiquitatum legavit in perpetuum bonam copiam librorum manuscriptorum aut alias rariorum, pertinentium ad antiquitates et historiam, trium regnorum aquilonarium ... Holmiae 1672. Tryck med anteckningar af G.E.Klemming. - 1 Vol. Fol."
+}

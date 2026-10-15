@@ -1,0 +1,16 @@
+{
+ "id": "50-0121",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](772,27,961,101) I. v. 15.\n\n![text](18,237,988,431) [Wellingk, Mauritz (1651-1727), Grefve Riksråd] Rättegången mot W-. Afskr. af G.H.Stråle. 4:0.\n\n![text](712,801,885,877) 021 05"
+}

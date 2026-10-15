@@ -1,0 +1,16 @@
+{
+ "id": "20-0207",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](761,42,988,109) i: Vt. 128.\n\n![text](46,207,381,272) Horn, Balzar\n\n![text](46,317,925,444) Sång öfver B- H- 1789 af Johan Stenhammar. (Tryckt 1807). -"
+}

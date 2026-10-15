@@ -1,0 +1,16 @@
+{
+ "id": "28-0605",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](801,34,927,109) X. 55.\n\n![text](27,252,444,318) Linné, Carl von\n\n![text](28,366,970,490) Anteckningar under C-L-s föreläsningar i Upsala år 1743 om dieten. 1 häfte 4:0."
+}

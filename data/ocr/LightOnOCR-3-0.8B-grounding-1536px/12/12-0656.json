@@ -1,0 +1,16 @@
+{
+ "id": "12-0656",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/656",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,175,841,309) [E u g é n Napoleon Nicolaus (1865-1947)] sv. prins\n\n![text](40,355,955,477) Anna & Ferdinand Boberg, verser till prins Eugéns 50- årsdag 1915\n\n![text](98,482,269,540) i: L 57:4"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0466",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,247,770,319) Petri, Laurentius, Ärkebiskop\n\n![text](31,361,990,431) Skrift om förbudne leder, uppsatt 1571. Latine.\n\n![text](214,469,622,539) Rålamb. Fol. N:o 46."
+}

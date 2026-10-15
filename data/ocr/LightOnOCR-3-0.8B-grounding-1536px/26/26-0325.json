@@ -1,0 +1,16 @@
+{
+ "id": "26-0325",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](22,247,499,321) La I i n , Lars Samuel\n\n![text](24,348,967,492) Se: [Gustaf III]., Divertissement ... 1781, 24 jan ... S. 172."
+}

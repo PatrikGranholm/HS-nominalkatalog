@@ -1,0 +1,16 @@
+{
+ "id": "15-0236",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](98,174,766,293) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](100,346,744,404) \"När som trötta fötter värker ...\".\n\n![text](96,458,860,575) Se: Geijer, E.G., \"Hvad jag skänker prisas väl ...\""
+}

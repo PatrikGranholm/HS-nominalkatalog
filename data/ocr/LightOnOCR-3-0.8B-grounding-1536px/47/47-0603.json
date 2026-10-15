@@ -1,0 +1,16 @@
+{
+ "id": "47-0603",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](46,215,548,284) T o l e f o r s (Kärna sn)\n\n![text](101,335,919,451) Se: Ehrenborg, Johan Daniel, Gårdshandlingar rör. egendomar ...\n\n![text](101,506,363,568) i: L 70:52:3:6\n\n![page_number](703,799,874,872) 209 47"
+}

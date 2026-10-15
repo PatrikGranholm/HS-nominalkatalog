@@ -1,0 +1,16 @@
+{
+ "id": "52-0019",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](690,5,863,68) L 55:25:2\n\n![text](42,171,662,237) Yrkesinspektionen\n\n![text](40,287,999,353) Div. handlingar; föredrag av Kerstin Hesselgren m.m.\n\n![page_number](694,816,868,890) 610 25"
+}

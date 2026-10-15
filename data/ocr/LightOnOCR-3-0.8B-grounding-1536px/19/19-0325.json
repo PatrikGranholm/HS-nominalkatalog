@@ -1,0 +1,16 @@
+{
+ "id": "19-0325",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](791,87,948,148) Vf 115 b\n\n![text](33,199,831,264) H e l l s t r ö m , Erik Gustaf (1882-1953)\n\n![text](33,311,909,431) Hans portfölj. (Titeln ändrad till \"Ung man gör visit\".) Korrektur med rättelser."
+}

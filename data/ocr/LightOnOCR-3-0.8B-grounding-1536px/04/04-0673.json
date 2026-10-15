@@ -1,0 +1,16 @@
+{
+ "id": "04-0673",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/673",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](829,51,936,117) A.75.\n\n![text](38,167,387,234) Birgitta.\n\n![text](39,277,998,457) Regula salvatoris data divinituo ab ore Christi deuotissime sponse sue domine Brigide.- Ital. handskr. från slutet av 1400-t. - 1 Vol. 4:o.\n\n![text](53,541,409,664) Även MfH 274 (neg.) \" 288 (pos.)\n\n![image](464,829,536,948) black circle with vertical white line inside"
+}

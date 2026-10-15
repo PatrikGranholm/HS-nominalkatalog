@@ -1,0 +1,16 @@
+{
+ "id": "05-0413",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](44,172,922,295) [B l o m é r , Nils Olsson, f.1816, d.1852, målare.]\n\n![text](44,357,999,538) Biografiska uppgifter om B- i: Mandelgren,N.M. Samlingar om Svenska konstnärer. Målare. I. 52."
+}

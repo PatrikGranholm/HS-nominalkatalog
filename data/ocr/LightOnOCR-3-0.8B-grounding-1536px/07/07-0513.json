@@ -1,0 +1,16 @@
+{
+ "id": "07-0513",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,115,912,224) Cederström, Anna Margareta (1794-1873) f. von Cederwald\n\n![text](43,284,838,349) Reseperrmission für Jacobina Björkander 1833\n\n![text](98,404,393,459) $\\mathcal{A}$ : Autografaml."
+}

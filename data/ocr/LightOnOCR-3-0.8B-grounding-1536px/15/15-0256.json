@@ -1,0 +1,16 @@
+{
+ "id": "15-0256",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](75,133,799,212) [ Ge i j e r, Erik Gustav (1783-1847)]\n\n![text](111,309,543,377) D a h l g r e n, Lotten\n\n![text](111,456,523,521) Kvinnorna kring Geijer\n\n![text](370,604,541,665) i: L 50:8"
+}

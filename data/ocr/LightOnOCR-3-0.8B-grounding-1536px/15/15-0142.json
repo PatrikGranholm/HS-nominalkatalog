@@ -1,0 +1,16 @@
+{
+ "id": "15-0142",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,161,598,229) Gaslander, Jo G\n\n![text](41,270,970,504) Beskrifning öfver Burseryds, Bosebo och Sandwiks kyrckior. - Orig. Fol. 5 s. i: Tilas, D.: Topogr.saml.öfv.Sverige. - Fol. = M. 22."
+}

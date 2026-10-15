@@ -1,0 +1,16 @@
+{
+ "id": "12-0585",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](57,133,950,202) E s s e n, Georg Didrik (1689-1759) generalmajor\n\n![text](57,247,746,309) Resepass für Fredrich Christian, 1736\n\n![text](116,366,411,420) i: Autografsaml."
+}

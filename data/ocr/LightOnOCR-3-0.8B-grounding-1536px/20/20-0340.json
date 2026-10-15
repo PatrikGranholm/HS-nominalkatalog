@@ -1,0 +1,16 @@
+{
+ "id": "20-0340",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](34,197,554,269) H uph e r s , Abraham\n\n![text](37,303,962,474) Se: Örtebok. Om the växter som mäst förekomma vid sjukdomars botande.- 1 Vol. 8:0. = X. 78."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0616",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](166,202,637,269) Häggeby socken, Ups.län.\n\n![text](166,309,454,380) F.h.2:188-205."
+}

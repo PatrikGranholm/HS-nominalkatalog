@@ -1,0 +1,16 @@
+{
+ "id": "05-0114",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](39,196,372,261) Bjära härad\n\n![text](38,302,981,427) Se: Åsbo, Norra och Södra, Sockenbeskrifning öfver N-a o. S-a samt B. härader.\n\n![text](264,475,734,539) = Engestr. B.VIII.2.36."
+}

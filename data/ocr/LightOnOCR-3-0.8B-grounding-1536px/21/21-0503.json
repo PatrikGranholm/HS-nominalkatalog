@@ -1,0 +1,16 @@
+{
+ "id": "21-0503",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.28,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](59,116,672,197) [Johansson, Johan, bonde]\n\n![text](56,231,950,350) Brauner, Hans eller Johan (1668-1743) hovbibliotekarie, kanslråd\n\n![text](55,404,999,637) Inlaga till hovrätten med yttrande över kommissarie Israel Krooks besvär över domslutet i målet mellan denne och bonden Johan Jphansson i Årby av den 16.11.1734\n\n![text](111,690,409,751) i: Autografsam1.\n\n![image](462,811,534,933) black circular stamp with vertical white line"
+}

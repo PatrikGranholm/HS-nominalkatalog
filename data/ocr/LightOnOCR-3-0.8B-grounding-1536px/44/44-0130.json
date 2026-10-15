@@ -1,0 +1,16 @@
+{
+ "id": "44-0130",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,249,424,324) S t e n b o r g , C\n\n![text](27,364,333,431) Se: \"Eremiten\".\n\n![list](818,348,966,438)\nS. 143.\n\n![text](714,796,887,880) 44 129"
+}

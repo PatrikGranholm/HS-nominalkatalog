@@ -1,0 +1,16 @@
+{
+ "id": "27-0126",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](16,119,357,181) Lazar, Nicolas\n\n![text](16,232,559,293) Se: Altermann, Nathan"
+}

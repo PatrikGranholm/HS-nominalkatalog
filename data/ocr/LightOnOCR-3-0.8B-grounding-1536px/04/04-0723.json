@@ -1,0 +1,16 @@
+{
+ "id": "04-0723",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](812,50,940,119) A. 80.\n\n![title](42,216,640,284) Birgitta Andersdotter\n\n![text](42,333,962,568) Breviarium (fragment) och bönbok. Vadstena-handskrift utskriven 1520 av nunnan Christina Månsdotter på bekostnad av B. Andersdotter. - Perg. 1 Vol. 4:0."
+}

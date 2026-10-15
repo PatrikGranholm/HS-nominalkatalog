@@ -1,0 +1,16 @@
+{
+ "id": "21-0502",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,13,922,84) P. 56.\n\n![text](48,168,921,287) Johansson, Johan (1792-1860) Publicist.\n\n![text](46,317,921,503) Fragment av en uppsats i filosofiska ämnen, särskildt rörande Höijers skrifter. 1856.- Avskrift. - Fol."
+}

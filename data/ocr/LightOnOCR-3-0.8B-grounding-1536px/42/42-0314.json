@@ -1,0 +1,16 @@
+{
+ "id": "42-0314",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](24,122,541,187) [Sjöblom, Jonas, gesäll]\n\n![text](27,234,966,416) Se: Cygnaeus d.ä., Z., Intyg om nattvardsgång, dat.18/5 1792, för \"gesällen... Jonas Sjöblom...\" I: Autografsamlingen: Cygnaeus d.ä., Zachris."
+}

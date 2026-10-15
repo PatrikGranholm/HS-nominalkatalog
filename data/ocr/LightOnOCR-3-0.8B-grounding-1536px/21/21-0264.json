@@ -1,0 +1,16 @@
+{
+ "id": "21-0264",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](692,37,898,96) I j 12:1-49\n\n![text](83,175,855,292) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](83,352,954,811) I j 12:1-13 Dagböcker 1782 - 1829 12:14-26 Kompletterande dagboksanteckningar 12:27-37 Avskrifter och översättningar försedda med personliga anteckningar 12:38-44 Brev från Niclas von Jacobsson 12:45-48 Brev till Niclas von Jacobsson 12:49 Kompletterande anteckningar om personer [som nämns i dagböckerna]\n\n![image](469,829,540,946) black circle with vertical white line"
+}

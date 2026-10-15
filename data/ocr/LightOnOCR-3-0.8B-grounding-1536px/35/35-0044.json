@@ -1,0 +1,16 @@
+{
+ "id": "35-0044",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,248,525,311) Palm, Gustaf Vilhelm\n\n![text](29,363,274,429) En teckning.\n\n![text](112,477,947,604) i: Westman, Ch., Samling av verser ... 1840-t. Vs. 127."
+}

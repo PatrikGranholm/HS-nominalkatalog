@@ -1,0 +1,16 @@
+{
+ "id": "06-0710",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/710",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](672,45,828,98) F d 10 c\n\n![text](46,137,403,190) Bruno, Giordano\n\n![text](46,242,976,481) Jordani Bruni Nolani De triplici minimo et mensura ad trium speculatiuarum scientiarum & multarum actuuarum artium principia libri V. Francofurti 1591.\n\n![text](46,525,977,703) Sammanbunden med samme förf:s De monade numero et figura liber consequens quinque de minimo magno et mensura ... Francofurti 1591.\n\n![image](464,811,535,931) black circular stamp with vertical white stripe"
+}

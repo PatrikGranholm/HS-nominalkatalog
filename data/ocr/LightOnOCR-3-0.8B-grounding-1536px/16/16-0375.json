@@ -1,0 +1,16 @@
+{
+ "id": "16-0375",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/375",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](811,42,960,110) B. 694.\n\n![text](41,181,637,247) Guillaume du Breuil\n\n![text](40,347,983,475) e Stilus parlamanti curie. Från slutet av 1400-talet.- 1 Vol. Fol., grönt skinnbd."
+}

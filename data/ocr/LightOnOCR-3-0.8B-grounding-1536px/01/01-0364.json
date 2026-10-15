@@ -1,0 +1,16 @@
+{
+ "id": "01-0364",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](118,121,977,297) A f z e l i u s, Arvid August (1785-1871) hovpredikant, kontraktsprost, förf.\n\n![text](122,357,535,418) \"Den öfvergifna\", Dikt\n\n![text](121,474,644,532) Se: Afzelius, A.A. Dikter..."
+}

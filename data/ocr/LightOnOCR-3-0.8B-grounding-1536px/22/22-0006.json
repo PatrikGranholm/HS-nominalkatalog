@@ -1,0 +1,16 @@
+{
+ "id": "22-0006",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,15,948,91) A. 246.\n\n![text](44,177,603,254) Judas förrädarens saga\n\n![text](41,295,537,374) Fragment. - 1 bl. perg."
+}

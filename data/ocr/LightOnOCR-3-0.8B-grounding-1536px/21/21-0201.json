@@ -1,0 +1,16 @@
+{
+ "id": "21-0201",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](37,149,246,206) Island\n\n![text](36,294,965,462) Hagen, Ellen, Islänsk medborgaranda samt om festligheterna på Island i juni 1930 då 1000-årsfesten firades.\n\n![text](164,553,337,610) i: L 87:8"
+}

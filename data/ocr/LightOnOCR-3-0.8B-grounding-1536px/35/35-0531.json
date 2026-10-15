@@ -1,0 +1,16 @@
+{
+ "id": "35-0531",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](55,174,785,304) [P e t t e r s s o n, Eric (1831- skomakare )]\n\n![text](55,353,687,421) Prästbetyg för E. Pettersson 1857.\n\n![text](590,477,818,541) i: L 68:20:3"
+}

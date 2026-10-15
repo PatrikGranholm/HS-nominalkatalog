@@ -1,0 +1,16 @@
+{
+ "id": "12-0325",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](51,226,451,287) Engström, Albert\n\n![text](51,394,998,570) Tryckmanus till \"Prof. Wilh. Lundström\" (Strix 1914:10) \" \" 3 bokrecensioner (Strix 1916:51). \"En vårjakt (Förbjuden tid)\".\n\n![text](272,627,563,684) I: Autografsaml."
+}

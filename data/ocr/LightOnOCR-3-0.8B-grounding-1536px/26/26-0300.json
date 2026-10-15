@@ -1,0 +1,16 @@
+{
+ "id": "26-0300",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,234,746,314) Lagerström, M (övers)\n\n![text](27,350,999,427) Se: Horn, J.B., Synopsis metallurgica ... x.604."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0236",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.31,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](153,254,603,324) Osby socken, Krist.län.\n\n![text](151,359,542,437) F.1.9:4 [II] bl.42."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0462",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](740,24,968,103) i: Vf. 159.\n\n![text](27,244,622,431) Nicander, K. A. Napoleon i Moskau. 5 s. 4:0."
+}

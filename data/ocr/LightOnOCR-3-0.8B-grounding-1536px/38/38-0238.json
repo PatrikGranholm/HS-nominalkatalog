@@ -1,0 +1,16 @@
+{
+ "id": "38-0238",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/238",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](757,13,929,106) $\\times$ D. 453.\n\n![text](28,254,427,321) Rimkrönika\n\n![text](29,367,911,494) Lilla rimkrönikan, avskriven av J.T.A. Bure 1602."
+}

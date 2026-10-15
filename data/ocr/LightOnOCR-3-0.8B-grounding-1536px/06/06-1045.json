@@ -1,0 +1,16 @@
+{
+ "id": "06-1045",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1045",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,133,801,198) Bäckström, Lars (1925- förf.\n\n![text](40,247,781,309) Korrektur till arbete om Lindegren 1961.\n\n![text](75,363,712,424) = Erik Lindegrens papper L 105:983"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0400",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](90,81,399,140) Westgöthe, Lars\n\n![text](88,195,905,254) se Realkatalogen: Heraldik (efter D 299)\n\n![text](700,806,872,880) 662 05"
+}

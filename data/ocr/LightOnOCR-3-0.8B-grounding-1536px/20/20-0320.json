@@ -1,0 +1,16 @@
+{
+ "id": "20-0320",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](748,35,938,102) B. 831 a.\n\n![title](35,175,394,240) H o v s t a t e n\n\n![text](37,291,921,521) Riksens ständers secrete utskotts till Hans Kongl. Maj:t aflåtne underdånige skrivelse ang. häfstatswärket.dat.d. junii 1762. - 1 Vol. Fol."
+}

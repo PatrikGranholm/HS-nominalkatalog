@@ -1,0 +1,16 @@
+{
+ "id": "03-0377",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](575,74,877,140) Vp 11e:1983/84:2\n\n![text](55,183,837,252) B e h a n , Brendan (1923-1964) irl. förf.\n\n![text](59,303,207,362) Gisslan.\n\n![text](56,529,985,653) Pjäshäfte Stockholms Stadsteater spelåret 1983/84. [Duplic.]"
+}

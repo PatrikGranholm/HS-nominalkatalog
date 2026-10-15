@@ -1,0 +1,16 @@
+{
+ "id": "13-0311",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](46,168,562,247) [ Fellingsbro ]\n\n![text](46,287,985,524) Se: Bergius, J. & De Besche, W.: Beskrifning till chartan öfver en del af bye- och allmänningsskogarne ...1709 och 1731. - = M. 75."
+}

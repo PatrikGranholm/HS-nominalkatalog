@@ -1,0 +1,16 @@
+{
+ "id": "40-0372",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](86,108,418,168) S a r r i , Olle\n\n![text](87,221,437,280) Se: Marthin, Carl\n\n![text](150,335,537,394) i: Vp11e:1997/98:11"
+}

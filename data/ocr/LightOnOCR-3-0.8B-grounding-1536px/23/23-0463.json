@@ -1,0 +1,16 @@
+{
+ "id": "23-0463",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](798,81,912,161) Vt.69\n\n![text](27,197,481,263) Klein, Carl Ernst\n\n![text](27,311,994,497) Bei dem am 24 sten Januar 1761 begangenen hohen Geburts Feste Seiner Königlichen Hoheit Herrn Gustaf. Fol."
+}

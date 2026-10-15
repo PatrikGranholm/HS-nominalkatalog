@@ -1,0 +1,16 @@
+{
+ "id": "47-0305",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,244,400,318) Th o m æ , Liungo\n\n![text](698,233,870,316) [Övers.]\n\n![text](27,355,659,431) Se: Landslagen på finska. 1601.\n\n![text](837,348,966,431) B. 98.\n\n![text](703,801,875,876) 47 304"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0340",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](46,172,400,240) G e l l i v a r a\n\n![text](48,287,920,524) Gellivare församlings historia. Afskrift. 4:0.,18 s. i: Tilas,D.: Svenska topogr,saml.4.- 4:0. = M. 23."
+}

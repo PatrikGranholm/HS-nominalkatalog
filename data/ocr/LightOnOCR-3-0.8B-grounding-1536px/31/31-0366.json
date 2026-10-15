@@ -1,0 +1,16 @@
+{
+ "id": "31-0366",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![page_number](753,114,840,168) L233\n\n![text](61,340,734,454) Mittag-Leffler, Gösta (1846-1927) matematiker, professor\n\n![text](62,622,874,688) Se innehållsförteckning i relakatalogen."
+}

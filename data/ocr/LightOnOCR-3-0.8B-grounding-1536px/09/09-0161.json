@@ -1,0 +1,16 @@
+{
+ "id": "09-0161",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.38,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](774,52,940,119) I. 14 a.\n\n![text](38,161,698,231) Dahlgren, Fredrik August\n\n![text](39,274,941,401) Anteckningar rörande magistrar promoverade i Upsala åren 1600-1713. - Orig. Fol."
+}

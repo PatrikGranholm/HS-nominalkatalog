@@ -1,0 +1,16 @@
+{
+ "id": "01-0502",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](770,55,959,124) Vo. 21.a.\n\n![text](40,224,901,299) \"Akademiska studier.\"\n\n![text](40,344,983,535) Samling av tillfällighetsverser m.m. härrörande från olika medlemmar av Juvenalorden. En vol. Fol. mörkgrönt klotb."
+}

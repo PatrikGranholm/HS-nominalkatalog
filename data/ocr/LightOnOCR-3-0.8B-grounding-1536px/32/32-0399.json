@@ -1,0 +1,16 @@
+{
+ "id": "32-0399",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,252,587,324) Nerv-sjukdomar\n\n![text](29,367,400,437) Se: Afzelius, P.v.\n\n![text](840,361,949,437) X. 2."
+}

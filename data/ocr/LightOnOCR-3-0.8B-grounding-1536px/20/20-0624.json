@@ -1,0 +1,16 @@
+{
+ "id": "20-0624",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](705,28,909,94) i: L.26:6.\n\n![text](54,220,911,350) [Haeggström, Olof Hugo Zacharias] (1836–1864) v.konsul\n\n![text](53,402,460,466) Sjukdoms-berättelse."
+}

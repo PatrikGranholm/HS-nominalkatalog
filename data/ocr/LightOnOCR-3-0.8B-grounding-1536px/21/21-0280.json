@@ -1,0 +1,16 @@
+{
+ "id": "21-0280",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](681,53,852,115) I j 12:27\n\n![text](90,162,864,279) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](92,340,957,451) Avskrift av provpsalmer av Wallin och Choræus, dat. Skokloster 24 juni 1833. 24 s."
+}

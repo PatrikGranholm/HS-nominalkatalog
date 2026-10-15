@@ -1,0 +1,16 @@
+{
+ "id": "11-0579",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/579",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](20,108,690,171) E k e b l a d, Margareta (1623-1676)\n\n![text](77,277,620,336) Se: Ekeblad, Anna & Margareta"
+}

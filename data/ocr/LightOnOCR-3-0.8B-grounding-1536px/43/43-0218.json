@@ -1,0 +1,16 @@
+{
+ "id": "43-0218",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](22,249,499,319) S o m m a r , Christian\n\n![text](25,362,392,431) Se: Cederfellt, C.\n\n![page_number](703,803,877,883) 43 217"
+}

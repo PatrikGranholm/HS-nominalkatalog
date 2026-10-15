@@ -1,0 +1,16 @@
+{
+ "id": "52-0672",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/672",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](35,24,957,106) 1. J 12:1-9\n\n![text](37,193,840,262) 1881 års män, Föreningen\n\n![text](38,337,835,402) Protokoll (med bilagor). 1-8. 8 vol. fol.\n\n![text](74,427,524,714) 1-2. Maj 1921 - maj 1926  \n3. Maj 1926 - 1930  \n4. 1931 - 1935  \n5. 1936 - 1940  \n6. 1941 - 1945\n\n![footer](38,832,171,909) 1966/87\n\n![text](698,814,868,887) 729 75"
+}

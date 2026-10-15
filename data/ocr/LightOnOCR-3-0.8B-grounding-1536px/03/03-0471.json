@@ -1,0 +1,16 @@
+{
+ "id": "03-0471",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](770,41,979,109) Vf.15:1-7.\n\n![text](37,198,613,266) Bellman, Carl Michael\n\n![text](38,306,979,381) Skrifter. Afskrifna af C.M.Völschow. Tom 1-7."
+}

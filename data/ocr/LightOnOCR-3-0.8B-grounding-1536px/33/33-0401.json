@@ -1,0 +1,16 @@
+{
+ "id": "33-0401",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](133,169,564,227) N y b l o m, Jan Christer\n\n![text](136,267,838,327) 1 diktmanuskript: From afton. En naivitet\n\n![text](253,383,396,439) i: L 180"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0569",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/569",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](44,109,718,174) B r o m a n, Carl (1666-1722) lagman\n\n![text](46,222,885,343) Anhållan om resepass för Anders Olson Norling 1702\n\n![text](104,396,400,451) i: Autografsaml."
+}

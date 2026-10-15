@@ -1,0 +1,16 @@
+{
+ "id": "06-0316",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,55,820,244) BREMER, FREDRIKA (1801–1865) FÖRF,\n\n![text](44,336,775,577) BREV TILL FRUMERIE, CAROLINA 1 ST., 1857\n\n![text](118,642,799,742) i : AUTOGRAFSAMLINGEN\n\n![text](18,906,301,998) (ACC. 2007/77)"
+}

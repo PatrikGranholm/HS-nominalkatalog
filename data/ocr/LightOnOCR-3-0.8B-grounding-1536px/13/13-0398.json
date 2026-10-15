@@ -1,0 +1,16 @@
+{
+ "id": "13-0398",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,167,864,239) F i c k , Johan Eric, professor i Upsala\n\n![text](46,279,992,352) Se:[Lagfarenhet], Collings m.fl. föreläsningar.\n\n![text](188,397,616,467) = Engestr. B.IX.2.27."
+}

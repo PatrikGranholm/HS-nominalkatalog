@@ -1,0 +1,16 @@
+{
+ "id": "02-0401",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](42,207,962,287) Arfwe - och kiöpegods, Kgl.Maj:ts\n\n![text](44,326,957,633) Årliga renthan på kongl. Maj:ts til Sverige vår allern. herres egna afwe- och kiöpegods, liggiandes udi Upsala stigth, hwilka Olof Hansson udi befalning haft hafwer ; hwart gods för sig beskrifwit. Ao 1541. Fol.\n\n![text](230,669,637,737) G 4 b ( Riksarkivet)"
+}

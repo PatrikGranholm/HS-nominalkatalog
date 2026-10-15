@@ -1,0 +1,16 @@
+{
+ "id": "34-0313",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.27,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](825,27,955,106) S. 66.\n\n![text](28,254,546,317) Oudry, Jean Baptiste\n\n![text](27,364,977,600) Discours sur \"La manière d'étudier la couleur\" ... prononcés en l'Académie Roiale de peinture et sculpture de Paris les 7 Juin 1749 et 2 Decembre 1752. Maroquinsb. 4:0.\n\n![image](466,827,538,945) black circular stamp with vertical white stripe"
+}

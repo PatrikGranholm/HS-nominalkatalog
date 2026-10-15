@@ -1,0 +1,16 @@
+{
+ "id": "02-0895",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/895",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](796,64,922,130) A.431.\n\n![text](42,229,439,299) A v h a n d l i n g\n\n![text](44,342,962,469) om det så kallade andeliga ståndet eller kyrkobetjentes rättighet. - Fol. 24 bl."
+}

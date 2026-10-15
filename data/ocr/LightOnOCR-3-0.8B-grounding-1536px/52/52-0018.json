@@ -1,0 +1,16 @@
+{
+ "id": "52-0018",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](718,23,970,100) i: Vt. 128.\n\n![text](0,237,564,322) [Yrjö Koskinen]\n\n![text](3,369,396,431) Verser över honom.\n\n![page_number](700,806,875,884) 810 75"
+}

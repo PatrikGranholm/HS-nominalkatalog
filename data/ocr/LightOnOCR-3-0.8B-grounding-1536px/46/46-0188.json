@@ -1,0 +1,16 @@
+{
+ "id": "46-0188",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,240,828,427) Svensson-Möhlman, Jacob Ägare till handskriften S. 173.\n\n![text](705,801,874,874) 981 97"
+}

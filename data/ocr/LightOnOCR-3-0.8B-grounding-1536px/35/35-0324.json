@@ -1,0 +1,16 @@
+{
+ "id": "35-0324",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](785,27,953,92) F. i. 2.\n\n![text](29,248,835,315) Peringskiöld, Johan Fredrik\n\n![text](31,364,937,483) Platonis Critias Atlanticus, eller samtal om Atlands forna tilstånd ...\n\n![page_number](461,824,537,951) 1"
+}

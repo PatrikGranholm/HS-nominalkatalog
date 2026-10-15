@@ -1,0 +1,16 @@
+{
+ "id": "29-0489",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,251,301,322) Långbro\n\n![list](26,366,953,544)\nD. Nilsses Chesnecopheri begärde sentens om Långebroo [betr. ägotvist med Joh. Messenius] 1612.\n\n![text](212,584,722,658) Engestr. B.I.2.2.(N:o 4)."
+}

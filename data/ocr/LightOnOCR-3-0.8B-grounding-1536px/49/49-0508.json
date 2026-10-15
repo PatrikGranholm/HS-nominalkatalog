@@ -1,0 +1,16 @@
+{
+ "id": "49-0508",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/508",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](694,12,942,96) i: D. 1388.\n\n![text](22,244,418,309) Warnemünde\n\n![text](20,357,903,480) Handlingar angående Svenska tulluppbörden i Warnemünde 1644–48.\n\n![page_number](705,801,877,877) 789 67"
+}

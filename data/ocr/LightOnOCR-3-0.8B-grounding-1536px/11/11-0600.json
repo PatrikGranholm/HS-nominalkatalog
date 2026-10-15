@@ -1,0 +1,16 @@
+{
+ "id": "11-0600",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](55,142,684,212) [E k e c r a n t s, Anders, dräng]\n\n![text](52,253,944,318) Bousquet, Jean Louis (1664-1747) generallöjtnant\n\n![text](54,371,961,484) Anhållan om resepass för drängan Anders Ekecrants och soldaten Petter Berg 1744\n\n![text](111,545,407,599) i: Autografsaml."
+}

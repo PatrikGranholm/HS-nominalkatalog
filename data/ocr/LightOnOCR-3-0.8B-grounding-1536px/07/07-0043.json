@@ -1,0 +1,16 @@
+{
+ "id": "07-0043",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](735,38,922,109) B. 438 a.\n\n![text](46,141,559,211) Calonius, Mathias\n\n![text](42,252,960,388) Föreläsningar över civila processen. Senare Häftet. (4), XV, 236 s. - 4:0, pappbd,grått."
+}

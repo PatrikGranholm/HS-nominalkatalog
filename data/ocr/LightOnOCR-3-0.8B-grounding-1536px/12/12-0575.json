@@ -1,0 +1,16 @@
+{
+ "id": "12-0575",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/575",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](199,202,431,269) Eskilstuna.\n\n![text](200,313,488,384) F.1.5:5. bl.3.\n\n![text](199,424,550,497) F.1.5:6. bl.2,11."
+}

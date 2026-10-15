@@ -1,0 +1,16 @@
+{
+ "id": "31-0437",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](120,120,775,240) M o b e r g, Carl Artur Vilhelm (1898-1973) författare\n\n![text](120,279,866,405) Gåtan. [Novell.] Korre.-avdrag med förf:sed.\n\n![text](196,458,844,529) i: L 113 a (bil. brev till Lindell)"
+}

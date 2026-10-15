@@ -1,0 +1,16 @@
+{
+ "id": "47-0075",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![list](80,127,759,220)\nK. Telegrafstyrelsen\n\n![text](80,240,856,331) Brev till Waldemar Hammenhög, 1 st., 1942\n\n![text](137,354,322,419) ï: L 124:1\n\n![page_number](694,806,866,887) 47 074"
+}

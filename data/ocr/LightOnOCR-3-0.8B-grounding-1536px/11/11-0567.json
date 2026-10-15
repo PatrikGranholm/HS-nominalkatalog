@@ -1,0 +1,16 @@
+{
+ "id": "11-0567",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,132,818,244) E k e b l a d, Johan Andersson ( -1608) häradshövding\n\n![text](38,299,616,362) Kvitto på mottagna pengar, 1603\n\n![text](96,422,392,476) i: Autografsaml."
+}

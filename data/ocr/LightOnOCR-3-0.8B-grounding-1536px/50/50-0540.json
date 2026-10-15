@@ -1,0 +1,16 @@
+{
+ "id": "50-0540",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](657,31,921,94) i: Ep. L 31:15\n\n![text](34,196,974,322) [W i d e g r e n, Maria Matilda Aurora (1863-1938)] pedagog\n\n![text](30,371,936,491) Matilda Widegren och Internationella Foyern. [Av] S.B. 1942.\n\n![text](705,804,876,879) 689 05"
+}

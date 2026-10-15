@@ -1,0 +1,16 @@
+{
+ "id": "22-0600",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,110,914,177) [Carl XIV Johan (1763-1844) sv. konung]\n\n![text](26,224,950,348) Björnstjerna, Magnus Fredrik Ferdinand (1779-1847) generaladjutant, minister\n\n![text](26,401,912,571) Sammandrag över utbetalade gratifikationer och extra utgifter under Kungl. Maj:ts resa år 1821, utbetalade av Björnstjerna\n\n![text](83,632,377,685) i: Autografsaml.\n\n![image](465,809,537,941) circular stamp with vertical black and gray lines"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0115",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](48,222,644,299) [Adelsmatrikel]\n\n![text](44,340,968,463) Matrickel öfver Sveriges rikes ridderskap och adel 1706. Fol.\n\n![text](231,513,777,580) Rålams Saml. Fol. nr. 95."
+}

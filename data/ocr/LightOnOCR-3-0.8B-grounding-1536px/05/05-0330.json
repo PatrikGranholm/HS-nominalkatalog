@@ -1,0 +1,16 @@
+{
+ "id": "05-0330",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](46,171,440,254) [ Blekinge ]\n\n![text](46,293,981,363) Se: Brocman, N.R.: B-s topografiska samlingar.\n\n![text](690,392,844,457) M. 10:7\n\n![text](124,452,961,579) \" Gynther, S.W., Samlingar rörande Blekinge län. 1-7. M 122:1-7\n\n![image](466,831,538,950) black circle with vertical white line inside"
+}

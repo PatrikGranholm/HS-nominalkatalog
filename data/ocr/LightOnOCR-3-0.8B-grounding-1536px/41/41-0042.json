@@ -1,0 +1,16 @@
+{
+ "id": "41-0042",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](761,29,948,107) I. 198 a.\n\n![text](27,254,562,322) S c h l e g e l , Bernhard\n\n![text](27,369,999,490) Personregister till: \"Skandinavien under Unions- tiden af C- G- Styffe. Uppl.2. 1880. 4:o. B."
+}

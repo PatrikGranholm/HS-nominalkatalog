@@ -1,0 +1,16 @@
+{
+ "id": "24-0065",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](837,77,957,146) L 64:3\n\n![text](100,164,808,230) Koch, Martin (1882-1940) författare\n\n![text](103,281,820,343) Kyrkan. Ur: Fromma människor. 152 blad."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0505",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,92,895,152) Vs 171\n\n![text](74,204,784,324) Prostituerade i Stockholm på 1780-talet\n\n![text](75,381,942,440) Se: Wessman, Petter, Samling af wisor ...\n\n![image](464,824,536,943) circular hole with vertical white stripe"
+}

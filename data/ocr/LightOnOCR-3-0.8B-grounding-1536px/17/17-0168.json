@@ -1,0 +1,16 @@
+{
+ "id": "17-0168",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](51,145,603,212) Gårdrätterna.\n\n![text](50,258,625,327) Se: Kreüger, Johan Christian = * B. 311."
+}

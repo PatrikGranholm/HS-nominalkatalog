@@ -1,0 +1,16 @@
+{
+ "id": "03-0205",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](651,79,816,139) Vp11h 22\n\n![text](96,224,851,287) B a r g u m , Johan (1943- ) förf.\n\n![text](96,340,933,461) STARTKAPITALET. Radiopjäs. Rundradion AB, Helsingfors. Masinskrivet pjäshäfte."
+}

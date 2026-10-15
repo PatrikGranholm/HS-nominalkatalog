@@ -1,0 +1,16 @@
+{
+ "id": "23-0363",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](64,207,221,274) K i n a\n\n![text](69,318,600,387) Om China. Defekt. - 4:0.\n\n![text](211,431,618,502) = Engestr. C.XV.1.6."
+}

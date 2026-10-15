@@ -1,0 +1,16 @@
+{
+ "id": "31-0709",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](788,52,981,133) I. m. 23.\n\n![text](31,267,408,337) Morath, Carl\n\n![text](748,277,999,351) Generalmajor\n\n![text](33,384,871,459) Antecknings- och afskriftsbok. Orig. Fol."
+}

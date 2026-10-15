@@ -1,0 +1,16 @@
+{
+ "id": "22-0045",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](764,27,976,94) I j 13:9-14\n\n![text](28,137,846,204) Jungstedt, Kurt (1894-1963) konstnär\n\n![text](27,287,952,463) Kurt Jungstedts efterlämnade papper: dagböcker, manuskript, div. handlingar & biographica.[Se för-teckning i realkat.]"
+}

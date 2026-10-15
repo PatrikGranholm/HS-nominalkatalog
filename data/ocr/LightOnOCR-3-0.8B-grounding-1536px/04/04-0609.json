@@ -1,0 +1,16 @@
+{
+ "id": "04-0609",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](37,127,877,242) Billbergh, Johan Peter af (1776-1850) pres. i Kammarrätten\n\n![text](37,294,912,362) Permissionsintyg för kommissarie Johan Alm 1831\n\n![text](92,412,391,469) i: Autografsaml."
+}

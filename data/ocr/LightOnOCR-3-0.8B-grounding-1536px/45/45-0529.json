@@ -1,0 +1,16 @@
+{
+ "id": "45-0529",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](19,95,861,181) [S t r i n d b e r g, August (1849-1912)]\n\n![text](20,212,838,287) Se: Ulrich, A., Strindbergssamling. 1-4.\n\n![page_number](705,801,877,881) 45 527"
+}

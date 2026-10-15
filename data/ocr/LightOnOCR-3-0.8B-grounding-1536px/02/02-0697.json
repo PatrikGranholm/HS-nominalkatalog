@@ -1,0 +1,16 @@
+{
+ "id": "02-0697",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/697",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](788,25,946,90) Ep. A 18\n\n![text](32,137,719,252) A s k l u n d, Lars Erik Josef (1908-förf.\n\n![text](32,337,960,459) Brev till Erik Asklund (365 brev från 16 brevskrivare)"
+}

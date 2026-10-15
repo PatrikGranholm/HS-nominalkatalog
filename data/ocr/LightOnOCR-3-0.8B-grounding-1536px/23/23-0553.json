@@ -1,0 +1,16 @@
+{
+ "id": "23-0553",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](27,132,203,199) Klipp\n\n![text](83,247,904,361) Se: Ahnlund, N., Excerpter och anteckningar. förteckn. i realkat. 7 portf.\n\n![text](624,413,851,476) L 69:203-209"
+}

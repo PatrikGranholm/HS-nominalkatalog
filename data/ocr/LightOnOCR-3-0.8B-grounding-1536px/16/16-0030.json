@@ -1,0 +1,16 @@
+{
+ "id": "16-0030",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,42,962,107) L.24:2 c.\n\n![text](48,233,964,359) Grafström, Anders Abraham (1790–1870) kyrkoherde\n\n![text](46,407,999,527) Vännen på vägen. Umeå prostgård d.11 mars 1858. 8:0. 2 bl."
+}

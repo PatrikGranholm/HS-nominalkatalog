@@ -1,0 +1,16 @@
+{
+ "id": "35-0542",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.77,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](30,112,447,172) P e v s n e r, Antoine\n\n![text](30,221,353,285) Se: Bonniér, Olle"
+}

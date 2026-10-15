@@ -1,0 +1,16 @@
+{
+ "id": "06-1128",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](811,56,964,122) A. 175.\n\n![title](38,151,233,214) Böner\n\n![text](38,266,998,628) och lectier, hymner m.m. för skilda helgdagar inom kyrkoåret. Handskr. från 1375 skriven av prästen Mathias i Perchtolsdorf utanför Wien och av honom skänkt till Mariakyrkan därstädes; upptar bl.a. även anteckningar av Thomas Eben- dorffer de Hasselbach. - Perg. 1 Vol. Fol."
+}

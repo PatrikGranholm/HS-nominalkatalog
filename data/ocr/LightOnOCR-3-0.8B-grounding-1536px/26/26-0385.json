@@ -1,0 +1,16 @@
+{
+ "id": "26-0385",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](33,224,504,288) Landskapsvapen\n\n![text](36,398,890,457) Insignia et arma ducorum et comitum Regni Sueciae.\n\n![text](255,510,650,572) I: B. 117, fol. 371 ff.\n\n![list](304,618,635,684)\nB. 121, fol. 16$^v$ f."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0192",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](20,237,439,311) Waldt, Georg Am\n\n![text](24,354,288,419) Se: Am Waldt.\n\n![text](707,804,878,879) 49 217"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0180",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](737,16,927,99) Ep. Å. 1.\n\n![text](24,232,564,314) Åberg, Gurlı, g. Ulff\n\n![text](24,348,927,537) Brev till G- Å- från skilda korrespondenter, samt en anteckningsbok förd av henne i Paris sommaren 1870. 1 pf. 4:0.\n\n![page_number](696,814,868,889) 081 25"
+}

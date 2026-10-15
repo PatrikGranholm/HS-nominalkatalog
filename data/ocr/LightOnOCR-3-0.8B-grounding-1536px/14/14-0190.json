@@ -1,0 +1,16 @@
+{
+ "id": "14-0190",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.16,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](772,11,925,141) U. 206, U. 207.\n\n![text](33,135,398,239) [F r e d r i k I]\n\n![text](42,269,986,450) Catalogus librorum Serenissimi ac potentissimi regis Friderici I:mí qui Palatii Regii conservantur.-\n\n![text](285,447,512,516) _________ från 1730.-\n\n![image](464,829,537,948) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0477",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](24,251,746,322) Seminghundra härad\n\n![text](24,366,981,500) Ärfeligen ... bortgifne Gods uti ... S. härad. 1655.\n\n![text](209,530,616,606) Engestr. C.VII.1.18."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0075",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](790,31,940,101) M. 227.\n\n![text](38,177,537,241) Brandel, Genserik\n\n![text](39,290,944,472) Dagbok under resor i Utlandet. Fragment från åren 1802, 1806, 1807-13, 1825, 1828. - Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1033",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1033",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.59,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](753,57,925,118) L.18:11f\n\n![text](40,217,981,341) Bäckström, Per Johan Edvard (1841–1886) skald\n\n![text](39,393,985,570) Bönhörelse. (Från stora ofredens dagar). – 8:0 (5)s. – Egenh.; Ros och törne, Biet. – 8:0 1 bl. – Avskr."
+}

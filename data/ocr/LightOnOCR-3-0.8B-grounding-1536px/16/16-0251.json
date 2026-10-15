@@ -1,0 +1,16 @@
+{
+ "id": "16-0251",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](29,219,424,287) G r o t i u s, Hugo\n\n![text](29,324,931,456) Se: [Duraus, J.], Testimonium für J- D-, maj 1638 ... Engestr. B.I.2.11.(nr 1⁴)."
+}

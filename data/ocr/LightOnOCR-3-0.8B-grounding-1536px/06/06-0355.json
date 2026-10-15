@@ -1,0 +1,16 @@
+{
+ "id": "06-0355",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](748,56,940,150) * B. 744.\n\n![text](38,190,677,257) Breneysen, kansler\n\n![text](40,303,940,594) Disquisitio historica de jure succedendi in regno Sveciae ubi negue modernae reginae neque duci Holsatiae regnum hæreditario jure deberi ostenditur-1720. - Afskrift från 1700-talet."
+}

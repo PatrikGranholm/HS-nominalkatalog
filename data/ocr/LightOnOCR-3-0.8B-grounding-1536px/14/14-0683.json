@@ -1,0 +1,16 @@
+{
+ "id": "14-0683",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/683",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](37,174,437,247) Fångvården\n\n![text](37,292,901,416) Se: Livijn, C.: Plan för ett arbete rörande fång-vården. = B. 521."
+}

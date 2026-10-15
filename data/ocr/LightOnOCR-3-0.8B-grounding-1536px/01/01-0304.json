@@ -1,0 +1,16 @@
+{
+ "id": "01-0304",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](20,220,562,290) Adlersvärd, Johan\n\n![text](20,330,950,464) Ödmukt memorial [till ridderskapet och adeln ang. växelkursen m.m., 1760.]\n\n![text](185,505,738,576) Engestr. B.II.2.32.(nr 14)."
+}

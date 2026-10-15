@@ -1,0 +1,16 @@
+{
+ "id": "21-0684",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/684",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](18,17,224,101) Var. A & B.\n\n![text](31,241,566,306) Josephson, Ludvig Oskar\n\n![text](34,412,833,474) Ett och annat om Fritz Arlberg. Fol. 7+3 bl.\n\n![header](835,10,940,227) Biog. Sn. Pts."
+}

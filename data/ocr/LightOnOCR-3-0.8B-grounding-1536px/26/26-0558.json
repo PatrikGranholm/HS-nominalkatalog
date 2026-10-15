@@ -1,0 +1,16 @@
+{
+ "id": "26-0558",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](24,251,546,319) L a n t t u l l t a x a n\n\n![text](25,357,866,437) Ödmiukt pro memoria [ang. lanttulltaxan].\n\n![text](191,472,764,547) Engestr. B.II.2.32. (N:o 2)."
+}

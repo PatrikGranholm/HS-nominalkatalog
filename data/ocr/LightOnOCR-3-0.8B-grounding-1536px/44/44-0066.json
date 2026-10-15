@@ -1,0 +1,16 @@
+{
+ "id": "44-0066",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,103,537,166) [S t e i n b e c k, John]\n\n![text](22,212,971,451) Österling, Anders Anförande i Sveriges Radio den 25 oktober 1962 [om John Steinbeck som fått årets Nobelpris i litteratur].\n\n![text](82,502,640,573) i: Autografsaml.: Österling\n\n![page_number](701,801,875,877) 44 065"
+}

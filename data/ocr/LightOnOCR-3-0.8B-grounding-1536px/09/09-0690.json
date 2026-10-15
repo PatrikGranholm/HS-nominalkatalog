@@ -1,0 +1,16 @@
+{
+ "id": "09-0690",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/690",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,118,999,244) De la Gardie, Pontus (1520-1585) riksråd, generalfältherre, ståthållare\n\n![text](38,287,264,349) Kvitto, 1581\n\n![text](94,404,391,466) i: Autografsaml."
+}

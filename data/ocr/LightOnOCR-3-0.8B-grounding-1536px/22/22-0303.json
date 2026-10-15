@@ -1,0 +1,16 @@
+{
+ "id": "22-0303",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](90,131,685,204) [Kandelberger, Georg]\n\n![text](88,247,959,367) d'Antivari, Christopher Theodor (1690-1763) ty. kejserlig minister\n\n![text](89,424,611,484) Intyg för Georg Kandelberger\n\n![text](145,540,440,595) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0620",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](18,244,909,321) Upsala stifts matrikel\n\n![text](22,357,964,544) Se: Ståhl, M.L.: Matrikel 1782. I. 150. \" : \" \" 1800. I. 151. \", : \" \" 1811. I. 152.\n\n![text](703,801,875,881) 619 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0751",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/751",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](29,242,464,319) [Mousselens]\n\n![text](29,354,622,432) Se: [De la Gardie, P.]: Notes. I. d. 14."
+}

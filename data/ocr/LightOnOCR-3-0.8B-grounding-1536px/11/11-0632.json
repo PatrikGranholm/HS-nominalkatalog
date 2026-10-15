@@ -1,0 +1,16 @@
+{
+ "id": "11-0632",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/632",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,177,680,249) Ekenberg, Anton Fredrik\n\n![text](42,290,959,462) Verser vid hans bröllop den 7 maj 1811. - i: Verser till och över enskilda. vt.128"
+}

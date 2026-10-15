@@ -1,0 +1,16 @@
+{
+ "id": "22-0280",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](22,202,381,281) Kammarråd\n\n![text](22,306,985,392) Underwisning för camar råd, dat. 29 juli 1594.\n\n![text](85,425,618,505) Engestr. B.I.1.17. (nr 3)."
+}

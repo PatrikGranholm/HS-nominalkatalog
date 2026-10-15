@@ -1,0 +1,16 @@
+{
+ "id": "05-0865",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/865",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,202,374,277) [B o u r b o n ]\n\n![text](40,320,922,444) Se: Tersmeden, P.R.: Les familles Capet...et Bourbon. - 1 Vol. 4:0."
+}

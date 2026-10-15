@@ -1,0 +1,16 @@
+{
+ "id": "22-0222",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](816,27,948,102) X. 35.\n\n![text](22,217,561,290) Kallsten, Stephan\n\n![text](42,336,962,464) Magiska konster, besvärjelseformler.1688.- 1 Vol. Lit.-8:0."
+}

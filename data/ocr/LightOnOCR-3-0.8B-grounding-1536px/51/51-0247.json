@@ -1,0 +1,16 @@
+{
+ "id": "51-0247",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](824,39,929,112) Vu 50\n\n![text](46,101,332,164) Voltaire\n\n![text](46,183,307,251) Samson. Opéra.\n\n![text](46,274,381,334) Avskr. 1 vol. fol.\n\n![text](101,377,459,447) Även MfH 353 (neg.)\n\n![text](698,793,872,871) 51 246"
+}

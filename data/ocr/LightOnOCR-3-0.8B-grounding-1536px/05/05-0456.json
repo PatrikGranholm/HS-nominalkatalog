@@ -1,0 +1,16 @@
+{
+ "id": "05-0456",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,172,898,295) Bodman, Carl Anders (Tullinspektör, d.1856)\n\n![text](44,311,716,377) Se: Orvar Odds saga. - Vö.32.\n\n![text](64,394,918,516) \": Öhlenschläger, A.: Håkan Jarl den rike. Vp. 136.\n\n![text](64,529,879,647) \": Racine, J.: Les plaideurs eller Rätts- sökarne. - Vp. 215."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0378",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/378",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](14,123,712,240) B l o m, Isak Reinhold (1762-1868) ämbetsman, förf.\n\n![text](16,296,590,356) Dikter, 4 bl. [Elstatkopior]\n\n![text](79,414,491,471) i: Autografsamlingen"
+}

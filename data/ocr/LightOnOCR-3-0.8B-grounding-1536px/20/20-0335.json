@@ -1,0 +1,16 @@
+{
+ "id": "20-0335",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,166,740,284) Hugo, Victor Marie (1802-1885) författare\n\n![text](40,317,834,462) Venez, mon enfant! tonsatt av A.F. Lindblad i: L 48:5"
+}

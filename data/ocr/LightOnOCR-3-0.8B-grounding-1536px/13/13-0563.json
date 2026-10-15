@@ -1,0 +1,16 @@
+{
+ "id": "13-0563",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,132,961,244) Fleming, Hans ( -1622) fästningsbyggare, arkitekt, bildhuggare\n\n![text](53,301,929,362) Löfte av Herman Wrangel att betala pengar, 1620\n\n![text](111,417,406,471) i: Autografsaml."
+}

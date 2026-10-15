@@ -1,0 +1,16 @@
+{
+ "id": "08-0401",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](733,27,920,94) U. 287 a.\n\n![text](42,146,477,212) Creutz, G Ph\n\n![text](40,251,961,431) Förteckning på G.F.Creutz' boksamling. Avskr. ur Creutz' bouppteckning under kontroll av förste amanuensen N.Afzelius,1925. - Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0635",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/635",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,114,911,177) B o n d e, Carl (1648-1699) ambassadör, riksråd\n\n![text](41,227,894,342) Underskrift på en skrivelse ang. skattläggning av överstesätet Mustila 1696\n\n![text](98,404,392,458) i: Autografsaml."
+}

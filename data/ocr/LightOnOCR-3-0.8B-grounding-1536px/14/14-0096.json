@@ -1,0 +1,16 @@
+{
+ "id": "14-0096",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](41,142,472,212) [ Frankrike ]\n\n![text](38,261,957,379) Se: Erizzo, N.A.: Relazioni al senato di Venezia: R- di Francia, 21/3 1702. -"
+}

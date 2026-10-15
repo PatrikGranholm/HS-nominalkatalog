@@ -1,0 +1,16 @@
+{
+ "id": "16-0425",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](757,18,1000,90) i: I.e.17 a.\n\n![text](44,157,522,227) Gunther, J G\n\n![text](44,266,881,339) Ritning till Stola matsal [1790-talet ?]."
+}

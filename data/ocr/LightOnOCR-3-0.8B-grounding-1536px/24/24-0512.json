@@ -1,0 +1,16 @@
+{
+ "id": "24-0512",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](746,19,935,147) Biogr.Sv. (Br.)\n\n![text](44,231,317,297) Krok, Anna\n\n![text](45,341,942,412) Axel Krok. [Biografi]. Maskinskr. 4:0. 1 bl.\n\n![text](42,876,196,954) 1961/67"
+}

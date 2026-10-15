@@ -1,0 +1,16 @@
+{
+ "id": "42-0192",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](730,24,904,86) L 95:2:30\n\n![text](38,135,791,252) S i n c l a i r, Upton Beall (1878- ) am. författare\n\n![text](42,314,469,374) Kung Kol. Sthlm 1917.\n\n![text](41,435,605,485) Med kommentar av Moa Martinson"
+}

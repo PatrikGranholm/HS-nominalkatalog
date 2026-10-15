@@ -1,0 +1,16 @@
+{
+ "id": "41-0251",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,247,446,312) Schück, Henrik\n\n![text](29,356,971,484) Se: Klemming, G.E., Brev till H- S- 1880-93. Ep. K. 5: 1-2."
+}

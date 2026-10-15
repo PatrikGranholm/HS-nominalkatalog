@@ -1,0 +1,16 @@
+{
+ "id": "43-0065",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.38,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,19,999,92) i: Vt. 128.\n\n![text](28,242,220,307) Smidt\n\n![text](27,355,924,423) Bröllopsskrift öfver honom och mamsell Berg.\n\n![text](707,803,881,881) 43 064"
+}

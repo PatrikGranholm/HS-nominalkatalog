@@ -1,0 +1,16 @@
+{
+ "id": "05-0443",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](44,162,935,237) B o c k s ä t t e r (Drothems sn, Östergötland)\n\n![text](101,282,327,344) i: L 70:55:5"
+}

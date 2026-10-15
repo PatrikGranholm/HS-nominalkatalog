@@ -1,0 +1,16 @@
+{
+ "id": "33-0096",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](27,244,388,317) Nordqvist\n\n![text](29,359,807,425) Handteckning i Konstnärsgillets album.\n\n![text](92,439,972,509) Se: Stockholm: Konstnärsgillet. S. 49."
+}

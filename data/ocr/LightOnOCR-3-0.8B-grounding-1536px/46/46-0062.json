@@ -1,0 +1,16 @@
+{
+ "id": "46-0062",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](800,18,964,102) $\\times$ A. 616.\n\n![text](27,247,622,314) S v e d e n b o r g , Emanuel\n\n![text](27,357,948,541) Om Guds dyrkan och kärlek ... Af Em. Svedenborg. Af Christ. Johansen öfversatt 1771. 1 vol. fol.\n\n![text](703,801,874,880) L90 9b"
+}

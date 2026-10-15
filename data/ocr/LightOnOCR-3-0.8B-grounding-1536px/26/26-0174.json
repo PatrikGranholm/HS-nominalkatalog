@@ -1,0 +1,16 @@
+{
+ "id": "26-0174",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](614,64,862,120) L 178:24:12b\n\n![text](79,172,635,232) Lagerkvist, Pär (1891-1974)\n\n![text](79,285,983,404) SISTA MÄNSKAN. Ett drama. Bearb. för scenen. Tryckt bok."
+}

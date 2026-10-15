@@ -1,0 +1,16 @@
+{
+ "id": "32-0355",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,242,467,324) Necrologium\n\n![text](29,354,357,434) Se: Cod. A. 144."
+}

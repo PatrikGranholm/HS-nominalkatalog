@@ -1,0 +1,16 @@
+{
+ "id": "28-0548",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/548",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](164,257,737,319) Lindärfva socken, Skarab.län.\n\n![text](162,364,554,438) F.h.9. avd.134,135.\n\n![text](162,474,554,548) F.h.9. avd.[II]:88."
+}

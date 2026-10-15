@@ -1,0 +1,16 @@
+{
+ "id": "40-0020",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](524,36,918,91) NS 1974/98:9 Edfelt\n\n![text](22,125,778,250) S a c h s, Nelly (Leonie) (1891-1970) förf.\n\n![text](22,294,990,597) Und niemand weiss weiter. Auwahl aus der noch ungedruckten Gedichtsammlung \"Und niemand weiss weiter\", 7 s. [Maskinskr., genomslagskop.] Bil. till brev från Nelly Sachs till Johannes och Brita Edfelt 27.3.1953"
+}

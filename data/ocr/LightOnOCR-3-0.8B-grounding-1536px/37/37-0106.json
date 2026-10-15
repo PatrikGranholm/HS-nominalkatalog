@@ -1,0 +1,16 @@
+{
+ "id": "37-0106",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](764,11,892,79) D.499.\n\n![text](35,239,307,302) Q v e r e l a\n\n![text](35,351,999,471) Qverela Svedica. C:a 1558. 91 bl. samt avbruten avskrift. 10 bl.\n\n![text](31,809,178,883) 1903/43"
+}

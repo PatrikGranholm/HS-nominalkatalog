@@ -1,0 +1,16 @@
+{
+ "id": "48-0440",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](801,17,949,84) Vt. 22.\n\n![text](23,234,809,309) [Ulrika Eleonora d.ä.]\n\n![text](24,354,972,477) Spridda tal, vers m.m. till och över drottning Ulrika Eleonora d.ä. 1 konv. fol.\n\n![footer](705,802,877,871) 6Eb 8b"
+}

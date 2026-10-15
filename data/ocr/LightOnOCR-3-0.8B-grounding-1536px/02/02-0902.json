@@ -1,0 +1,16 @@
+{
+ "id": "02-0902",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/902",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,52,929,123) X.85.\n\n![title](44,224,361,288) Avicenna\n\n![text](43,337,972,459) Avicennas Canon, bok 1-5, i latinsk övers. av magister Guirardus Cremonensis in Toledo."
+}

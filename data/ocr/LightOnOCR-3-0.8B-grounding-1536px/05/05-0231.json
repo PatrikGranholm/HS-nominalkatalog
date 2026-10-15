@@ -1,0 +1,16 @@
+{
+ "id": "05-0231",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.34,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](755,27,946,94) Vt. 128:1\n\n![text](44,171,804,250) B i ö r n k l o o , Matthias, riksråd\n\n![text](46,287,861,367) Verser vid hans begrafning 1672. - Fol."
+}

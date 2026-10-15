@@ -1,0 +1,16 @@
+{
+ "id": "17-0309",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.94,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,157,350,229) Gøye, Eline\n\n![text](40,266,920,500) Se: Jordebog paa alt Her Mouritz Ollsøns (Krognos) og Fru Eline Gøyes til Clauxhollum Jorde-Godtz. 1852.- Fol. = K. 83.\n\n![text](351,567,951,772) Utlämnad till danska slaten i arkivbesytet 1929."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0158",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](782,39,938,103) Ep. L 41\n\n![text](24,148,825,264) Lagerkvist, Pär Fabian (1891-1974) förf.\n\n![text](26,379,840,439) Brev från Pär Lagerkvist till div. personer."
+}

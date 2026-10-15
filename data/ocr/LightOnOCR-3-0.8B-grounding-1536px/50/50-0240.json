@@ -1,0 +1,16 @@
+{
+ "id": "50-0240",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,227,259,297) Verona\n\n![text](24,338,981,540) Se: [Venedig]. Corrispondenza coi generali ed impiegati Francesi sotto Alvise Contarino, Capitano di Verona ... 1797. D. 1221.\n\n![text](701,801,872,881) 687 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0057",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,39,959,109) i: X.768.\n\n![text](37,177,529,247) Dionysius Afer.\n\n![text](38,293,631,357) De orbis situ. Rostock,1677."
+}

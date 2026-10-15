@@ -1,0 +1,16 @@
+{
+ "id": "38-0152",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](785,22,950,97) $\\text{D. 910.}$\n\n![text](27,242,628,317) R i k s d a g e n 1719 - 20\n\n![text](27,361,933,484) Konceptanteckningar till yttranden å riddarhuset åren 1719 och 1720."
+}

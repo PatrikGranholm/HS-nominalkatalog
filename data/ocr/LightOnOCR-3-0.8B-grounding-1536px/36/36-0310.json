@@ -1,0 +1,16 @@
+{
+ "id": "36-0310",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](803,25,952,97) X. 555.\n\n![title](24,249,548,316) Polhem, Christoffer\n\n![text](26,354,999,598) Uttydning och förklaring på de ord och termer som i Mechanicen brukas. Jempte en superficiell underrättelse om de nödigaste wettskaper som dit höra. Orig. 1 konv. 4:0."
+}

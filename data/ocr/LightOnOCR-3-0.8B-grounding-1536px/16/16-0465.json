@@ -1,0 +1,16 @@
+{
+ "id": "16-0465",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/465",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](40,172,779,250) [ Gustaf I , resor i Dalarne ]\n\n![text](39,290,985,475) Se: Brandberg, J.: Beskrifning öfwer ... konung Gustav den I:s wandring och wistande i Dahlarne. 1758. Afskr. 4:0. = D. 498."
+}

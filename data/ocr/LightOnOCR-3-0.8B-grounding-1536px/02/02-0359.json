@@ -1,0 +1,16 @@
+{
+ "id": "02-0359",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](64,111,896,236) ( Arckenholtz, Johan (1695-1777) ämbetsman, politiker)\n\n![text](100,312,747,375) Se: Sagu-brott af 1734 års riksdag.\n\n![text](761,368,862,432) D 849"
+}

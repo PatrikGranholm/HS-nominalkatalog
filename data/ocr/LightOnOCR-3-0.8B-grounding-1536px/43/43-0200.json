@@ -1,0 +1,16 @@
+{
+ "id": "43-0200",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,250,991,317) Solander, professor i Upsala\n\n![text](25,364,929,487) Prof. Solanders publique föreläsningar öfver Utsökningsbalken.\n\n![text](88,532,999,767) i: Juridiska manuskripter. Saml. af anteckningar från föreläsningar och kollegier i Upsala från 1700-t. och början af 1800-t *B. 239. [8.]\n\n![text](703,807,872,878) 66L Eb"
+}

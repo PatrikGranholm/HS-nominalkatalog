@@ -1,0 +1,16 @@
+{
+ "id": "13-0900",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/900",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](683,10,929,72) i: V.s. 143.\n\n![text](31,161,954,224) Forsberg, Ulrica Carolina, g. Widström\n\n![text](33,292,999,650) [Verser av F-.] Witterhets-försök i bunden och obunden skrifart. - Kärleken och Anakreon m.fl. dikter.- Försök till en heroide eller Mathilda til Gabriele.- Till mademoisellerna Gjörwell.- Asides död. - Vid läsandet af Wärthers lidande. - Gunman.- Vid min sons död. -\n\n![text](761,750,868,814) m.fl."
+}

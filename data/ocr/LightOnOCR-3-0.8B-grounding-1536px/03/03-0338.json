@@ -1,0 +1,16 @@
+{
+ "id": "03-0338",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,248,740,321) Beckgren, Christian Fredrik\n\n![text](106,368,433,434) Se: Bäckgren, F."
+}

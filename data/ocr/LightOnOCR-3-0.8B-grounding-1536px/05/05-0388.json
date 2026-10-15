@@ -1,0 +1,16 @@
+{
+ "id": "05-0388",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](536,98,843,156) Vp11e:1998/99:4\n\n![text](104,260,333,321) Blom, Maria\n\n![text](103,431,288,488) Rabarbers\n\n![text](100,712,979,806) Pjäshäfte Stockholms Stadsteater. (Duplic.)\n\n![image](475,826,548,943) black circular icon with vertical gray line"
+}

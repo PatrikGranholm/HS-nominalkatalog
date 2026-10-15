@@ -1,0 +1,16 @@
+{
+ "id": "45-0301",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.04,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](569,51,872,119) SgA:Börjesson 13\n\n![text](87,164,594,231) S t r i n d b e r g, August Sg\n\n![text](87,274,720,350) [Midsommar.] Orig.-ms.\n\n![text](87,341,533,394) Pärmtitel: I Löfmarknan.\n\n![text](87,397,569,452) Titelblad: Midsommarresan.\n\n![text](700,798,870,878) 66Z Sb"
+}

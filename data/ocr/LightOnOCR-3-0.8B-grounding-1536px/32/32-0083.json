@@ -1,0 +1,16 @@
+{
+ "id": "32-0083",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](57,112,805,178) [M u r r y, John Middleton (1889- ) ]\n\n![text](53,339,731,454) E k, Emy, Excerpter och anteckningar i: L 147:104"
+}

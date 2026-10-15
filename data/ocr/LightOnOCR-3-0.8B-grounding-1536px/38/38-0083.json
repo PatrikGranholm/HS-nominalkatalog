@@ -1,0 +1,16 @@
+{
+ "id": "38-0083",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](46,88,442,148) Riddarhuset\n\n![text](48,204,381,262) Dess organisation.\n\n![text](48,317,508,379) Ahnlund, Nils, excerpter.\n\n![text](103,431,292,493) i: L 69:99"
+}

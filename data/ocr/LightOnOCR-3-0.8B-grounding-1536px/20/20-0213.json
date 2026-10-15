@@ -1,0 +1,16 @@
+{
+ "id": "20-0213",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](40,192,492,262) [ Horn , Christer ]\n\n![text](41,311,977,432) Instruction och memoriale för K.Rådet C- H- såsom konungens gouverneur 1663.- 4:o.(Afskr.)\n\n![text](262,462,694,527) = Engestr. B.II.1.14."
+}

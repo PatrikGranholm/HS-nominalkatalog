@@ -1,0 +1,16 @@
+{
+ "id": "30-0165",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](640,31,951,106) Vp. 164 a: 1-2.\n\n![text](29,252,566,319) Malmquist, Sandro\n\n![text](31,368,972,546) Teckningar till Rune Carlstens regi-exemplar av Aug. Strindbergs Lycko-Pers resa vid uppförandet för skolteatern på Oscarsteatern."
+}

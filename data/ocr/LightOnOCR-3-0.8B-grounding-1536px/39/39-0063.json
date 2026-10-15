@@ -1,0 +1,16 @@
+{
+ "id": "39-0063",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,251,929,319) R u d e b e c k , Paul, häradshöfding\n\n![text](27,364,948,545) Se: Rudebeck, Peter, Antikviteter i Småland.- Bref från E. Dahlberg till Paul och Peter R- . Engestr. B.VIII.2.7."
+}

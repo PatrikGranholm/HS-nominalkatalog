@@ -1,0 +1,16 @@
+{
+ "id": "48-0538",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/538",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](18,248,297,316) Uniform\n\n![text](22,361,992,484) Se: Lilliemarck; Samling av Svenska arméns uniformer. 1787. Engestr. C.XIX.8.17.\n\n![page_number](701,803,874,881) 48 537"
+}

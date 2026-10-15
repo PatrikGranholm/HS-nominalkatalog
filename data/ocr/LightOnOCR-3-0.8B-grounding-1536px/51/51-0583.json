@@ -1,0 +1,16 @@
+{
+ "id": "51-0583",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](161,197,472,262) Växjö domkyrka.\n\n![text](162,312,531,376) Gravinskriptioner.\n\n![text](162,425,471,491) F.b.2. sid.7 v.\n\n![page_number](701,799,874,872) 582 15"
+}

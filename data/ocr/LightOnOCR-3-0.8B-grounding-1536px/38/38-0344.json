@@ -1,0 +1,16 @@
+{
+ "id": "38-0344",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](779,58,946,137) D. 1263.\n\n![text](29,277,788,346) R o d e r i c u s T o l e t a n u s\n\n![text](28,392,927,572) Roderici Toletani Cronica regum Ispaniæ. Continuato a Benedicto Morer de Torlla usque ad annum 1459. 1 vol. folio."
+}

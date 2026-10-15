@@ -1,0 +1,16 @@
+{
+ "id": "23-0044",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](794,11,942,82) B. 569.\n\n![text](40,203,396,269) Karlshamn\n\n![text](41,319,902,446) Carlshamns stadz wid riksdagen insinuerade enskylta beswär A:o 1723.- Fol."
+}

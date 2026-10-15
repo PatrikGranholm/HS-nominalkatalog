@@ -1,0 +1,16 @@
+{
+ "id": "16-0308",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](696,37,999,106) I.m. 21: nr 21.\n\n![text](44,174,941,254) Gråå, Gabriel , borgmästare i Uhleå.\n\n![text](42,295,966,424) Brev om Messenii porträtt och grav, d.31 mars 1703. - Orig.\n\n![text](244,448,879,519) _______ Afskrift.- = I.m. 20: nr 21."
+}

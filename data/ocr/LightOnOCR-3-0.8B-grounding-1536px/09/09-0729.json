@@ -1,0 +1,16 @@
+{
+ "id": "09-0729",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/729",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](777,51,944,127) Vp. 171.\n\n![text](48,171,583,237) Delavigne, Casimir\n\n![text](48,282,911,468) Marino Faliero. Tragedie i 5 akter. Försök till öfvers. (på prosa). (Ej den af Remmer 1842 utgifna öfvers. på vers.). - Fol."
+}

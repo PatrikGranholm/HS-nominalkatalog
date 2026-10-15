@@ -1,0 +1,16 @@
+{
+ "id": "08-0587",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/587",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](772,10,942,82) Ep.C. 6.\n\n![text](40,179,683,244) Crusell, Bernhard Henrik\n\n![text](38,289,943,413) Brev till Bernhard Henrik C- från div. personer. - 1 Vol. 4:0."
+}

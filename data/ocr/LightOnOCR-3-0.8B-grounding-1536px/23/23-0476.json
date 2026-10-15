@@ -1,0 +1,16 @@
+{
+ "id": "23-0476",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/476",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](740,87,946,154) U.20: 1-2.\n\n![text](29,249,666,318) Klemming, Gustaf Edvard\n\n![text](30,377,987,444) Bibliografiska anteckningar. I-II.-2 portf. fol."
+}

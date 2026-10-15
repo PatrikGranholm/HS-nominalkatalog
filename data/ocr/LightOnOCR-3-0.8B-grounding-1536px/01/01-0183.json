@@ -1,0 +1,16 @@
+{
+ "id": "01-0183",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](821,38,967,103) I.a. 1.\n\n![text](51,240,785,307) [ Adlercreutz, Carl Johan]\n\n![text](48,358,965,672) Personalier uppläste i Riddaholmskyrkan den 18 April 1816 [vid generallöjtn. greve Carl Johan Adlercreutz' begrafning, jämte verser samt bref med anledning af dödsfallet. Avskr. och orig.] 4:0."
+}

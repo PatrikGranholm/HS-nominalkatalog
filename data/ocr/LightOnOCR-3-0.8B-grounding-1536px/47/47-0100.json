@@ -1,0 +1,16 @@
+{
+ "id": "47-0100",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](131,103,527,162) Teologiskt samlingsband\n\n![text](131,211,424,270) Tyskland 1400-tal\n\n![text](130,318,424,556) Innehåller bl.a.: Johannes Herolt Sermones Exempla\n\n![text](725,90,946,169) Huseby 21 [A]\n\n![text](709,801,881,871) 660 47\n\n![image](464,830,537,949) circular hole with vertical line through center"
+}

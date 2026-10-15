@@ -1,0 +1,16 @@
+{
+ "id": "12-0134",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](38,138,600,207) Emporagrius, Erik\n\n![text](40,252,983,431) Disputatio publ. de quibusdam physicae praecogniti...resp. Svenone Benedicti Tranandro... 1641. -\n\n![text](185,425,998,544) i: Odhelius, E.: Anteckningsbok 1636-42. - = I.o.2."
+}

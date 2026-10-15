@@ -1,0 +1,16 @@
+{
+ "id": "42-0303",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,242,446,312) Sjöberg, Erik\n\n![text](27,352,972,481) Handlingar till E-S-s (skalden Vitalis) biografi. Orig. 4:0."
+}

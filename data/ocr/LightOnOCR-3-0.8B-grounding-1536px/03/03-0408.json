@@ -1,0 +1,16 @@
+{
+ "id": "03-0408",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](779,31,946,101) I.b. 10.\n\n![text](46,203,500,272) Bellman, Adolph\n\n![text](46,317,889,441) Utkast till en lefvernesbeskrifning öfver C.M.Bellman, m.m. - 1 Vol. Fol.\n\n![text](777,424,929,499) 1907/66"
+}

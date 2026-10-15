@@ -1,0 +1,16 @@
+{
+ "id": "12-0018",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](842,46,950,118) S. 2.\n\n![text](48,166,401,232) E l e r s , Johan\n\n![text](48,274,948,460) Catalogue uppå Svenska Kongelige och Adelige personers graverade portraiter, författad på 1750-talet. - Orig. 1 bd. Fol."
+}

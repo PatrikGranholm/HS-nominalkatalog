@@ -1,0 +1,16 @@
+{
+ "id": "08-0086",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](44,166,292,242) [Cleve]\n\n![text](42,282,986,407) Se: Cleve, J.F.: Stantafla öfver ätten Alopaeus och...finska ätten Cleve.1848."
+}

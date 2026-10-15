@@ -1,0 +1,16 @@
+{
+ "id": "02-0222",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](833,56,946,124) Vf.55\n\n![text](40,227,535,296) Annevelle, Julie\n\n![text](42,342,572,406) Brev till Fredrika Bremer.\n\n![text](207,448,942,575) i: Bremer,Fr.: Utkast,excerpter, anteckningar."
+}

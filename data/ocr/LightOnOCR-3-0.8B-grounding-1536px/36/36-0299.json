@@ -1,0 +1,16 @@
+{
+ "id": "36-0299",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](803,27,952,106) X. 706.\n\n![text](25,252,547,320) Polhem, Christopher\n\n![text](25,357,911,440) Uppsatser om mått, mål och vigt. Orig. 4:0."
+}

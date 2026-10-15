@@ -1,0 +1,16 @@
+{
+ "id": "04-0397",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](48,127,812,247) Berndtsson, Bernhard (1729-1804) bergshauptman\n\n![text](49,299,520,362) Genealogiska anteckningar\n\n![text](105,416,404,474) i: Autografsaml."
+}

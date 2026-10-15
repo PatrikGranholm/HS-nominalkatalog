@@ -1,0 +1,16 @@
+{
+ "id": "30-0212",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,247,218,314) Malmö\n\n![text](27,362,990,541) Eriks av Pommern privilegiebrev för Malmö stads borgmästare 1429 att \"gulld och forgylt bäre\". Vidim. avskr. 1815.\n\n![text](212,587,780,657) Engestr. B.III.2.19.(N:o 9)."
+}

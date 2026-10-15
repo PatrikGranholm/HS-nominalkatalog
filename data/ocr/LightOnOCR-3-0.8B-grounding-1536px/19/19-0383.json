@@ -1,0 +1,16 @@
+{
+ "id": "19-0383",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,26,946,92) I. 101.\n\n![text](46,162,664,227) H e n e l , Andreas Jochim von\n\n![text](46,274,988,398) Det anno 1729 florerande Sverige. Leipzig. Interfol. ex. med rättelser och tillägg.- 4:0."
+}

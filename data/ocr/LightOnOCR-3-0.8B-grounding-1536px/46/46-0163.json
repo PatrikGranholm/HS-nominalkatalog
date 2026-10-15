@@ -1,0 +1,16 @@
+{
+ "id": "46-0163",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](25,244,627,309) Svenska Teatern\n\n![text](27,356,990,479) Se: Handlingar rörande medlemmar af S- T-. Fol. T. 6.\n\n![text](701,801,872,879) 46 161"
+}

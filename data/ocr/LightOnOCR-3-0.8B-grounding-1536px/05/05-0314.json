@@ -1,0 +1,16 @@
+{
+ "id": "05-0314",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](49,232,531,299) Blanck, Erik Anton\n\n![text](49,343,920,469) Ms (del av) till radioföredrag om Fredrika Bremer. 1948.\n\n![text](70,521,952,702) Bil.t.: Linder E., Brev till Klara Johanson, i: L 2:7."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0372",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](120,98,242,161) Guigo,\n\n![text](120,211,634,269) kartusianordens 5:e prior\n\n![text](120,325,736,436) De vita solitaria under namnet Bernhard de Clairvaux\n\n![text](120,485,440,556) i: Huseby 13 [A]"
+}

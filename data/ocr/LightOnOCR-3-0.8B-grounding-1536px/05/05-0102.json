@@ -1,0 +1,16 @@
+{
+ "id": "05-0102",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](798,53,964,119) I.b. 44.\n\n![text](42,164,540,232) B j u r s t e n , Herman\n\n![text](42,280,985,404) Brev, anteckningar, utkast m.m., jämte ett antal papper berörande Bjursten och hans verksamhet.\n\n![list](512,401,798,461)\n- 1 konv. Fol."
+}

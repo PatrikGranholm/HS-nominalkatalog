@@ -1,0 +1,16 @@
+{
+ "id": "31-0471",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](740,113,930,173) L 113:5:11\n\n![text](48,223,851,343) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](51,405,516,519) Otrons artiklar. Läsnng i blandade ämnen.\n\n![text](53,572,387,640) (2 bl.), bl. 5-90.\n\n![text](49,690,927,811) Maskinskr. med handskrivna ändringar. Tryckms. (tr. 1973).\n\n![text](51,857,187,930) 1973/75"
+}

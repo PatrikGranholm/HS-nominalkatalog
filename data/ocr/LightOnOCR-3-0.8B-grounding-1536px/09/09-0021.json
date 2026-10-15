@@ -1,0 +1,16 @@
+{
+ "id": "09-0021",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,141,705,209) Dahl, Johan, Överdirektör\n\n![text](37,259,978,548) Se: Schultz, D.: Handlingar i revisionssaken emellan D. Schultz o. H. Schylman samt J. Ekerman såsom exekutorer av J. Dahls testamente av den 31 juli 1762-1760-talet.- = * B. 489."
+}

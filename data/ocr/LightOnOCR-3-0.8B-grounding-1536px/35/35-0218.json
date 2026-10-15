@@ -1,0 +1,16 @@
+{
+ "id": "35-0218",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](798,17,951,106) X. 432.\n\n![text](24,247,994,486) Paulin, Gustave (chef för brandväsendet i Paris.) Théorie sur les incendies. Från slutet av 1830-talet. 1 vol. fol."
+}

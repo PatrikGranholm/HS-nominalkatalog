@@ -1,0 +1,16 @@
+{
+ "id": "02-0233",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](17,17,1000,90) 2. H.10c:42-61\n\n![text](39,246,535,311) Anrep, Johan Gabriel\n\n![text](43,357,533,425) Gabriel Anreps papper...\n\n![text](79,442,858,564) 50-57. Diverse genealogiska samlingar. 58-61. Diverse handlingar.\n\n![image](466,806,538,930) black circular hole with vertical gray line through center"
+}

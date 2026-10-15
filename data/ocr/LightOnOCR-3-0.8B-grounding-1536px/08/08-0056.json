@@ -1,0 +1,16 @@
+{
+ "id": "08-0056",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](538,51,869,121) Vp 11d:1994/95:3\n\n![text](64,172,295,236) Claus, Hugo\n\n![text](67,281,827,342) GILLES OCH NATTEN. Övers.: Per Holmer\n\n![text](68,508,603,576) [Duplic. pjäsex. Dramaten]"
+}

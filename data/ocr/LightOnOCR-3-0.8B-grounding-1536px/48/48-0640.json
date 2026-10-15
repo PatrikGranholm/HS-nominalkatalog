@@ -1,0 +1,16 @@
+{
+ "id": "48-0640",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](22,184,750,257) Upsala universitet\n\n![text](27,297,999,651) Se: Ekstrand, C.H.: Professorer. 1-2. I. 17. \" : \" : Professores. I. 18. \" : Fallén, C.F. : Academiska inrättningar i Upsala och Lund 1787. 0. 21. \" : Boding, D., : Catal. dissertationum. Rålamb. Fol. N:o 66.\n\n![text](709,801,879,874) 629 87"
+}

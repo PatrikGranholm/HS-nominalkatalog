@@ -1,0 +1,16 @@
+{
+ "id": "12-0259",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](777,42,946,109) I.s. 26.\n\n![text](39,183,622,250) Engeström, Lars von\n\n![text](40,297,966,421) Anteckningar rörande lagmannen Johan Simming- sköld (1748-96). - Orig. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0361",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](790,67,938,133) S. 231.\n\n![text](40,171,575,236) Cecconi, Alessandro\n\n![text](38,286,983,529) Ariette Noue Romane. Även denna titel: Scelte di arie a voce sola di diversi Autori, raccolta da C. Med basso continuo. Sista stycket tvåstämmigt. - Orig. av C. 1 Vol. Fol."
+}

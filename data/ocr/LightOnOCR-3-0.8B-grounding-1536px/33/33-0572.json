@@ -1,0 +1,16 @@
+{
+ "id": "33-0572",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/572",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](559,18,911,101) i: V.s. 142:1:29.\n\n![text](27,247,362,316) O d e l , Anders\n\n![text](27,364,498,424) Malcolm Sinclairs visa."
+}

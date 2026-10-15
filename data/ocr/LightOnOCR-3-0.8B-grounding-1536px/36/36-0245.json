@@ -1,0 +1,16 @@
+{
+ "id": "36-0245",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](805,29,953,103) X. 557.\n\n![text](25,247,546,311) Polhem, Christoffer\n\n![text](25,361,968,540) Discours emellan Mechaniquen och Chymien om naturens väsende. Avskrift från 1700-t. 1 vol. 4:0."
+}

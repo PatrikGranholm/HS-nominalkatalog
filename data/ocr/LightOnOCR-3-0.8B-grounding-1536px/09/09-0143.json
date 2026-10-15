@@ -1,0 +1,16 @@
+{
+ "id": "09-0143",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,57,911,124) M 171 a 11\n\n![text](81,188,842,313) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](87,376,786,435) Anteckningar om kartor, karteditioner."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0411",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](720,44,877,116) R 34:168\n\n![text](16,149,727,227) [ N y b o m, Johan (1815-1889), förf.]\n\n![text](50,272,837,396) Warburg, Karl (1852-1918) Föreläsning vid Göteborgs högskola år 1890"
+}

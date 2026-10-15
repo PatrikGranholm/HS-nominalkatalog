@@ -1,0 +1,16 @@
+{
+ "id": "04-0172",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](63,161,696,275) B e r g m a n, Bo Hjalmar (1869-1967) förf.\n\n![text](63,337,949,398) Nornorna (originalmanus omfattande 12 handskr. blad)\n\n![text](218,454,476,572) i: acc. 1987/10 [L]"
+}

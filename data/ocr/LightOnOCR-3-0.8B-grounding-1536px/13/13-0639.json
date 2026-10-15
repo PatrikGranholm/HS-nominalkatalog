@@ -1,0 +1,16 @@
+{
+ "id": "13-0639",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](211,257,661,324) Flo socken, Skarab.län.\n\n![text](211,363,518,437) F.h.9. avd.124.\n\n![text](211,479,600,554) F.h.9. \" [II]:56."
+}

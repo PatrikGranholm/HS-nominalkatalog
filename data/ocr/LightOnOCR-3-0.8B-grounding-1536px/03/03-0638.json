@@ -1,0 +1,16 @@
+{
+ "id": "03-0638",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/638",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](42,232,653,301) Benzelius, Erik d.y.\n\n![text](44,346,998,412) Se: Benzelius, E. d.ä.: Brefväxling med lärde..\n\n![text](246,458,674,527) = Engestr. C.VI.1.10."
+}

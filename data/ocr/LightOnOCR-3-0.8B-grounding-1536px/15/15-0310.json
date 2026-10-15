@@ -1,0 +1,16 @@
+{
+ "id": "15-0310",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](794,30,961,98) Vt. 129.\n\n![text](43,162,575,232) [ Geisler, Tobias ]\n\n![text](41,280,982,460) Fahlu grufwas beskrifning uti underdålig lyckönskan till H. K. M. Ulrica Eleonora ... åhr 1790. - Orig. ? 1 häfte, 4:0."
+}

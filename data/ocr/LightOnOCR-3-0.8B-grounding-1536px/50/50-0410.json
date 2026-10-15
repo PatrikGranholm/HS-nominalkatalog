@@ -1,0 +1,16 @@
+{
+ "id": "50-0410",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,111,690,177) [Westling, Daniel, syssloman]\n\n![text](20,224,984,347) Friesendorff, Fredrik von (1707-1770) rikskanslråd, pres. i lagkommissionen\n\n![text](23,398,968,574) Inlaga till kungl. hovrätten med meddelande om infordran av sysslomannen Daniel Westlings berättelse om den Behmiska saken, 1751\n\n![text](79,634,374,687) i: Autografsaml.\n\n![text](701,801,874,874) 60b 05"
+}

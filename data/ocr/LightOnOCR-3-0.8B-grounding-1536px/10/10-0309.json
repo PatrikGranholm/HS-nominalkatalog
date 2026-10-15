@@ -1,0 +1,16 @@
+{
+ "id": "10-0309",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,134,892,248) D ü b e n, Carl Wilhelm von (1724-1790) envoyé, hovkansler, pres. i kammarrev.\n\n![text](25,301,987,479) Anhållan om resepass för sig, kammartjänaren Peter Normelin, löparen Jean Baptiste Raimond och lakejerna Johan Ruda och Eric Lindberg, 1762\n\n![text](81,536,375,590) i: Autografsaml."
+}

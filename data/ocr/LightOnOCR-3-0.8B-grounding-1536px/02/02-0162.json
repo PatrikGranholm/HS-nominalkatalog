@@ -1,0 +1,16 @@
+{
+ "id": "02-0162",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](29,234,668,307) Angerstein, Johan Fr-n\n\n![text](30,347,972,476) Se: Receptbok för hästar och menniskor samlade 1769-1789. x. 77"
+}

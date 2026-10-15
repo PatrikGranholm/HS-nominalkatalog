@@ -1,0 +1,16 @@
+{
+ "id": "05-0843",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/843",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](211,257,762,324) Botkyrka socken, Sthlms län.\n\n![text](209,361,477,434) F.h.6. avå.4.\n\n![text](211,479,377,548) F.1.9:2."
+}

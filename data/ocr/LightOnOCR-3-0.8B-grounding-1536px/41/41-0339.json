@@ -1,0 +1,16 @@
+{
+ "id": "41-0339",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](31,132,981,242) Schaef fer, Johan Jakob (1666-1731) överstekommendant, adlad Ehrensvärd\n\n![text](34,307,538,364) Se: Ehrensvärd, Johan Jakob"
+}

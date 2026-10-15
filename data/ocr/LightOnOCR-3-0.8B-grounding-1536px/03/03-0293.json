@@ -1,0 +1,16 @@
+{
+ "id": "03-0293",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](646,47,946,117) Vp 11e:1964/65:1\n\n![text](53,129,950,196) Baum, Vicki (1888-1960) österr.-amer. förf:a\n\n![text](56,250,389,305) Se: Colette. GIGI."
+}

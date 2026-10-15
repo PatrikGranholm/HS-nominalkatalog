@@ -1,0 +1,16 @@
+{
+ "id": "21-0631",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](29,114,240,170) J o r d a r\n\n![text](29,227,472,284) Stadens tidigare jordar.\n\n![text](29,342,490,401) Ahnlund, Nils, excerpter.\n\n![text](83,457,272,517) i: L 69:41"
+}

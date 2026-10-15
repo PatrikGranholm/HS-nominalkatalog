@@ -1,0 +1,16 @@
+{
+ "id": "16-0112",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](600,40,903,106) Vp 11e:1986/87:8\n\n![text](64,157,440,217) Gredeby, Nils\n\n![text](61,268,992,389) METAMORFOS ! Ett berättarprogram för barn från 5 år baserat på episoder ur Ovidius' Metamorfoser.\n\n![text](62,440,992,565) Pjäshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0501",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](162,251,714,331) Skeppsås socken, Österg.län.\n\n![text](161,366,450,441) F.h.7. avd.73."
+}

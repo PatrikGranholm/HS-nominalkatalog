@@ -1,0 +1,16 @@
+{
+ "id": "07-0384",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.17,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](709,35,955,102) i: X. 215:1.\n\n![title](38,167,474,236) Cecil , William\n\n![text](37,282,981,640) Lärdommar som tiena till hela Menskliga Lefwernets rättesnöre. Genom then Wälborne Herre Herr William Cécill, Friherre till Bürghlei, Riddare och Engelska Rikets Skattmästare, sinom Högtälskade Son till bästa utkastet, på Engelska skrefven och sedan öfwersatt på Swenska."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0020",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](57,113,914,235) [S c h i l l e r, Harald Torsten Viking (1898-litt.-hist.)\n\n![text](55,429,727,541) E k, Emy, Excerpter och anteckningar i: L 147:132"
+}

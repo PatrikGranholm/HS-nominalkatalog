@@ -1,0 +1,16 @@
+{
+ "id": "04-0182",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,136,746,255) [Bergman, Bo Hjalmar (1869-1967)] förf.\n\n![text](38,367,968,493) Asplund, Karl, [Bo Bergman] Minnestal i Sällskapet Idun; - Bo Bergman. Människan och diktaren [1970]\n\n![text](187,602,395,657) i: L 111:18"
+}

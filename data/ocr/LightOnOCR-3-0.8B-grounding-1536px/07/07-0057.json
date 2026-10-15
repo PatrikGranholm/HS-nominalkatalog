@@ -1,0 +1,16 @@
+{
+ "id": "07-0057",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](57,114,935,180) C a m é e n, Sveno Benedicti (1667-1729) biskop\n\n![text](57,229,784,293) Reseintyg för Maria Kiönichsdotter 1705\n\n![text](114,350,412,406) i: Autografsaml."
+}

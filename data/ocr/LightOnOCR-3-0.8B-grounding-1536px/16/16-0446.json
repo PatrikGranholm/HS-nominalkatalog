@@ -1,0 +1,16 @@
+{
+ "id": "16-0446",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,211,320,279) Gustaf I\n\n![text](27,332,494,391) Gustaf I:s hovartiklar.\n\n![text](129,442,455,504) Se: Hovartiklar."
+}

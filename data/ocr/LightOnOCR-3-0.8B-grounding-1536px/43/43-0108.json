@@ -1,0 +1,16 @@
+{
+ "id": "43-0108",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,231,388,300) [S n e l l, Johann]\n\n![text](755,240,961,297) boktryckare\n\n![text](35,378,996,497) Se: Collijn, I., Samlingar till Lübecks boktryckeri- historia. [Jfr. realkat.]\n\n![text](642,494,833,555) U 387:42:3\n\n![text](701,805,870,884) 43 101"
+}

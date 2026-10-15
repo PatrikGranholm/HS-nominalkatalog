@@ -1,0 +1,16 @@
+{
+ "id": "34-0172",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](748,31,952,96) i: L.26:6.\n\n![text](28,217,909,349) [d’O r c h i m o n t, Carl Ferdinand Johan] (1830–1894) sekreterare\n\n![text](44,397,972,584) Hufvud-Bok för C.d’Orchimonts sterbhus’ egen- domar under förvaltning af Hj. Eklundh 1878. [m.m.]"
+}

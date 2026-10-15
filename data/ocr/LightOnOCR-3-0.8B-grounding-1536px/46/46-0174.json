@@ -1,0 +1,16 @@
+{
+ "id": "46-0174",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,96,476,157) Svensson, Anders\n\n![text](96,202,585,267) Se: Ödell, Anders Svensson\n\n![page_number](705,802,879,883) 46 172"
+}

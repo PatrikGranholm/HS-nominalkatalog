@@ -1,0 +1,16 @@
+{
+ "id": "14-0559",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](40,183,870,258) [Funck, Beata, g. Mannerheim (1713-1785)]\n\n![text](40,366,335,425) Testamente 1775.\n\n![text](96,481,302,541) i: L 70:1:5"
+}

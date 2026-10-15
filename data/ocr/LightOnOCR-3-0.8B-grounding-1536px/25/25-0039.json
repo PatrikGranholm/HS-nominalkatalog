@@ -1,0 +1,16 @@
+{
+ "id": "25-0039",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](44,133,640,202) Kullerstad (Mogata sn)\n\n![text](47,251,880,428) Avräkningsböcker för Gustaf Otto Funcks egen- domar Björsäter (Drothems sn) och Kullerstad (Mogata sn).\n\n![text](103,481,385,543) i: L 70:51:2, 4"
+}

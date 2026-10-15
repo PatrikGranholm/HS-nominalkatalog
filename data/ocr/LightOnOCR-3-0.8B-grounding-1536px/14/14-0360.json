@@ -1,0 +1,16 @@
+{
+ "id": "14-0360",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.17,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](200,237,674,314) Fryele socken, Jönk. län.\n\n![text](200,351,368,431) F.1.9:4."
+}

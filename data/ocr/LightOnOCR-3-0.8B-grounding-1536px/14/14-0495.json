@@ -1,0 +1,16 @@
+{
+ "id": "14-0495",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](37,167,475,244) Fröling, M. S.\n\n![text](38,281,396,354) Se: = * A 454, 3."
+}

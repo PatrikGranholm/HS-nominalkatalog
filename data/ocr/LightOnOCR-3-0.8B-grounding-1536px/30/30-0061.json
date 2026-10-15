@@ -1,0 +1,16 @@
+{
+ "id": "30-0061",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,251,425,319) Magnus, Claus\n\n![text](29,361,974,488) Ärkje biskoppen mäster Oluf Swinfots bref till konung Gustaf den 1:ste, 1 maj 1554 (?).\n\n![text](172,529,724,601) Engestr. B.IV.1.7.(N:o 15)."
+}

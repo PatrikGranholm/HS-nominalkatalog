@@ -1,0 +1,16 @@
+{
+ "id": "22-0365",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,164,296,231) Carl IX.\n\n![text](51,277,624,431) Rimkrönika. Afskr. - = Rålamb. 4:0., nr. 133."
+}

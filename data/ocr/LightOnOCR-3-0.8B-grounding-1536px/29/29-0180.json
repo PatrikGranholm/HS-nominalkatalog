@@ -1,0 +1,16 @@
+{
+ "id": "29-0180",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,252,601,318) Ludvigsson, Rasmus\n\n![text](27,367,967,489) Cronika. Om Swerigis rijkes ... huffwudh stadh Stockholm ... 1581. Afskr. 1 bl. fol.\n\n![text](109,532,983,656) i: Peringskiöld, J.: Monum.Sveo-Goth. 10,4. i: F.h. 10."
+}

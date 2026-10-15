@@ -1,0 +1,16 @@
+{
+ "id": "28-0649",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/649",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](29,237,346,302) Lissabon\n\n![text](31,352,968,481) Se: Angerstein, R.R., Om handeln på Lissabon. i: X. 948: 1-2."
+}

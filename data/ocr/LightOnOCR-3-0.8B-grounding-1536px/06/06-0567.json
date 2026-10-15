@@ -1,0 +1,16 @@
+{
+ "id": "06-0567",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,192,961,267) [B r o l i n g , G., f.1831 artist.]\n\n![text](42,312,979,544) Biografiska notiser om B- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. I. 52."
+}

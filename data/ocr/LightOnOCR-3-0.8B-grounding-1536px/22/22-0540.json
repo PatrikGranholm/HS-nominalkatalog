@@ -1,0 +1,16 @@
+{
+ "id": "22-0540",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](688,7,998,140) * D. 1053.\n* D. 1054:1-14.\n\n![text](40,212,756,287) [ Carl, hertig af Södermanland ]\n\n![text](38,330,509,397) Bref till hertig Carl.-"
+}

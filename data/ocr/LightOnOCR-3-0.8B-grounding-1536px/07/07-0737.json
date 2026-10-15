@@ -1,0 +1,16 @@
+{
+ "id": "07-0737",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/737",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](35,157,450,222) Chorn, Valentin\n\n![text](34,270,179,339) Recept.\n\n![text](114,327,981,450) Smnskr.m.Martini,01.,Läkarebok. - 1 Vol. 8:0. = X. 28."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0217",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,254,999,375) L i l l j e n b e r g , Anders Daniel Stjernklo- (1711-72), Frih. Häradshöfd.\n\n![text](27,371,929,436) Genealogie af Lillienbergiske familien 1763.\n\n![text](29,434,235,495) Orig. Fol.\n\n![text](112,532,999,607) i: [Lilljenberg] Lillienbergiana 1. I. $\\mathcal{L}$ .12.\n\n![image](466,836,537,954) circular stamp with vertical black and gray stripes"
+}

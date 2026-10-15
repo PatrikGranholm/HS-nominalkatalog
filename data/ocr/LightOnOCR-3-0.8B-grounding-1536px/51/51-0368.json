@@ -1,0 +1,16 @@
+{
+ "id": "51-0368",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](755,46,912,113) L 56: 11\n\n![text](36,131,951,254) Vult von Steyern, Nils Einar Lennart (1887-1966) jurist, statsråd\n\n![text](37,303,631,369) Biographica (utnämningar m. m.).\n\n![text](698,801,870,879) 298 15"
+}

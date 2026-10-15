@@ -1,0 +1,16 @@
+{
+ "id": "36-0322",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](800,15,950,92) B. 892.\n\n![text](25,247,583,311) Police, La, en France\n\n![text](25,355,933,533) Mémoire sur l'administration de la police en France. Fol., 251 sidor, rödt marokängbd med Gustaf III:s namnchiffer."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0583",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,19,912,103) D.657\n\n![text](24,184,848,254) K lö f v e r b l a d h , Aron Johansson\n\n![text](24,309,948,547) Diarium öfver Kgl. Svenska Gräntse-Commissionens vid Kexholm förrättningar åren 1652 och 1653 med tillhörande handlingar och gräntsechartor."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0282",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](40,130,885,251) Holmgren, Frithiof Frithiofsson (1884-civ.-ingenjör\n\n![text](42,336,533,393) Min mor. På nittioårsdagen\n\n![text](172,477,343,535) i: L 87:1"
+}

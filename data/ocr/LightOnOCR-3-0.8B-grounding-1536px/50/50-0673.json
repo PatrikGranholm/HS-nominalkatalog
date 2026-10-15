@@ -1,0 +1,16 @@
+{
+ "id": "50-0673",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/673",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](153,192,772,269) Vikingstads socken, Österg. län.\n\n![text](155,309,505,382) F.h.7. avd.55,57.\n\n![text](153,416,405,493) F.1.9:4 s.4.\n\n![text](701,799,875,879) L29 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0622",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,234,993,304) [B r o o m é, Emilia Augusta Clementina (1866-1925)]\n\n![text](37,354,936,414) Leche Löfgren, Mia, Emilia Broomé. Radioföredrag.\n\n![text](146,470,366,528) i: L 54:43:1"
+}

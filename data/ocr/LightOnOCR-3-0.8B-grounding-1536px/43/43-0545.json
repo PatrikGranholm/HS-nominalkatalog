@@ -1,0 +1,16 @@
+{
+ "id": "43-0545",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](55,94,303,151) Stambok\n\n![text](55,200,835,319) Se: Horn, Gustaf, Stambok 1610–1612. i: Arvid Berghmans heraldiska samling.\n\n![text](683,372,783,431) Y 111\n\n![text](707,806,879,877) 43 544"
+}

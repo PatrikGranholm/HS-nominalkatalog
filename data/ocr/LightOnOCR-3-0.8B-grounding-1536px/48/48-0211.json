@@ -1,0 +1,16 @@
+{
+ "id": "48-0211",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](22,123,375,183) Tunaeus, Hans\n\n![text](28,234,238,295) Se: Thunaeus\n\n![text](705,807,879,881) 48 210"
+}

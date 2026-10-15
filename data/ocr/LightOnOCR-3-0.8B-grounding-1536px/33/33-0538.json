@@ -1,0 +1,16 @@
+{
+ "id": "33-0538",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/538",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.84,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](164,251,754,314) Näs socken, Bro härad, Ups.län.\n\n![text](166,366,551,424) Se: Stockholms-Näs.\n\n![text](162,466,816,544) Näs socken, Åsunda härad, Ups.län.\n\n![text](165,590,531,651) Se: Enköpings-Näs.\n\n![text](164,703,734,766) Näs socken, Skarab.län.\n\n![text](165,781,429,838) Se: Vänersnäs."
+}

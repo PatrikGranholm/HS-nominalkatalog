@@ -1,0 +1,16 @@
+{
+ "id": "13-0293",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](733,39,941,110) Ep.F. 1 a.\n\n![text](39,167,619,243) Feilitzen, Hugo von\n\n![text](39,281,941,412) Brev från doc. H- v. F- till prof. i Köpenhamn Verner Dahlerup.- 1 cahier 4:0."
+}

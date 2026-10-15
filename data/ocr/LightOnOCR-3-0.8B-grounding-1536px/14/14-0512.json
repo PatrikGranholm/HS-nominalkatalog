@@ -1,0 +1,16 @@
+{
+ "id": "14-0512",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](22,109,938,222) F u c h s, Rutger (1682-1753) generalmajor, överståhållare\n\n![text](25,265,622,324) Resepass för Maria Beckman, 1739\n\n![text](83,381,379,438) i: Autografsaml."
+}

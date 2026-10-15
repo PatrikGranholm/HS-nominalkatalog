@@ -1,0 +1,16 @@
+{
+ "id": "48-0330",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](737,13,988,92) i: Vt. 128.\n\n![text](22,237,931,319) [Törnigh, Johan Christian, Kyrkoh.]\n\n![text](24,357,556,432) Verser vid hans graf 1741.\n\n![text](703,801,875,877) 628 87"
+}

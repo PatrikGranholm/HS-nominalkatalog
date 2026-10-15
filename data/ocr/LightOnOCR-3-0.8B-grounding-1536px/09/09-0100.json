@@ -1,0 +1,16 @@
+{
+ "id": "09-0100",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,134,809,247) Dahlgren, Carl Fredrik (1791–1844) komminister, förf.\n\n![text](49,301,736,364) Skåderätter. Ofullb. manuskript. 2 s.\n\n![text](105,422,402,476) i: Autografsaml."
+}

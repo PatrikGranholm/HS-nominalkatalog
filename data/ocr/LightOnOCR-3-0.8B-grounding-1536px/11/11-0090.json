@@ -1,0 +1,16 @@
+{
+ "id": "11-0090",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,137,778,202) E d e n b e r g, Eva Gertrud (1695-1761)\n\n![text](35,247,965,427) Kvitto på pengar betalade av Matthias Benzelstier- na och levererade till hovsekr. Herman Tersmeden, 1748\n\n![text](92,484,388,536) i: Autografsaml."
+}

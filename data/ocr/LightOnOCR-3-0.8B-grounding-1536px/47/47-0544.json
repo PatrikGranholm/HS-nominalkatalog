@@ -1,0 +1,16 @@
+{
+ "id": "47-0544",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](157,204,650,279) Tillinge socken, Ups. län.\n\n![text](155,314,387,388) F.h.4: XXI.\n\n![page_number](707,799,877,875) 47 543"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0824",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/824",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,154,872,275) B o s t r ö m, Johan (1662-1731) statssekr., handelsborgmästare\n\n![text](57,323,818,390) Betyg för Clementz Jacobsson Walbeen 1722\n\n![text](113,438,409,494) i: Autografsaml."
+}

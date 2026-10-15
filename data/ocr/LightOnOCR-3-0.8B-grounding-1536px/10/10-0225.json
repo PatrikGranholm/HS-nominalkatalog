@@ -1,0 +1,16 @@
+{
+ "id": "10-0225",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](38,191,866,316) [D r e y s c h o c k , Alexander (1818-1869) böhmisk pianist\n\n![text](53,341,865,457) L i n d b l a d , Adolf Fredrik (1801-1878) tonsättare\n\n![text](54,488,500,546) Für Alexander Dreyschock\n\n![text](111,574,279,632) i: L 48:5"
+}

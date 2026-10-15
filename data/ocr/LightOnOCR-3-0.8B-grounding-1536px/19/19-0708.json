@@ -1,0 +1,16 @@
+{
+ "id": "19-0708",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/708",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](807,25,980,98) Vf 116 a\n\n![text](12,133,627,210) Hiärne, Urban (1641-1724)\n\n![text](14,259,988,434) \"Eén kort berättelse och memorial om herden Celadons och den ädla herdinnan Stratonices kärlek\". Fotostatkopia ur handskriften D 701 i UUB."
+}

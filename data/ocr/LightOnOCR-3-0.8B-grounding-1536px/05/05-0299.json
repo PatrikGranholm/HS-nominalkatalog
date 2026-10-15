@@ -1,0 +1,16 @@
+{
+ "id": "05-0299",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](44,166,498,233) Blanche, August\n\n![text](44,274,511,349) En födelsedag i Ådalen.\n\n![text](84,387,981,629) Någon handskrift av detta arbete finnes icke i Kungl. bibl. trots vad Anna Werner uppgifter i Westernorrlands Allehanda, dec.1938. Det finnes emellertid i tryck."
+}

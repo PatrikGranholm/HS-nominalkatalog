@@ -1,0 +1,16 @@
+{
+ "id": "05-0753",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/753",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  977
+ ],
+ "text": "![title](38,188,437,254) Borg, Per Aron\n\n![text](40,290,960,575) Anteckningar om Portugal. - Orig. Fol. Se: Borg,: Journal och handlingar från P. A. Borgs resa till Portugal ... - Orig. Fol. M. 226."
+}

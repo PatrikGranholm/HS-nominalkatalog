@@ -1,0 +1,16 @@
+{
+ "id": "18-0446",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,100,935,172) [H a r t m a n, Carl Ludvig (1725-1769), gravör ]\n\n![text](40,212,970,391) Protokollsutdrag [avskrift] rörande ärekränkningsmål mellan löjtn. Carl Adam Wachtmeister och C.L. Hartman 1763\n\n![text](98,451,708,506) i: Biografiska saml: Hartman, C.L."
+}

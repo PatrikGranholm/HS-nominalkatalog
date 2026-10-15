@@ -1,0 +1,16 @@
+{
+ "id": "43-0090",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](157,252,324,324) Småland.\n\n![text](155,367,727,444) F.h.9. avd. [II]:46 b,107 a.\n\n![text](707,801,879,879) 680 37"
+}

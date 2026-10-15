@@ -1,0 +1,16 @@
+{
+ "id": "11-0536",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,162,798,236) E k e b l a d , Clas d. y. (1708-71)\n\n![text](43,274,838,349) Dagbok öfver rådslag, 1748-71.- 22 Vol.\n\n![text](184,393,716,464) = Engestr. Osign. 59:1-22."
+}

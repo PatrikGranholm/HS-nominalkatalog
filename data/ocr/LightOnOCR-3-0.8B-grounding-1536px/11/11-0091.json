@@ -1,0 +1,16 @@
+{
+ "id": "11-0091",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,155,575,222) E d e n b e r g , Matthias\n\n![text](38,262,940,337) Förteckning på Edenbergs boksamling. - Fol.\n\n![text](203,383,612,451) = Engestr. C.VI.1.7."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0208",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](78,104,928,281) [Adlerfelt, Carl Maximilian Emanuel (1706-1747) kammarjunkare, guvernör]\n\n![text](78,331,934,396) Adlerfelt, Rebecka (1682-1759), g. Gyllencrona\n\n![text](79,450,711,508) Intyg rörande Carl Adlerfelt, 1744\n\n![text](135,566,430,619) i: Autografsaml."
+}

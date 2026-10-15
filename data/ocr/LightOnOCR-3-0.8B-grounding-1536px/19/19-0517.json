@@ -1,0 +1,16 @@
+{
+ "id": "19-0517",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,152,788,275) Hesselgren, Kerstin (1872-1962) yrkesinspektris\n\n![text](45,328,620,391) Florence Nightingale. Föredrag.\n\n![text](157,441,582,504) i: L 55:20 (Sjukvården)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0310",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](14,237,496,322) [R i t o n , P J]\n\n![text](14,359,522,438) Tal öfver R-. 23/12 1855.\n\n![text](98,469,992,554) i: Ekström, K.P., Minnesord ... 4:o. I.19."
+}

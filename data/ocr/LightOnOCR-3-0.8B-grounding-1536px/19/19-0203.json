@@ -1,0 +1,16 @@
+{
+ "id": "19-0203",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](685,96,972,161) Autogr. Biogr.\n\n![text](33,253,911,324) Heidenstam, Verner von (1859–1940)\n\n![text](34,369,955,496) Fotografi av skåpdörr (insida) från Naddö med autografer."
+}

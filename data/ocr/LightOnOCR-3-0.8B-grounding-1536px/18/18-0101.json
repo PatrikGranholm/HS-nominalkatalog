@@ -1,0 +1,16 @@
+{
+ "id": "18-0101",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](34,178,431,248) Hal pap, Lukas\n\n![text](37,287,894,414) Se: Hjalmars och Hramers Saga. Ms.med runskrift (falsarium). - = V.r. 1 a."
+}

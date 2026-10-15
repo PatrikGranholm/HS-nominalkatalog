@@ -1,0 +1,16 @@
+{
+ "id": "03-0609",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,42,898,107) A.435.\n\n![text](41,207,538,273) Benzelius, Erik\n\n![text](42,314,919,562) Anteckningar efter Erik Benzeli Repetitio Theologica af M. Stålberg (efter föreläsningar af lektorn i Gefle Johannes Alm). - I Vol. Liten 8:o. Pappband."
+}

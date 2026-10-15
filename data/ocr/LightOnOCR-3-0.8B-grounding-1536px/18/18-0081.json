@@ -1,0 +1,16 @@
+{
+ "id": "18-0081",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,157,538,224) Hallström, Ivar\n\n![text](40,271,983,397) Marsch satt för hornmusik. Fr. Carl XV:s bibl.-i: Musikstycken, Smärre ... = S. 221."
+}

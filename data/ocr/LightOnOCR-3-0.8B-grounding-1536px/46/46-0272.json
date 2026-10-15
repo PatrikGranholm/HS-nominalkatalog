@@ -1,0 +1,16 @@
+{
+ "id": "46-0272",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](24,242,381,311) Systrarna\n\n![text](24,354,985,487) Se: Cramér, W.E.K.: Briggen S- s skeppsbrott. 1837. I. c. 14.\n\n![text](703,803,874,880) 022 96"
+}

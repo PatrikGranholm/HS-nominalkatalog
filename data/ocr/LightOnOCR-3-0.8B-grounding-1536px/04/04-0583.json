@@ -1,0 +1,16 @@
+{
+ "id": "04-0583",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,15,922,87) i: Vo. 49.\n\n![title](38,169,725,251) **Bildningsförening**\n\n![text](39,287,998,531) Örebro bildningsförenings bestyrelses berättelse inför föreningen 1851-1853 o. 1857 samt revisionsberättelse afgifven sept. 1857. - 1 konv. Fol."
+}

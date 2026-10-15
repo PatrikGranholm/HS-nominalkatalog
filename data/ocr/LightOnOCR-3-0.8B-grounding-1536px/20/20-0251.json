@@ -1,0 +1,16 @@
+{
+ "id": "20-0251",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,167,698,247) Hospitalsordning.\n\n![text](40,287,925,467) Hospital ordningh i Sweriges rijke utfärdad 1533 af kon. Gustaf Wasa, samt stadfäst af Erik XIV och Johan III.-\n\n![text](224,489,653,554) = Engestr. B.IX.1.62."
+}

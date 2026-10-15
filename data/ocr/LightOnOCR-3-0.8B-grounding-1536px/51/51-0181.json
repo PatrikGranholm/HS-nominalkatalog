@@ -1,0 +1,16 @@
+{
+ "id": "51-0181",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](20,82,769,165) Wittin g h, Fred[rik] L[arsson]\n\n![text](26,204,557,274) Om Kongl. Arsenalen. 1773.\n\n![text](555,314,889,387) i: Fm 18 (nr 17)\n\n![text](690,806,864,884) 081 LS"
+}

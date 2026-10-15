@@ -1,0 +1,16 @@
+{
+ "id": "40-0031",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,304,302,364) S a c h s e n\n\n![text](27,407,807,479) Das sich selbst kennende Sachsen. 4:0.\n\n![text](172,529,561,594) Engestr. C.XIV.1.7."
+}

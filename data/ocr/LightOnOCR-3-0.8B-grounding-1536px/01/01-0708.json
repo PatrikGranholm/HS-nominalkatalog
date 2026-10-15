@@ -1,0 +1,16 @@
+{
+ "id": "01-0708",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/708",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,251,976,333) [A l m q u i s t, Carl Jonas Love] (1793–1866)\n\n![text](37,372,831,443) Se: Bäckström, E., Anteckningsböcker...\n\n![text](746,466,972,531) V.f.56b:2e."
+}

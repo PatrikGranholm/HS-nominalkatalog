@@ -1,0 +1,16 @@
+{
+ "id": "05-0654",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/654",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](43,127,951,242) B o n d e, Gustaf (1620-1667) pres. i kammarkoll. riksskattmästare\n\n![text](42,293,917,426) Kvitto på pengar utbetalade till Hans Preutz på borgmästaren Erich Johanssons vägnar 1663\n\n![text](98,469,394,529) i: Autografsaml."
+}

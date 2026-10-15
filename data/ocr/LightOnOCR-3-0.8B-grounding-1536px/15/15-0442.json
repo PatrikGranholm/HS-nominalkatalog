@@ -1,0 +1,16 @@
+{
+ "id": "15-0442",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](48,154,350,216) Getsnäs.\n\n![text](48,269,957,448) Jordebok til Giezznes Gaard och Chronewaldts gård anno 1665. Underskr. af Kirstena Ranzow. Fol. 17 s.\n\n![text](187,444,612,504) = Engestr. B.IX.1.23."
+}

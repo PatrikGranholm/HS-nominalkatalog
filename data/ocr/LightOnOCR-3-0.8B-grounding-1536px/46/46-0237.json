@@ -1,0 +1,16 @@
+{
+ "id": "46-0237",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](153,254,603,334) Sya socken, Österg. län.\n\n![text](152,371,481,447) F.h.7. avd.67 b.\n\n![text](152,483,420,557) F.m.30 bl.40.\n\n![page_number](709,801,881,881) 46 235"
+}

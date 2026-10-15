@@ -1,0 +1,16 @@
+{
+ "id": "28-0287",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/287",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](31,246,301,310) Lindahl\n\n![text](31,361,580,426) Utdrag ur herr L:s stambok.\n\n![text](116,474,992,597) i: Gjörwell, C.C., Minnesord utur Stamböcker. Vs. 99."
+}

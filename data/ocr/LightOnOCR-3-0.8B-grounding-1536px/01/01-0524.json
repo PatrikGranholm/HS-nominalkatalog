@@ -1,0 +1,16 @@
+{
+ "id": "01-0524",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](718,11,972,90) Biogr. (Br.)\n\n![text](38,217,937,297) [ A l b e d y l, Henric (1610-77), landtråd]\n\n![text](37,338,962,467) Personalia [öfver Landrådet i Estland Henric A- .] Afskrift. Fol."
+}

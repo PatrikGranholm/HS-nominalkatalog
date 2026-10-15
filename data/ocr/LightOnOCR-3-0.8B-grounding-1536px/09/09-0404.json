@@ -1,0 +1,16 @@
+{
+ "id": "09-0404",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.87,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](38,19,935,111) 1. K. 3.\n\n![text](42,147,550,211) Danica. Varia I.\n\n![text](42,257,994,722) 1): S.J.Stephanii Chronologiae Danicae Systema ... - 2): Antiquitates rerum danicarum a Canuto III ad Margaretam... - 3): En dansk Chronologie 1074-1255 og 1095-1147... 4): Chronologia rer.danicarum secunda ,Auct.Cornel.Hamsfortio ab a.687 ad a.1448... - 5): Chronologia Islandica-Latina 740-1295...communicavit Brynolfus Svenonius. - (Forts.)"
+}

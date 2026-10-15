@@ -1,0 +1,16 @@
+{
+ "id": "30-0459",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/459",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](803,30,994,106) A. 137 a.\n\n![text](27,247,549,321) Martyriologum\n\n![text](27,354,805,434) Fragment från 900-t. Perg. 2 bl. 4:o."
+}

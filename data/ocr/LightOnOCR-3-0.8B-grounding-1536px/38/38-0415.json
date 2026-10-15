@@ -1,0 +1,16 @@
+{
+ "id": "38-0415",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](81,84,718,196) R o o s, Anna Maria (1862-1938) förf:a\n\n![text](81,254,857,372) Manuskript till kalendern Vintergatan: Undret\n\n![text](311,429,496,484) i: L 20 d"
+}

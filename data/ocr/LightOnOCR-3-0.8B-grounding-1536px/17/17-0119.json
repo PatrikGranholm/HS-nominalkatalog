@@ -1,0 +1,16 @@
+{
+ "id": "17-0119",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](44,148,701,219) Gyllenstierna, Nils\n\n![text](42,264,657,384) Papper. Jfr.Tegnérs kat.s.19.- Överl.till R.A.1883."
+}

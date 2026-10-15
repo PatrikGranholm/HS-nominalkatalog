@@ -1,0 +1,16 @@
+{
+ "id": "37-0275",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](27,254,262,324) Receipt\n\n![text](31,364,601,428) Strödda. Samlade af S. D. G.\n\n![text](90,434,1000,567) Smnskr.m. Martini, Ol.: Läkarebok. 1 vol. 8:o x. 29."
+}

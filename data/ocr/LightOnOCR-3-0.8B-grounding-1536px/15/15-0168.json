@@ -1,0 +1,16 @@
+{
+ "id": "15-0168",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](760,11,964,77) i: i Vt. 128.\n\n![text](48,144,542,209) Gedda, Niclas Peter\n\n![text](48,256,904,381) Verser af C.W. Cederhjelm, då Gedda lämnade Paris.- Fol."
+}

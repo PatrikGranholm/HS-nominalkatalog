@@ -1,0 +1,16 @@
+{
+ "id": "48-0058",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](740,22,992,99) i: Vt. 128.\n\n![text](25,234,709,314) [T r o b e r g h , Anna Margreta]\n\n![text](25,352,598,427) Verser vid hennes graf 1762.\n\n![text](709,803,880,880) 48 057"
+}

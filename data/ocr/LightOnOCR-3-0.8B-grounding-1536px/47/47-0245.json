@@ -1,0 +1,16 @@
+{
+ "id": "47-0245",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.8,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](810,29,915,92) H t 6\n\n![text](35,144,797,209) [T h e a n d e r, släkten, från Fagersta]\n\n![text](33,296,965,406) Släkten Theander. Släktpärmar utarbetade och iordningställda... av Sylvia Deurell, född Theander.\n\n![text](35,406,259,466) [Maskinskr.]\n\n![text](36,524,982,637) Innehåller även brev från Josef Lorentz Theander till systern, Annie Dorotea Theander, 2 st., 1918.\n\n![text](34,742,164,813) 1967/81\n\n![text](698,803,872,877) bbz Lb"
+}

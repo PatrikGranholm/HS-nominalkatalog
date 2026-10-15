@@ -1,0 +1,16 @@
+{
+ "id": "04-0344",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,141,887,262) Bergström, David Kristian (1858-1946) envoyé\n\n![text](51,306,702,376) På Karl Staafs tid. Koncept [1925]\n\n![text](162,479,392,543) i: LA 1: Ö 3"
+}

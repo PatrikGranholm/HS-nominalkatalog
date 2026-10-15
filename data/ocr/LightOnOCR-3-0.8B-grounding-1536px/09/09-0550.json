@@ -1,0 +1,16 @@
+{
+ "id": "09-0550",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](700,56,933,122) M 171 a 22:5\n\n![text](107,227,839,290) De Geer (ättem) och Leufsta bruk\n\n![text](109,348,950,460) Dahlgren, Erik W., tidningsurklipp rör. ätten De Geer och Leufsta bruk."
+}

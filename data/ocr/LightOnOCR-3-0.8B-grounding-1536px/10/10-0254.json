@@ -1,0 +1,16 @@
+{
+ "id": "10-0254",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](792,32,940,101) U. 238.\n\n![text](42,167,857,234) Drottningholms bibliotek.\n\n![text](42,284,944,407) Förteckningar m.m. rörande Handskrifterna på Drottningholms slott. - 1 konv. Fol."
+}

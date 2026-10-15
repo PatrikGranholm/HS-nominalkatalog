@@ -1,0 +1,16 @@
+{
+ "id": "01-0395",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](746,34,898,106) Ia 8 d\n\n![text](51,227,996,306) A g a r d h, Carl Adolf (1785-1859)\n\n![text](51,343,992,470) Biographica. Saml. av Carl August Adlersparre. 1 pf. Fol."
+}

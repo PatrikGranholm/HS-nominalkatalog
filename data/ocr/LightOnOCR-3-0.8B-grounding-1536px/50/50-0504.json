@@ -1,0 +1,16 @@
+{
+ "id": "50-0504",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](41,111,309,172) V i b e, Peder\n\n![list](40,225,342,284)\nP. Vibes skrift.\n\n![text](40,341,494,404) Ahnlund, Nils, excerpter\n\n![text](98,454,288,519) i: L 69:85\n\n![text](705,801,879,874) COS OS"
+}

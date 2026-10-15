@@ -1,0 +1,16 @@
+{
+ "id": "23-0538",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/538",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](701,27,913,101) i: Vt. 128\n\n![text](25,242,748,314) K l i n g s p o r , Vilhelm Mauritz\n\n![text](28,364,333,431) Verser till Kl."
+}

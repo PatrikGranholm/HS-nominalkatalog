@@ -1,0 +1,16 @@
+{
+ "id": "08-0352",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](98,111,972,221) C o s s w a, Magnus (1745-1812) överdir., adlad ankarsvärd\n\n![text](98,281,507,341) Se: Ankarsvärd, Magnus"
+}

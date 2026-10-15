@@ -1,0 +1,16 @@
+{
+ "id": "09-0711",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](799,12,968,88) Vt. 103.\n\n![text](46,168,744,249) d e l a M y l e , Agatha Lovise\n\n![text](43,286,947,415) Bey dem höchsten Crönungs Tage...Gustafs des Dritten... (Poem i tio stanzer). -"
+}

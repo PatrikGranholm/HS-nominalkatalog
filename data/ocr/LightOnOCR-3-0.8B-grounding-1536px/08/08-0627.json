@@ -1,0 +1,16 @@
+{
+ "id": "08-0627",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](135,138,568,201) Curman, Carl Peter\n\n![text](133,254,253,316) Papper\n\n![text](190,368,844,481) Se provisorisk förteckning i huvudrealkat.\n\n![text](596,561,827,638) (LL 1978/132)\n\n![text](687,46,911,187) L 246"
+}

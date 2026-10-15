@@ -1,0 +1,16 @@
+{
+ "id": "20-0214",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,19,964,88) I.h. 30.\n\n![text](29,181,966,252) [H o r n, Christer (1672-1746), Frih. Öfverste]\n\n![text](44,299,985,604) Jordebok å säterier, frälsehemman m.m., tillhörande arfvingarne efter Öfversten friherre C- H- af Åminne. - Orig. Fol.- Kronans afräkning med arfvingarne efter öfversten Gustaf Adolph Horn.- Orig. Fol."
+}

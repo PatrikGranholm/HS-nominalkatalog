@@ -1,0 +1,16 @@
+{
+ "id": "13-0385",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.05,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](775,17,983,90) i: Vt.128.\n\n![text](38,152,801,233) F e r s e n , Ulla von, g. von Höpken\n\n![text](40,269,940,340) Verser af Frietzky samt Nat.Wittkopp. Egenh."
+}

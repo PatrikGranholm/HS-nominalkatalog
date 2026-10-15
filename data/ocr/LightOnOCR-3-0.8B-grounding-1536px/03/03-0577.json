@@ -1,0 +1,16 @@
+{
+ "id": "03-0577",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](33,188,429,252) Bensow, Oscar\n\n![text](29,306,929,374) Brev till O- B- från skilda korrespondenter.\n\n![text](316,421,625,490) Ep. B. 2 b:1-2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0582",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/582",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](750,23,957,87) D. 1085:1.\n\n![text](39,186,433,247) Karl XIV Johan\n\n![text](40,294,961,475) Recueil de lettres de S.M.le Roi Charles XIV Jean au Comte J.A.Sandels 1818-27. Egenh.undert. Charles Jean. -"
+}

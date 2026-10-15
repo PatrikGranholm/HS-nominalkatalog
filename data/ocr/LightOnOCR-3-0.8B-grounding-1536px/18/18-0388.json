@@ -1,0 +1,16 @@
+{
+ "id": "18-0388",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](57,111,768,182) [Hansson, Ola (1860-1925) förf.]\n\n![text](53,284,733,402) Ek, Emy, Excerpter och anteckningar i: L 147:52-54"
+}

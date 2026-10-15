@@ -1,0 +1,16 @@
+{
+ "id": "05-0642",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/642",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](790,16,940,86) M. 109.\n\n![text](41,184,455,251) B o n d e , Christer\n\n![text](40,298,941,479) Berättelse om Skånes, Hallands och Blekinges tillstånd och förbättring...dat...1658.- Afskrift. Fol."
+}

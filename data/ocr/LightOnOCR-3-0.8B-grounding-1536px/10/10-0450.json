@@ -1,0 +1,16 @@
+{
+ "id": "10-0450",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](35,127,962,244) D ö b e l n, Johan Wilhelm von (1785-1846) läkare, prof. i med.\n\n![text](38,301,354,360) Tyskt citat, 1803\n\n![text](92,417,388,472) i: Autografsaml."
+}

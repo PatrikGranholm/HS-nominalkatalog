@@ -1,0 +1,16 @@
+{
+ "id": "51-0163",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,239,414,311) Witte, Hedvig, aktris\n\n![text](20,357,248,422) Biografica.\n\n![text](103,468,985,541) i: Eichhorn, Konsthist. saml. 9. I. 15.\n\n![text](694,796,868,872) 291 LS"
+}

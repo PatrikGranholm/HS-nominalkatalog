@@ -1,0 +1,16 @@
+{
+ "id": "38-0390",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](774,25,900,98) Vu. 39.\n\n![text](61,200,224,259) Roman\n\n![text](60,372,944,502) Le roman de la Rose. Handskrift utförd för Antoine de Villequier och Charlotte de Bretagne c:a 1470/80."
+}

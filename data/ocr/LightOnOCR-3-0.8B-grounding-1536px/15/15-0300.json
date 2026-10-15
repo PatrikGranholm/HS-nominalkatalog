@@ -1,0 +1,16 @@
+{
+ "id": "15-0300",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,111,950,181) [G e i j e r s t a m, Gustaf af (1858-1909) förf]\n\n![text](52,285,729,400) E k, Emy, Excerpter och anteckningar i: L 147:43"
+}

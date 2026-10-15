@@ -1,0 +1,16 @@
+{
+ "id": "27-0217",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](90,81,521,146) Lehnberg, Carl Magnus\n\n![text](92,196,499,251) Sköldebrev 29/6 1809\n\n![text](90,307,724,372) i: Sköldebrevssamlingen, skåp 1\n\n![image](472,827,545,946) black circular stamp with vertical white line"
+}

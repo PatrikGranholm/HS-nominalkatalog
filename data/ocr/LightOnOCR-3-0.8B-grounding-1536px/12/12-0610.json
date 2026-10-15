@@ -1,0 +1,16 @@
+{
+ "id": "12-0610",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,114,448,183) [von Essen, Siri]\n\n![text](53,228,911,344) Brev rörande hennes förhållanden i Helsingfors efter skilsmässan.\n\n![text](222,401,504,461) i: SgKB: doss. 4\n\n![text](55,514,631,571) Se förteckning i realkatalogen!"
+}

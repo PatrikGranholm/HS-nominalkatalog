@@ -1,0 +1,16 @@
+{
+ "id": "19-0291",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](570,29,966,93) Ellen Keys saml. 68:7\n\n![text](90,224,967,344) Hellberg, Karl Mauritz (Maggan) Bernhard (1859-1947) tidningsman\n\n![text](93,401,572,460) Anteckningar om Ellen Key."
+}

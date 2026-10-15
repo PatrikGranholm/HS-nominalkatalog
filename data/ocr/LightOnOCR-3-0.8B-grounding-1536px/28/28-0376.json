@@ -1,0 +1,16 @@
+{
+ "id": "28-0376",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](714,23,899,87) H.10c:56.\n\n![text](38,248,661,322) Lindeberg, Johan Adolf\n\n![text](42,361,924,493) Stantaflor upprättade av Johan Adolf Lindeberg. 1870."
+}

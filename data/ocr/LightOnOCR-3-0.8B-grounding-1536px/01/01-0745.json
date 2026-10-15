@@ -1,0 +1,16 @@
+{
+ "id": "01-0745",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/745",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](87,142,909,207) A l o p a e u s, Magnus (1755-1843) domprost\n\n![text](88,257,959,376) Intyg för överstelöjtnanten Göran Mannerstråle, 2 st., 1818\n\n![text](146,436,442,490) i: Autografsaml."
+}

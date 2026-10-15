@@ -1,0 +1,16 @@
+{
+ "id": "12-0026",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](822,27,970,98) U. 296.\n\n![text](48,160,464,224) E l e r s , Johannes\n\n![text](50,274,951,394) Bibliotheca Numismatica Johannis Elers. Pars II. Holmiae d.27 nov.1750.- Fol."
+}

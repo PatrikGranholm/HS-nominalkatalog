@@ -1,0 +1,16 @@
+{
+ "id": "22-0217",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,201,988,283) [ K a l l e n b e r g , f.1834,d.1902,målare ]\n\n![text](46,320,946,511) Brev från K- med självbiografiska uppgifter i: Mandelgren,N.M.: Samlingar om Svenska konstnärer.- = I. 52."
+}

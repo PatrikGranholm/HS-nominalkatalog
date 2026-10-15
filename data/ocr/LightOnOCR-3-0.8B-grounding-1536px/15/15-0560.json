@@ -1,0 +1,16 @@
+{
+ "id": "15-0560",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](831,16,959,86) R. 12.\n\n![text](41,164,740,234) G j ö r w e l l , Carl Christoffer\n\n![text](39,272,961,463) Essai d'un Tableau de l'Etat actuel de la Literature et des Arts en Suède. Composé en Août 1793 par G-. Stechaus hand."
+}

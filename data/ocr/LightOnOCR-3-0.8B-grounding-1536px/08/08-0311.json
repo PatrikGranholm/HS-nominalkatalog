@@ -1,0 +1,16 @@
+{
+ "id": "08-0311",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](801,27,966,98) i: K.47.\n\n![text](48,168,646,232) Constancianobis\n\n![text](47,281,972,402) \"Om Jomfru Contancianobis\" eller \"Partenopex de Blois\". bl. 169 v- 196 r. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0089",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](822,27,969,99) U. 125.\n\n![text](25,244,709,317) K u n g l. b i b l i o t e k e t\n\n![text](27,368,951,490) Stycken af en Real-Katalog öfver Kongl. Riks-BibliotheK omkring 1720-1730. 1 vol. folio."
+}

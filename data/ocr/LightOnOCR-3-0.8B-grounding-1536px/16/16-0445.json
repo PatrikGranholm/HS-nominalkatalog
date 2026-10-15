@@ -1,0 +1,16 @@
+{
+ "id": "16-0445",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](25,207,340,272) Gustav I\n\n![text](25,314,953,564) Gustaf I:s brev \"till herr Niels udi Örebroo, belangande the personer till Kongl. maijt af skolestug[orna] skickes pläge. Datum Räffsnäs d. 15 aug. A:o 1559. Lit.I.I.Fol. 129.\n\n![text](129,601,659,676) Engestr. B.I.1.2. (nr 10)."
+}

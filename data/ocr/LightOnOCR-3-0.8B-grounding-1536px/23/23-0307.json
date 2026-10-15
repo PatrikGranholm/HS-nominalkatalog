@@ -1,0 +1,16 @@
+{
+ "id": "23-0307",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](530,30,887,90) Ellen Keys saml. 72\n\n![text](104,193,961,314) K e y, Carl Fredrik Edvin Emil (1822-1892) godsägare, politiker\n\n![text](104,364,978,597) Tal (avskrifter, delvis egenhändiga) av Emil Key 1867-1881 i 2:a kammaren; jämte utkast till Förläkningskommittén i Gladhammar under Emil Keys ordförandeskap."
+}

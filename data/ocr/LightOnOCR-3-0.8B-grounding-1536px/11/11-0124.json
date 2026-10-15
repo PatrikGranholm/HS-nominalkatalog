@@ -1,0 +1,16 @@
+{
+ "id": "11-0124",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](46,161,359,225) E d i n , Peter\n\n![text](48,271,961,509) Arvidsjaur församling i Piteå lappmark,1772. - Orig. Fol. 3 sid. i: Tilas,D.: Topogr.saml.öfv.Sverige.-Fol. = M. 22."
+}

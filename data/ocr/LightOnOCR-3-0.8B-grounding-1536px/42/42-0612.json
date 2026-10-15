@@ -1,0 +1,16 @@
+{
+ "id": "42-0612",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](803,18,951,96) B. 588.\n\n![text](30,251,385,313) Skråväsen\n\n![text](29,357,997,429) [Stadga för St. Görans gille vid Kopparberget.]\n\n![text](29,421,727,481) Från senare hälften av 1400-talet."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0192",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](107,145,757,212) Dahlgren, Lotten (1851-1934)\n\n![text](107,310,924,474) Kamrern. En karakteristik av E. G. Geijers broder (urklipp)\n\n![text](274,604,445,664) i: L 50:8"
+}

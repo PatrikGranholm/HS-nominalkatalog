@@ -1,0 +1,16 @@
+{
+ "id": "49-0447",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](701,25,951,98) i: Vt. 128.\n\n![text](22,242,977,372) [W a n g e l i u s , Botvid Israelson, kyrkoherde.]\n\n![text](27,364,312,427) Vèrs er till W.\n\n![page_number](703,806,875,878) 49 472"
+}

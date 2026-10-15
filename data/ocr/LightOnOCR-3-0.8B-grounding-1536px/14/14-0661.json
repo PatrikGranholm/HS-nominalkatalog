@@ -1,0 +1,16 @@
+{
+ "id": "14-0661",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/661",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](29,217,487,282) Furumark, Maria\n\n![text](69,331,670,394) Se: Ekehielm, M., f. Furumark"
+}

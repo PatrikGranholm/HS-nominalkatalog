@@ -1,0 +1,16 @@
+{
+ "id": "21-0314",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](556,33,860,101) Vp 11e:1989/90:6\n\n![text](38,143,822,212) J a l m e r t - Moritz, Inger (1942- )\n\n![text](36,254,916,377) VIKTOR OCH MISSE MED DE BLÅ ÖGONEN. Fritt efter Egon Mathiesens bok \"Misse med de blå ögonen\".\n\n![text](36,487,964,610) Pjäshäfte Stockholms Stadsteater spelåret 1989/90. [Duplic.]\n\n![image](461,831,533,950) black circle with vertical white stripe"
+}

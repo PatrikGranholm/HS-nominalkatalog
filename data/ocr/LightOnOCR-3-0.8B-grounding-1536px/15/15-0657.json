@@ -1,0 +1,16 @@
+{
+ "id": "15-0657",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/657",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](569,58,918,122) Vp 11d:1995/96:10\n\n![text](81,172,895,292) G o m b r o w i c z , Witold (1904-1968) po. förf.\n\n![text](81,341,939,458) YVONNE, PRINSESSA AV BURGUND. Övers.: Mira Teeman.\n\n![text](80,513,933,631) Duplic. pjäsex. Dramaten spelåret 1995/96. Se Realkatalogen!"
+}

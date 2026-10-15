@@ -1,0 +1,16 @@
+{
+ "id": "08-0424",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](55,242,918,367) [Cronberg, Börje Olofsson] (1622-73) räntmästare\n\n![text](56,422,981,547) Se: Rosenhane, S.d.ä., Resepass för B.O.Cronberg.1658.\n\n![text](586,592,875,654) Kempes autogr."
+}

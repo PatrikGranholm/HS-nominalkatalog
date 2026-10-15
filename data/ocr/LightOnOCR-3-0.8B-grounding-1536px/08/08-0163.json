@@ -1,0 +1,16 @@
+{
+ "id": "08-0163",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.09,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](42,53,87,119) 2.\n\n![text](44,165,618,232) C o i j e t , Wilhelm Julius\n\n![text](266,296,718,358) ———— Afschrift.- 4:o. 30 s.\n\n![text](44,361,942,434) i: Tilas,D.: Svenska topograf.saml.5.- 4:o.\n\n![text](266,448,718,511) ———— Afschrift.- 8:o. 78 s.\n\n![text](472,503,920,569) = Engestr. B.VIII.2.9.\n\n![text](266,587,718,647) ———— Afschrift.- 4:o. 56 s.\n\n![text](46,681,944,749) i: Columbus,S.: Svensk ordeskötsel.- = N.3.\n\n![image](465,833,537,950) black circle with vertical white line"
+}

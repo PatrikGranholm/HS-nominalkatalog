@@ -1,0 +1,16 @@
+{
+ "id": "07-0770",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/770",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](37,171,736,247) [Christiernsson, Lars]\n\n![text](35,284,980,463) Till de almanacksanteckningar av L.C., som finnas i I.c.12, böra jfras anteckningarna i I.s.42 a.\n\n![text](164,461,982,642) (stambok för Stiernflychtska ätten.L.C:s dotter Sara blev gift med S:ska ättenstamfader.)"
+}

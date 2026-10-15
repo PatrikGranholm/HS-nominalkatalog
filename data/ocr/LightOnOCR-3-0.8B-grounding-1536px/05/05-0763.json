@@ -1,0 +1,16 @@
+{
+ "id": "05-0763",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/763",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  984
+ ],
+ "text": "![text](42,166,601,237) Borg, Per Aron [övers.]\n\n![text](42,268,905,350) Se: Camões, L. de : Lusiaden. - Vö. 5.\n\n![text](62,354,905,482) \": Castilho, A.F. de: Bref mellan Echo och Narciss. - Vö. 6."
+}

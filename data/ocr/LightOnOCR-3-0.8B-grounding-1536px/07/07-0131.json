@@ -1,0 +1,16 @@
+{
+ "id": "07-0131",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](807,49,957,124) U 49 a.\n\n![text](38,161,585,239) Carlander, Chr. M.\n\n![text](39,279,975,464) Anonymlexikon, från flera källor sammanfördt. - 8:0., svart halffranskt skinnband; rygg med guldpressning."
+}

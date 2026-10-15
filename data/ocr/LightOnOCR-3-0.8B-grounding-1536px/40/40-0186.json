@@ -1,0 +1,16 @@
+{
+ "id": "40-0186",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](26,250,301,321) Samling\n\n![text](26,364,946,482) afskrifter och tryck: politiska ströskrifter, memorial 1786–1818.\n\n![text](212,533,639,596) Rålamb. Fol. N:o 190."
+}

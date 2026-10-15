@@ -1,0 +1,16 @@
+{
+ "id": "39-0001",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](0,0,1000,707) STOP 39 Ru-Rö\n\n![image](461,825,531,943) black circular hole with green vertical line through center"
+}

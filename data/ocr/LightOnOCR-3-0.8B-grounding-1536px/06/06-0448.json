@@ -1,0 +1,16 @@
+{
+ "id": "06-0448",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](757,43,905,112) B. 364.\n\n![text](44,205,519,274) B r i n g , Ebbe Samuel\n\n![text](44,319,908,442) Föreläsningar över jorda-, rättegångs- och utsökningsbalkarna."
+}

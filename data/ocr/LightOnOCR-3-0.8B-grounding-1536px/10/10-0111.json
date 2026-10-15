@@ -1,0 +1,16 @@
+{
+ "id": "10-0111",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](37,161,438,237) Djursdalen\n\n![text](37,276,925,402) Se: Södra Vi., Antiqviteter i Södre Wij och Jurssdalen...\n\n![text](203,397,940,527) i: Ransakningar om Antiqviteterna.2. Nr.7. = F.l. 9."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0223",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](783,15,931,98) A. 480.\n\n![text](27,251,892,314) Paulinus Gothus, Laurentius\n\n![text](29,362,950,427) Egenhändiga anteckningar i 2:e disputationer.\n\n![list](27,419,998,598)\n1) Disp. theol. de ministerio et ritibus ecclesiasticis, quam subjecit Olaus Moretus. Strengn. 1624. 4:o.\n\n![list](30,589,1000,717)\n2) Disp. theol. de libero arbitrio ... quam subjecit Olaus Matthiæ Lundius. Strengn.1630.\n\n![image](461,827,533,948) black circular stamp with vertical line"
+}

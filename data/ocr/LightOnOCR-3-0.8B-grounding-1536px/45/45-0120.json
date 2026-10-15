@@ -1,0 +1,16 @@
+{
+ "id": "45-0120",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](500,161,746,222) SgKB doss. 1\n\n![text](74,224,887,289) S t r i n d b e r g, August (1849-1912)\n\n![text](73,329,968,557) Dedikation till Waldemar Bülow och rättelser i ett ex. av förf:s Inferno, 1. upplagan. Elstatkopior ur orig. hos Anders Larsson, GUB\n\n![footer](61,809,344,926) acc 1987/67\n\n![page_number](711,787,883,870) 45 119"
+}

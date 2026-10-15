@@ -1,0 +1,16 @@
+{
+ "id": "09-0765",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/765",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](677,37,929,112) V.p. 11 b 31\n\n![text](64,204,176,269) D e n\n\n![text](62,374,988,614) Den förste April. Skämt med sång i två afdel- ningar af D... Introduktion och musik af N. Lovén.\n\n![text](62,630,168,706) 1872,\n\n![text](920,627,966,703) 8."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0512",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](822,21,949,92) X. 22.\n\n![text](25,247,648,317) Reuterholm, Nils E-n\n\n![text](25,362,999,488) Kungl. Förordningar om hospitaler, tiggare, barnhus, spinnhus, Saml. af N-E-n R-. 1 vol. 4:0."
+}

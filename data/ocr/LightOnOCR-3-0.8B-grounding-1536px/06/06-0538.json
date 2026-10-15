@@ -1,0 +1,16 @@
+{
+ "id": "06-0538",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/538",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](766,24,918,94) M. 133.\n\n![text](38,195,537,261) Brocman, N R\n\n![text](38,310,961,491) Samlingar till Helsinglands historia 1763. Löst i ett perg.bd märke Brocmanni 31 inlagda handlingar. - 1 pf. 4:0."
+}

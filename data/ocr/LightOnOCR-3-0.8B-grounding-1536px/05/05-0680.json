@@ -1,0 +1,16 @@
+{
+ "id": "05-0680",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/680",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](57,142,953,257) B o n d e, Tord (1619-1683) riksråd, pres. i reduktionskoll. , hovrättsråd\n\n![text](61,314,325,377) Autograf, 1677\n\n![text](118,431,416,486) i: Autografsaml."
+}

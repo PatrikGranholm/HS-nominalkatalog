@@ -1,0 +1,16 @@
+{
+ "id": "01-0727",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/727",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](105,108,887,224) A l m q v i s t, Lorentz Peter (1739-1807) överste, adlad Almfelt\n\n![text](108,286,593,343) Se: Almfelt, Lorentz Peter"
+}

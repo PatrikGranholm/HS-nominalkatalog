@@ -1,0 +1,16 @@
+{
+ "id": "09-0234",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](738,15,946,150) i: M. 37: : 1 b\n\n![text](42,151,837,222) Dahlström, G J Uppland\n\n![text](41,264,961,390) Anteckningar öfwer Biörkön i Mälaren år 1817. Afskrift. 12 sid.+karta."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0856",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/856",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,195,922,317) [Bouchadon, E, f.1698; d.1762. skulptör]\n\n![text](42,369,966,596) Biografiska notiser i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. I. 52:1."
+}

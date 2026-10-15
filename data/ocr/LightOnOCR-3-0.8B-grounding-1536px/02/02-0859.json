@@ -1,0 +1,16 @@
+{
+ "id": "02-0859",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/859",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.89,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](50,212,748,282) Aurivillius, Ericus (1643-1702)\n\n![text](52,391,970,627) Consideratio quaestionis de testamento beati professoris Columbi [: Joh. Columbus, 1640-84] quatenus illud valere possit debeatque. [På baksid. ant.:] Copia aff profess. Aurivilli declaration öff:r testamentet.\n\n![text](272,683,594,746) I: D. 151, s. 321."
+}

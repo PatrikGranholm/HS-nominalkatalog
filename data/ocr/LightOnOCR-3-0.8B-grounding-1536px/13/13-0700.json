@@ -1,0 +1,16 @@
+{
+ "id": "13-0700",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](581,10,807,90) $\\text{v: L 766:18}$\n\n![text](47,81,988,367) FLYBORG, Gustaf Gottfrid (1830-1900) (Strindbergs Konfirmationslärae)\n\n![text](40,370,857,818) Minnsanteckningar av dollen Ingeborg Flyng Bernhafft: \"Min pappa och Strindberg\" (i Eksunds Saml.)"
+}

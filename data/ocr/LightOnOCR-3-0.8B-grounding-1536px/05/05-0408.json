@@ -1,0 +1,16 @@
+{
+ "id": "05-0408",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](26,124,935,245) Blomdahl, Karl-Birger (1916–1968), prof. tonsättare.\n\n![text](27,240,287,300) Sångens vägar.\n\n![text](62,353,697,411) = Erik Lindegrens papper L 105:978"
+}

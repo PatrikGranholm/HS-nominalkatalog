@@ -1,0 +1,16 @@
+{
+ "id": "02-0434",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.71,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](44,237,477,301) Aristoteles\n\n![text](44,348,922,471) Se : Pompanatius, P. : Super septimum Librum Aristoteles. Va. 24"
+}

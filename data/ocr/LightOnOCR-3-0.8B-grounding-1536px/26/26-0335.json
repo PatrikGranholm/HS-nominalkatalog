@@ -1,0 +1,16 @@
+{
+ "id": "26-0335",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](38,161,977,407) [L a m b e r t, Johan] [äv.Lamberg](1676-1738) apotekare Se: Schück, H., Johan Lamberts första resa. [1898]. Biographica.(Br.): L"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0290",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](712,27,928,103) i: Vt. 128.\n\n![text](24,240,648,322) [Lagerman, Per Henrik]\n\n![text](25,346,559,422) Verser vid hans graf 1749."
+}

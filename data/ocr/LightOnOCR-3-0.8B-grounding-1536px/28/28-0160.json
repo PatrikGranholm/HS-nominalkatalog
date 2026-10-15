@@ -1,0 +1,16 @@
+{
+ "id": "28-0160",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](116,150,953,271) [Lilliebjörn, Knut Jacob(1791-1860) assessor\n\n![text](118,329,900,450) Se: Geijer, E.G., \"Hvad jag skänker prisas väl ...\"."
+}

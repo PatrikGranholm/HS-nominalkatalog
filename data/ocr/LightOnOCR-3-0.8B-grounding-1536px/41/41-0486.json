@@ -1,0 +1,16 @@
+{
+ "id": "41-0486",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](25,151,644,209) Seneca Falls mötet\n\n![text](26,297,975,409) Hagen, Ellen, Seneca Falls-mötet, upptakten till en världsrörelse. Ett 100-årsminne. 1948.\n\n![text](155,496,878,556) i: L 87:8 (Kvinnans politiska rösträtt)"
+}

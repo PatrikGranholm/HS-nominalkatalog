@@ -1,0 +1,16 @@
+{
+ "id": "16-0309",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](811,23,977,92) Vt. 117.\n\n![title](40,201,514,271) Gråå, Johan Gabriel\n\n![text](37,318,977,611) Vitterhetens odal-rätt eller den vittre Hofcantzlerens ... Olof von Dalins oförgängliga minne, uplifvat ... d.17 Aug.1770 ... af den dödes fordna lärJunge [=J.D.Gråå]. Med dedikation till konungen (på vers).- 4:o. 20 bl."
+}

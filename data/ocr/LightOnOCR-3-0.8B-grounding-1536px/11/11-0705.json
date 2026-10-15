@@ -1,0 +1,16 @@
+{
+ "id": "11-0705",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](760,20,966,98) i: Vt.128.\n\n![text](42,162,418,235) Ekman, Israel\n\n![text](44,272,477,352) Vid hans graf 1770. -"
+}

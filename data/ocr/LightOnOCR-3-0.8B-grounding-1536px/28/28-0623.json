@@ -1,0 +1,16 @@
+{
+ "id": "28-0623",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/623",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,18,929,102) *A. 685.\n\n![text](27,241,992,424) Linnell, Elias Peter (Kyrkoh. i Hvetlanda f.1813) Predikoutkast. Orig.Konc."
+}

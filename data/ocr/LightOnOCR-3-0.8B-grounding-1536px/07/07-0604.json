@@ -1,0 +1,16 @@
+{
+ "id": "07-0604",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](749,41,957,109) * D.323 c.\n\n![text](38,156,492,222) Celse, Magnus von\n\n![text](36,270,977,390) Handlingar rörande Svenska historien, samlade af M.v.C- (nr.6):1577(1608)-1735.- Afskr. Fol."
+}

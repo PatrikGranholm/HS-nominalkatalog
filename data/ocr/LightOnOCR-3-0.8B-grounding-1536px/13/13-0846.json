@@ -1,0 +1,16 @@
+{
+ "id": "13-0846",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/846",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](125,161,922,279) Forsberg - Flerke, Ingrid Amalia\n\n![text](125,334,558,402) Se Sörman, Py"
+}

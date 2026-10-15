@@ -1,0 +1,16 @@
+{
+ "id": "38-0427",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](707,31,788,96) In 5\n\n![text](98,137,948,257) Roos, Knut Gustaf Wilhelm (1847-omkr. 1933) skriftställare, bibliotekarie\n\n![text](94,311,986,772) Den svenska delen av Vikingatågen. Efter korrek- tur av en artikel i Historical Review, april 1892, \"The Swedish part in the Viking expedi- tions\" av författaren översatt. Korrekturet medföljde tillika brev till överbibliotekarien, dat. 9 april 1892 undert. W.Roos. [Av handstilen framgår att W.Roos är identisk med \"Nemos\" se In 3-4.]"
+}

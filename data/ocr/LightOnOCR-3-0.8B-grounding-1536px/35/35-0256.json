@@ -1,0 +1,16 @@
+{
+ "id": "35-0256",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](805,25,953,101) X. 502.\n\n![text](27,235,812,317) Ped er Månsson ( 1534)\n\n![text](29,354,996,546) Anteckningsbok från vistelsen i Rom (1508-1524) innehållande naturvetenskapliga och tekniska uppsatser. 1 vol. 16:0."
+}

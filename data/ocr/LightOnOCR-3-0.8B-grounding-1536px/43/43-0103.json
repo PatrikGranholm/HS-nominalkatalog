@@ -1,0 +1,16 @@
+{
+ "id": "43-0103",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](27,237,342,314) [S n a c k , J]\n\n![text](27,359,970,540) Bref från frih. Fredr. Sparre till Carl Sparre ang. ett indraget porträtt af Gustaf IV Adolf som kronprins. Med bilagdt porträtt.\n\n![text](111,584,988,654) i: Eichhorn, Konsthist. saml. 11. I. 15.\n\n![text](703,801,874,874) ZOL 87"
+}

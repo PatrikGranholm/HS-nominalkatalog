@@ -1,0 +1,16 @@
+{
+ "id": "52-0273",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](18,224,477,424) Åkesson, Anders Skrev B. 31.\n\n![text](716,230,924,307) (Skrivare)\n\n![text](694,812,868,891) 52 273"
+}

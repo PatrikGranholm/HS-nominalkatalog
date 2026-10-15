@@ -1,0 +1,16 @@
+{
+ "id": "14-0616",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](55,162,705,277) F u n c k, Gustaf Johan (1775-1852) bergsnotarie\n\n![text](58,329,738,397) Botaniska anteckningar. 1 häfte. 8:o.\n\n![text](111,444,246,507) L 70:27"
+}

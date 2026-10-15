@@ -1,0 +1,16 @@
+{
+ "id": "52-0164",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](777,17,985,87) i: L.26:7.\n\n![text](42,240,777,318) [Å b e r g, släkten] (från Dalsland)\n\n![text](42,357,988,429) Genealogiska tabeller över... Åbergska släkten\n\n![page_number](698,811,872,890) 52 164"
+}

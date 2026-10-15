@@ -1,0 +1,16 @@
+{
+ "id": "01-0574",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/574",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.48,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](524,44,801,107) Vp 11d:2000/01:1\n\n![text](114,207,735,274) Alfredson & Hans (1931- )\n\n![text](115,330,529,387) Dalle, Peter (1956- )\n\n![text](114,411,371,472) Å ena sidan....\n\n![text](119,500,900,561) (Duplic. pjäsmanus, Dramaten spelåret 2000/01.\n\n![text](115,586,407,643) Se realkatalogen)\n\n![image](460,834,531,951) black circular hole with vertical dark stripe"
+}

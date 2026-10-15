@@ -1,0 +1,16 @@
+{
+ "id": "01-0833",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/833",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.54,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](27,198,505,269) Amiralitetet\n\n![text](88,301,437,364) Se även: Flottan."
+}

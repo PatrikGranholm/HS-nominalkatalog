@@ -1,0 +1,16 @@
+{
+ "id": "12-0701",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](17,184,835,299) [E v e l i u s, Jonas E (1776-1854)] president i Svea hovrätt\n\n![text](12,356,897,468) Wedberg, Birger, Anteckningar och excerpter rörande Jonas E Evelius.\n\n![text](74,526,935,646) i: L 79:3 Personne, Nils Edvard, Brev till Birger Wedberg"
+}

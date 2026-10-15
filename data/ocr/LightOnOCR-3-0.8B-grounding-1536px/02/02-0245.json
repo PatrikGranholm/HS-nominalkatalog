@@ -1,0 +1,16 @@
+{
+ "id": "02-0245",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](849,22,945,95) P.66\n\n![text](38,202,793,384) Anteckningar i poetik. Från början av 1800-talet."
+}

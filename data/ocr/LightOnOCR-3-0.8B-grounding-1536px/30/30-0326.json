@@ -1,0 +1,16 @@
+{
+ "id": "30-0326",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](822,27,951,112) S. 98.\n\n![text](27,251,301,318) Marburg\n\n![text](27,364,925,542) Illuminations zu Marburg über seiner Königl. May:tz [König Friedrich I] hohe Ankunft A:o 1731. 1 vol. fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0884",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/884",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](785,22,935,90) F.a. 6.\n\n![text](38,147,633,214) Bureus, Johannes Thomae\n\n![text](40,252,999,504) Collectanea Runica. Äro afskrifter af Rune- stenar. Tyckas wara de första af Burei Sam- lingar: och åtskilligt deribland ännu för honom otydeligt, hwilket han vidare wille studera på."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0466",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](58,81,877,201) Brinkman, Carl Gustaf von (1764-1847) diplomat, skriftställare\n\n![text](60,254,639,311) Promemoria an Herrn Heyman 1873\n\n![text](119,372,414,427) i: Autografsaml."
+}

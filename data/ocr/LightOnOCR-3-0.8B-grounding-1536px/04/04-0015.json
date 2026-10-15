@@ -1,0 +1,16 @@
+{
+ "id": "04-0015",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](122,127,405,181) Berg, Gudrun\n\n![text](122,227,904,409) Berg, Gudrun & Boström, Ingrid. Kollektiv arbete. Zigenare. Förf. av Gudrun Berg och Ingrid Boström m.fl.\n\n![text](116,427,935,496) Pjäshäfte Dramaten spelåret 1968/69. [Dupl.]\n\n![text](623,534,943,603) Vp 11d:1968/69:98"
+}

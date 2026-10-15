@@ -1,0 +1,16 @@
+{
+ "id": "17-0263",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](816,23,942,92) 0. 13.\n\n![text](42,164,762,236) Göteborgs Gymnasi i\n\n![text](46,274,840,346) jubelfest 1748. Handlingar och bref. -"
+}

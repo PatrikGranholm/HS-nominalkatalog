@@ -1,0 +1,16 @@
+{
+ "id": "06-0521",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](787,22,957,92) F.e. 24.\n\n![text](37,200,537,267) Broeman, N R\n\n![text](37,306,940,431) Berättelse om Resan till Blekinge, Skåne och Danmark, 1764."
+}

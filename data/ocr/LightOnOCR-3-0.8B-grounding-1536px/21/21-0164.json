@@ -1,0 +1,16 @@
+{
+ "id": "21-0164",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](796,25,925,101) N. 10.\n\n![text](44,198,524,379) Investigator Antiquitatum. -"
+}

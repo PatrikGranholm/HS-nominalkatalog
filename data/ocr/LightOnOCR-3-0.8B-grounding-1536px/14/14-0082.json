@@ -1,0 +1,16 @@
+{
+ "id": "14-0082",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,163,574,227) Franco, Bürgersdicus\n\n![text](38,274,981,400) Synopsis logicae. Lib.II. - i: Sperling, J.: Synopsis physica. = X.506."
+}

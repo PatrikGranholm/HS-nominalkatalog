@@ -1,0 +1,16 @@
+{
+ "id": "43-0357",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](120,122,246,179) Specus\n\n![text](117,290,835,590) Directorium pro reperiendis hymnis avsedd för bl.a. benediktinklostret i Specus i Huseby 3 [A]\n\n![page_number](704,809,875,881) 43 356"
+}

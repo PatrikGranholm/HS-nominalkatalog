@@ -1,0 +1,16 @@
+{
+ "id": "25-0118",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](822,29,972,106) U. 153.\n\n![title](27,245,711,314) Kungl. biblioteket\n\n![text](28,367,987,711) Kungl. Bibliotekets samling af utländska porträtt. Berättelse, uppsatt af Samlingens ordnare Chr. Eichhorn, dat. Stockholm i sept.1887. (Utskrifven af M.J.Eichhorn, Christ:s son). Jemte prof af underskrifter och uppsatspapper. 1 vol. folio."
+}

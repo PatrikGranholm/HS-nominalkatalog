@@ -1,0 +1,16 @@
+{
+ "id": "06-0357",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](44,154,401,224) Brenner, D\n\n![text](41,267,944,397) Memorial om Hans Czariske Maj:ts nyligen på- begynte Expedition emot Orienten 1722.\n\n![text](164,390,900,461) i: Polhem,Chr.: Blandade skrifter...\n\n![text](611,450,798,513) X. 265:3."
+}

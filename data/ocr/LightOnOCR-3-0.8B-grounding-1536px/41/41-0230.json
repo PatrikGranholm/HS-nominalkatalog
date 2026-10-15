@@ -1,0 +1,16 @@
+{
+ "id": "41-0230",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,248,933,318) Schröderheim, Herman, Biskop\n\n![text](28,362,579,429) Bref till C.F. Fallén 1792.\n\n![text](130,474,990,544) i: Fallén, C.F.: Bref till. 5. Ep. F. 1."
+}

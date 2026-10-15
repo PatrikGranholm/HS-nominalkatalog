@@ -1,0 +1,16 @@
+{
+ "id": "48-0542",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](25,72,420,137) Unionstiden\n\n![text](25,187,488,254) Ahnlund, Nils, excerpter.\n\n![text](79,301,267,366) i: L 69:81\n\n![text](714,801,884,874) 48 541"
+}

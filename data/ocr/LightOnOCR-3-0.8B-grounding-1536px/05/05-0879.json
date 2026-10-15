@@ -1,0 +1,16 @@
+{
+ "id": "05-0879",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/879",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.72,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](731,32,960,99) i: I a 7d:5g\n\n![text](35,209,408,267) B o u t s r i m é s\n\n![text](33,317,952,383) Bouts rimés och sällskapslekar (i Esseldes gömmor)\n\n![image](468,824,539,943) black circle with vertical gray line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0694",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/694",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,5,946,99) $\\times$ D. 634.\n\n![text](20,244,258,320) U t d r a g\n\n![text](22,347,999,433) ur Theatrum Europæum angående Sverige 1618-1650.\n\n![text](707,801,878,874) C69 87"
+}

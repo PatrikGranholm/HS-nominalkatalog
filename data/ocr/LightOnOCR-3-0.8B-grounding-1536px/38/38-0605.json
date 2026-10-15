@@ -1,0 +1,16 @@
+{
+ "id": "38-0605",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](11,240,340,312) [R o t h , David\n\n![text](11,364,238,425) Notis om R.\n\n![text](96,477,951,600) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52.\n\n![text](781,236,933,309) målare"
+}

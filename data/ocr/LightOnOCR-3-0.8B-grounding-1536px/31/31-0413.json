@@ -1,0 +1,16 @@
+{
+ "id": "31-0413",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.18,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](729,41,866,106) L 113:6\n\n![text](59,162,861,280) Moberg, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](62,343,357,397) Brudarnas källa.\n\n![text](59,429,974,718) Se även: Jahlenius, M., Språk och stil i Vilhelm Mobergs roman Brudarnas källa. Tvåbetygsuppsats i nordiska språk, alternativlinjen. Framlagd vid doc. Sfahres seminarium vårterminen 1971. [Stockholms Universitet.] 51 bl.\n\n![text](61,751,324,806) Duplic. Häftad\n\n![image](468,808,540,928) black circle with vertical white line"
+}

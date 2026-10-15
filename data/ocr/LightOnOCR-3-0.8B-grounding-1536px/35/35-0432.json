@@ -1,0 +1,16 @@
+{
+ "id": "35-0432",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](783,27,952,98) Vu. 3 a.\n\n![title](27,252,587,312) Petrarca, Francesco\n\n![text](29,359,969,594) Kompendium av \"De viris illustribus\" påbörjat av Petrarca själv och efter hans död fortsatt och slutfört av Lombardus a Serico. Liten fol. Brunt läder-bd."
+}

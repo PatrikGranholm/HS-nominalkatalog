@@ -1,0 +1,16 @@
+{
+ "id": "38-0347",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/347",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](120,170,629,299) Rodius, Lena se: Strindberg, August"
+}

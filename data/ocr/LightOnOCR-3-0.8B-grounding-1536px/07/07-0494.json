@@ -1,0 +1,16 @@
+{
+ "id": "07-0494",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.31,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](720,38,928,108) P. 37:1-2.\n\n![text](727,112,850,170) Johan August\n\n![text](48,146,866,224) Cederschiöld, Fredrik\n\n![text](44,261,946,383) Föreläsningskollegier efter prof. C:s diktamen.\n\n![list](83,379,931,504)\n1: Offentliga naturrätten (m.datum Lund 3 Mars 1811.)\n\n![list](86,494,966,683)\n2: Ethikan och enskilda naturrätten...höstterminen 1816 (Har tillhört Joh.Berlin). - 2 Vol. 4:0.\n\n![text](146,694,819,762) Renskrift av tvenne olika händer."
+}

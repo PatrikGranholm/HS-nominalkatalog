@@ -1,0 +1,16 @@
+{
+ "id": "08-0653",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/653",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.21,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,152,596,224) [c ö t t e r, Joachim, kamrer]\n\n![text](40,266,964,385) Bonde, Christer (1621-1659) landshövding, riksråd, pres. i kommerskoll.\n\n![text](39,442,914,556) Kvitto på pengar betalade av kamreraren Joachim Cötter 1653\n\n![text](96,614,392,671) i: Autografsaml."
+}

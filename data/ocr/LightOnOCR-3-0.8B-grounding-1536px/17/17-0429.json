@@ -1,0 +1,16 @@
+{
+ "id": "17-0429",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,27,947,106) X. 581.\n\n![text](42,151,236,220) Hagen\n\n![text](42,264,679,341) Samlingar i kemisk teknologi. -"
+}

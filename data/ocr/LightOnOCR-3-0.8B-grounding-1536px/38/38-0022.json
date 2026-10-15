@@ -1,0 +1,16 @@
+{
+ "id": "38-0022",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,246,709,313) Rezelius, Jonas Håkansson\n\n![text](30,357,762,431) Calendarium runicum ... 1634. Afskr.\n\n![text](214,471,641,541) Rålamb. Fol. N:o 147."
+}

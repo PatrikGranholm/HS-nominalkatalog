@@ -1,0 +1,16 @@
+{
+ "id": "07-0036",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](788,27,938,96) B. 387.\n\n![title](40,168,555,233) Calonius, Mattias\n\n![text](40,282,962,571) Strödda anmärkningar i borgerliga lagfarenheten, samlade af academie secreteraren wälädle hrr mgrn Calloni enskildte föreläsningar i nämnde vetenskap. För vårterminen år 1773 till minnes antecknat af H. H. Krook."
+}

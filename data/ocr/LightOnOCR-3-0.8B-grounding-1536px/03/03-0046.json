@@ -1,0 +1,16 @@
+{
+ "id": "03-0046",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](68,106,846,230) [B a g g e, Gösta Adolphsson (1882- prof. i nationalekonomi, red.)]\n\n![text](64,274,959,397) Bagge, Adolf Olof Fredrik (1832- ) bankokommissarie, stadsfullmäktig\n\n![text](64,443,903,566) Anhållan om tillträde till Kungl. Biblioteket för sonen Gösta Bagge 1899\n\n![text](121,618,416,676) i: Autografsaml."
+}

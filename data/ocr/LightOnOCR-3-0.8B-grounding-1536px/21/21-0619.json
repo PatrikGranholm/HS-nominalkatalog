@@ -1,0 +1,16 @@
+{
+ "id": "21-0619",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](51,106,590,177) [J o n s o n, Gustaf, sjöman]\n\n![text](50,222,796,287) Cronstedt, Hans Axel (1760-1851) överste\n\n![text](49,341,812,399) Resepass för sjömannen Gustaf Janson 1827\n\n![text](106,456,403,511) i: Autografsaml."
+}

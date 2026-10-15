@@ -1,0 +1,16 @@
+{
+ "id": "02-0486",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](56,116,342,172) Ar n a n d e r\n\n![text](56,228,454,287) Se: A r e n a n d e r"
+}

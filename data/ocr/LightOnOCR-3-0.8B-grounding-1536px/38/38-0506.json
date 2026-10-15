@@ -1,0 +1,16 @@
+{
+ "id": "38-0506",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/506",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](777,18,942,102) xD. 669.\n\n![text](22,247,540,319) Rosenhane, Johan\n\n![text](22,348,988,486) Diarium ... ifrån 1652 års början ... till 1661 den 1 Julii. Afskrifvet 1768."
+}

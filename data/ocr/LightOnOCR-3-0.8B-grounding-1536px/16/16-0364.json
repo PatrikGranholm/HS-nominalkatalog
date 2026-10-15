@@ -1,0 +1,16 @@
+{
+ "id": "16-0364",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](42,148,638,217) Gu d i n de la Brenellerie\n\n![text](42,262,981,466) Brev till Lovis Ulrika. Paris 1768. - i: Brev till Lovisa Ulrika.- = D. 934. D. 934 a."
+}

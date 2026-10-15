@@ -1,0 +1,16 @@
+{
+ "id": "48-0215",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](818,19,948,94) M. 26.\n\n![text](25,242,399,306) Tuneld, Eric\n\n![text](24,354,970,540) Inledning till geographien öfwer Swerige. Tr. Stockholm 1740. 8:o. Interfol. ex. med tillägg och anmärkningar af G. Benzelstierna. Orig.\n\n![text](705,801,877,871) blz 8b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0852",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/852",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.32,
+ "image_size": [
+  1536,
+  932
+ ],
+ "text": "![header](775,39,892,116) U 383\n\n![text](18,123,272,185) Botvidi\n\n![text](16,227,821,314) Bot(h)vidi, Johannes (1575–1635)\n\n![text](20,354,996,588) Inventarium över Jesuitkollegiets i Riga bibliotek, uppgjort 1622. Avskrift. Fotostatkopia av Uppsala UB ms U 271. [Pärmtit.:] Riga: Bibliotheca Coll. Soc. Jesu. Inventar 1622."
+}

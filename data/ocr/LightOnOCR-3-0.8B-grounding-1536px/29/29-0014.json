@@ -1,0 +1,16 @@
+{
+ "id": "29-0014",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](600,22,887,94) i: V.s. 144:2.\n\n![text](27,242,750,314) Ljungbladska samlingen\n\n![text](27,357,988,481) Ur Ljungbladska samlingen, inköpt 15 juni 1925. Samling av verser, pasquiller m.m."
+}

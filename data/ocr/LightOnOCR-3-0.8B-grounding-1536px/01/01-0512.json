@@ -1,0 +1,16 @@
+{
+ "id": "01-0512",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](71,92,488,211) A l a n u s, Abraham ( filolog\n\n![text](70,259,951,324) Minnesblad i J.Gezelii \"Album itinerarium\" 1704\n\n![text](131,377,428,434) i: Autografsaml.\n\n![text](577,94,872,154) 1720) teol.prof."
+}

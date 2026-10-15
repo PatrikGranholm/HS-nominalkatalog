@@ -1,0 +1,16 @@
+{
+ "id": "45-0473",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](64,181,890,281) [S t r i n d b e r g, August] SgKB doss. 3 (1849-1912)\n\n![text](77,316,833,441) Brev från Bonniers till Fritzes 1 st. kopia, 1912, orig. hos Liber AB\n\n![text](709,796,881,874) 45 471"
+}

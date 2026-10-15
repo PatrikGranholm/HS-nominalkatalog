@@ -1,0 +1,16 @@
+{
+ "id": "13-0413",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](38,182,398,257) Filipstad\n\n![text](40,299,979,484) Läroverkskataloger 1870.- i: Läroverkskataloger insända af rektorerna. = I. 132."
+}

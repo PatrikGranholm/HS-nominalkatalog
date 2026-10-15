@@ -1,0 +1,16 @@
+{
+ "id": "04-0255",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](535,56,864,122) Vp 11e:1993/94:2\n\n![text](105,170,803,240) Bergquist, Jan (1942- )\n\n![text](108,287,512,342) DEN BLINDA GUDINNAN.\n\n![text](107,397,885,517) Duplic. pjäsexemplar Stockholms Stads- teater spelåret 1993/94"
+}

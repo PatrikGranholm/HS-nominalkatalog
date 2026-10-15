@@ -1,0 +1,16 @@
+{
+ "id": "16-0514",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,175,657,252) [ Gustaf II Adolf ]\n\n![text](40,296,655,369) Porträtt på pärmen av B. 113."
+}

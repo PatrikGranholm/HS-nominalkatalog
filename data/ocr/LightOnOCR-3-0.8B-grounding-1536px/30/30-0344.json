@@ -1,0 +1,16 @@
+{
+ "id": "30-0344",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](709,64,964,142) Huseby 18 [A]\n\n![text](122,188,508,250) \"Margretenpuchlein\"\n\n![text](118,301,694,363) Bönbok, Nürnberg, ca 1430-35\n\n![image](474,831,544,948) black circular stamp with vertical white line"
+}

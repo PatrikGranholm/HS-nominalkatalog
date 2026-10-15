@@ -1,0 +1,16 @@
+{
+ "id": "24-0505",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  926
+ ],
+ "text": "![text](80,72,841,145) Kristliga esperantoförbundet\n\n![text](80,187,903,257) Kristliga esperantoförbundets arkivalier\n\n![text](80,299,329,416) Acc. 2002/16 [J], [L]"
+}

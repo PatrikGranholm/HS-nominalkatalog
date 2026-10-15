@@ -1,0 +1,16 @@
+{
+ "id": "23-0142",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](588,42,896,116) Vp 11e:1991/92:6\n\n![text](50,161,518,224) Kaufman, George S.\n\n![text](52,276,317,337) Se: Hart, Moss"
+}

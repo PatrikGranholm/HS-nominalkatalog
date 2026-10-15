@@ -1,0 +1,16 @@
+{
+ "id": "46-0501",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](70,129,977,260) [ S ö n n e r b e r g, Jacob (1770-1847) prof. i praktisk medicin ]\n\n![text](69,314,944,494) Peter Wieselgren: Carolinska Academien Karaktäristiker av lärare vid Lunds universitet p. 364\n\n![text](127,540,279,603) i: X 223\n\n![text](707,802,879,877) 66b 9b"
+}

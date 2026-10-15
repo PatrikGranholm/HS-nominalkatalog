@@ -1,0 +1,16 @@
+{
+ "id": "19-0011",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](796,22,897,84) Ih 12\n\n![text](37,130,817,250) H e b b e, Wendela, f. Åstrand (1808-1899) författarinna\n\n![text](39,309,911,424) Vittra försök, dramatiska översättningar, rollhäften m.m."
+}

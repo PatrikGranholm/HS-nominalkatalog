@@ -1,0 +1,16 @@
+{
+ "id": "03-0257",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](567,45,867,113) Vp 11e:1968/69:1\n\n![text](67,127,884,192) B a r r i e , James (1860-1937) skotsk förf.\n\n![text](67,243,790,303) Peter Pan. Övers.: Gottfried Grafström.\n\n![text](67,357,997,419) Pjäshäfte Stadsteatern spelåret 1968/69. [Duplic.]"
+}

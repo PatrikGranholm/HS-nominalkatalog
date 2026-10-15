@@ -1,0 +1,16 @@
+{
+ "id": "04-0256",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](72,116,505,174) Bergquist, Jan (1942- )\n\n![text](74,229,321,280) BRYSSELPOLKA\n\n![text](72,401,731,514) Pjäshäfte Stockholms Stadsteater spelåret 1994/95. Duplic.\n\n![text](607,61,937,124) Vp 11e:1994/95:1"
+}

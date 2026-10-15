@@ -1,0 +1,16 @@
+{
+ "id": "37-0323",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,234,933,311) Reenska släkten från Småland\n\n![text](30,354,975,472) Se: Wijkström, N., Spele Memmorial & Copie Bok H. v. 2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0203",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](600,42,904,112) Vp 11e:1986/87:7\n\n![text](62,154,644,340) Enquist, Per-Olov (1934- ) & Ehnmark, Anders (1931- )\n\n![text](63,392,305,447) FURSTESPEGEL.\n\n![text](62,497,990,628) Pjäshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]"
+}

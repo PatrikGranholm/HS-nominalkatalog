@@ -1,0 +1,16 @@
+{
+ "id": "44-0323",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](30,238,672,314) [S t i e r n m a n , And. Ant.]\n\n![text](31,363,274,424) Hans lefnad.\n\n![text](114,464,970,596) i: Bjurbäck, Biographier etc 1, sid. 66. I; 6.\n\n![text](711,800,880,876) 44 321"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0687",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/687",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](807,33,957,96) Vf.3:13\n\n![text](54,201,772,269) A l m ç v i s t , Carl Jonas Ludvig\n\n![text](55,311,811,377) Plan till en gräkisk historia. - 8:0"
+}

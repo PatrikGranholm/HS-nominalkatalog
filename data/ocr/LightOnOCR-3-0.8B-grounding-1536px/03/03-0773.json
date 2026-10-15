@@ -1,0 +1,16 @@
+{
+ "id": "03-0773",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/773",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](794,32,903,90) U 410\n\n![text](43,141,917,261) [B e n z e l s t i e r n a, Lars (1719-1800) biskop]\n\n![text](38,316,942,486) Bibliotheca Laurentii Benzelstierna..... sub hasta vendenda Upsaliae mense Februar. 1802. Upsaliae 1801.\n\n![text](40,543,999,598) Interfol.ex. med uppgifter om köpare och priser"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0213",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,172,553,237) Geijer, Erik Gustaf\n\n![text](40,287,937,412) Dödstacksägelse öfver fru Heland 1819. 2 utskrifter.- Orig.\n\n![text](101,407,916,469) i: Geijer: Släktbref m.m. = Ep.G. 4."
+}

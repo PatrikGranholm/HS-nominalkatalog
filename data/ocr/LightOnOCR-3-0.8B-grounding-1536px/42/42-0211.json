@@ -1,0 +1,16 @@
+{
+ "id": "42-0211",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](717,30,891,96) L 96:16:4\n\n![text](45,167,755,282) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](46,337,853,488) Djami och vattenandarna Radiopjäs. [Tr. 1945]\n\n![text](48,508,182,568) 64 blad\n\n![text](45,628,233,681) Maskinskr."
+}

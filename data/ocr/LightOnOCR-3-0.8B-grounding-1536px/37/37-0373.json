@@ -1,0 +1,16 @@
+{
+ "id": "37-0373",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,247,342,318) R e g e s t e r\n\n![text](27,361,577,427) Regesta diplomatica Suecia.\n\n![text](75,441,999,561) Se: Brocman, N.R., B-s topografiska samlingar. M. 10."
+}

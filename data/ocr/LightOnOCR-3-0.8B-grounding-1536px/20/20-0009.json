@@ -1,0 +1,16 @@
+{
+ "id": "20-0009",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](16,150,590,264) Hodin, Josef Paul (1905- konstkritiker, förf.\n\n![text](16,382,947,499) Memorandum om grundandet av ett Comeniusinstitut i Sverige.\n\n![text](166,612,967,723) i: L 120: 1 Bil. till brev från J. P. Hodin till Pär Lagerkvist."
+}

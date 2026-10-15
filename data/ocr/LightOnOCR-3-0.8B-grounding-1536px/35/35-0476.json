@@ -1,0 +1,16 @@
+{
+ "id": "35-0476",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/476",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 9.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](27,29,74,97) 2.\n\n![text](29,133,381,195) Petri, Claus\n\n![text](31,254,988,344) Den suenske crönicka. Skr.1578.Fol. (Ex 8 Anders Hanssons). *D. 414.\n\n![text](187,344,988,484) Skr.1578.Fol. (Ex.9 = Sigfrid Eriksons ex.) *D. 415.\n\n![text](187,484,988,544) Skr.1586.Fol. (Ex.10 = Anchars) *D. 416.\n\n![text](187,544,988,594) Skr.1587.Fol. (Ex.11) ........ *D. 417.\n\n![text](187,594,988,654) Skr.1588.Fol. (Ex.12.) ........ *D. 418.\n\n![text](187,654,988,714) Skr.1589.Fol. (Ex.13 = Per Matssons) *D. 419.\n\n![text](187,714,988,874) Skr.1589.Fol. (Ex.14 = Bengt Nilssons) *D. 420."
+}

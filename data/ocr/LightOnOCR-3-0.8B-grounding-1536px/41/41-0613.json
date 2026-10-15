@@ -1,0 +1,16 @@
+{
+ "id": "41-0613",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](542,53,860,125) Vp 11d:1971/72:11\n\n![text](118,167,896,288) Shakespear, William (1564-1616) eng. förf.\n\n![text](118,341,899,460) Romeo och Julia. Översättning: Karl Ragnar Gierow. Bearbetning: M. Ek.\n\n![text](116,560,932,629) Pjäshäfte Dramaten spelåret 1971/72. [Dupl.]"
+}

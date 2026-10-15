@@ -1,0 +1,16 @@
+{
+ "id": "12-0635",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/635",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](68,98,318,154) Esterna\n\n![text](70,207,458,263) Estebacka - Essbacka.\n\n![text](69,323,533,381) Ahnlund, Nils, excerpter.\n\n![text](127,433,315,496) i: L 69:60"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0522",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,244,525,312) Lindsköld, Erik\n\n![text](25,361,116,427) Dikt\n\n![text](111,471,988,609) i: Visbok från början av 1700-talet (s.77). Vs.36."
+}

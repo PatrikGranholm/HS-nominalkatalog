@@ -1,0 +1,16 @@
+{
+ "id": "16-0050",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](42,104,896,190) [Granberg, Hans, bokhållare, fabrikant]\n\n![text](38,211,911,327) Fredenheim, Carl Fredrik (1748-1803) kansliråd, överintendent\n\n![text](37,381,950,462) Resetillstånd för bokhållaren Hans Granberg, 1798\n\n![text](93,501,389,560) i: Autografsaml."
+}

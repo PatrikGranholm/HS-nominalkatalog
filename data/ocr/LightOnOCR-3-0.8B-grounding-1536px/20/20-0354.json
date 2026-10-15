@@ -1,0 +1,16 @@
+{
+ "id": "20-0354",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.46,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](731,15,940,92) * A. 1022.\n\n![text](38,201,576,269) Hultgren, Matthias\n\n![text](40,311,861,438) Anteckningar om svenska församlingarna i Amerika. -"
+}

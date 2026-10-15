@@ -1,0 +1,16 @@
+{
+ "id": "18-0142",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](750,24,977,95) i: Vt. 128.\n\n![text](38,177,654,240) Hamarbeck, Matthias\n\n![text](39,289,956,410) Verser vid hans bröllop med Christina Tersmeden 1680. -"
+}

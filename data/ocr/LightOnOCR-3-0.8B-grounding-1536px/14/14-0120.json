@@ -1,0 +1,16 @@
+{
+ "id": "14-0120",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,21,998,90) I.f.19:1-6.\n\n![text](42,145,744,214) Fredenheim, Carl Fredrik\n\n![text](42,258,944,383) Diarier 1748-98, 1801, 02. Tom.1-6. Egenhändigt. - Fol.\n\n![text](61,379,675,444) 1: Conceptbiographi till 1796."
+}

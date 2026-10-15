@@ -1,0 +1,16 @@
+{
+ "id": "18-0126",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](733,33,946,101) L 38: 20: 8\n\n![text](50,140,959,270) [H a m i l t o n, Henning Ludvig Hugo (1814–1886) ämbetsman, politiker]\n\n![text](49,321,961,440) Wahlström, Lydia, Henning Hamilton. Kungamötet på Fredensborg 1862.\n\n![text](133,422,761,540) [För av. Einar Nedin]"
+}

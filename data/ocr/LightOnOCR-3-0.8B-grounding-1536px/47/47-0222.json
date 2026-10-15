@@ -1,0 +1,16 @@
+{
+ "id": "47-0222",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](83,104,981,274) Teuterström, Thomas (1643-1710) kungl. räntmästare, adlad Adlercreutz\n\n![text](87,336,517,391) Se: Adlercreutz, Thomas\n\n![text](707,801,877,874) 47 221"
+}

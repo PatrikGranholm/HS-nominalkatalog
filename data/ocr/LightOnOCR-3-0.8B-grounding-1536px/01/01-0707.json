@@ -1,0 +1,16 @@
+{
+ "id": "01-0707",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](40,241,896,314) [A l m q u i s t, Carl Jonas Love] (1793-1866)\n\n![text](38,359,970,484) Se: Bäckman, W.O.A., [Impromptu om C.J.L.Almquist] [omkr. 1855?]\n\n![text](468,481,838,536) Kempes autografsaml."
+}

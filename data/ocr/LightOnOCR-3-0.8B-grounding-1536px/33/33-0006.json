@@ -1,0 +1,16 @@
+{
+ "id": "33-0006",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](796,77,944,158) I. 154.\n\n![title](24,252,464,319) N o m e n c l a t o r\n\n![text](25,363,928,549) episcoporum archiepræpositorum, præpositorum pastorumque dioeceseos Vestmanno-Dalecarlia 1754. Smal 8:o."
+}

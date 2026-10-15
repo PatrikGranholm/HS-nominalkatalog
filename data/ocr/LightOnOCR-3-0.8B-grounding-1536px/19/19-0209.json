@@ -1,0 +1,16 @@
+{
+ "id": "19-0209",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](103,166,836,276) H e i d e n s t a m, Verner von (1859-1940) förf.\n\n![text](103,340,887,398) Diktmanuskript: Till dig ett ord i nattens ro!\n\n![text](172,456,443,510) i: Autografsaml."
+}

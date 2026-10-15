@@ -1,0 +1,16 @@
+{
+ "id": "31-0458",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](718,17,893,84) L 113:2:6\n\n![text](50,128,853,254) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](55,311,555,375) Lumpsamlaren. Novell. 8 bl.\n\n![text](55,407,241,459) Maskinskr."
+}

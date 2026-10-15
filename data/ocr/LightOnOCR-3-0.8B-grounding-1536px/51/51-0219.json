@@ -1,0 +1,16 @@
+{
+ "id": "51-0219",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](85,102,844,222) [W o l f f e l t, Otto Magnus (1663-1743) överste, landshövding]\n\n![text](83,272,904,388) Appelbom, Anders (1652-1721) amiral, pres. i amiralitetsrätten\n\n![text](83,442,977,620) Inlaga till Åbo hovrätt 1711 rörande återkallandet av den till rätten insända reservations-skriften\n\n![text](142,684,437,737) i: Autografsaml.\n\n![image](464,808,534,927) black circle with vertical white stripe\n\n![text](692,803,862,877) 8LZ LS"
+}

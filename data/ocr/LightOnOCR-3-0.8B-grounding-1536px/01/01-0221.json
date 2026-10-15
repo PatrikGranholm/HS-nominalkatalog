@@ -1,0 +1,16 @@
+{
+ "id": "01-0221",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](77,107,893,222) Adlermarck, Carl Gustaf (1747-1810) kanslråd\n\n![text](77,279,711,337) Fragment av skrivelse, 1 st., 1788\n\n![text](134,396,429,451) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0320",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](755,3,902,72) I.b. 8.\n\n![text](47,227,500,294) Becker, Hugo von\n\n![text](48,346,864,467) Biografiska anteckningar rörande adeliga ätten von Becker... 1876. - Orig. 4:0."
+}

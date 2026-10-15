@@ -1,0 +1,16 @@
+{
+ "id": "03-0806",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/806",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](83,112,944,234) B e r c h, Anders d.ä. (1711–1774) prof. i na- tionalekonomi, akademiräntmästare\n\n![text](83,341,922,471) Resepass för kommissarien Johan Rudolph Bärt- ling 1734\n\n![text](143,519,440,579) i: Autografsaml."
+}

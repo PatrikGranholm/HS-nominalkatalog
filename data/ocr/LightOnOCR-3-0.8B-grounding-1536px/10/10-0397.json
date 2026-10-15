@@ -1,0 +1,16 @@
+{
+ "id": "10-0397",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,157,253,229) Du Roy\n\n![text](40,270,957,459) Bref till Lovisa Ulrika. Normandie 1753. - i: Brev till Lovisa Ulrika. = D.934. = D.934 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0429",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](27,251,384,317) Stockholm\n\n![text](29,361,994,491) Se: Ehrensvärd, A.: Anteckningar under en resa. 1747. M. 175: 1-2.\n\n![text](711,799,881,874) 44 426"
+}

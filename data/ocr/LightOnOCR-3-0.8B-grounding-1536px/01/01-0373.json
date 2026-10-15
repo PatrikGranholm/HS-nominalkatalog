@@ -1,0 +1,16 @@
+{
+ "id": "01-0373",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](85,133,911,256) A f z e l i u s, Lars Peter (1779-1847) kontraktsprost, teol.dr.\n\n![text](87,304,706,368) Intyg rörande dir. Chr. Johansson\n\n![text](142,422,440,479) i: Autografsaml."
+}

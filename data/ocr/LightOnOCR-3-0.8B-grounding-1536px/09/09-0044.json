@@ -1,0 +1,16 @@
+{
+ "id": "09-0044",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,146,505,212) Dahlberg, Erik\n\n![text](50,261,931,435) Verser öfver D- i: Dahlberg: Lefvernesbeskrifning.- I.d. 1."
+}

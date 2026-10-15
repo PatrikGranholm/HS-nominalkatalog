@@ -1,0 +1,16 @@
+{
+ "id": "45-0002",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](683,87,927,161) *D. 127 a,b,\n\n![text](27,247,972,481) Strada von Rosberg, Octavius de Egregium et novum opus de vitis imperatorum et cæsarum Romanorum ... 1-2. Orig. Fol. 2 vol.\n\n![text](705,801,874,875) 100 57"
+}

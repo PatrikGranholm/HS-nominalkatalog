@@ -1,13 +1,16 @@
 {
  "id": "01-0041",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/41",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 37.99,
+ "temperature": 0.0,
+ "seconds": 2.48,
  "image_size": [
   1536,
   912
  ],
- "text": "![text](187,201,737,271) Acklinga socken, Skarab.län.\n\n![text](184,312,453,384) F.h.9 avd.83."
+ "text": "![text](187,201,737,269) Acklinga socken, Skarab.län.\n\n![text](183,311,452,384) F.h.9 avd.83."
 }

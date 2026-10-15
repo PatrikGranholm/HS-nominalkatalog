@@ -1,0 +1,16 @@
+{
+ "id": "14-0755",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/755",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](60,139,738,198) Författarförlaget\n\n![text](62,309,739,369) Se förteckning i Realkatalogen: L\n\n![text](62,424,331,481) Acc. 1990/106"
+}

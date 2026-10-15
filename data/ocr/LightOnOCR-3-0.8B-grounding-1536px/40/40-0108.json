@@ -1,0 +1,16 @@
+{
+ "id": "40-0108",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](744,29,972,103) i: Vt. 128.\n\n![text](11,241,916,316) [S a l a n d e r , Johan, bergfogde ]\n\n![text](11,362,540,431) Verser vid hans graf 1730."
+}

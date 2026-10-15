@@ -1,0 +1,16 @@
+{
+ "id": "02-0122",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](51,262,561,339) [A n d r e a s (apostel)]\n\n![text](51,397,891,514) Se: Dahlgren, F.A., Legender om apostelen Andreas.\n\n![text](596,517,803,578) L.13:3b:6."
+}

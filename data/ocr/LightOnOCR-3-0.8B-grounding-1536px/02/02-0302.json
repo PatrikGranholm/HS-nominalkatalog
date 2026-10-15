@@ -1,0 +1,16 @@
+{
+ "id": "02-0302",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.32,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,179,481,252) Apokalypsen\n\n![text](40,294,596,364) Se : Johannis uppenbarelse"
+}

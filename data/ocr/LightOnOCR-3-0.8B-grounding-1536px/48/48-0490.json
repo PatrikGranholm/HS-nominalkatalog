@@ -1,0 +1,16 @@
+{
+ "id": "48-0490",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](142,206,672,271) Undenäs socken, Skarab.län.\n\n![text](140,314,429,384) F.h.9. avd.24.\n\n![page_number](714,801,887,875) 687 87"
+}

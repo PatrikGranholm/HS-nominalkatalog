@@ -1,0 +1,16 @@
+{
+ "id": "39-0460",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](703,15,909,88) i: V. 128.\n\n![text](26,244,446,309) R ö ö k , Gustaf von\n\n![text](25,352,998,483) Verser vid hans bröllop 1802 med Ulrika Thalena Boij af A.B."
+}

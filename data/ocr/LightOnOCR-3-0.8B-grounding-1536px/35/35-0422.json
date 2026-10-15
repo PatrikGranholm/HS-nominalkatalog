@@ -1,0 +1,16 @@
+{
+ "id": "35-0422",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](24,244,957,314) Pétis de la Croix, François\n\n![text](27,361,972,483) Se: Pärsiska Sagor. Vr. 33. \" : Tusende och en dag. Vr. 40."
+}

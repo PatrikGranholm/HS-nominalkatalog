@@ -1,0 +1,16 @@
+{
+ "id": "06-0558",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](749,67,937,133) B. 362 b.\n\n![text](39,181,513,244) Brodinus, Olaus\n\n![text](38,293,962,474) Florolegium juridicum öfver vår svenska lagh, som fördelas uthi tree böcker. Sammansatt aff Olao Brodino.- Stockholm d. 1 januari 1673."
+}

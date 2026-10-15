@@ -1,0 +1,16 @@
+{
+ "id": "30-0006",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](29,244,222,304) M a c e r\n\n![text](29,354,805,424) De virtutibus herbarum. Engelsk bearb.\n\n![text](194,468,559,531) i: Medical tracts.\n\n![text](864,471,990,544) X. 91."
+}

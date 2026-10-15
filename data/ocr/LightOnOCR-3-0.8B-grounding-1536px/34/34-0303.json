@@ -1,0 +1,16 @@
+{
+ "id": "34-0303",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](681,24,969,96) I. h. 13a: 18.\n\n![text](27,242,968,483) von Otter, Gustaf, generalmajor, f.1775, d.1820. Brev från v.Otter till överste Salomon Hederstierna. 20 st. 1 cahier."
+}

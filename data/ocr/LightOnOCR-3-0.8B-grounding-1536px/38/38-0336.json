@@ -1,0 +1,16 @@
+{
+ "id": "38-0336",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](759,54,931,120) Ih 46:E:4\n\n![text](108,157,816,302) R o b s o n, Olof (Olle) Rutger (1904-advokat\n\n![text](109,361,833,508) Anteckningar rörande Verner von Heidenstams sjukdom, 1945."
+}

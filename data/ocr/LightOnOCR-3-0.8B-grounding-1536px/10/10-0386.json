@@ -1,0 +1,16 @@
+{
+ "id": "10-0386",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,224,503,300) [D u r æ u s, Johannes]\n\n![text](29,340,909,472) Testimonium för J- D- , maj 1638; brev till dens. från Hugo Grotius m.m.\n\n![text](131,509,659,588) Engestr. B.I.2.11.(nr 14)."
+}

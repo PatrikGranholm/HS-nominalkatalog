@@ -1,0 +1,16 @@
+{
+ "id": "20-0047",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](157,251,711,327) Hogstads socken, Österg.län.\n\n![text](158,366,446,435) F.m.30. bl.20.\n\n![text](157,478,427,549) F.h.7.avd.98."
+}

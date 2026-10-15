@@ -1,0 +1,16 @@
+{
+ "id": "04-0695",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/695",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](827,52,957,127) A. 65.\n\n![text](38,179,388,251) Birgitta.\n\n![text](39,284,946,420) Uppenbarelser. 2 bl. i Birgittas egen ned- skrift."
+}

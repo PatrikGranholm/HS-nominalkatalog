@@ -1,0 +1,16 @@
+{
+ "id": "03-0828",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/828",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](816,58,944,127) M.172.\n\n![text](46,222,460,287) B e r c h , Christer\n\n![text](44,336,946,518) Dagbok öfver en resa till Roslags-bergslagen hållen år 1753. - Orig. tillegnadt grefve Claes Ekeblad. 8:o. 170 s.+ 3 tab."
+}

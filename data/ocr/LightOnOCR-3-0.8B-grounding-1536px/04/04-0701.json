@@ -1,0 +1,16 @@
+{
+ "id": "04-0701",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.05,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](816,16,943,84) A. 14.\n\n![text](46,164,459,241) [ Birgitta ]\n\n![text](44,284,999,531) Acta et processus canonizacionis beate Birgitte. Handskr. från slutet av 1300-t. (italiensk kanslistil) tillhörig Vadstena kloster. - Papp. 1 Vol. Fol.\n\n![text](55,554,416,684) Även MfH 406 (neg.) \" 415 (pos.)"
+}

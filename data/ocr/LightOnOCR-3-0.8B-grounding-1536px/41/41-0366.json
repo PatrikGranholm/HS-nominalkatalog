@@ -1,0 +1,16 @@
+{
+ "id": "41-0366",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](64,201,566,264) Schölsström, Birger\n\n![text](64,372,938,440) Diverse Viktor Rydbergiana, meddelade Karl Warburg,\n\n![text](303,484,529,556) i R. 34: 144."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0287",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/287",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,47,948,122) B. 509.\n\n![text](47,147,320,222) C o n c e p t\n\n![text](47,261,927,397) Concept einer schwedischen Bergk-Ordnung. - 4:0."
+}

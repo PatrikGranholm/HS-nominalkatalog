@@ -1,0 +1,16 @@
+{
+ "id": "01-0253",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](759,27,903,92) Vs.132.\n\n![text](45,167,644,237) Adlersparre, Georg\n\n![text](46,281,475,347) Bref till och från A.\n\n![text](188,340,759,403) i: Ströskrifter, Samlade...."
+}

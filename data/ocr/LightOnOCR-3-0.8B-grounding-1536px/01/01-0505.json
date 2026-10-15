@@ -1,0 +1,16 @@
+{
+ "id": "01-0505",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](772,5,918,68) I.a.10.\n\n![text](40,214,775,303) Akrell, Karl Fredrik (d.1868).\n\n![text](40,340,924,536) Minnestaflor, tecknade på ålderdomen. Egenhändigt manuskript av general C.F.Akrell. 1 Vol. Fol. 362 sid. 1924/16."
+}

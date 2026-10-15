@@ -1,0 +1,16 @@
+{
+ "id": "02-0553",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](751,44,902,116) * A.455\n\n![text](42,239,151,300) A r s\n\n![text](40,354,920,534) moriendi. Johannis Gerson laerdom huru man skel laeri dö. Avskr. av den tr. uppl.1514 av J.A.Steckau."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0441",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.8,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![page_number](55,45,81,100) 2\n\n![text](849,45,935,105) LA 1\n\n![text](108,101,916,162) Frisinnade Landsföreningens arkiv\n\n![text](111,184,416,240) H 1-16 Statistik\n\n![text](111,240,451,299) K 1-2 Fotografier\n\n![text](109,294,989,364) Ö 1-25 Enskilda tjänstemäns efterlämnade papper\n\n![text](109,350,435,418) Ö 26 Pressklipp\n\n![text](109,407,434,471) Ö 27 Trycksaker\n\n![text](109,464,598,527) Ö 28 Manus och korrektur\n\n![text](111,545,746,617) [ se förteckning i realkatalogen ]\n\n![text](109,634,671,700) Acc. 1961/37; 1962/14; 1966/45"
+}

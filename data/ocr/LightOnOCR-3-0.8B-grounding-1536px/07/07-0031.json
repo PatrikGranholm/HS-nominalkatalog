@@ -1,0 +1,16 @@
+{
+ "id": "07-0031",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](568,18,942,134) Tjänsteex. Handskr.-avd.\n\n![text](29,173,477,237) Calmer, Christian\n\n![text](27,261,940,380) Utbildning av bibliotekspersonal. Några fakta och synpunkter. 1953.\n\n![text](27,660,269,724) Acc. 1974/117"
+}

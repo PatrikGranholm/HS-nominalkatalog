@@ -1,0 +1,16 @@
+{
+ "id": "37-0229",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](28,248,222,311) Rasbo\n\n![text](29,361,975,479) De portento Rasboensi aliasque ejusmodi in Up- landia.\n\n![text](171,527,705,601) Engestr. B.I.2.24.(N:o 7)."
+}

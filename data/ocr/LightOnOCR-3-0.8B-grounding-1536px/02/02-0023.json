@@ -1,0 +1,16 @@
+{
+ "id": "02-0023",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](657,51,809,106) D 1020 c\n\n![text](31,130,879,247) Ankarström, Jacob Johan (1762–1792) kapten\n\n![text](31,242,996,421) [Bekännelse om kungamordet.] Ankarströms skriftliga bekännelse af den 3 april. Avskrift utförd av rikshistoriografen Jonas Hallenberg (1748–1834).\n\n![text](31,787,256,851) Acc. 1977/33"
+}

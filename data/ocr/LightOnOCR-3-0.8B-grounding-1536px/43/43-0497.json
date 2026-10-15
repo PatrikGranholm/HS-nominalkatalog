@@ -1,0 +1,16 @@
+{
+ "id": "43-0497",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/497",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](720,57,926,135) i:B.190 c.\n\n![text](44,229,358,299) S t a d s l a g\n\n![text](42,348,929,465) Magnus Erikssons stadslag. - Defekt: slutet av tjuvabalken saknas. s.21-322.\n\n![footer](40,807,232,881) 1961/39:2\n\n![page_number](703,801,875,875) 96b 87"
+}

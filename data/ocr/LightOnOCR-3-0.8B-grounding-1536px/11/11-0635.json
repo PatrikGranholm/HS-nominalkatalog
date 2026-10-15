@@ -1,0 +1,16 @@
+{
+ "id": "11-0635",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/635",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](770,29,979,101) i: Vt.128.\n\n![text](37,161,816,231) E k e n d a h l , Anders, riksdagsman\n\n![text](39,276,490,340) Verser vid hans död. -"
+}

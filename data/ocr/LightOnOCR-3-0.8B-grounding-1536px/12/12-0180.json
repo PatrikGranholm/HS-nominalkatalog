@@ -1,0 +1,16 @@
+{
+ "id": "12-0180",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](688,12,916,84) i: U. 373.\n\n![text](42,181,775,261) [ Eneroth, Per Olof Emanuel ]\n\n![text](41,299,937,424) Boksamling, [ Katalog i maskinskrift]. - Fol. 1 häfte, 8 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0422",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,252,635,324) Nydala socken, Jönk. län.\n\n![text](164,359,434,438) F.1.9:4 s.52."
+}

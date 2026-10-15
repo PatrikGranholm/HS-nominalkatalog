@@ -1,0 +1,16 @@
+{
+ "id": "16-0470",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,168,416,245) [ Gustaf I ]\n\n![text](40,282,918,360) Porträtt af G- . = Rålamb. Fol., nr.151."
+}

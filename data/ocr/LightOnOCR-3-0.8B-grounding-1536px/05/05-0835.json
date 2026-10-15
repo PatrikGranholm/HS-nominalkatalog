@@ -1,0 +1,16 @@
+{
+ "id": "05-0835",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/835",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,111,847,217) B o t i n, Anders af (1724-1790) kammarråd, historiker\n\n![text](54,277,813,339) Anhållan om resepass för Truls Morin 1767\n\n![text](111,397,407,452) i: Autografsaml."
+}

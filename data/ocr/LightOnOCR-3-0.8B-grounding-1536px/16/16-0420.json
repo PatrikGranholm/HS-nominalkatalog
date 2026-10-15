@@ -1,0 +1,16 @@
+{
+ "id": "16-0420",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](48,54,687,129) Gunnlaug Ormstunga\n\n![text](51,172,513,235) Ahnlund, Nils, excerpter.\n\n![text](107,282,314,347) i: L 69:116"
+}

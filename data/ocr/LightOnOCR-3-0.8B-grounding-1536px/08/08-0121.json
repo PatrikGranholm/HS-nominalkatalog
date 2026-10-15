@@ -1,0 +1,16 @@
+{
+ "id": "08-0121",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](31,0,757,199) Codex Magliabechi\n\n![text](635,158,994,316) XXXVI, 62\n\n![text](85,281,537,487) Se : Florens"
+}

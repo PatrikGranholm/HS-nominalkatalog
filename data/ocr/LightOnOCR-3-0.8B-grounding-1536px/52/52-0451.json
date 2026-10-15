@@ -1,0 +1,16 @@
+{
+ "id": "52-0451",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,19,946,96) i: X. 213.\n\n![title](24,241,298,312) Ölander\n\n![text](25,356,968,479) Annotationes logicae breves collectae ad lectio- nem domini Ölandri. Anteckn. av G. Söderlind.\n\n![text](698,814,868,887) 52 451"
+}

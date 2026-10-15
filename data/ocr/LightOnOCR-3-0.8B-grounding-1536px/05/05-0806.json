@@ -1,0 +1,16 @@
+{
+ "id": "05-0806",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/806",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,117,616,240) Bosse, Harriet (1878-1961) skådesp.\n\n![text](40,293,709,354) Brev till Olof Rabenius, 1 st., 1921\n\n![text](96,410,392,466) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0422",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](98,130,881,249) G e r s t e n n e i e r, Eugen (1906- ) vä.ty. politiker, teol. dr\n\n![text](98,307,953,482) Zur Geschichte des Umsturzversuchs von 20 Juli 1944, 2 st. intervjuer i Neuer Züricher Zei- tung, 1945\n\n![text](191,534,360,590) i: L 91:2"
+}

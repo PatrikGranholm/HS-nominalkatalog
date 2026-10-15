@@ -1,0 +1,16 @@
+{
+ "id": "11-0050",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](39,133,911,318) E d e l c r a n t z, Abraham Niklas (1754-1821) kanslråd, överintendent, teaterdir.\n\n![text](38,360,948,484) Till protokollet ang. kamrerare beställningen vid postverket. 3 s.\n\n![text](92,540,387,598) i: Autografsaml."
+}

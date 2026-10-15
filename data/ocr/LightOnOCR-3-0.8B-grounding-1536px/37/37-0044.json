@@ -1,0 +1,16 @@
+{
+ "id": "37-0044",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](762,37,929,118) *D. 735.\n\n![text](26,251,546,316) Puffendorf, S\n\n![text](29,367,994,604) Efterlefvor om Sverige, eller hemlig under-rättelse om de i detta konungarike under kon. Carl XI regering skedda förändringar, öfversatt af C. Nyrén."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0116",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](740,13,999,98) Ep. S. 20-41\n\n![text](27,242,481,312) Snoilsky, Carl\n\n![text](28,354,538,421) Brev från och till C- S-.\n\n![page_number](690,807,864,897) 43 115"
+}

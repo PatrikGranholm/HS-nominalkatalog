@@ -1,0 +1,16 @@
+{
+ "id": "13-0224",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](624,46,930,116) Vp 11e:1975/76:8\n\n![text](88,162,850,283) F a s s b i n d e r, Rainer Werner (1946- ty. förf.\n\n![text](88,336,868,452) Petra von Kants bittra tårar. Övers.: Lars Bjurman.\n\n![text](90,509,999,578) Pjäshäfte Stadsteatern spelåret 1975/76. [Duplic]\n\n![image](465,814,536,935) black circle with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0518",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](152,244,481,307) Krokeks kloster.\n\n![text](150,354,442,424) F.h.7. avd.20."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0061",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](33,135,985,212) [Smetana, Bedrich (1824-1884) tj. tonsättare]\n\n![text](30,317,914,384) Norlind, Tobias, Smetana i Göteborg (manuskript)\n\n![text](140,487,747,557) i: L 112:2: $\\mathcal{A}$ (Smetana-samlingen)\n\n![text](711,802,884,881) 090 43"
+}

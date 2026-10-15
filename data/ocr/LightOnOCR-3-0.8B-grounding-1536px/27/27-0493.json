@@ -1,0 +1,16 @@
+{
+ "id": "27-0493",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/493",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](675,25,951,95) Ep.L 14 c:1-2\n\n![text](24,146,462,209) Levertin, Anna\n\n![text](26,257,948,381) Brev från Hilma Angered-Strandberg, 47, 1895-1916 o. odat. samt ett antal fragment."
+}

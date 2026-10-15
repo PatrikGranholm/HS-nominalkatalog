@@ -1,0 +1,16 @@
+{
+ "id": "03-0645",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/645",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.54,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](46,146,962,272) [ Benzelius, Erik (1675-1743), Ärkebiskop]\n\n![text](44,267,900,333) Se: Broman, F.C.: Minne öfver... i: I.b.15.\n\n![text](62,344,999,689) \": Parch, E.: Alphab. namnreg. öfver de 17 brefbanden til äb. E.B-s´ d.y. [tillh. Linköpings stiftsbibliotek], i: Strödda handlingar, förteckningar m.m. rör.offentl.bibliotek, i: U.86.\n\n![text](64,701,962,819) \": Thun, J.: Memoria... archiepiscopi Erici Benzeli, i: I.b.14."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0120",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](724,31,914,96) L 100:1-27\n\n![text](36,142,838,262) Nordström, Karl Fredrik (1855-1923) målare\n\n![text](37,351,933,584) Karl Nordströms papper. Brev till och från Karl Nordström samt dag- och anteckningsböcker; Brev till Tekla Nordström [Se innehålls- och brevför-teckning i realkat.]\n\n![footer](27,887,271,952) acc. 1971/149"
+}

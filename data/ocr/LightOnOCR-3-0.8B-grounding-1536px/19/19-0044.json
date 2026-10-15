@@ -1,0 +1,16 @@
+{
+ "id": "19-0044",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](716,33,870,90) H h 2a:2\n\n![text](101,138,777,261) Hedberg, Alf Jonas (1903- ) major\n\n![text](103,311,846,375) Stamtavla över Värmlandssläkten Hedberg."
+}

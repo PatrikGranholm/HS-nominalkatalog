@@ -1,0 +1,16 @@
+{
+ "id": "04-0155",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](785,0,941,80) V.f. 40.\n\n![text](53,204,452,269) Bergklint, Olof\n\n![text](53,377,961,554) Samling af herr prosten Bergklints poetiska arbeten. - Ägd eller förvärvad av Jacob Ulrik Nymansson, Gladsax den ... febr. 1791. Flera olika händer. 4:0."
+}

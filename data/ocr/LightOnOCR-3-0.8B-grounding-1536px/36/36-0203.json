@@ -1,0 +1,16 @@
+{
+ "id": "36-0203",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](825,25,974,102) Vt. 81.\n\n![title](30,257,266,318) Poemer\n\n![text](31,366,977,600) till Gustaf III:s ära, skålar, Brunnsällskaps rolighet från Söderköping. Allt 1772 av C. G. Leopold, Matts Nyren, Carl Nyren. Den senares handstil. 8:0."
+}

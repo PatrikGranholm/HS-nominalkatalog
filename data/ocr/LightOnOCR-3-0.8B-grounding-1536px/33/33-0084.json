@@ -1,0 +1,16 @@
+{
+ "id": "33-0084",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](725,72,931,151) i: Vo. 49.\n\n![text](29,244,997,312) Nordiska sällskapet i London\n\n![text](30,359,975,537) Kallelsebref till filos. adj. i Upsala mag. Benj. C.H.Höijer (före 1809). Undertecknadt af S.C.Nisser, ordförande."
+}

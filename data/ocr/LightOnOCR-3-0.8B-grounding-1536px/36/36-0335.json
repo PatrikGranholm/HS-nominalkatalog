@@ -1,0 +1,16 @@
+{
+ "id": "36-0335",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.25,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](51,87,835,154) Polska regeringsfrågan\n\n![text](53,198,701,260) Polens västgräns. Katynutredningen.\n\n![text](53,314,515,374) Ahnlund, Nils, excerpter.\n\n![text](110,427,297,486) i: L 69:80"
+}

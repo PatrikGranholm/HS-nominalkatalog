@@ -1,0 +1,16 @@
+{
+ "id": "24-0090",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](50,137,966,247) K o c k, Jakob (1661-1736) överstelöjtnant, adlad Cronström\n\n![text](53,308,428,364) Se: Cronström, Jakob"
+}

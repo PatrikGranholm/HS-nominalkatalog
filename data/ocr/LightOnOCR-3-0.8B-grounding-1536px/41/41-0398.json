@@ -1,0 +1,16 @@
+{
+ "id": "41-0398",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,127,911,254) S c h ö n f e l d t, Erica Helena f. Adlerberg (1717-1781)\n\n![text](53,292,557,359) Se: Adlerberg, Erica Helena"
+}

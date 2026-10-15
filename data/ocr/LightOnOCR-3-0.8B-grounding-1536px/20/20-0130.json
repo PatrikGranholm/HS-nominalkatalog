@@ -1,0 +1,16 @@
+{
+ "id": "20-0130",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](30,81,390,140) Holmkyrkan\n\n![text](30,197,825,259) Militär gudstjänst i Hedvig Eleonora kyrka.\n\n![text](31,314,494,374) Ahnlund, Nils, excerpter.\n\n![text](87,429,275,490) i: L 69:33"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0603",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](809,16,959,91) Vf. 63.\n\n![text](40,160,270,224) Carl XV\n\n![text](38,269,998,396) Ausgewählte Gedichte von C-. [Carl XV]. Ins Deutsche übertragen [ von M. R.]. - 4:0. 26 bl."
+}

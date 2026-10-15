@@ -1,0 +1,16 @@
+{
+ "id": "06-0483",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](859,40,946,111) N 77\n\n![text](52,100,683,165) Brito, Guilemus (1200-talet)\n\n![text](52,207,961,333) Lexicon Latinum, Etymologicum. [= Summa vel Expositiones difficiliorum verborum de Biblia.]\n\n![text](52,382,958,447) Defekt (början och slut felar). 1 vol. fol. Perg.\n\n![image](467,807,539,928) black circular stamp with vertical white line"
+}

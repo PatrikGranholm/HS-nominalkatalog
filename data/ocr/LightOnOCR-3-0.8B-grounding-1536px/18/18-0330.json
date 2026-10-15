@@ -1,0 +1,16 @@
+{
+ "id": "18-0330",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](757,16,948,94) * A. 532.\n\n![text](46,166,444,237) H a n d l i n g a r\n\n![text](47,276,969,393) Kongl. evangeliibokskomiténs handl. 1815-21.- 1 Portf."
+}

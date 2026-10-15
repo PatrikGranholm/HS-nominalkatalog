@@ -1,0 +1,16 @@
+{
+ "id": "01-0341",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](31,214,262,275) Aeneas\n\n![text](29,317,972,454) Aeneas i Carthagò. Stor heroisk tragedi. 1844. 4:0.\n\n![text](70,497,440,564) Se: Sätherberg, H."
+}

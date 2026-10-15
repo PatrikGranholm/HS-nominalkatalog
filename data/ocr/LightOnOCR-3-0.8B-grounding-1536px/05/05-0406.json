@@ -1,0 +1,16 @@
+{
+ "id": "05-0406",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.45,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](775,62,918,127) S.160a.\n\n![text](40,221,962,348) Blomdahl, Karl-Birger (1916–1968) tonsättare\n\n![text](43,390,328,462) [Aniara. 1–2.]\n\n![list](77,477,714,549)\n1. [Partitur till Aniara]. Fol.\n\n![list](78,562,941,690)\n2. Aniara. Manus till Mimaband 1–3. [Pärmtitel]. 1 ringpärm.\n\n![text](76,866,229,937) 1959/66\n\n![text](550,727,966,983) [Huvudparten av Blomdahls manuskript finns i Musikbibl., Sveriges Radio.]"
+}

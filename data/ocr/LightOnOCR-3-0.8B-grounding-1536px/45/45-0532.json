@@ -1,0 +1,16 @@
+{
+ "id": "45-0532",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](759,84,974,172) SgKB 1993/164\n\n![text](111,207,662,272) $\\left\\{ \\begin{array}{l} \\text{S t r i n d b e r g, August} \\end{array} \\right\\}$\n\n![text](112,320,864,497) Zola, Emile: Therese Raquin : drama i fire akter, 1886. Har tillhört Strindberg.\n\n![page_number](694,806,866,888) 45 530"
+}

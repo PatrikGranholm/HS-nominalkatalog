@@ -1,0 +1,16 @@
+{
+ "id": "34-0305",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.72,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](785,24,953,96) I. o. 5.\n\n![text](27,243,587,310) Otterström, Jacob\n\n![text](29,355,977,481) Början till en självbiografi, smärre politiska tillfällighetsdikter m.m. 1 konvolut folio."
+}

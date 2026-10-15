@@ -1,0 +1,16 @@
+{
+ "id": "49-0203",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](33,74,875,214) Valentin, Karl Frithiof (1853-1918) tonsättare, musikhistoriker\n\n![text](31,303,464,377) L 112:9 a - Biographica\n\n![text](30,418,463,490) L 112:9 b - fotografier\n\n![page_number](698,800,872,881) 822 67"
+}

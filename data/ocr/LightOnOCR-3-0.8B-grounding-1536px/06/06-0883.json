@@ -1,0 +1,16 @@
+{
+ "id": "06-0883",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/883",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](768,40,936,106) F.a. 12.\n\n![text](39,158,633,220) Bureus, Johannes Thomae\n\n![text](40,270,959,396) Collectanea. - 8:o. Sumla kallad. En kladd af mer än 700 paginis."
+}

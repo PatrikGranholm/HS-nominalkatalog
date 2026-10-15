@@ -1,0 +1,16 @@
+{
+ "id": "35-0383",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](31,188,918,322) P e r s o n, Jöns, borgare o. handlande i Nyköping\n\n![text](33,357,666,433) Se: Fastebrev ... B. 500 a: 17."
+}

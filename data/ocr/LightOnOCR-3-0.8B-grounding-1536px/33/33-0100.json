@@ -1,0 +1,16 @@
+{
+ "id": "33-0100",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](5,214,655,282) + [N o r d s t r a n d h, Axel Herman]\n\n![text](38,391,911,454) Se: Lagerkranz, J.L., Kyrkoherden A.H. Nordstrandh.\n\n![text](825,442,959,548) S.n.92."
+}

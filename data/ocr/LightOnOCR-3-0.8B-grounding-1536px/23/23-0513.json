@@ -1,0 +1,16 @@
+{
+ "id": "23-0513",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](44,34,929,106) 2. I.186,187,188\n\n![text](25,193,664,266) Klercker, C U af\n\n![text](10,317,829,388) [Alfabetisk förteckning öfver medlemmar]\n\n![text](24,429,966,614) S:t C[aroli] F[inska]T[immermans] H[ydda] på Sweaborg. Matrikel för åren 1763-1807. Upprättad af C.U.af Klercker. 1 vol. avl. folio."
+}

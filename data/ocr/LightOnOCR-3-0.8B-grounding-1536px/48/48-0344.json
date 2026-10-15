@@ -1,0 +1,16 @@
+{
+ "id": "48-0344",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,282,977,366) [Törnström, Joh. bildhuggare]\n\n![text](25,405,578,472) Biografiska uppgifter om T.\n\n![text](87,519,968,652) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. I. 52.\n\n![text](705,801,877,872) $\\mathbf{E b E} \\quad 87$"
+}

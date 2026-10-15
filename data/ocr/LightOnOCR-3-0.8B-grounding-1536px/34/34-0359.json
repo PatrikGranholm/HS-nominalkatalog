@@ -1,0 +1,16 @@
+{
+ "id": "34-0359",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](12,241,631,324) [O x e n s t i e r n a , Axel]\n\n![text](14,366,997,497) Se: Grotius, H., Epistola ad A- O-. Engestr. C. IV.1.35."
+}

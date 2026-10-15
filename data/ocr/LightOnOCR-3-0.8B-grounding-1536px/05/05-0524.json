@@ -1,0 +1,16 @@
+{
+ "id": "05-0524",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.02,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](50,96,846,224) [B o i j, Anton von (1631-1710) bruksägare, assessor]\n\n![text](49,266,879,391) Cronhielm, Salomon (1666-1724) landshövding, överstallmästare, riksråd\n\n![text](44,443,957,787) Inlaga till Svea hovrätt med berättelse om bruksägaren Anthon von Boijs suplique och hovrättens beslut att von Boijska stärbhuset ej bliver överilat med executorer. Berättelse om Anthon von Boijs inbetalade summor till räntmästare Magnus Höök 1711\n\n![image](462,811,535,931) black circle with vertical white line\n\n![text](100,844,396,901) i: Autografsaml."
+}

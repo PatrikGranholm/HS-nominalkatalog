@@ -1,0 +1,16 @@
+{
+ "id": "35-0275",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](805,22,951,92) X. 912.\n\n![text](27,240,566,309) Pellegrin, M J\n\n![text](28,352,933,590) Traités d'escrime à l'épée et d'escrime à la bayonette, suivis d'un Traité de Télégraphie militaire à l'usage des troupes en campagne. Février 1861."
+}

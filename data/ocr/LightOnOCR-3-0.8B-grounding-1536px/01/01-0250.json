@@ -1,0 +1,16 @@
+{
+ "id": "01-0250",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](751,26,957,92) * D.1042.\n\n![text](38,177,638,247) Adlersparre, Georg\n\n![text](41,294,983,414) Berättelse om revolutionens utbrott i Vermland 1809, daterad Mariestad d. 16 Dec. 1810. Orig."
+}

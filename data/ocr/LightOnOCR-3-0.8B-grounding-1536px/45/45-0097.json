@@ -1,0 +1,16 @@
+{
+ "id": "45-0097",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](516,19,925,168) SgKB:2002/52 pf\n\n![text](62,103,361,207) STRINDBERG\n\n![text](54,222,387,352) [EN BLÅ BOK]\n\n![text](56,337,940,544) Disposition til en samlingsutgårn av B.B\n\n![text](703,796,875,879) 45 096"
+}

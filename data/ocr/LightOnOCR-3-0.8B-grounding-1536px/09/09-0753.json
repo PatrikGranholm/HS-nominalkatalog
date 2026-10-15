@@ -1,0 +1,16 @@
+{
+ "id": "09-0753",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/753",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,201,577,269) Della Valletta\n\n![text](42,309,837,440) Se: La Valette, Louis: Charles Gaston de hogaret. -"
+}

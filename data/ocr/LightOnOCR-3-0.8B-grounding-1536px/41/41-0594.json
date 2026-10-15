@@ -1,0 +1,16 @@
+{
+ "id": "41-0594",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/594",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](572,53,893,125) Vp 11d:1973/74:12\n\n![text](111,169,890,292) S h a k e s p e a r e, William (1564-1616) eng. förf.\n\n![text](111,346,967,464) Hamlet. Övers.: Allan Bergstrand. Bearb.: Lars Göran Carlson.\n\n![text](118,536,937,607) Pjäshäfte Dramaten spelåret 1973/74. [Dupl.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0086",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/86",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](46,177,333,242) Grau, Olof\n\n![text](44,292,898,414) Några elixirs preparerande och några huscurer upptecknade. -\n\n![text](105,409,920,593) i: Grau, O.: En nyttig bok, som innehåller såväl en god hushållning, som hälsans i ackt tagande 1749.- = X. 391."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0300",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](148,207,412,274) Säby kloster.\n\n![text](148,321,512,384) Se: Julita socken.\n\n![text](705,796,876,875) 46 298"
+}

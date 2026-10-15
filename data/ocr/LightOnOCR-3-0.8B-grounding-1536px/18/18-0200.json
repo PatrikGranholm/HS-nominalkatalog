@@ -1,0 +1,16 @@
+{
+ "id": "18-0200",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](774,65,885,124) L 175\n\n![text](79,150,842,284) Hammarskjöld, Ulrika Sofia f. Tham\n\n![text](596,229,999,284) Charlotta (1841-1927)\n\n![text](79,451,487,511) Efterlämnade papper.\n\n![text](79,535,698,596) Se förteckning i realkatalogen\n\n![text](81,619,678,679) \"Övriga arkivbildare\" Pärm 13"
+}

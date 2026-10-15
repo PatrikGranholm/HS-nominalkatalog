@@ -1,0 +1,16 @@
+{
+ "id": "02-0269",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/269",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](792,34,961,101) A.180 c.\n\n![title](37,212,558,280) Antiphonarium\n\n![text](38,324,959,497) secundum consuetudinem romanae curiae. Ital. handskrift från slutet av 1400-talets eller början av 1500-talet.- Perg. 1 Vol. Fol."
+}

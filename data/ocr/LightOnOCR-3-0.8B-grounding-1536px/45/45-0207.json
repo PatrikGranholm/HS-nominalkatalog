@@ -1,0 +1,16 @@
+{
+ "id": "45-0207",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](72,114,575,173) S t r i n d b e r g, August\n\n![text](70,221,815,340) Förteckning på Kinesiska Böcker i Upsala Universitets Bibliotek. 1878.\n\n![text](71,366,457,427) Kopia av orig. i UUB\n\n![text](130,481,427,538) i: SgKB: doss. 1\n\n![footer](700,801,872,881) 502 5b"
+}

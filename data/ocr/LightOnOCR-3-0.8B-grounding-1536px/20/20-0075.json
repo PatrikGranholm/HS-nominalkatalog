@@ -1,0 +1,16 @@
+{
+ "id": "20-0075",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](31,88,243,142) Holmar\n\n![text](33,200,476,254) Stockholms holmars namn.\n\n![text](32,314,494,374) Ahnlund, Nils, excerpter.\n\n![text](87,429,276,490) i: L 69:40"
+}

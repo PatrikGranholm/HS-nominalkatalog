@@ -1,0 +1,16 @@
+{
+ "id": "19-0159",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/159",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](814,10,944,82) P. 69.\n\n![text](45,151,237,220) Hegel\n\n![text](46,261,944,393) Sammandrag ur Hegels Geschichte der Philosophie av C. Lagerheim.-"
+}

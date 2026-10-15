@@ -1,0 +1,16 @@
+{
+ "id": "45-0256",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](597,111,841,171) Sg KB doss:1\n\n![text](90,214,640,283) S t r i n d b e r g, August\n\n![text](89,332,176,391) Kina\n\n![text](171,450,509,506) se: Dedikation...\n\n![text](707,798,881,874) 45 254"
+}

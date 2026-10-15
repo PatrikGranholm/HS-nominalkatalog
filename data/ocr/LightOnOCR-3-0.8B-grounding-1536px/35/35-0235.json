@@ -1,0 +1,16 @@
+{
+ "id": "35-0235",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](24,250,629,319) Paulus Diaconus\n\n![text](29,363,999,490) Se: Peringskiöld, J.F., Pauli Warnefridi Longobardi, Historia Longobardorum ... F. i. 3."
+}

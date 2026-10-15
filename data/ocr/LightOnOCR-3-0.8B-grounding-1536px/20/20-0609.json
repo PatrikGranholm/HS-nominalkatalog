@@ -1,0 +1,16 @@
+{
+ "id": "20-0609",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.73,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](79,128,711,254) [H ä g g, Jacob Adolf (1806-1859) handlande, godsägare\n\n![text](76,277,954,450) Sandmark, Johan Wilhelm (1809- ), Tal hållet öfver framlidne Herr J.A. Hägg d. 19 Oct 1859 i Danviks Kyrka. ·Handskriven avskrift.\n\n![text](207,479,415,537) i: L 97:3:5"
+}

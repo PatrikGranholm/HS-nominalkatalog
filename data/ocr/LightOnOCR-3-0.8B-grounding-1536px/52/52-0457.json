@@ -1,0 +1,16 @@
+{
+ "id": "52-0457",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.69,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,237,425,313) Ölvis saga\n\n![text](25,350,596,428) Se: Hjalmers saga ok Ölvis.\n\n![page_number](701,808,872,887) 52 457"
+}

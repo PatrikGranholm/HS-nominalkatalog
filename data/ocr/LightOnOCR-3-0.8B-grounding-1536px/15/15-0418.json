@@ -1,0 +1,16 @@
+{
+ "id": "15-0418",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,167,272,231) G e r s i n\n\n![text](41,277,955,464) Subrettintrigen. Comedie i en act. Öfvers. i: Samling av teaterpjäser i översättning. = Vp. 11."
+}

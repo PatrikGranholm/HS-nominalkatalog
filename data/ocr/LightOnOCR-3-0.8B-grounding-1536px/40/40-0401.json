@@ -1,0 +1,16 @@
+{
+ "id": "40-0401",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](779,11,951,98) $\\times A. 424.$\n\n![text](25,242,416,311) Schacht, V.\n\n![text](24,351,962,481) Epistolar. ad Timoth. duarum scholia ... 1584. 4:0."
+}

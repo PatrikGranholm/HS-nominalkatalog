@@ -1,0 +1,16 @@
+{
+ "id": "39-0219",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](838,62,948,135) P. 9.\n\n![text](29,251,497,314) Rydelius, Andr.\n\n![text](30,367,994,539) Theses selectæ physicae, ... Collegieband samlat och delvis även i pennan fattat av R.G. Modée sås. student i Lund (1715-17.)\n\n![text](88,534,999,766) Smb.med Drossander., Collegium physiologicum. avskr. - och Jaquelot., Systema abbreviatum de anima et libertate ...\n\n![image](459,829,531,946) black circle with vertical white stripe"
+}

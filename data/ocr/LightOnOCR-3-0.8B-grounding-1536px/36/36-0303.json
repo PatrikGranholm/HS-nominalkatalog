@@ -1,0 +1,16 @@
+{
+ "id": "36-0303",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](825,23,954,102) 0. 37.\n\n![text](26,245,385,311) Polhem, Chr\n\n![text](27,358,935,480) Uppsatser rörande Undervisning och Barn-uppfostran. Egenhändigt."
+}

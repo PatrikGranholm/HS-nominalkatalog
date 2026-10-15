@@ -1,0 +1,16 @@
+{
+ "id": "42-0273",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](764,11,957,92) V.o.35 b.\n\n![text](57,195,453,257) \" De Sjutton \"\n\n![text](56,369,942,545) Sällskapet \"De Sjutton\". Protokoll för åren 1887-1928. - Deponerade 1949 12/4. Tillgängliga endast för sällskapets egna medlemmar.\n\n![text](274,595,834,658) Sekr. [1950] prof. Percy Quensel."
+}

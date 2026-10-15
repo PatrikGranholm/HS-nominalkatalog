@@ -1,0 +1,16 @@
+{
+ "id": "41-0392",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](22,250,560,318) Schönberg, Anders\n\n![text](24,356,964,488) Se: Gjörwell, C.Chr., Brev till A- S- 1756-58. Ep. G. 9."
+}

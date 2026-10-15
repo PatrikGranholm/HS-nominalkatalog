@@ -1,0 +1,16 @@
+{
+ "id": "08-0387",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](90,107,888,176) [C r e u t z, Elsa (1647-1717) friherrinna]\n\n![text](89,222,854,282) Ankarström, David (1656-1720) brukspatron\n\n![text](88,340,911,454) Kvitto för stadssekr. Anders Hylteen över en till Elsa Creutz inbetald skuld 1697\n\n![text](148,516,443,570) i: Autografsaml."
+}

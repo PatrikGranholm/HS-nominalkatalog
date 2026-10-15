@@ -1,0 +1,16 @@
+{
+ "id": "40-0490",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](718,27,966,112) i: V.s. 143.\n\n![text](27,247,522,312) S c h e n m a r k , Lars\n\n![text](27,355,971,487) [Verser av S-.] \"Guds lag, Ditt samvet och Din penna, de moste alla holla ett ...\"-"
+}

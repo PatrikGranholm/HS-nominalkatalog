@@ -1,0 +1,16 @@
+{
+ "id": "37-0403",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,241,709,314) [R e h n s k ö l d , Karl Gustaf]\n\n![text](29,359,994,479) Se: Hamilton, H., Minne af K- G- R- i: Autogr.-saml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0134",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](779,24,927,99) U. 169.\n\n![text](27,247,711,317) Kungl. biblioteket\n\n![text](27,376,999,560) Kortfattad katalog over de i det Kongelige Bibliotheek i Stockholm opbevarede islandske Haandskrifter 1844 af kand. Jon Sigurdson. 1 vol.4:0\n\n![image](462,833,534,954) circular black stamp with vertical white line"
+}

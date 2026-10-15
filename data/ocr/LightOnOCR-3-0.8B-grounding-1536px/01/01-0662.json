@@ -1,0 +1,16 @@
+{
+ "id": "01-0662",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,46,927,113) Vf.3:21.\n\n![text](48,207,803,394) A l m q v i s t , Carl Jonas Ludvig Anecdoticon magnum Almaquianum. Fol."
+}

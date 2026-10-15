@@ -1,0 +1,16 @@
+{
+ "id": "46-0329",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](166,262,677,330) Säters socken, Skarab.län.\n\n![text](162,367,453,444) F.h.9. avd.34.\n\n![page_number](705,801,877,881) 46 327"
+}

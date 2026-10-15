@@ -1,0 +1,16 @@
+{
+ "id": "38-0562",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](796,18,946,102) U. 247.\n\n![text](24,242,871,318) Rosersbergs bibliotek\n\n![text](24,357,999,546) [Förteckning öfver] Boksamlingen vid Rosersbergs Lustslott. [Efter] Böckernas rangering uti skåp och uppå hyllor. 1 vol. folio."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0360",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](751,15,977,82) A. 508-511.\n\n![text](38,198,959,322) Hultkrantz, K.A. f.1823, d.1877, prof. i Uppsala.\n\n![text](41,354,962,497) Föreläsningar vid Uppsala univ. Moralteologi och dogmatik. Avskr. - 5 Vol."
+}

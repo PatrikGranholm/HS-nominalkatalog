@@ -1,0 +1,16 @@
+{
+ "id": "39-0180",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](29,251,627,318) R u t s t r ö m , Carl Birger\n\n![text](29,361,747,431) Bref till A.N. Edelcrantz 1794. (1)\n\n![text](111,451,966,527) Se: Edelcrantz, Bref till. D. 4. Ep.E.1."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0941",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/941",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.67,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](23,116,357,185) [B u u t h, Brita]\n\n![text](21,230,655,292) Frölich, David (1682-1748) överste\n\n![text](22,341,985,576) Anhållan om resepass för sig, hustrun Elisabet Pahl, jungfru Brita Bruuth, jungfru Susanna Åberg, kocken Johan Menlös, drängarna Nils Åberg, Johan Söderbeck, Zachris Högstenius, 1744\n\n![text](79,633,372,689) i: Autografsaml."
+}

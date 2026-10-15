@@ -1,0 +1,16 @@
+{
+ "id": "42-0115",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,247,624,317) Silverstolpe, C\n\n![text](24,367,457,429) Brev till Th.. Ekelund\n\n![text](109,481,962,604) i: Böttiger, C.W., Sonette, deutsch von Schultz. Vf. 57."
+}

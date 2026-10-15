@@ -1,0 +1,16 @@
+{
+ "id": "19-0322",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](46,234,909,309) Hellström, Erik Gustaf (1882–1953)\n\n![text](51,349,907,422) Grammofontimmen. Opubl.novell. 4 bl. 1953.\n\n![text](135,468,419,532) i: L 28: 20 e."
+}

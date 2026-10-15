@@ -1,0 +1,16 @@
+{
+ "id": "44-0517",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,246,381,307) Stockholm\n\n![text](28,364,291,424) Slottskyrkan.\n\n![text](67,467,992,650) Se: [Ehrenstrahl]; Explication öfwer de tvänne stora skilderier, som äro förfärdigade i Kongl. Slotzkyrckian. S. 70.\n\n![text](711,798,883,874) 44 514"
+}

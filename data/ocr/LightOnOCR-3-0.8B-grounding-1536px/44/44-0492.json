@@ -1,0 +1,16 @@
+{
+ "id": "44-0492",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](124,201,329,262) Stockholm.\n\n![text](121,309,885,381) S.Nicolai kyrka.Brev angående kyrkans\n\n![text](125,429,307,491) jord m.m.\n\n![text](121,536,469,607) F.b.6. sid.65-72.\n\n![page_number](703,801,875,879) 68b 44"
+}

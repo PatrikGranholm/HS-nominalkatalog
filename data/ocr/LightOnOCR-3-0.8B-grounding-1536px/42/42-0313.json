@@ -1,0 +1,16 @@
+{
+ "id": "42-0313",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.67,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,240,483,316) [Siöblad, Carl]\n\n![text](25,357,949,603) Kongl. maj:ttz entelige resolution öfwer dee klagomåhl och beswär, som generalen wälborne Carl Siöbladh ... hafw er anfördt ... 9 maj 1684.\n\n![text](169,640,740,717) Engestr. B.II.1.12.(N:o 37)."
+}

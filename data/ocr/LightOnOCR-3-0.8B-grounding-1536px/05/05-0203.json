@@ -1,0 +1,16 @@
+{
+ "id": "05-0203",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](70,101,819,176) [Brunov, Beata Johanna (1754-)]\n\n![text](70,274,872,424) Gadolin, Gustaf (1769-1843) prof., domprost Intyg för Beata Johanna Brunov, 1817\n\n![text](182,480,477,535) i: Autografsaml."
+}

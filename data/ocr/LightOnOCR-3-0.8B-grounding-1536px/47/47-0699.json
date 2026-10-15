@@ -1,0 +1,16 @@
+{
+ "id": "47-0699",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/699",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](142,224,470,290) Torslunda kyrka.\n\n![text](140,339,468,406) Gravinskription.\n\n![text](139,450,448,520) F.b. 22 sid. 39.\n\n![page_number](696,806,766,880) 669\n\n![page_number+](816,811,866,887) 47"
+}

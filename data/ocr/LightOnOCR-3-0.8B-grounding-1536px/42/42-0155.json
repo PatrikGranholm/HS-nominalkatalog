@@ -1,0 +1,16 @@
+{
+ "id": "42-0155",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](740,17,990,101) i: V.s. 143.\n\n![text](27,250,298,314) Silvius\n\n![text](818,244,932,316) prost\n\n![text](27,364,596,424) Grafskrift öfwer en länsman."
+}

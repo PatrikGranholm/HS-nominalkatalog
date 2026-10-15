@@ -1,0 +1,16 @@
+{
+ "id": "26-0139",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](134,144,567,204) Lagerholm, John\n\n![text](135,260,234,314) Arkiv\n\n![text](190,371,844,484) Se provisorisk förteckning i huvudrealkat.\n\n![text](655,482,883,548) [L] 1982/126"
+}

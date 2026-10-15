@@ -1,0 +1,16 @@
+{
+ "id": "42-0717",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](81,187,394,262) Skänninge gård.\n\n![text](80,307,919,374) Margareta Reinholdsdotter: Bordedukar m.m.\n\n![text](80,416,551,488) F.b.6. sid.1-10; 13-14."
+}

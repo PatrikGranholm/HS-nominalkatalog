@@ -1,0 +1,16 @@
+{
+ "id": "06-0227",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](616,51,937,122) Vp 11D:1965/66:45\n\n![text](61,164,655,284) B r e c h t, Bertolt (1898-1956) ty. förf.\n\n![text](61,339,955,456) Herr Puntila och hans dräng Matti. (Herr Puntila und sein Knecht Matti.) Övers.: Alf Henrikson.\n\n![text](63,537,882,604) Pjäshäfte Dramaten spelåret 1965/66. [Dupl.]"
+}

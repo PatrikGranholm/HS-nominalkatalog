@@ -1,0 +1,16 @@
+{
+ "id": "17-0019",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](818,12,987,87) I.g. 13.\n\n![text](48,162,905,281) [ G y l d e n s t o l p e, Michael Olai Wexionius ]\n\n![text](48,306,624,370) Se: Bilmark, J.: Minne öfver\n\n![image](467,829,539,948) black circle with vertical gray line inside"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0177",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/177",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,239,792,422) Pasquinus Veridicus till Swea ständer.\n\n![text](170,466,744,540) Engestr. B.II.2.21.(N:o 20)."
+}

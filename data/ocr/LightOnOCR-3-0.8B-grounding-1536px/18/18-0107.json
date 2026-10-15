@@ -1,0 +1,16 @@
+{
+ "id": "18-0107",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](48,84,809,152) Hambraeus, Jonas (1588-1671) lärd]\n\n![text](50,195,864,262) Jonas Hambraeus' brev 1633-1647. [Avskrift.]\n\n![text](50,317,512,376) Ahnlund, Nils, excerpter.\n\n![text](106,427,313,488) i: L 69:116"
+}

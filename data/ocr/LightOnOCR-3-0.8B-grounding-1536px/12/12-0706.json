@@ -1,0 +1,16 @@
+{
+ "id": "12-0706",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/706",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](685,55,935,120) i: V.f.119 a\n\n![text](51,255,933,322) Evers, Edvard (1853- komminister\n\n![text](51,374,911,492) Vid försvarsfesten i Carlskrona elementär- läroverk för flickor... Vår unga vakt."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0300",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](572,51,966,127) Vp 11e:1983/84:8 a-b.\n\n![text](53,159,637,232) Rådstrom, Niklas (1953- )\n\n![text](53,277,481,342) Hitlers barndom I & II.\n\n![text](52,512,981,637) Pjäshäfte Stockholms Stadsteater spelåret 1983/84. [Duplic.]"
+}

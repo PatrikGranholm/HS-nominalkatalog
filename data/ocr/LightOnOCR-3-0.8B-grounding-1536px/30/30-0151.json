@@ -1,0 +1,16 @@
+{
+ "id": "30-0151",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](103,124,609,254) [M a l m b e r g h, Olof dräng ]\n\n![text](103,327,992,562) Se: Gerten, Hans Christoffer von ( -1719) hovkvartermästare Hos Hedvig Sofia, hertiginna af Hollstein, betienta som warda defrayerade, nämligen ...\n\n![image](464,811,537,928) black circle with vertical gray line"
+}

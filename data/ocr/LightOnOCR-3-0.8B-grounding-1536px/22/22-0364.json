@@ -1,0 +1,16 @@
+{
+ "id": "22-0364",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](38,168,272,237) Carl IX\n\n![text](37,283,940,496) Hertig Carls propositioner till Ständerna. - Fol. (I ett ex. af Ol. Petris Krönika). = Engestr. B.III.1.5."
+}

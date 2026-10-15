@@ -1,0 +1,16 @@
+{
+ "id": "10-0139",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,212,546,280) D o l g o r u c k i, knes\n\n![text](31,327,975,510) Se: Protocoll uti conferencerne mellan svenska commissionerna och knes D- i: Engestr. B.II.2.23."
+}

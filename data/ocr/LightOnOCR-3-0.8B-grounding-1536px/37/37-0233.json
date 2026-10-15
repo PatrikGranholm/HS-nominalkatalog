@@ -1,0 +1,16 @@
+{
+ "id": "37-0233",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,256,675,327) Rasbokils socken, Ups. län.\n\n![text](164,363,453,437) F. h. 2: 143, 144."
+}

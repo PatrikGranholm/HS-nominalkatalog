@@ -1,0 +1,16 @@
+{
+ "id": "02-0549",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](64,112,883,221) Arrhenius, Jacob (1642-1725) prof. i historia, psalmför.\n\n![text](64,284,883,397) Protokollsutdrag 1679 ang. tjänst åt adjunkt Vallerius\n\n![text](124,461,418,513) i: Autografsaml."
+}

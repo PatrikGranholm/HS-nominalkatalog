@@ -1,0 +1,16 @@
+{
+ "id": "44-0244",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](800,19,930,95) N. 24.\n\n![text](27,244,629,315) S t j e r n h i e l m , Georg\n\n![text](27,357,988,538) Aduersaria Georgii Stiernhielm facientia ad illustrationem Nationis & Linguae Gotho-Suedicae. 1640.\n\n![text](153,534,538,591) Codex Hannoveranus.\n\n![page_number](701,803,872,879) 44 242"
+}

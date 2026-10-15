@@ -1,0 +1,16 @@
+{
+ "id": "05-0389",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](598,75,929,138) Vp 11e:1999/00:2\n\n![text](87,247,398,306) Blom, Maria\n\n![text](89,418,823,480) SÅRSKORPOR (Backstage)\n\n![text](87,593,946,654) Pjäshäfte Stockholms Stadsteater (duplic.)\n\n![text](87,704,518,770) Se även Realkatalogen"
+}

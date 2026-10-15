@@ -1,0 +1,16 @@
+{
+ "id": "52-0198",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](160,224,387,309) Åby socken,\n\n![text](159,340,670,421) Se: Stora Åby, Österg.län.\n\n![page_number](696,814,866,890) 861 25"
+}

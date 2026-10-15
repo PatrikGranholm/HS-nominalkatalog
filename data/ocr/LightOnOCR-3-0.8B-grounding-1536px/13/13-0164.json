@@ -1,0 +1,16 @@
+{
+ "id": "13-0164",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](633,19,918,87) Kempes autogr.\n\n![text](43,249,901,371) Fallström, Carl Daniel (1858–1937) förf.\n\n![text](44,417,717,490) Haga. 24.5.91. [Dikt.] 8:0. 1 bl."
+}

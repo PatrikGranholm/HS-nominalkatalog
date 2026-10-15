@@ -1,0 +1,16 @@
+{
+ "id": "05-0564",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/564",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,174,572,247) [Bokäuktioner]\n\n![text](37,292,898,472) Se: Klemming, G. E.: Bibliografiska anteckningar. - U. 20."
+}

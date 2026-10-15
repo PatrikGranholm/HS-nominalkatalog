@@ -1,0 +1,16 @@
+{
+ "id": "05-0395",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](7,231,522,297) + Blomberg, K H\n\n![text](51,347,972,406) Se: Hammarskjöld, C.G., Anteckningar i nationalekonomi.\n\n![text](862,269,957,340) B.965."
+}

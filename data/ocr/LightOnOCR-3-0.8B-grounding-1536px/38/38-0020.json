@@ -1,0 +1,16 @@
+{
+ "id": "38-0020",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](742,31,907,101) F. c. 9.\n\n![text](31,250,631,314) R he z e l i u s , J H\n\n![text](31,360,994,544) Samling af ritningar öfwer några urgamla slächters wapner, hwilka pryda Uplands bondkyrkor. Nescher N:r 74."
+}

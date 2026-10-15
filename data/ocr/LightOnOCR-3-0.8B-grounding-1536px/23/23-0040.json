@@ -1,0 +1,16 @@
+{
+ "id": "23-0040",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](566,22,833,90) N. 100: 12 b.\n\n![text](38,158,957,382) Karlgren, [Lars] Anton [Natanael] (1882–1973) professor Michail Sjolokov. 1947. Stencil. Fol. 136 bl."
+}

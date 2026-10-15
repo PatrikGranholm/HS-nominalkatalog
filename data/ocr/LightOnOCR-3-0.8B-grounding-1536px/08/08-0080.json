@@ -1,0 +1,16 @@
+{
+ "id": "08-0080",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](50,137,961,200) C l e r c k, Richard d.y. (1604-1668) vice amiral\n\n![text](49,248,906,425) Skrivelse till arrendator Peter Schaij ang. de av amiralitetskollegium fastställda priserna på spik 1660\n\n![text](107,481,403,535) i: Autografsaml."
+}

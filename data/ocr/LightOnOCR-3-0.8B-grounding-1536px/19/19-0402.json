@@ -1,0 +1,16 @@
+{
+ "id": "19-0402",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,140,972,263) Henrikson, Alf (1905- ) och Lundegård, Erik (1900- )\n\n![text](60,314,801,372) Den främmande gästen, lustspel i en akt.\n\n![text](153,427,380,487) i L 107:22:4"
+}

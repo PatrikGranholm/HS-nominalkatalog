@@ -1,0 +1,16 @@
+{
+ "id": "15-0696",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/696",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](783,27,960,107) Vf 108 a\n\n![text](48,122,938,219) Gottlieb, Björn, redaktör (1896-1968)\n\n![text](47,250,456,328) Dikter från pressen.\n\n![text](43,662,193,747) 1952/22"
+}

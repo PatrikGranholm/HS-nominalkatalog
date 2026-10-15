@@ -1,0 +1,16 @@
+{
+ "id": "13-0964",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/964",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](41,192,554,267) [\"Fortuna\", Skepp]\n\n![text](40,311,940,439) Se: Brander, L.: Berättelse om dess resa ... från Göteborg till Westindien 1731, 32. -\n\n![text](205,483,675,554) = Engestr. B.VIII.1.28."
+}

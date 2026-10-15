@@ -1,0 +1,16 @@
+{
+ "id": "12-0539",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,167,559,232) Erling, Erik Gustaf\n\n![text](37,279,924,464) Musikbilaga till Rune Carlstens Regi-ex. av Aug. Strindbergs Lycko-Pers resa. - = Vp. 164 a:1-2."
+}

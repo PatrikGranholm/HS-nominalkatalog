@@ -1,0 +1,16 @@
+{
+ "id": "05-0375",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/375",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,56,898,122) L.19:8.\n\n![text](48,225,800,292) Blom, Fredrik (1781–1853) arkitekt\n\n![text](48,342,999,576) Inventarium öfver Kongl. modellkammaren. [Tekniska museet i Stockholm]. Upprättadt uti Augustimånad År 1806 [af] F. Blom. Fol. 31 beskr. bl.-1 vol."
+}

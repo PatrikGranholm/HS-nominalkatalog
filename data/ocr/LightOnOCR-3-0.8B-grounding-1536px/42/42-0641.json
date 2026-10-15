@@ -1,0 +1,16 @@
+{
+ "id": "42-0641",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/641",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,242,542,312) S k y t t e , Carl Gustaf\n\n![text](26,352,931,481) Samling av beskrivningar på lackering, betsning, klister etc. ... 1786.\n\n![text](190,518,619,588) Rålamb. Fol. N:o 194."
+}

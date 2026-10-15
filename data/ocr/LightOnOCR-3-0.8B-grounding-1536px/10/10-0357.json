@@ -1,0 +1,16 @@
+{
+ "id": "10-0357",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](731,27,938,92) L.19:3s:4.\n\n![text](43,220,794,289) Dumas, Alexandre (1803–1870) d.ä.\n\n![text](47,340,935,399) Murat af Alexander Dumas. Fol. 25 beskr.bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0839",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/839",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,133,784,207) B e r c o, Johan von (1682-1748) kapten\n\n![text](57,244,912,324) Äktenskapsintyg för Eric Larsson Rijsholm 1737\n\n![text](112,367,411,427) i: Autografsaml."
+}

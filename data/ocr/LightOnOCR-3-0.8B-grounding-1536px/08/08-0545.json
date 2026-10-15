@@ -1,0 +1,16 @@
+{
+ "id": "08-0545",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](51,107,981,219) Cronstedt, Jacob (1668-1751) landshövding, riksråd\n\n![text](53,267,611,330) Intyg för kapten Wettberg 1726\n\n![text](107,382,406,442) i: Autografsaml."
+}

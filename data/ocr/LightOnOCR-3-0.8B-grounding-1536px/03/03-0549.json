@@ -1,0 +1,16 @@
+{
+ "id": "03-0549",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](44,197,440,279) [ Bengalen ]\n\n![text](44,316,948,447) Se: Falkenstjerna, J.: En kort berättelse om Bengalen.\n\n![text](248,480,740,558) = Engestr. C.XV.1.7 1/2."
+}

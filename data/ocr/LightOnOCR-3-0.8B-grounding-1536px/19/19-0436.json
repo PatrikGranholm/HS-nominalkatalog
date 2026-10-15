@@ -1,0 +1,16 @@
+{
+ "id": "19-0436",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,194,527,260) H e r i c (Ericus), St.\n\n![text](40,313,875,484) Homilier.- Se: Augustinus: De spiritu et anima ... = A. 213."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0011",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](816,45,962,114) Va. 10.\n\n![text](41,172,617,240) Cicero, Marcus Tullius\n\n![text](38,288,999,642) Rhetoricum Libri, cum comment. M. Fabii Victorini. Bl. 96 v. står: Et per me Johannem Poulain scriptus apud Laudanum in Viromandia anno M°CCCC°LXVto... - Liten fol. perg., flera händer; band av träskivor överdragna med brungrått mycket slitet skinn.\n\n![text](96,686,449,752) Även MfH 360 (Neg.)\n\n![image](462,827,535,948) circular black stamp with vertical white stripe and green band"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0230",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](110,141,359,207) Rydén, Bo\n\n![text](112,257,377,321) Om Nya Sverige\n\n![text](222,369,396,437) i: R 58:7"
+}

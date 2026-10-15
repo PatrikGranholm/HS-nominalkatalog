@@ -1,0 +1,16 @@
+{
+ "id": "41-0593",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](740,71,862,143) Vp 11g\n\n![text](39,177,838,248) Shakespeare, William (1564–1616)\n\n![text](39,296,966,356) Hamlet. Tolkad av Erik Lindegren & Erik Mesterton.\n\n![text](39,464,835,588) Pjäshäfte Stadsteatern. Spelåret 1966/1967. [Duplic.]"
+}

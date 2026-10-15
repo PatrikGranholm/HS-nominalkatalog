@@ -1,0 +1,16 @@
+{
+ "id": "16-0341",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](38,160,433,232) [ Grönland ]\n\n![text](37,276,998,454) Se: Brun, Hans: Journal förd under G- resan 1606. - Smnb.m.: [Petri, 01.,] Karl Knutsons historie.- = K. 29.\n\n![text](58,471,998,590) \": Engell, Fr.: Det Gronlantz Söekort; i: Petri, 01.: Karl Knutsson historie.- = K. 29.\n\n![text](58,600,942,724) \": Litteraturprov, Grönländska, från 1880.- = Vu. 92."
+}

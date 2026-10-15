@@ -1,0 +1,16 @@
+{
+ "id": "22-0123",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](618,50,925,119) Vp 11e:1961/62:6\n\n![text](62,137,998,203) Järner, Väinö Vilhelm (1910- ) finl. förf\n\n![text](63,254,677,313) GOUBITSKY OCH JAG. Pjäs i en akt.\n\n![text](61,364,807,433) Pjäshäfte Stadsteatern 1961/62. [Duplic.]"
+}

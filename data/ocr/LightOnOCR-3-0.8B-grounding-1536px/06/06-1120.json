@@ -1,0 +1,16 @@
+{
+ "id": "06-1120",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](37,152,494,215) B ö n b o k , turkisk\n\n![text](36,267,900,333) Handskr. tagen efter slaget vid Janiski. -\n\n![text](159,382,611,448) = Rålamb. 12:o, nr.10."
+}

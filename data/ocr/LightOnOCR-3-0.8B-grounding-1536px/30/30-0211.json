@@ -1,0 +1,16 @@
+{
+ "id": "30-0211",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,251,218,314) Malmö\n\n![text](27,361,999,604) Memorial för ... commendanten uthi Malmöe guarnizon, sammandragit af kongl. maj:ts förordningar och i anledning af wanlig praxin ... 12 juni 1700.\n\n![text](190,648,741,720) Engestr. B.II.2.1.(N:o 41)."
+}

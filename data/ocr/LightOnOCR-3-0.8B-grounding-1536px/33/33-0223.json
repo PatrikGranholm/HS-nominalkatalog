@@ -1,0 +1,16 @@
+{
+ "id": "33-0223",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](742,86,929,155) I. n. 10.\n\n![text](29,242,933,314) N o r f e l t , Israel (1632-77), President\n\n![text](30,359,974,487) Almanachsanteckningar för åren 1653, 59, 61 af mag. Israel Noræus, adl. N-. Orig. 12:o."
+}

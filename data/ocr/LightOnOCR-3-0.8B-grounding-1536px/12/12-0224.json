@@ -1,0 +1,16 @@
+{
+ "id": "12-0224",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,157,640,227) Engeström, Jacob von\n\n![text](42,266,942,444) Några smärre anteckningar, isynnerhet under dess resor utrikes [i England och Holland].- Orig. 4:0.\n\n![text](164,461,614,531) = Engestr. B.VIII.1:3."
+}

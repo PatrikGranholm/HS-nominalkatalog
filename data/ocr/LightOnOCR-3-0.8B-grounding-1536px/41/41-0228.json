@@ -1,0 +1,16 @@
+{
+ "id": "41-0228",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,11,966,90) Vp. 204.\n\n![text](27,250,664,314) Schröderheim, Elis\n\n![text](25,357,952,541) Prologue den 19 Aug. 1783. (Möjligen skrifven med biträde af Armfelt.) Fol. 8 bl.- Samtidig afskrift.\n\n![text](270,579,455,643) Annat ex.\n\n![text+](675,570,962,646) V.s. 142:2:50."
+}

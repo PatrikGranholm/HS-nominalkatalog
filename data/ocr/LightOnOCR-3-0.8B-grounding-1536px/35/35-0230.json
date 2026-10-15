@@ -1,0 +1,16 @@
+{
+ "id": "35-0230",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](574,48,827,124) V.p. 11 b. 27\n\n![text](62,274,462,347) Paulsen, John\n\n![text](64,444,859,514) Et Ungdomsfeiltrin. Skuespil i 5 Akter.\n\n![text](64,531,290,600) 1870-talet.\n\n![text](901,524,987,600) 4:0."
+}

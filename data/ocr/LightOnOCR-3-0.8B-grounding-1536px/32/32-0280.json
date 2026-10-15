@@ -1,0 +1,16 @@
+{
+ "id": "32-0280",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](26,242,481,319) [M ö r n e r , Ludvig]\n\n![text](27,364,964,490) Se: Wieselgren, P., Manibus Ludovici Mörner. I. m. 30."
+}

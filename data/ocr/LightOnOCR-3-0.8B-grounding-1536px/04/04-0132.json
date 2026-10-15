@@ -1,0 +1,16 @@
+{
+ "id": "04-0132",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](796,49,944,118) Vf. 39.\n\n![text](39,202,896,275) B e r g h u l t , Anders, Pastor i Mellby.\n\n![text](40,313,916,384) Rim från A- B- till Esperöd åren 1785-1792.\n\n![text](42,382,470,448) - 1 Vol. 4:o. Orig."
+}

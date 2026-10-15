@@ -1,0 +1,16 @@
+{
+ "id": "15-0473",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](70,142,999,248) G i e r o w, Karl Ragnar Knut (1904- ) författare\n\n![text](70,304,725,372) 1914 in memoriam, krönika. [Duplic.]\n\n![text](162,424,390,484) i L 107:24:4"
+}

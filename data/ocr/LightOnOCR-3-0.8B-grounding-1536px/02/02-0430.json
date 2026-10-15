@@ -1,0 +1,16 @@
+{
+ "id": "02-0430",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](792,36,918,102) Va. 3.\n\n![title](46,212,481,282) Aristotelis\n\n![text](46,316,959,510) Ethica. Alla tio böckerna. översatta på latin, jämte förklaringar av flera kommentatorer från medeltiden. Fol. perg. perg.bd."
+}

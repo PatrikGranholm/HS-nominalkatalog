@@ -1,0 +1,16 @@
+{
+ "id": "04-0559",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](835,48,963,117) K. 71.\n\n![text](41,206,823,271) B i e r l i n g , Friedricus Wilhelmus\n\n![text](43,318,993,562) Dissertatio de Familia comitum Holsato-Schaumburgicorum hoc Seculo extincta. Rhintelii 1699. - Handskr. exemplar av den som tryckt sällsyn-ta disp. - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0023",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](62,108,938,232) B i e l k e, Nils (1644-1716) riksråd, generalguvernör, fältmarskalk\n\n![text](66,287,218,344) Autograf\n\n![text](124,400,418,454) i: Autografsaml."
+}

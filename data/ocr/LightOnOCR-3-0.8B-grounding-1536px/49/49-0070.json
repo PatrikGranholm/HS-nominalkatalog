@@ -1,0 +1,16 @@
+{
+ "id": "49-0070",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](19,241,501,312) V ad stenaband\n\n![text](18,343,496,430) A. 2 (från 1534), A. 8.\n\n![page_number](705,804,881,878) 690 67"
+}

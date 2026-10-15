@@ -1,0 +1,16 @@
+{
+ "id": "52-0317",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](162,247,631,327) Åsla socken, Skarab.län.\n\n![text](161,362,509,440) F.h.9. avd.77,78.\n\n![text](161,481,549,553) F.h.9. avd.[II]:32.\n\n![page_number](696,814,868,894) 52 317"
+}

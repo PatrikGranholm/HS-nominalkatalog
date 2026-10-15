@@ -1,0 +1,16 @@
+{
+ "id": "06-0257",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](54,116,821,182) B r e d a, Lucas von (1676-1752) konstnär\n\n![text](57,227,729,291) Intyg för gesällen Isaac Timmer 1725\n\n![text](114,347,411,401) i: Autografsaml."
+}

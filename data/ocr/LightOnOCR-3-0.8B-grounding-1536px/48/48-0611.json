@@ -1,0 +1,16 @@
+{
+ "id": "48-0611",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](20,240,748,311) Uppsala: Kerfstedtzka skolan\n\n![text](22,351,781,422) Läroverkskataloger 1879-85, spr.term.\n\n![text](87,471,988,591) i: Läroverkskataloger insända af rektorerna. I. 132.\n\n![text](709,800,881,872) 019 87"
+}

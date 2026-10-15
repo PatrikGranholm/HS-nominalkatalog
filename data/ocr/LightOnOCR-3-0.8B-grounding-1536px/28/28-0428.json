@@ -1,0 +1,16 @@
+{
+ "id": "28-0428",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](762,43,892,111) Vp 314\n\n![text](107,157,971,260) Lindgren, Astrid f. Ericsson(1907-2002\n\n![text](109,272,995,393) Emil i Lønneberget. Omsett av Halldis Moren Vesaas.\n\n![text](109,387,911,452) Duplic.pjässex. Det Norske Teatret, Oslo"
+}

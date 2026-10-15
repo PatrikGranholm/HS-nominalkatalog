@@ -1,0 +1,16 @@
+{
+ "id": "14-0263",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![page_number](40,53,89,122) 1.\n\n![header](675,55,859,119) R.44:1-4.\n\n![text](42,248,925,371) Friberg, Erik Axel (1905-1947) bibliotekarie\n\n![text](43,426,907,604) Brev, biographica, utkast och excerpter ur Axel Fribergs efterlämnade papper. 1-4. [Se f.ö.realkat.]\n\n![list](61,622,411,687)\n1. Brevsamlingar.\n\n![list](62,707,371,775)\n2. Biographica."
+}

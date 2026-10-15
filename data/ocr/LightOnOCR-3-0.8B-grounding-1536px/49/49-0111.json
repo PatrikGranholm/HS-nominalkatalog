@@ -1,0 +1,16 @@
+{
+ "id": "49-0111",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](161,204,766,269) Vagnshärads socken, Söderm.län.\n\n![text](161,312,525,381) F.h.6. avd.11,106.\n\n![text](692,806,862,887) 60L 67"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0096",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](50,161,482,224) S a j k o v i ć, Ivan\n\n![text](720,161,930,220) Acc 1958/4\n\n![text](355,301,727,359) Förf., översättare\n\n![text](18,440,914,507) Korrespondens, manuskript, anteckningar m.m.\n\n![list](192,651,767,799)\n- se provisorisk förteckning i acc.katalogen"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0303",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](725,11,952,80) A.987a (nr 8)\n\n![text](48,246,559,306) [ Cartesius, Renatus ]\n\n![text](45,424,966,598) Oförgripeligit betänkiande öfwer de af presterskapetz deputerades requeste /:förslagzskrift:/ til den cartesianske philosophiens afskafning."
+}

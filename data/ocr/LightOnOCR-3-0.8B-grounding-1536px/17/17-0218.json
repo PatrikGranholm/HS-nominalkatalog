@@ -1,0 +1,16 @@
+{
+ "id": "17-0218",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](15,148,316,205) G ö r t z, Carin\n\n![text](17,284,701,351) [Dikter.] Dikter vid havet. - Hymner.\n\n![text](125,431,999,545) i: L 120:1 Bil. till brev från Carin Görtz till Pär Lagerkvist."
+}

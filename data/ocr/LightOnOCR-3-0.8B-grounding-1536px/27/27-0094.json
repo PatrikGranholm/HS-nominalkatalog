@@ -1,0 +1,16 @@
+{
+ "id": "27-0094",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/94",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](37,224,588,346) [Laurentsson, Amund] boktryckare\n\n![text](35,431,975,547) Se: Collijn, I., Samlingar till svensk boktryckeri-historia. [Jfr. realkat.]\n\n![text](622,571,862,632) U 387:18:9-11\n\n![image](458,827,530,948) black circle with vertical white line inside"
+}

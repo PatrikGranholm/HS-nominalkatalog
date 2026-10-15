@@ -1,0 +1,16 @@
+{
+ "id": "24-0462",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](777,18,948,106) $\\times$ D. 685.\n\n![text](11,246,368,329) [Kristina]\n\n![text](25,374,931,494) Handlingar rörande Drottning Kristinas resor till Italien, hennes mottagande i Rom m.m."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0170",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,24,950,99) Vp. 143.\n\n![text](51,170,403,239) Iphigenie\n\n![text](50,283,933,407) den Andra. Opera comique i 3 akt. Rôle för Thoas. - Tv.-4:0. 16 s."
+}

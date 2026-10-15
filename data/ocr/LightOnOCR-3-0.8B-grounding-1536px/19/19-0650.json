@@ -1,0 +1,16 @@
+{
+ "id": "19-0650",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/650",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](35,185,412,256) H j e l m , Carl J\n\n![text](35,294,940,422) Handteckning i Konstnärs gillets album.- Se: Stockholm: Konstnärs gillet. = S. 49."
+}

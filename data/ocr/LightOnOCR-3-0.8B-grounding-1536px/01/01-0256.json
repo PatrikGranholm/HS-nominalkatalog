@@ -1,0 +1,16 @@
+{
+ "id": "01-0256",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](74,121,948,242) Adlersparre, Georg (1760-1835) landshövding, generalmajor\n\n![text](74,295,925,411) Erkännande av författarskapet till diverse tr. arbeten, 3 st., 1794-1797\n\n![text](131,469,425,522) i: Autografsaml."
+}

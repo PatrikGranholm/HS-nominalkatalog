@@ -1,0 +1,16 @@
+{
+ "id": "11-0215",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,131,860,207) Ehrenborg, Michael (1726-1795) major\n\n![text](40,241,285,302) Autograf 1786\n\n![text](96,360,392,416) i: Autografsaml."
+}

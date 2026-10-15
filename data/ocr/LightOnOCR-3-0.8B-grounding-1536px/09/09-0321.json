@@ -1,0 +1,16 @@
+{
+ "id": "09-0321",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](803,22,906,90) Vf 73\n\n![text](62,80,638,142) D a l i n, Olof von (1708-1763)\n\n![text](64,196,783,250) Verser och Skämt av O.v.D-. 1 vol. 4:o.\n\n![text](63,250,972,596) [Ryggtitel: \"Rulla på Lifsqvadronen i Stockholm, 1737\"]. Inneh.: Rulla på [ordenssällskapet] Lijf-sqvadronen I Stockholm 1737. - Utdrag af protocollen som blifwit hålne i det Ridderliga förbundet Avazu och Wallasis. - Impromptun, dikter, versbrev, parodier m.m."
+}

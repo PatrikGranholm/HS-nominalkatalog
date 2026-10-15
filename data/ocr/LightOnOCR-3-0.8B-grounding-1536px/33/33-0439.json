@@ -1,0 +1,16 @@
+{
+ "id": "33-0439",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,195,755,266) Nyköping recess 1537.\n\n![text](35,369,448,441) I: B. 115, fol. 304-305."
+}

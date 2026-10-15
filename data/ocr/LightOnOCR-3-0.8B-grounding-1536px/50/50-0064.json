@@ -1,0 +1,16 @@
+{
+ "id": "50-0064",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,201,998,320) [ Weidenhjelm, Ernst August, landshövding i Västernorrlands län (1808-94) ]\n\n![text](55,377,668,438) Schönbeck, H. O., Anteckningar om W.\n\n![text](274,487,703,557) I: I. 68:2, bl. 314-315.\n\n![text](703,803,875,875) £90 05"
+}

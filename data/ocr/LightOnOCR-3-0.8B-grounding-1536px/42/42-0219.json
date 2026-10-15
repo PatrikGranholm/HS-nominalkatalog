@@ -1,0 +1,16 @@
+{
+ "id": "42-0219",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.09,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](707,61,881,124) L 96:12:2\n\n![text](56,142,764,261) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](57,318,914,437) Hem från Babylon. Filmanuskript. [Tr.1941]\n\n![text](60,466,214,528) 169 blad\n\n![text](59,586,304,637) Maskinskrivet\n\n![image](470,802,544,921) black circular stamp with vertical white line"
+}

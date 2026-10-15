@@ -1,0 +1,16 @@
+{
+ "id": "38-0616",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](779,22,929,106) Vr. 38.\n\n![text](27,249,646,314) Rousseau, Jean Jacques\n\n![text](27,356,946,482) Savojardska prestens trosbekännelse. Öfvers. ur Rousseaus Emilia. 4:0."
+}

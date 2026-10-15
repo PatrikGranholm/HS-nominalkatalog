@@ -1,0 +1,16 @@
+{
+ "id": "35-0151",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](722,33,950,102) i: V. u. 2.\n\n![title](24,252,462,319) Parisio, Paolo\n\n![text](29,370,972,663) Ad invictissimum Alphonsum Calabriae ducem in illustrem Hippolytam sacri tori consortem cas-tissimam Pauli Parisii consentini Epicedion incipit [Praktfullt illuminerad handskrift, skriven av Hippolytus Lunensis.]"
+}

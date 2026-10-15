@@ -1,0 +1,16 @@
+{
+ "id": "09-0015",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,162,520,239) Dagvard, Frey\n\n![text](41,275,457,341) Se: Bäckström, Edvard - V.f. 56 a."
+}

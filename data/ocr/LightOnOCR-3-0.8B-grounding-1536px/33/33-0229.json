@@ -1,0 +1,16 @@
+{
+ "id": "33-0229",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.36,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,254,218,322) Norge\n\n![text](27,362,999,482) Se: Fundinn Norwegur.- i: Peringsköld Monumenta Sveo-Gothorum 1. F. h. 1."
+}

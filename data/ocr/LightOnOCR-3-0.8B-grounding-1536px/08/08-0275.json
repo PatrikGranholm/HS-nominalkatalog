@@ -1,0 +1,16 @@
+{
+ "id": "08-0275",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](37,182,311,250) Comedia\n\n![text](39,284,880,472) om K.Gustaf I:s regemente. Afskrift från 1600-talet. - Fol. Se: Messenius, Johannes. - Vp. 16."
+}

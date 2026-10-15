@@ -1,0 +1,16 @@
+{
+ "id": "40-0238",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/238",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,17,950,111) K. 47.\n\n![text](24,247,298,319) Samling\n\n![text](24,362,841,430) Gammal dansk samling av rimmade äventyr."
+}

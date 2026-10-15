@@ -1,0 +1,16 @@
+{
+ "id": "08-0291",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,166,464,244) Con dé, prins\n\n![text](48,284,885,414) Se: Marck, de la, grevinna.: Brev till... Autografs. G.III."
+}

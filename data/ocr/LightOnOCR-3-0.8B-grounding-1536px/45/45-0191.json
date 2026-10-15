@@ -1,0 +1,16 @@
+{
+ "id": "45-0191",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](733,50,925,119) Sg osign.3\n\n![text](47,164,553,229) Strindberg, August\n\n![text](47,277,362,341) Forskarlens sång.\n\n![list](44,354,388,431)\na) \"(till harpa.)\"\n\n![list](44,412,442,489)\nb) \"[För piano satt]\"\n\n![page_number](707,801,880,877) 681 57"
+}

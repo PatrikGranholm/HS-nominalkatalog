@@ -1,0 +1,16 @@
+{
+ "id": "30-0361",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](774,29,948,106) *B. 129.\n\n![text](27,246,931,431) Mariestads Lagh Book Anno 1597 Stadslagen från slutet av 1500-t."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0150",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](714,11,918,132) J. n. 86.\n\n![text](27,200,988,324) Nordenfelt, Elsa Eleonora, f. von Hermansson 1871\n\n![text](29,370,903,448) Några strödda barndomsminnen. 1 häfte, 4:0.\n\n![footer](25,857,168,937) 1950/1."
+}

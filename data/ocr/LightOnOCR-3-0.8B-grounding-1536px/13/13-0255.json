@@ -1,0 +1,16 @@
+{
+ "id": "13-0255",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](39,182,351,255) [ Fax e l l ]\n\n![text](38,301,635,371) Se: Faggot, Sv.: Förklaring...\n\n![text](224,412,674,480) = Rålamb. Fol., nr. 63."
+}

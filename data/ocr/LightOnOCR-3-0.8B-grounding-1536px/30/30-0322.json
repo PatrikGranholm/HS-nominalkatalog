@@ -1,0 +1,16 @@
+{
+ "id": "30-0322",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,22,949,109) *D. 164.\n\n![text](25,252,505,320) Manuscripter\n\n![text](25,367,930,491) Gamla m- Handlingar af hufvudsakligen historiskt innehåll 1498-1653. Afskr. 4:0."
+}

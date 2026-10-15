@@ -1,0 +1,16 @@
+{
+ "id": "25-0268",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/268",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](796,22,947,106) B. 625.\n\n![title](22,250,504,321) # Kyrkoordning\n\n![text](25,376,951,618) Then gambla swenska kyrckio ordningen öfwer sedd, förbättrad, och i fyra små böcker eller delar skiftat. Kyrckioordningens fierde förbättring. 4:0."
+}

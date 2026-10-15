@@ -1,0 +1,16 @@
+{
+ "id": "35-0266",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](781,26,1000,101) i: Vt. 128\n\n![text](18,239,844,324) [Pedersson, Gudmund, länsman]\n\n![text](25,361,987,434) Verser vid hans bröllop med Anna Zederitz 1683."
+}

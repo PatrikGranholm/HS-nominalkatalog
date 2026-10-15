@@ -1,0 +1,16 @@
+{
+ "id": "28-0266",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](779,27,929,102) M. 125.\n\n![text](25,242,910,317) Lind, Jöns (1723–1785, kyrkoh. i Ousby)\n\n![text](27,354,949,431) Beskrifning över Carlskrona stad. Orig. 4:0."
+}

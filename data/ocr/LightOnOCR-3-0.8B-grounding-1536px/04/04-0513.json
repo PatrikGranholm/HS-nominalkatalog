@@ -1,0 +1,16 @@
+{
+ "id": "04-0513",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](750,22,918,96) * A.504.\n\n![text](40,200,553,264) Betänkiande.\n\n![text](40,304,964,496) En redelig prästmans betänkiande och påminnelse ang. Sveriges rikes nu in Augusto 1713 warande olyckeliga tillståndh. - 4:0."
+}

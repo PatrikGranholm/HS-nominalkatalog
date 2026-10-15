@@ -1,0 +1,16 @@
+{
+ "id": "33-0415",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](68,74,868,145) N y c a n d e r , Fredrik (1867–1944) förf.\n\n![text](72,193,703,253) Skogsidyll. Egenhändig dikt. 1 bl.\n\n![text](203,362,483,420) i: L 135:45:27c"
+}

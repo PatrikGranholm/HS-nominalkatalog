@@ -1,0 +1,16 @@
+{
+ "id": "46-0433",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](650,19,964,82) Acc.-nr 1963/45\n\n![text](18,128,619,189) Söderlund, Carl Arvid\n\n![text](18,239,347,307) Papper, 1 kapsel\n\n![text](709,800,881,874) 46 431"
+}

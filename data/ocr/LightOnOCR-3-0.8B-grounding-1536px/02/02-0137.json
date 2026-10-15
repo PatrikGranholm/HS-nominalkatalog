@@ -1,0 +1,16 @@
+{
+ "id": "02-0137",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](41,90,363,146) Anecdotes\n\n![text](44,201,212,257) de Suède.\n\n![text](43,313,506,372) Ahnlund, Nils, excerpter.\n\n![text](99,427,307,485) i: L 69:86a"
+}

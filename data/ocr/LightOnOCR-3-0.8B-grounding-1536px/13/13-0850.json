@@ -1,0 +1,16 @@
+{
+ "id": "13-0850",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/850",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.72,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](70,117,868,237) [F o r s e l i u s, Carl Adolph (1802-1884) kungl. sekr.]\n\n![text](68,288,890,414) Bergfalk, Pehr Erik (1798-1890) prof. i lagfarenhet o. ekonomi, förf.\n\n![text](68,464,946,648) Fullmakt för kungl. sekr. Carl Adolph Forselius att emottaga ett till Bergfalk adresserat paket 1851\n\n![text](129,698,426,757) i: Autografsaml.\n\n![text](75,864,244,984) 1932/1232 1955/57\n\n![image](464,807,537,930) black circular stamp with vertical gray line"
+}

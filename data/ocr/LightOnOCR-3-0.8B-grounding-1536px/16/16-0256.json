@@ -1,0 +1,16 @@
+{
+ "id": "16-0256",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](55,96,429,174) [G r u b b, släkten]\n\n![text](52,214,516,287) Ahnlund, Nils, excerpter.\n\n![text](108,330,315,396) i: L 69:115"
+}

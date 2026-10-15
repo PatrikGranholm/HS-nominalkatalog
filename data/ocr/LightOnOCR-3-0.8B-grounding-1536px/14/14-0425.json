@@ -1,0 +1,16 @@
+{
+ "id": "14-0425",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,187,764,261) Frisch, C F (övers.)\n\n![text](46,303,929,375) Se: Mellin, G.H.: Pavo Nissinen.- = Vr.35."
+}

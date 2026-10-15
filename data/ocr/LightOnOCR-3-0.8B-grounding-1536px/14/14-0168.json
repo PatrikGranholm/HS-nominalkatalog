@@ -1,0 +1,16 @@
+{
+ "id": "14-0168",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,217,383,287) Fredrik I\n\n![text](27,331,931,461) Prins Fredriks af Hessen brev till kommersekollegium 1719.\n\n![text](170,498,702,572) Engestr. B.IV.1.8.(nr 11)."
+}

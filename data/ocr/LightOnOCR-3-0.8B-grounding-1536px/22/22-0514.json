@@ -1,0 +1,16 @@
+{
+ "id": "22-0514",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,212,324,293) [Karl XII]\n\n![text](29,330,972,462) Ang. Karl XII:s likfärd, Stockholm 29 jan.1719 [samt div. kungl. verser].\n\n![text](170,498,782,575) Engestr. B.II.2.3.(nr 87 ff.)."
+}

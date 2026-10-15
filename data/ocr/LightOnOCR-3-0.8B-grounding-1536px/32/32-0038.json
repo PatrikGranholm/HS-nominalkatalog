@@ -1,0 +1,16 @@
+{
+ "id": "32-0038",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/38",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,137,941,221) + M u n c k a f Fulkila, Ebba Vilhelmina\n\n![text](419,237,794,311) Matilda f. Skogman\n\n![text](155,324,509,397) Se: Skogman, Ebba"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0588",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](162,197,633,267) Tjurbo härad, Västm.län.\n\n![text](159,311,429,381) F.h.4: LXVII.\n\n![page_number](707,797,877,872) 587 47"
+}

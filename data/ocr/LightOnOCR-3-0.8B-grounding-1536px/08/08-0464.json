@@ -1,0 +1,16 @@
+{
+ "id": "08-0464",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/464",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.63,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](772,21,940,91) I.c. 15.\n\n![text](37,160,657,227) Cronhielm, Polycarpus\n\n![text](39,269,795,341) Journal 1682-92,94-96. - Orig. Fol."
+}

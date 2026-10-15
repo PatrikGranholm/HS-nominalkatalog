@@ -1,0 +1,16 @@
+{
+ "id": "02-0267",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](788,42,956,107) A. 96 b.\n\n![title](37,196,516,267) Antifonarium\n\n![text](38,302,999,664) upptagande hymner m.m. på kyrkoårets söndagar vid horae canonicae, alla på latin, men *equen- sen Victimae paschali därjämte i svensk övers. Papp. handskrift från förra hälften av 1500- talet. - 1 Vol. Fol., fordom länge tillhörig Norbergs kyrka."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1099",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1099",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](62,139,918,250) B ö h n e n, Carl Axel Ludvig (1760-1829) bayerskt Geheimeråd\n\n![text](62,311,548,368) Fragment av skrivelse 1810\n\n![text](120,429,414,481) i: Autografsaml."
+}

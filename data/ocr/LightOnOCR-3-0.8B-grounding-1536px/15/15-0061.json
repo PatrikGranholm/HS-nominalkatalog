@@ -1,0 +1,16 @@
+{
+ "id": "15-0061",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](109,130,688,244) G a h n, Henrik (1747-1816) med. dr, läkare\n\n![text](109,301,985,361) Borgensförbindelse för Elisabeth Ekenberg, 1779\n\n![text](202,448,496,501) i: Autografsaml."
+}

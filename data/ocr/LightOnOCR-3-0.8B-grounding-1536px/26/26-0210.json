@@ -1,0 +1,16 @@
+{
+ "id": "26-0210",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](46,68,164,125) Dikter\n\n![text](48,137,883,257) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](46,347,975,462) Dikter i ty. övers.: Det är vackrast när det skymmer & ur Aftonland av Robert Braun.\n\n![text](176,540,994,660) i: L 120:1 Bil. till brev från R. Braun till P. L."
+}

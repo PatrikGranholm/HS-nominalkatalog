@@ -1,0 +1,16 @@
+{
+ "id": "33-0009",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](161,204,610,269) Nora socken, Västm.län.\n\n![text](161,311,353,380) F.h.4: LI"
+}

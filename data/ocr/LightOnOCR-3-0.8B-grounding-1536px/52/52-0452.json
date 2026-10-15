@@ -1,0 +1,16 @@
+{
+ "id": "52-0452",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](53,90,302,164) Ölbryg d\n\n![text](53,209,224,274) Bryggare.\n\n![text](53,326,516,390) Ahnlund, Nils, excerpter.\n\n![text](109,442,298,506) i: L 69:49\n\n![text](688,814,862,892) 452 25"
+}

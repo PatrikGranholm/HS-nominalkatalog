@@ -1,0 +1,16 @@
+{
+ "id": "42-0272",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](738,24,970,103) V. o. 35 a.\n\n![text](27,248,464,317) Sjustjärnan\n\n![text](25,359,964,482) Protokoll i det vittra sällskapet Sjustjärnan, från åren 1851-52. Ett konvolut folio."
+}

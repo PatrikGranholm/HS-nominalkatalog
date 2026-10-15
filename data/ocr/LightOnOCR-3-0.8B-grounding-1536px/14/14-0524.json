@@ -1,0 +1,16 @@
+{
+ "id": "14-0524",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](800,39,949,107) U. 288.\n\n![text](48,158,566,222) Fullerö Bibliotek\n\n![text](50,271,889,444) Catalogus Bibliothecae Fulleröensis Cronstedtianae. Auctore Magno von Celse. - 1 Vol. Fol."
+}

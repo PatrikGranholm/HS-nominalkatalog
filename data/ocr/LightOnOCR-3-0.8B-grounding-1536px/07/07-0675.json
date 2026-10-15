@@ -1,0 +1,16 @@
+{
+ "id": "07-0675",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/675",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](35,160,633,222) Chanut, Mr de, minister\n\n![text](34,270,953,444) Lettres à la Reyne Christine, 4 st. - i: Recueil de diverses pieces. 1700-talet. - 4:0. = Vu. 35."
+}

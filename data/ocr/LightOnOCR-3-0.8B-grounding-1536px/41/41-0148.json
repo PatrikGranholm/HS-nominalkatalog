@@ -1,0 +1,16 @@
+{
+ "id": "41-0148",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](770,54,941,111) I.s 11:11\n\n![text](83,138,977,254) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](83,284,942,511) 6 st. tuschteckningar med text, den första daterad \"Julen 1879\" och på baksidan försedd med lång \"vers\" till dottern Maria Scholander-Hedlund."
+}

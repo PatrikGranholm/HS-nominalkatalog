@@ -1,0 +1,16 @@
+{
+ "id": "42-0593",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](816,11,970,131) B.92a.\n\n![text](37,214,336,287) Skråväsen\n\n![text](34,394,998,522) Beltara-swenana skra i Stockholm aar 1437. 1 vol., 8:0 perg."
+}

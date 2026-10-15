@@ -1,0 +1,16 @@
+{
+ "id": "10-0426",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](31,111,241,167) D u v n ä s\n\n![text](32,224,271,281) Järla, Skuru.\n\n![text](31,340,490,398) Ahnlund, Nils, excerpter.\n\n![text](85,454,274,515) i: L 69:32"
+}

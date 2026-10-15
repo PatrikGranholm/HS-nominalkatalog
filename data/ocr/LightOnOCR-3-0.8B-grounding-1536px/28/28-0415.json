@@ -1,0 +1,16 @@
+{
+ "id": "28-0415",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,248,970,321) Lindes och Ramsbergs bergslag\n\n![text](25,363,950,492) Lindes och Ram[s]bergs bergslags allmoges besvär vid riksdagen, febr. 1719.\n\n![text](209,531,759,609) Engestr. B.II.2.14.(N:o 9)."
+}

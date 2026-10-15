@@ -1,0 +1,16 @@
+{
+ "id": "45-0621",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,250,385,318) S t r ä n g n ä s\n\n![text](31,367,237,424) Domkyrkan.\n\n![text](29,415,999,594) Riksrådets brev 13 mars 1628 till Strängnäs domkyrkas arrendatorer ang. deras skyldighet att leverera säd.\n\n![text](151,641,681,712) Engestr. B.I.1.1.(N:o 55).\n\n![text](709,801,881,879) 619 57"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0516",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](712,12,942,96) i: ×D. 944.\n\n![text](20,242,737,431) V i c k e n , Johan Evert von Ödmjukt memorial 8 dec. 1760. 6 bl.\n\n![text](701,802,875,880) 515 05"
+}

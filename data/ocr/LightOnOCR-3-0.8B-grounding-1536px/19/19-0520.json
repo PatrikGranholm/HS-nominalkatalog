@@ -1,0 +1,16 @@
+{
+ "id": "19-0520",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,120,652,188) [Hesselgren, Kerstin (1872-1962)]\n\n![text](38,236,988,360) Föredrag hålet i Zontaklubben i Bern 21/1 1952 med aledn. av Kerstin Hesselgrens 80-årsdag.\n\n![text](168,414,358,476) i: L 55:57"
+}

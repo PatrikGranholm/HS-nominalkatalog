@@ -1,0 +1,16 @@
+{
+ "id": "09-0710",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/710",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,101,893,222) [ D e l a M o t t e, Reinhold (dp 1699-1773) kapten]\n\n![text](36,261,838,327) Fock, Gideon (dp 1668-1723) generallöjtnant\n\n![text](35,377,931,496) Anhållan om resepass för fänriken Reinhold De la Motte, 1722\n\n![text](92,557,388,611) i: Autografsaml."
+}

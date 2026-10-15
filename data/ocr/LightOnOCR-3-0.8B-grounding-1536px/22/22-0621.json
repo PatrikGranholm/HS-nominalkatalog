@@ -1,0 +1,16 @@
+{
+ "id": "22-0621",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](24,212,403,287) Karl Filip\n\n![text](27,328,988,452) Hertig Carl Philips och Elisabeth Ribbinge förlöfningsbref 5 mars 1620 m.m.\n\n![text](148,492,677,567) Engestr. B.I.2.2. (nr 32)."
+}

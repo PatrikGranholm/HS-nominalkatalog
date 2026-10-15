@@ -1,0 +1,16 @@
+{
+ "id": "04-0036",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,185,475,252) B e r g , Ruben G:son\n\n![text](42,296,961,417) Se: Palmblad,V.F.: Brev till F.A.B- 1820-50.- = Ep.P. 3."
+}

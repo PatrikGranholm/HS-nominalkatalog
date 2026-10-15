@@ -1,0 +1,16 @@
+{
+ "id": "39-0366",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](64,199,396,263) Rålamb, Gustaf\n\n![text](65,371,888,493) Bibliotheca svio-gothica, comprehendens libros a scriptoribus svecicis editos. Holmiae 1748.\n\n![text](305,543,714,601) Rål., efter folioserien."
+}

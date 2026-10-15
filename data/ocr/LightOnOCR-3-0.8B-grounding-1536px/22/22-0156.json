@@ -1,0 +1,16 @@
+{
+ "id": "22-0156",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.59,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](12,217,351,282) + Järtecken\n\n![text](55,393,853,458) Se: Rasbokil, Copia af then relation ... 1671.\n\n![text](68,507,818,574) \": [Skytte, L.], Eth wnderligt miracel ...\n\n![text](68,622,990,688) \": Trodianus, J., En sanfärdig berättelse ... [1698].\n\n![text](68,734,566,803) I: D. 151, s. 437, 429, 441.\n\n![image](464,812,537,928) black circular stamp with vertical white line"
+}

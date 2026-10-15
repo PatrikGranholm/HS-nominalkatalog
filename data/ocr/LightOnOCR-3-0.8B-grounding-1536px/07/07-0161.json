@@ -1,0 +1,16 @@
+{
+ "id": "07-0161",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,150,900,215) Carlberg, Johan ( -1865) byggmästare\n\n![text](42,262,844,381) Anhållan om resepass för sonen Johan Ludvig Carlberg 1842\n\n![text](99,440,396,494) i: Autografsaml."
+}

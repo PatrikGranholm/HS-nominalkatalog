@@ -1,0 +1,16 @@
+{
+ "id": "12-0010",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](44,149,357,215) E l d s v å d a\n\n![text](46,264,922,391) Se: Paulin, G.: Théorie sur les incendies. - = X. 432."
+}

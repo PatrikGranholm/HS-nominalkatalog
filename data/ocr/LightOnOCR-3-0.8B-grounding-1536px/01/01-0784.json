@@ -1,0 +1,16 @@
+{
+ "id": "01-0784",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/784",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.61,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](191,201,638,269) Alunda socken, Ups. län.\n\n![text](188,311,476,380) F.h. 2:110-114."
+}

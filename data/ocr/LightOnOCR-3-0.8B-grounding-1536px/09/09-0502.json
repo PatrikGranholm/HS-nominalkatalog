@@ -1,0 +1,16 @@
+{
+ "id": "09-0502",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](771,36,918,102) X. 612.\n\n![text](42,152,396,217) Daubrée, A\n\n![text](40,262,981,612) Memoire sur le gisement des mines de la Suède et de la Norvège par M. A.D. Ingénieur au Corps royal des Mines, Professeur à la Faculté de Sciences à Strasbourg. (Lu en extrait à l'Académie des Sciences de Paris, le 17 Avril 1843). - Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0732",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/732",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](42,190,312,254) Journal\n\n![text](44,297,777,367) öfver hundbitna personer år 1824 ...\n\n![text](103,352,903,484) i: Ekströmer, C. J.: Skrifter och anteckningar i medicin. l. - = X. 8."
+}

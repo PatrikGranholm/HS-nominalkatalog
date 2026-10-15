@@ -1,0 +1,16 @@
+{
+ "id": "21-0171",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](792,17,940,92) A. 140.\n\n![text](40,172,462,239) Irenaeus, S.\n\n![text](40,281,861,410) Contra omnes hereticos libri V. Hs. från 1400-t. - Papper. 1 Vol. Fol."
+}

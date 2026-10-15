@@ -1,0 +1,16 @@
+{
+ "id": "47-0235",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](724,87,876,154) L 93:2:2\n\n![text](131,227,616,297) Tham, Pehr (1737?-1820)\n\n![text](134,346,916,467) Testamentariskt gåvobrev till Johan Gustaf Sergel avseende tavlor, 1805\n\n![text](705,801,877,874) 47 234"
+}

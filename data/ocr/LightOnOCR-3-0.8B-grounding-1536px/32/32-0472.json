@@ -1,0 +1,16 @@
+{
+ "id": "32-0472",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,252,344,317) N i c a n d e r\n\n![text](30,364,457,428) Se: Gabinetto Osceno.\n\n![text](822,356,951,434) S. 72."
+}

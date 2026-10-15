@@ -1,0 +1,16 @@
+{
+ "id": "34-0163",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](720,42,883,111) i: H.36.\n\n![text](53,244,498,321) [O p p m a n, släkten]\n\n![text](51,359,925,481) Stam Tafla öfver slägten Oppman. Fol.2bl. - Fotostatkopior & negativ."
+}

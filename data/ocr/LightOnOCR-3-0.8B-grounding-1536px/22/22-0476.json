@@ -1,0 +1,16 @@
+{
+ "id": "22-0476",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/476",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,204,257,272) Karl XI\n\n![text](28,324,999,511) Se: Konungabrev. Copiebok af kongl. resolutioner under Carl XI och Carl XII. Fol. i: Engestr. B.IV.1.27."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0212",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](801,74,950,151) Vs. 81.\n\n![title](25,252,261,312) Poemer\n\n![text](25,344,996,539) Strödda poemer från slutet af 18<sup>de</sup> och början af 19<sup>de</sup> årh. Afskrifter till en del egenhändigt af J.F.Iverus. 4:0."
+}

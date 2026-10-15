@@ -1,0 +1,16 @@
+{
+ "id": "04-0417",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](831,39,946,107) M.223\n\n![text](40,209,598,274) Beronius, M 0\n\n![text](40,326,985,503) Almanacksanteckningar under vistelse i Holland och Tyskland, på hemresan till Sverige, Januari -Juni 1726 m.m. - Orig. 12:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0325",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](777,29,964,104) X. 727 a.\n\n![text](20,240,583,320) König, [E A av]\n\n![text](24,368,860,441) Bråks uträckning ... Eppendorp 1800. 8:o.\n\n![text](24,454,594,518) Ur A. U. Wertmüllers papper."
+}

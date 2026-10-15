@@ -1,0 +1,16 @@
+{
+ "id": "09-0223",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](727,18,938,133) J.d. 5a.\n\n![text](11,177,937,307) Dahlquist, Erland Henrik Wilhelm, krigsråd, f. 1816, d. 1895\n\n![text](11,348,977,651) Levnadsminnen upptecknade av krigsrådet Erland Henrik Wilhelm Dahlquist med kompletteringar av Erlin von Hejne. 1 h., 4:0.\n\n![footer](14,913,166,993) 1946/24"
+}

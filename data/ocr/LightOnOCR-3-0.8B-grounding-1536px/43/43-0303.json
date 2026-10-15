@@ -1,0 +1,16 @@
+{
+ "id": "43-0303",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,248,416,314) Sparre, Erik,\n\n![text+](681,248,909,309) rikskanslär\n\n![text](27,357,967,428) En skrift emot h. Carl. Fol. (Afskr. fr. 1615)\n\n![text](232,476,597,542) Engestr. B.I.1.30.\n\n![text](707,801,879,879) 43 302"
+}

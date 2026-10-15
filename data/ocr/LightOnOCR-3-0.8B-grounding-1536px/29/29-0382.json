@@ -1,0 +1,16 @@
+{
+ "id": "29-0382",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](68,159,940,287) [Lundstedt, Anders Vilhelm (1882-1955)] jur.professor\n\n![text](85,333,975,463) Nekrolog över Vilhelm Lundstedt av Karl Olivecrona [korrektur ur Svensk Juristtidning, 1955].\n\n![text](218,509,703,577) i: Ep. L 33 (Olivecrona)"
+}

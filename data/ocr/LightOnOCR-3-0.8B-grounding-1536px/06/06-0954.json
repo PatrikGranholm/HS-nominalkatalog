@@ -1,0 +1,16 @@
+{
+ "id": "06-0954",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/954",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](24,232,222,303) B y k o w\n\n![text](66,346,279,414) Se: Bychow"
+}

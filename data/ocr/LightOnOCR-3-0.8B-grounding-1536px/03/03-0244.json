@@ -1,0 +1,16 @@
+{
+ "id": "03-0244",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](61,102,985,224) [B a r o n, Alexander, natural. Seton, (1738-1814) jur.dr.]\n\n![text](58,268,927,383) Arfwedson, Carl Christoffer (1735-1826) köpman, kommerserad\n\n![text](58,444,725,511) Borgen för herr Alexander Baron 1783\n\n![text](114,560,391,617) i: Autografasl\n\n![image](464,814,533,931) black circular stamp with vertical gray stripe"
+}

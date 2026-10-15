@@ -1,0 +1,16 @@
+{
+ "id": "11-0100",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](39,166,356,242) E d e n b e r g\n\n![text](39,282,959,362) Edenbergska släktens handlingar. - Fol. Orig.\n\n![text](142,403,551,467) = Engestr. B.VI.1.8."
+}

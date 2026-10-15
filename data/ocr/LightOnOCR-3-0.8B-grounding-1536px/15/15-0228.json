@@ -1,0 +1,16 @@
+{
+ "id": "15-0228",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](111,146,780,265) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](109,348,911,407) Meddelande om föreläsningarnas början, 1842\n\n![text](166,466,462,518) i: Autografsaml."
+}

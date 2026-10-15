@@ -1,0 +1,16 @@
+{
+ "id": "04-0483",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](753,15,918,80) Vf.45:2.\n\n![text](38,234,575,297) Beskow, Bernhard von\n\n![text](38,350,920,532) Werldsstriden. (Med förvand hand skrifvet av B. och inlämnat för tävlan i Sv.Akad.) - 8 bl. 4:0."
+}

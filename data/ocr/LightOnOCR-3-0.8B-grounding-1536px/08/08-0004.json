@@ -1,0 +1,16 @@
+{
+ "id": "08-0004",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](39,171,618,240) Cicero, Marcus Tullius\n\n![text](40,294,144,354) Brev.\n\n![text](59,341,983,464) Se: Melander, S.E.: Övers. ...av romerska författare. Vol. 15-19. = Vö. 16:15-19."
+}

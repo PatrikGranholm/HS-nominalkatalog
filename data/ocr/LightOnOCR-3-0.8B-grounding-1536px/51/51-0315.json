@@ -1,0 +1,16 @@
+{
+ "id": "51-0315",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](98,144,970,227) [Wrangel, Johan Gustaf (1723-1787) major]\n\n![text](96,261,967,382) Aminoff, Carl Mauritz (1728-1798) generalmajor, riddarhusdir.\n\n![text](96,437,875,514) Intyg för major Johan Gustaf Wrangel, 1761\n\n![text](151,554,448,616) i: Autografsaml.\n\n![text](698,798,872,874) $\\text{bLc LS}$"
+}

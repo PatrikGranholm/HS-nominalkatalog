@@ -1,0 +1,16 @@
+{
+ "id": "40-0509",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![title](0,0,877,707) STOP S-Sche"
+}

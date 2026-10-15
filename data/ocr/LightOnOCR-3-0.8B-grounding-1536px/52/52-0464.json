@@ -1,0 +1,16 @@
+{
+ "id": "52-0464",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/464",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](146,194,294,272) Örebro.\n\n![text](144,311,777,390) F.h.6. avd.113,114,115,116,117.\n\n![text](144,423,434,500) F.m.18 n:o 49.\n\n![page_number](696,818,870,894) 52 464"
+}

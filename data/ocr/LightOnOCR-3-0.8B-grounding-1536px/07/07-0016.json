@@ -1,0 +1,16 @@
+{
+ "id": "07-0016",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](657,29,902,92) Acc. 1978/149\n\n![text](67,111,348,168) Calamnius, Curt\n\n![text](66,222,203,285) Samling\n\n![text](103,340,785,397) Se provisorisk förteckning i realkat.\n\n![text](707,442,774,521) [L]\n\n![text](675,566,916,627) Calamnius, C.\n\n![image](471,788,543,916) circular hole with vertical white line"
+}

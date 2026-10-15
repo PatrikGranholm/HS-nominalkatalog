@@ -1,0 +1,16 @@
+{
+ "id": "45-0038",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/38",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](614,33,933,102) Vp 11e:1989/90:11\n\n![text](59,144,454,204) S t r a u s s , Botho\n\n![text](59,252,672,314) BESÖKARE: Övers.: Monica Ohlsson.\n\n![text](57,364,987,487) Pjäshäfte Stockholms Stadsteater spelåret 1989/90. [Duplic.]\n\n![page_number](705,804,875,877) 480 57"
+}

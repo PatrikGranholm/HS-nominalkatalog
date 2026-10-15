@@ -1,0 +1,16 @@
+{
+ "id": "49-0107",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](22,241,518,306) Waelrant, Hubert\n\n![text](25,357,357,421) 11 kompositioner\n\n![text](109,468,962,535) i: Collectio motettorum ... S. 227.\n\n![text](705,800,877,872) SOL 67"
+}

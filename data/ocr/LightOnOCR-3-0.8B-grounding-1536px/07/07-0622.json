@@ -1,0 +1,16 @@
+{
+ "id": "07-0622",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](50,131,883,240) C e l s i n g, Gustaf (1679-1743) statssekr., hovkansler\n\n![text](48,296,905,369) Anhållan om resepass för drängen Sune Almgrehn\n\n![text](105,417,401,472) i: Autografsaml."
+}

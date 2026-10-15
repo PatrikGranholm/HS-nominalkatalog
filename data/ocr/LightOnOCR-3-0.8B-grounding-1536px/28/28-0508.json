@@ -1,0 +1,16 @@
+{
+ "id": "28-0508",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/508",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](731,90,901,148) L 52:1-47\n\n![text](29,200,733,324) Lindqvist, Märta (1888-1939) fil. mag., journalist\n\n![text](29,379,971,552) Brev, manuskript från olika författare, div. handl. föredrag, recensioner, tidn. urklipp, insändare m.m.\n\n![text](30,579,362,646) [Se realkatalogen]\n\n![text](48,720,275,787) Acc. 1964/86"
+}

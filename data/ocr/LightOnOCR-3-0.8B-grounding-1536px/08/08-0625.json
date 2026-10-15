@@ -1,0 +1,16 @@
+{
+ "id": "08-0625",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,157,418,220) C u r i o , Henrik\n\n![text](40,267,987,391) Se: Örnhieim, Cl. A. : . . . Originale bref, concep- ter och andra handlingar... = 0. 20."
+}

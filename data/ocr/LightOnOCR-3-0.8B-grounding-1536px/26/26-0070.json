@@ -1,0 +1,16 @@
+{
+ "id": "26-0070",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](803,22,951,103) x. 934.\n\n![text](25,246,566,316) Lagerbring, Sven\n\n![text](27,363,999,546) De commerciis longinquis. Disp. Lund 1752. P.II. Interfol. ex. med opponentens handskrivna anmärkningar. 4:0."
+}

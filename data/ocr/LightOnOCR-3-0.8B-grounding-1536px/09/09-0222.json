@@ -1,0 +1,16 @@
+{
+ "id": "09-0222",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](55,114,970,227) Dahlquist-Ljungberg, Ann-Margret (1915-2002), förf.\n\n![text](53,344,969,406) Manuskript till *Flykt in i hemliga rum*, 3 bl.\n\n![text](116,515,524,569) i: Acc. nr 2002/41:2\n\n![image](453,824,525,944) circular hole with vertical dark stripe"
+}

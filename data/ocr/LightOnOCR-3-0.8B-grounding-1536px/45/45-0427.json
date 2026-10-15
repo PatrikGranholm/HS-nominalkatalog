@@ -1,0 +1,16 @@
+{
+ "id": "45-0427",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](598,0,970,207) SgKB:1999/80:2 (Pf)\n\n![text](66,100,431,190) STRINDBERG\n\n![text](57,240,942,499) \"Tillgivelser (på tredje lysningsdagen).\"\n\n![text](66,490,357,640) Dikt [mål 1883].\n\n![page_number](700,794,875,872) 45 425"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0461",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,132,856,246) B r i n k m a n, Carl Gustaf von (1764-1847) diplomat, skriftställare\n\n![text](40,301,542,360) Fingerad general ordre 1807\n\n![text](97,417,392,471) i: Autografsaml."
+}

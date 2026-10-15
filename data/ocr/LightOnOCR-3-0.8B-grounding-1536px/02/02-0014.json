@@ -1,0 +1,16 @@
+{
+ "id": "02-0014",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](796,66,925,131) I.a.15\n\n![text](38,172,921,293) Anckarström, Jacob Johan, (1729-1777)\n\n![text](40,344,884,530) Anteckningsbok, troligen från vistelsen i Frankrike på 1740-talet. - Orig. 8:0. [\"Anckarströms dansbok\"]\n\n![text](272,567,948,747) Beskriven ur dans- och musikhist. synpunkt i S:t Eriks årsbok 1916, s. 178."
+}

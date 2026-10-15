@@ -1,0 +1,16 @@
+{
+ "id": "13-0541",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/541",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](780,27,987,101) i: Vt.128.\n\n![text](46,166,417,244) Fleming, C.\n\n![text](48,281,374,351) Verser till F-."
+}

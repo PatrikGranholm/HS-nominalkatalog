@@ -1,0 +1,16 @@
+{
+ "id": "03-0501",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  925
+ ],
+ "text": "![text](40,135,802,203) [Bellman, Carl Michael (1740-1795)]\n\n![text](38,306,990,371) The Best Bellman translation. [Tävlingsregler] 1960\n\n![text](113,481,988,596) i: L 111:6 Bil. till brev från The Swedish Institute, London, till Karl Asplund\n\n![image](459,803,531,925) black circular stamp with vertical gray line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0428",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,269,585,339) Leopold, Carl Gustaf\n\n![text](29,379,988,452) Se: Poemer till Gustaf III:s ära ... Vt. 81."
+}

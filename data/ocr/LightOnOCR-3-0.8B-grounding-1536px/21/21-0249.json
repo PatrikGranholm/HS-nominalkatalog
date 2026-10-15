@@ -1,0 +1,16 @@
+{
+ "id": "21-0249",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](690,103,881,162) U 119:1-18\n\n![text](62,277,861,389) J a c h e s, Johan Jacob bibl. vid Kungliga biblioteket\n\n![text](61,450,950,563) Jachesii katalog öfver Kongl. Bibl. i Stockholm. Skrifven efter år 1695 med Jaches egen hand."
+}

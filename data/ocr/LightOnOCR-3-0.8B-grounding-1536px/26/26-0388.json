@@ -1,0 +1,16 @@
+{
+ "id": "26-0388",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](33,146,392,202) Landskrona\n\n![text](33,257,427,317) Se: Engestr. B IX.1.9"
+}

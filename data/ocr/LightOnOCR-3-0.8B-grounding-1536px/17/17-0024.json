@@ -1,0 +1,16 @@
+{
+ "id": "17-0024",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](751,10,940,80) Ep.G. 26.\n\n![text](43,147,999,222) G y l d e n s t o l p e, Nils Philip(1734-1810)\n\n![text](40,264,940,391) Brev ställda till eller fordom tillhöriga N-Ph- G- . 1 Portf. 4:0."
+}

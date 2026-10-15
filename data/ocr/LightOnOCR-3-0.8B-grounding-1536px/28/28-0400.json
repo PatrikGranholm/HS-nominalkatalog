@@ -1,0 +1,16 @@
+{
+ "id": "28-0400",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](761,33,971,111) Ep. L. 17.\n\n![text](26,237,604,314) [Linder, Carl Vilhelm]\n\n![text](26,351,999,431) Brev till C.V.Linder. 1856-79. 32 st. 4:0. 1 pf."
+}

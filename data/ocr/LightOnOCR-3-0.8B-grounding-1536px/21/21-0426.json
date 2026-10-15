@@ -1,0 +1,16 @@
+{
+ "id": "21-0426",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,217,322,284) Johan III\n\n![text](27,330,968,462) Kon. Johans tal på riksdagen 1590, 12 mars [m. m.]\n\n![text](151,501,702,573) Engestr. B.I.1.10. (nr 38)."
+}

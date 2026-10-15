@@ -1,0 +1,16 @@
+{
+ "id": "02-0524",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](772,37,937,106) i: X.97.\n\n![text](22,216,616,287) Arnoldus de catalano\n\n![text](24,328,774,399) Liber de regimine sanitatis secundum.\n\n![text](187,391,611,456) i: Liber medicinalis."
+}

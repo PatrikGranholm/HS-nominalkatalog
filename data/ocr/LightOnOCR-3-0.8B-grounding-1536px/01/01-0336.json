@@ -1,0 +1,16 @@
+{
+ "id": "01-0336",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](820,27,951,94) D 1111\n\n![text](29,144,298,202) Adresse\n\n![text](26,254,912,379) Danske Maends Adresse til de Frivillige fra Sverrig [1849]. [Ryggtitel.] Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0303",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](157,157,690,237) Årsunda socken, Gävleb.län.\n\n![text](155,277,427,357) F.h.5. avd.8.\n\n![text](157,398,325,470) F.1.9:5.\n\n![page_number](696,817,868,892) 303 75"
+}

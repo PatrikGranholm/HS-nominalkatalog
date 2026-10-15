@@ -1,0 +1,16 @@
+{
+ "id": "32-0184",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/184",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.63,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](781,33,972,109) F. m. 18.\n\n![text](25,249,629,315) Märkvärigheter\n\n![text](28,362,994,483) Till Sverige hörande provincers märkvärigheter och antiquiteter."
+}

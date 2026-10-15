@@ -1,0 +1,16 @@
+{
+ "id": "09-0470",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,123,261,192) # Danzig\n\n![text](29,232,951,530) Copia vonn dem Dantzkerbrief aff Pantzigk. [Skuldebrev utfärdat av borgmästare och råd i Danzig till Karl Knutsson 1457]. En äldre och en yngre avskr., den senare med kommentar av J.A.A.Lüdeke.\n\n![text](150,534,700,608) Engestr. B.III.2.19.(nr 12).\n\n![text](31,616,342,685) [Senare avskr.]\n\n![text](150,724,659,798) Engestr. B.IV.1.1.(nr 4).\n\n![image](466,827,540,946) black circular stamp with vertical white line"
+}

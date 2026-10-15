@@ -1,0 +1,16 @@
+{
+ "id": "50-0625",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](537,23,955,151) i: Beskow-Dahlgrens Autogr. saml.\n\n![text](24,244,546,313) W i e s e l g r e n , Per\n\n![text](25,352,976,480) [Förteckning över utg. skrifter, dat. Göteborg 22 dec. 1869].\n\n![text](698,801,874,881) 829 05"
+}

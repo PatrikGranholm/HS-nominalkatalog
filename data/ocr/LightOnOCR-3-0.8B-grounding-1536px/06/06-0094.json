@@ -1,0 +1,16 @@
+{
+ "id": "06-0094",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/94",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,196,314,262) Brander\n\n![text](40,311,387,375) Se: Dansmelodier.\n\n![text](483,361,635,431) S. 173."
+}

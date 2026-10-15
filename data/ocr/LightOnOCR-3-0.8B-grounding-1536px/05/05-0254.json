@@ -1,0 +1,16 @@
+{
+ "id": "05-0254",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.87,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](792,90,901,157) U. 7.\n\n![text](44,188,680,257) Björnstierna, Johan\n\n![text](42,303,997,657) Bibliothek av svenska auctorers tryckta matematiska böcker och skrifter, hwaribland äro även sådane utlänningars mathematiska wärk, som blifvit i Sverige tryckte. Upptecknat av J. B. 1764. - Fol. 500 sid. Gråbrunt pappband. Skinnygg."
+}

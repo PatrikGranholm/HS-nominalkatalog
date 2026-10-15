@@ -1,0 +1,16 @@
+{
+ "id": "04-0346",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,219,555,289) Bergström, David\n\n![text](38,335,959,461) Se: Handlingar rörande Folkpartiets uppgående i Liberala samlingspartiet, 1900.\n\n![text](709,457,853,519) D.1103."
+}

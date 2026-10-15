@@ -1,0 +1,16 @@
+{
+ "id": "07-0130",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](759,72,906,142) U.49 e.\n\n![text](48,235,904,366) Carlander, Carl Magnus (1837–1911) bibliogr.förf., samlare\n\n![text](48,408,946,534) Anonym Förteckning [Trol. av C- enl.bokauk- tionskatalogen].\n\n![footer](44,854,196,929) 1960/63"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0693",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/693",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](802,3,953,70) Vf.3:27\n\n![text](46,227,770,421) A l m q v i s t , Carl Jonas Ludvig Strountes. - 4:0."
+}

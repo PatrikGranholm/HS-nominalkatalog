@@ -1,0 +1,16 @@
+{
+ "id": "42-0440",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](131,195,257,260) Skara.\n\n![text](130,304,866,379) Testamente till Skara domkyrka 1455.\n\n![text](130,418,518,487) F.b.6. sid.207-210."
+}

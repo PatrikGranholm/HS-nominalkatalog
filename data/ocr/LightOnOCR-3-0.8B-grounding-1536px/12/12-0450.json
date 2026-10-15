@@ -1,0 +1,16 @@
+{
+ "id": "12-0450",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](24,217,303,287) Erik XIV\n\n![text](29,328,994,404) [Märkvärdiga extracter ur kon. Erik XIV:s bref]\n\n![text](107,439,884,517) Engestr. B.I.1.2. (nr 34,36,39,41,43)."
+}

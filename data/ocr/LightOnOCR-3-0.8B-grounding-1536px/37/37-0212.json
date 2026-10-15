@@ -1,0 +1,16 @@
+{
+ "id": "37-0212",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.72,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](762,27,931,103) F. 1. 9.\n\n![title](27,252,507,319) Ransakningar\n\n![text](29,361,954,484) efter Antiquiteter, från åtskilliga lähn och Stift.\n\n![list](27,481,994,602)\n1. Uppland, Västmanland, Dalarna, Nrike, Värmland.\n\n![list](27,592,357,654)\n2. Södermanland.\n\n![list](26,644,562,714)\n3. Öster o. Västergötland.\n\n![list](26,702,738,777)\n4. Småland, Skåne, Blekinge, Öland.\n\n![list](29,767,460,833)\n5. Norrland, Finland."
+}

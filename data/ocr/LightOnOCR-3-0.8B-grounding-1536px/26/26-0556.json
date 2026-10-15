@@ -1,0 +1,16 @@
+{
+ "id": "26-0556",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/556",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](35,159,446,224) Lantmäteri.\n\n![text](37,267,983,401) Se i: [Anteckningar, Kalenderiska och kronologiska]. F. m. 77."
+}

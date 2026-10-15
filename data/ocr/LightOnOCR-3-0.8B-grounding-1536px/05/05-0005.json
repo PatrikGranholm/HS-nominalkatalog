@@ -1,0 +1,16 @@
+{
+ "id": "05-0005",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](751,33,916,102) I.b. 39.\n\n![text](40,193,653,264) [ B j e l k e , Axel Eriksson]\n\n![text](37,311,981,600) Arfskifte af jordagods mellan A- E- B-s enka Elsa Posse och barnen Johan, Anna och Margareta (g.m. Johan Åkesson Natt och Dag), födda i fadrens första gifte af d. 16 Juli 1560. - Afskrift. 4:0."
+}

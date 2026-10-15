@@ -1,0 +1,16 @@
+{
+ "id": "09-0811",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/811",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](33,202,509,270) Deutsch, Emanuel\n\n![text](34,309,916,441) Se: Dalin, 01.v.: Åklagade skrifter. - Fol. = Vf.83."
+}

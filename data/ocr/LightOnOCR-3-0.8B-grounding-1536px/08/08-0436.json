@@ -1,0 +1,16 @@
+{
+ "id": "08-0436",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,111,952,277) Cronhamn, Jöns (Johan) Peter (1803-1875) tonsättare, musikkritiker, sekr. i Musikal. Akademien\n\n![text](44,337,287,391) Bacchi Tempel\n\n![text](44,451,918,564) Se: Cronhamn, Johan \"Hwem är, som ej vår broder minns\". Chor ur Bacchi Tempel."
+}

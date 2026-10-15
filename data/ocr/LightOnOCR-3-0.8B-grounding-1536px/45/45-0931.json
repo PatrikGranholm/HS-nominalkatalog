@@ -1,0 +1,16 @@
+{
+ "id": "45-0931",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/931",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](59,108,550,168) Svante Nilsson\n\n![text](118,219,584,279) Se: Sture, Svante Nilsson\n\n![text](704,802,875,879) 45 928"
+}

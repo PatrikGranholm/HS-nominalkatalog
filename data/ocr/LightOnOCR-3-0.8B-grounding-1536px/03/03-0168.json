@@ -1,0 +1,16 @@
+{
+ "id": "03-0168",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](833,53,961,122) A.403.\n\n![text](37,218,487,284) Barchius, Nic.\n\n![text](35,333,937,401) Erklärung etl. Sprüche der heil..... Schrift.\n\n![text](38,396,161,452) - Fol."
+}

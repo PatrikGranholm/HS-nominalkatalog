@@ -1,0 +1,16 @@
+{
+ "id": "17-0214",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,132,814,197) Gördelmakareämbetet.\n\n![text](40,249,674,314) Se: Skråväsen. - = * B. 600."
+}

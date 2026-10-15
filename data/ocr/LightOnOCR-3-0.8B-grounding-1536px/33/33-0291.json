@@ -1,0 +1,16 @@
+{
+ "id": "33-0291",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](159,244,772,322) Norra Åsarps socken, Älvsb.län.\n\n![text](159,362,609,434) F.h.9. avd.[II]:61,97."
+}

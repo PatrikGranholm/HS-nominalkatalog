@@ -1,0 +1,16 @@
+{
+ "id": "52-0443",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](798,13,946,92) X. 610.\n\n![title](22,236,216,309) Öland\n\n![text](22,350,989,483) Anteckningar om Öland. Ett bidrag till Sveriges geognosi och paleontologi. 1 h. 8:o.\n\n![page_number](694,818,866,888) 443 52"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0842",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/842",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](41,233,194,293) Amor\n\n![text](44,340,514,409) i barnkammaren. Komedi.\n\n![text](187,450,596,521) Se : Wetterhoff, K."
+}

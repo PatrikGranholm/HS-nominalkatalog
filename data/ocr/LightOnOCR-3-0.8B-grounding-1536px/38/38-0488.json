@@ -1,0 +1,16 @@
+{
+ "id": "38-0488",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,241,648,312) [R o s e n b l a d , Matthias]\n\n![text](27,354,985,481) Se: Statssecreteraren [M- R-] på vägen till en hälsobrunn.- 1 vol. 4:0. Vp. 230."
+}

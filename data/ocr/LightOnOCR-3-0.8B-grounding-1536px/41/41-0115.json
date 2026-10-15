@@ -1,0 +1,16 @@
+{
+ "id": "41-0115",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](711,74,919,130) I s 11:2:28\n\n![text](43,155,935,274) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](42,331,955,503) Föga kända omständigheter hörande till Museibyggnadens historia. Huru det egentligen förhöll sig med byggandet af Nationalmuseum i Stockholm.\n\n![text](43,533,675,588) Korrespondens rörande museifrågan.\n\n![text](43,590,900,704) Nyströms svar på Cronstrands artiklar i Aftonbladet. Koncept."
+}

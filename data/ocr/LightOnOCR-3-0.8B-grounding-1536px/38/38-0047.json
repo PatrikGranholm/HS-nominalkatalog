@@ -1,0 +1,16 @@
+{
+ "id": "38-0047",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,247,485,318) R i b b i n g , Gustaf\n\n![text](28,351,992,499) Se: Hof- und Staats-Calender auf das Jahr 1754. *D. 956."
+}

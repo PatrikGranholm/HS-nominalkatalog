@@ -1,0 +1,16 @@
+{
+ "id": "10-0326",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](737,22,941,98) i: Vt.128.\n\n![text](40,155,983,247) D ü b e n , Joachim von , friherre,(Anrep Tab.2.)\n\n![text](42,271,981,357) Verser vid hans riksrådsutnämning 1766. - 4:0."
+}

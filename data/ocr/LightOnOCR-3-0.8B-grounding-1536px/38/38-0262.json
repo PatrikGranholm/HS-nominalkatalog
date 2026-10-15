@@ -1,0 +1,16 @@
+{
+ "id": "38-0262",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](794,24,924,106) N. 63.\n\n![text](25,248,605,320) Ringström, Joh E\n\n![text](25,361,948,546) Inledning till Chinesiska språket. Tillägnade Herr Directeuren och fältboktryckaren Peter Sohm."
+}

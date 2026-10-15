@@ -1,0 +1,16 @@
+{
+ "id": "25-0100",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](624,25,994,161) U. 134. (Låneexpeditionen)\n\n![text](27,246,711,312) Kungl. biblioteket\n\n![text](27,372,994,671) Nomalkatalog från förra hälften av 1800-talet (till stora delar utskriven efter 1840, från o. med bd 7 förekommer expeditionsskreteraren S. E. Hallencreutz hand synnerligen ofta). 72 vol. folio."
+}

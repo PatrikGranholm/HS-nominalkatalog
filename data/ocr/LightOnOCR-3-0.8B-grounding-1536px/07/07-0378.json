@@ -1,0 +1,16 @@
+{
+ "id": "07-0378",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/378",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](755,10,960,72) V.p.244 b.\n\n![text](42,237,840,387) $\\check{C}$ e c h o v, Anton Pavlović (1860–1904) ry.förf.\n\n![text](46,431,999,610) Tre systrar. Pjäs i 4 akter af Anton Tschechow. Öfvers. af Axel Wijkander. U.å. Fol. (1),97 bl. maskinskr. – Med övers:s egenh. namnteckning.\n\n![footer](47,883,236,951) 1962/22:3"
+}

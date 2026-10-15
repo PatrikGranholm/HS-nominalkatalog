@@ -1,0 +1,16 @@
+{
+ "id": "05-0802",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/802",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,211,448,290) [B o s c h, Mathias]\n\n![text](31,329,935,516) Till Åbo hovrätt angående lieutenanten M- B- ... för det han kallat borgmestaren Faberman beest, 21 mars 1700.\n\n![text](112,556,642,633) Engestr. B.II.2.2.(nr 26)."
+}

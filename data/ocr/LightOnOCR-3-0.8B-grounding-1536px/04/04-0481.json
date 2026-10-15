@@ -1,0 +1,16 @@
+{
+ "id": "04-0481",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/481",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,34,942,101) Vf.45:5.\n\n![text](42,204,579,269) Beskow, Bernhard von\n\n![text](42,317,962,496) Strövers af B.v.B och (möjligen) andra, bl.a. verser i det vittra sällskapet \"Komitén.\" - 43 bl. Fol."
+}

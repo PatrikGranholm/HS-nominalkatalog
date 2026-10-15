@@ -1,0 +1,16 @@
+{
+ "id": "06-1039",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1039",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](64,139,938,252) Bäckström, Per Johan Edvard (1841–1886) skald, redaktör\n\n![text](64,314,458,371) Porträtt med autograf\n\n![text](124,432,418,484) i: Autografsaml."
+}

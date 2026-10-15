@@ -1,0 +1,16 @@
+{
+ "id": "51-0398",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](155,199,647,272) Våms socken, Skarab.län.\n\n![text](152,307,444,383) F.h.9. avd.46.\n\n![text](703,796,877,874) 51 397"
+}

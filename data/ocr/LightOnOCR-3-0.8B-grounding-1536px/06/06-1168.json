@@ -1,0 +1,16 @@
+{
+ "id": "06-1168",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](812,12,960,84) Vf. 58.\n\n![text](40,177,637,244) Böttiger, Carl Wilhelm\n\n![text](40,293,879,357) Tre tillfällighetsdikter. Afskr. - 4:0.\n\n![text](59,352,981,471) 1: Vid en middag af språkundervisningskommissionen.\n\n![text](60,467,982,588) 2: Till prof. E.M.Olde vid afflyttningen till Lund.\n\n![text](60,580,959,708) 3: Skål för afgående rector magnif. prof. S. Ribbing."
+}

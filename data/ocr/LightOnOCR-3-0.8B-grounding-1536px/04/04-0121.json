@@ -1,0 +1,16 @@
+{
+ "id": "04-0121",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](70,88,360,152) Berghman\n\n![text](72,199,358,261) Se även Bergman"
+}

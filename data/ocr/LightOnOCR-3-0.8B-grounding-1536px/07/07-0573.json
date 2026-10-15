@@ -1,0 +1,16 @@
+{
+ "id": "07-0573",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,122,874,210) [Cederström, Sven (1755-1825) major]\n\n![text](41,237,729,316) Cederström, Anders (1729-1793) kapten\n\n![text](40,357,929,433) Intyg för brorsonen majoren Sven Cederström 1785\n\n![text](94,472,390,531) i: Autografsaml."
+}

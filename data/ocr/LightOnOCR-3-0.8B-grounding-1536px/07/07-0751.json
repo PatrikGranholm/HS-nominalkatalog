@@ -1,0 +1,16 @@
+{
+ "id": "07-0751",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/751",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,19,970,90) Vu. 74 a.\n\n![text](47,149,784,214) Christherrechronik.\n\n![text](44,261,948,330) Hs. från början av 1400-talet. Tysk. - Fol.\n\n![text](111,441,467,511) Även MfH 352 (neg.)"
+}

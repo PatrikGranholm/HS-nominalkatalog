@@ -1,0 +1,16 @@
+{
+ "id": "24-0256",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,246,542,316) Koschell, slägten\n\n![text](27,364,983,431) Se: Koschell, Ossian, Stamtafia... I.k.10 a."
+}

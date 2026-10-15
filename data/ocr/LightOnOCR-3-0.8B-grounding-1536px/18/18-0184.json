@@ -1,0 +1,16 @@
+{
+ "id": "18-0184",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/184",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,231,999,359) [Hammarskjöld, Dag Hjalmar Agne Carl (1905–61) gen.-sekreterare\n\n![text](40,401,972,474) Se: Wigforss, E., Om Dag Hammarskjöld. [1961].\n\n![text](812,516,994,579) I.h.7a:1."
+}

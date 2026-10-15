@@ -1,0 +1,16 @@
+{
+ "id": "05-0638",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/638",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](27,214,338,283) B o n d e, Carl\n\n![text](29,327,999,513) Svenska ambassadeurens gref Carl Bondes harangue till k. i England wid igenlefwererandet af rid- darorden [strumpebandsorden] a:o 1698.\n\n![text](170,552,739,629) Engestr. B.II.1.12.(nr 155)."
+}

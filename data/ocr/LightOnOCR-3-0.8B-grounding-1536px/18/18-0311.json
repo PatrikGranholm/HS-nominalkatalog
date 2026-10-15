@@ -1,0 +1,16 @@
+{
+ "id": "18-0311",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](748,27,937,102) * D. 664.\n\n![text](39,184,436,250) Handlingar\n\n![text](41,290,955,467) och instruktioner rörande anordnandet af af Svenska Pommerns förvaltning och styrelse. 1652. - Samtida afskrifter."
+}

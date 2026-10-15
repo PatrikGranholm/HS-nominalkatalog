@@ -1,0 +1,16 @@
+{
+ "id": "06-1089",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1089",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.46,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](783,6,956,80) A.632 b.\n\n![text](56,222,332,279) B ö h m e, Jacob\n\n![text](55,391,994,682) De tribus principiis eller beskrifning om det gudomliga wäsendets tre principier ... Skrifwit efter gudomlig uplysning ... år 1619. Öfwersatt från tyskan år 1787. Skrifwen år 1795. 1 vol., 4:o, (4) ÷ 881 s.\n\n![text](274,734,904,806) Texten följer 1715 års tyska upplaga.\n\n![image](465,814,537,933) black circle with vertical white line"
+}

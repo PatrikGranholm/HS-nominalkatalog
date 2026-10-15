@@ -1,0 +1,16 @@
+{
+ "id": "05-0664",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](690,19,955,86) i: Vt. 128:1.\n\n![text](44,187,816,263) B o n d e , Gustaf, riksråd, d.1764.\n\n![text](42,309,898,424) \"En bonde jag föddes\", verser med runor. - Fol."
+}

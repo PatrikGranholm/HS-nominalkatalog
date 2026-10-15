@@ -1,0 +1,16 @@
+{
+ "id": "04-0621",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](50,131,870,249) B i l l i n g, Hans (163(8)-1710) kammarråd, adlad Billingschöldh\n\n![text](51,297,500,362) Se: Billingschöldh, Hans"
+}

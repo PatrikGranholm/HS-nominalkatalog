@@ -1,0 +1,16 @@
+{
+ "id": "16-0150",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](72,52,798,177) Grevenius, Herbert (1901- ) förf., teaterchef\n\n![text](70,225,888,344) En familj på landet. Några scener för radio. Maskinskrift. Pag. 1-38.\n\n![text](94,399,280,460) i:L 159:49"
+}

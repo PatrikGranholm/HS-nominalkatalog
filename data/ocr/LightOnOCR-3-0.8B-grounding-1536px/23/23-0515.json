@@ -1,0 +1,16 @@
+{
+ "id": "23-0515",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](822,22,955,96) I. 130\n\n![text](24,187,568,267) Klercker, C U\n\n![text](29,311,927,434) Förteckningar över presterskapet i Sverige, ordnade efter orten. Orig. Fol. 1-2."
+}

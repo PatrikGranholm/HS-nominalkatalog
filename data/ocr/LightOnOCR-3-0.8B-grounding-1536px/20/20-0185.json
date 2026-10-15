@@ -1,0 +1,16 @@
+{
+ "id": "20-0185",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.13,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](162,212,657,287) Horns socken, Österg.län.\n\n![text](161,324,454,401) F.h.8. avd.34."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0123",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](757,37,985,103) Va. 25 a.1.\n\n![text](24,137,583,202) S a l l u s t i u s , C C\n\n![text](23,253,970,433) Oratio in Ciceronem cum Marci Ciceronis oratio responsina in Salustium. Impress. Francofordio 1509. 1 vol. fol. nyare band.\n\n![text](61,424,988,658) Smb.med; Cicero, M.T., Lelius sive de Amicitia dialogus. Lyptzigk 1507. Texterna försedda med talrika anteckningar i marginalen ... utförda av samma hand i 1500-talskursiv.\n\n![text](64,647,942,717) (Anteckningar av samma hand i Va. 25 a: 2)."
+}

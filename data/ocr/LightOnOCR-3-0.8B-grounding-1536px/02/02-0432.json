@@ -1,0 +1,16 @@
+{
+ "id": "02-0432",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](794,57,922,128) P.2 a.\n\n![text](46,232,481,299) Aristotelis\n\n![text](47,342,947,524) [Compendium philosophicum in quaedam scripta Aristotelis.] Respondentia in ..... - Afskr. från 1500-talet. 8:0."
+}

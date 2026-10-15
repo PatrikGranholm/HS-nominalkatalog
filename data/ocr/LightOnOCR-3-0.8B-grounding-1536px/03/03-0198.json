@@ -1,0 +1,16 @@
+{
+ "id": "03-0198",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.72,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](681,39,890,103) D 142g:1-11\n\n![text](37,203,925,324) Barfod, Johan Christopher Georg (1753-1829) huslärare\n\n![text](38,381,929,496) Avskrifter av J.C.G. Barfods i Finland förvarade litterära kvarlåtenskap. 1-11.\n\n![text](74,551,831,613) 1-7 Helsingfors-serien 1799 - aug. 1803.\n\n![text](74,636,849,697) 8-11 Malmgårds-serien juli 1791-maj 1802.\n\n![footer](38,887,174,960) 1963/47"
+}

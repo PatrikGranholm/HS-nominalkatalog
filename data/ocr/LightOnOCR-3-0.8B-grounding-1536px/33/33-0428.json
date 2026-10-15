@@ -1,0 +1,16 @@
+{
+ "id": "33-0428",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](707,83,933,152) 1: M. 37:2.\n\n![text](31,241,551,307) N y k i l s m i n n e n\n\n![text](33,357,930,481) i Norrköping. Relation öfver messingsbruket, som är belägit uti Norkiöpings stad ..."
+}

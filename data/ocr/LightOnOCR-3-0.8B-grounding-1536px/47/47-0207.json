@@ -1,0 +1,16 @@
+{
+ "id": "47-0207",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,245,498,307) Tessin, Nicodemus\n\n![text](25,358,513,422) \"Recept vid stenpassion\"\n\n![text](87,474,985,596) i: Gripenstedt, J., Praktiskt medicinska ... recept. i: X. 17.\n\n![text](707,803,879,877) 907 47"
+}

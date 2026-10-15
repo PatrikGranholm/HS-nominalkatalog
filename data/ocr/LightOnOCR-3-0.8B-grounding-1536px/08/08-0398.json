@@ -1,0 +1,16 @@
+{
+ "id": "08-0398",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,167,355,237) C re u t z , G\n\n![text](42,282,938,471) Brev till Lovisa Ulrika. Paris 1768, 70. - i: Brev till Lovisa Ulrika. = D. 934 D. 934 a."
+}

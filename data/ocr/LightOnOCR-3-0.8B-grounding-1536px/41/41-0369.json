@@ -1,0 +1,16 @@
+{
+ "id": "41-0369",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](33,133,373,190) S c h ö n, Gerhard\n\n![text](34,246,443,305) Om Eli av Nelly Sachs.\n\n![text](68,359,724,418) = Erik Lindegrens papper L 105:1022"
+}

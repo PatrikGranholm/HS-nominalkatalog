@@ -1,0 +1,16 @@
+{
+ "id": "15-0704",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/704",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](23,148,999,224) [G o u g e s, Marie Olympe de (1755-1793) fr. förf:a.\n\n![text](22,330,999,446) Hagen, Ellen, Marie Olympe de Gouges. En modig kvinna under Franska revolutionen.\n\n![text](151,560,324,618) i: L 87:8"
+}

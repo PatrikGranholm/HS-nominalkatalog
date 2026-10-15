@@ -1,0 +1,16 @@
+{
+ "id": "48-0274",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](159,198,731,267) Tystberga socken, Söderm.län.\n\n![text](157,306,527,379) F.h.6. avd.17,106.\n\n![text](157,424,309,491) F.1.9:2\n\n![page_number](700,807,872,888) 48 273"
+}

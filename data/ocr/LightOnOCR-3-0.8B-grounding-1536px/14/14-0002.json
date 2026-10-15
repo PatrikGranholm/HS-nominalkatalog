@@ -1,0 +1,16 @@
+{
+ "id": "14-0002",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](38,143,615,204) Frach, Nicolaus Henrici\n\n![text](38,254,980,381) Någer rim ... om then ... gröme tyrann och blodhundh ... Jörenn Persson. Dat. 1569.-Orig.\n\n![text](161,431,552,497) = Engestr. B.I.1.8."
+}

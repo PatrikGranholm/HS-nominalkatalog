@@ -1,0 +1,16 @@
+{
+ "id": "06-0817",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/817",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](41,122,783,193) B u n g e, Henrik (1672-1737) statssekr.\n\n![text](44,234,195,290) Autograf\n\n![text](98,348,396,406) i: Autografaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0112",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](54,133,627,204) [A n d e r s s o n, Ola, dräng]\n\n![text](53,248,977,364) Cederström, Gustaf Albrecht Bror (1780-1877) generallöjtnant, statsråd\n\n![text](53,422,721,481) Intyg för drängen Ola Andersson 1824\n\n![text](109,540,403,593) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0249",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](729,17,975,87) i: V.s. 143.\n\n![text](34,171,549,237) Geijer, Erik Gustaf\n\n![text](34,284,955,409) [Verser av G-.] Vår och saknad. Öfver Törne-ros. -"
+}

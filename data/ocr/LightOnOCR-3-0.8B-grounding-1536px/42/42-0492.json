@@ -1,0 +1,16 @@
+{
+ "id": "42-0492",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](18,240,999,337) \"Skeppsbrøttet eller Arvingarna\"\n\n![text](19,360,285,430) Se: Duval, A.\n\n![text](851,357,999,431) Vp. 11."
+}

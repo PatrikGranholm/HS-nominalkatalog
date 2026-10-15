@@ -1,0 +1,16 @@
+{
+ "id": "05-0209",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](46,239,764,316) Björnborgsarkivet\n\n![text](88,357,988,480) Se: Nordenfelt, Släkten. Nordenfeltska arkivet. 1-51.\n\n![text](735,463,925,534) L 21:1-51"
+}

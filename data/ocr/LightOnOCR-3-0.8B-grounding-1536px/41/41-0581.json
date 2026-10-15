@@ -1,0 +1,16 @@
+{
+ "id": "41-0581",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,77,919,147) L.13:4e\n\n![text](53,247,912,318) Shakespeare, William (1564–1616)\n\n![text](49,362,950,487) De muntra fruarna i Windsor. [Övers. av F.A. Dahlgren]. Fol. 59 bl."
+}

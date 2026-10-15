@@ -1,0 +1,16 @@
+{
+ "id": "16-0510",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](64,31,639,96) [ Gustaf II Adolf ]\n\n![text](62,142,999,264) Klageschrift öfver höglofligh i åminnelse hoos Gudh, H.K.Mtz dödelige affall. 4 bl.\n\n![text](65,322,959,546) Smb.m. Chemnitz, B.Ph.von Belli Sveco-Germanici. Volumen primum. Stettin 1648 KB:s sign.: F1700/Fol.185 (Ex.C.)"
+}

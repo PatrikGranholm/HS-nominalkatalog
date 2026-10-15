@@ -1,0 +1,16 @@
+{
+ "id": "41-0070",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](837,17,969,98) M. 69.\n\n![text](27,242,645,309) Schmidt, Karl August af\n\n![text](27,355,970,537) Anteckningar om Röne härad. 1. Alla Helgona kyrka [i Nyköping]. Nyköping 1896. (Tr.) Stenfol. ex. med anteckn. och tillägg af förf."
+}

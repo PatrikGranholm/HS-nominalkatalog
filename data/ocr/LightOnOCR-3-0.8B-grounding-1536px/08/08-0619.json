@@ -1,0 +1,16 @@
+{
+ "id": "08-0619",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](543,51,874,112) Vp 11e:1993/94:4\n\n![text](109,157,483,224) C u l l e n , Greg\n\n![text](109,269,889,336) FRIDA OCH DIEGO. Övers.: Sun Axelsson.\n\n![text](109,387,892,502) Duplic. pjäsexemplar Stockholms Stads- teater spelåret 1993/94"
+}

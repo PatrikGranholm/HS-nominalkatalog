@@ -1,0 +1,16 @@
+{
+ "id": "32-0339",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](779,27,946,93) I. n. 1.\n\n![text](27,247,644,314) Nauckhoff, Johan Otto\n\n![text](29,357,969,491) Anteckningar. Saml. 1-2. Innehållsfört.- Bilagor. 2 pf. fol.\n\n![list](27,481,294,540)\n1. 1788-1844.\n\n![list](27,533,334,606)\n2. 1845-[1847]."
+}

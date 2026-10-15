@@ -1,0 +1,16 @@
+{
+ "id": "24-0024",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](166,187,655,252) Knäreds socken, Hall.län.\n\n![text](162,289,555,367) F.1.9:4 [II] bl.49."
+}

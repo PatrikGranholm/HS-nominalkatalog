@@ -1,0 +1,16 @@
+{
+ "id": "03-0179",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](51,131,944,241) B a r c k, Nils Anton (1789-1856) major, hovmar-skalk\n\n![text](53,304,980,419) Intyg för Lovisa Lundberg och Benedicta Österberga 1829\n\n![text](109,477,404,533) i: Autografsaml."
+}

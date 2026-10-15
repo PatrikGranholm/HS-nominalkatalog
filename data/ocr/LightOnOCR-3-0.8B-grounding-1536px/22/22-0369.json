@@ -1,0 +1,16 @@
+{
+ "id": "22-0369",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](18,0,70,84) 3.\n\n![text](5,222,240,288) Karl IX\n\n![text](7,327,503,401) [Stadhfestelsesbref ...]\n\n![text](27,392,992,572) Hertig Carls skrift, hwaruti han erkänner K. Johan för sin rätta konung, och these arfwingar til successores af Swea rijke, anno 1569.\n\n![text](171,618,598,687) i: Engestr. B.I.1.12."
+}

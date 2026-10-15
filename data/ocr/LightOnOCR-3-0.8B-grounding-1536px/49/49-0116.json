@@ -1,0 +1,16 @@
+{
+ "id": "49-0116",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,114,487,181) [Vahlberg, Elias]\n\n![text](40,225,966,337) Bäck, Abraham (1713-1795) arkiater, preses i Coll. medicum\n\n![text](38,397,988,626) Memorial över de patienter, som är intagna på lasarettet 23 Nov. 1752: Elias Vahlberg, Eric Berg, Abr. Östman, Niclas Grimm, Appelberg, Åman, Chers-tin, fru Enbom\n\n![text](97,684,392,739) i: Autografsaml.\n\n![image](455,811,527,931) black circular stamp with vertical white stripe\n\n![text](696,806,868,880) $\\text{bll 6b}$"
+}

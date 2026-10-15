@@ -1,0 +1,16 @@
+{
+ "id": "06-0356",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](41,182,555,247) Brenner, Carl Otto\n\n![text](41,296,979,416) Se: Bilmark, J.: Föreläsningar uti Politien... * B. 430."
+}

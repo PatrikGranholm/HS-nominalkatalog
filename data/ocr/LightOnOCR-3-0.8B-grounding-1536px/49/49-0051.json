@@ -1,0 +1,16 @@
+{
+ "id": "49-0051",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](25,244,340,311) Vadstena\n\n![text](25,348,964,479) Testamente rörande gåfvor till Vadstena. 1434. 2 blad. 4:o. Afskr.\n\n![text](111,522,966,593) i: Brocmans samlingar. 6. M. 10.\n\n![text](705,804,877,882) 050 6b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0205",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](664,31,801,112) U 17 g\n\n![text](99,147,474,212) Gödel, Vilhelm\n\n![text+](690,141,916,217) (1864–1941)\n\n![text](98,262,968,387) Excerpter till biblioteks- och litteraturhistorien. 1 kartong."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0245",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](740,19,970,92) N. 21: 1-8.\n\n![text](27,247,607,319) Rydqvist, Johan Erik\n\n![text](29,361,968,429) Svenska språkets lagar. Egenhändig handskrift."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0445",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,229,218,303) Öland\n\n![text](25,341,988,424) Se: Byordning för Öland ... 4:0. B. 518 c.\n\n![text](696,811,868,887) 52 445"
+}

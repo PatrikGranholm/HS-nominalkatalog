@@ -1,0 +1,16 @@
+{
+ "id": "20-0413",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,110,273,166) H u s, Johan\n\n![text](46,219,877,281) Se: W y c l i f, J., Teologiska traktater ...\n\n![text](578,330,682,397) A 164"
+}

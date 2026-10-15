@@ -1,0 +1,16 @@
+{
+ "id": "12-0257",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.69,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](42,64,88,129) 1.\n\n![text](37,169,616,234) Engeström, Lars von\n\n![text](37,284,996,816) Anteckningar rörande J.de la Gardies förh. vid riksdagen 1810, jämte Mannerheims bref i ämnet till Carl XIII. Koncepter inför K.M:t ang. tronföljarevalet 1810. Förslag till belöningar vid 1810 års riksdag. Anteckningar ang. von Döbelns oäkta son. Koncepter till statsrådsprotokollet 1810. Koncept och anteckningar ang. ceremoniel vid kronprinsens antagande af lutherska läran. (Forts.)"
+}

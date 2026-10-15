@@ -1,0 +1,16 @@
+{
+ "id": "21-0614",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,222,970,297) [Jonsson, Anders, i Wattring, poströvare]\n\n![text](27,342,962,518) Se: Södermark, P., Berättelse om ... A- J- ... i: Samf:s Pro fide et christianismo arkiv, 18:4:26."
+}

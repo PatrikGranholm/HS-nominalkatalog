@@ -1,0 +1,16 @@
+{
+ "id": "06-1142",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](194,257,681,324) Börstils socken, Ups. län.\n\n![text](192,364,561,440) F.h. 2:129, 134-136."
+}

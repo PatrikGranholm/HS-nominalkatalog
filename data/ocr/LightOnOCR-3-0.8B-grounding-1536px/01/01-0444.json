@@ -1,0 +1,16 @@
+{
+ "id": "01-0444",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.69,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](522,54,821,124) Vp 11e:1986/87:1\n\n![text](59,168,657,352) Ahlfors, Bengt(1937- ) & Bargum, Johan (1943- )\n\n![text](58,401,818,461) FINNS DET TIGRAR I KONGO ? Pjäs i en akt.\n\n![text](58,514,987,638) Pjäshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]"
+}

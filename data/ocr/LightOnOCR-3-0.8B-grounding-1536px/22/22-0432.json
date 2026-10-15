@@ -1,0 +1,16 @@
+{
+ "id": "22-0432",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](735,11,924,90) * D. 742.\n\n![text](46,207,276,274) Carl XI\n\n![text](44,322,951,448) Originalbref af konung Carl XI och hans förmyndare. 1660-1696. -"
+}

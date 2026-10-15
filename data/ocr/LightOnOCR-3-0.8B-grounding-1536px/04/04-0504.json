@@ -1,0 +1,16 @@
+{
+ "id": "04-0504",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](64,127,512,187) Bethérus, Gabriel\n\n![text](62,233,885,353) Kvitto för renskrivning åt herr majoren Erik Edenhielem 1778\n\n![text](120,409,416,467) i: Autografaml."
+}

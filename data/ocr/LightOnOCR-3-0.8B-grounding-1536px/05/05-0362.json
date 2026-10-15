@@ -1,0 +1,16 @@
+{
+ "id": "05-0362",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](768,11,961,87) * D. 775.\n\n![text](41,187,658,252) B l o c k , Magnus Gabriel von\n\n![text](41,303,961,481) En trogen patriots christeliga och välmente tankar öfwer jämförelsen... emellan kon. Carl XII... och Alexander den store af Macedonien."
+}

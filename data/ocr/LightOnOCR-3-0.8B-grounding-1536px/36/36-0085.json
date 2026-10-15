@@ -1,0 +1,16 @@
+{
+ "id": "36-0085",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.52,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,110,968,222) [P i p e r, Lovisa Sofia g. von Fersen (1777-1849) överhovmästarinna]\n\n![text](41,267,932,387) Fersen, Fabian Reinhold von (1762-1818) överstelöjtnant, överstekammarherre\n\n![text](41,444,988,958) Anhållan om resepass för följande: grevinnan Lovisa Piper, fröken Piper, major Axel von Fersen, major Hans von Fersen, Herr Adolf Raab, hovpred. Örtenblad, mamsell Nymark, hushållerskan Björkman, flickan Lundberg, kammarjungfrun Husberg, kammartjänaren Gafvelholm, kocken Wahlström, lakejerna Ringström, Pettersson, pigan Hägerflykt, Åberg och kuskarna Söderström o. i: Autografsaml."
+}

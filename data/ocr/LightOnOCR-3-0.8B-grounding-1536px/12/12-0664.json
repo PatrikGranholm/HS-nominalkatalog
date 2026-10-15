@@ -1,0 +1,16 @@
+{
+ "id": "12-0664",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](831,64,937,132) M 300\n\n![text](75,122,656,187) Euphrasén, Bengt Anders\n\n![text](75,237,525,294) Resan till St Barthelemi\n\n![text](78,297,192,354) 1 vol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0329",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,142,411,202) D a l i n , Olof ?\n\n![text](40,253,962,427) Visa om resan mellan Högsiö och Stockholm, 15 nov.-25 nov.1763,förf. af den ranglösa hof- junkaren Johannes in Eodem. -\n\n![text](181,477,650,540) = Rålamb. 4:o., nr.156."
+}

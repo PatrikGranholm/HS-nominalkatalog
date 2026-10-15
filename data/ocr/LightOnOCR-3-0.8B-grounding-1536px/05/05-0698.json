@@ -1,0 +1,16 @@
+{
+ "id": "05-0698",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/698",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](553,43,809,122) V.p. 11 b 14\n\n![text](63,211,964,424) Boniface, Joseph Xavier, Duvert, Frederic Auguste & Lauzanne de Vaux Roussel, Augustin Theodor\n\n![text](64,438,969,599) En herre och en dam. Öfvers. af Fredrik Niklas Berg.\n\n![text](64,609,170,687) 1857.\n\n![text](877,606,964,676) Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0521",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](533,76,833,143) Vp 11d:1983/84:7\n\n![text](88,191,774,254) F u g a r d , Athol sydafr. förf.\n\n![text](87,301,792,366) Master Harold. Övers.: Klas Östergren.\n\n![text](89,469,941,537) Pjäshäfte Dramaten spelåret 1983/84. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0484",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](720,25,894,90) L 113:5:5\n\n![text](48,154,853,282) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](53,318,909,467) Svensk strävan. [Dat.:] 27/6 1941. 11 bl. [Tr. 1941.]\n\n![text](53,521,240,573) Maskinskr."
+}

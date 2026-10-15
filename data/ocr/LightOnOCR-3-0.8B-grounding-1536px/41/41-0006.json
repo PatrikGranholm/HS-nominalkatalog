@@ -1,0 +1,16 @@
+{
+ "id": "41-0006",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.99,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,24,968,107) xB. 199.\n\n![text](27,252,564,319) Codex Schildener"
+}

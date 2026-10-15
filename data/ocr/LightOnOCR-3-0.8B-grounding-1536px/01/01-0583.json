@@ -1,0 +1,16 @@
+{
+ "id": "01-0583",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 10.49,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](734,41,907,102) L 121:1-5\n\n![text](50,116,850,182) A l i n, Hans Folke (1895-1975), författare\n\n![text](50,201,997,381) Dramatik, Strindbergmaterial, brev, biographica och tidningsurklipp ur Hans Alins efterlämnade papper. [Se förteckn. i realkat.]\n\n![text](51,342,314,401) 1-4. Dramatik\n\n![text](85,401,327,462) 5a. Prolog...\n\n![list](103,457,479,521)\nb. Strindbergsminnen\n\n![list](103,518,662,577)\nc. Kommentar till \"En blå bok\"\n\n![list](103,572,240,629)\nd. Brev\n\n![list](102,631,366,691)\ne. Biographica\n\n![list](102,686,292,744)\nf. Diverse\n\n![list](101,744,440,809)\ng. Tidningsurklipp\n\n![text](48,824,181,896) 1975/93"
+}

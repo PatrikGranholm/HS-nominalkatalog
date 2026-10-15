@@ -1,0 +1,16 @@
+{
+ "id": "30-0360",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](26,248,385,314) Mariestad\n\n![text](27,361,999,545) Mariestads anhållan, att kronprins Gustaf ville mottaga burskap i staden, genom Nils Pett.Brunn, 26 mars 1769.\n\n![text](212,587,800,657) Engestr. B.II.2.30.(N:o 116)."
+}

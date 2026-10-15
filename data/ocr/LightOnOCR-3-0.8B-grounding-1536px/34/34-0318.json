@@ -1,0 +1,16 @@
+{
+ "id": "34-0318",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](164,255,696,324) Ovansjö socken, Gävleb.län.\n\n![text](164,364,434,438) F.h.5. avd.8.\n\n![text](164,484,333,556) F.1.9:5."
+}

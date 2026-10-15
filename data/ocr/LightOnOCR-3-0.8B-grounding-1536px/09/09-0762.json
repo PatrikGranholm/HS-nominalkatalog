@@ -1,0 +1,16 @@
+{
+ "id": "09-0762",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/762",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](625,54,782,120) Vp 11h:3\n\n![text](87,111,894,172) Den drömande mönaren\n\n![text](87,226,702,282) En barnföreställning i tre akter.\n\n![text](85,284,867,396) Manusförf.: Malin Blomgren, Yvonne Hallin, Danielle Tjajkowskij och Jane Wahlström.\n\n![text](87,448,462,514) [Duplic. pjäshäfte.)"
+}

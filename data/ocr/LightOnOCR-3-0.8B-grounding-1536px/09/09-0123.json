@@ -1,0 +1,16 @@
+{
+ "id": "09-0123",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,24,911,90) M 171 a 37\n\n![text](37,135,795,247) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](28,309,981,427) Erik Dahlgrens lefnad skildrad af honom själv 1930. Nr. 5 av 8 duplicerade ex."
+}

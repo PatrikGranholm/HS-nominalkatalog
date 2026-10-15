@@ -1,0 +1,16 @@
+{
+ "id": "27-0535",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](811,51,900,122) N 77\n\n![text](37,137,711,201) Lexicon Latinum, Etymologicum\n\n![text](38,244,637,314) [av Guilelmus Brito, 1200-talet]\n\n![text](37,360,948,425) Defekt (början och slut felar). 1 vol. fol. Perg."
+}

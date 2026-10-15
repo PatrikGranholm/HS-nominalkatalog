@@ -1,0 +1,16 @@
+{
+ "id": "15-0021",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](70,130,684,254) G a d o l i n, Gustaf (1769-1843) prof.\n\n![text](72,306,742,366) Intyg för Beata Johanna Brunov, 1817\n\n![text](183,423,477,477) i: Autografsaml."
+}

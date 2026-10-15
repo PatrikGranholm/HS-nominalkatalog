@@ -1,0 +1,16 @@
+{
+ "id": "06-0451",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](722,30,929,94) A.694a:16.\n\n![text](48,252,992,379) B r i n g, Johan Christoffer (1829–1898) teol. dr.\n\n![text](48,429,932,546) Predikan på 17:e sönd. efter Trefaldighet i Ersta kapell 9 okt.1892. 8:o. 5 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0722",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,219,744,284) Benzelsjerna, Gustaf\n\n![text](44,331,942,510) Collectanea alphabetica (hufvudsakligen i svenska historien). Tom 1-7. - Orig. 3 Vol. 4:0. ± 4 Vol 8:0.\n\n![text](187,557,707,624) = Engestr. B.III.2.11-17."
+}

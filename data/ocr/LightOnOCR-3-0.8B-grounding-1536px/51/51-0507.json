@@ -1,0 +1,16 @@
+{
+ "id": "51-0507",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](154,198,707,262) Västermo socken, Söderm.län.\n\n![text](153,307,462,379) F.h.6. avd.103.\n\n![text](152,416,443,491) F.1.5:6 bl.48.\n\n![text](696,800,869,875) 905 LS"
+}

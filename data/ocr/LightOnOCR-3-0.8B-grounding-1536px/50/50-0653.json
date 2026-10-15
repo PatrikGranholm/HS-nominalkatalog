@@ -1,0 +1,16 @@
+{
+ "id": "50-0653",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/653",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](596,39,916,109) Vp 11e:1977/78:11\n\n![text](56,146,455,216) W i g s t r ö m , Eva\n\n![text](57,263,377,328) Se: Prins Sorgfri\n\n![text](692,801,866,884) L59 05"
+}

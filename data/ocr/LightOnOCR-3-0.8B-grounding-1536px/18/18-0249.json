@@ -1,0 +1,16 @@
+{
+ "id": "18-0249",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](43,202,601,267) Hamsfort, Cornelius\n\n![text](46,314,661,382) Se: Danica, Varia. - = K. 3."
+}

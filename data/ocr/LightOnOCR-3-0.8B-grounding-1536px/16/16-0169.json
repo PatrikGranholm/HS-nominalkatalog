@@ -1,0 +1,16 @@
+{
+ "id": "16-0169",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/169",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](209,252,699,318) Grevie socken, Krist.län.\n\n![text](205,356,598,434) F.1.9:4 [II] bl.41."
+}

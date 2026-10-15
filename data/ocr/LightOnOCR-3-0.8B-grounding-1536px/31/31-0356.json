@@ -1,0 +1,16 @@
+{
+ "id": "31-0356",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](802,122,924,187) A 103b\n\n![text](80,237,843,354) Missale. Fragment. 1 bl. perg. fol. 1400-talet."
+}

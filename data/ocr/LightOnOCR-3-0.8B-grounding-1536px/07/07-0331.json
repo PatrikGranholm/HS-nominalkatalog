@@ -1,0 +1,16 @@
+{
+ "id": "07-0331",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,206,988,448) C a s t e j a, Charles Louis de Biaudos de Tal till konungen och drottningen vid rappelle- ringen 1737.\n\n![text](269,484,840,559) Engestr. B.II.2.18.(nr 104)."
+}

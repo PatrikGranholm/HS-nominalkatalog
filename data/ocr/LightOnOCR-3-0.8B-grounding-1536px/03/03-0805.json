@@ -1,0 +1,16 @@
+{
+ "id": "03-0805",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/805",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](12,100,464,211) B e r a u d , Jacques handelsman\n\n![text](16,296,669,357) Angående ansökan om pass, 1 st., 1728\n\n![text](143,440,392,500) i: Ep. S 72:3"
+}

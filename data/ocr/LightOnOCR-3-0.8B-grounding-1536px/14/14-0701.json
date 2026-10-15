@@ -1,0 +1,16 @@
+{
+ "id": "14-0701",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](785,27,937,96) X. 911.\n\n![title](35,172,431,250) [ F ä k t n i n g ]\n\n![text](34,284,938,474) Figuer med utgångsställningar till fäktlära jämte förklarande text på franska till varje bild. Från 1500-talet.- 1 Vol. Fol."
+}

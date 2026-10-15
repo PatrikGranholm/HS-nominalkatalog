@@ -1,0 +1,16 @@
+{
+ "id": "16-0348",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](54,209,994,280) [ Grönvall, Lars, prost i Sövestad (1794-1883) ]\n\n![text](57,390,666,449) Schönbeck, H. O., Anteckningar om G.\n\n![text](274,499,616,567) I: I. 68:1, bl. 55."
+}

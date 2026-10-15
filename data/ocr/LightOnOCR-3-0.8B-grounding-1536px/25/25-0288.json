@@ -1,0 +1,16 @@
+{
+ "id": "25-0288",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](150,204,398,271) Källa kyrka.\n\n![text](151,321,322,381) Gravsten\n\n![text](148,424,458,498) F.b. 22. sid. 34."
+}

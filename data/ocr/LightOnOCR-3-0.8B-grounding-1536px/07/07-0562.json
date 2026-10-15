@@ -1,0 +1,16 @@
+{
+ "id": "07-0562",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,137,857,256) Cederström, Olof Rudolf (1800-1856) major, förf.\n\n![text](44,313,935,372) Anhållan om resepass för kusken N. Holmgren 1840\n\n![text](100,433,395,486) i: Autografsaml."
+}

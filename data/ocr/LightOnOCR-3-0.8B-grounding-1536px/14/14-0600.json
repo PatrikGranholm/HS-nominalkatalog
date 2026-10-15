@@ -1,0 +1,16 @@
+{
+ "id": "14-0600",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![text](61,157,854,289) [F u n c k, Fredrik Alexander (1816-1874)] kabinettskammarherre, politiker\n\n![text](60,338,997,516) Handlingar härrörande från hans offentliga verksamhet: handlingar rörande riksdags- och hovtjänst, officiella bjudningskort.\n\n![text](112,564,249,631) L 70:39"
+}

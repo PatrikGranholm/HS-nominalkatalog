@@ -1,0 +1,16 @@
+{
+ "id": "13-0958",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/958",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](800,25,951,99) X. 868.\n\n![text](48,151,598,227) Fortification.\n\n![text](50,267,911,401) Om fortification. Text o. planritningar. - Fol. 124 bl., 42 pl. - 1 Vol."
+}

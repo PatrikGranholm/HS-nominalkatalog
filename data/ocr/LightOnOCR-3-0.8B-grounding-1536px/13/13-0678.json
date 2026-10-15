@@ -1,0 +1,16 @@
+{
+ "id": "13-0678",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/678",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](636,50,842,116) Vp 301 Fol.\n\n![text](41,132,955,201) Florian, Jean Pierre Claris de (1755-1794)\n\n![text](43,251,920,311) LURADE LURIFAXEN. Översättning av Nils Personne"
+}

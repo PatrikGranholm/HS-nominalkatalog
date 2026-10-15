@@ -1,0 +1,16 @@
+{
+ "id": "37-0485",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/485",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,247,484,311) R e t z s c h , Moritz\n\n![text](29,359,811,427) Se: Miltitz, C.B. von., Schackspelarna ...\n\n![text](822,411,992,487) S. 56 a."
+}

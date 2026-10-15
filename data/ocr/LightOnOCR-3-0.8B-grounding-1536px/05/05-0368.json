@@ -1,0 +1,16 @@
+{
+ "id": "05-0368",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.76,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,194,598,272) Blohm, N. [Avskrivare]\n\n![text](46,316,394,387) Se: *A. 453, 454."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0240",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](839,31,968,109) R. 17.\n\n![text](23,240,762,318) Lagerlöf, Petrus (1648–1699)\n\n![text](25,377,903,501) De poësi Svecana. Ex praelect. Lagerlofvii. Avskrift av Petrus Schyllbergs hand."
+}

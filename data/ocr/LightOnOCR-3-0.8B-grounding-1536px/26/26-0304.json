@@ -1,0 +1,16 @@
+{
+ "id": "26-0304",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](28,227,466,297) Lagfarenhet\n\n![text](27,337,988,464) Se: Ehrenstråle, D., Föreläsningar. Engestr. B. IX. 2.29."
+}

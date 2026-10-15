@@ -1,13 +1,16 @@
 {
  "id": "01-0069",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/69",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 17.11,
+ "temperature": 0.0,
+ "seconds": 1.46,
  "image_size": [
   1536,
   911
  ],
- "text": "![title](44,187,522,260) Acta publica\n\n![text](46,292,985,427) Register öfver G. Rålams saml. af acta publica.\n\n![text](251,414,819,477) Rålams Saml. Fol. nr. 178."
+ "text": "![title](42,187,522,261) Acta publica\n\n![text](46,290,985,427) Register öfver G. Rålams saml. af acta publica.\n\n![text](250,411,819,478) Rålams Saml. Fol. nr. 178."
 }

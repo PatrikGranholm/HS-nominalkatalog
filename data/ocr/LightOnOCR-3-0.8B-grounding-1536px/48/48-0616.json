@@ -1,0 +1,16 @@
+{
+ "id": "48-0616",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,237,929,321) Upsala läns hushållningssällskap\n\n![text](25,351,800,431) Se: Hushållningssällskap, Upsala läns.\n\n![text](703,803,877,880) 519 87"
+}

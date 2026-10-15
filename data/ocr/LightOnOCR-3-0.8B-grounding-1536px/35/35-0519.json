@@ -1,0 +1,16 @@
+{
+ "id": "35-0519",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](27,250,814,312) Pettersson, Abraham, doctor\n\n![text](29,361,897,482) Yttrande om riksrådet Grefve G. Bondes bok \"Guds underverk i naturen\". Fol. Afskr.\n\n![text](214,531,581,597) Engestr. C.V.1.19."
+}

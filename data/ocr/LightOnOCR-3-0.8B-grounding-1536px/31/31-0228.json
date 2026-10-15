@@ -1,0 +1,16 @@
+{
+ "id": "31-0228",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.49,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,239,651,316) [Messenius, Johannes]\n\n![text](30,361,888,484) Se: Lappar. Berättelse om lapparne ... i: Engestr. B.IV.1.4.(N:o 2)."
+}

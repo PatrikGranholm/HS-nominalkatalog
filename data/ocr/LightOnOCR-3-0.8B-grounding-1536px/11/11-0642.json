@@ -1,0 +1,16 @@
+{
+ "id": "11-0642",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/642",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](204,257,696,322) Ekerö socken, Sthlms län.\n\n![text](204,364,574,436) F.h.3. bl.246-249."
+}

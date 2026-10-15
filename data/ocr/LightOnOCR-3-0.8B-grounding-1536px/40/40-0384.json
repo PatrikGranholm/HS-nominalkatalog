@@ -1,0 +1,16 @@
+{
+ "id": "40-0384",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](737,29,946,103) S. 97 a-d.\n\n![text](24,252,461,318) S a v o y e n: Hovet\n\n![text](24,366,859,427) Diverse feste fatte alla Corte di Savoia.\n\n![text](24,425,211,487) Vol. 1-4."
+}

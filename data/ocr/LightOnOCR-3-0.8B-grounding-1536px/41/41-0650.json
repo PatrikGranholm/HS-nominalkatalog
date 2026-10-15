@@ -1,0 +1,16 @@
+{
+ "id": "41-0650",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/650",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](540,47,860,117) Vp 11e:1980/81:10\n\n![text](59,162,418,224) Shepard, Sam\n\n![text](58,277,952,397) Ett barn begravet. Tolkning till svenska av Klas Östergren.\n\n![text](57,448,988,512) Pjäshäfte Stadsteatern spelåret 1980/81. [Duplic.]"
+}

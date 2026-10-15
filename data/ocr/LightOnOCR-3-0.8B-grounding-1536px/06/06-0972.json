@@ -1,0 +1,16 @@
+{
+ "id": "06-0972",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/972",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](738,62,898,127) R 58:8:3\n\n![text](96,136,838,267) [Byström, Johan Niclas (1783–1848) bildhuggare, prof.]\n\n![text](92,317,950,431) Thure Nyman: Johan Niklas Byström, ett svenskt konstnärsöde"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0348",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![text](64,202,831,290) S : t Knutsgillet i Lund\n\n![text](67,337,381,409) Se: Knutsgillet"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0519",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,154,538,227) Giske gård i Norge\n\n![text](44,267,903,387) Se: Magnus Magnusson: Brev till fogden... = D. 376 a."
+}

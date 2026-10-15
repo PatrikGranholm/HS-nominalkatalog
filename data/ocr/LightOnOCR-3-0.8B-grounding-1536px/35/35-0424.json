@@ -1,0 +1,16 @@
+{
+ "id": "35-0424",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,254,525,316) Petraus, Johannes\n\n![text](31,369,948,432) Catalogus pontificum ecclesiæ Arhusiensis ...\n\n![text](112,474,746,601) i: Stephanius, Cod. [Kalmar] 2. I depositionssamlingen."
+}

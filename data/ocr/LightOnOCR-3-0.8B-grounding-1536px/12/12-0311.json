@@ -1,0 +1,16 @@
+{
+ "id": "12-0311",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](770,27,896,84) H. 10 b\n\n![text](20,106,859,170) Engström, Agnar (1871-1951), civilingenjör\n\n![text](21,222,979,334) Genealogiska anteckningar till svenska adels- och släktkalendarna. 8:o."
+}

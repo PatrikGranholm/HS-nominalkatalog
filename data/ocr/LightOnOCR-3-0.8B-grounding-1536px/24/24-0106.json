@@ -1,0 +1,16 @@
+{
+ "id": "24-0106",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,13,930,107) x.438.\n\n![text](28,244,262,310) Kokbok\n\n![text](29,361,988,433) Kok- och hushållsbok på tyska. Från 1600-talet."
+}

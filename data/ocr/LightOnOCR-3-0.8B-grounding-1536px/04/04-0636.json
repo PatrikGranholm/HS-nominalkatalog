@@ -1,0 +1,16 @@
+{
+ "id": "04-0636",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](105,131,908,432) [ Billqvist, Carl Emil (1817-1895) och hans hustru Kristina (Stina) Fredrika f. Dahlgren(1821-1863) ]\n\n![text](145,519,353,577) Biographica\n\n![text](275,634,446,693) i: L 50:5"
+}

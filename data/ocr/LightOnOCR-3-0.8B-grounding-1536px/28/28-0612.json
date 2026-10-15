@@ -1,0 +1,16 @@
+{
+ "id": "28-0612",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,247,537,314) L i n n é , Carl v., d.ä.\n\n![text](24,357,718,429) Publika lectioner 1742. Om diäten.\n\n![text](190,476,555,542) Engestr. C.XI.1.9."
+}

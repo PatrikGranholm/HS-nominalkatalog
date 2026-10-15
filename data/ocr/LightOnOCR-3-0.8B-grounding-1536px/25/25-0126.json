@@ -1,0 +1,16 @@
+{
+ "id": "25-0126",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,25,948,98) U. 162.\n\n![title](25,240,711,309) Kungl. biblioteket\n\n![text](25,370,974,729) \"Utkast till ett Bibliotheca Theologica, ämnad att synoptiskt upptaga Theologiska arbeten uti Dorpts, Åbo, Lunds, Upsala och Kongl. Riks-Biblioteket. Skrifven under tiden 1680-1697\" - Begynnelsen till E. Obrechts generalkatalog över rikets allmänna bibliotek ? 1 vol. folio."
+}

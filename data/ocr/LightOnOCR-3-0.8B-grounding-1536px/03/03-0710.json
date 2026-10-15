@@ -1,0 +1,16 @@
+{
+ "id": "03-0710",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/710",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,121,974,250) Benzlistierna, Gustaf (1687-1746) bible, censor librorum\n\n![text](42,286,764,358) Historiska anteckningar 1702. 10 s.fol.\n\n![text](98,406,396,465) i: Autografsaml."
+}

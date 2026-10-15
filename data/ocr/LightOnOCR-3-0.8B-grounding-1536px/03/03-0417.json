@@ -1,0 +1,16 @@
+{
+ "id": "03-0417",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](409,0,724,187) Acc 2012/51\n\n![header](712,0,892,80) Depos. 40.\n\n![text](55,198,519,260) Bellman, Carl Michael\n\n![text](59,369,940,429) \"Bellmans vävrulle\". Tillhörig Vitterhetsakademien."
+}

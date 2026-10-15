@@ -1,0 +1,16 @@
+{
+ "id": "30-0401",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](698,51,920,121) i:H.10c:49.\n\n![text](44,247,594,327) [Marschell, släkten]\n\n![text](44,371,287,431) Släkttavlor."
+}

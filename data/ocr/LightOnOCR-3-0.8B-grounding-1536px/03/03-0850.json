@@ -1,0 +1,16 @@
+{
+ "id": "03-0850",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/850",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.59,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,31,868,727) STOP 3 B-Bere"
+}

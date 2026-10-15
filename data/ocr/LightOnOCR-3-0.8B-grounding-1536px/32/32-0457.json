@@ -1,0 +1,16 @@
+{
+ "id": "32-0457",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](701,29,927,101) i: Vf. 160.\n\n![text](27,252,568,321) Nicander, K A\n\n![text](28,357,999,671) Gustaf Adolf. (Historiska ant. 1 fol.ark 4 kvartbl.; Personlista, planläggning 10 bl. 4:o; Kortare d:o 2 bl. 8:o; 3. Titel och personlista. 2 bl.folio. 4. \"Skildringen\" av personerna i pjäsen, oavslutade 5 bl. 4:o)."
+}

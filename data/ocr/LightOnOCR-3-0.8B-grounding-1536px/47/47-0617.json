@@ -1,0 +1,16 @@
+{
+ "id": "47-0617",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,234,707,314) Tollbom, Andrea[s Birgeri]\n\n![text](27,357,351,427) Se: Langebek, N.\n\n![text](777,351,966,427) F. m. 36.\n\n![text](705,799,881,872) 919 47"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0204",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,244,420,309) T u n a: Ridskolan\n\n![text](22,359,988,545) Yttrande vid det tillfället, då Ridskolan första gången öppnades på Öfwerste sätet Tuna ... 1749.\n\n![text](103,564,529,629) i: Rid- och Häst-bok.\n\n![text](853,561,999,637) x. 908.\n\n![text](701,801,872,875) 80Z 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0316",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](755,19,903,91) Vt. 67.\n\n![text](48,167,664,252) [ Adolf Fredrik ]\n\n![text](47,281,909,421) Spridda tal, vers m.m. till och över Adolf Fredrik. 1 konv. Fol."
+}

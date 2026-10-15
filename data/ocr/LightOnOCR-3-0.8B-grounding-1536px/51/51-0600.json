@@ -1,0 +1,16 @@
+{
+ "id": "51-0600",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,11,968,90) X. 656: 1-2.\n\n![text](25,242,521,309) Växter, Japanska\n\n![text](27,356,909,536) Färglagda teckningar av Japanska växter. (De skola vara utförda av en i Japan bosatt Svensk.) 2 vol., en 4:0 och en 8:0.\n\n![text](701,792,875,868) 665 LS"
+}

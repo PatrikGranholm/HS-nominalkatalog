@@ -1,0 +1,16 @@
+{
+ "id": "11-0235",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,155,725,239) Ehrengranat, Carl Adam\n\n![text](44,267,879,416) Se: Bellman, C.M.: Samling af B-s poesier, börjad 1769. - 8:0. = Vf. 10."
+}

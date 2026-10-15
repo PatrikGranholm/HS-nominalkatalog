@@ -1,0 +1,16 @@
+{
+ "id": "22-0590",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,177,598,254) [ Carl XIV Johan ]\n\n![text](42,297,940,537) Se: Wallmark, P.A.: Carl XIV Johan och P.A. Wallmark. Anteckningar ... angående can- slirådet Wallmarks personliga beröring med Carl Johan. - = * D. 1073."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0401",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.38,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,197,390,269) \" J o d e l e t \"\n\n![text](35,316,366,383) Se: Dumaniant. -"
+}

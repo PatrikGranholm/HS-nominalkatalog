@@ -1,0 +1,16 @@
+{
+ "id": "42-0637",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/637",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,247,357,317) S k y t t e , B.\n\n![text](25,357,539,427) Relatio Muscovitica. 4:o.\n\n![text](168,477,518,546) Engestr. B.I.2.3."
+}

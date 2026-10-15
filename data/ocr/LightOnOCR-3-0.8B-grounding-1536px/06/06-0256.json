@@ -1,0 +1,16 @@
+{
+ "id": "06-0256",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,187,959,260) [B r e d a , John, f.1788 målare.]\n\n![text](40,306,996,534) Biografiska notiser om B- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. I. 52.\n\n![text](433,579,853,653) (på fadern C.F.Breda)"
+}

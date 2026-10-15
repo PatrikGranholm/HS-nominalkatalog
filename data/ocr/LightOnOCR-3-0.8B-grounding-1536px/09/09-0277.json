@@ -1,0 +1,16 @@
+{
+ "id": "09-0277",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](746,83,881,160) R 33 e\n\n![text](38,231,651,311) D a l i n, Alfred (1855–1919)\n\n![text](16,344,996,641) Papper rörande utgivandet av läseböcker, innehållande P.M. och brevväxlingar med följande personer: Alb.Bonnier, K.O.Bönner, Tor Bonnier Anna Maria Roos, Ingeborg Uddén, Sven Hedin, Julius Kronberg, Nils Kreuger m.fl. 1 pf. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0059",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](27,254,425,324) Signaturer\n\n![text](27,358,1000,491) Se: Kristerson, N.: Signaturlexikon. 1 vol. 8:o. U. 23."
+}

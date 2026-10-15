@@ -1,0 +1,16 @@
+{
+ "id": "41-0173",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](692,90,903,146) I.s 11:12 a\n\n![text](79,199,972,319) Scholander-Hedlund, Maria (1856-1951)\n\n![text](76,351,937,638) Mycket smått och litet gott om mig och mitt och andra. Minnesanteckningar huller om buller nedskrivna av Maria Scholander-Hedlund. 1 vol. fol. 292 sidor med talrika fotografier och teckningar."
+}

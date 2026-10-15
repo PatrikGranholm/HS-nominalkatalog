@@ -1,0 +1,16 @@
+{
+ "id": "45-0124",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](683,58,911,122) SgKB 86/103:2\n\n![text](68,132,535,195) S t r i n d b e r g, August\n\n![text](68,238,706,303) Dedikation till Anne-Marie Strindberg\n\n![text](69,327,295,387) i Sagor, 1909\n\n![page_number](707,804,877,879) 45 123"
+}

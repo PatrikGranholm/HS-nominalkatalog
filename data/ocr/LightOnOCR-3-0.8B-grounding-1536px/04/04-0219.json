@@ -1,0 +1,16 @@
+{
+ "id": "04-0219",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](127,174,872,300) [ Bergman, Hjalmar Fredrik Elgérus (1883-1931) förf. ]\n\n![text](125,466,800,588) E k, Emy. Excerpter och anteckningar i: L 147:13"
+}

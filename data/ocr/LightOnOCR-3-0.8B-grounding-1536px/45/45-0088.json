@@ -1,0 +1,16 @@
+{
+ "id": "45-0088",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](55,106,560,169) S t r i n d b e r g, August\n\n![text](55,218,538,341) Diverse smärre autografer. (Mest kopior)\n\n![text](112,389,411,452) i: SgKB: doss. 1\n\n![page_number](705,801,877,881) 45 087"
+}

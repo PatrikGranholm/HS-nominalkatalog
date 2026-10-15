@@ -1,0 +1,16 @@
+{
+ "id": "10-0294",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/294",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](30,130,834,206) [ Dubbe, Anna, f. Torsman (1771-1837) ]\n\n![text](58,274,802,344) Prästbetyg för Anna Dubbe den 8/12 1815.\n\n![text](153,369,382,428) i: L 97:8:9a"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0062",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](777,6,934,70) Vp 173 a\n\n![text](21,119,933,351) G r a n d v a l, Charles François Ragot de Messalina. Opera i en akt. Övers. till svenska av Johan Envallson. 27 s.\n\n![footer](21,827,266,891) Acc. 1982/118"
+}

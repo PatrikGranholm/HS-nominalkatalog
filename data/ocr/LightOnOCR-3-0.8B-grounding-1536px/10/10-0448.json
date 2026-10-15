@@ -1,0 +1,16 @@
+{
+ "id": "10-0448",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,137,974,250) D ö b e l n, Johan Jacob (1674-1743) läkare, prof. i med.\n\n![text](48,307,977,425) Kvitto på prof. Jacob Benzelius prenumeration till Lunds akademi, 1730\n\n![text](106,484,402,539) i: Autografsaml."
+}

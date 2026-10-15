@@ -1,0 +1,16 @@
+{
+ "id": "09-0099",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,124,806,244) Dahlgren, Carl Fredrik (1791-1844) komminister, förf.\n\n![text](47,294,696,357) Den obudne Gästen. Manuskript. 3 s.\n\n![text](103,411,398,466) i: Autografaml."
+}

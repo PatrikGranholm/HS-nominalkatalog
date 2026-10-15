@@ -1,0 +1,16 @@
+{
+ "id": "07-0674",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/674",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,232,257,296) Chanut\n\n![text](24,327,999,464) Brev till Karl X Gustaf 4/14 juli 1654. Ex orig. uti Archivo Gallica num. 14.\n\n![text](127,504,657,581) Engestr. B.I.2.24. (nr 3)."
+}

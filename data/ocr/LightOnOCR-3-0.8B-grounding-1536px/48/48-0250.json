@@ -1,0 +1,16 @@
+{
+ "id": "48-0250",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.29,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](528,57,857,123) Vp11e:1998/99:25\n\n![text](98,174,815,235) Två solröda segel. Klara soppteater\n\n![text](96,461,980,523) Pjäshäfte Stockholms Stadsteater. (Duplic.)\n\n![image](455,833,528,952) black circular stamp with vertical white line\n\n![text](698,816,872,892) 6b2 8b"
+}

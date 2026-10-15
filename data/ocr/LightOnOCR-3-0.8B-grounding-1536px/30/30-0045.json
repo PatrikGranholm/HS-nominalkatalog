@@ -1,0 +1,16 @@
+{
+ "id": "30-0045",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](838,22,970,106) N. 17.\n\n![text](24,251,481,322) Magnus, Johannes\n\n![text](27,369,455,433) Grammatica Islandica."
+}

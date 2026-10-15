@@ -1,0 +1,16 @@
+{
+ "id": "03-0732",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/732",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](28,216,709,400) Benzelsjerna, Gustaf $k$ Kon. Carl X Gustafs historia.\n\n![text](150,442,680,517) Engestr. B.III.2.3.(nr 6)."
+}

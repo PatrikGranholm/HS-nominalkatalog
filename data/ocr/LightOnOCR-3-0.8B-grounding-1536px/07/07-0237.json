@@ -1,0 +1,16 @@
+{
+ "id": "07-0237",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,166,977,290) Carlsson, Carl G, (Organist, Harpspelare, d.1854.)\n\n![text](40,302,898,424) Se: Sångstycken. Samling av sångstycken... S. 169."
+}

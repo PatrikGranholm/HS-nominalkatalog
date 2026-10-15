@@ -1,0 +1,16 @@
+{
+ "id": "42-0207",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](764,56,934,121) L 96:15:1\n\n![text](57,139,764,253) S i w e r t z, Per Sigfrid (1882-1970) författare\n\n![text](57,313,896,377) B r u t u s. Skådespel i sex akter. [Tr.1942]\n\n![text](59,433,640,487) Inledningar till de sex akterna\n\n![text](59,547,189,605) 3 blad.\n\n![text](57,664,244,715) Maskinskr."
+}

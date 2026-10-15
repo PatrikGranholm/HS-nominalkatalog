@@ -1,0 +1,16 @@
+{
+ "id": "06-0533",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](753,37,925,106) M. 10 a.\n\n![text](42,177,642,244) Broeman, Nils Reinhold\n\n![text](44,286,985,466) Registrum diplomaticum eller utdrag af åtskil- liga diplomata Svetica, Ostro-Gothica, Danica. 4:0. 210 s. (=Nr 30 Bromanni)"
+}

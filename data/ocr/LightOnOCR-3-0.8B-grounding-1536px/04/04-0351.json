@@ -1,0 +1,16 @@
+{
+ "id": "04-0351",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/351",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.23,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](764,11,895,74) X. 120\n\n![text](32,170,574,240) Bergström, J E\n\n![text](32,284,979,579) Hus-medicin, eller: Samling af en större mängd huskurer, hvaraf man kan välja de tjenligaste och förbigå de sympatiska [sic], som något äro införde. Bälinge skolhus den 30:de april 1858. 1 vol. 8:o.\n\n![text](34,822,284,897) acc. 1956/39"
+}

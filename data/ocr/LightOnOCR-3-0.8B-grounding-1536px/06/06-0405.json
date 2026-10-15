@@ -1,0 +1,16 @@
+{
+ "id": "06-0405",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](22,240,522,319) [Sperling, Otto]\n\n![text](24,361,968,539) \"Monsieur mon tres-cher amy\". Anon. brev, dat. 11 juni 1664 ang. Otto Sperling och förhållandena i Hamburg. Trol. samtida avskr.\n\n![text](207,579,759,655) Engestr. B.II.1.4.(N:o 23)."
+}

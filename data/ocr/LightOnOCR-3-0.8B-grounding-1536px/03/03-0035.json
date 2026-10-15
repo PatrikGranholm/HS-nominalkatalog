@@ -1,0 +1,16 @@
+{
+ "id": "03-0035",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](44,217,420,284) Bager, Haquin\n\n![text](47,322,842,448) Inlaga till magistraten i Malmö, 1775. i: Vitterhetsstycken. M.S. Vs. 128."
+}

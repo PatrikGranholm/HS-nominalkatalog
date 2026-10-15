@@ -1,0 +1,16 @@
+{
+ "id": "25-0260",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](618,42,929,119) B. 633 = A. 949.\n\n![text](27,252,346,322) Kyrkolag\n\n![text](29,381,705,461) Samlingar i svensk kyrkolag. 4:0."
+}

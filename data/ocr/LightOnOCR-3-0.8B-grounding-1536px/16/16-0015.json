@@ -1,0 +1,16 @@
+{
+ "id": "16-0015",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.83,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](775,52,962,122) A. 180 b.\n\n![text](46,148,355,216) Graduale\n\n![text](44,267,983,457) proprium Sanctorum. Ital. handskr. från slutet av 1400- el. början av 1500-talet. - Perg. I Vol. Fol."
+}

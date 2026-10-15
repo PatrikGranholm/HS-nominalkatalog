@@ -1,0 +1,16 @@
+{
+ "id": "10-0166",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](835,22,983,88) U. 101.\n\n![text](44,161,796,227) D o r p a t : Universitetsbibliotek.\n\n![text](47,274,981,394) Catalogus bibliothecae academiae Dorpatensis, (från senare hälften af 1600-t.)- 1 Vol. Fol.\n\n![text](97,467,450,536) Även MfH 431 (neg.)"
+}

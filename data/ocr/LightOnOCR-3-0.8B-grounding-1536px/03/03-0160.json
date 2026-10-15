@@ -1,0 +1,16 @@
+{
+ "id": "03-0160",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,150,998,260) Barbi er, Jules (1825-1901) och Barbi er, Pierre författare\n\n![text](53,322,945,434) Hoffmans äventyr. Text till Offenbachs operett i översättning av Alf Henrikson.\n\n![text](146,491,372,550) i L 107:23:4"
+}

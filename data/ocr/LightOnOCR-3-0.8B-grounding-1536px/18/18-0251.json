@@ -1,0 +1,16 @@
+{
+ "id": "18-0251",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](20,139,744,207) Hamsun, Knut (1859-1952) no. förf.\n\n![text](22,289,577,350) Självbiografiska anteckningar.\n\n![text](133,427,579,494) i: Ep. L 33 (Hamsun, K.)"
+}

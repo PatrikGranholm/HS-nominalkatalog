@@ -1,0 +1,16 @@
+{
+ "id": "05-0752",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/752",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  990
+ ],
+ "text": "![header](787,47,900,118) X. 6.\n\n![text](37,157,653,229) Borg, Per Aron (1776-1839)\n\n![text](40,267,694,330) Anteckningar i medicinska ämnen."
+}

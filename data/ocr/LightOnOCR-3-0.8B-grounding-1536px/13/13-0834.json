@@ -1,0 +1,16 @@
+{
+ "id": "13-0834",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/834",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](216,198,977,319) Fors socken, Söderm.län (inkorp.med Eskilstuna)\n\n![text](216,307,500,375) F.h.6. avd.97.\n\n![text](214,419,379,486) F.1.9:2.\n\n![text](214,534,479,601) F.1.5:5.bl.2.\n\n![text](214,642,519,712) F.1.5:6. bl.18."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0602",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](48,202,664,287) Benzelius, Erik d.ä.\n\n![text](49,319,924,451) Theologiae moralis systematica delineatio, 1685. - 4:0.\n\n![text](190,502,598,570) = Engestr. B.X.1.97."
+}

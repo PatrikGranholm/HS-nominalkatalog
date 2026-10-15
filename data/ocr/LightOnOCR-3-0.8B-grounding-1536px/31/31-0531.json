@@ -1,0 +1,16 @@
+{
+ "id": "31-0531",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](727,61,901,177) L 172a 1 kartong\n\n![text](46,174,344,246) [VILHELM MOBERG]\n\n![text](44,256,972,377) Bergom - Larsson, Ingrid (1912-1988) fil mag, bibl:ie\n\n![text](46,437,896,554) Påbörjad Vilhelm Moberg-bibliografi: Kartotek, förteckningar, korrespondens m.m."
+}

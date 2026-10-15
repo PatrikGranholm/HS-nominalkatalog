@@ -1,0 +1,16 @@
+{
+ "id": "35-0258",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,242,550,313) Ped er, Mån s s o n\n\n![text](31,364,581,427) Chirurgia de apostematibus.\n\n![text](112,474,990,600) i: Månsson, P., Anteckningar i naturvetenskapliga och andra ämnen. X. 501."
+}

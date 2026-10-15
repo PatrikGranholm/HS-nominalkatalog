@@ -1,0 +1,16 @@
+{
+ "id": "12-0486",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](24,202,340,287) [E r i k XIV]\n\n![text](25,314,1000,497) Se: [Biörsson, G.], Fullmacht ... att hålla wacht om konung Erich. 1575. Engestr. B. I. 1. 10. (nr 22)."
+}

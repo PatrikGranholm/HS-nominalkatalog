@@ -1,0 +1,16 @@
+{
+ "id": "31-0220",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,257,383,318) Messenius\n\n![text](29,364,953,494) Se: Aschaneus, M., Knippe af en hop lösa Lap- par ... F. b. 14."
+}

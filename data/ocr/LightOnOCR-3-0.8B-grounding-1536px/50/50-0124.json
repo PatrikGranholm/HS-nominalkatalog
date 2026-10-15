@@ -1,0 +1,16 @@
+{
+ "id": "50-0124",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,232,581,311) [W e l l i n g k , Mauritz]\n\n![text](20,351,999,533) Se: Ulrika Eleonora d.y., Copia af ... bref ... 9 dec. 1718. Engestr. B.II.2.14.(N:o 17-18).\n\n![text](707,801,881,878) E21 05"
+}

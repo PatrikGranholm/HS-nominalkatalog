@@ -1,0 +1,16 @@
+{
+ "id": "48-0610",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](775,17,944,94) F. 1. 6.\n\n![text](19,244,501,322) Upsala, Gamla\n\n![text](24,361,677,432) Afritning af Gamla Upsala kyrka.\n\n![text](712,796,885,872) 609 48"
+}

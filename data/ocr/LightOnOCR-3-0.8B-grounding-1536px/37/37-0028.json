@@ -1,0 +1,16 @@
+{
+ "id": "37-0028",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,247,465,312) Psarski, Johan\n\n![text](29,357,587,425) Se: Pisarski, Johan"
+}

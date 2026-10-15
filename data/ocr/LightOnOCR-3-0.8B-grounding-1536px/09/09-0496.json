@@ -1,0 +1,16 @@
+{
+ "id": "09-0496",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,175,837,247) [D a r ä l l målare].\n\n![text](46,290,983,469) Biografiska notiser om D- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I.52."
+}

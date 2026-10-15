@@ -1,0 +1,16 @@
+{
+ "id": "03-0759",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/759",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,219,818,293) [ Benzelstierna , Gustaf ]\n\n![text](40,337,692,402) Se: [Benzelstierna]: Sköldebref."
+}

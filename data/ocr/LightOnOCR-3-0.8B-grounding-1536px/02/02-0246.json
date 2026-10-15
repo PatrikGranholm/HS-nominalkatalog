@@ -1,0 +1,16 @@
+{
+ "id": "02-0246",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](772,33,924,101) * A.437\n\n![text](41,201,519,267) Anteckningar\n\n![text](43,314,944,433) i varjehanda, mest teologiska ämnen, alla av samma handl från omkr. 1600-talets slut.\n\n![list](144,436,451,496)\n- 4:o. 120 bl."
+}

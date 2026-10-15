@@ -1,0 +1,16 @@
+{
+ "id": "35-0350",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](131,236,422,306) Persnäs kyrka.\n\n![text](131,347,683,416) Gravsten och inskriptioner.\n\n![text](129,454,438,533) F.b. 22. sid.35."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0126",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](40,137,990,254) B r a n t i n g, Anna Mathilda Charlotta f. Jäderin (1855-1950) journalist, förf:a\n\n![text](40,304,192,361) Autograf\n\n![text](96,419,392,474) i: Autografsaml."
+}

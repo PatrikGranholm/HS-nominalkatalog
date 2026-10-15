@@ -1,0 +1,16 @@
+{
+ "id": "50-0570",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](20,242,479,309) Widmark, Harald\n\n![text](22,352,999,424) Se: Provisoriskt. Operett i 1 akt. Fol. Vp. 207.\n\n![text](707,803,881,875) 695 05"
+}

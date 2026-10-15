@@ -1,0 +1,16 @@
+{
+ "id": "34-0161",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,225,464,299) Onsjö härad\n\n![text](29,341,619,406) Sockenbeskrifning. Fol. Orig.\n\n![text](168,446,600,522) Engestr. B.VIII.2.48."
+}

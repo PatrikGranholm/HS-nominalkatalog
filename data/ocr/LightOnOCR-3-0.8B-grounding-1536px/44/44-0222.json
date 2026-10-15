@@ -1,0 +1,16 @@
+{
+ "id": "44-0222",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](742,38,979,112) V.u.85c:1.\n\n![text](53,242,733,371) Stirnemann, Erich (1904- förf., USA\n\n![text](49,416,977,548) Die Aia Suita. [Tysk dikt i 9 \"Runen\"]. 1vol. fol.\n\n![footer](48,864,203,944) 1961/55\n\n![text](707,801,877,877) 022 44"
+}

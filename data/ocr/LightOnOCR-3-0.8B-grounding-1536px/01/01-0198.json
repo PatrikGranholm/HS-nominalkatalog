@@ -1,0 +1,16 @@
+{
+ "id": "01-0198",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](100,106,994,168) Adlerfelt, Carl (1643-1705) hovkamrerare\n\n![text](102,219,938,281) Anhållan om resepass för Anders Tideman 1704\n\n![text](157,338,453,392) i: Autografsaml."
+}

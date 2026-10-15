@@ -1,0 +1,16 @@
+{
+ "id": "24-0488",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![list](11,222,640,296)\n+ [ Kristina, sv. drottning ]\n\n![text](56,399,890,461) Se: Malagonelli, A., Casus principis ... oratio.\n\n![text](54,513,416,575) I : A. 987 a, nr 18."
+}

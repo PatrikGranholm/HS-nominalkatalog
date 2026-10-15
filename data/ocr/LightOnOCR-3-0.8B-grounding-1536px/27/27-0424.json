@@ -1,0 +1,16 @@
+{
+ "id": "27-0424",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,219,648,287) Leopold, Carl Gustaf af\n\n![text](31,334,599,399) Öfver Lieutenant Kanterberg.\n\n![text](94,451,970,575) i: Samlingar ifrån den Gustavianska skalde- perioden. (s.35.) Vs. 75."
+}

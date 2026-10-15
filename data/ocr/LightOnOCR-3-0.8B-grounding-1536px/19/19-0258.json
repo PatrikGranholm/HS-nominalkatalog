@@ -1,0 +1,16 @@
+{
+ "id": "19-0258",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,193,601,262) H e l a n d , Martin Rudolf\n\n![text](46,313,258,377) Biografica\n\n![text](109,356,968,431) i: Eichhorn: Konsthist.saml.11.- = I. 15."
+}

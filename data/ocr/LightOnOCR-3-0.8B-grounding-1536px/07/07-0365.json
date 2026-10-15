@@ -1,0 +1,16 @@
+{
+ "id": "07-0365",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](611,46,914,112) Vp 11e:1960/61:3\n\n![text](53,118,614,196) Č e c h o v, Anton (1860–1904)\n\n![text](52,237,890,362) KÖRSBÄRSTRÄDGÅRDEN. Komedi i fyra akter. Övers.: Astrid Baecklund & Herbert Grevenius.\n\n![text](51,471,985,538) Pjäshäfte Stadsteatern spelåret 1960/61. [Duplic.]"
+}

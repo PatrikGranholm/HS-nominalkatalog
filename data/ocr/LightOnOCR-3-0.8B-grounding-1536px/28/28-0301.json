@@ -1,0 +1,16 @@
+{
+ "id": "28-0301",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](66,127,698,202) [L i n d b e r g, Anders, betjänt]\n\n![text](64,236,866,314) Böhnen, Johan Casper von (1722-1793) lagman\n\n![text](62,350,997,470) Anhållan om resepass för betjänten Anders Lindberg 1768\n\n![text](120,528,416,584) i: Autografsaml."
+}

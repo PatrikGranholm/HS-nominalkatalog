@@ -1,0 +1,16 @@
+{
+ "id": "11-0258",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](41,177,605,251) Ehrenhoff, C G\n\n![text](44,289,962,421) Se: Tessin, C.G.: 43 brev till C- G- E- 1754- 67. - = Ep.T. 1."
+}

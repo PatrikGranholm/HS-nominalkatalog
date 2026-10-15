@@ -1,0 +1,16 @@
+{
+ "id": "41-0603",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](600,62,889,120) L 178:24:25a-b\n\n![text](111,166,764,232) Shakespeare, William (1564-1616)\n\n![text](109,276,988,459) OTHELLO. D. I-IV. Othello, Moren i Venedig. Övers.: K.A. Hagberg. Scenbearb.: Olof Molander. 1923. Regiex.\n\n![text](113,507,456,572) (Duplic. pjäsex.)"
+}

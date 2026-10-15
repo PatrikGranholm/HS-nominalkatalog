@@ -1,0 +1,16 @@
+{
+ "id": "17-0227",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,154,622,230) [ Göstrings härad ]\n\n![text](49,267,827,394) Se: Soop, M.: Förläningar 1630 i G- och Lysings härader ...\n\n![text](233,415,761,481) i: = Rålamb. 4:0., nr. 146."
+}

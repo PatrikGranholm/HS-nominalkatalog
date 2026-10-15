@@ -1,0 +1,16 @@
+{
+ "id": "25-0182",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](162,224,737,292) Kungslena socken, Skarab.län.\n\n![text](161,334,451,406) F.h.9. avd.80.\n\n![text](159,448,553,522) F.h.9. \" [II]:32."
+}

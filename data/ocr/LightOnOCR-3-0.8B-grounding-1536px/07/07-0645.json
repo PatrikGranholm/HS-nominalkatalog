@@ -1,0 +1,16 @@
+{
+ "id": "07-0645",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/645",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](749,31,916,103) * D.322.\n\n![text](37,170,451,232) Celsius, Olof\n\n![text](36,282,957,461) Historia foederum inter Svecos eorumqve vici- nos. Collegium om Swerjes intressen emot de andra Europeiske riken, 1749. - 4:0.\n\n![text](137,458,997,574) Smnb. m. Celsius, 0.: Collegium öfver Svän- ska statskunskapen 1748. - 4:0.\n\n![text](37,600,962,721) Collegium öfver Sveriges intressen emot andra Europeiska magter 1749 (början). - 4:0.\n\n![text](138,721,426,780) Smnb.ss.föreg."
+}

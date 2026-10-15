@@ -1,0 +1,16 @@
+{
+ "id": "40-0014",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](588,31,918,90) NS 1974/98:4 Edfelt\n\n![text](22,133,772,251) S a c h s, Nelly (Leonie) (1891-1970) förf.\n\n![text](21,303,962,531) Elegien auf den Tod meiner Mutter, 9-18,20-21, 12 s. [Maskinskr., genomslagskop.] Bil. till brev från Nelly Sachs till Johannes Edfelt 4.1.1951"
+}

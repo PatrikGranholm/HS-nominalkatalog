@@ -1,0 +1,16 @@
+{
+ "id": "02-0869",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/869",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](44,230,481,290) # Auroraorden\n\n![text](46,340,987,634) Se: Malmström, P.: Förslag att fira jubelfesten 1793 med uppräknande af en...societet eller Orden, hufvudsakl. afsedd för främjande af kännedom af Orientaliska litteraturen och med namnet Auroraorden.....\n\n![text](250,632,990,747) i: Handlingar till K.Bibliotekarien Per Malmströms biografi.\n\n![text](718,740,862,805) I.m. 2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0185",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](91,133,983,254) Adlercreutz, Carl Johan (1757-1815) generaladjutant, statsråd\n\n![text](91,306,962,424) Skrivelse rörande överamiralen af Pukes dirige- rande av krigsoperationerna mot Ryssland 1809\n\n![text](148,481,442,534) i: Autografsaml."
+}

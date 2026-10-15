@@ -1,0 +1,16 @@
+{
+ "id": "23-0123",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](820,11,931,80) A. 4.\n\n![text](29,217,929,340) Katerina Jöns Gudmundssons dotter. [Avskriver ska.]\n\n![text](30,364,906,484) Nunna i Vadstena 1476-1519, avskrev delvis: Suso, Gudeliga snilles väckare.-"
+}

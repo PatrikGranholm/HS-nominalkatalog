@@ -1,0 +1,16 @@
+{
+ "id": "29-0457",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](655,23,968,102) Vp. 164 a: 1-2.\n\n![text](25,249,640,324) Lycko-Pers resa.\n\n![text](27,359,951,488) Aug. Strindberg, Lycko-Pers resa. Regi-ex. av Rune Carlsten."
+}

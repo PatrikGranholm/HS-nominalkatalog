@@ -1,0 +1,16 @@
+{
+ "id": "47-0101",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](718,15,987,101) i: D. 949: 3.\n\n![text](22,241,866,316) Teologi undervisningen\n\n![text](22,355,970,485) Inlaga av prosten Severin Schlyter rör. denna fråga, dat. den 10. 1. 1767.\n\n![page_number](707,803,881,878) 001 47"
+}

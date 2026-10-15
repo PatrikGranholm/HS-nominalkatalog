@@ -1,0 +1,16 @@
+{
+ "id": "10-0322",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](814,27,961,99) A. 587.\n\n![text](42,147,516,212) D ü b e n , Joachim von\n\n![text](42,257,862,383) Andeliga sånger. På swenska tockade af Joachim von Düben. - Orig.-hs. fragm. -\n\n![image](457,829,530,950) black circle with vertical white line inside"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0499",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](738,29,944,109) i: *D. 944.\n\n![text](27,257,985,495) S e r e n i u s , Jakob, Biskop Ödmjukt memorial uppläst i präteståndet 5 nov. 1760. 2 bl."
+}

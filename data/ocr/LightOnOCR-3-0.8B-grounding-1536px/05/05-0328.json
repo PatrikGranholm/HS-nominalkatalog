@@ -1,0 +1,16 @@
+{
+ "id": "05-0328",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](44,179,416,259) [Blekinge]\n\n![text](42,296,961,421) Se: [Skåne], Jordrefningsinstruction för Commissarierne i Skåne och Blekingen.\n\n![text](226,467,694,535) = Engestr. B.VIII.2.25."
+}

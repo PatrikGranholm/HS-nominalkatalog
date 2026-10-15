@@ -1,0 +1,16 @@
+{
+ "id": "36-0528",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](759,19,929,94) $\\times$ D. 601.\n\n![text](25,249,446,319) P r y t z , C J\n\n![text](27,360,925,481) Konung Carl then IX:des historia korteligen och enfalldeligen beskrefwen. (Egenhändigt)."
+}

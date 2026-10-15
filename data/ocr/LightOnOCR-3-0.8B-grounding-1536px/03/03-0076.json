@@ -1,0 +1,16 @@
+{
+ "id": "03-0076",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](631,56,951,130) Vp 11d:1964/65:22\n\n![text](74,172,579,288) Baldwin, James (1924- am. förf.\n\n![text](76,349,464,403) Blues for Mr Charlie.\n\n![text](75,518,894,587) Pjäshäfte Dramaten spelåret 1964/65. [Dupl.]"
+}

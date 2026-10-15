@@ -1,0 +1,16 @@
+{
+ "id": "06-0625",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,127,505,199) [Brotterus, Carl]\n\n![text](38,235,999,355) Frisenheim, Johan Henrik ( -1737) krigsråd, landshövding\n\n![text](38,409,986,531) Brev till magistraten i Wiborg, 1 st., 1716, med anhållan om en rättvis befordran för Carl Brotterus.\n\n![text](95,584,391,640) i: Autografsaml."
+}

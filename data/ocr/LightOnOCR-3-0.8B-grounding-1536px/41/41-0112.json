@@ -1,0 +1,16 @@
+{
+ "id": "41-0112",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](633,57,841,118) I s 11:2:23\n\n![text](75,164,969,287) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](76,316,895,431) Betraktelser rörande ornamentikens formlära. 27 bl. fol."
+}

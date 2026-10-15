@@ -1,0 +1,16 @@
+{
+ "id": "03-0239",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](577,39,879,106) Vp 11e:1977/78:2\n\n![text](57,148,454,212) Barnkamaré\n\n![text](57,264,953,440) En poetisk kabaré för barn av Gunnar Harding, Börje Lindström & Niklas Rådström. Musik: Gunnar Edander.\n\n![text](57,494,988,559) Pjäshäfte Stadsteatern spelåret 1977/78. [Duplic.]"
+}

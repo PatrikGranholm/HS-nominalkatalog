@@ -1,0 +1,16 @@
+{
+ "id": "05-0871",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/871",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](772,46,940,120) Vp. 164.\n\n![text](42,182,719,252) Bourgoing, Jean Francois\n\n![text](42,296,979,536) Det lyckliga misstaget eller En fästman för en bror. Komedi i två akter [akt 2 saknas]. - Öfvers. af P.A.Wallmark. Antagen till spelning 20 Nov.1802. - 4:0. 35 sid."
+}

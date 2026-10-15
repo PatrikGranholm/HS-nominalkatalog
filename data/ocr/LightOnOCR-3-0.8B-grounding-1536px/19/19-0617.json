@@ -1,0 +1,16 @@
+{
+ "id": "19-0617",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](751,15,940,84) * D. 891.\n\n![title](40,167,557,239) Histoire de Suède\n\n![text](41,281,940,524) Première section. Depuis la mort de Charles XII jusqu'à la conclusion de la paix d'Åbo. 1718-1743. - Skrifvet med Gustaf af Wetterstedts hand."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0266",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,141,512,206) Columbus, Jonas\n\n![text](35,257,981,377) Matricula ecclesiae Husbyensis...congesta anno 1632. Afskrift. - Fol. 40 s.\n\n![text](140,388,977,506) i: Tilas, D.: Topograf.saml.över Sverige. Fol. - M. 22."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0290",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](24,256,341,317) R e c e s s e r\n\n![text](24,364,931,488) Gamla och nya R- m.m. Gammal afskriftsamling Fol.\n\n![text](268,498,637,567) Engestr. B.IX.2.9."
+}

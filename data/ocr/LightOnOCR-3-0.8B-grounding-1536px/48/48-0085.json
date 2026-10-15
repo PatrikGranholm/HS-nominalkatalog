@@ -1,0 +1,16 @@
+{
+ "id": "48-0085",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](720,11,961,101) A. 494-497.\n\n![text](21,242,496,311) Troilius, Jacob\n\n![text](20,347,940,427) Saml. av teologiska skrifter m.m. 4 vol. 4:o.\n\n![page_number](698,801,872,881) 48 084"
+}

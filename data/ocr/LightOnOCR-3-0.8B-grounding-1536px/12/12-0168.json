@@ -1,0 +1,16 @@
+{
+ "id": "12-0168",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](46,267,402,347) Enbom, Pehr\n\n![text](88,384,400,456) Se: Enbom, Pehr"
+}

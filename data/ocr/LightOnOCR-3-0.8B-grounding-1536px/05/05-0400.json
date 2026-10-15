@@ -1,0 +1,16 @@
+{
+ "id": "05-0400",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](738,41,964,109) i:H.10c:49.\n\n![text](38,250,985,392) [Blomcreutz, Carl Abraham] (1767–1841) major\n\n![text](37,428,262,487) Fullmakter."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0042",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](572,48,962,114) Planschavdelningen.\n\n![text](44,164,500,229) Dahlberg, Erik\n\n![text](44,276,962,394) Handritade utsikter till Suecia antiqua et hodierna. - 1 Vol. Avl.-Fol. = Nescher 82."
+}

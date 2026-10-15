@@ -1,0 +1,16 @@
+{
+ "id": "01-0547",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](759,18,927,86) I. x. 7.\n\n![title](27,192,220,257) Album\n\n![text](29,301,946,487) Wapenboek der Nederlanden. Handteckningar och kolorerade vapen med innehafvarens namn och valspråk, de flesta dat.1599. Orig. 4:0."
+}

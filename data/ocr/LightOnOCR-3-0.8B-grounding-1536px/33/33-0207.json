@@ -1,0 +1,16 @@
+{
+ "id": "33-0207",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.13,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](603,62,954,122) Vp 11e:1999/00:13\n\n![text](89,172,400,229) N o r é n Maria\n\n![text](88,346,999,464) FIVE GUYS NAMED MOE. Svensk övers. av Ulricha Ulricha Johnson. Parkteaterns spelversion.\n\n![text](88,575,970,637) Pjäshäfte (duplic.), Stockholms Stadsteater\n\n![text](89,682,537,741) Se även Realkatalogen!\n\n![image](461,834,532,953) black circular stamp with vertical white line"
+}

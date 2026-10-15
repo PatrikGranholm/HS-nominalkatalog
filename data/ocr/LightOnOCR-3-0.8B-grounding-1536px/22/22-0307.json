@@ -1,0 +1,16 @@
+{
+ "id": "22-0307",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,204,355,280) [ K a n s l e r\n\n![text](696,214,962,284) bildhuggare.]\n\n![text](40,324,146,386) Om K-\n\n![text](161,384,985,509) i: Mandelgren, N.M.: Samlingar om Svenska konstnärer .- = I. 52."
+}

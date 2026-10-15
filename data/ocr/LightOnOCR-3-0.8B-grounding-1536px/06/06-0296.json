@@ -1,0 +1,16 @@
+{
+ "id": "06-0296",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/296",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](638,54,864,119) Acc. 1984/29\n\n![text](64,107,366,166) Breitholtz, Anna\n\n![text](64,216,201,280) Samling\n\n![text](101,334,785,392) Se provisorisk förteckning i realkat.\n\n![text](762,442,829,517) [L]\n\n![text](711,562,900,618) Breitholtz"
+}

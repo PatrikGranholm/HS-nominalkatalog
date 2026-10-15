@@ -1,0 +1,16 @@
+{
+ "id": "08-0580",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](44,164,377,233) Crusell, B\n\n![text](44,271,964,514) \"Cavatina\". \"En skål för den, som lika varmt tar del...\" Sång och fagott. Egenh. av Karsten fr. hans papper.- i: Musikstycken, Smärre... = S. 221."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0270",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![page_number](831,11,962,84) P. 40.\n\n![text](40,148,837,217) G r u b b e , Samuel (1786-1853). Prof.\n\n![text](40,264,857,331) Föreläsningar i ästhetiken 1825. - 4:0."
+}

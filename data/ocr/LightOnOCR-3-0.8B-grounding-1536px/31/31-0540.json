@@ -1,0 +1,16 @@
+{
+ "id": "31-0540",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](698,17,925,96) B. 528:1-2.\n\n![title](27,246,425,314) Modéer, Adolf\n\n![text](29,356,973,651) Samlingar till kunskap i Swea Rikes Kammarwärk ifrån äldste til närvarande tider, i anseende till de med Svenska hemman åtföljande almänna räteskyldigheter i synnerhet till Kongl. Maj:t och Kronan."
+}

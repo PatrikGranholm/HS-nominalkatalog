@@ -1,0 +1,16 @@
+{
+ "id": "01-0157",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](59,92,810,161) Adlerberg, Jöran (1662-1706) major\n\n![text](62,210,951,303) Inlaga till Svea hovrätt 1700 ang. assessor Anders Utterclos stärbhus\n\n![text](116,367,398,421) i: Autografsaml."
+}

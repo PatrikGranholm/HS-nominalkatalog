@@ -1,0 +1,16 @@
+{
+ "id": "20-0122",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](718,11,948,77) B. 367:1-5.\n\n![text](48,154,688,222) Holmbergsson, Johan\n\n![text](48,269,953,387) Kollegieanteckningar efter H-s föreläsningar över\n\n![text](68,387,579,625) 1): Byggningsabalken. 2): Edsörecapitlen. 3): Tjufmålscapitlet. 4-5): Missgärningsbalken."
+}

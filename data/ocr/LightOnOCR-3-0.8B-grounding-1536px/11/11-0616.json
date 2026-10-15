@@ -1,0 +1,16 @@
+{
+ "id": "11-0616",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,148,683,229) Ekelund, P. P-n's familj\n\n![text](46,264,844,458) Verser till medlemmar af E-i: Ekelund, Verser i original och afskrift. - = Vf. 93."
+}

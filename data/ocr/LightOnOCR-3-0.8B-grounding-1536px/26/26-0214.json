@@ -1,0 +1,16 @@
+{
+ "id": "26-0214",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](38,38,156,96) Dikter\n\n![text](25,134,861,259) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](25,346,999,467) Eketorp, Sven, Ur djupet av min själ... Ord av Pär Lagerkvist ur Hjärtats sånger. Musik av Sven Eketorp\n\n![text](191,552,400,611) i: L 120:99"
+}

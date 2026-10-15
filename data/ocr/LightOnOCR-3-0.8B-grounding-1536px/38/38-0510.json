@@ -1,0 +1,16 @@
+{
+ "id": "38-0510",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,247,603,312) Rosenhane, Schering\n\n![text](27,348,999,543) Betänkande angående Kanslistyrelsen afl. 1812 till L.v. Engeström och försedt med dess anmärkningar. Fol.\n\n![text](212,574,680,656) Engestr. Osign. N:o 48."
+}

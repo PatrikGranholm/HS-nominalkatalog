@@ -1,0 +1,16 @@
+{
+ "id": "33-0164",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](722,70,970,149) i: V.s. 143.\n\n![text](28,240,894,312) N o r d e n f l y c h t , Hedwig Charlotta\n\n![text](30,354,953,484) [Verser av fru N-.] \"Du sjunger, liufva nachtergal ...\""
+}

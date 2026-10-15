@@ -1,0 +1,16 @@
+{
+ "id": "31-0687",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/687",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,25,968,103) *D. 125.\n\n![text](27,249,464,314) Montesquieu\n\n![text](27,366,999,545) Tankar öfver orsakerna till de Romares makt och förnedran. Öfversatt af G.J.Ehrensvärd 1764. Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0635",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/635",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](42,251,520,320) Wieselgrenska samlingen\n\n![text](46,426,628,577) Se: Göteborgs Stadsbibliotek Wieslgrenska samlingen\n\n![text](779,469,975,588) U 95a\n\n![text](704,801,877,874) 889 05"
+}

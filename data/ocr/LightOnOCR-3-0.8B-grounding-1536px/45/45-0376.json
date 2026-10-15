@@ -1,0 +1,16 @@
+{
+ "id": "45-0376",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](837,51,940,125) SgA:7\n\n![text](78,137,585,202) Strindberg, August\n\n![text](79,252,637,316) Självbiografiska anteckningar.\n\n![page_number](707,804,881,883) 45 374"
+}

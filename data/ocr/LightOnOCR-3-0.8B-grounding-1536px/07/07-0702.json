@@ -1,0 +1,16 @@
+{
+ "id": "07-0702",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/702",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,192,524,257) Chartier, Alain\n\n![text](48,309,355,371) Le quadriloque.\n\n![text](168,362,949,485) i: Ballades et poèmes diverses (från slutet av 1400-talet.) - = Vu. 22."
+}

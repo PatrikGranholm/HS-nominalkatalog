@@ -1,0 +1,16 @@
+{
+ "id": "05-0722",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  998
+ ],
+ "text": "![header](772,17,920,84) S. 207.\n\n![text](41,159,274,222) Boom, J\n\n![text](40,262,983,493) Halleluja. [Chör för mansröster med accomp. ...utförd vid Kronprinsen Carls förmälning med prinsessan Lovisa af Nederländerna...] - 1 Vol. stor-4:o."
+}

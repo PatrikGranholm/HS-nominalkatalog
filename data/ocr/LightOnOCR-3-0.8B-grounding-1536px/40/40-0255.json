@@ -1,0 +1,16 @@
+{
+ "id": "40-0255",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](818,24,969,109) Vs. 46.\n\n![title](25,257,383,324) Samlingar\n\n![text](25,361,929,554) Strödda satiriska och vittra samlingar 1738-1762. Enl. uppgift gjorda af cornetten H. R. Gyllenhaal på Höberg, Vgtl. 4:0."
+}

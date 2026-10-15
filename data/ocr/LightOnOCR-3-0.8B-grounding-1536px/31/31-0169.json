@@ -1,0 +1,16 @@
+{
+ "id": "31-0169",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/169",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](777,15,951,102) X. 873:1\n\n![text](27,246,546,312) M e n t z e r , Th von\n\n![text](29,357,999,481) Sveriges troféer enligt historiska källor, 1535-1814. 1 rulle."
+}

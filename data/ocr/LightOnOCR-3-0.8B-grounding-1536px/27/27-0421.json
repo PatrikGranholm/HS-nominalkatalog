@@ -1,0 +1,16 @@
+{
+ "id": "27-0421",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](679,22,925,101) i: V.s. 143.\n\n![text](25,246,646,316) Leopold, Carl Gustaf af\n\n![text](25,366,992,552) [Verser av L-.] Bref till en god vän i Norrköping på dess bröllopsdag ... 1777. - Den 26 januari 1814. - Uppfostraren.-"
+}

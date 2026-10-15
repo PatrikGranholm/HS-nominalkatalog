@@ -1,0 +1,16 @@
+{
+ "id": "19-0180",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.04,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](801,58,958,124) Ep. H 23\n\n![text](46,142,846,262) Heidenstam, Carl Gustaf Verner von (1859-1940)\n\n![text](46,341,937,461) Brev till Verner von Heidenstam (229 st. från 30 brevskrivare) [Se förteckn. i realkat.]\n\n![footer_image](466,807,538,931) black circular stamp with vertical white line\n\n![footer](17,832,244,901) acc. 1971/60"
+}

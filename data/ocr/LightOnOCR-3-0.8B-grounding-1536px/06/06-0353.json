@@ -1,0 +1,16 @@
+{
+ "id": "06-0353",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/353",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,127,946,242) Brendler, Frans Fredric Edward (1800-1831) tonsättare, köpmän\n\n![text](40,300,705,356) Diverse musikaliska fragment. 13 bl.\n\n![text](96,417,391,471) i: Autografsaml."
+}

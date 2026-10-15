@@ -1,0 +1,16 @@
+{
+ "id": "26-0390",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](29,251,427,311) Landskrona\n\n![text](27,351,907,484) Handlingar. Privilegier, historia m.m. 4:0. Afskr.\n\n![text](234,533,600,600) Engestr. B.IX.1.3."
+}

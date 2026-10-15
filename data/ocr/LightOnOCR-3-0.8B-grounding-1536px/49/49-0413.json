@@ -1,0 +1,16 @@
+{
+ "id": "49-0413",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](798,12,951,98) A. 499.\n\n![text](24,244,524,316) Wallqvist, Seth\n\n![text](25,354,996,484) Samlingar, mest i teologiska ämnen (till största delen egenh.). 1 konv. 4:0.\n\n![page_number](703,804,875,877) 8cb 6b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0207",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.17,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,248,299,313) M a l m v i k\n\n![text](26,357,999,431) Se: Törnehjelm, M.K., Collectanea ... X. 526."
+}

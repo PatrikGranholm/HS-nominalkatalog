@@ -1,0 +1,16 @@
+{
+ "id": "06-0741",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/741",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](18,135,931,264) [Brändström, Elsa, g. Ulich (1888-1948)] sjuksköterska\n\n![text](16,375,970,493) Hagen, Ellen, Välkomsthälsning till Elsa Brändström d. 28 febr. 1945.\n\n![text](129,607,300,666) i: L 87:8"
+}

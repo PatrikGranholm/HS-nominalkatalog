@@ -1,0 +1,16 @@
+{
+ "id": "28-0308",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](837,16,947,90) L.32.\n\n![text](42,230,722,352) Lindberg, Carl Hugo (1887-advokat\n\n![text](44,404,965,521) Brev och handlingar ur Hugo Lindbergs privatarkiv.\n\n![text](51,584,562,645) T.v. ej särkatalogiserat.\n\n![footer](40,874,174,948) 1962/8"
+}

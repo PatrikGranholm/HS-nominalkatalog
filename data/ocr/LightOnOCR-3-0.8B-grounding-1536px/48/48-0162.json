@@ -1,0 +1,16 @@
+{
+ "id": "48-0162",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](111,246,238,314) Trögd.\n\n![text](111,363,459,429) Om Trögde härade.\n\n![text](109,471,479,544) F.b.12. sid.47-48.\n\n![text](707,803,875,874) 48 161"
+}

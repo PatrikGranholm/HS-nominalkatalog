@@ -1,0 +1,16 @@
+{
+ "id": "31-0717",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.71,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,246,711,314) M o r e r , Benedictus, de Torlla\n\n![text](28,364,539,425) Se: Rodericus Toletanus."
+}

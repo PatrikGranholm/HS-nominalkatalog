@@ -1,0 +1,16 @@
+{
+ "id": "38-0136",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,94,364,160) Riksdagar\n\n![text](45,203,231,269) 1601-1650.\n\n![text](98,324,837,441) Ahnlund, N., Excerpter och anteckningar. 1 portf.\n\n![text](724,441,877,504) L 69:102"
+}

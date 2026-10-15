@@ -1,0 +1,16 @@
+{
+ "id": "41-0101",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](642,57,890,121) I.s 11:13 b-c\n\n![text](52,162,910,290) [ S c h o l a n d e r, Catharina (Carin) Sofia f. Nyström (1830-1912)]\n\n![list](51,344,942,466)\nb. Till minne af Professorskan Carin Scholander. 1 h. 4:0 (tryck)\n\n![list](51,517,462,577)\nc. Fotografier. 28 st."
+}

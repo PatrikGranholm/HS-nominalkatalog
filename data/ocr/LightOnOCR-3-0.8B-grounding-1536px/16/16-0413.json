@@ -1,0 +1,16 @@
+{
+ "id": "16-0413",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](37,172,512,247) [ Gunnarskog ]\n\n![text](35,282,980,471) Mantalslängder m.m. 1540-1790. Afskr. för Georg Lindeberg.- 1 Vol. Fol. i: Lindeberg, G.: Genealog.saml, V. = H.20."
+}

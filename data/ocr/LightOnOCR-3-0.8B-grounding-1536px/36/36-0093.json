@@ -1,0 +1,16 @@
+{
+ "id": "36-0093",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](596,62,938,132) Vp 11d:1968/69:100\n\n![text](59,174,766,289) Pirandello, Luigi (1867-1936) it. förf.\n\n![text](61,350,694,407) Henrik IV. Övers.: Karin de Laval.\n\n![text](65,454,888,526) Pjäshäfte Dramaten spelåret 1968/69. [Dupl.]"
+}

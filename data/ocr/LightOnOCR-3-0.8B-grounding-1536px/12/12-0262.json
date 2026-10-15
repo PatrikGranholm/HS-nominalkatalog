@@ -1,0 +1,16 @@
+{
+ "id": "12-0262",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](770,43,961,117) * D. 259.\n\n![text](37,165,617,230) Engeström, Lars von\n\n![text](38,277,999,400) Anteckningar rörande utländska ordnar och svenskar, som erhållit dylika. Delvis egenh.- 4:0."
+}

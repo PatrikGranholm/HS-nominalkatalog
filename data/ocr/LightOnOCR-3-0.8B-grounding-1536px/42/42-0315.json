@@ -1,0 +1,16 @@
+{
+ "id": "42-0315",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](24,201,328,263) Sjöblom, K\n\n![text](24,316,999,375) Serenad. Ord af Bernhard Meijer, musik af K. Sjöblom.\n\n![text](190,430,360,490) i: L 58:6"
+}

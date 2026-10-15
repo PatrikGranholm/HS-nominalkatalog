@@ -1,0 +1,16 @@
+{
+ "id": "45-0188",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](657,77,905,142) $\\mathcal{S} \\mathcal{K} \\mathcal{B} \\ 88/25:1$\n\n![text](106,193,922,255) Strindberg, August (1849–1912)\n\n![text](105,308,838,482) Folkungasagan. Sthlm Gernandt 1899. Med strykningar och ändringar av Sg, bearbetning för kammarspel.\n\n![text](705,801,875,872) 98L 57"
+}

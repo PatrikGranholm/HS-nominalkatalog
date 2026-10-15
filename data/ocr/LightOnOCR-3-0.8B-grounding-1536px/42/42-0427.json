@@ -1,0 +1,16 @@
+{
+ "id": "42-0427",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](800,15,950,101) B. 875.\n\n![text](29,242,545,312) S j ö t u l l v e r k e t\n\n![text](27,357,906,484) Handlingar om sjötullverket, saml. av J. A. Borg. 4:0, 1 vol., sk.r."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0474",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](140,190,288,267) Örebro.\n\n![text](138,309,947,485) Testamentsbrev om jordagods till Vårfru Kloster i Örebro. 1480.\n\n![text](138,533,549,602) F.b.6. sid. 217-218.\n\n![page_number](694,816,868,888) 474 52"
+}

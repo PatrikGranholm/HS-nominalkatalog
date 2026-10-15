@@ -1,0 +1,16 @@
+{
+ "id": "37-0345",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](800,19,950,101) B. 366.\n\n![text](29,247,605,311) Reftelius, Johannes\n\n![text](31,359,912,538) Schiographia qva oeconomiam seu methodum et historiam jus patrium delineans authore ... J.R."
+}

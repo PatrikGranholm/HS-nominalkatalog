@@ -1,0 +1,16 @@
+{
+ "id": "32-0416",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](744,29,972,102) i: Vt. 128.\n\n![text](18,237,935,321) [N e s c h e r , Daniel Georg,] d& vinskänk\n\n![text](27,361,990,487) Verser vid hans bröllop med Catharina Margaretha Hahr 1751 af G.T. Mycket prydligt textad."
+}

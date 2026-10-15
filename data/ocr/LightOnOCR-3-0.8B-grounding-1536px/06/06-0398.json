@@ -1,0 +1,16 @@
+{
+ "id": "06-0398",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](734,25,981,94) i: V.s. 143.\n\n![text](38,184,699,251) Brenner, Sophia Elisabeth\n\n![text](40,296,902,421) Verser av fru B-.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0625",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,138,773,196) Vilhelm Ekelundsamfundet\n\n![text](25,287,527,341) Protokoll, räkenskaper m.m.\n\n![text](80,427,992,537) Se: L 120:1 Bil. till brev från Vilh. Ekelundsamfundet till Pär Lagerkvist."
+}

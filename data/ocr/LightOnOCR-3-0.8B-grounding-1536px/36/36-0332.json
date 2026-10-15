@@ -1,0 +1,16 @@
+{
+ "id": "36-0332",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](28,254,346,317) Polonica\n\n![text](29,363,725,432) uthi konung Johans regements tijd.\n\n![text](194,469,726,542) Engestr. B.I.1.1.(N:o 30)."
+}

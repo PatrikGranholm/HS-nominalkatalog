@@ -1,0 +1,16 @@
+{
+ "id": "07-0235",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](44,132,942,243) Carlsson, Carl (1703-1761) lagman, statssekr., adlad Carleson\n\n![text](44,300,381,357) Se: Carleson, Carl"
+}

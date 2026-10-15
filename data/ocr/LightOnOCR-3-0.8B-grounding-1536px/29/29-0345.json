@@ -1,0 +1,16 @@
+{
+ "id": "29-0345",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,31,967,118) B. 346.\n\n![text](27,252,500,314) Lundius, Carolus\n\n![text](25,366,969,606) General och Special Observationer öfwer Sweriges Rijkes Landz- och Stadz-Lagh. Efter Hans Kongl. Maij$^{ts}$ nådige befallning allerunderdå-nigst sammanfattade af Carolo Lundio."
+}

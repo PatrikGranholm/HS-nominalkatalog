@@ -1,0 +1,16 @@
+{
+ "id": "17-0025",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,156,637,234) G y l d e n s t o l p e , R.\n\n![text](38,270,962,410) Wals. Från Oscar I:s bibl. - i: Musikstycken, Smärre ... = S. 221."
+}

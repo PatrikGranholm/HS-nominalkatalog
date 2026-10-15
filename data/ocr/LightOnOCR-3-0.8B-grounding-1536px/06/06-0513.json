@@ -1,0 +1,16 @@
+{
+ "id": "06-0513",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](712,25,876,94) I.b. 66.\n\n![text](42,152,938,292) [B ro c m a n , Nils Reinhold (1731- ) Assessor.]\n\n![text](40,307,896,434) Biografiska anteckningar rörande N- R- B-. - 4:0."
+}

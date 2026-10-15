@@ -1,0 +1,16 @@
+{
+ "id": "52-0045",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](564,32,940,111) i: Ep. S. 8 a: 10.\n\n![text](53,177,960,306) Zachrisson, Carl August (1839- ) lektor\n\n![text](51,318,916,396) Dikt vid Marie Sophie Schwartz grav. 1894.\n\n![page_number](694,816,868,894) 5b0 25"
+}

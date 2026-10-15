@@ -1,0 +1,16 @@
+{
+ "id": "24-0466",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](818,12,929,94) S. 4.\n\n![text](26,242,381,317) [Kristina]\n\n![text](27,367,993,553) Inventaire des Raritez qui sont dans le Cabinet des antiquitez de la ...Reine de Suède. Fait l'an 1652\n\n![image](465,827,538,946) black circle with vertical white line"
+}

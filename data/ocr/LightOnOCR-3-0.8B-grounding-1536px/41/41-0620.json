@@ -1,0 +1,16 @@
+{
+ "id": "41-0620",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.47,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](588,23,892,91) Vp 11e:1984/85:7\n\n![text](51,135,851,206) S h a k e s p e a r e , W i l l i a m (1564–1616)\n\n![text](51,250,723,317) S O M N I V I L L H A D E T . ( A S Y O U L I K E I T )\n\n![text](53,343,516,403) Övers.: G ö r ä n O Eriksson.\n\n![text](51,454,981,581) P j ä s h ä f t e S t o c k h o l m s S t a d s t e a t e r s p e l å r e t 1984/85. [Duplic.]"
+}

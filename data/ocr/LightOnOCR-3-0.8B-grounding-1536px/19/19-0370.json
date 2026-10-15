@@ -1,0 +1,16 @@
+{
+ "id": "19-0370",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,108,765,177) [H e m m e r, Jarl (1893–1944) förf. ]\n\n![text](54,281,731,397) E k, Emy, Excerpter och anteckningar i: L 147:61"
+}

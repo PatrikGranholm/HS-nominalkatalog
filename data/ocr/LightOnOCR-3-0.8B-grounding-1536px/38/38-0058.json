@@ -1,0 +1,16 @@
+{
+ "id": "38-0058",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](33,204,161,263) Ribe\n\n![text](35,379,960,556) Rijber Raett. Her begins Rijber Raett som ehr deris Stadtss Raett och Previlegie aff Konningh Erich, A:o 1264. [Avskr. 1605.]\n\n![text](257,608,446,671) I: B. 90 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "29-0015",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,241,505,321) Ljungby, (Kalm.)\n\n![text](30,361,996,605) Se: Bäckerström, A., Om kristendomens ställning i Ljungby. 1772. i Samf:s Pro fide et christianismo arkiv, 7:1:1."
+}

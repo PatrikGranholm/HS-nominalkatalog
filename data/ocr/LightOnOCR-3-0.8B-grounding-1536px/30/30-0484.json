@@ -1,0 +1,16 @@
+{
+ "id": "30-0484",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](787,64,948,148) x 405 a\n\n![text](35,245,388,307) Matsedar\n\n![text](37,354,994,483) från förra hälften av 1800-talet från Hönsäter, Skaraborgs län, m.m. 19 bl. i pf. Fol.\n\n![page_number](74,859,206,944) 19 7/4"
+}

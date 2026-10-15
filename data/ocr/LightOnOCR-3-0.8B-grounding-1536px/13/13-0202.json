@@ -1,0 +1,16 @@
+{
+ "id": "13-0202",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.65,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](794,24,942,96) Vr. 15.\n\n![text](40,170,355,242) Familien\n\n![text](42,277,981,405) Percy's berättelser... Öfvers. från engelskan. 284 s. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0703",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,238,742,304) Benzelsjerna, Gustaf\n\n![text](46,348,961,474) Anteckningar till kon.Carl VIII Knutssons lefverne (Ex diario Watstenensi). -Orig. Fol.\n\n![text](188,528,637,593) = Engestr. B.III.1.42."
+}

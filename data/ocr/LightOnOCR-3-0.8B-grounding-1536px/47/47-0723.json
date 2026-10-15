@@ -1,0 +1,16 @@
+{
+ "id": "47-0723",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](157,200,668,267) Tortuna socken, Västm. län.\n\n![text](155,306,385,381) F.h.4: LXV.\n\n![page_number](703,801,875,880) 47 723"
+}

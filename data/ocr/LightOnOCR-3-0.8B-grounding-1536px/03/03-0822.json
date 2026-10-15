@@ -1,0 +1,16 @@
+{
+ "id": "03-0822",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/822",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.47,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](753,42,906,117) * D.215\n\n![text](44,218,558,281) B e r c h , Carl Reinhold\n\n![text](42,333,984,451) K.Adolph Fredrichs och Drotning Lovisa Ulrikas Medaille-historia intill år 1765."
+}

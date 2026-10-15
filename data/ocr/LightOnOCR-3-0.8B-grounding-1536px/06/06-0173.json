@@ -1,0 +1,16 @@
+{
+ "id": "06-0173",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](53,140,946,250) Braun, Wilhelm August Detlof von (1813-1860) skald\n\n![text](57,311,592,370) \"Emmas Bikt\" Egenhändig dikt.\n\n![text](55,422,798,485) Se: Braun, W.: \"Duellen\" och Emmas Bikt\""
+}

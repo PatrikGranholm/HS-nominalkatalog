@@ -1,0 +1,16 @@
+{
+ "id": "06-1170",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](679,31,835,96) R 34:173\n\n![text](12,127,962,207) [ B ö t t i g e r, Carl Wilhelm (1807-1878), förf.]\n\n![text](48,249,516,312) Warburg, Karl (1852-1918)\n\n![text](48,311,831,371) Föreläsning vid Göteborgs högskola år 1891"
+}

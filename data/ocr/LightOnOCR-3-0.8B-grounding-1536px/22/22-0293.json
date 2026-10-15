@@ -1,0 +1,16 @@
+{
+ "id": "22-0293",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.77,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](757,22,987,157) * B. 755. * B. 755 b.\n\n![text](42,202,581,272) Kammecker, Mårten\n\n![text](42,318,944,441) Collegium öfver Sveriges rikes stat. Afskr. fr. 1700-talet.-\n\n![text](272,457,983,527) ————. Collegium om Sveriges rikes stat."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0218",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,34,872,103) U 387:77\n\n![text](33,146,862,263) C o l l i j n, Isak Gustaf Alfred (1875-1949) riksbibliotekarie\n\n![text](31,353,898,474) Register över Bibliotheca Collegii... Rigensis. [Kortreg.]"
+}

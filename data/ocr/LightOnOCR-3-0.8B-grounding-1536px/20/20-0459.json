@@ -1,0 +1,16 @@
+{
+ "id": "20-0459",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/459",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](66,151,500,212) Hwang-Tsu-yü\n\n![text](66,261,942,375) Samtalen med Konfucius. Tolkade av Hwang-Tsu-yü och Alf Henrikson.\n\n![text](160,433,350,493) i L 107:17"
+}

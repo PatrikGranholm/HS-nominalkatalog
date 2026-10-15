@@ -1,0 +1,16 @@
+{
+ "id": "04-0570",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,118,292,177) B i l l, Laila\n\n![text](27,224,234,294) Vår.[Dikt.]\n\n![text](62,343,698,404) = Erik Lindegrens papper L 105:976"
+}

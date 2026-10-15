@@ -1,0 +1,16 @@
+{
+ "id": "14-0361",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](770,11,962,90) * A. 660.\n\n![text](37,164,537,233) Fryksell, Elavus\n\n![text](37,276,859,348) Predikan på påskdagen den 1 april 1716.-"
+}

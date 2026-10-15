@@ -1,0 +1,16 @@
+{
+ "id": "47-0622",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](161,257,716,334) Tolstads socken, Österg. län.\n\n![text](161,369,635,445) Se: Ö.resp.V.Tollstad.\n\n![page_number](703,803,874,881) 47 621"
+}

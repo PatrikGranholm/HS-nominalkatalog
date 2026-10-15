@@ -1,0 +1,16 @@
+{
+ "id": "49-0100",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](774,11,922,84) Vt. 86.\n\n![text](22,237,620,301) W a d s t r ö m , Joh. Adolph\n\n![text](22,351,964,591) Lyckönskan till Swea Rike öfver des urgamla Frihets återfående genom den Stormägtigste Konung Gustaf den Tredje d. 19 Augusti 1772. Allernådigast tolkad af W. medic. Doctor. 4:0.\n\n![footer](701,806,872,881) 660 67"
+}

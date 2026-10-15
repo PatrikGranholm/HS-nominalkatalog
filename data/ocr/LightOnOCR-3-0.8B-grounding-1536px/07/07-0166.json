@@ -1,0 +1,16 @@
+{
+ "id": "07-0166",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,144,976,266) Carlberg, Johan Eberhard (1683-1773) stadsingenjör, stadsarkitekt\n\n![text](41,317,584,379) Reseintyg för Elias Berg 1738\n\n![text](98,434,394,488) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0108",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](653,27,956,97) Vp 11e:1989/90:4\n\n![text](59,127,568,197) Gardell, Jonas(1963- )\n\n![text](61,246,281,307) ISBJÖRNARNA.\n\n![text](57,364,988,439) Pjäshäfte Stockholms Stadsteater spelåret 1989/90.\n\n![text](58,419,231,490) [Duplic.]"
+}

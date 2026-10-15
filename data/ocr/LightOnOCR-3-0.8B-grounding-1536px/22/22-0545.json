@@ -1,0 +1,16 @@
+{
+ "id": "22-0545",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](727,22,935,98) * D. 1055.\n\n![text](38,200,717,269) Carl, hertig af Södermanland\n\n![text](37,312,918,442) Bref-journal från d.9 April till den 28 maj 1788. Egenhändiga koncepter. -"
+}

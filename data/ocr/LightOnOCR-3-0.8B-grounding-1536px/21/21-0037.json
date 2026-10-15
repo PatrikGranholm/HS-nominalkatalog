@@ -1,0 +1,16 @@
+{
+ "id": "21-0037",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/37",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,185,494,262) [ I b s e n , Henrik ]\n\n![text](42,292,961,474) Se: Josephson, O.L.: Ibseniana.- Fol. 195 bl. + 10 bl. tidningsurklipp. 1 Portf. - = I.i. 2."
+}

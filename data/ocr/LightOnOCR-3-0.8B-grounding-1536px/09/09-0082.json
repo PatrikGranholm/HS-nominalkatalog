@@ -1,0 +1,16 @@
+{
+ "id": "09-0082",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](74,141,837,214) [ Dahlgren, Barthold (1772- 1843)]\n\n![text](110,284,774,409) En gravvård rest på Ransäter (1909); insamlingslistor och räkningar\n\n![text](334,551,505,613) i: L 50:9"
+}

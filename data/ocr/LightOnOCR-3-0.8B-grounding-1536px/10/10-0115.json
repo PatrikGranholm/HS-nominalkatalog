@@ -1,0 +1,16 @@
+{
+ "id": "10-0115",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](607,47,909,117) Vp 11e:1962/63:2\n\n![text](68,131,669,194) Dobrjanin, Dragutin\n\n![text](68,242,868,307) TRE NÄKTERGALAR 17. (Gemensamhetsbostaden.)\n\n![text](67,330,851,446) Komedi i tre akter. Översatt från serbiska av Greta Hjelm.\n\n![text](67,500,999,561) Pjäshäfte Stadsteatern spelåret 1962/63. [Duplic.]\n\n![image](462,827,534,948) black circular stamp with vertical white line"
+}

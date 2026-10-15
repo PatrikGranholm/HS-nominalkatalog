@@ -1,0 +1,16 @@
+{
+ "id": "05-0699",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/699",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,172,661,247) Bonifacius IX, Pave\n\n![text](42,346,966,467) Bulla canonizacionis Sanctae Birgittae, Romae 7 octobr. 1391.\n\n![text](348,515,553,587) i A. 75 a."
+}

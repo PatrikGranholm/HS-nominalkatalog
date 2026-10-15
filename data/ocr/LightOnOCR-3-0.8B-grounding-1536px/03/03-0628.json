@@ -1,0 +1,16 @@
+{
+ "id": "03-0628",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](729,15,894,90) * D.305.\n\n![text](38,190,531,257) Benzelius, Eric\n\n![text](37,301,891,422) Historia patriae sive antiquitatibus Svitogothicis collegium 1749. - Afskrift."
+}

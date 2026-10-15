@@ -1,0 +1,16 @@
+{
+ "id": "46-0264",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.39,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](166,217,716,284) Synnerby socken, Skarab.län.\n\n![text](166,324,572,393) F.h.9. avd. [II]:86.\n\n![text](709,796,880,872) 46 262"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0328",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.01,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](707,37,892,109) i: Vu. 1.\n\n![text](27,254,749,316) Minnesversar, Latinska\n\n![text](27,366,992,654) Utan rubrik. Begynna: Unum crede deum, nec vane jura per ipsum - Sabatha sanctifices, habeas in honore parentes. Slutar med Symbolum apostu- lorum secundum ... Bl. 138 v - 139. (hs från medlet och senare hälften av 1400-t.)"
+}

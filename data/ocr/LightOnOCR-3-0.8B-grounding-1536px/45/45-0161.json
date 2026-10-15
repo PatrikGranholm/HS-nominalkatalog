@@ -1,0 +1,16 @@
+{
+ "id": "45-0161",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](727,53,955,118) SgKB 75/22 pf\n\n![text](44,134,511,197) S t r i n d b e r g, August\n\n![text](44,239,885,306) En Kunglig Internationale eller Bismarcks utopier\n\n![text](42,324,200,384) Ms. 2 bl.\n\n![text](44,497,441,554) Publ.: Tiden, 7/10 1884\n\n![page_number](703,807,877,887) 651 57"
+}

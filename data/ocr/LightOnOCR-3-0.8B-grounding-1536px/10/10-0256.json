@@ -1,0 +1,16 @@
+{
+ "id": "10-0256",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](48,162,862,229) D r o t t n i n g h o l m s bibliotek.\n\n![text](49,277,968,552) Se: Ulrika Eleonoras bibliotek.- = U.233. \" : Lovisa Ulrikas bibliotek.- = U.231,32. \" : Fornander, Catalogue... = U.234. = Engestr.C.XVIII.1.4."
+}

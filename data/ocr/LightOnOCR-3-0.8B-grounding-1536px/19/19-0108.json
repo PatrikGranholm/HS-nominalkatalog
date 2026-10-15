@@ -1,0 +1,16 @@
+{
+ "id": "19-0108",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](681,31,906,96) H 38 a : 1-3\n\n![text](48,138,941,203) H e d i n, Erik Alfred (1852-1925) stadsarkitekt\n\n![text](49,287,939,399) Sehlberg, E., Gefle och dess slägter. Kopia, utförd av stadsarkitekten i Gävle E. A. Hedin.\n\n![footer](49,787,185,861) 1969/20"
+}

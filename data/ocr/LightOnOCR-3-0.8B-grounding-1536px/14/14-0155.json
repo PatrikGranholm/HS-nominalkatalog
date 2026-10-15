@@ -1,0 +1,16 @@
+{
+ "id": "14-0155",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,177,983,297) [ F r e d h o l m , Jeanette Carolina, f.Holm ( d.1894)\n\n![text](44,312,996,436) Se: Fredholm, J.H.G.: Biografiska samlingar 3,5. = I.f.21."
+}

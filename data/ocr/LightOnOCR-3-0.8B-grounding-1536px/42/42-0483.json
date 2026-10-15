@@ -1,0 +1,16 @@
+{
+ "id": "42-0483",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](53,91,415,155) Skellefteå\n\n![text](55,201,153,267) 1610.\n\n![text](55,319,517,384) Ahnlund, Nils, excerpter.\n\n![text](111,431,300,496) i: L 69:60"
+}

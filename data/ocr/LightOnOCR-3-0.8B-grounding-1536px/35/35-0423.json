@@ -1,0 +1,16 @@
+{
+ "id": "35-0423",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,244,894,322) [P e t r æ u s , Erik Hofrättsråd]\n\n![text](29,356,992,431) Se: Aurivillius, S.: Parentation. I. p. 14."
+}

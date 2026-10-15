@@ -1,0 +1,16 @@
+{
+ "id": "01-0175",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,179,538,262) Adlerbeth, J.J.\n\n![text](44,293,929,434) Se: Takmålningar i småländska och östgötska kyrkor. Copierade av A. S.48."
+}

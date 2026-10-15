@@ -1,0 +1,16 @@
+{
+ "id": "06-0923",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/923",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![title](25,232,260,294) Bürsen\n\n![text](25,337,992,524) Accords puncten mit dem ... Commendanten Ernst Nerenius angehende bey der übergabe der Vestung Bürsen getroffen, 14/24 sept. 1704.\n\n![text](129,558,659,637) Engestr. B.II.2.1.(nr 62)."
+}

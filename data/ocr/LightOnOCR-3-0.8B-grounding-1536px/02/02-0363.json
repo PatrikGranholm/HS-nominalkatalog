@@ -1,13 +1,16 @@
 {
  "id": "02-0363",
  "canvas": "https://digitalt.kb.se/dark-17804839/canvas/363",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 53.86,
+ "temperature": 0.0,
+ "seconds": 3.48,
  "image_size": [
   1536,
   905
  ],
- "text": "![title](42,191,701,267) [ Archenholtz, Johan ]\n\n![text](40,308,922,494) Se : Stråle, G.H.: Utkast till en biograföver hofrådet Johan Archenholtz. Koncept m.m. Fol. I.a. 18\n\n![image](462,833,533,951) black circular stamp with vertical white stripe"
+ "text": "![title](42,190,701,267) [ Archenholtz, Johan ]\n\n![text](40,307,922,492) Se : Stråle, G.H.: Utkast till en biografi öfver hofrådet Johan Archenholtz. Koncept m.m. Fol. I.a. 18"
 }

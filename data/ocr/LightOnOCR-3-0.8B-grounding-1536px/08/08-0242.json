@@ -1,0 +1,16 @@
+{
+ "id": "08-0242",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](809,41,957,111) B. 372.\n\n![text](42,155,575,224) C o l l i n g , Lars Johan\n\n![text](42,271,898,394) Grundläggning uti ett kort sammandrag till svenska lagfarenheten."
+}

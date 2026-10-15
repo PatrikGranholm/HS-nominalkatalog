@@ -1,0 +1,16 @@
+{
+ "id": "41-0026",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](27,245,730,312) Schindler, Carl Gottfried\n\n![text](29,362,994,709) Se: Kiesevetter, Gottfried, Handlingar i revisionssaken mellan grosshandlarne Brandenburg och Pforthus uppå bokhandlarens Gottfried Kiesevetters vägnar å den ena sidan och bokhandlaren C. G. Schindler å den andra sidan. $^{\\text{x}}$ B. 475 b."
+}

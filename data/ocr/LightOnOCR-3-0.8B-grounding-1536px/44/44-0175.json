@@ -1,0 +1,16 @@
+{
+ "id": "44-0175",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](164,276,692,340) Stenums socken, Skarab.län.\n\n![text](161,384,451,458) F.h.9. avd.42.\n\n![text](161,502,551,576) F.h.9. \" [II]:30.\n\n![page_number](711,801,883,879) 44 173"
+}

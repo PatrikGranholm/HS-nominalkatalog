@@ -1,0 +1,16 @@
+{
+ "id": "43-0547",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](29,21,75,91) 2.\n\n![text](31,242,427,306) Stamböcker\n\n![text](31,354,742,481) Se: Wellander, J., Album 1775-80. I.v.11. \" : Wolters, A., Resealbum 1696-98. I.v.28.\n\n![page_number](700,803,870,883) 43 546"
+}

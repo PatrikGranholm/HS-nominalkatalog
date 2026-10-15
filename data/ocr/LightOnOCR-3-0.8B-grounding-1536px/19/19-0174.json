@@ -1,0 +1,16 @@
+{
+ "id": "19-0174",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![page_number](827,52,911,124) Ih45\n\n![text](91,161,981,287) H e i d e n s t a m, Emilie von, f. Uggl a (1856-1938)\n\n![text](91,341,945,466) Dagbok 20 okt. 1880 - 6 okt. 1893 [äktenskapet med Verner von H.]."
+}

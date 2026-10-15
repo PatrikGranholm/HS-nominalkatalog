@@ -1,0 +1,16 @@
+{
+ "id": "06-0542",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](792,24,959,96) * D.251.\n\n![text](41,181,638,244) Brocman, Nils Reinhold\n\n![text](40,299,981,544) Sigilla regum, principum, episcoporum, civitatum, communitatum nobilium aliorumque celebrium virorum 1767. - Orig. 8:0. (Teckningarna af Hilleling ?)"
+}

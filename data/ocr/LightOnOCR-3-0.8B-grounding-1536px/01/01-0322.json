@@ -1,0 +1,16 @@
+{
+ "id": "01-0322",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](740,42,895,106) i: Vt 67\n\n![text](22,107,522,180) [Adolf Fredrik]\n\n![text](17,227,988,627) Hesselius, Jacob, Ett frögde-tal ... på Konung Adolph Fredrichs ... samt ... Drottning Lovisae Ulricae kröningsdag den 26 November 1751. Hållit ... i Fahlun ... i stora grufsalen. Vesterås [1751]. Handskrivet tillägg till sid. 27, det s.k. piggtillägget, 5 s. [Elstatkopior.] i: Vt 67\n\n![image](464,827,536,946) black circle with vertical white line inside"
+}

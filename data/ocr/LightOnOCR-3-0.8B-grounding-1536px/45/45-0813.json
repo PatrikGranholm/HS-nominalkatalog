@@ -1,0 +1,16 @@
+{
+ "id": "45-0813",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/813",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](796,18,949,107) U. 354.\n\n![text](27,242,742,424) Suchtelen, P von Catalogus Stockholmensis 1814. 4:0.\n\n![text](707,801,877,876) 018 57"
+}

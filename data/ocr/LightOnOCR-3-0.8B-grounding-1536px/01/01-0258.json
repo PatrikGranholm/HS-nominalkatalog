@@ -1,0 +1,16 @@
+{
+ "id": "01-0258",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,103,933,227) Adlersparre, Georg (1760-1835) landshövding, generalmajor\n\n![text](55,277,284,338) Kvitto, 1834\n\n![text](112,393,409,451) i: Autografsaml.\n\n![text](57,838,191,911) 1955/53"
+}

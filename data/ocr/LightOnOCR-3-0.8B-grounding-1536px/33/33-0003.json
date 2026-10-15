@@ -1,0 +1,16 @@
+{
+ "id": "33-0003",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](39,145,507,205) Nobelkommitté\n\n![text](76,314,729,374) Se Svenska akademiens nobelkommitté"
+}

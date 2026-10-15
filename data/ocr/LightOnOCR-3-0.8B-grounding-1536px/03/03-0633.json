@@ -1,0 +1,16 @@
+{
+ "id": "03-0633",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/633",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,36,940,109) * D.302.\n\n![text](43,205,537,272) Benzelius, Eric\n\n![text](42,322,961,442) Sammandrag af svenska historien intill Gustaf I.\n\n![text](183,440,940,618) Smnskr. med.: Brenner, Elias : En kort berättelse om våra svänska forna konungar mynt."
+}

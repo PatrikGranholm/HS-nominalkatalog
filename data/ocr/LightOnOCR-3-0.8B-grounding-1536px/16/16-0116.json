@@ -1,0 +1,16 @@
+{
+ "id": "16-0116",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](625,39,833,94) L 178:24:9\n\n![text](52,147,808,211) Greene, Graham (1904- ) eng. förf.\n\n![text](53,264,912,379) I SISTA RUMMET. (THE LIVING ROOM.) Übers.: Jane Lundblad. Dramaten 1952. Regiex.\n\n![text](57,437,401,498) (Duplic. pjäsex.)"
+}

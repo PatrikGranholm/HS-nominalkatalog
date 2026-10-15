@@ -1,0 +1,16 @@
+{
+ "id": "42-0410",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](157,202,727,271) Sjörups socken, Malmöhus län.\n\n![text](157,316,605,384) F.h.9. avd.[II]:115 a."
+}

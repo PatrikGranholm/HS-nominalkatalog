@@ -1,0 +1,16 @@
+{
+ "id": "17-0219",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](816,19,984,94) I.g. 18.\n\n![text](44,157,661,224) [ G ö r t z , Georg Henrik von\n\n![text](40,271,903,454) Bref och handlingar rörande Baron von G-1717-21, samlade vid pass år 1785 af Johan Murberg. - 4:0."
+}

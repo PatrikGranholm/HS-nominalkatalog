@@ -1,0 +1,16 @@
+{
+ "id": "14-0156",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,197,996,274) [ F r e d h o l m , Johan , Kamrer, d.1793].\n\n![text](42,321,957,448) Se: Fredholm,J.H.G.: Biografiska samlingar,5. = I.f. 21."
+}

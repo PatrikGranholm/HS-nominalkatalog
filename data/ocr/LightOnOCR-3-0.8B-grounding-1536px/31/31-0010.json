@@ -1,0 +1,16 @@
+{
+ "id": "31-0010",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,30,970,103) V.t. 137.\n\n![text](27,254,464,318) Medborgaren\n\n![text](27,360,999,549) Den Frie Medborgaren. [Skriven tidning.] N:o 1-3, 6, 8-10, 12-15. 1:a april 1854- 14 Maji 1855. Fol. Varje nr 4 sid."
+}

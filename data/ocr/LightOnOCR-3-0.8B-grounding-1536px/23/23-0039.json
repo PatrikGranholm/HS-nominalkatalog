@@ -1,0 +1,16 @@
+{
+ "id": "23-0039",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](706,73,915,128) L 206:1-12\n\n![text](90,183,992,247) Karlgren, Bernhard (1889-1978) prof.\n\n![text](91,357,931,416) Manuskript, brev, biographica, tryck m.m.\n\n![text](93,657,438,715) Se realkatalogen!"
+}

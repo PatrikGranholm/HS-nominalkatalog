@@ -1,0 +1,16 @@
+{
+ "id": "03-0813",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/813",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,30,881,96) U.284.\n\n![text](46,214,468,280) Berch, C R\n\n![text](46,326,922,556) Catalogue på graverade portraiter, samlade af C.R.Berch och förvarade i Kongl.Antiqui- tets Archiv, samt derstådes förökade till 1788. - 1 Vol.Fol."
+}

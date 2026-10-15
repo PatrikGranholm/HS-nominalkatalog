@@ -1,0 +1,16 @@
+{
+ "id": "18-0044",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](809,39,938,113) N. 88.\n\n![text](38,162,595,232) Hallenberg, Jonas\n\n![text](40,271,880,404) Notitia dictionarii Persici, Septem Maria appellati, data ab J. H. -"
+}

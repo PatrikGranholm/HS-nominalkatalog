@@ -1,0 +1,16 @@
+{
+ "id": "10-0249",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](818,29,969,109) Vs. 24.\n\n![text](48,140,406,217) D r o t t n i n g\n\n![text](49,254,621,326) Sofias visbok 1584. - 4:0."
+}

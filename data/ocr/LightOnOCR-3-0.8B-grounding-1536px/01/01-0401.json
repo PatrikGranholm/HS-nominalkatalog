@@ -1,0 +1,16 @@
+{
+ "id": "01-0401",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,66,926,133) X.710.\n\n![text](48,174,333,240) Agner, E,\n\n![text](46,287,952,469) Fundamenta et gymnasmata geometriae. Thet är mätewidhetens grundlära... sammanskrefven af E. A. Orig. ?\n\n![text](166,461,888,583) Förord på latin, dat. 4 sept.1725, af And. Sam. Pijl (Orig.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0597",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](44,148,718,219) [ Gustaf den Fredje, Skepp]\n\n![text](42,264,994,331) Se: De Frese, S.: Utdrag af Journalen. 1799-1801."
+}

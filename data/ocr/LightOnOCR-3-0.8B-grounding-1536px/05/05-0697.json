@@ -1,0 +1,16 @@
+{
+ "id": "05-0697",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/697",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](729,47,979,123) i: Vt. 128:1.\n\n![text](37,166,392,234) Bong, Mauritz\n\n![text](38,280,569,347) Verser öfver B-. - 4:0."
+}

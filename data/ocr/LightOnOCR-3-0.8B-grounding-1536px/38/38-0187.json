@@ -1,0 +1,16 @@
+{
+ "id": "38-0187",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](28,155,464,219) Riksdagsbrev\n\n![text](28,299,962,417) Meddelanden från Sveriges frisinnade pressförening 1925-34. Riksdagsbrev.\n\n![text](178,501,478,558) i: LA 1: B 70-79"
+}

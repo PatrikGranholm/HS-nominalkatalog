@@ -1,0 +1,16 @@
+{
+ "id": "21-0592",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](529,73,859,137) Vp11e:1998/99:11\n\n![text](103,251,430,306) Johnstone, Keith\n\n![text](100,417,982,537) Farlig förbindelse. Övers.: Lisa Linder och Martin Geijer\n\n![text](101,652,980,712) Pjäshäfte Stockholms Stadsteater. (Dublic.)"
+}

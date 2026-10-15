@@ -1,0 +1,16 @@
+{
+ "id": "20-0698",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/698",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.08,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](120,96,685,280) Höglund, Erik Kataloger....... se: Sg KB doss. bibliogr."
+}

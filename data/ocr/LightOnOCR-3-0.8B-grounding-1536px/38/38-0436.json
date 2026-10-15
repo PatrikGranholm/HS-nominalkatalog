@@ -1,0 +1,16 @@
+{
+ "id": "38-0436",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,24,948,109) $^xA. 560.$\n\n![text](27,249,522,314) R o o t k i r c k , Hans\n\n![text](28,357,972,488) I Herrans Jesu wählsignade namn. Ett dageligit nöije hoos Guud ... Anno 1714."
+}

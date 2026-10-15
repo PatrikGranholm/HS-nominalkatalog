@@ -1,0 +1,16 @@
+{
+ "id": "45-0283",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](44,66,333,194) STRINDBERG\n\n![text](49,239,729,409) \"Eberscript\" til Legender.\n\n![text](71,409,185,509) Ms.\n\n![header](577,39,946,244) Sg KB: 1999/80:1 (Pf)\n\n![text](704,801,875,882) 45 281"
+}

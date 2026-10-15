@@ -1,0 +1,16 @@
+{
+ "id": "30-0130",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](675,44,950,133) $\\text{T. 45 Vp 95 b}$\n\n![text](98,161,773,278) Malmberg, Bertil Frans Harald (1889 - 1958) förf.\n\n![text](98,331,920,614) Excellensen. Skådespel i 3 akter. Med dedik. till Herr Doktor Georg Svensson. Detta manuskript har av Svenska Dramatikers Studio duplicerats i en begränsad upplaga, varav detta är ex. nummer 38.\n\n![text](544,613,750,673) Fol. 65 bl.\n\n![text](100,744,309,814) acc.1982/60\n\n![image](464,827,535,946) black circular stamp with vertical line"
+}

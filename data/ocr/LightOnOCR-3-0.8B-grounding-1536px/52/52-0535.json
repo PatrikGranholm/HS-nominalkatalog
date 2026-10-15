@@ -1,0 +1,16 @@
+{
+ "id": "52-0535",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,195,533,274) [Östadsarkiv]\n\n![text](40,318,1000,452) Se: Göteborg. Göteborgs landsarkiv. Förteckning U.95 c.\n\n![text](696,815,868,890) SCS ZS"
+}

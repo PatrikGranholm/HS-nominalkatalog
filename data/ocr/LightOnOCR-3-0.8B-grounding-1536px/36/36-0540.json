@@ -1,0 +1,16 @@
+{
+ "id": "36-0540",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,109,484,175) [P r y t z, Lars, stud.]\n\n![text](37,221,907,340) Edelcreutz, Daniel (1761-1828) överståhållare, landshövding\n\n![text](38,396,689,454) Resepass för stud. Lars Prytz, 1819\n\n![text](94,514,390,567) i: Autografsaml."
+}

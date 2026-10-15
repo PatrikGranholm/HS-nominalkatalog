@@ -1,0 +1,16 @@
+{
+ "id": "11-0519",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,150,925,222) E k e b l a d , Claes d.ä., f.1669, d.1737.\n\n![text](48,267,990,457) Handledning till himmelen, författandes uthi sig märgen och kärnan aff the helige Fäder och de gamble wereldlige Wijse.1689. - 4:o. Egenh.\n\n![text](192,503,598,567) = Engestr. B.X.1.92."
+}

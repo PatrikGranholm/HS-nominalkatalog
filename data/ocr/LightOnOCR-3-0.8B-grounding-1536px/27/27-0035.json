@@ -1,0 +1,16 @@
+{
+ "id": "27-0035",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](105,111,616,287) Larsson, Carl Skiss se: Strindberg, August\n\n![text](472,337,812,474) SgKB doss:ll."
+}

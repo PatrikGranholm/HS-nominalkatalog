@@ -1,0 +1,16 @@
+{
+ "id": "47-0709",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](661,77,831,140) Vp 11h:11\n\n![text](29,181,740,252) Torstensson, Erik (Pseud.)\n\n![text](31,301,794,444) OM SJU FLICKOR ELLER JAG SKITER I VARENDA PUNDHUVUD\n\n![text](27,496,385,582) [Duplic. pjäshäfte]\n\n![page_number](703,800,875,875) 602 47"
+}

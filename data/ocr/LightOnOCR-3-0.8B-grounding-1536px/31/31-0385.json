@@ -1,0 +1,16 @@
+{
+ "id": "31-0385",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](705,17,953,94) i: M. 104:8.\n\n![text](29,240,262,303) M o härad\n\n![text](32,355,996,536) Se: Allvin, J., Anteckningar till beskrifningar af Norra och Södra Wedbo samt Mo och Wista härad. Orig. i: Lagergreniana 8."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0620",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](822,16,972,94) B. 612.\n\n![text](27,248,383,316) Skrävasen\n\n![text](27,362,803,430) Snickare-gesällernas handverksreglor."
+}

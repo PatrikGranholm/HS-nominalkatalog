@@ -1,0 +1,16 @@
+{
+ "id": "28-0121",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](801,31,972,103) Vt. 120.\n\n![text](27,251,505,321) L i g n e r , F G\n\n![text](27,364,909,497) Sägner om Pelle Hag [Ø: P.A.Hagström] 1857. 4:0. 37 s."
+}

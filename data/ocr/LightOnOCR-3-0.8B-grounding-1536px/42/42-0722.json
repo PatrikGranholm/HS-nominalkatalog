@@ -1,0 +1,16 @@
+{
+ "id": "42-0722",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](166,264,672,327) Skärvs socken, Skarab.län.\n\n![text](164,370,451,441) F.h.9. avd.42.\n\n![text](164,483,531,556) F.h.9. \" [II]:8."
+}

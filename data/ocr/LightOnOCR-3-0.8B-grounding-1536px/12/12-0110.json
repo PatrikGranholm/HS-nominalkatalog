@@ -1,0 +1,16 @@
+{
+ "id": "12-0110",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,151,503,221) E l o f s s o n , Sven\n\n![text](49,271,277,331) Hans lefnad\n\n![text](168,328,944,511) i: Celse nr.12.: Lärde och berömmelige svenske mäns minnen, sid.10. - = I. 9."
+}

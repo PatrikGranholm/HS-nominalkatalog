@@ -1,0 +1,16 @@
+{
+ "id": "18-0120",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](709,9,899,121) Autografer Böcker\n\n![text](42,187,947,319) [H a m i l t o n, Anna Agnes Florentina (Florrie) (1888- ) Assisi]\n\n![text](57,371,944,545) Dikter från mossen av Olof Lagercrantz. Med dedikation till Florrie Hamilton. Sthlm 1942, dat. Stockholm 21 jan. 1943."
+}

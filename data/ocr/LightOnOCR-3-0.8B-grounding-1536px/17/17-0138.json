@@ -1,0 +1,16 @@
+{
+ "id": "17-0138",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](751,27,983,99) M. 127:1-9.\n\n![text](44,151,561,219) G yn t h e r , S W\n\n![text](41,266,942,448) Norlandica. Samlingar till Norrlands historia. 1200-1865. Afskrifter af officiella handlingar. - Vol. 1-9. 4:o."
+}

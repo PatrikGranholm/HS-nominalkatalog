@@ -1,0 +1,16 @@
+{
+ "id": "07-0315",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,96,947,157) Ep. C 8:1-18\n\n![text](31,234,906,304) Casparsson, Edvard Henrik (1856-1923)\n\n![text](31,321,906,445) Casparsson, Anna f. von Feilitzen (1861-1961)\n\n![text](33,464,997,699) 2810 brev till och från Edvard och Anna Casparsson från 184 mottagare och brevskrivare, 1 dagbok (1878-1883), 3 kopieböcker (brev från Edvard Casparsson till div. personer 1880-1916)\n\n![text](35,772,168,847) 1966/55"
+}

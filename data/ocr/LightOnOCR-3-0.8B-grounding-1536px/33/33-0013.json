@@ -1,0 +1,16 @@
+{
+ "id": "33-0013",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,244,481,321) N o r æ u s (släkten)\n\n![text](29,366,340,434) Se: H. n. l a."
+}

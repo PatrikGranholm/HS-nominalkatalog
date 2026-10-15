@@ -1,0 +1,16 @@
+{
+ "id": "06-0973",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/973",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](35,152,694,222) B y s t r ö m , Oscar Bernadotte\n\n![text](38,269,162,331) \"Vals\"\n\n![text](201,327,938,392) i: Tonstycken, Samling... S. 180."
+}

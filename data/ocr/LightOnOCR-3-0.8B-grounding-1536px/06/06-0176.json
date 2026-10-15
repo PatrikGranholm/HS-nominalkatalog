@@ -1,0 +1,16 @@
+{
+ "id": "06-0176",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](57,137,950,242) Braun, Wilhelm August Detlof von (1813-1860) skald\n\n![text](57,302,916,424) \"Fantasi på sjuksängen\" och \"Wårtankar\". Egenhändiga dikter. 6 s. (Tr. i saml. arb.I)\n\n![page_number](57,779,174,857) 1941/2"
+}

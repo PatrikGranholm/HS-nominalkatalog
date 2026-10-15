@@ -1,0 +1,16 @@
+{
+ "id": "30-0480",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](798,22,929,106) A. 64.\n\n![text](25,244,999,431) Mathias Laurentii Junecopensis (d. 1486.) Miracula beati Petri Olai. 1 vol. 8:o."
+}

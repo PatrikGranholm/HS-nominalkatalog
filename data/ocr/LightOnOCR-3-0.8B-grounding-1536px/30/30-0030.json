@@ -1,0 +1,16 @@
+{
+ "id": "30-0030",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](37,15,585,71) TILL MAGISTRATEN I CALMAR STAD\n\n![text](37,104,783,214) Handskriven avskrift av överlåtelseurkund efter bouppeckning, 1 december 1868.\n\n![text](36,240,731,299) i: L 128:4 B – Olle Holmbergs papper"
+}

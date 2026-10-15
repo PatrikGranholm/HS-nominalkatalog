@@ -1,0 +1,16 @@
+{
+ "id": "32-0104",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/104",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  975
+ ],
+ "text": "![header](780,29,970,98) I. r. 17.\n\n![text](25,235,402,297) Muur, Valentin\n\n![text](25,332,988,401) Enn conceptboock påå Niels Rynings jordegoos...\n\n![text](27,396,376,459) 1571. Orig. Fol."
+}

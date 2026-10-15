@@ -1,0 +1,16 @@
+{
+ "id": "04-0519",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](799,56,890,128) X.5.\n\n![text](46,224,422,290) Beyer, Gustaf\n\n![text](31,333,997,574) \"Instruction för Läkare på Kongl. Örlogsflottan. Utdrag af alla reglementen och instruktioner för Skeppsläkare uti Kongl. Engelska Marinen\". .. Saml. och övers. av G.B....1816."
+}

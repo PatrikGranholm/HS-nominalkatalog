@@ -1,0 +1,16 @@
+{
+ "id": "20-0765",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/765",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](798,24,929,96) S. 54.\n\n![text](46,221,464,288) Hörberg, Pehr\n\n![text](46,334,803,402) Målare-nöjen och nytta. Samlat av H-."
+}

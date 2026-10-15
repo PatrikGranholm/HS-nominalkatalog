@@ -1,0 +1,16 @@
+{
+ "id": "37-0243",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.24,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](38,125,524,185) R a s t, Beata f. Dahlepil\n\n![text](38,237,417,294) Se: Dahlepihl, Beata"
+}

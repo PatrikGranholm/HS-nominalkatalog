@@ -1,0 +1,16 @@
+{
+ "id": "19-0489",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,174,520,244) Herrnhutism ]\n\n![text](46,292,948,362) Se: Björkner, Zacharias: Dagbok.- = I.b. 45.\n\n![text](66,364,722,498) \": Conradi, F.: Lebenslauf.- = Engestr. C.IV.1.17."
+}

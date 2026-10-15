@@ -1,0 +1,16 @@
+{
+ "id": "35-0033",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](557,17,990,98) i: C. 80, fol. 30-34.\n\n![text](26,244,564,311) Palladius, Petrus\n\n![text](27,359,908,480) De collatione parochorum seu de prouinciali synodo."
+}

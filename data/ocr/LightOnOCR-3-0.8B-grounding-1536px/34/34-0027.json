@@ -1,0 +1,16 @@
+{
+ "id": "34-0027",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](55,74,933,212) [O lav Tryggvason (963-1000) norsk konung]\n\n![text](55,253,519,319) Ahnlund, Nils, excerpter.\n\n![text](111,366,319,431) i: L 69:130"
+}

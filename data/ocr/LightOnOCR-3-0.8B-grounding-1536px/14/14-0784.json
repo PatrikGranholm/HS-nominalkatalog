@@ -1,0 +1,16 @@
+{
+ "id": "14-0784",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/784",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](705,42,896,109) B 220:1-63\n\n![text](72,133,508,206) F ö r o r d n i n g a r\n\n![text](72,246,944,329) Kungl. förordningar och Acta publica 1219-1699.\n\n![text](70,357,998,501) Se: Schmedeman, J., [Samling afskrifter af] Kongl. förordningar och Acta publica 1219-1699."
+}

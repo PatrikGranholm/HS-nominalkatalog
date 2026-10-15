@@ -1,0 +1,16 @@
+{
+ "id": "05-0508",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/508",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.83,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](71,128,922,247) [B o h l i n, Abraham (1810-1890) bokhandlare, bokförläggare]\n\n![text](68,299,977,419) Arwidsson, Adolph Ivar (1791-1858) bibliotekarie, doc. i historia, skriftställare\n\n![text](66,472,830,591) Kvitto på pengar emottagna av bokhandlare Abraham Bohlin 1857\n\n![text](124,647,419,703) i: Autografsaml."
+}

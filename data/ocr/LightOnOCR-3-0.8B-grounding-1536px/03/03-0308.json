@@ -1,0 +1,16 @@
+{
+ "id": "03-0308",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](571,66,871,133) Vp 11e:1983/84:1\n\n![text](51,179,987,296) Beaumarchais, Pierre Augustin Caron de (1732–1799) fr. förf.\n\n![text](51,341,983,412) Figaros bröllop. Komedi. Övers.: Allan Bergstrand.\n\n![text](52,575,981,705) Pjäshäfte Stockholms Stadsteater spelåret 1983/84. [Duplic.]"
+}

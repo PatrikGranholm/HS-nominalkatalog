@@ -1,0 +1,16 @@
+{
+ "id": "28-0661",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/661",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](555,31,903,109) i: V.s. 142:1:31.\n\n![text](28,254,443,317) Lithou, Gustaf\n\n![text](29,367,924,491) Acclamatio votiva super foedus ... inter ... reges Sveciae et Daniae ... 1749 ... fusa."
+}

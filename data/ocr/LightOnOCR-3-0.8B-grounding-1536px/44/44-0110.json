@@ -1,0 +1,16 @@
+{
+ "id": "44-0110",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](701,31,966,106) i: x. 215: 1.\n\n![text](25,248,520,317) S t e n b o c k , Magnus\n\n![text](25,361,991,487) Brev ifrån M. S., dat. Högqvarteret Mörom d. 17 Jan. 1710.\n\n![text](707,804,877,879) 601 44"
+}

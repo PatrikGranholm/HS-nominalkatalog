@@ -1,0 +1,16 @@
+{
+ "id": "30-0040",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](0,157,452,239) $\\dagger$ Magnus, Släkten\n\n![text](33,287,925,374) Se Löwenadler, H., Släkten Magnus. H.m.1a."
+}

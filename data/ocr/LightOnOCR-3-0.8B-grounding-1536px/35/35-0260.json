@@ -1,0 +1,16 @@
+{
+ "id": "35-0260",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](25,241,549,314) Ped er Månsson\n\n![text](29,354,909,431) Stenbok. Afskr. fr. 1600-talet. 22 bl. 4:o.\n\n![text](112,479,970,548) i: Bergsmanskonst. X. 609."
+}

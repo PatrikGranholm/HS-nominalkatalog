@@ -1,0 +1,16 @@
+{
+ "id": "23-0239",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](661,25,949,90) Kempes autogr.\n\n![text](51,246,724,314) K e x é l, Olof (1748-1796) förf.\n\n![text](53,360,999,544) [Inlagor:] Den 6 mars & 19 febr.1789 ang.aktris- sen Inga Elisabeth Åberg ( -1837) och den 16 sept.1784 ang.K:s egen ekonomi. Fol. $3\\frac{1}{2}$ ark."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0196",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](757,25,961,95) i: D. 790.\n\n![text](44,214,539,277) Horn, Arvid Bernhard\n\n![text](44,327,983,396) Brev till H- ang. drabantcorpsen, 1697-1703.-"
+}

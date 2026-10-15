@@ -1,0 +1,16 @@
+{
+ "id": "28-0618",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/618",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](14,236,574,314) [L i n n é , carl von d.ä. ]\n\n![text](28,357,920,422) Archiater Linnæi lefverne. Svensk text. Fol.\n\n![text](248,467,677,541) Engestr. B.VIII.1.34."
+}

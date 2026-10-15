@@ -1,0 +1,16 @@
+{
+ "id": "50-0046",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](590,42,909,109) Vp 11e:1960/61:11\n\n![text](71,150,651,221) d e V e g a , Lope (1562-1635)\n\n![text](72,261,759,329) FÅRAKÄLLAN. Svensk vers: Ivar Harrie.\n\n![text](72,437,999,501) Pjäshäfte Stadsteatern spelåret 1960/61. [Duplic.]\n\n![page_number](703,802,876,874) Sb0 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0193",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/193",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,249,566,317) Schroderus, Eric\n\n![text](29,354,968,487) Se: Am Waldt: Rättegångz-Ordningh 1636. 1 vol. 4:0. B. 429."
+}

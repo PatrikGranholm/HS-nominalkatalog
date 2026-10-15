@@ -1,0 +1,16 @@
+{
+ "id": "51-0262",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](803,24,933,101) S. 17.\n\n![text](25,240,811,317) Woollett, Wilhelm (1735-1785)\n\n![text](26,363,937,483) Materialien zum Catalog über das Kupperstich Werk des W. W.\n\n![text](694,801,868,877) 197 LS"
+}

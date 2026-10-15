@@ -1,0 +1,16 @@
+{
+ "id": "05-0585",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](37,182,488,251) Boktryckeri.\n\n![text](38,297,757,362) Se: Sohm, Samlingar... - U. 75.\n\n![text](57,377,977,614) \": Sammandrag, Systematiskt, af alla om tryckfriheten och boktryckerierna utfärdade äldre och nyare nu gällande författningar... 1806 el. 1807. - U. 83."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0123",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](61,110,488,176) [C a r l, Johan Petter]\n\n![text](59,222,893,341) Cronhielm, Johan (1707-1782) generallöjtnant, landshövding\n\n![text](58,396,950,513) Resepass för danske desertören Johan Petter Carl 1771\n\n![text](116,569,412,624) i: Autografaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0990",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/990",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,154,396,233) [ Fournas ]\n\n![text](40,269,964,354) Se:[De la Gardie,P.]: Notes. - = I.d. 14."
+}

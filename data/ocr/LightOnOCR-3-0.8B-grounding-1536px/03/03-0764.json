@@ -1,0 +1,16 @@
+{
+ "id": "03-0764",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/764",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,202,959,281) Benzelierna, G [avskrivare]\n\n![text](38,321,960,444) Se: Rosenhane, J.: Utdrag ur R:s diarium 1652-1661.\n\n![text](242,441,670,506) = Engestr. B. IV. 2. 17."
+}

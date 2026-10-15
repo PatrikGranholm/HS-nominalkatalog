@@ -1,0 +1,16 @@
+{
+ "id": "08-0037",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/37",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](75,117,399,181) Claestorp\n\n![header](796,117,918,181) S 17 a\n\n![text](75,229,633,347) Porträttsamlingen & Claestorp. Förteckning. 1 vol.fol. 8 s."
+}

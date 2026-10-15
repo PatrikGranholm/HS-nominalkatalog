@@ -1,0 +1,16 @@
+{
+ "id": "32-0020",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](761,18,950,94) I. m. 26.\n\n![text](25,247,403,314) Müller, Nils\n\n![text](25,348,764,427) Versifierad autobiografi. Orig. 4:0."
+}

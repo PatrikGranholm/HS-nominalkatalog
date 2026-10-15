@@ -1,0 +1,16 @@
+{
+ "id": "01-0082",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](31,218,180,282) A d e l\n\n![text](31,331,974,450) Se: Broman, F.C., Om de fordna adeliga värdigheter.\n\n![text](48,446,866,514) \": Tersmeden, P.R., Samling genealogier.\n\n![text](48,504,988,577) \": Anrep, G., Svenska adelns ättartaflor, 1-3.\n\n![text](48,562,955,680) \": Barfod, J.C., Märkvärdigheter rörande den skånska adeln."
+}

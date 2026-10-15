@@ -1,0 +1,16 @@
+{
+ "id": "16-0273",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](775,22,984,90) P. 42:1-2.\n\n![text](44,164,838,231) Grubbe, Samuel (1786-1853). Prof.\n\n![text](42,279,944,401) Philosophiens historia. Anteckn. under föreläsn. D.1-2. - 2 Vol. 4:0."
+}

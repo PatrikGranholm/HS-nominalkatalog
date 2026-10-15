@@ -1,0 +1,16 @@
+{
+ "id": "04-0712",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/712",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,234,631,309) [Birgitta, Den heliga]\n\n![text](37,354,937,532) Se: Karlsson, K.H., Anteckningar rörande Revelationes beatae Birgittae [samt kanoniseringen m.m.]\n\n![text](566,527,830,587) X.210a:20-22."
+}

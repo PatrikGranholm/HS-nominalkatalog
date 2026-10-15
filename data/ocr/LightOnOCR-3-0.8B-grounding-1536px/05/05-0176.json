@@ -1,0 +1,16 @@
+{
+ "id": "05-0176",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](205,234,777,299) Björkviks socken, Söderm.län.\n\n![text](206,346,512,411) F.h.6. avd.106.\n\n![text](206,458,370,524) F.1.9:2."
+}

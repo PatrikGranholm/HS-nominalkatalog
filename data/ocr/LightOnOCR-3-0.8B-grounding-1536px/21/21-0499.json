@@ -1,0 +1,16 @@
+{
+ "id": "21-0499",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](674,87,844,145) L 68:18:1\n\n![text](48,241,825,309) Johansson, Ewa Gustava (1859-1933)\n\n![text](49,419,859,479) Dagbok 1900-1933 samt kassakonton 1892-1922."
+}

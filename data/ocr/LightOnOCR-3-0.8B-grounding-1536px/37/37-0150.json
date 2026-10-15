@@ -1,0 +1,16 @@
+{
+ "id": "37-0150",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](761,25,928,101) Vp. 215.\n\n![text](27,251,404,319) Racine, Jean\n\n![text](27,357,914,488) Les plaideurs eller Rättsökarne. Öfvers. af C.A. Bodman. 1 h° 4:0.\n\n![text](42,762,192,842) 1908/47"
+}

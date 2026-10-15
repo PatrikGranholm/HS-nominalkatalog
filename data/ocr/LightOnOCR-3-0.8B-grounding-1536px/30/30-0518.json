@@ -1,0 +1,16 @@
+{
+ "id": "30-0518",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.36,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,207,890,330) [Maupassant, Henry René Albert Guy de (1850-1893)]fr. förf.\n\n![text](39,384,961,612) Leche Löfgren, Mia, Glimtar av Maupassant i Entretât. Artikel i Göteborgs handels- o. sjöfarts- tidning, 1927; brev från G. de Maupassant till mo- dern i avskr. ( 5 st., 1875, 78) samt anteckn.\n\n![text](148,667,369,725) i: L 54:43:1"
+}

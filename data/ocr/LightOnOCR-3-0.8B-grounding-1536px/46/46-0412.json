@@ -1,0 +1,16 @@
+{
+ "id": "46-0412",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,248,418,324) Södergren,\n\n![text](27,364,514,431) Se: Järta, H., Skrifter.\n\n![text](740,248,968,324) justitieråd\n\n![text](758,364,1000,436) Vf. 127:1-12\n\n![text](701,801,871,880) 46 410"
+}

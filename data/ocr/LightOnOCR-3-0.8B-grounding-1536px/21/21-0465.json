@@ -1,0 +1,16 @@
+{
+ "id": "21-0465",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/465",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,184,662,254) Johannes de Noua Plzna\n\n![text](47,293,926,482) Se: Psalterium cum canticis ferialibus et festiuis per manus cuiusdam Johannis de Noua Plzna ... 1472.- = A. 187."
+}

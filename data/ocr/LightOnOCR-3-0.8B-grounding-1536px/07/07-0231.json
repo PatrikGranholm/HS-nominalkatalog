@@ -1,0 +1,16 @@
+{
+ "id": "07-0231",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](52,100,483,175) [Carlsson, Carl]\n\n![text](51,217,941,337) Coijet, Gustaf Vilhelm (1678-1730) generalmajor, vice landshövding\n\n![text](51,392,925,503) Resepass för fru Catharina Pärsdotter och sonen Carl Carlsson 1718\n\n![text](108,562,404,618) i: Autografsaml.\n\n![image](464,809,537,926) black circular stamp with vertical gray stripe"
+}

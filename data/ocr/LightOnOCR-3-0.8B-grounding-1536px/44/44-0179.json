@@ -1,0 +1,16 @@
+{
+ "id": "44-0179",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](160,284,688,354) Stenåsa socken, Kalmar län.\n\n![text](158,397,446,470) F.h.8. avd.39.\n\n![page_number](711,803,881,879) 44 177"
+}

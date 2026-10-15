@@ -1,0 +1,16 @@
+{
+ "id": "06-0033",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,172,879,240) Brahe, Magnus Fredrik, landmarskalk\n\n![text](40,281,872,412) 5 bref till Carl XIII, dat. Paris 1811 7/6; 17/6; 15/7; 29/7; 9/8.\n\n![text](161,457,588,522) = Engestr. Osign. 19."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0132",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](110,137,274,197) Zigenare\n\n![text](109,309,455,363) se Resandesläkter\n\n![text](696,818,868,891) 52 132"
+}

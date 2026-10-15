@@ -1,0 +1,16 @@
+{
+ "id": "27-0386",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,215,646,397) Leopold, Carl Gustaf af Medelåldern.\n\n![text](109,441,992,572) i: Samlingar ifrån den Gustavianska skalde- perioden. (s.40.) Vs. 75."
+}

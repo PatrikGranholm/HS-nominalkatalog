@@ -1,0 +1,16 @@
+{
+ "id": "45-0588",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](785,27,951,103) $\\times$ D. 264.\n\n![text](28,251,670,314) S t r u m p e b a n s o r d e n\n\n![text](27,364,972,601) The statutes and ordinances of the ... order of S $\\frac{1}{2}$ George named the Garter, reformed, explained, declared and renewed by ... Henry the eight ... lit. fol.\n\n![text](703,797,872,872) 985 5b"
+}

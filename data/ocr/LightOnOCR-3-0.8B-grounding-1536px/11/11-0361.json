@@ -1,0 +1,16 @@
+{
+ "id": "11-0361",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](722,18,988,90) * B. 351:1-2.\n\n![text](48,159,912,284) Ehrenstråle, David Nehrman och Colling, Lars Johan\n\n![text](49,335,968,454) Föreläsningar över svenska lagbalkarna, hållna i Lund 1749. -"
+}

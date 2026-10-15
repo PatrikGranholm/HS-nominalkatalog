@@ -1,0 +1,16 @@
+{
+ "id": "48-0392",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](742,11,992,84) i: Vt. 128.\n\n![text](22,235,564,302) Ulf af Horsnäs\n\n![text](25,346,946,417) Verser vid hans bröllop med Maria Geete 1645.\n\n![text](711,800,881,872) L6E 8b"
+}

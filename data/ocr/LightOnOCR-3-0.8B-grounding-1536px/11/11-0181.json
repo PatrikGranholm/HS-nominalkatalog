@@ -1,0 +1,16 @@
+{
+ "id": "11-0181",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,133,559,214) [ Egger t , Joachim ]\n\n![text](42,250,781,330) Se: Dammas. Beitrag = I.e. 4."
+}

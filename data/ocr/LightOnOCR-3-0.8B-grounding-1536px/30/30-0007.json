@@ -1,0 +1,16 @@
+{
+ "id": "30-0007",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,249,670,317) Machabeernas bok\n\n![text](31,358,703,431) Svensk övers. av Jöns Budde 1484.\n\n![text](133,481,929,601) i: Utläggnning och övers. av Den heliga skrift, s. 412-492. A. 1."
+}

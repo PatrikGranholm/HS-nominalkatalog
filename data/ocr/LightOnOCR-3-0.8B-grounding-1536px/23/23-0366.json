@@ -1,0 +1,16 @@
+{
+ "id": "23-0366",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,164,192,232) K i n a\n\n![text](40,272,940,411) Se: [Christiernsson, B.], Hu-chao [resepass] ... 1875."
+}

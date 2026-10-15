@@ -1,0 +1,16 @@
+{
+ "id": "43-0134",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](781,66,937,132) Vf 185:4\n\n![text](48,148,675,217) Snoilsky, Carl (1841-1903)\n\n![text](49,268,327,324) Till Jacquette!\n\n![text](48,321,950,611) Fem dikter (Amaryllis; Rida, rida ranka!; Syrsan; Blodboken vid Pillnitz; Kärleksgrottan vid Biarritz) inskrivna i ett poesialbum för Jacquette Gyllenhaal i från trycket (Dikter III, 1883) avvikande versioner.\n\n![footer](703,801,872,872) CCL Eb"
+}

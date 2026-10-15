@@ -1,0 +1,16 @@
+{
+ "id": "27-0533",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/533",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](842,27,974,109) N. 15.\n\n![text](27,254,303,319) Lexicon\n\n![text](29,364,681,427) Islandicum ex Historia Barlaami."
+}

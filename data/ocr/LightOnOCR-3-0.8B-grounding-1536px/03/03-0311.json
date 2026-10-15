@@ -1,0 +1,16 @@
+{
+ "id": "03-0311",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](775,53,942,123) I.b.7 a.\n\n![text](41,211,677,284) Beaumont, André Faget de\n\n![text](41,327,922,454) Bellemontii cursus vitae. Orig. Afskrift af J.von Engeström. - 4:0."
+}

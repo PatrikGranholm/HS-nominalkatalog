@@ -1,0 +1,16 @@
+{
+ "id": "08-0140",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](68,137,888,201) C o i j e t, Carl Fredrik (1768-1857) amiral\n\n![text](68,248,945,362) Segelordn. 1 och 2. Tryckt lista med egenhändig underskrift\n\n![text](127,426,423,480) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0661",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/661",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,148,457,217) C e r v i n , Anders\n\n![text](42,262,944,394) Se: Richert, J.G.: Brev till A- C- 1813-17.- = Ep.R. 2 a."
+}

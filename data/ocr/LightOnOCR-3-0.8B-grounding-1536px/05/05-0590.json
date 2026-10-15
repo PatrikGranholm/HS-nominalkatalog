@@ -1,0 +1,16 @@
+{
+ "id": "05-0590",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](37,195,799,263) Boktryckerisocieten\n\n![text](38,309,792,375) Se: Skråväsen. - * B. 592, 593."
+}

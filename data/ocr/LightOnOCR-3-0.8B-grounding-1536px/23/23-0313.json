@@ -1,0 +1,16 @@
+{
+ "id": "23-0313",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](597,34,995,95) Ellen Keys saml. 68:4\n\n![text](79,229,862,294) K e y, Karl Lage Einar (1855-1914) farmare\n\n![text](81,349,990,519) \"Sundsholms Allehanda\", 4 nr. 1875, handskriven av Karl & Ellen Key; samt \"Stadgar för Sundsholms croquet-klubb\"."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0486",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](25,221,280,290) Karl XII\n\n![text](27,334,824,404) Brev från Karl XII 27 aug. 1709. Avskr.\n\n![text](150,446,701,519) Engestr. B.II.2.2.(nr 121)."
+}

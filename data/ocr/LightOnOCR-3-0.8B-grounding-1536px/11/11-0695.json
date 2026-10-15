@@ -1,0 +1,16 @@
+{
+ "id": "11-0695",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/695",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](33,127,964,202) [Ekman, Carl Gustaf (1872-1945)] statsminister\n\n![text](33,266,998,399) Insamlingen till statsminister Ekman på hans 60-årsdag 1932.\n\n![text](144,477,429,537) i: LA 1: G 48:3"
+}

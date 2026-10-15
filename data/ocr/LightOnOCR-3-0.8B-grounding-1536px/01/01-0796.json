@@ -1,0 +1,16 @@
+{
+ "id": "01-0796",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/796",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](844,22,979,96) Vp.148\n\n![text](48,227,751,294) Amalia, prinsessa af Sachsen\n\n![text](48,337,951,460) Kapten Firnewald. Lustspel i 4 akt. - 163 s. 4:0."
+}

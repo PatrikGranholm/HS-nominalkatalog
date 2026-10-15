@@ -1,0 +1,16 @@
+{
+ "id": "20-0069",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,127,518,195) [H o l m, Hindrick, dräng]\n\n![text](35,235,709,302) Fleming, Fredrik (1735-1800) överste\n\n![text](34,351,948,467) Anhållan om resepass för sig och drängen Hindrick Holm, 1756\n\n![text](90,528,387,582) i: Autografsaml."
+}

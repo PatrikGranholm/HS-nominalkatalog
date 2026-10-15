@@ -1,0 +1,16 @@
+{
+ "id": "47-0466",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](21,241,622,311) Tidningspressen\n\n![text](21,354,981,481) Se: Key, Emil: Svenska t-s historia 2. 1719-72. R. 16.\n\n![page_number](707,803,877,874) 465 47"
+}

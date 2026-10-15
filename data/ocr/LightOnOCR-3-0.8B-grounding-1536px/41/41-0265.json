@@ -1,0 +1,16 @@
+{
+ "id": "41-0265",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](674,12,851,124) D. 1281 e\n\n![text](33,218,855,282) Schultz von Aschera den\n\n![text](33,384,929,514) Sur la France, composé au mois d'avril 1788. 1 vol., fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0132",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,191,575,254) Järrestads härad\n\n![text](39,304,692,372) Sockenbeskrifning. - Fol. Orig.\n\n![text](181,417,651,483) = Engestr. B.VIII.2.37."
+}

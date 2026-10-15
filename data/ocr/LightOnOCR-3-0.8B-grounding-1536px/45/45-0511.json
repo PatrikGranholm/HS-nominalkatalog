@@ -1,0 +1,16 @@
+{
+ "id": "45-0511",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](15,0,440,175) [Strindberg, A]\n\n![header](666,0,999,139) SgKB 2002/67:1-2\n\n![text](53,198,833,522) Torsten Matte Schmidt's Samling av strindbergiana.\n\n![text](87,505,857,714) Se realkatalogen. 2 vol.\n\n![text](701,794,874,877) 45 509"
+}

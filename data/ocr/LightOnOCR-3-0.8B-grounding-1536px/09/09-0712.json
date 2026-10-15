@@ -1,0 +1,16 @@
+{
+ "id": "09-0712",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/712",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](7,202,448,267) +[ Deland, Fredrik ]\n\n![text](37,381,614,441) Se: Josephson, L., Fredrik Deland.\n\n![text](629,394,722,581) Biogr. Sv. Pfs."
+}

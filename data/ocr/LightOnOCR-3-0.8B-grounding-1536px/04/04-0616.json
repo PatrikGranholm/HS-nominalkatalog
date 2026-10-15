@@ -1,0 +1,16 @@
+{
+ "id": "04-0616",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](596,47,900,119) Vp 11d:1976/77:2\n\n![text](114,161,767,339) Billgren, Jean förf. & Magnusson, Lacke \"\n\n![text](114,392,894,451) Herr de Sades dröm. En vision om visionen.\n\n![text](116,507,918,577) Pjäshäfte Dramaten spelåret 1976/77. [Dupl.]"
+}

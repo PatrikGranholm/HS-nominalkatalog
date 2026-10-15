@@ -1,0 +1,16 @@
+{
+ "id": "22-0410",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](770,11,961,90) * D. 702.\n\n![text](42,182,638,257) [ Carl X Gustaf ]\n\n![text](41,305,938,488) Relation öfver ... konung Carl Gustafs ... hastige, högtbeklagelige och sahl:e dödh,... 1660. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0706",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/706",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](805,36,920,118) S 256\n\n![text](51,236,629,302) Ekman, Margrete Cathrine\n\n![text](51,351,930,471) Tour bok för Margrete Cathrine Ekman. 1802. 1 hft."
+}

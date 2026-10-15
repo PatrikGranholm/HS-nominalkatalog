@@ -1,0 +1,16 @@
+{
+ "id": "02-0176",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](92,111,946,225) A n j o u, Lars Anton (1803-1884) teol.prof., statsråd, chef för ecklesiastikdep.\n\n![text](94,275,301,332) Kvitto 1862\n\n![text](151,394,447,451) i: Autografsaml."
+}

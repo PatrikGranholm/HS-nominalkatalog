@@ -1,0 +1,16 @@
+{
+ "id": "09-0080",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](685,53,941,122) i: L.13:3b:3.\n\n![text](42,244,966,372) [Dahlgren, Barthold] (1772-1848) brukspatron\n\n![text](43,424,980,547) Griftetal öfver brukspatron Barthold Dahlgren. Fol.1 bl."
+}

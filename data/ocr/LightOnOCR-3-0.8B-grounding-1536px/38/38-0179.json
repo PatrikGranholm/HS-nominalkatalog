@@ -1,0 +1,16 @@
+{
+ "id": "38-0179",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,22,929,103) $\\text{D. 984.}$\n\n![text](27,237,524,314) Riksdagen 1789\n\n![text](27,357,951,482) Protokoller, hållne hos Höglofl. Ridderskapet och Adeln, wid Riksdagen i Stockholm År 1789."
+}

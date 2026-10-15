@@ -1,0 +1,16 @@
+{
+ "id": "09-0084",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.49,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](70,139,907,314) Dahlgren, Bengt Erland (1809-1876) och hans hustru Anna-Lisa Dahlgren\n\n![text](74,401,280,454) Testamenten\n\n![text](424,458,612,517) i: L 50:10"
+}

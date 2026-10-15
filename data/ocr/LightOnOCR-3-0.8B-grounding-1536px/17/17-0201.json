@@ -1,0 +1,16 @@
+{
+ "id": "17-0201",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](142,155,538,216) Goebel, Heinrich ty.övers.\n\n![text](140,329,942,506) Querschnitt durch die skandinavischen Literatureen der Gegenwart. Ms. 17 s.\n\n![text](197,561,644,628) i: Ep. L 33 (Goebel, H.)"
+}

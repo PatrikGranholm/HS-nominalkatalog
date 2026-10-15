@@ -1,0 +1,16 @@
+{
+ "id": "11-0103",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](81,114,999,184) [E d e n h i e l m, Erik (1736-1808) generalmajor.\n\n![text](81,226,400,284) Bethérus, Gabriel\n\n![text](79,342,900,458) Kvitto för renskrivning åt herr majoren Erik Edenhielm 1778\n\n![text](137,516,434,572) i: Autografsaml."
+}

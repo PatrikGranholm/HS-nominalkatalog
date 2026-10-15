@@ -1,0 +1,16 @@
+{
+ "id": "24-0274",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](757,24,925,102) Vp. 273.\n\n![text](27,187,603,261) Kotzebue, August von\n\n![text](29,306,903,433) Gustav Wasa. Schauspiel in fünf Akten. 4:0. Samtidig afskrift."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0382",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](751,64,940,140) * D. 302.\n\n![text](40,174,453,237) Brenner, Elis\n\n![text](40,286,955,414) En kort berättelse om våra svänska forna konungars mynt så til deras sorter som värde.\n\n![list](577,406,938,469)\n- Afskrift. 4:0.\n\n![text](140,461,922,582) Smnskr. m. Benzelius, E.: Sammandrag af Svenska historien. - 4:0."
+}

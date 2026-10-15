@@ -1,0 +1,16 @@
+{
+ "id": "41-0215",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](744,27,972,101) i: Vt. 128.\n\n![text](27,247,649,427) Schröderheim, Elis På hans födelsedag. Verser."
+}

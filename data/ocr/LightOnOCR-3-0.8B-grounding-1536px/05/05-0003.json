@@ -1,0 +1,16 @@
+{
+ "id": "05-0003",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,207,469,279) B i e l k e, Släkten\n\n![text](135,327,583,392) Se: Danderyds anvapen.\n\n![text](605,374,870,452) i: L 43:17:1."
+}

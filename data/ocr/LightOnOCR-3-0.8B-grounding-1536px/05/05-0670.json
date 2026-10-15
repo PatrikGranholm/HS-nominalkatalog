@@ -1,0 +1,16 @@
+{
+ "id": "05-0670",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/670",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,195,414,261) B o n d e , Gustaf\n\n![text](39,302,944,431) Hrolf Krake samt Adills saga. Öfversättning af G- B-.\n\n![text](142,419,674,490) i: Rålamb. s. Fol., nr.25."
+}

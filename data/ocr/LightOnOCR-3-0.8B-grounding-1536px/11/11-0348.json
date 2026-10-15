@@ -1,0 +1,16 @@
+{
+ "id": "11-0348",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,41,942,116) * B. 766.\n\n![text](46,164,803,234) Ehrenstråle, David Nehrman\n\n![text](48,277,887,407) Inledning till jus publicum eller Svenska Etatslagfarenheten...1748. -"
+}

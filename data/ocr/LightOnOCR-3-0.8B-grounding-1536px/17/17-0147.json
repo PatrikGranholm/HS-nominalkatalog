@@ -1,0 +1,16 @@
+{
+ "id": "17-0147",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,167,438,239) Gårdsbyten\n\n![text](40,282,981,404) Se: Bref, Kongl., om gårdsbyten med kronan ... 4:0. = B. 518 b."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0217",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](75,101,951,219) Adlerfelt, Rebecka (1682-1759), f. Gylencrona\n\n![text](78,277,858,393) Intyg rörande kammarjunkare Carl Adlerfelt (1706-1747), 1744\n\n![text](134,451,429,504) i: Autografsaml."
+}

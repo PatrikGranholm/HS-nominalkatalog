@@ -1,0 +1,16 @@
+{
+ "id": "15-0219",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](124,141,788,262) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](122,312,974,379) Hur tyg till vissa plagg åt pojkar gå åt ...\".\n\n![text](124,457,992,518) Se: Geijer, E.G., \"När af dina ystra hästar...\"."
+}

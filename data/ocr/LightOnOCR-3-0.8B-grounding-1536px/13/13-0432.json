@@ -1,0 +1,16 @@
+{
+ "id": "13-0432",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,229,301,295) Finland\n\n![text](27,339,992,469) Remarquabelt om finska nationen. Ex annotatione qvadam scripta manu D. [Sven] Le[i]jonmarck.\n\n![text](188,506,742,581) Engestr. B.I.2.12. (nr 39)."
+}

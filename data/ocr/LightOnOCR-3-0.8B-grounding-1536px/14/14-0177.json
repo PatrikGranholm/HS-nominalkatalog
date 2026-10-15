@@ -1,0 +1,16 @@
+{
+ "id": "14-0177",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/177",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](748,33,938,110) * D. 875.\n\n![text](27,142,392,242) [Fredrik I]\n\n![text](40,269,981,342) Acter hörande till Kon. Fredrik I:s Historia.-"
+}

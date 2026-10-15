@@ -1,0 +1,16 @@
+{
+ "id": "08-0280",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](30,96,390,152) C o m f o r t, Alex\n\n![text](28,206,790,262) Dikter i övers. av Lars Gustav Hellström.\n\n![text](63,320,721,379) = Erik Lindegrens papper L 105: 995"
+}

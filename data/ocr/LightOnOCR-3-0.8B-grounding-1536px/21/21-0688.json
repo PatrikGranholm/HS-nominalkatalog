@@ -1,0 +1,16 @@
+{
+ "id": "21-0688",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/688",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](759,40,927,113) Vp. 218.\n\n![text](48,179,707,248) Josephson, Ludvig Oskar\n\n![text](47,292,927,414) Signe lill's färd. Text till koncert-dikt av Aug. Söderman. - Fol. 30 bl. 1 Vol."
+}

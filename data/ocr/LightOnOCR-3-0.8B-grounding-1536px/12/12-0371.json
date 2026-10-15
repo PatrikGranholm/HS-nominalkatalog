@@ -1,0 +1,16 @@
+{
+ "id": "12-0371",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,177,457,244) Enström, Olof\n\n![text](40,292,944,419) Se: Samling av dikter, sångstycken och anekdoter. Del 2. = Vs. 121 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0094",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/94",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](738,34,877,99) L 51:29\n\n![text](38,191,838,317) Elmquist, Gustaf Henning (1871-1933) ämbetsman, socialpolitiker\n\n![text](40,372,875,491) Diplom, kallelser till sällskap och ordensut- nämningar."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0377",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](40,151,271,215) Carl IX\n\n![text](38,264,957,511) Konungh Carl den Nijondes rijmkrönicka af honom sielf sammanskrefwen och uppsatt.- Smnb.m.: Frobischer, M.: En kort relation. = * D. 609."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0861",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/861",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](757,34,968,104) X.984:1-2.\n\n![text](44,202,401,269) Forselles\n\n![text](44,317,983,446) Berättelse om de Bohus Länske Sillfiskerierna. Göteborg d. 30 Martii 1796. - 2 ex. 4:0."
+}

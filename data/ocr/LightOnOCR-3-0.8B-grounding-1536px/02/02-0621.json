@@ -1,0 +1,16 @@
+{
+ "id": "02-0621",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](668,31,894,94) i: F.b. 5.\n\n![title](37,198,614,262) Aschaneus, Martinus\n\n![text](37,312,935,666) Förteckning öfver fornlemningar i Hammarby socken. - Notatio Baculorum runicorum in ecclesia in Hammarby.- Sigillum ecclesiae Hammarby ;- Om Hammarby sockns kyrkoklocka. i: Aschaneus, M.: Colletanea de antiquitatibus. 4:o. F.b.5."
+}

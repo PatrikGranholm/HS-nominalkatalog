@@ -1,0 +1,16 @@
+{
+ "id": "02-0104",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/104",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](598,66,927,130) Vp 11e:1999/00:1\n\n![text](85,235,887,297) Andersson, Mattias (1969- )\n\n![text](84,409,683,474) LÖPAREN - pjäs för Unga Klara\n\n![text](85,584,741,699) Pjäshäfte Stockholms Stadsteater (Dupliet.)\n\n![text](82,746,511,802) Se även Realkatalogen\n\n![image](457,835,529,951) black circular stamp with vertical white stripe"
+}

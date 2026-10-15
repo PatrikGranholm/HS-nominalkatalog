@@ -1,0 +1,16 @@
+{
+ "id": "41-0100",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](12,166,757,241) [ S c h o l a n d e r , Catharina Sofia ]\n\n![text](39,235,541,301) f. Nyström (1830-1912)\n\n![text](38,344,968,414) Boberg, Anna \"Till Mor på sjuttiofemårsdagen\" 1916\n\n![text](96,441,266,502) i: L 57:4"
+}

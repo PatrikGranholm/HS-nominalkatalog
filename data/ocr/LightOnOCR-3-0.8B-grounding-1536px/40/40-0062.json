@@ -1,0 +1,16 @@
+{
+ "id": "40-0062",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](783,12,950,101) xD. 645.\n\n![text](28,242,221,311) Sager\n\n![text](27,351,947,475) Dansk-svenske sager 1612-1619. Avskrifter fr. 1800-talet."
+}

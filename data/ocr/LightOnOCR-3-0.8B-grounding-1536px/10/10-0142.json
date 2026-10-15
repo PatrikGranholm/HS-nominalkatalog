@@ -1,0 +1,16 @@
+{
+ "id": "10-0142",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,174,604,239) Domareartiklar\n\n![text](44,290,927,417) anno 1574 skrifne och flere samtidige stadganden. - 4:0. Afskr.\n\n![text](228,464,638,531) = Engestr. B.IX.2.7."
+}

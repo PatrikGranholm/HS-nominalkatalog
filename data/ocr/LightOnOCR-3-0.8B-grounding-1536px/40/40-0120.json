@@ -1,0 +1,16 @@
+{
+ "id": "40-0120",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](748,42,895,110) Va 25 b\n\n![text](57,247,771,311) S a l l u s t i u s Crispus, Cajus\n\n![text](57,360,975,704) Catilina. Iugurtha. Historiarum reliquiae codicibus servatae. Accedunt rhetorum opuscula sallustiana. Henricus Iordan tertium recognovit. Berolini 1887. Interfol.ex.med handskriftskollationer av Axel Wilhelm Ahlberg. 1 bd."
+}

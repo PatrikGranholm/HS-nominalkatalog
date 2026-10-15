@@ -1,0 +1,16 @@
+{
+ "id": "33-0344",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](20,217,662,322) [N o r s t e d t , Johan Gustaf]\n\n![text](33,354,999,487) Se: Norstedt, L.F., Brev från L-F-N- till J-G- N- om von Fersenska mordet. Ep. N. 3 a."
+}

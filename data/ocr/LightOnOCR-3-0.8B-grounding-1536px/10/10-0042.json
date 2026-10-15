@@ -1,0 +1,16 @@
+{
+ "id": "10-0042",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](790,45,939,115) H.1. 4.\n\n![text](38,168,574,242) Dimberg, Carl Johan\n\n![text](37,284,979,474) Handlingar rörande utfående af arf efter plantageägaren Johan Berndtsson Lambert, även kallad Wenman. - Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0005",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](633,61,844,132) I s 11:6:59\n\n![text](60,141,548,217) [ P f e f f e r, släkten ]\n\n![text](61,266,270,322) Släkt-tavla"
+}

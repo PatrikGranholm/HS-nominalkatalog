@@ -1,0 +1,16 @@
+{
+ "id": "36-0025",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](58,121,821,244) [von P h i l p, Henry Welam (1877-1920)] läkare\n\n![text](60,304,375,362) Biografiska data.\n\n![text](394,412,695,475) i: SgKB: doss. 7"
+}

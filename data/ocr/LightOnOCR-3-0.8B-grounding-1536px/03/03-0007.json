@@ -1,0 +1,16 @@
+{
+ "id": "03-0007",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](27,224,485,302) [B a a z i u s, Johan]\n\n![text](29,342,988,527) Förmyndarstyrelsens skrivelse till J- B- med anledning av hans Inventarium eccles. Sveogoth. 1642, dat. 25 mars 1643.\n\n![text](150,562,683,640) Engestr. B.I.1.1. (nr 85)."
+}

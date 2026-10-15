@@ -1,0 +1,16 @@
+{
+ "id": "31-0640",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](731,35,903,101) L 46:1-42\n\n![text](46,234,842,299) M o l i n, Adrian Leopold (1880-1942) publ.\n\n![text](48,355,994,530) Adrian Molins efterlämnade papper. Brev, manuskript och handlingar samt tidningsurklipp. [Se förteckn. i realkat.]\n\n![page_number](48,804,162,881) 1964/1"
+}

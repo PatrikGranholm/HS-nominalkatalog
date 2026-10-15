@@ -1,0 +1,16 @@
+{
+ "id": "11-0612",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](809,27,956,94) A. 661.\n\n![text](35,184,472,247) Ekelund, Peter\n\n![text](37,294,958,477) Predikningar, griftetal, koncept till ämbets- skrivelser, tillfällighetstal, dikter m.m. Till större delen egenh. - Ett Konv. Fol."
+}

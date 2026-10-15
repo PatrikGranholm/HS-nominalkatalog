@@ -1,0 +1,16 @@
+{
+ "id": "09-0385",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,114,888,247) D a n c k w a r d t, Carl Lorentz (1777-1843) major, marinintendent\n\n![text](51,282,296,345) Autograf 1788\n\n![text](105,398,403,465) i: Autografsaml."
+}

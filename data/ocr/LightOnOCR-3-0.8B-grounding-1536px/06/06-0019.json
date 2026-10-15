@@ -1,0 +1,16 @@
+{
+ "id": "06-0019",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](28,202,383,279) [Brahe, Ebba]\n\n![text](28,316,996,505) Se: [Tott, O.], Svea hovrätts utslag i mål mellan Ove Tott och Ebba Brahe, 5 dec. 1666. i: Engestr. B.II.1.10. (nr 29)."
+}

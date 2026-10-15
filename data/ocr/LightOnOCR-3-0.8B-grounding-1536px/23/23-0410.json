@@ -1,0 +1,16 @@
+{
+ "id": "23-0410",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,83,716,202) Kjellberg, Isidor jr (1899-kassör\n\n![text](47,257,399,322) 1 dikt (Quoproquo).\n\n![text](103,374,311,435) i: Ep. R 10"
+}

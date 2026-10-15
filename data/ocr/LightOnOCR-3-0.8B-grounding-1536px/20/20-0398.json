@@ -1,0 +1,16 @@
+{
+ "id": "20-0398",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,183,553,248) Hund, Daniel Hansson\n\n![text](35,298,976,366) Konung Erichs, den Fiortondes Chrönika. Afskr.\n\n![text](240,412,670,479) = Rålamb. 4:0., nr. 32."
+}

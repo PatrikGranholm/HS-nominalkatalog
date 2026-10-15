@@ -1,0 +1,16 @@
+{
+ "id": "07-0684",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/684",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,25,946,90) I.c. 11.\n\n![text](48,143,966,264) Chapman, Fredric Henric af, (1721-1808) Amiral.\n\n![text](47,286,965,472) Utdrag af hvad framlødne vice Amiralen Fr. H. af C- sjelf låtit skrifva angående sin lefnad; med tillägg. - Fol."
+}

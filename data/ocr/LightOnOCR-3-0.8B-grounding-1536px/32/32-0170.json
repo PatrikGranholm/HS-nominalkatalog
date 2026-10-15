@@ -1,0 +1,16 @@
+{
+ "id": "32-0170",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,236,731,309) Mårtensson (antecknare)\n\n![text](30,359,999,483) Se: Drossander, A., Collegium in physica experimentali. i: X. 727."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0403",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,190,548,257) Hundbo järngrufva.\n\n![text](37,297,941,490) Se: Polhem, Chr.: Facial- och Profil-Rijtning på oppfordringswärket ... wijd Hundbo järngrufva ... = X. 266."
+}

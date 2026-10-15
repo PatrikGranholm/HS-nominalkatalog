@@ -1,0 +1,16 @@
+{
+ "id": "40-0212",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](781,17,948,96) $\\times$ D. 176.\n\n![title](25,242,301,314) Samling\n\n![text](27,361,994,592) af Svenske handlingar. Afskrifter af handlingar rörande Sveriges historia 1694–1773, mest under Carl XII:s och Adolf Fredriks regeringar, till en stor del ministeriella depescher. Fol."
+}

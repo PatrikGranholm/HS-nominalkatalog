@@ -1,0 +1,16 @@
+{
+ "id": "13-0175",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](733,28,940,106) * D. 1058.\n\n![text](41,159,501,233) F a l s e n , C M\n\n![text](40,274,940,462) Se: Rahmn,M.W.: Reflexions par rapport aux mots de monsieur C.M.Falsen, juge territorial en Norvège..."
+}

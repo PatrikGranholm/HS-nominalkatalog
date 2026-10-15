@@ -1,0 +1,16 @@
+{
+ "id": "06-0122",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](112,138,724,267) [B r a n t, Sebastian (1458-1521) ty. förf.]\n\n![text](108,322,893,440) Der Büchernarr. Svenska översättningar för Bokvännen\n\n![text](183,496,354,558) i: R 58:7"
+}

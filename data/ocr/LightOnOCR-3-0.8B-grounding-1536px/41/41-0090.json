@@ -1,0 +1,16 @@
+{
+ "id": "41-0090",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](762,37,992,106) I. b. 71 a.\n\n![text](28,198,688,259) S c h n o b e l , Johann Hermann\n\n![text](27,312,992,489) Brevis narratio chronologica, genealogica de... Nicolao Broembsen ... consule Lubecensium qui.. 1519 ... fuerunt. Orig. 4:0.\n\n![text](29,484,992,657) Anm. Bifogadt: \"Tabula progonologica\" de familia B- samt löst inlagdt en stamtafia öfver släkten B- skrifven af J- H- S."
+}

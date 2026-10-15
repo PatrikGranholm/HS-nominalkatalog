@@ -1,0 +1,16 @@
+{
+ "id": "11-0194",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](0,207,300,277) +Eginhard\n\n![text](35,381,257,444) Se: Einhard."
+}

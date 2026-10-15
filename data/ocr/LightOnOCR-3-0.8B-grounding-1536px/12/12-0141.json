@@ -1,0 +1,16 @@
+{
+ "id": "12-0141",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](68,125,441,192) Emterud (glasbruk)\n\n![text](72,251,907,381) Se: Ekström, L.E., Beskrifvning öfver Emteruds glasbruk. 1837. M 856"
+}

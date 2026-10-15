@@ -1,0 +1,16 @@
+{
+ "id": "21-0045",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](638,40,961,110) Vp 11e:1983/84:3a\n\n![text](66,154,331,214) I d l e , Eric\n\n![text](63,264,790,330) HAR NI SETT BUTLERN? (PASS THE BUTLER.)\n\n![text](64,326,455,387) Övers.: Per Lysander.\n\n![text](64,440,992,500) Päshäfte Stockholms Stadsteater spelåret 1983/84.\n\n![text](64,494,237,562) [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0497",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/497",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](603,19,962,88) efter A.247: Pistoia.\n\n![text](57,227,490,284) M a t t h i a s, magister\n\n![text](59,398,942,517) Exposicio super apocalipsim. Cod. 200 (D 300) i Biblioteca Forteguerri i Pistoia. - Fotostatkopia."
+}

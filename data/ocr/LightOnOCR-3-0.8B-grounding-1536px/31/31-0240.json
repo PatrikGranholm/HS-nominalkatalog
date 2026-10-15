@@ -1,0 +1,16 @@
+{
+ "id": "31-0240",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](29,181,535,241) Mettra, Louis-François\n\n![text](33,325,549,380) Se: Bulletins de Versailles.\n\n![text](548,377,718,434) Vu 28 a:1"
+}

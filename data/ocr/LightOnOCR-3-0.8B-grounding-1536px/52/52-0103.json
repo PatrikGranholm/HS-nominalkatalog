@@ -1,0 +1,16 @@
+{
+ "id": "52-0103",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](90,234,810,302) Zetterström, Hasse = Hans Harald\n\n![text](90,349,363,407) Den bästa boken.\n\n![text](140,464,890,583) Tryckmanus, Svenska Dagbladet, oktober 1923, i: Autografsamlingen.\n\n![page_number](690,818,864,897) COL 75"
+}

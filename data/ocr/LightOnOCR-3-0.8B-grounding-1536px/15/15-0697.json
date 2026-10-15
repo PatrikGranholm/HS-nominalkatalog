@@ -1,0 +1,16 @@
+{
+ "id": "15-0697",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/697",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](740,49,911,121) I b 20 e\n\n![text](27,157,898,229) Gottlieb, Björn (1896–1968), redaktör\n\n![text](24,271,967,403) Uppsalastudent på Gunnar Wennerbergs tid [Carl Fredrik Bergstedt]."
+}

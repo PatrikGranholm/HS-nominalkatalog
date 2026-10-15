@@ -1,0 +1,16 @@
+{
+ "id": "19-0609",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](37,174,351,235) Hirschau\n\n![text](38,281,876,409) Se: Trithemius, Joh.: Chronicon monasterii Hirssaugiensis. - = A. 910."
+}

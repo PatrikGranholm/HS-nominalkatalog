@@ -1,0 +1,16 @@
+{
+ "id": "15-0026",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](788,27,959,96) M. 85 a.\n\n![text](40,169,676,234) Gagner, Laurentius Petrus\n\n![text](37,279,961,461) De colonia Vermelandia. Diss. Resp. Johannes Magnus Malmstedt. Tr.Upsaliae 1819.- Ex. med handskriven svensk översättning. -"
+}

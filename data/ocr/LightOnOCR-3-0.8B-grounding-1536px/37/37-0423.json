@@ -1,0 +1,16 @@
+{
+ "id": "37-0423",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,254,344,317) R e l a t i o n\n\n![text](27,361,929,547) de ce qui est arrivé à Stockholm le 19 aout dernier, au 21 incl. (1772), tiré du Journal Encyclop. 4:0.\n\n![text](172,590,559,659) Engestr. B.II.2.37."
+}

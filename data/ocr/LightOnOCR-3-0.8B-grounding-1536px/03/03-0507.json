@@ -1,0 +1,16 @@
+{
+ "id": "03-0507",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](57,108,375,183) [ Bellman ]\n\n![text](51,258,959,337) Palmstedt, Carl, professor, 1785-1870\n\n![text](55,427,981,614) Kungl. Musikaliska akademiens protokoll 21/2 1862 (utdrag) rörande P:s föredrag om Bellman o. familjen Palmstedt,\n\n![text](568,604,871,700) i: Biographica. Bellman"
+}

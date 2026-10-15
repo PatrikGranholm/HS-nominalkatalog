@@ -1,0 +1,16 @@
+{
+ "id": "35-0305",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](767,27,933,94) F. i. l.\n\n![text](27,247,835,312) P e r i n g s k i ö l d , Johan Fredrik\n\n![text](29,362,894,481) Index Historico-Philologicus, Antiquitates nonnullas patrias concernens ...\n\n![image](464,831,537,949) page number 1 in a circle"
+}

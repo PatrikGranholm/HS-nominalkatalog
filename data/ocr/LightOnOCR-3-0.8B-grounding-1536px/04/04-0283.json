@@ -1,0 +1,16 @@
+{
+ "id": "04-0283",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](209,237,842,303) Bergshammars socken, Söderm.län.\n\n![text](209,344,579,412) F.h.6 avd.28. 106.\n\n![text](207,461,374,529) F.1.9:2.\n\n![text](207,573,494,644) F.1.5:5 bl.20.\n\n![text](206,682,494,757) F.1.5:6 bl.25."
+}

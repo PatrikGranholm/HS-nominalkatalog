@@ -1,0 +1,16 @@
+{
+ "id": "06-0981",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/981",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](724,10,966,79) A.987a (nr 32)\n\n![text](41,244,303,309) Bång, Petrus\n\n![text](775,234,964,306) (1633-1696)\n\n![text](42,413,984,601) Observata ad novum catechismum holmensem [1686] propterea, quae desiderantur in textu ... suo jure moventur quoque sequentia."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0624",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](54,101,860,179) [ E k e l u n d , Otto Vilhelm (1880-1949) ]\n\n![text](54,222,731,287) Norrel, Anders (1875-1949), ingenjör\n\n![text](55,327,765,401) Samtal med Vilhelm Ekelund [1929-1934]\n\n![text](112,448,859,517) i: L 59:18:55, 60, 84, 99, 100, 131, 132"
+}

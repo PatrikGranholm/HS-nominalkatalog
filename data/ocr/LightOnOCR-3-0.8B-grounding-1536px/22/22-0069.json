@@ -1,0 +1,16 @@
+{
+ "id": "22-0069",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](54,74,486,140) Jurisdiktion\n\n![text](55,188,314,248) 1500-talet ff.\n\n![text](52,294,516,366) Ahnlund, Nils, excerpter.\n\n![text](108,411,280,476) i: L 69:3"
+}

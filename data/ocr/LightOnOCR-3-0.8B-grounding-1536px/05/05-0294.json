@@ -1,0 +1,16 @@
+{
+ "id": "05-0294",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/294",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](135,147,839,275) [ B l a k e, William (1700-1800 talet) Eng. förf. ]\n\n![text](132,441,805,566) E k, Emy. Excerpter och anteckningar i: L 147:17"
+}

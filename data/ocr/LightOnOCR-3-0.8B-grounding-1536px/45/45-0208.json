@@ -1,0 +1,16 @@
+{
+ "id": "45-0208",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](686,51,964,117) SgKB 96/116:1 pf\n\n![text](42,134,504,196) S t r i n d b e r g, August\n\n![text](44,252,312,303) Gamla Stockholm.\n\n![text](43,337,837,397) Tryck-ms till början av kap. \"Barn och ungdom\".\n\n![text](46,423,229,476) 1 blad fol.\n\n![page_number](701,804,874,884) 90Z 54"
+}

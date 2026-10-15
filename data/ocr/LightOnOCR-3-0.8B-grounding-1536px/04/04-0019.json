@@ -1,0 +1,16 @@
+{
+ "id": "04-0019",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](755,12,955,83) $\\mathcal{L}: \\mathcal{M}.37:2.$\n\n![text](42,220,272,287) Berg, J\n\n![text](42,328,916,516) Berättelse om det arbete, som är gjordt på Gambla Calmars rasering...1762. Afskrift. - 4:0.3 s."
+}

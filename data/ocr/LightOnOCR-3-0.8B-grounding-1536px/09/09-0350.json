@@ -1,0 +1,16 @@
+{
+ "id": "09-0350",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](55,224,957,292) [ D a l m a n, Carl, vice häradshövding (1808-1838) ]\n\n![text](57,402,666,461) Schönbeck, H. O., Anteckningar om D.\n\n![text](274,513,700,579) I: I. 68:2, bl. 315-316."
+}

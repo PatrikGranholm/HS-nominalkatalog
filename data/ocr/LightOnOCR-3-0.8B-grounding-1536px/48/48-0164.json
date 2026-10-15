@@ -1,0 +1,16 @@
+{
+ "id": "48-0164",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](779,10,946,102) A. 108.\n\n![text](25,247,216,314) Tröst\n\n![text](25,357,331,431) Själinna Tröst.\n\n![text](700,803,872,887) 48 163"
+}

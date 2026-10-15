@@ -1,0 +1,16 @@
+{
+ "id": "48-0090",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,235,783,311) Troilius, Jacob (antecknare)\n\n![text](27,355,999,472) Se: Bromell, M., Praelectiones privatae in regnum minerale. 1713. X. 601.\n\n![page_number](699,803,872,887) 680 87"
+}

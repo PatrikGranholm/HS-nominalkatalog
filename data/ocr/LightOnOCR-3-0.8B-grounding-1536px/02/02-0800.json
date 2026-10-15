@@ -1,0 +1,16 @@
+{
+ "id": "02-0800",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/800",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](916,0,964,64) 1.\n\n![text](60,113,992,282) A t t e r b o m, Per Daniel Amadeus (1790-1855) prof. i logik, metafysik o. estetil, skald, litteraturhistoriker\n\n![title](61,346,253,397) Reseminnen\n\n![text](59,396,881,799) A Tryckmanuskript till Poetisk kalender 1820 II Till Schelling (s 107-111) 2 bl. 8:0 IV Italia (s 114) 1 bl.8:0 V Byströms Juno (115-118) 1 bl. 8:0 VIII På bergshöjden vid Olebano (s. 126-130) 2 bl. 8:0 X Besöket i Sorrento (s. 133-144) 5 bl. 8:0\n\n![image](466,816,537,931) black circular stamp with vertical white stripe"
+}

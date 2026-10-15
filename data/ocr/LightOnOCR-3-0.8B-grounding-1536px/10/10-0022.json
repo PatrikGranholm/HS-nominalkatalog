@@ -1,0 +1,16 @@
+{
+ "id": "10-0022",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](37,177,353,249) Dietetik\n\n![text](38,296,938,419) De conservanda valetudine, Liber Scholae Sallernitanae.1641. - 4:0.\n\n![text](181,468,587,534) = Engestr. C.XI.1.7."
+}

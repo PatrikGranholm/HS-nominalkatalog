@@ -1,0 +1,16 @@
+{
+ "id": "28-0032",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](779,12,950,102) I. L. 6.\n\n![text](25,239,999,440) [L i c h t o n , Robert (1631-92) Grefve, Generallojtn.] Grefve Lichtons personalier 1692. Afskr. 8:o."
+}

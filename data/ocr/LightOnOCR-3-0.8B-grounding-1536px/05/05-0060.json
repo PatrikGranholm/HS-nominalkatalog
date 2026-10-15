@@ -1,0 +1,16 @@
+{
+ "id": "05-0060",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](46,168,440,236) B i e l k e , Thure\n\n![text](48,282,942,407) Se: Recept, Tvenne, från slutet af 1500-talet. X. 27."
+}

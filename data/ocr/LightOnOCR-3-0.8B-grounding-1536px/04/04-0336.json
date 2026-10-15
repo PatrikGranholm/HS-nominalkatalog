@@ -1,0 +1,16 @@
+{
+ "id": "04-0336",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](40,179,398,254) Bergström\n\n![text](40,294,964,488) Underdålig berättelse över nya dockebygnaden [i Carlscrona] från dess början intill... [1812]. - Orig. 4:0, 4 sid.\n\n![text](244,528,735,606) = Rålamb. s. 4:0, 173 a."
+}

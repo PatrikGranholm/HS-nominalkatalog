@@ -1,0 +1,16 @@
+{
+ "id": "45-0067",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/67",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](591,25,896,95) Vp 11e:1969/70:5\n\n![text](54,108,580,173) S t r i n d b e r g , August\n\n![text](54,219,778,284) Se: Dürrenmatt, Friedrich. Dödsfichten.\n\n![page_number](700,803,873,883) 990 54"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0075",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](638,51,900,109) Cod. orient. 1\n\n![text](57,209,824,334) Maimonides, Moses (1135-1204) judisk filosof\n\n![text](57,387,990,507) Mischneh Torah eller Jad Chazakah, bok 6-14. Handskrift från ca. 1300. Perg. fol.\n\n![text](116,557,469,625) Även MfH 286 (neg.)"
+}

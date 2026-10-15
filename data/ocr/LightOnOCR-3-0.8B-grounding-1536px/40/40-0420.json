@@ -1,0 +1,16 @@
+{
+ "id": "40-0420",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.98,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](775,31,962,96) F. e. 21.\n\n![text](27,251,664,314) S c h a n t z , Carl Ludvig von\n\n![text](26,364,968,549) Den en rund tid uhr wägen lagde gamble swenske runstafwen utur glömskans mörker upletad och i ljuset framletad. 4:0.\n\n![text](88,537,947,664) Sammanb.med: Elvius, P., En kort underwisning om run- eller primstafven."
+}

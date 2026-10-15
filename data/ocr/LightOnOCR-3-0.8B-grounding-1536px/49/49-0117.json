@@ -1,0 +1,16 @@
+{
+ "id": "49-0117",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](679,39,801,114) Vp 290\n\n![text](51,148,503,214) Wahlberg, Gideon\n\n![text](52,263,810,327) SKJAERGAARDSFLØRT. Omarb.: Bias Bernhoft.\n\n![text](51,434,887,506) Pjäshäfte Riksteatret i Oslo. 1992. [Duplic.]\n\n![text](692,804,864,881) SL 67"
+}

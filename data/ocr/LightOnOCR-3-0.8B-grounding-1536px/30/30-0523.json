@@ -1,0 +1,16 @@
+{
+ "id": "30-0523",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/523",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](761,53,936,119) L 96:29:3\n\n![text](40,130,912,202) [Mauriac, François (1885-1970)] fr. förf.\n\n![text](56,257,357,314) Siwertz, Sigfrid\n\n![text](55,343,538,398) Essay om François Mauriac.\n\n![text](55,456,394,511) Manuskript 72 blad"
+}

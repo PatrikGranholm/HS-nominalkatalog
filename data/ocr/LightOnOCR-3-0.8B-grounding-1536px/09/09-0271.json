@@ -1,0 +1,16 @@
+{
+ "id": "09-0271",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](657,18,905,88) i: D. 1020.\n\n![text](44,148,824,219) Dalberg, N [läkare, bergsråd]\n\n![text](44,264,946,494) Anteckningar om Gustaf III. Avskrift efter originalet i Linköpings stifts- och landsbibliotek av friherre G. Peyron 1928. - 21 bl. 4:0."
+}

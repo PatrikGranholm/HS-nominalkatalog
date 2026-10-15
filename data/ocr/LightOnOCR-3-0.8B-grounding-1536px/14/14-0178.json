@@ -1,0 +1,16 @@
+{
+ "id": "14-0178",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](29,206,407,285) [Fredrik I]\n\n![text](31,324,931,452) Oförgripeligit betänkiande [ang. Fredrik I:s kandidatur till Sveriges krona].\n\n![text](153,493,701,568) Engestr. B.II.2.18.(nr 98)."
+}

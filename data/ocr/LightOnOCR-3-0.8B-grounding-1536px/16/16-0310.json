@@ -1,0 +1,16 @@
+{
+ "id": "16-0310",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](753,6,981,74) i: M. 37:2.\n\n![text](41,170,387,239) Gräsnäs.\n\n![text](40,287,959,411) Gräsnäs slott och dess sagor. Undert. F.L.B. Afskr. - 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0110",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](50,135,942,246) Berggren, Jacob (1790-1868) legations- predikant, prost, reseskildrare\n\n![text](53,304,740,361) Autograf med arabiskt tänkespråk 1848\n\n![text](109,419,388,475) i: Autografsaml"
+}

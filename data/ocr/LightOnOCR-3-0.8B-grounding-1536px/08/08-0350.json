@@ -1,0 +1,16 @@
+{
+ "id": "08-0350",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](41,155,779,220) Corvinus, M. Valerius Messala\n\n![text](38,264,999,391) En liten uppsats om Augustus släkt...tillskriven C-.\n\n![text](98,379,924,498) Se: Melander, S.E.: Övers. ...av romerska författare. Vol. 37. = Vö. 16:37."
+}

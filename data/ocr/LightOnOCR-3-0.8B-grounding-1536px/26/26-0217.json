@@ -1,0 +1,16 @@
+{
+ "id": "26-0217",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](33,51,152,111) Dikter\n\n![text](35,122,875,244) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](33,351,934,534) Svanholm, N., Soligstig är full av under... (Pär Lagerkvist) ur: Genius. 1937. [Tonsatt av] Nat. Svanholm. 30.2.1966.\n\n![text](222,647,432,707) i: L 120:99"
+}

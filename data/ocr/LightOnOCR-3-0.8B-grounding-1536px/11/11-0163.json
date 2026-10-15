@@ -1,0 +1,16 @@
+{
+ "id": "11-0163",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header_image](701,33,901,135) stamp \"J.e. 2 h\"\n\n![text](35,197,264,267) E e k, Carl\n\n![text](37,368,998,548) Ephemēris in qua qua singulis diebus præcipua didici notantur ne oblivioni tradantur. Incepta ad 9 julii anno 1694 a Carolo Eek. 1 vol., 8:o.\n\n![footer](38,857,174,971) 1940/28"
+}

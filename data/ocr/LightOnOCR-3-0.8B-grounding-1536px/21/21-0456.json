@@ -1,0 +1,16 @@
+{
+ "id": "21-0456",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![list](12,209,974,337)\n+ Johannes Arnulphi prokurator i S:t Germain i Auxerre 1401\n\n![text](68,384,918,448) Se: Auxerre: Saint Germain, Blad ur räkenskapsbok."
+}

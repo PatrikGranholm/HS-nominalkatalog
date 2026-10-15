@@ -1,0 +1,16 @@
+{
+ "id": "36-0164",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![page_number](857,82,944,148) Va 2\n\n![text](98,122,292,193) Plato,\n\n![text](100,202,457,279) Epistolae Platonis.\n\n![text](101,271,919,390) Se: Aristoteles, Aristotelis Ethicorum Libri X etc."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0512",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](820,15,969,99) x. 274.\n\n![text](25,241,394,310) Wiborgh, J.\n\n![text](26,357,999,590) Reseberättelse öfver en med statsunderstöd 1879 företagen resa för studerande af anrikning, blysmältningsprocesser samt silfrets metallurgi i allmänhet. Fol.\n\n![text](703,803,875,878) LLS 05"
+}

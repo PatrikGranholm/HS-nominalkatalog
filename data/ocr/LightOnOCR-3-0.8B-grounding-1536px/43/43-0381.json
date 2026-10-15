@@ -1,0 +1,16 @@
+{
+ "id": "43-0381",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/381",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,254,712,322) Spelviks socken, Söderm.län.\n\n![text](161,361,531,434) F.h.6. avd.24,106.\n\n![text](162,477,329,545) F.1.9:2.\n\n![page_number](712,798,883,874) 43 380"
+}

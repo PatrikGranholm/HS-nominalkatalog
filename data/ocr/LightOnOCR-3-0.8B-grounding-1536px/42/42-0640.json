@@ -1,0 +1,16 @@
+{
+ "id": "42-0640",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,239,966,367) S k y t t e , Carl Gustaf (1725-99), General-major.\n\n![text](25,357,993,480) Dagbok öfver H.K.H. Prints Carls resa til Achen ... 1770. Orig. 4:o.\n\n![text](230,518,640,591) Rålamb. 4:o N:o 169."
+}

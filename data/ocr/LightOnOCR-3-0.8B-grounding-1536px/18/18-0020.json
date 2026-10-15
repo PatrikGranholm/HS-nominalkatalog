@@ -1,0 +1,16 @@
+{
+ "id": "18-0020",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](22,224,870,292) Hálfdanar saga Brönufostra\n\n![text](22,337,781,411) Halfdan Branufostres saga [i utdrag].\n\n![text](187,452,761,525) Engestr. B.III.1.19.(nr 13)."
+}

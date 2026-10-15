@@ -1,0 +1,16 @@
+{
+ "id": "20-0647",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/647",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,178,635,247) Händel, Georg Friedrich\n\n![text](37,292,916,411) Se: \"Acis, Galatea och Polyfem\", pastoral.- = S. 158."
+}

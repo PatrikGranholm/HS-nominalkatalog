@@ -1,0 +1,16 @@
+{
+ "id": "31-0244",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](61,127,711,195) [M e u r m a n, Gustaf, livdrabant]\n\n![text](59,233,859,302) Dohna, Carl August (1691-1744) generalmajor\n\n![text](60,354,914,413) Resepass för livdrabanten Gustaf Meurman, 1742\n\n![text](118,468,414,524) i: Autografsaml."
+}

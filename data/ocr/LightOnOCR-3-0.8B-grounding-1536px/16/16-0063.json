@@ -1,0 +1,16 @@
+{
+ "id": "16-0063",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](756,12,904,76) Vp 173 b\n\n![text](66,67,850,132) [ Grandval, Charles Francois Ragot de ]\n\n![text](77,241,664,297) Messalina. Knull Tragedie i En Akt\n\n![text](76,642,287,699) Acc. 1994/66"
+}

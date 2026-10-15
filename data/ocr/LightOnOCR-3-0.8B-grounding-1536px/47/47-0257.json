@@ -1,0 +1,16 @@
+{
+ "id": "47-0257",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,250,425,322) Theophilus\n\n![text](25,354,744,436) Se blad 78 r - blad 94 r i Vu. 73.\n\n![text](38,651,394,787) Även MfH 141 (pos.) \" 142 (neg.)\n\n![text](703,799,879,879) 952 Lb"
+}

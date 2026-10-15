@@ -1,0 +1,16 @@
+{
+ "id": "22-0419",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](51,183,548,251) Carl X Gustaf\n\n![text](51,294,950,502) Se: [ Reductionskollegium ], Konungens preliminaireinstruction ... 1655. - = Engestr. C.VII.1.29."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0609",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](68,125,485,203) [von Essen, Siri]\n\n![text](69,248,319,312) Bouppteckning\n\n![text](161,329,555,397) i: SgKB: SMIRNOFF, 3."
+}

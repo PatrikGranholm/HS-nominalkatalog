@@ -1,0 +1,16 @@
+{
+ "id": "45-0816",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/816",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](656,33,826,96) L 95:2:31\n\n![text](41,144,751,264) S u d e r m a n n, Hermann (1857-1928) ty. författare\n\n![text](42,307,398,379) Åtrå. Sthlm 1928.\n\n![text](41,433,924,492) Med ded.från Harry Martinson till Moa Martinson\n\n![text](702,807,874,880) CL8 Sb"
+}

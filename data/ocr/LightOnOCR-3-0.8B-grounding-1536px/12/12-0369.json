@@ -1,0 +1,16 @@
+{
+ "id": "12-0369",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](733,31,892,92) F d 10 d\n\n![text](50,121,297,180) E n s, Gaspar\n\n![text](51,231,999,289) Nucleus historico-politicus ... Coloniae 1625. 12:0\n\n![text](51,376,625,431) Har tillhört Georg Stiernhielm."
+}

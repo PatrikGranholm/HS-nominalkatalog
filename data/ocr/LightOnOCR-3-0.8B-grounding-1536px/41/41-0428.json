@@ -1,0 +1,16 @@
+{
+ "id": "41-0428",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](36,147,413,204) Seeman, Kenneth\n\n![text](757,135,855,214) (USA)\n\n![text](35,284,594,353) The girl who ate soap. (4 bl.)\n\n![text](146,433,394,492) i: L 120:98:3"
+}

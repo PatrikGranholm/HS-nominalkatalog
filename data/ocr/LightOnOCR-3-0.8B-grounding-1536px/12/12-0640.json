@@ -1,0 +1,16 @@
+{
+ "id": "12-0640",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](148,203,314,266) Estland.\n\n![text](148,316,557,379) Om Svenskbygder m.m.\n\n![text](148,427,496,491) F.b.9. sid.19-21."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0499",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![list](3,194,405,277)\n+ Moberg, Vilhelm\n\n![text](55,374,514,445) Se: Försvarsuppropet 1939.\n\n![text](496,330,583,394) D.1152."
+}

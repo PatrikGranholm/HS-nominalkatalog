@@ -1,0 +1,16 @@
+{
+ "id": "05-0661",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/661",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](733,49,883,120) X. 512.\n\n![text](40,164,416,229) B o n d e , Gustaf\n\n![text](42,279,879,402) Betraktelser öfver Guds under i naturen. - Afskrift från 1700-talet. - Tv.-8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0031",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](766,11,914,77) X. 392.\n\n![text](37,204,635,271) Hoffw en i u s , Gabriel\n\n![text](38,318,939,500) Iakttagelser rörande trädgårds-skötsel m.m. gjorda under en resa i Frankrike och Holland 1673 och 1674. Samtida avskr. - Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0455",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,247,500,317) Lindh, Nils Magnus\n\n![text](27,361,966,488) Se: Lindh, J.P., Brev till N-M-L- 1798-1817. Ep. L. 18: 1-8."
+}

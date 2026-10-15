@@ -1,0 +1,16 @@
+{
+ "id": "20-0731",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,172,599,247) Höijers, Anna Owena\n\n![text](40,290,348,360) Se: Hoyers, A. O."
+}

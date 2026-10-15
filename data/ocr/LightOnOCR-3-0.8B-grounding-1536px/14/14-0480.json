@@ -1,0 +1,16 @@
+{
+ "id": "14-0480",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](24,137,767,199) F r ö l i c h, David (1682–1748) överste\n\n![text](27,242,987,474) Anhållan om resepass f:ör sig, hustrun Elisabet Pahl, jungfru Brita Buuth, jungfru Susanna Åberg, kocken Johan Menlös, drängarna Nils Åberg, Johan Söderbäck och Zachris Högstenius, 1744\n\n![text](83,533,378,587) i: Autografsaml."
+}

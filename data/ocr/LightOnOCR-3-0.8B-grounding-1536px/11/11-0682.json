@@ -1,0 +1,16 @@
+{
+ "id": "11-0682",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/682",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](774,17,983,99) * D. 1009.\n\n![text](44,172,622,240) Ekman, Carl Christopher\n\n![text](46,287,742,355) Dagbok under 1789 åhrs campagne. -"
+}

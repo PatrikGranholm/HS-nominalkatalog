@@ -1,0 +1,16 @@
+{
+ "id": "14-0124",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](800,27,966,98) I.f. 18.\n\n![text](48,161,748,234) F r e d e n h e i m , Carl Fredrik\n\n![text](48,277,946,466) Lefverne 1748-79; - Sjelfbiografi 1748-87; - C. F. F-s Boksamling. ( Allt egenhändigt). - Fol."
+}

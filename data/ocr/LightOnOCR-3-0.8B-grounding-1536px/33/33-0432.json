@@ -1,0 +1,16 @@
+{
+ "id": "33-0432",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,247,1000,364) Nykterhetsällskapet, Svenska.\n\n![text](29,364,1000,484) Se: Sällskapet för nykterhet och folkuppfostran, Svenska."
+}

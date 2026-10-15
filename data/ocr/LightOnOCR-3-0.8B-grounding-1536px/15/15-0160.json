@@ -1,0 +1,16 @@
+{
+ "id": "15-0160",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,148,962,272) [Gawell - Blumenthal, Ida Albertina] (1869-1953) förf:a\n\n![text](37,324,964,448) Se: Hesselgren, K., Tal (konc.) vid Delsbostintans [Ida Gawell-Blumenthal] 75-årsdag 4/11 1944.\n\n![text](774,528,909,591) L 55:13"
+}

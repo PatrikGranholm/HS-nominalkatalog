@@ -1,0 +1,16 @@
+{
+ "id": "11-0216",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](40,161,837,292) [Ehrenborg, Wilhelmina, f. Douglas] (1753-1839)\n\n![text](38,347,446,407) Ekonomiska handlingar.\n\n![text](94,461,357,521) i: L 70:52:3:2"
+}

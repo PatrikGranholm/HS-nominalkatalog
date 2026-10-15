@@ -1,0 +1,16 @@
+{
+ "id": "22-0612",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](38,210,348,287) [ Carl XV ]\n\n![text](38,318,942,629) Se: Sohlman, A.: Bref från \"en högtstående svensk man\" till A. Sohlman med anledning af en i Aftonbladet införd artikel om dåvarande kronprinsen Carl, sedermera Carl XV. - = * D. 1096.\n\n![image](462,829,535,948) black circle with vertical white line"
+}

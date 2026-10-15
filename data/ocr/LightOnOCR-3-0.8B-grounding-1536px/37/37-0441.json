@@ -1,0 +1,16 @@
+{
+ "id": "37-0441",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,244,688,311) Renatus, Flavius Vegetius\n\n![text](29,358,498,421) Liber 2 de re militari.\n\n![text](90,471,523,537) i: Cicero, De legibus\n\n![text](822,463,948,534) Va 12."
+}

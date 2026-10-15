@@ -1,0 +1,16 @@
+{
+ "id": "26-0317",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](52,91,487,157) Lagstiftning\n\n![text](54,204,241,264) Komittéer.\n\n![text](53,321,515,383) Ahnlund, Nils, excerpter.\n\n![text](110,434,297,498) i: L 69:97"
+}

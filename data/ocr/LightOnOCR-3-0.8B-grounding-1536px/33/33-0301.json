@@ -1,0 +1,16 @@
+{
+ "id": "33-0301",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,106,646,231) Norrel, Anders (1875-1949) ingenjör\n\n![text](51,272,758,346) Samtal med Vilhelm Ekelund [1929-1934]\n\n![text](106,391,850,460) i: L 59:18:55, 60, 84, 99, 100, 131, 132"
+}

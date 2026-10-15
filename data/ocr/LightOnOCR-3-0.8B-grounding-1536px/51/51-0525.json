@@ -1,0 +1,16 @@
+{
+ "id": "51-0525",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](744,82,846,147) U 398\n\n![text](58,184,845,251) Västerås Gymnasiebiblioteks katalog\n\n![text](59,306,918,477) Norberg, Olof, katalog över Västerås Gymnasiebibliotek c. 1732. Xeroxkopia efter original i Västerås SLB 1968.\n\n![text](701,801,873,872) 51 524"
+}

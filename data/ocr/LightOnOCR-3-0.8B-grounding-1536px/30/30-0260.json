@@ -1,0 +1,16 @@
+{
+ "id": "30-0260",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](779,23,947,102) Vf. 149.\n\n![text](25,247,988,492) Manderström, Christoffer Rutger Ludvig Koncept till diverse tal och uppsatser. Fol. 1 pf."
+}

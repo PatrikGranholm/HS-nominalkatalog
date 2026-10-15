@@ -1,0 +1,16 @@
+{
+ "id": "27-0207",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](803,32,950,101) A. 121.\n\n![text](24,254,344,324) L e g e n d e r\n\n![text](27,364,827,440) Fragment. Perg. och papper. 4 bl. 8:o."
+}

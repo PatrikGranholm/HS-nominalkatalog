@@ -1,0 +1,16 @@
+{
+ "id": "32-0512",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](800,25,948,96) A. 190.\n\n![text](29,247,950,312) Nicolaus von Dinkelsbühl\n\n![text](31,357,999,484) Tysk evangeliepostilla. Handskrift från 1400-talet. Papper 1 vol. folio.\n\n![text](40,531,393,598) Även MfH 409 (neg.)"
+}

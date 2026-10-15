@@ -1,0 +1,16 @@
+{
+ "id": "22-0121",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](29,124,935,187) Järner, Väinö Vilhelm (1910- fi. förf.\n\n![text](27,233,546,300) Fotlös [dikter]. Med missiv.\n\n![text](63,354,712,414) = Erik Lindegrens papper L 105:1001"
+}

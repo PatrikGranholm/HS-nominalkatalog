@@ -1,0 +1,16 @@
+{
+ "id": "09-0728",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/728",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,229,805,306) [Delaware-jubiléet 1938]\n\n![text](46,381,999,444) Se: Collijn, I., Isak Collijns efterlämnade papper.\n\n![text](746,489,975,553) U 387:50:1-3"
+}

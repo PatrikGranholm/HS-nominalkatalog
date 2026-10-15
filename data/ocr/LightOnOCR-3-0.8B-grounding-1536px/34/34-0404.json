@@ -1,0 +1,16 @@
+{
+ "id": "34-0404",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,247,897,312) Oxenstierna, Gabriel Gustafsson\n\n![text](27,357,977,542) Se: Bielke, N., Överenskommelse ang. arvs- och sätesgårdar sept. 1617 mellan N- B- d.y. och G- G- O-. Engestr. B.I.1.1.(N:o 56)."
+}

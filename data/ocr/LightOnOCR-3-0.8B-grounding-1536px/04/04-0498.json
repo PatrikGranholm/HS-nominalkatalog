@@ -1,0 +1,16 @@
+{
+ "id": "04-0498",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](62,122,274,182) Besvär\n\n![text](64,232,268,289) Alla stånd.\n\n![text](64,348,524,407) Ahnlund, Nils, excerpter.\n\n![text](120,458,311,524) i: L 69:94"
+}

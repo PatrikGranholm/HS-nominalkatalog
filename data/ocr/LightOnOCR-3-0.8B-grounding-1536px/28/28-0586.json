@@ -1,0 +1,16 @@
+{
+ "id": "28-0586",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/586",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,248,968,327) Linköpings stifts herdaminne.\n\n![text](27,358,974,491) Se: Håhl, J. I., Register (på hustrur) till Linköpings stifts herdaminne. I.41 a:2."
+}

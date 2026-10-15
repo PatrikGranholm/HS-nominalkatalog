@@ -1,0 +1,16 @@
+{
+ "id": "09-0198",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](89,145,740,212) Dahlgren, Lotten (1851-1934)\n\n![text](90,286,740,352) Geijers hustru (tr.; med ändringar)\n\n![text](276,464,449,522) i: L 50:8"
+}

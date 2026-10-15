@@ -1,0 +1,16 @@
+{
+ "id": "20-0401",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](92,90,500,145) Hund, Daniel Hansson\n\n![text](93,201,500,255) Sköldebrev 27/3 1590\n\n![text](92,312,724,374) i: Sköldebrevssamlingen, skåp 1"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0441",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.99,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](11,188,635,261) + [Erik den helige]\n\n![text](66,364,998,500) Se: Israel Erlandi, Vita et miraculi S. Erici (Cod. Vat.). *efter A. 247: Vatikanen."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0417",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,29,940,101) D. 386.\n\n![text](40,172,477,241) H a g e l b e r g , C\n\n![text](40,287,983,406) Extracta et momenta praecipua historica varia- rum literarum in membrana.- Orig. Fol."
+}

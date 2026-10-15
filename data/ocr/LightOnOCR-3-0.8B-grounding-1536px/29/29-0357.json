@@ -1,0 +1,16 @@
+{
+ "id": "29-0357",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,137,537,193) Lundkvist, Artur\n\n![text](42,244,864,306) Dikter övers. till tyska av Nelly Sachs\n\n![text](107,361,598,416) i: NS 1970/107:11 Edfelt"
+}

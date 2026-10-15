@@ -1,0 +1,16 @@
+{
+ "id": "24-0453",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](807,58,930,125) D. 680\n\n![text](88,135,683,206) [Kristina sv. drottning]\n\n![text](87,257,977,432) Avskrifter ur handlingar förvarade i magistratsarkivet och i Kyrkan ad Corpus Domini i Pesaro. Le memorie publique ... di Pesaro."
+}

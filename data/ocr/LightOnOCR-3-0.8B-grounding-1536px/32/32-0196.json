@@ -1,0 +1,16 @@
+{
+ "id": "32-0196",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](103,142,775,261) M ö h l e n b r o c k, Sigurd (1916- )  \nchefsbibl:ie\n\n![text](108,317,479,375) \"Det bör observeras\"\n\n![text](214,441,385,506) i: R 58:7"
+}

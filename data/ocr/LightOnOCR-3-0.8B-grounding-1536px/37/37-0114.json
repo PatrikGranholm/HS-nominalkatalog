@@ -1,0 +1,16 @@
+{
+ "id": "37-0114",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,19,951,109) M. 143.\n\n![text](24,227,994,324) Qvist, Lars L$^n$ ( Landssekreterare)\n\n![text](24,362,999,490) Berättelse om Torneå lappmarcker ... 1755. Orig. Fol."
+}

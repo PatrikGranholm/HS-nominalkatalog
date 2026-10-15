@@ -1,0 +1,16 @@
+{
+ "id": "23-0391",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,242,424,307) Kiromantik\n\n![text](26,348,605,427) Collegium chiromanticum. 4:0\n\n![text](231,471,742,539) Engestr. saml. C.IV.I.20."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0150",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](32,84,294,147) Domäner,\n\n![text](33,198,442,257) Nutida, och egendomar.\n\n![text](33,311,496,373) Ahnlund, Nils, excerpter.\n\n![text](88,427,277,488) i: L 69:39"
+}

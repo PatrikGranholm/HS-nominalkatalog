@@ -1,0 +1,16 @@
+{
+ "id": "11-0012",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](18,146,999,267) E c k e r m a n n, Wulff Carl Fredrik von (1860-1903) löjtn.\n\n![text](19,350,999,464) Poetiska försök mer eller mindre misslyckade af Aqui- la Nigra alias Major Larsson. W. v. Eckermann.\n\n![text](184,549,522,607) i: Ep. E 18:16:1-2"
+}

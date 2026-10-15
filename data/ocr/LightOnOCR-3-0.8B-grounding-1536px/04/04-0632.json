@@ -1,0 +1,16 @@
+{
+ "id": "04-0632",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/632",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](714,22,981,94) i: Vt. 128:1.\n\n![text](41,182,679,254) Billman, Jonas, kapten\n\n![text](44,294,737,364) Verser vid hans bår 1743. - Fol."
+}

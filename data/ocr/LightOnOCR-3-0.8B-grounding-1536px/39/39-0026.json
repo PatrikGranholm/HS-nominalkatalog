@@ -1,0 +1,16 @@
+{
+ "id": "39-0026",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](777,23,969,99) F. e. 16.\n\n![text](24,240,708,319) Rudbeck, Olof [den gamle]\n\n![text](28,369,272,431) Collectanea."
+}

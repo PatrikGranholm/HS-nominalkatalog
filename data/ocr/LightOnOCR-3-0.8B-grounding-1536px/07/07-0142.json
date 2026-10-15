@@ -1,0 +1,16 @@
+{
+ "id": "07-0142",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](769,33,917,92) L 33:11\n\n![text](16,116,915,192) [C a r l a n d e r, Carl Magnus (1837–1911)]\n\n![text](12,230,958,352) Förteckning öfver C.M. Carlanders efterlämnade böcker. 1 vol. 8:o\n\n![text](61,744,205,807) 1963/22"
+}

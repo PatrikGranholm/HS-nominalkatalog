@@ -1,0 +1,16 @@
+{
+ "id": "40-0106",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,117,881,229) S a l a n, Magnus (1661-1725) assessor, adlad Bjelkenhjelm\n\n![text](46,286,492,345) Se: Bjelkenhjelm, Magnus"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0357",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](816,16,962,87) I.å. 7.\n\n![text](40,177,639,242) Dalman, Vilhelm Fredrik\n\n![text](40,292,941,527) Acta biographica; Uppsatser och Tidningsartiklar; Förteckning över de till K.Kammarkollegium af D- överlämnade handlingar. - Fol."
+}

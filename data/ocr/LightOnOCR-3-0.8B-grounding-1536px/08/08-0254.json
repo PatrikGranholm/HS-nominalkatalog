@@ -1,0 +1,16 @@
+{
+ "id": "08-0254",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,150,574,218) Colling, Lars Johan\n\n![text](38,262,999,447) Se: Ehrenstråle, D.Nehrman och Colling, L. J., Förklaring öfwer terminicis technicis juris prudentiae. - B.352 g."
+}

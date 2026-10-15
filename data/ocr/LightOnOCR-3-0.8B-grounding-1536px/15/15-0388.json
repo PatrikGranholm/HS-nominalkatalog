@@ -1,0 +1,16 @@
+{
+ "id": "15-0388",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](28,27,281,122) GEORGIOUS\n\n![header](690,15,951,167) Cod. orient. 104.\n\n![text](46,214,298,288) Georg, S\n\n![text](42,384,998,514) Hymn till S. Georg (Giorgis). Etiopisk. 1 vol., 12:0,\n\n![text](40,830,206,916) 1943/22."
+}

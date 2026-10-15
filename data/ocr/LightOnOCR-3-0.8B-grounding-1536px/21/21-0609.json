@@ -1,0 +1,16 @@
+{
+ "id": "21-0609",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](790,22,939,94) Vu. 81.\n\n![text](42,174,413,239) Jonas, Justus\n\n![text](40,289,961,465) Himnus Aurelij Prudentij de Resurrectione mor- tuorum germanico rythmo versus per J... 1539. 1 Vol. 4:0."
+}

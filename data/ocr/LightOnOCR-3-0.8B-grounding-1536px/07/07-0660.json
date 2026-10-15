@@ -1,0 +1,16 @@
+{
+ "id": "07-0660",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/660",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](694,47,940,116) i: Vt.128:1.\n\n![text](40,155,494,222) C e r v i n , släkten\n\n![text](39,269,798,337) Verser till medlemmar af släkten C- . -"
+}

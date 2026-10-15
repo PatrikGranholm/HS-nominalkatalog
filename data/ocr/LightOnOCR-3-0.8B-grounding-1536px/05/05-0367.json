@@ -1,0 +1,16 @@
+{
+ "id": "05-0367",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/367",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](33,117,279,172) B l o d b a d\n\n![text](34,230,677,283) Stockholms blodbad och tillhörande.\n\n![text](33,344,494,401) Ahnlund, Nils, excerpter.\n\n![text](88,457,277,517) i: L 69:38"
+}

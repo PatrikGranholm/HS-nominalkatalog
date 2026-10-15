@@ -1,0 +1,16 @@
+{
+ "id": "06-0444",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](724,21,948,96) i: * D. 944\n\n![text](40,188,898,317) B r i a n t , sekreterare i en riksdags deputation 1761.\n\n![text](41,361,898,481) Skrift rörande botemedel til vexelcoursen. - 36 bl."
+}

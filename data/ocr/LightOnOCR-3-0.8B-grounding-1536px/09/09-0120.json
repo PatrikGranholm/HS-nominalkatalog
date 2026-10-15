@@ -1,0 +1,16 @@
+{
+ "id": "09-0120",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](740,44,936,111) M 171 a 26\n\n![text](96,193,857,314) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](99,369,970,439) Biographica (betyg, fullmakter, kallelser etc.)"
+}

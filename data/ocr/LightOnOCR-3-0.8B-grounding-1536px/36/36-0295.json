@@ -1,0 +1,16 @@
+{
+ "id": "36-0295",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](687,22,953,103) *D. 883: 1-2.\n\n![text](26,252,398,314) Polhem, Chr.\n\n![text](26,364,957,487) Uppsatser i politik, riksdagsfrågor m.m. från frihetstidens första årtionden. Egenhändigt."
+}

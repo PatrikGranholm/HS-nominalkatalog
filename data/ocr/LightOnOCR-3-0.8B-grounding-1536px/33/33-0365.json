@@ -1,0 +1,16 @@
+{
+ "id": "33-0365",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](801,82,968,154) Vp. 137.\n\n![text](26,247,990,316) N u m e r s , Hedvig Konstantia Fredrika f. Ehrenstam\n\n![text](27,359,950,482) I himmelen och på jorden. Lustspel med sång i 2 akter. Svensk original. Fol. 54 s."
+}

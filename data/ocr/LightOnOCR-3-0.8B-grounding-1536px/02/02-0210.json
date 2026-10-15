@@ -1,0 +1,16 @@
+{
+ "id": "02-0210",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](48,92,297,148) Annaler\n\n![header](788,83,910,150) D. 963\n\n![text](48,196,959,318) Konung Gustaf den tredjes annaler ifrån åhr 1771 till 1790."
+}

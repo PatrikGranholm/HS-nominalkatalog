@@ -1,0 +1,16 @@
+{
+ "id": "51-0560",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](148,309,662,383) Västra Ryd. (Svedjesta)\n\n![text](148,429,477,498) Om kyrkans ägor.\n\n![text](146,538,516,617) F.b.3. Bl.174–175.\n\n![text](696,801,868,875) 699 LS"
+}

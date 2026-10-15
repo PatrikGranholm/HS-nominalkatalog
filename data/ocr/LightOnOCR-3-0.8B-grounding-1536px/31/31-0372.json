@@ -1,0 +1,16 @@
+{
+ "id": "31-0372",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.66,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![page_number](71,44,116,107) 2.\n\n![header](751,64,942,129) i: L 62:45\n\n![text](51,177,983,247) Mittag-Leffler, Magnus Gustaf (Gösta)\n\n![text](55,319,407,372) Politiska skrifter.\n\n![list](89,404,999,529)\n4. \"Professorns förslag till lösning af den politiska frågan aug.-sept.1914\" (2 var.) 3 bl.\n\n![list](90,548,962,616)\n5. \"Öppet bref Staff\". 2 + 3 bl.\n\n![image](464,824,537,946) black circular stamp with vertical white stripe"
+}

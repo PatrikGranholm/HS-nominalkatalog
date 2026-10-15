@@ -1,0 +1,16 @@
+{
+ "id": "40-0030",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](788,22,951,96) $\\times$ D. 109.\n\n![text](29,249,461,314) Sachse, Michael\n\n![text](27,362,914,488) Kårtt Keijser Crönicka ... Verteret af Hans Olufson Lincopensi . D.l. Orig. 4:o."
+}

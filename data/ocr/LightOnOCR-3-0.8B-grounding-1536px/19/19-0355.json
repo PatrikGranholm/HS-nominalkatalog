@@ -1,0 +1,16 @@
+{
+ "id": "19-0355",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](779,5,970,82) * A. 459.\n\n![text](46,172,538,244) Helsingius, P.\n\n![text](46,290,931,414) Om wereldenes yttersta tijdh. Dichterat aff Petro P. Helsingo. 1575.- 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0011",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](48,107,460,180) [B e r g, Eric, lakej]\n\n![text](48,222,977,334) Bäck, Abraham (1713-1795) arkiater, preses i Coll. medicum\n\n![text](44,394,996,622) Memorial över de patienter, som är intagna på lasarettet 23 Nov. 1752: Elias Vahlberg, Eric Berg, Abr. Östman, Niclas Grimm, Appelberg, Åman, Chers-tin, fru Enbom\n\n![text](105,683,401,737) i: Autografsaml."
+}

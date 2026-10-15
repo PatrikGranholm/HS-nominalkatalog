@@ -1,0 +1,16 @@
+{
+ "id": "05-0050",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,207,514,276) Bielke, Sten, m.fl.\n\n![text](24,316,987,504) RR Sten Bielkes, Knut Kur[c]ks, Clas Rålams och M. Biörnlous betänk:e öfwer et project til en ny alliance med Franckrike, 21 nov. 1667.\n\n![text](187,548,738,618) Engestr. B.II.1.10.(nr 32)."
+}

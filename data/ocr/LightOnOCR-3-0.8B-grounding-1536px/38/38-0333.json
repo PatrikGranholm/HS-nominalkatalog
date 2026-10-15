@@ -1,0 +1,16 @@
+{
+ "id": "38-0333",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,22,948,96) M. 260.\n\n![text](25,247,604,317) Robsahm, Johan Ludvig\n\n![text](25,362,951,484) Dagbok öfver en resa i England 1761. Fol. Afskrift. 142 sid."
+}

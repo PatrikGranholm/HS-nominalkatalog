@@ -1,0 +1,16 @@
+{
+ "id": "42-0079",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](12,98,429,167) S i l é n, Stig (1933-\n\n![text](14,214,646,276) Om kap. Vineta ur Nils Holgersson.\n\n![text](307,324,742,387) L 1 \"Om Selma Lagerlöf\"\n\n![text](14,782,238,849) Acc. 1998/21"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0183",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,46,929,114) Vf. 53..\n\n![text](40,196,496,260) Braun, Wilhelm von\n\n![text](41,301,904,422) Konstapeln. Berättelse. Egenh. - 22 bl. 4:0, i kartong."
+}

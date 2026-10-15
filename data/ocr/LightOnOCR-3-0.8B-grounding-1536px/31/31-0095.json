@@ -1,0 +1,16 @@
+{
+ "id": "31-0095",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,22,925,103) M. 196.\n\n![text](22,252,581,320) Mellin, Gustaf Henrik\n\n![text](22,357,949,493) Resa i Svea rike 1824 genom Nerike och Södermanland. Orig. 8:o."
+}

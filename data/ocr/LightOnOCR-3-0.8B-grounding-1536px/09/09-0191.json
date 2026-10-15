@@ -1,0 +1,16 @@
+{
+ "id": "09-0191",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/191",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](118,143,768,212) Dahlgren, Lotten (1851-1934)\n\n![text](122,288,625,345) Agnes Hamilton + minnestal\n\n![text](344,489,515,549) i: L 50:8"
+}

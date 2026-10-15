@@ -1,0 +1,16 @@
+{
+ "id": "43-0035",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](164,204,689,270) Slädene socken, Skarab.län.\n\n![text](162,318,468,384) F.h.9. avd.101.\n\n![page_number](704,806,875,884) 43 034"
+}

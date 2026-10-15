@@ -1,0 +1,16 @@
+{
+ "id": "28-0078",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,244,443,314) L i d n e r , Bengt\n\n![text](27,356,544,431) Autographer. Fol. 42 blad\n\n![text](231,472,619,541) Engestr. C.VI.1.25."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0498",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](744,15,951,96) i: $^{\\times}$ D. 944.\n\n![text](27,241,506,310) Reuterholm, A\n\n![text](29,354,909,480) Till protokollet hos Högl. Riddersk. o. ad. 19 mars 1761. 2 bl."
+}

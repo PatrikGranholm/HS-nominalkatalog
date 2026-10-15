@@ -1,0 +1,16 @@
+{
+ "id": "40-0244",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](798,27,948,101) Vs. 25.\n\n![title](26,255,385,324) Samlingar\n\n![text](27,359,950,491) av huvudsakligen andligt och vittert innehåll från omkring 1600. Pergbd. 8:o."
+}

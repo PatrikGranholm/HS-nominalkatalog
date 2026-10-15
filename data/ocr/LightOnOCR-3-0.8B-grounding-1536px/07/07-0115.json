@@ -1,0 +1,16 @@
+{
+ "id": "07-0115",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](70,119,928,224) C a r e e l b e r g, Lorentz mynt- mästare, assessor\n\n![text](69,276,869,336) Resepass för myntarbetaren Jacob Erson 1731\n\n![text](129,394,424,448) i: Autografsaml."
+}

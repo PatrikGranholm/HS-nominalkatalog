@@ -1,0 +1,16 @@
+{
+ "id": "03-0420",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](743,13,893,70) Vf 38 f\n\n![text](7,107,804,161) B e l l m a n, Carl Michael (1740-1795)\n\n![text](7,217,952,501) Två brev i avskrift, det första \"Välborne Herr Kongl. Secreterare! Högtärade Herr Farbror\" möjl. till J.F Granschoug, 1 sept. 1777, det andra till Assessor Abraham Hedman, senast 1785. 4:o 3 s.\n\n![text](12,784,153,842) 1974/40"
+}

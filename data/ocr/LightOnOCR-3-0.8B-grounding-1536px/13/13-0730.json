@@ -1,0 +1,16 @@
+{
+ "id": "13-0730",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.38,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](22,206,505,282) Fogdeordning\n\n![text](25,321,999,505) Se: Östergötland. Ordning stält för ... fougter uti Östergötland ... 1577. Engestr.B.I.1.10. (nr 19)."
+}

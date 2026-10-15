@@ -1,0 +1,16 @@
+{
+ "id": "27-0098",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](27,235,303,314) [L a u r i n]\n\n![text](29,351,996,483) Se: Kinberg, August,: Slägten L- . 1886. Inter- fol.ex. 1 vol. 8:o. H. L. 5."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0345",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](818,22,948,96) P. 18.\n\n![text](27,254,437,316) Lanarus, And.\n\n![text](27,374,970,671) Försök om Europeiska och i synnerhet Svenska Folkets Seder och Beskaffenhet ... Sthlm 1788. 8:o. Orig. handskrift. Tilläggen inskrivna av Ceremoni-Mästaren v. Hausswolff, som ägt detta ex."
+}

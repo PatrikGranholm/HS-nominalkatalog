@@ -1,0 +1,16 @@
+{
+ "id": "15-0576",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](816,12,966,92) I.g. 6.\n\n![text](48,157,596,227) G j ö r v e l l , Carl Chr.\n\n![text](47,272,843,397) Strödda samlingar och anteckningar till C.C.G-s biografi ... Orig. och afskr.-"
+}

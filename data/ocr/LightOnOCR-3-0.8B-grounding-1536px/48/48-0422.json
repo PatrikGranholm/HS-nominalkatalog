@@ -1,0 +1,16 @@
+{
+ "id": "48-0422",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](22,244,442,312) U l l m a n , Magnus\n\n![text](761,244,974,309) Kyrkoherde\n\n![text](24,351,598,424) Bref till C. F. Fallén 1819.\n\n![text](109,466,992,539) i: Fallén, C.F., Bref till. 5. Ep. F. 1.\n\n![text](707,800,877,871) Lzb 8b"
+}

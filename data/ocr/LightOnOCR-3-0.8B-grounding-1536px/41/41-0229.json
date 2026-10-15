@@ -1,0 +1,16 @@
+{
+ "id": "41-0229",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,248,647,312) Schröderheim, Elis\n\n![text](27,361,988,542) Skrifter, mest af skämtsam art (parodier m.m.), afskrifna till större delen af hofrättsrådet J. Schröderheim. 4:0.\n\n![text](212,590,599,657) Engestr. C.VII.1.1."
+}

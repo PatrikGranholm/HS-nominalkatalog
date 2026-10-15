@@ -1,0 +1,16 @@
+{
+ "id": "42-0222",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](696,93,864,154) L 96:27:1\n\n![text](42,168,753,287) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](42,343,924,410) Komeditrots allt. Pjäsi 3 akter\n\n![text](43,487,661,550) Ofullst. maskinskrivet manuskript"
+}

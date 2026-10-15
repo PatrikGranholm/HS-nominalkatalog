@@ -1,0 +1,16 @@
+{
+ "id": "52-0652",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/652",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,242,381,313) Öfverst en\n\n![text](25,361,575,429) Den nye öfverst en. Comedie.\n\n![text](66,469,964,606) Se: Scribe, A.E., & Delavigne, G. Öfvers. Vp. 185.\n\n![page_number](694,814,868,890) 259 25"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0027",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![title](72,214,431,294) [C i v i l r ä t t]\n\n![text](128,344,834,464) Se: Fragmenta. Diverse fragmenta iuris civilis."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0436",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](731,54,901,112) Vf 22:1-2\n\n![text](42,164,733,281) Bellman, Carl Michael (1740-95) förf.\n\n![text](42,338,954,458) Fredmans epistlar. Del 1-2 (med bortriven dedik.) Inneh.: Epistl. 1-25, 26-50. Skriven 1772."
+}

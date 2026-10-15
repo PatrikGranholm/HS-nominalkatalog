@@ -1,0 +1,16 @@
+{
+ "id": "21-0354",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](44,207,501,274) Jean de Meung\n\n![text](44,309,907,440) Se: Guillaume de Loris & Jean de Meung: Le roman de la Rose.- = Vu. 39."
+}

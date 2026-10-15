@@ -1,0 +1,16 @@
+{
+ "id": "09-0341",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](47,161,518,234) [D a l i n , Olof von ]\n\n![text](44,274,989,399) Se: Stråle, G.H.: Utkast till en biografi öfver Olof von Dalin. - 1 Pf. Fol. = I.d. 6."
+}

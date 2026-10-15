@@ -1,0 +1,16 @@
+{
+ "id": "47-0594",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/594",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](50,84,480,142) Tobakshandel\n\n![text](51,196,514,257) Ahnlund, Nils, excerpter.\n\n![text](107,311,296,376) i: L 69:48\n\n![page_number](709,800,880,874) 47 593"
+}

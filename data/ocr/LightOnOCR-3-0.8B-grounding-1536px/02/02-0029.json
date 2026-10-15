@@ -1,0 +1,16 @@
+{
+ "id": "02-0029",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](55,133,927,254) [A n c k a r s v ä r d, Carl Henrik (1782-1865) överste]\n\n![text](53,307,948,426) Döbeln, Ernst Georg (1818-1876) fil.dr., kammarjunkare, handsekr.\n\n![text](53,482,980,604) Lån av böcker för överste Carl Henrik Anckarsvärd, 1855\n\n![text](111,658,407,714) i: Autografsaml.\n\n![image](468,813,540,931) black circle with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0398",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](22,237,788,317) [Ulf sparre, Elin Hansdotter]\n\n![text](22,357,290,431) Bönbok. 1625.\n\n![text](187,469,577,541) Rålamb. 8:o N:o 19.\n\n![page_number](696,801,870,881) 48 397"
+}

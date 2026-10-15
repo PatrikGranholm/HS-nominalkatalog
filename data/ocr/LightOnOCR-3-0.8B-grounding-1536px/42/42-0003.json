@@ -1,0 +1,16 @@
+{
+ "id": "42-0003",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,198,299,267) Sibylla\n\n![text](26,312,999,493) Om Sibilles prophitia, och konungh Salomons wissheet, huad som skee skall för ten ytterste dagen. (Svensk värs).\n\n![text](131,536,990,877) i: Samling af hufvudsakl. andl. o. vittert innehåll fr. omkr. år 1600, sid. 177-206. 8:o. Pergb. Vs. 25. fr. sl.af 1500-t. Fol. Smnb.m. Petri, Ol.: Den Svenske cronicka. Ex. 20. D. 426."
+}

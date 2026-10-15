@@ -1,0 +1,16 @@
+{
+ "id": "42-0189",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/189",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](49,101,753,227) [S i n c l a i r, Malcolm (1691-1739)] major\n\n![text](48,279,769,339) Se: Panzer, Brev till C.G. Tessin, bil.\n\n![text](106,396,311,454) i: L 82:3:2"
+}

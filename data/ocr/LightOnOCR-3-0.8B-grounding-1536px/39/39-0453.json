@@ -1,0 +1,16 @@
+{
+ "id": "39-0453",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](762,25,950,101) $\\text{D. 1106.}$\n\n![text](27,247,772,319) Rösträttsfrågan 1902\n\n![text](27,363,976,546) Uttalanden i rösträttsfrågan 1902 af en del riksdagsmän. Svar å af litteratören Hj. Ekerot framställda förfråganden."
+}

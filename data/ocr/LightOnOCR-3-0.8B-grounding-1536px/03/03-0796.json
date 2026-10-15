@@ -1,0 +1,16 @@
+{
+ "id": "03-0796",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/796",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](772,33,962,109) * A. 415.\n\n![text](42,249,646,321) Benzlistierna, L\n\n![text](46,367,942,431) Observationes quaedam ex lectione publica..."
+}

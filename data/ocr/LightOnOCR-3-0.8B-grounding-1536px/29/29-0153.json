@@ -1,0 +1,16 @@
+{
+ "id": "29-0153",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,244,462,311) Lucidor, Lasse\n\n![text](28,359,171,421) Dikter.\n\n![text](131,468,861,597) i: Visbok från början av 1700-talet. (s.175.) Vs. 36."
+}

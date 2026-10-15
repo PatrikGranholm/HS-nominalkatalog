@@ -1,0 +1,16 @@
+{
+ "id": "33-0029",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.74,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,248,667,319) Norcopensis, Andreas\n\n![text](29,363,518,431) Se: Nordenhjelm, Anders."
+}

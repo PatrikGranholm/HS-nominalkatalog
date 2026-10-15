@@ -1,0 +1,16 @@
+{
+ "id": "19-0445",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](811,12,946,124) D.1378.\n\n![text](33,204,722,277) Hermannson, Johan von (1726-1793)\n\n![text](35,377,961,500) Dagbok 1757 20/4 - 1758 19/1 i österrikisk krigstjänst under kriget mot Preussen."
+}

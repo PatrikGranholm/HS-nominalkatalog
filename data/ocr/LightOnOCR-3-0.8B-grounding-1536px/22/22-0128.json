@@ -1,0 +1,16 @@
+{
+ "id": "22-0128",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](712,33,980,96) M 171 a 16:1-8\n\n![text](72,206,464,262) Järnvräkeri\n\n![text](70,318,977,437) Dahlgren, Erik W., Excerpter angående järnvräkeri och järnstämpling 1604-1856 & suppl. 1-2."
+}

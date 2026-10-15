@@ -1,0 +1,16 @@
+{
+ "id": "21-0387",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.29,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](661,44,964,116) Vp 11e:1966/67:2\n\n![text](69,129,744,314) J ers i l d , Per Christian (1935- ) & Ar d e l i u s , Lars (1926- )\n\n![text](69,364,184,424) PYTON.\n\n![text](70,476,560,543) Se: Ar d e l i u s , Lars\n\n![image](457,835,530,956) black circle with vertical gray line"
+}

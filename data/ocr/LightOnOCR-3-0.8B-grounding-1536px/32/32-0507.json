@@ -1,0 +1,16 @@
+{
+ "id": "32-0507",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](27,240,709,314) Nicolaus Ragvaldi\n\n![text](27,357,996,541) Eenn historia om sancte Catarina sancte Birgitha dâters canoniceringh ... 1489. [af Rasmus Ludvigsson förkortad red. 1587.]\n\n![text](112,587,998,712) i: Petri, Ol.: Denn svenske crönicka. N:oll. i: D. 417."
+}

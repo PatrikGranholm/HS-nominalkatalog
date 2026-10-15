@@ -1,0 +1,16 @@
+{
+ "id": "26-0115",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](679,61,905,127) L.25:2f:11.\n\n![text](52,251,999,325) [Lagergren, Johanna Charlotta, f. Schuer]\n\n![text](52,370,355,432) Arvskifte 1863."
+}

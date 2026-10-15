@@ -1,0 +1,16 @@
+{
+ "id": "21-0291",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](729,35,903,101) I j 12:49\n\n![text](81,144,860,266) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](81,317,905,441) Kompletterande anteckningar om personer [som nämns i N. v. J:s dagböcker]"
+}

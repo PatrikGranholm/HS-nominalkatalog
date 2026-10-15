@@ -1,0 +1,16 @@
+{
+ "id": "20-0770",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/770",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,254,635,318) Höreda socken, Jönk. län.\n\n![text](162,361,494,434) F.1.9:4 bl.1,39."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0210",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](177,124,912,237) Heidenstam, Verner von (1859-1940) förf.\n\n![text](178,299,677,354) Diktmanuskript: Vetterns saga\n\n![text](248,412,518,468) i: Autografsaml."
+}

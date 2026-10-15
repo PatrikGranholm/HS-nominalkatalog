@@ -1,0 +1,16 @@
+{
+ "id": "41-0408",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,251,704,312) Schoetten, Cornelius van\n\n![text](21,362,925,481) Een sanfärdigh Relation om den nyss opfundne Öön kallader Pineser ...\n\n![text](127,527,983,649) i: Samlingar av A.L. Hedmoræus ...1669-87. Vs.26."
+}

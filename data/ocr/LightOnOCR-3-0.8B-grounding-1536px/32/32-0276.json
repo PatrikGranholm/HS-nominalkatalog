@@ -1,0 +1,16 @@
+{
+ "id": "32-0276",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](738,22,946,96) D. 1069 b.\n\n![text](27,248,543,319) M ö r n e r , Hampus Elof\n\n![text](28,357,909,488) \"Societén\". Dramatiserad bagatell från Carl XIII:s hov. Ett konv. fol."
+}

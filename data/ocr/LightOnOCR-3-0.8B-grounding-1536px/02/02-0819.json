@@ -1,0 +1,16 @@
+{
+ "id": "02-0819",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/819",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.25,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](151,198,786,265) Attmars socken, Västernorr l. län.\n\n![text](148,309,318,383) F.1.9:5."
+}

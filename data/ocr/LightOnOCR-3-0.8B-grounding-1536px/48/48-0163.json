@@ -1,0 +1,16 @@
+{
+ "id": "48-0163",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,244,462,320) Trögd härad\n\n![text](25,360,927,491) Ärfeligen utan Condition bortgifne Gods uti ... Trögd ... härad. 1655.\n\n![text](209,528,617,602) Engestr. C.VII.1.18.\n\n![text](701,801,874,877) 291 87"
+}

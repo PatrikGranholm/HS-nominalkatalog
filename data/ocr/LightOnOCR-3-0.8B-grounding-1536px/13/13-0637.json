@@ -1,0 +1,16 @@
+{
+ "id": "13-0637",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/637",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.32,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](211,281,683,348) Flisby socken, Jönk. län.\n\n![text](211,387,498,461) F.1.9:4. s.40."
+}

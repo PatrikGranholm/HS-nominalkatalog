@@ -1,0 +1,16 @@
+{
+ "id": "01-0411",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](794,34,924,109) S.226.\n\n![text](40,177,357,252) Agricola\n\n![text](40,296,716,369) Se : Lutebok... från 1500-talet."
+}

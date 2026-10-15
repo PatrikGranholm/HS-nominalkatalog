@@ -1,0 +1,16 @@
+{
+ "id": "19-0583",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,98,696,174) [H i l l e b r a n d, kammarjungfru]\n\n![text](26,212,935,324) Düben, Anders von (1673-1738) kapellmästare, hovmarskalk\n\n![text](23,385,999,945) De av änkehertiginnans av Mecklenburg suite och uppvaktning beordrade personer, som anhåller om resepass: hovmästarinnan Adelheim, övermarskalk Blitzof, kammarfru Weichel, kammarjungfrurna Hillebrand, Steenbach, tväterskan Klingenberg, kammarlakejen Dirrbom, lakejerna Ziegler, Wasserman, Ritz, Heidman, Joh. Schram, krökrmästaren Tideman, mästerkocken Sivier, slakteridrängen Ammund Möller, silverdräng- en Nills Jönson, stall drängen Qwart, jaktpagen Broman, 1726"
+}

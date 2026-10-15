@@ -1,0 +1,16 @@
+{
+ "id": "09-0207",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](71,127,762,209) [D a h l g r e n, Teodor (1820-1861)]\n\n![text](91,348,301,407) Biographica\n\n![text](277,517,450,579) i: L 50:5"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0497",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/497",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](616,18,964,144) i: Autografsaml., Carl XII.\n\n![text](44,207,294,271) Carl XII\n\n![text](44,324,942,447) Egenhändigt utkast till ritning till fregat-terna Illerim och Jarramas.-"
+}

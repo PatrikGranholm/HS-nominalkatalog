@@ -1,0 +1,16 @@
+{
+ "id": "10-0137",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](766,64,920,133) M 235 d\n\n![text](51,218,590,284) Dolben, W D M\n\n![text](51,328,937,501) Log of the proceedings of HMS Leopard. Commencing January 1st 1854, ending March 5th 1856... 1 bd. Fol."
+}

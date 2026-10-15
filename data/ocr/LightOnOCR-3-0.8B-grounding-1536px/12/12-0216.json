@@ -1,0 +1,16 @@
+{
+ "id": "12-0216",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,132,885,212) Engeström, Gustaf Stanislaus von\n\n![text](44,247,985,379) Se: Bref och anteckningar ang. C.H.Anckar- svärds utmanande på duell... = * D.1076."
+}

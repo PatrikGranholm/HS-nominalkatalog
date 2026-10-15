@@ -1,0 +1,16 @@
+{
+ "id": "50-0364",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](629,44,774,103) A 599 a\n\n![text](19,238,668,356) V e s t e r, Olof E. (1826-1896) kolportör\n\n![text](18,440,935,561) Strödda yttranden i andeliga ämnen. 3 anteckningshäften. Ej egenh. Samt 1 tidningsurklipp\n\n![page_number](704,803,876,872) 398 05"
+}

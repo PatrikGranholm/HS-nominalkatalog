@@ -1,0 +1,16 @@
+{
+ "id": "08-0601",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,179,938,254) Crusius, Bened. Olai, prof. i Upsala.\n\n![text](38,296,737,362) Tractatus juridicus contractuum. -\n\n![text](160,407,592,476) = Rålamb. 8:0, nr. 7."
+}

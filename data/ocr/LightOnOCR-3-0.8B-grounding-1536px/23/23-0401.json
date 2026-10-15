@@ -1,0 +1,16 @@
+{
+ "id": "23-0401",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](22,187,668,262) Kiviksmonumentet\n\n![text](26,303,906,476) Två teckningar av detta, förr i Hs.avdeln., äro numera överflyttade till **Planschavdeln."
+}

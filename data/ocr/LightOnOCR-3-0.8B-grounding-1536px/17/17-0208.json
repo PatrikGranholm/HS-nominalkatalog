@@ -1,0 +1,16 @@
+{
+ "id": "17-0208",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,152,800,227) G ö i n g e , Östra och Västra, härad\n\n![text](42,269,694,337) Sockenbeskrifning.- Fol. Orig.\n\n![text](185,381,653,448) = Engestr. B.VIII.2.39."
+}

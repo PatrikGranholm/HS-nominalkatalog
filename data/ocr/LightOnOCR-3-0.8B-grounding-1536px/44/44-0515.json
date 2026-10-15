@@ -1,0 +1,16 @@
+{
+ "id": "44-0515",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,22,929,92) S. 2 a.\n\n![text](25,234,668,312) Stockholm(s) slott\n\n![text](29,362,334,418) Silverkammaren.\n\n![text](28,414,952,534) Inventarium, trol. uppsatt 1607 av prinsessan Sofia ... Ett konv. folio.\n\n![page_number](705,801,876,875) 44 512"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0435",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](48,136,375,207) [Danmark]\n\n![text](46,254,999,437) Catalogus Regum Daniae et Norvegiae cum char- tis et figuris coloratis. Auctore Nicolao Agri- cola Jerapoliticano 1614. - Fol. Orig.\n\n![text](187,483,614,545) = Engestr. C.XII.1.8."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0431",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](785,27,974,91) D. 121 a.\n\n![text](27,252,586,312) Petrarca, Francesco\n\n![text](28,362,956,540) De viris illustribus i italiensk översättning ... Prakthandskrift utförd av Giovanni Marco Cinico. Fol."
+}

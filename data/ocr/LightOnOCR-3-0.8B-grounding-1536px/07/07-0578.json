@@ -1,0 +1,16 @@
+{
+ "id": "07-0578",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/578",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](50,137,957,256) Cederström, Thure Gustaf (1765-1812) ståthållare, generaladjutant\n\n![text](48,305,881,414) Resetillstånd för löjtnanten Carl Axel Wachtmeister 1801\n\n![text](105,478,399,531) i: Autografsaml."
+}

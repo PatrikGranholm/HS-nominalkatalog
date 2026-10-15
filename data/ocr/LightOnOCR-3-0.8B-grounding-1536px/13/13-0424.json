@@ -1,0 +1,16 @@
+{
+ "id": "13-0424",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](755,12,946,90) * A. 593.\n\n![text](44,187,398,254) F i n e l d , Jon\n\n![text](44,301,964,474) Gradus comparationis till Rättfärdiggörelsen. Jobs bok på svensk vers och andra smärre poesier. -"
+}

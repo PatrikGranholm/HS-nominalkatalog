@@ -1,0 +1,16 @@
+{
+ "id": "44-0271",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.39,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](764,17,952,91) F. d. 10.\n\n![text](27,241,641,421) S t j e r n h i e l m , Georg Lexicon Gothicum Philologicum.\n\n![text](705,806,876,883) 697 44"
+}

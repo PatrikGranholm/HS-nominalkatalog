@@ -1,0 +1,16 @@
+{
+ "id": "33-0627",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](809,62,924,127) A 132\n\n![text](94,122,409,182) Officium\n\n![text](91,222,933,284) visitationis per episcopum fiet hoc modo.\n\n![text](92,294,198,354) 1 bl.\n\n![text](92,354,978,532) (Tr.i Synodalstatuter och andra kyrkorättsliga aktstycken från den svenska medeltidskyrkan utg. af J.Gummerus. 1902. S.94-98.)"
+}

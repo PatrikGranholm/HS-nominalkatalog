@@ -1,0 +1,16 @@
+{
+ "id": "18-0474",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](179,229,731,299) Hasslösa socken, Skarab.län.\n\n![text](177,340,487,414) F.h.9. avd.135."
+}

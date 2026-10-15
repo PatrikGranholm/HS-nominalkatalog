@@ -1,0 +1,16 @@
+{
+ "id": "17-0128",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,155,395,219) G y l t a , Göran\n\n![text](42,266,983,544) Bref till Carl Holgersson om den skada Sverige af utländska regenter utstådh hafver. - 35 s. 4:o.(Skr. straxt efter 1544) = Engestr. B.I.1.2.(Nr.16)."
+}

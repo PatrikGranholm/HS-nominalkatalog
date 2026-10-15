@@ -1,0 +1,16 @@
+{
+ "id": "38-0407",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,249,521,314) Ronander, Petrus\n\n![text](25,358,904,487) Kort beskrifning öfver Gotland. Afskr. Fol. 19 sid.\n\n![text](231,506,658,576) Rålamb. Fol. N:o 176."
+}

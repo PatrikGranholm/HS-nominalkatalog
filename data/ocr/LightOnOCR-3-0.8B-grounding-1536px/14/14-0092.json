@@ -1,0 +1,16 @@
+{
+ "id": "14-0092",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,172,474,242) [ Frankrike ]\n\n![text](37,287,922,414) Etat de la France à l'égard de ces finances 1755-1761. - 4:0.\n\n![text](244,461,694,527) = Engestr. C.XIV.1.24."
+}

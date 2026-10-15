@@ -1,0 +1,16 @@
+{
+ "id": "02-0540",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](64,111,883,227) Arrhenius, Jacob (1642-1725) prof. i historia, psalmförf.\n\n![text](64,276,955,352) Anhållan om resepass för Johannes Kiönsberg 1718\n\n![text](121,396,417,456) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0213",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,157,578,232) Fredrik Adolph\n\n![text](38,273,940,457) Se: Catalogue des livres appartenans á son Altesse Royale- Frédéric Adolphe á Tullgarn 1773. -\n\n![text](202,508,610,572) = Engestr. C.V.1.40."
+}

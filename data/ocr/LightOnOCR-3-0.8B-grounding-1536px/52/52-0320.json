@@ -1,0 +1,16 @@
+{
+ "id": "52-0320",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,237,501,314) Åsunda härad\n\n![text](24,361,905,490) Ärftligen utan Condition bortgifne Gods uti Å... härad ... 1655.\n\n![text](188,529,594,601) Engestr. C.VII.1.18.\n\n![text](698,812,870,890) 028 29"
+}

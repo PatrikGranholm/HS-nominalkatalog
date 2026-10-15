@@ -1,0 +1,16 @@
+{
+ "id": "30-0193",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/193",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,250,707,319) Malmström, Bernhard Elis\n\n![text](29,362,966,487) Se: Söderström, C.E.A., Några dikter av B. E. Malmström ... i latinsk övers. Vö. 22."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0473",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.83,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](833,19,964,90) P. 11.\n\n![text](22,244,641,307) Schefferus, Johannes\n\n![text](22,354,997,594) Sciographia juris naturæ, cum notis Erici Aurivillii ... Utskriven av Joach. Zaxent ...1698 (p 1-118) - Id., Pars generalis. Av densamme utskriven ... 1699. (p 119-152). 4:o."
+}

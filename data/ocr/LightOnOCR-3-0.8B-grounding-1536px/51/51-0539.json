@@ -1,0 +1,16 @@
+{
+ "id": "51-0539",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,17,942,94) I. 164.\n\n![text](20,244,885,316) Vestgöta nationi Upsala\n\n![text](22,357,999,540) Catalogus studiosorum, qvi ex natione Vestro- gothica Upsaliam ab anno 1700 accesserunt [1759] 8:0.\n\n![text](698,796,868,872) 8CS LS"
+}

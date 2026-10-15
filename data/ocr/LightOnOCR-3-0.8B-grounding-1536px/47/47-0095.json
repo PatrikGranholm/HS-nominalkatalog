@@ -1,0 +1,16 @@
+{
+ "id": "47-0095",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](50,90,372,147) Tentamina\n\n![text](105,198,848,318) Ahnlund, N., Excerpter och anteckningar. 1 portf.\n\n![text](698,307,849,372) L 69:171\n\n![text](711,801,885,875) 47 094"
+}

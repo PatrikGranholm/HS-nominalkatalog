@@ -1,0 +1,16 @@
+{
+ "id": "11-0574",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/574",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](816,13,966,80) I.e. 15\n\n![text](42,160,958,289) E k e b l a d, Johan Christophersson, Envoyé, (1629-97)\n\n![text](44,314,818,437) Sjelfbiografiska anteckningar 1629-95. - Orig. 16:o."
+}

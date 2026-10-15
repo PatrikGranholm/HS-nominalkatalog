@@ -1,0 +1,16 @@
+{
+ "id": "05-0601",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](77,160,618,277) Bolin, Jacob (1785-1844) kyrkoherde\n\n![text](77,331,801,474) Tal vid tre bondbröllop 1828. Handskr. i: L 97:3:1"
+}

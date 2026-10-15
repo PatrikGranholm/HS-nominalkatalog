@@ -1,0 +1,16 @@
+{
+ "id": "11-0364",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](672,29,998,101) * B.618-619-620.\n\n![text](39,175,800,250) Ehrenstråle, David Nehrman\n\n![text](42,294,675,361) Jurisprudentia Ecclesiastica. -"
+}

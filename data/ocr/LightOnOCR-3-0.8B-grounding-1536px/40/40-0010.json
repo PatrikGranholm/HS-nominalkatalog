@@ -1,0 +1,16 @@
+{
+ "id": "40-0010",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](122,134,350,188) Sacerdotale\n\n![text](120,224,490,282) Frankrike, ca 1250\n\n![text](119,324,424,404) i: Huseby 6 [A]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0017",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](508,43,901,106) NS 1974/98:6 Edfelt\n\n![text](20,142,772,257) S a c h s, Nelly (Leonie) (1891-1970) förf.\n\n![text](18,314,935,485) Noch feiert Tod das Leben, 13 s. [Maskinskr., genomslagskop.] Ded. till Brita och Johannes Edfelt, Weihnachten 1960"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0097",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](231,94,966,172) U.127, U.128:1-12, U.129:1-4, U.130-31.\n\n![text](25,257,709,324) Kungl. biblioteket\n\n![text](25,381,964,561) Inventarii-Catalog [över Kongl. Biblioteket]. Börjad år 1799 af J. Björkegren, fortsatt av Lars Waldius och C. Ödman. 19 vol. fol."
+}

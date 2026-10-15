@@ -1,0 +1,16 @@
+{
+ "id": "09-0521",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,106,969,224) [d e B e s c h e, Sixten Walter (1801-1870) hovjunkare]\n\n![text](40,270,872,382) Brahe, Magnus (1790-1844) generalbefälhavare, riksmarskalk\n\n![text](39,444,966,560) Permission för hovjunkaren Sixten Walter de Besche 1832\n\n![text](96,620,391,673) i: Autografsaml.\n\n![image](464,809,535,931) black circular stamp with vertical white line"
+}

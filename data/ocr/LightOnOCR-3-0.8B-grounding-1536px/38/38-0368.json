@@ -1,0 +1,16 @@
+{
+ "id": "38-0368",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](499,107,850,177) Vp 11d:1998/99:10\n\n![text](70,201,442,272) Rojas, Fernando de\n\n![text](68,312,707,399) Celestina Se: Nashman, Adam"
+}

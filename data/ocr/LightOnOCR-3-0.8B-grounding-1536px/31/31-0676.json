@@ -1,0 +1,16 @@
+{
+ "id": "31-0676",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/676",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](24,254,340,320) Montagne\n\n![text](27,357,910,487) La montagne qui accouche d'une souris ou le comble de la bêtise. Comedie. 4:0.\n\n![text](29,484,946,543) Se: Pienne i: Vp. 2."
+}

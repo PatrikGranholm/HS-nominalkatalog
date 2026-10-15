@@ -1,0 +1,16 @@
+{
+ "id": "38-0151",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](5,209,504,284) + Riksdagen 1713\n\n![text](53,382,924,517) Se: Påminnelser, En enfaldig bondes, ... (I; V.s. 33 a)."
+}

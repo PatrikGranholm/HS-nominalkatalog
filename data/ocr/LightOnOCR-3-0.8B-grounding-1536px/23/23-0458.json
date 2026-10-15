@@ -1,0 +1,16 @@
+{
+ "id": "23-0458",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,221,481,290) K le f b e c k , Petr\n\n![text](25,314,994,407) Se: Memorial, Capellemernas i Bohuslän... *A.999"
+}

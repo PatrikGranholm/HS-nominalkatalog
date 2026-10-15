@@ -1,0 +1,16 @@
+{
+ "id": "03-0221",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![page_number](850,70,937,138) R 57\n\n![text](57,188,951,600) B a r n- och ungdomslitteratur i Sverige. Meddelande från Avd. för litteratursociologi vid Litteraturvetenskapliga institutionen, Uppsala. Red.: Vivi Edström & Lars Furuland. Nr 1 (1974) - (L i t t e r a t u r och samhälle. Årg. 10 (1974) - )\n\n![text](59,698,285,767) Acc. 1969/59"
+}

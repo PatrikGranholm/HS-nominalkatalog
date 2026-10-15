@@ -1,0 +1,16 @@
+{
+ "id": "09-0744",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/744",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](807,42,938,114) M. 13.\n\n![text](40,198,353,264) Deleen, C\n\n![text](40,299,981,431) Förteckning öfver alla regala och consistoriella pastorat i Sverige. - Orig. 4:0. 32 bl."
+}

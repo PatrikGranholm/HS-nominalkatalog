@@ -1,0 +1,16 @@
+{
+ "id": "03-0765",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/765",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.63,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](751,23,917,87) H.7:1-2.\n\n![text](42,244,722,311) Benzelstjerna, Jacob\n\n![text](44,361,857,429) Genealogiska anteckningar . 1-2. - Orig.\n\n![list](103,418,939,543)\n1) Kungl. och furstl. slächter. - 1 portf. St.-4:0.\n\n![list](105,531,922,661)\n2) Svenska och Danska medeltidsslächter. - 1 portf. Fol."
+}

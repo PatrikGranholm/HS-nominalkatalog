@@ -1,0 +1,16 @@
+{
+ "id": "42-0239",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](705,52,898,127) L 96:15: 2\n\n![text](35,140,746,260) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](35,313,934,381) Sex fribiljetter. Roman. [Tr.1943]\n\n![text](38,438,192,497) 585 blad\n\n![text](36,527,229,582) Manuskript"
+}

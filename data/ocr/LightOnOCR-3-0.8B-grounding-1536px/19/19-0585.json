@@ -1,0 +1,16 @@
+{
+ "id": "19-0585",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.68,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](162,195,999,269) Hilleshögs (Hillersjö) socken, Sthlms län.\n\n![text](162,311,531,383) F.h.3. bl.229-235."
+}

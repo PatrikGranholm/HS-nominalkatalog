@@ -1,0 +1,16 @@
+{
+ "id": "41-0299",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,242,987,431) Schützercrantz, Johan Herman (1762-1821) Se: Schützercrantz, Släkten. Fol. I. s. 13."
+}

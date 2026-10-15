@@ -1,0 +1,16 @@
+{
+ "id": "07-0551",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/551",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,137,968,203) Cederström, Jakob (1737-1795) vice amiral\n\n![text](40,254,934,371) Anhållan om resepass för soldatänkan Brita Maria Michelsdotter 1764\n\n![text](99,431,393,482) i: Autografsaml."
+}

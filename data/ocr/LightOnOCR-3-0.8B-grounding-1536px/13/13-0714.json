@@ -1,0 +1,16 @@
+{
+ "id": "13-0714",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](588,42,894,113) Vp 11e:1984/85:3\n\n![text](50,151,483,222) F o , Dario (1927- )\n\n![text](50,271,312,333) Mitt i plåten.\n\n![text](51,385,979,510) Pjäshäfte Stockholms Stadsteater spelåret 1984/85. [Duplic.]"
+}

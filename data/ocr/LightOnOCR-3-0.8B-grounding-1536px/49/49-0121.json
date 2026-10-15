@@ -1,0 +1,16 @@
+{
+ "id": "49-0121",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](812,19,941,102) S. 75.\n\n![text](19,249,292,311) Wahlbom\n\n![text](19,357,959,544) Konung David och Bathseba. Tolv teckningar av W. till text av Eric Sjöberg (Vitalis.) 1 vol. fol.\n\n![footer](701,803,874,879) 6LL 6b"
+}

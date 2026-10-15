@@ -1,0 +1,16 @@
+{
+ "id": "10-0110",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](207,258,778,327) Djursdala socken, Kalmar län.\n\n![text](205,371,372,444) F.1.9:3."
+}

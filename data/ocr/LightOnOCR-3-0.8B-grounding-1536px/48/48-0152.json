@@ -1,0 +1,16 @@
+{
+ "id": "48-0152",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](55,84,340,144) Trädkult\n\n![text](55,194,518,258) Ahnlund, Nils, excerpter.\n\n![text](111,306,302,372) i: L 69:74\n\n![text](703,804,872,881) 48 151"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0464",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/464",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](772,17,920,155) M. 149. M. 150.\n\n![text](20,248,581,316) Wetterhof, O F\n\n![text](22,361,961,487) Utkast till en militairisk beskrifning öfver Svenska Carelen ... Original. 8:o. 93 6 sid.\n\n![text](266,530,922,598) Renskrift. 4:o 33 bl. 1 karta.\n\n![text](707,804,879,876) E9b 05"
+}

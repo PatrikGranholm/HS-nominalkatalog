@@ -1,0 +1,16 @@
+{
+ "id": "31-0467",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,18,907,78) L 113:3:28\n\n![text](52,148,851,269) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](55,331,942,446) Der Nachtkellner. Schauspiel in acht Szenen. Deutsche Uebertragung: Franz Schafranek. 119 bl.\n\n![text](55,533,479,589) Duplic. Rött papphäfte."
+}

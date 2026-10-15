@@ -1,0 +1,16 @@
+{
+ "id": "22-0396",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](735,11,942,86) i: X. 852.\n\n![text](44,179,518,245) Carl X Gustaf\n\n![text](42,294,959,422) Concept och planer till hans bataljer. Orig. Samlade av Greve Dahlberg. -"
+}

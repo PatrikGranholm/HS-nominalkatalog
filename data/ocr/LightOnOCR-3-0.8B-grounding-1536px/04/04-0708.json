@@ -1,0 +1,16 @@
+{
+ "id": "04-0708",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/708",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,179,433,261) [ Birgitta ]\n\n![text](42,306,346,369) Vita abbreviata.\n\n![text](120,351,774,471) Se: Cod. Oxenstierna, s.469-498. - A. 110."
+}

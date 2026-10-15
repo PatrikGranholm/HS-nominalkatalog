@@ -1,0 +1,16 @@
+{
+ "id": "42-0107",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,191,981,262) [ S i l f v e r s k j ö l d, Nils, major (1789-1862) ]\n\n![text](57,357,670,431) Schönbeck, H. O., Anteckningar om S.\n\n![text](274,474,703,552) I: I. 68:2, bl. 316-317."
+}

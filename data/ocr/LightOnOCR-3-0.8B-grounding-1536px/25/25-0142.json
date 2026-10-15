@@ -1,0 +1,16 @@
+{
+ "id": "25-0142",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](777,36,966,107) U. 175 a.\n\n![title](24,251,707,321) Kungl. biblioteket\n\n![text](25,377,988,618) Hildebrand, Sune, Bibliografiska anteckningar, excerpter och förstudier, företrädesvis avsedda för ett arbete över det v. Engeströmska biblioteket. 1 pf. folio."
+}

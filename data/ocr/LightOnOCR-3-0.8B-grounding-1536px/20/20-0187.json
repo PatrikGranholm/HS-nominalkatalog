@@ -1,0 +1,16 @@
+{
+ "id": "20-0187",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](714,27,981,96) Ep.H. 16:1-3.\n\n![text](40,179,866,252) Horn af Åminne och Ekebyholm, fam:na\n\n![text](42,287,946,467) Brev från och till Hornar af Åminne och Ekebyholm. - Orig. & koncept. 1 Vol. Fol. 2 Vol. 4:0."
+}

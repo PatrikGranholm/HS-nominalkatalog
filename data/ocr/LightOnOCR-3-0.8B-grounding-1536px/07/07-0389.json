@@ -1,0 +1,16 @@
+{
+ "id": "07-0389",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](64,109,955,219) Cederbaum, Peter Christoffer (1733-1795) bergsråd\n\n![text](64,272,885,394) Anhållan om resepass för kusken Jean Lungren 1764\n\n![text](124,448,418,501) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0240",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,141,637,203) D rossander, Andreas\n\n![text](44,254,996,430) Novum collegium physiologicum de constitutione corporis humani. Sid.135-249. - Smnb.m.Stjernhjelm:Linea Carolina. = X.727."
+}

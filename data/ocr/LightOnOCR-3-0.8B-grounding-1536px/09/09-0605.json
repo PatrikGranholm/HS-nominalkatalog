@@ -1,0 +1,16 @@
+{
+ "id": "09-0605",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](55,118,992,257) De la Gardie, Adam Carl (1664-1721) generellöljtn., landshövding\n\n![text](56,292,655,363) Resepass för \"en deserteur\" 1710\n\n![text](112,410,411,469) i: Autografsaml."
+}

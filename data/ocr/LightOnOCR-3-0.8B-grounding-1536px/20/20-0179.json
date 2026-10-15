@@ -1,0 +1,16 @@
+{
+ "id": "20-0179",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](35,171,716,239) Horatius Flaccus, Quintus\n\n![text](37,281,914,405) Carmina, lib. 2, nr 12 & 18. Övers. av J.O. Wallin.\n\n![text](76,457,979,580) i: Wallin, J.O., Latinska dikter i översättning ... V. f. 221 a."
+}

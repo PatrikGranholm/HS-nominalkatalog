@@ -1,0 +1,16 @@
+{
+ "id": "05-0633",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/633",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](59,116,935,192) B o n d e, Carl (1648-1699) ambassadör, riksråd\n\n![text](61,225,305,285) Autograf 1676\n\n![text](116,344,413,402) i: Autografsaml."
+}

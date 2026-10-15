@@ -1,0 +1,16 @@
+{
+ "id": "04-0135",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/135",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.71,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,217,514,287) Bergius, A A (kyrkoherde i Bro i Roslagen, skrivare.)\n\n![text](61,391,814,511) Se: Mäss- och Koralbok... 1620,1646.- S.110."
+}

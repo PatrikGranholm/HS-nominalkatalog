@@ -1,0 +1,16 @@
+{
+ "id": "45-0837",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/837",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](159,254,666,322) Sundby socken, Söderm.län.\n\n![text](157,364,464,431) F.h.6. avd.106.\n\n![text](156,474,425,548) F.1.5:6 bl.8.\n\n![text](709,799,880,875) 45 834"
+}

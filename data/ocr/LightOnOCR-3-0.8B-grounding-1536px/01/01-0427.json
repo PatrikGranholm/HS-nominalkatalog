@@ -1,0 +1,16 @@
+{
+ "id": "01-0427",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](616,47,870,124) I. a. 5: 7 c\n\n![text](41,157,805,232) Ahlberger, Harald (1817-1904)\n\n![text](42,272,929,397) Predikan på Septuagesima. (Jag måste verkades verk etc.) 4:0. 1 bl., 18 s."
+}

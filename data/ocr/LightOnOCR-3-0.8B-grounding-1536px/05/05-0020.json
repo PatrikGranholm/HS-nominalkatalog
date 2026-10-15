@@ -1,0 +1,16 @@
+{
+ "id": "05-0020",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,207,549,292) [B i e l k e, Hogenskild]\n\n![text](31,331,918,457) Se: Caussa quinque regni senatorum temporum Caroli IX:ni. Engestr. B.I.1. 33."
+}

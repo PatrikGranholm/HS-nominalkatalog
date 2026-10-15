@@ -1,0 +1,16 @@
+{
+ "id": "19-0396",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](792,17,942,91) A. 5 c.\n\n![text](38,181,574,249) Henricus Tidemanni\n\n![text](40,295,938,424) Goda råd givna Vadstena kloster 1495. - 1 Perg.-bl. Fol."
+}

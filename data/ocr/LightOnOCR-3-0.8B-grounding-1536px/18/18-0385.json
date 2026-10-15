@@ -1,0 +1,16 @@
+{
+ "id": "18-0385",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](46,191,464,259) Hansson, Ola\n\n![text](47,307,625,373) Brev till Aug. Strindberg. -\n\n![text](211,384,891,506) Sedan 1912 deponerade i Göteborgs stadsbibliotek.\n\n![text](214,534,980,661) (Meddelande i Brev fr. Ola Hansson till C.Grönblad, 1922 3/8 i Lunds U.B.)"
+}

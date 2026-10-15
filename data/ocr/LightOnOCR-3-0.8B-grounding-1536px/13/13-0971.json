@@ -1,0 +1,16 @@
+{
+ "id": "13-0971",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/971",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](783,16,951,90) * D.115.\n\n![text](48,181,542,251) F o s s i u s , Andreas\n\n![text](47,299,872,431) De regno Troiano et eius excidio. Bergis Noruegiae script.1606. - Orig. 4:0."
+}

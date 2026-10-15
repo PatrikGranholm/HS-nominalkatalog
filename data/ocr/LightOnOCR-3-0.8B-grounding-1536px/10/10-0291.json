@@ -1,0 +1,16 @@
+{
+ "id": "10-0291",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](131,103,255,157) Drömbok\n\n![text](131,210,613,270) Ahmed ben Sirin / Leo Tuscus\n\n![text](132,324,392,384) Somniorum liber\n\n![text](129,434,450,517) Huseby 17 Va\n\n![image](460,834,533,953) black circular hole with vertical white stripe"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0320",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](688,74,916,144) I. b. 62 b.\n\n![text](57,192,531,264) [Bremer, Fredrika]\n\n![text](55,362,999,717) Brev och uppsatser m.m. av och rörande Fredrika Bremer. [Innehåll:] Nygren, C.D., Mitt besök på Årsta, brev från Lotten Dahlgren till Karin Sundström Bremer, F., Anmälan till institut eller uppfostringsanstalt för flickor."
+}

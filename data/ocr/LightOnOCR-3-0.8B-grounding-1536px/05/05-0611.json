@@ -1,0 +1,16 @@
+{
+ "id": "05-0611",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.12,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](499,61,807,122) Vp11e:1997/98:2\n\n![text](88,174,400,355) B o m a n , Iwa & Skoog, Helge\n\n![text](88,406,999,582) BMS, BLI MUSLIM SNABBT! Bearb.: Ole Forsberg. Spelversionen. Pjäshäfte (duplic.). Stockholms Stadsteater.\n\n![text](89,638,435,700) Se realkatalogen!"
+}

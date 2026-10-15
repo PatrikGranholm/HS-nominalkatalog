@@ -1,0 +1,16 @@
+{
+ "id": "21-0419",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,212,333,279) Johan III\n\n![text](40,327,920,452) Bref till befallningsmannen i Upsala 1571.- Orig.\n\n![text](183,441,616,501) = Rålamb. Fol., nr. 170"
+}

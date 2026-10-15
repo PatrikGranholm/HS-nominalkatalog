@@ -1,0 +1,16 @@
+{
+ "id": "03-0202",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](40,219,961,287) [ B a r f o t d.1843 el.44, målare.]\n\n![text](38,339,957,516) Biografiska notiser om B i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. I.52."
+}

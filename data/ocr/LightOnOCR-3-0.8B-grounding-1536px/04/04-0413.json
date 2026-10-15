@@ -1,0 +1,16 @@
+{
+ "id": "04-0413",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](722,29,968,103) i: Vt.128:1.\n\n![text](46,187,768,262) Bernhard af Sachsen Weimar\n\n![text](48,301,518,372) Verser öfver B. - Fol."
+}

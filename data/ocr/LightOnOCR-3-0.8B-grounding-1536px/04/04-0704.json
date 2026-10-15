@@ -1,0 +1,16 @@
+{
+ "id": "04-0704",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/704",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](764,54,884,119) A 14 c\n\n![header](48,106,405,177) [ Birgitta ]\n\n![text](45,217,948,393) Acta ex processu canonizacionis S. Brigitte. 1us Fotostatkopia (neg. och pos.) av Cod. G XI 20 i Biblioteca Comunale di Siena."
+}

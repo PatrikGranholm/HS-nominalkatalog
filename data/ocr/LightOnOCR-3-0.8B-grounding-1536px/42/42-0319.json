@@ -1,0 +1,16 @@
+{
+ "id": "42-0319",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,244,340,317) S j ö b o m , J Fänrik\n\n![text](27,351,662,427) Bref till C. F. Fallén 1794 (4)\n\n![text](131,471,987,541) i: Fallén, C.F., Bref till. 12. Ep.F.1."
+}

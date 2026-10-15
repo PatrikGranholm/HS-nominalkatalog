@@ -1,0 +1,16 @@
+{
+ "id": "26-0324",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](25,248,501,319) L a l i n , Lars Samuel\n\n![text](27,362,969,484) Se: \"Acis, Galatea och Polyfem\" Pastoral ... S. 158."
+}

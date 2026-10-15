@@ -1,0 +1,16 @@
+{
+ "id": "03-0427",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,31,901,101) Vf.27.\n\n![text](41,190,617,261) Bellman, Carl Michael\n\n![text](41,303,943,491) Dikter i samtida afskrift, 72 st. nästan alla tillhörande Fredmans epistlar. [Ekmarks ex.]. Register i början. - 4:0."
+}

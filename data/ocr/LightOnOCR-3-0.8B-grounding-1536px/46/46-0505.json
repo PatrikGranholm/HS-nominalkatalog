@@ -1,0 +1,16 @@
+{
+ "id": "46-0505",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](648,56,893,125) Acc. 1982/143\n\n![text](77,171,451,227) Tabachovitz, Abraham\n\n![text](77,280,213,343) Samling\n\n![text](133,394,812,452) Se provisorisk förteckning i realkat.\n\n![text](755,496,819,577) [L]\n\n![text](684,620,961,681) Tabachovitz, A.\n\n![text](711,801,883,879) 503 96"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0798",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/798",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.82,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](775,19,966,98) * A. 907.\n\n![text](44,181,644,254) Fontevrault - orden\n\n![text](43,296,968,598) La règle des filles religieuses de l'ordre de Fonteurault. Pour la communauté de Nre Dame de Longpré. Faite l'an de Nre Seigners 1630 Le 10 Mars. S.M.B. ... - Sedicimo. Papper. Svart skinnband."
+}

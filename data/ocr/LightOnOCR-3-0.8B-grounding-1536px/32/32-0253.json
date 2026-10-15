@@ -1,0 +1,16 @@
+{
+ "id": "32-0253",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](618,31,903,96) i: I.n.10 a:1.\n\n![text](24,254,442,321) M ö r n e r , Birger\n\n![text](27,366,992,492) Ett brev till Johan Nybom jämte en dikt i manuskript."
+}

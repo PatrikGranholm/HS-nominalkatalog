@@ -1,0 +1,16 @@
+{
+ "id": "04-0227",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](694,104,848,165) S 78 c 2\n\n![text](81,211,829,280) B e r g m a n, Holger Herman (1909- )\n\n![text](81,331,937,447) Kammarmusik och Bilderbok. Inspirare I. Tusch-teckningar. 1 vol. 1971."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0234",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](598,40,918,111) Vp 11d:1964/65:24\n\n![text](46,151,638,269) B r e c h t, Bertolt (1898-1956) ty. förf.\n\n![text](44,296,918,468) Mutter Courage och hennes barn. Översättning av Brita och Johannes Edfelt. Korrigerad av Mona Serenius.\n\n![text](50,531,864,596) Pjäshäfte Dramaten spelåret 1964/65. [Dupl.]"
+}

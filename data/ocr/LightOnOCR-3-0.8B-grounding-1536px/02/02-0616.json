@@ -1,0 +1,16 @@
+{
+ "id": "02-0616",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](722,9,834,72) F.b.2\n\n![text](31,227,585,289) Aschaneus, Martinus\n\n![text](31,340,994,461) Collectio et connectio ... in communem usum reservata ... 1629. 1 vol. fol."
+}

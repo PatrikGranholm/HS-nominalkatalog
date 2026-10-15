@@ -1,0 +1,16 @@
+{
+ "id": "35-0438",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](827,87,934,152) K. 1.\n\n![text](29,248,568,312) Petrejus, Nicolaus\n\n![text](30,360,999,590) Umbra Saxonis Grammatici Danorum Historiographi, tempus et annos singulorum regum Daniae, Interregna quoque et colonias indicans, per Nicol. Petraum exarcta. Folio."
+}

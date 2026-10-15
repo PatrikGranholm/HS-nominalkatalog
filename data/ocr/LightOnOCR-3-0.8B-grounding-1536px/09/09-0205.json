@@ -1,0 +1,16 @@
+{
+ "id": "09-0205",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](53,124,629,199) [D a h l g r e n, Sven, soldat]\n\n![text](50,237,962,317) Bildstein, Christoffer Conrad (1672-1752) överste\n\n![text](48,352,978,532) Order för soldaten Sven Dahlgren att inställa sig vid överste Donaus regemente efter avtjänat straff på Bohus fästning 1731\n\n![text](105,584,401,643) i: Autografaml."
+}

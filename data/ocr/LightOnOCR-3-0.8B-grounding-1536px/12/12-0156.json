@@ -1,0 +1,16 @@
+{
+ "id": "12-0156",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](62,137,999,241) E n b e r g, Lars Magnus (1787-1865) lektor i fil. rektor, prof.\n\n![text](66,299,825,355) Dedikation till landshövdingen Hans Järta\n\n![text](124,418,417,471) i: Autografsaml."
+}

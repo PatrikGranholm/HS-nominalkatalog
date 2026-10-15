@@ -1,0 +1,16 @@
+{
+ "id": "13-0912",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/912",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](72,167,638,279) F o r s s e l l, Lars (1928- ) förf.\n\n![text](75,342,960,398) 1 korrektur med ändringar: Monolog för Grand Guignol\n\n![text](176,454,317,510) i: L 180"
+}

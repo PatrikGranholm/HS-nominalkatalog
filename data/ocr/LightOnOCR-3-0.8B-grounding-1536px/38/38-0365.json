@@ -1,0 +1,16 @@
+{
+ "id": "38-0365",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,107,940,184) [R o h r, Babo Joakim Georg (1718-1800) överste]\n\n![text](50,221,943,287) Bousquet, Jean Louis (1664-1747) generallöjtnant\n\n![text](50,337,925,465) Resepass för searganten Jurgen Joachim von Rohr 1738\n\n![text](109,515,405,571) i: Autografsaml."
+}

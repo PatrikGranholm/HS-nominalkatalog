@@ -1,0 +1,16 @@
+{
+ "id": "05-0416",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](94,110,907,177) [Blomstedt, Ebba Ulrika (1780-1851)]\n\n![text](91,227,850,336) Bruncrona, Abraham Constantin (1784-1864) kommendör\n\n![text](91,401,911,513) Borgensförbindelse för fröknarna Ebba Ulrika Blomstedt och Augusta Bruncrona 1833\n\n![text](149,575,444,628) i: Autografaml."
+}

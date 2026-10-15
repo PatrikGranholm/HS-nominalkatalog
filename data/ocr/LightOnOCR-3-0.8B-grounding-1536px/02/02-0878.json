@@ -1,0 +1,16 @@
+{
+ "id": "02-0878",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/878",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](64,140,458,199) Autografer, franska\n\n![text](62,254,781,371) Se förteckning i realkatalogen alt. pärm över förteckningar utan kort."
+}

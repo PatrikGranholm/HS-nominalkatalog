@@ -1,0 +1,16 @@
+{
+ "id": "50-0233",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](800,33,886,101) R 50\n\n![text](59,124,416,181) Werner, K. F.\n\n![text](59,235,505,294) Werners Thorild-samling.\n\n![text](59,380,376,439) Ej katalogiserad.\n\n![text](703,801,877,875) 282 05"
+}

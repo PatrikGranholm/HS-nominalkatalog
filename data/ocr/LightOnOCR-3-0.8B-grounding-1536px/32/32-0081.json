@@ -1,0 +1,16 @@
+{
+ "id": "32-0081",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](783,18,951,101) A. 694.\n\n![text](27,247,444,314) Murray, Gustaf\n\n![text](27,359,975,482) Predigten in der deutschen Kirche zu Stockholm ... 1769-73. 1 vol. 4:o."
+}

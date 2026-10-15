@@ -1,0 +1,16 @@
+{
+ "id": "20-0170",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](722,10,966,76) A.987a (nr 38)\n\n![text](48,237,846,304) [ Hoof, Johan, kyrkoh. i Fågelås, d. 1709 ]\n\n![text](45,412,969,773) Consistorii regni wällmente betänkande ... K.M. öfwergifwit på rijkzdagen som höls i Stockholm 1680 ... om betänkeligit skulle falla låta candidaten dn: Johannem Hoof blifwa accomoderat med Fugelås pastorat, efter såsom han ... är angifwen ... som skulle han hafwa ... utspridt en willfarande lära om Christi uppståndelse.\n\n![image](465,796,537,925) black circular stamp with vertical white line"
+}

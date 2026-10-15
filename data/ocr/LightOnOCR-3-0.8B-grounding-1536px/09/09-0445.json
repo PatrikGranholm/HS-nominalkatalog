@@ -1,0 +1,16 @@
+{
+ "id": "09-0445",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](711,61,905,127) M 171 a 19\n\n![title](105,204,596,264) Dannemora bruk\n\n![text](105,317,940,491) Dahlgren, Erik W., Excerpter ur Bergskollegii protokoll angående Upplandsbruken Dannemora m. m. 1642-1709."
+}

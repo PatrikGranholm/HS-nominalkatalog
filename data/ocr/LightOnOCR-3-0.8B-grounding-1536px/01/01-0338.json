@@ -1,0 +1,16 @@
+{
+ "id": "01-0338",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](814,64,925,134) M. 1.\n\n![text](44,181,541,247) Advielle, Victor\n\n![text](44,292,946,478) \"Notes sur la Suède 1886\", innehållande notiser såväl i tryck som handskrift rörande Sverige. 1 Vol. Fol. 1907/11."
+}

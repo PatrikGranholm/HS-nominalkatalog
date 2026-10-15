@@ -1,0 +1,16 @@
+{
+ "id": "05-0705",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](28,129,791,190) Bonniér, Olle (1925 konstnär\n\n![text](28,242,972,468) Om Sophie Teauber-Arp. – Övers. av Georges Van- tongerloo, med ill., brevdat. 10.11.49 till Prisma. – övers. av Antoine Pevsner. – övers. av Richard P. Lohse.\n\n![text](62,527,697,587) = Erik Lindegrens papper L 105:979"
+}

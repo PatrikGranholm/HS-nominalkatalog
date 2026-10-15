@@ -1,0 +1,16 @@
+{
+ "id": "08-0624",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](838,27,969,99) U. 62.\n\n![text](47,174,257,245) [C u r i o\n\n![text](44,289,999,359) Boktryckaren Curios akt Nr 2,1697. - 1 Vol.Fol."
+}

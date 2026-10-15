@@ -1,0 +1,16 @@
+{
+ "id": "07-0100",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,111,855,230) [C a r d e l l, Carl Fredrik von (1764-1821) generellöjtnant]\n\n![text](40,279,746,346) Boije, Gustaf (1770-1834) generalmajor\n\n![text](38,398,929,511) Kvitto för överstelöjtnant Carl Fredrik von Cardell 1798\n\n![text](95,571,390,625) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0392",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,24,950,113) A. 75.\n\n![text](25,251,262,322) Regula\n\n![text](29,366,379,427) Sancti Salvatoris"
+}

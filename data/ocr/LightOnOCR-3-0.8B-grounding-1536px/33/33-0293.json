@@ -1,0 +1,16 @@
+{
+ "id": "33-0293",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,254,425,316) Norrbotten\n\n![text](30,367,988,545) Se: Lübecker, C., Förslag huru Norrbottens Läns upodling fortast och lättast kan verkställas ... X. 407.\n\n![text](31,539,987,774) \" : Lybecker, Cl., Projet contenant la manière la plus aisée dont pourrait faire la cultivation de la Bottnie septentrionale ... X. 427."
+}

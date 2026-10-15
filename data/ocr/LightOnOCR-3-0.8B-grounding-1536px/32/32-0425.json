@@ -1,0 +1,16 @@
+{
+ "id": "32-0425",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,104,657,175) [N e t r e l i u s, Jonas, stud.]\n\n![text](42,220,957,284) Boberg, Andreas (1678-1756) prof. i österl. språk\n\n![text](42,337,973,506) Resepass för stud. Daniel Thunberg, Olaus Solberg, Jonas Netrelius, Olaus Lundström och Mauritz Lundström 1740\n\n![text](100,564,396,619) i: Autografsaml."
+}

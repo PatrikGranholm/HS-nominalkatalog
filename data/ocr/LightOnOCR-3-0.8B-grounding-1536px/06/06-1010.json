@@ -1,0 +1,16 @@
+{
+ "id": "06-1010",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1010",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](48,129,930,244) Bäck, Abraham (1713-1795) arkiater, preses i Coll. medicum\n\n![text](50,298,946,425) Anhållan om resepass för sonen Carl Abraham Bäck och för med. cand. Sven Hedin 1775\n\n![text](105,472,402,529) i: Autografsaml."
+}

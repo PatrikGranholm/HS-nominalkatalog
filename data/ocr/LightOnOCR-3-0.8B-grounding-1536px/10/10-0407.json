@@ -1,0 +1,16 @@
+{
+ "id": "10-0407",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](135,133,638,266) [ D u u n, Olav (1876-1939) No. förf. ]\n\n![text](131,431,807,558) E k, Emy. Excerpter och anteckningar i: L 147:27-28"
+}

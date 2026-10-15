@@ -1,0 +1,16 @@
+{
+ "id": "44-0559",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,74,537,144) Stockholmsposten 1778-82\n\n![text](44,181,983,333) Se: Vf 129 (Kellgren, J.H., Verser egenhändigt rättade...).\n\n![page_number](712,796,885,872) 44 555"
+}

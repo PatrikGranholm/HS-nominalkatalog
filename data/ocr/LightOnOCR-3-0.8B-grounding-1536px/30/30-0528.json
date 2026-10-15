@@ -1,0 +1,16 @@
+{
+ "id": "30-0528",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,192,548,272) Max Emil [Pseud.]\n\n![text](90,314,425,381) Se: Blees, Jacob"
+}

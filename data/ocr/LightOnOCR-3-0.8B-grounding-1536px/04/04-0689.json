@@ -1,0 +1,16 @@
+{
+ "id": "04-0689",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/689",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](761,81,844,144) A 22\n\n![text](97,245,382,307) Birgitta\n\n![text](96,361,874,480) Revelaciones extravagantes m.m. Fol. perg. [Vadstena 1400-1450].\n\n![text](94,581,746,657) Även MfH 295 (neg.), MfH 296 (pos.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0421",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.05,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](44,124,954,240) Blum, Michael Adolf (1785-1864) överste, post-inspektor\n\n![text](46,295,198,352) Autograf\n\n![text](101,410,396,468) i: Autografsaml."
+}

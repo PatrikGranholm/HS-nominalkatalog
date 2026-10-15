@@ -1,0 +1,16 @@
+{
+ "id": "04-0123",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](51,98,816,214) Berghman, Gustaf Arvid (1897-1961) hovkamrer\n\n![text](53,267,987,336) Anteckningar om släkten Bergman. (121 bl.) 8:o.\n\n![text](90,388,797,449) i: Arvid Berghmans heraldiska samling.\n\n![text](738,500,838,560) Y 112\n\n![text](52,722,244,792) acc. 76/37"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0368",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](59,230,612,303) [P o r s e, Pether] riddare\n\n![text](56,347,999,417) Se: Bo Jonsson (Grip), Ägobyteshandling...1377.\n\n![text](666,464,953,527) Kempes autogr."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0075",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](774,15,948,96) $\\times$ D. 385.\n\n![text](25,239,566,314) Lagerbring, Sven\n\n![text](29,367,974,554) Föreläsningar öfver Erich Benzelii Collegium i Svenska historien och antiquiteterne 1749 ... ant. af Carl Estenberg. 4:0."
+}

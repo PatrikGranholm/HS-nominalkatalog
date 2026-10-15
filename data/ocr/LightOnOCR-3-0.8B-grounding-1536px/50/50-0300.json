@@ -1,0 +1,16 @@
+{
+ "id": "50-0300",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,229,544,303) [V e r t o t , de, abbé]\n\n![text](27,352,257,413) Hans lefnad\n\n![text](88,460,988,584) i: Celse nr 14, Berömmelige och lärde mäns monnen, sid. 201. I. 10.\n\n![text](707,801,879,875) 662 05"
+}

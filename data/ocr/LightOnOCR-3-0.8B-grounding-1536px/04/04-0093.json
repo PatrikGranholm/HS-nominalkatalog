@@ -1,0 +1,16 @@
+{
+ "id": "04-0093",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](68,88,968,162) [ B e r g e r, Johan Henning (1872-1924), förf. ]\n\n![text](67,207,727,270) Ek, Emy. Excerpter och anteckningar\n\n![text](68,324,288,388) i: L 147:11"
+}

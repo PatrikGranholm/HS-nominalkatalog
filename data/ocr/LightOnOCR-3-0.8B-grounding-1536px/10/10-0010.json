@@ -1,0 +1,16 @@
+{
+ "id": "10-0010",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](37,160,533,230) D i d r i k af B e r n\n\n![text](37,264,896,347) Se: Stycken af en Diaetetik ... = K. 45."
+}

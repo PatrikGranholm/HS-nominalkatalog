@@ -1,0 +1,16 @@
+{
+ "id": "16-0635",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/635",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](77,131,705,199) [Gustafson, Anders, dräng]\n\n![text](75,232,910,290) Bruncrona, Gustaf Adolf (1778-1855) kansliråd\n\n![text](75,348,873,460) Resepass för kapten Gustaf Adolf Ramsay och drängen Anders Gustafson 1818\n\n![text](133,522,427,574) i: Autografsaml."
+}

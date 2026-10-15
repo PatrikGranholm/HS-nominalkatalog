@@ -1,0 +1,16 @@
+{
+ "id": "01-0303",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](107,133,999,318) Adlersström, Johannes Gustaf (16-- - 1721) lagman, vice lands- hövding\n\n![text](107,362,946,481) Inlaga till Svea hovrätt, 1716 i en tvist med bruksinspektor Johan Rök\n\n![text](161,536,457,593) i: Autografsaml."
+}

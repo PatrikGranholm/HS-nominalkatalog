@@ -1,0 +1,16 @@
+{
+ "id": "30-0399",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.13,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](724,64,842,133) Vp 304\n\n![text](42,147,707,207) Sceneri till MARQUIS DE LA FERRIÈRE."
+}

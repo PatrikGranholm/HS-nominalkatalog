@@ -1,0 +1,16 @@
+{
+ "id": "44-0532",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](781,13,972,94) i: M. 54.\n\n![text](25,246,381,309) Stockholm\n\n![text](27,356,999,477) Tessinska huset. Köpehandlingar rörande Tessinska huset eller n.v. Öfverståthållare-huset. Fol.\n\n![text](712,792,885,870) 629 44"
+}

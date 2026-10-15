@@ -1,0 +1,16 @@
+{
+ "id": "26-0270",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](779,31,948,103) R. 33 b.\n\n![text](25,249,503,318) Lagerlöf, Selma\n\n![text](25,377,964,557) Nils Holgerssons underbara resa genom Sverige. Manuskript i utskrift av Valborg Olander, använt vid tryckningen. 1 pf. folio."
+}

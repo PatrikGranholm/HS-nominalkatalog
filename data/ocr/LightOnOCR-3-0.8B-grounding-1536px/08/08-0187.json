@@ -1,0 +1,16 @@
+{
+ "id": "08-0187",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](39,140,655,217) [C o l l e g i u m medicum ]\n\n![text](38,258,961,387) Se: Reuterholm, N.E-n.: Kongl. Förordningar om farsoot... - $\\beta$ . 21.\n\n![text](479,396,601,496) $\\times$ 21"
+}

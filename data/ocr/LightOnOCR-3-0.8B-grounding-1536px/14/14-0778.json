@@ -1,0 +1,16 @@
+{
+ "id": "14-0778",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/778",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](790,23,980,96) B. 269 b.\n\n![title](40,175,520,245) F ö r o r d n i n g a r\n\n![text](42,287,982,467) F ö r o r d n i n g a r, instruktione r o c h b r e v, u f ä r d a - d e a v K u n g l. M a j : t, h a n d s k r i v n a o c h t r y c k t a . - 1 V o l . , 8 : 0, v i t t p e r g . - b d."
+}

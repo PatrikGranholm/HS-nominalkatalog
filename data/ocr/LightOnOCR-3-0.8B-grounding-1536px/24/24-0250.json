@@ -1,0 +1,16 @@
+{
+ "id": "24-0250",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](544,46,864,118) Vp 11d:1967/68:83\n\n![text](61,160,660,281) K o r p i l i n n a, Esko (1928- fi. förf.\n\n![text](65,340,490,396) Vi ska mörda Bobrikoff.\n\n![text](62,439,881,506) Päshäfte Dramaten spelåret 1967/68. [Dupl.]"
+}

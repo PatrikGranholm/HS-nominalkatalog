@@ -1,0 +1,16 @@
+{
+ "id": "19-0716",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/716",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](35,197,433,267) Hjärne, Urban\n\n![text](38,316,266,376) Om salter.-\n\n![text](118,364,920,490) i: Reuterholm, N.E-n: Samling uti läkekonsten. 2. S. 116-158. = X. 64:2."
+}

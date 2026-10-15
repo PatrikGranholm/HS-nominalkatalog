@@ -1,0 +1,16 @@
+{
+ "id": "28-0593",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](698,25,860,92) i: H.36.\n\n![text](52,254,457,333) [L i n n é, släkten]\n\n![text](49,369,983,498) Linneiska slägten. Fol. 2 bl. - Fotostatkopior och negativ."
+}

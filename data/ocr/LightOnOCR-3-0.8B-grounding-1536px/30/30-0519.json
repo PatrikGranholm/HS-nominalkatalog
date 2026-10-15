@@ -1,0 +1,16 @@
+{
+ "id": "30-0519",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](48,220,999,348) [Maupassant, Guy Henry René Albert de] (1850-93) fr. förf.\n\n![text](46,401,969,577) Se: Bergegren, H., Den moderna novellens mästare... i: L.35:6."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0503",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](757,29,924,94) H.s.1 a.\n\n![text](27,254,299,313) S c h e u t z\n\n![text](28,362,924,488) Stamtavla över släkten Scheutz. Ett bl. fol. inlagdt i papprulle."
+}

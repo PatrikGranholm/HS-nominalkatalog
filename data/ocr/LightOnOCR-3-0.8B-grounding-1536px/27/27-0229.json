@@ -1,0 +1,16 @@
+{
+ "id": "27-0229",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/229",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,31,896,93) U 405\n\n![text](111,145,931,547) Leiden. Bibliotheek der Rijks-universiteit. Catalogus librorum tam impressorum quam manuscriptorum bibliothecae publicae universitatis Lugduno-Batavae. Lugduni apud Batavos 1716. Fol. Anteckningar av Walde, Otto (1879-1963) ang. drottn. Kristinas bibliotek."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0411",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](812,64,970,131) Vf 238:6\n\n![text](70,177,835,297) Cederborgh, Fredric (1784-1835) författare\n\n![text](70,357,498,470) Manuskript till dikter. 76 bl. fol. o. 8:o"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0210",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](48,58,346,182) STRINDBERG\n\n![header](600,0,1000,190) Sg/Sg/kopie saml.\n\n![text](54,253,509,407) Gold~Synthese\n\n![text](53,370,955,640) Foton av orig. i Adalbert Stifter Inst, i Linz.\n\n![page_number](703,811,875,894) 45 208"
+}

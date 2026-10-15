@@ -1,0 +1,16 @@
+{
+ "id": "37-0021",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](824,22,972,103) A. 183.\n\n![text](25,250,425,311) Psalterium\n\n![text](25,359,931,483) Handskrift från slutet av 1300- 1. början av 1400-talet. (?) Perg. 1 vol. 8:o."
+}

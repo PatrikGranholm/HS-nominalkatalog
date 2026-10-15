@@ -1,0 +1,16 @@
+{
+ "id": "06-0315",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](42,158,790,224) Bremer, Fredrika (1801-1865) förf:a\n\n![text](44,271,197,331) Autograf\n\n![text](99,386,396,444) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0155",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](801,16,972,98) Vp. 267.\n\n![text](27,249,709,314) S a l t z a , Eduvard Fredrik von\n\n![text](26,359,914,484) Ändamålet segrar öfver försåtet. Dram i tre akter. 4:0."
+}

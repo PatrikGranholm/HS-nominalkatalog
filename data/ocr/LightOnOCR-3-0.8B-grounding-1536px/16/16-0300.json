@@ -1,0 +1,16 @@
+{
+ "id": "16-0300",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.88,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,70,933,193) [Gråberg, Catharina Elisa g. Eckman (1724-1791)]\n\n![text](42,237,929,356) Benzelstierna, Lars (1719-1800) prof. i grek. o. teol., biskop\n\n![text](29,412,963,868) Skrivelse ang. nedanstående änkors understöd 1779: 1 Komministern i Järna Lahlenii änka Sara Margareta Fahlander 2 Kyrkoherden i Fläckebo Arlbergs änka Johanna Gråberg 3 Prosten i Gagnef Mag. Eckmans änka Lisa Gråberg 4 Kyrkoherden i Kohlebäck Dahlins änka Anna Stina Salenia\n\n![image](466,814,537,931) black circle with vertical gray line\n\n![text](79,903,372,956) i: Autografsaml."
+}

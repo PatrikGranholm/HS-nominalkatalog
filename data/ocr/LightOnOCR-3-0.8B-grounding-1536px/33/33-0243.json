@@ -1,0 +1,16 @@
+{
+ "id": "33-0243",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](575,41,879,107) Vp 11e:1969/70:8\n\n![text](53,124,729,190) N o r l a n d e r , Emil (1865-1935)\n\n![text](55,242,709,303) Den förgyllda largöken. Sommarspex.\n\n![text](53,352,990,419) Pjäshäfte Stadsteatern spelåret 1969/70. [Duplic.]"
+}

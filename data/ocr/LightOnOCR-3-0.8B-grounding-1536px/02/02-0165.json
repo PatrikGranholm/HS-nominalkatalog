@@ -1,0 +1,16 @@
+{
+ "id": "02-0165",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,133,914,254) [Angerstein, Johan Reinhold (1752- ) löjtnant]\n\n![text](37,307,983,426) Ehrenbill, Ulrik Gottlieb (1733-1795) generalmajor, landshövding, pres. i statskontoret\n\n![text](37,481,966,596) Resetillstånd för löjtnanten Johan Reihhold Angerstein, 1781\n\n![text](94,654,391,708) i: Autografsaml.\n\n![image](466,807,538,931) black circular stamp with vertical gray line"
+}

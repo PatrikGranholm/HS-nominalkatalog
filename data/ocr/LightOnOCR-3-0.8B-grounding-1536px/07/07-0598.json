@@ -1,0 +1,16 @@
+{
+ "id": "07-0598",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](770,40,938,105) D.325 a.\n\n![text](38,181,492,247) C e l s e , Magnus von\n\n![text](37,299,997,416) Avskrifter av äldre och samtida skrifter rörande den europeiska politiken m.m. - 4:0.\n\n![text](120,411,856,476) [4:0 nr 5 i den Celseska samlingen.]"
+}

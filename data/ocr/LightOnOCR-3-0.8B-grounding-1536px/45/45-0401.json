@@ -1,0 +1,16 @@
+{
+ "id": "45-0401",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](767,56,981,127) Sg osign. 6\n\n![text](65,148,569,209) S t r i n d b e r g, August\n\n![text](65,258,917,384) Syndabocken. Msk.skr. Tryck-ms med korr.-ändr. av Sg.\n\n![page_number](709,800,881,877) 668 57"
+}

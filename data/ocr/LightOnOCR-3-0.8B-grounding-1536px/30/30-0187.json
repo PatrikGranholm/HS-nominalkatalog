@@ -1,0 +1,16 @@
+{
+ "id": "30-0187",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](840,22,972,107) S. 65.\n\n![text](25,250,564,317) Malmström, August\n\n![text](27,362,999,733) Handteckningar med blyerts under ett sammanträde av Stockholms Högskoleförening. (Porträtt av vid sammanträdet närvarande, tecknade i marginalen av det till diskussion föreliggande \"Förslag till Grundstadgar för Stockholms Högskola.) 1 pf. fol."
+}

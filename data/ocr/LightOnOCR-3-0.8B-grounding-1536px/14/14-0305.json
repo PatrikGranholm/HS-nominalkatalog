@@ -1,0 +1,16 @@
+{
+ "id": "14-0305",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](768,25,961,99) X. 654 a.\n\n![text](37,174,394,244) F r i e s , Elias\n\n![text](38,289,511,363) Växtgeografi.- Orig."
+}

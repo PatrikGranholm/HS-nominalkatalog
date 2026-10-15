@@ -1,0 +1,16 @@
+{
+ "id": "15-0128",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](580,22,885,94) Vp 11e:1972/73:9\n\n![text](63,135,459,314) Garpe, Margareta & Osten, Suzanne (1944- )\n\n![text](64,365,785,424) Ge mej adressen. Musik: Gunnar Edander.\n\n![text](61,477,992,540) Pjäshäfte Stadsteatern spelåret 1972/73. [Duplic.]"
+}

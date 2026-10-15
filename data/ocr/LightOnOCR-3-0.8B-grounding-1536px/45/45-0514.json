@@ -1,0 +1,16 @@
+{
+ "id": "45-0514",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](77,68,392,174) STRINDBERG\n\n![header](685,33,962,211) SgKB 2001/89 liggetre l.mag. 2\n\n![text](51,213,862,527) Axel Strindberg: Tekning av Sgs Fjeldsemus på Riddarhusen. Med antekningar av August Sg.\n\n![text](711,794,885,876) 45 512"
+}

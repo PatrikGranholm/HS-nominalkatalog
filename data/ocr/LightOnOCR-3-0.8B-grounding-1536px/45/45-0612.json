@@ -1,0 +1,16 @@
+{
+ "id": "45-0612",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](790,16,953,94) I.s. 48 b\n\n![text](20,166,809,257) S t r å l e af Ekna, Nils Wilhelm (1787-1853)\n\n![text](23,284,653,368) Dagbok för åren 1821-52. 1 vol., 8:o.\n\n![text](703,807,874,884) 019 57"
+}

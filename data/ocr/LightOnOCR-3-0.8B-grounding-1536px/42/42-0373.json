@@ -1,0 +1,16 @@
+{
+ "id": "42-0373",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](40,58,538,177) ARTHUR SJÖGREN\n\n![header](692,28,977,179) SgKB:2002/60\n\n![text](53,262,999,409) STRINDBERG: *J Rida Rummet*. Stalm 1920\n\n![text](62,400,924,710) nedvundet Sjögrens original till omslaget med hans kommentarer. För omslaget t. april. 1907."
+}

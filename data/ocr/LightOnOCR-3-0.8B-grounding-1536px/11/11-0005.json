@@ -1,0 +1,16 @@
+{
+ "id": "11-0005",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,137,938,205) E b e r s t e i n, Carl Johan (1758-1838) biskop\n\n![text](46,252,200,312) Autograf\n\n![text](102,367,399,424) i: Autografsaml."
+}

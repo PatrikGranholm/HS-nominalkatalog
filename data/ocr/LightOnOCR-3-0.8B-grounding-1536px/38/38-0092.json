@@ -1,0 +1,16 @@
+{
+ "id": "38-0092",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](788,21,951,101) *D. 739.\n\n![text](28,249,606,312) R i d d e r m a r c k , Lars\n\n![text](29,361,999,538) Tienlig skrapa öfwer ... Les anecdotes de Suede eller Geheime Nachrichten von Schwedischen Hofe. ... Samtida afskrift."
+}

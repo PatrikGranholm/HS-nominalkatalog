@@ -1,0 +1,16 @@
+{
+ "id": "50-0160",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](654,28,827,91) L 95:2:32\n\n![text](40,138,713,257) Vennberg, Karl G. (1910-1995) författare\n\n![text](41,317,488,375) Fiskefärd. Sthlm 1949.\n\n![text](40,427,531,488) Med ded.till Moa Martinson\n\n![text](696,807,870,882) 651 05"
+}

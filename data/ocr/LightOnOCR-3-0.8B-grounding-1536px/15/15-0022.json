@@ -1,0 +1,16 @@
+{
+ "id": "15-0022",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](79,125,675,247) G a d o l i n, Johan (1760-1852) prof.\n\n![text](81,328,806,389) Intyg för Conrad Wilhelm Nylander, 1809\n\n![text](194,446,487,500) i: Autografsaml."
+}

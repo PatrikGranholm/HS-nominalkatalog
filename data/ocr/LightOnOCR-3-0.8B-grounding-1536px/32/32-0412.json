@@ -1,0 +1,16 @@
+{
+ "id": "32-0412",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](698,29,949,109) U. 333: 1-6.\n\n![title](27,247,650,322) [N e s c h e r , Daniel Georg]\n\n![text](27,366,972,660) Vetenskaplig förteckning öfver Daniel Georg Neschers samling af Böcker, Handskrifter, Kartor m.m. hörande till Sveriges Geographi och Historia. Med hänvisningar och Anmärkningar. 6 volymer folio."
+}

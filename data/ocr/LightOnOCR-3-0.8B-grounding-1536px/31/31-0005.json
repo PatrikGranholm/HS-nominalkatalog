@@ -1,0 +1,16 @@
+{
+ "id": "31-0005",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.79,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,242,831,312) S t. M e c h t i l d s uppenbarelser\n\n![text](27,357,620,431) Bok. 1 kap. 66-67, Utdrag ur.\n\n![text](90,474,1000,600) i: Bernhard av Clairvaux, Om gudeligt lefverne. bl. 119-121. A.9\n\n![text](87,587,1000,714) \": Bönbok, Märeta Turesdotters, bl. 81-83. A.37.\n\n![text](87,701,1000,837) \": Bönbok, Ingegerd Ambjörnsdotters, bl. 88-89. A.43."
+}

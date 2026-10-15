@@ -1,0 +1,16 @@
+{
+ "id": "10-0138",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](41,141,516,227) [D o l f i n , Ferigo ]\n\n![text](38,262,966,394) Se: Priolo,A.: Instruktion... (Sparfwenfeldt nr.25). = D.1249."
+}

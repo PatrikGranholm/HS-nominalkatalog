@@ -1,0 +1,16 @@
+{
+ "id": "06-0702",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/702",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](777,48,924,116) I.1. 4.\n\n![text](47,215,581,282) Brunnerus, Martin\n\n![text](48,333,941,454) Oratio in vitam et obitum Johannis Lenaei... 1669. Afschrift. - 4:0."
+}

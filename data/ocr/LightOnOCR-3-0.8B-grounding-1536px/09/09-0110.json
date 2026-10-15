@@ -1,0 +1,16 @@
+{
+ "id": "09-0110",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](49,164,668,229) Dahlgren, Carl Fredrik\n\n![text](50,277,970,347) Se: Aganippiska Sällskapet. - Fol. = Vo. 1.\n\n![text](70,363,969,487) \": Vattensko-pan, Den Heliconska, vittert tidningsblad 1839,40. - = Vo. 1."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0235",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](751,17,922,80) H.5:1-10\n\n![text](40,181,434,249) Anrep, Gabriel\n\n![text](40,295,923,587) Stantaflor och släktuppgifter insända till G- A- rörande: A) Släkter intagna i Sv. Slägtboken, med brefvexling ; B) Släkter ej intagna i Sv.Slägtb, med brefvexling . - 10 portf.\n\n![text](792,631,922,704) 1907/7"
+}

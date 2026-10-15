@@ -1,0 +1,16 @@
+{
+ "id": "20-0546",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/546",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,22,979,90) i: Vt.128.\n\n![text](37,177,698,250) Håkansson, Ola i Rödeby\n\n![text](40,296,452,364) Vid hans graf 1853.-"
+}

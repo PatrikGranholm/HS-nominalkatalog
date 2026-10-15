@@ -1,0 +1,16 @@
+{
+ "id": "06-0346",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](31,235,522,317) [Bremer, Fredrika]\n\n![text](53,357,919,475) Se: Johanson, Klara, Excerpter om Fredrika Bremer. 1-2.\n\n![text](666,474,891,536) L 2:29:1-2."
+}

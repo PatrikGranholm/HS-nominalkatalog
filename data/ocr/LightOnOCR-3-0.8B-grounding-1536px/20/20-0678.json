@@ -1,0 +1,16 @@
+{
+ "id": "20-0678",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/678",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,191,435,257) Haverö kyrka\n\n![text](37,304,918,424) Se: Scholanderarkivet. Kartong 1. Uplands- resan 1851. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0914",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/914",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,132,844,198) F o r s s e l l, Lars (1928- förf.\n\n![text](27,244,583,312) Narren. [Korr. med ändringar.]\n\n![text](175,364,808,424) = Erik Lindegrens papper L 105:989"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0398",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,181,540,247) D a n d e r y d s härad\n\n![text](42,290,942,414) Ärfteligen...bortgifne Gods uti... D. härad. 1655.\n\n![text](185,444,635,507) = Engestr. C.VII.1.18."
+}

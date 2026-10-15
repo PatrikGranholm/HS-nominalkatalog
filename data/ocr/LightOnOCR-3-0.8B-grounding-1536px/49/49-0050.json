@@ -1,0 +1,16 @@
+{
+ "id": "49-0050",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](20,248,338,312) Vadstena\n\n![text](22,362,999,477) Ett antal predikningar av kyrkoherden i Vadstena Jakob Israel Köhler finnes i: A. 644 d.\n\n![page_number](701,811,874,888) 670 67"
+}

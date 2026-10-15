@@ -1,0 +1,16 @@
+{
+ "id": "05-0405",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](38,154,896,272) Blomcreutz, Didrik (1686-1751) major, kommendant\n\n![text](41,327,544,389) Intyg för Simon Taskie 1725\n\n![text](96,445,394,501) i: Autografsaml."
+}

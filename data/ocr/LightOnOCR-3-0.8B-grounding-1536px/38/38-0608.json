@@ -1,0 +1,16 @@
+{
+ "id": "38-0608",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](794,18,928,106) H. 49.\n\n![text](25,254,646,324) Rothlieb, Carl Fredrik\n\n![text](25,366,999,492) Historisk och biographisk stammtafla över Oldenburgska ätten författad 1812. Orig.Atl.fol."
+}

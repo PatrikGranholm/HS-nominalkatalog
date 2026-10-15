@@ -1,0 +1,16 @@
+{
+ "id": "16-0221",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](52,67,374,132) Gripsholm\n\n![text](53,177,515,242) Ahnlund, Nils, excerpter.\n\n![text](109,287,298,353) i: L 69:60"
+}

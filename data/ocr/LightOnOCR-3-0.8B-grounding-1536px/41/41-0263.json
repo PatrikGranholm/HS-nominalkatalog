@@ -1,0 +1,16 @@
+{
+ "id": "41-0263",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,241,931,322) S c h u l t z , Johan Gustaf (1839-69), Poet\n\n![text](30,364,994,488) Se: Böttiger, C.W., Sonette, deutsch von J.G.S- l-x. 4:o. Vf. 57."
+}

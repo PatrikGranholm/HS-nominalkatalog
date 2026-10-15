@@ -1,0 +1,16 @@
+{
+ "id": "52-0515",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,11,948,96) i: $^{\\text{D}}$ . 944.\n\n![text](24,237,585,314) Örnsköld, L A\n\n![text](25,349,761,427) Ödmukt memorial 11 nov. 1760. 4 bl.\n\n![page_number](694,814,866,890) 515 25"
+}

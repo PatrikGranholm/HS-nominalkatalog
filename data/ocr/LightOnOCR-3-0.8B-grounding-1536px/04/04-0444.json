@@ -1,0 +1,16 @@
+{
+ "id": "04-0444",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,29,927,96) M.224.\n\n![text](48,196,687,262) Berzelius, Johan Jacob\n\n![text](49,311,999,487) Resejournal förd under resa till England, Frankrike, Schweitz och Tyskland 1818/1819. - Orig. Fol."
+}

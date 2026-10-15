@@ -1,0 +1,16 @@
+{
+ "id": "52-0225",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](35,127,685,202) [Åkerberg, Isak, malmletare]\n\n![text](33,246,742,314) Bierchenius, Hans (1691-1750) assessor\n\n![text](33,360,979,483) Anhållan om resepass för malmletaren Isak Åkerberg, 1744\n\n![text](90,539,385,593) i: Autografsaml.\n\n![image](464,807,537,929) black circular stamp with vertical white line\n\n![text](694,814,866,890) 522 75"
+}

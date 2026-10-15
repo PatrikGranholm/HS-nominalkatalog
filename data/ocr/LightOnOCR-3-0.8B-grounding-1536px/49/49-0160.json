@@ -1,0 +1,16 @@
+{
+ "id": "49-0160",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](772,23,931,87) L 38: 16\n\n![text](87,135,948,257) Wahlström, Lydia Katarina (1869-1954) historiker, pedagog, förf:a\n\n![text](88,311,946,485) Uppsatsskrivning samt språkstilar för examen (1887-88?) och anteckningsböcker för latin och nordiska språk.\n\n![page_number](703,804,875,879) S8L 67"
+}

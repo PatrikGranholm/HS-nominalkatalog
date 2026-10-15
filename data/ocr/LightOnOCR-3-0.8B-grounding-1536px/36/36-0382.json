@@ -1,0 +1,16 @@
+{
+ "id": "36-0382",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/382",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,251,713,312) Posse, Göran, till Hellekis\n\n![text](33,361,999,482) Acta publica till bevis och belysning af hertig Carls falska lagtolkning.\n\n![text](218,528,646,596) Rålamb. Fol. N:o 136."
+}

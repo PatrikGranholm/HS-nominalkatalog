@@ -1,0 +1,16 @@
+{
+ "id": "03-0342",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/342",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](580,86,881,151) Vp 11d:1981/82:3\n\n![text](100,198,955,314) Beckman, Erik Wilhelm Montan (1935- ) förf.\n\n![text](101,370,562,429) 3 X BECKMAN, tre hörspel.\n\n![text](100,677,953,744) Pjäshäfte Dramaten spelåret 1981/82. [Duplic.]\n\n![image](466,812,538,931) black circle with vertical gray line"
+}

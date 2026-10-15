@@ -1,0 +1,16 @@
+{
+ "id": "12-0147",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/147",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,128,929,242) E n a n d e r, Samuel (1652-1710) kamrer, adlad Enhjelm\n\n![text](52,297,408,356) Se: Enhjelm, Samuel"
+}

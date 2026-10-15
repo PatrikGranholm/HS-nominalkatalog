@@ -1,0 +1,16 @@
+{
+ "id": "05-0591",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/591",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](759,12,912,79) U 387:51\n\n![text](39,237,620,306) Bokutställningar\n\n![text](39,384,500,447) Bogotá, utställning 1938."
+}

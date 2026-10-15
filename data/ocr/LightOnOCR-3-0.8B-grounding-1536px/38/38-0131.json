@@ -1,0 +1,16 @@
+{
+ "id": "38-0131",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](803,25,950,98) I. 107.\n\n![text](31,251,429,312) Riksbanken\n\n![text](30,360,891,484) Matrikel öfver Riksbankens tjenstemän till 1816, fortsatt till 1820-talet. Fol."
+}

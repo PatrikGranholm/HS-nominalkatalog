@@ -1,0 +1,16 @@
+{
+ "id": "26-0072",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,84,931,145) D 332:2\n\n![text](55,162,761,279) Lagerbring, Sven (1707-1787) historiker\n\n![text](55,337,964,623) Dissertatio historica de novissimiis per Europam revolutionibus earumque caussis. Lund 1774. Resp. Bengt Lidner. Interfolierat ex. med anteckningar av okänd opponent."
+}

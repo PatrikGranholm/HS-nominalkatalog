@@ -1,0 +1,16 @@
+{
+ "id": "06-1020",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1020",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](105,127,351,184) Bäck, Mats\n\n![text](105,209,964,383) Ivar Andersons papper, avhandling: Från klass-solidaritet till nationalism, A J Christiernsons försvars-och utrikessyn 1900-1920,\n\n![text](200,499,370,557) i: L 91:2"
+}

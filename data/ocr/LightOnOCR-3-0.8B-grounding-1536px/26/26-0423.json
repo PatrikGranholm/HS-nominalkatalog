@@ -1,0 +1,16 @@
+{
+ "id": "26-0423",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](816,25,946,103) B. 33.\n\n![title](26,250,426,319) Landslagen\n\n![text](27,374,992,557) Magnus Erikssons landslag.- Skriven i slutet av 1400-t. 201 bl. papp. 4:o. - Schlyter, Uppl. XXXIV, M.E.11.XLIX."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0001",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](157,11,788,367) START\n\n![title](11,438,940,780) 45 Str-Sva\n\n![text](712,801,887,881) 45 000"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0222",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](26,248,300,320) R i k s r å d\n\n![text](27,361,641,437) Kongl. råd i Sverige af ålder.\n\n![text](168,472,722,548) Engestr. B.I.1.25.(N:o 21)."
+}

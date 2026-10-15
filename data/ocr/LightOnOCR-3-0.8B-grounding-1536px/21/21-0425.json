@@ -1,0 +1,16 @@
+{
+ "id": "21-0425",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,221,318,290) Johan III\n\n![text](27,327,999,463) Konung Johans patent till riksens ständer 2 jan. 1590 [betr. hans planer mot Ryssland].\n\n![text](131,496,679,574) Engestr. B.I.1.11. (nr 35)."
+}

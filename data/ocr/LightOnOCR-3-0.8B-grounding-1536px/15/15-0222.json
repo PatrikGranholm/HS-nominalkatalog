@@ -1,0 +1,16 @@
+{
+ "id": "15-0222",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](105,129,777,252) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](107,332,814,394) Intyg för Adam Ferdinand Westman, 1842\n\n![text](216,476,511,532) i: Autografsaml."
+}

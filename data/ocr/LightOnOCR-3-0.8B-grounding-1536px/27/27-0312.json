@@ -1,0 +1,16 @@
+{
+ "id": "27-0312",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](33,77,666,162) [L e L o n g, Isaac (1683-1744)]\n\n![text](33,197,496,264) Ahnlund, Nils, excerpter.\n\n![text](87,309,295,375) i: L 69:127"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0240",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.44,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](185,249,637,324) Dals härad, Österg.län.\n\n![text](185,364,492,434) F.h.7. avd.108."
+}

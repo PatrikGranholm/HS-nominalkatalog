@@ -1,0 +1,16 @@
+{
+ "id": "04-0197",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,54,918,124) I.142.\n\n![text](41,217,639,287) Bergman, Hampus Gustaf\n\n![text](40,336,996,462) Matrikel öfver Linköpings stift 1822. Interfol. ex. med tillägg af M- L- Ståhl."
+}

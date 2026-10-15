@@ -1,0 +1,16 @@
+{
+ "id": "27-0006",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](38,137,274,207) Lappar\n\n![text](40,244,999,421) Se: Daouglas, G., [Skrifvelse till kungl. maj:t angående lapparna, dat. 25 mars 1695]. X. 281a: 1"
+}

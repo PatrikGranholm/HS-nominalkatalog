@@ -1,0 +1,16 @@
+{
+ "id": "41-0058",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](26,225,625,297) [S c h m e d e m a n , Johan]\n\n![text](27,344,987,527) Se: Gahm-Persson, S.L., Egenhänd. afskr. af handl. rör. Svenska private personer. 3. N:o 111-159. I. 30."
+}

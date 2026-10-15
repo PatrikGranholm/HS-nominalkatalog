@@ -1,0 +1,16 @@
+{
+ "id": "01-0789",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/789",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](48,227,444,302) [Alvastra]\n\n![text](49,343,931,575) Se : Brask, J. : Kronologisks anteckningar om Vreta och Alvastra kloster.... i : Peringshiöld, J. : Monumenta Sveo-Goth. 7, 7."
+}

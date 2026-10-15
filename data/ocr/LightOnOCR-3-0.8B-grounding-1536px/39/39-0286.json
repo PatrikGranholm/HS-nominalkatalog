@@ -1,0 +1,16 @@
+{
+ "id": "39-0286",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](162,254,733,324) Råby-Rönö socken, Söderm.län.\n\n![text](161,366,529,434) F.h.6. avd.21,106.\n\n![text](162,481,327,548) F.1.9:2."
+}

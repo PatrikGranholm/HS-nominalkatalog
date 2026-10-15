@@ -1,0 +1,16 @@
+{
+ "id": "10-0239",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](831,38,962,112) X. 32.\n\n![text](44,142,638,212) D rossander, Andreas\n\n![text](42,254,923,441) Collegium physiologicum de antropologia seu corporis humani constitutione. Från slutet af 1600-talet. - 1 Vol. 4:0."
+}

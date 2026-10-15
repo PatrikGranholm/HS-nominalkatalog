@@ -1,0 +1,16 @@
+{
+ "id": "15-0192",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](72,133,559,207) [ Ge i j e r, Anna-Lisa ]\n\n![text](109,304,999,372) D a h l g r e n, Ulrika Magdalena, f. von Heland\n\n![text](110,454,762,514) Om Anna-Lisa Geijer, utdrag ur brev\n\n![text](387,598,558,660) i: L 50:9"
+}

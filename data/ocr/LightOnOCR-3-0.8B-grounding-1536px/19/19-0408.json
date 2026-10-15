@@ -1,0 +1,16 @@
+{
+ "id": "19-0408",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.58,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](616,34,788,96) L 95:2:14\n\n![text](40,137,824,262) Henrikson, Alf R.S. (1905- ) författare, översättare\n\n![text](41,289,913,354) All God’s Chillun Got Wings. by Eugene O’Neill.\n\n![text](41,415,547,471) Med ded. till Moa Martinson"
+}

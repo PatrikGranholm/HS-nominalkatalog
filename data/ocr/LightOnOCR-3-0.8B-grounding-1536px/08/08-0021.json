@@ -1,0 +1,16 @@
+{
+ "id": "08-0021",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](692,15,896,80) i: X. 830.\n\n![title](40,172,355,234) Cirkulär\n\n![text](40,272,982,582) K. M:ts cirkulär till befälhaftvande Amiralen för Örlogsflottan och chefen för arméens flotta d.26 Nov.1812 (tryckt). Interfol. ex. med handskrifvet \"Underdånigt project till ändringar\" i detta cirkulär."
+}

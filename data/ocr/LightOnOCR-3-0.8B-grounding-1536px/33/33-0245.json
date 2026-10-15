@@ -1,0 +1,16 @@
+{
+ "id": "33-0245",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](601,21,932,90) Vp 11e:1994/95:6\n\n![text](70,81,461,143) Norlin, Arne (1947- )\n\n![text](70,196,583,370) Se: Jalmert-Moritz, Inger & Tinbäck du Rées, Kay\n\n![text](71,421,523,480) FLODHÄSTAR, FINNS DOM?\n\n![image](459,824,531,943) circular hole with vertical dark stripe"
+}

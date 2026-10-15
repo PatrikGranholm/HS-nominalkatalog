@@ -1,0 +1,16 @@
+{
+ "id": "48-0301",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](798,19,948,100) X. 526.\n\n![text](25,244,785,311) Törnehielm, Mårten Knutsson\n\n![text](25,359,968,596) Collectanea eller Continuation af några flere Anmärkningar, Cataloguen af Konstkammaren vid Malmwijk tillhörande. Skrefne och Colligerade af M.K.T. 1 pf. fol.\n\n![text](703,801,874,876) 00£ 87"
+}

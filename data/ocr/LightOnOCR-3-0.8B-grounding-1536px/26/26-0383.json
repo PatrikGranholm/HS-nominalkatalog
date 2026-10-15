@@ -1,0 +1,16 @@
+{
+ "id": "26-0383",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](40,89,546,154) Landskapsmöten\n\n![text](44,198,230,263) 1656-1657.\n\n![text](44,314,503,377) Ahnlund, Nils, excerpter.\n\n![text](98,427,286,491) i: L 69:85"
+}

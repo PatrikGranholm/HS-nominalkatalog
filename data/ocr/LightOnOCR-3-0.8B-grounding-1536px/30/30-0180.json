@@ -1,0 +1,16 @@
+{
+ "id": "30-0180",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](712,0,901,70) l. 6:2a-p.\n\n![text](48,219,994,349) [ ]\n\nMalmsten, Pehr Henric (1811-1883) med.prof\n\n![text](50,401,846,464) Professor Pehr Henric Malmstens papper.\n\n![text](92,484,662,548) a-d. Brev till P.H.Malmsten.\n\n![text](94,571,662,634) e-h. Brev från P.H.Malmsten.\n\n![image](462,806,533,927) black circular stamp with vertical white line"
+}

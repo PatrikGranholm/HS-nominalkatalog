@@ -1,0 +1,16 @@
+{
+ "id": "05-0215",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.8,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](805,47,955,118) F.m. 9.\n\n![text](38,170,535,240) Björner, E J\n\n![text](37,279,981,468) Examen Runicum continens Suecinetum judicium de monumentorum Scandicorum aetate et integritate."
+}

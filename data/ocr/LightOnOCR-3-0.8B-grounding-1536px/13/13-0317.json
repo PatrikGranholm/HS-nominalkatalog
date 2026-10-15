@@ -1,0 +1,16 @@
+{
+ "id": "13-0317",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](27,21,74,95) 1.\n\n![text](27,209,462,279) Ferdinand I\n\n![text](26,329,931,512) Responsum datum D:o Nicolao Gullenstiern, ab Imp. Rom. Ferdinando [de rebus in Livonia gestis].\n\n![text](188,549,720,624) Engestr. B.I.1.2. (nr 62)."
+}

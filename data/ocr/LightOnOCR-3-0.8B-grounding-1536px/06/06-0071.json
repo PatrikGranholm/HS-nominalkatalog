@@ -1,0 +1,16 @@
+{
+ "id": "06-0071",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/71",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,171,331,241) [B r a n d e l\n\n![text](790,168,940,237) målare]\n\n![text](38,287,309,357) Uppgift om B-\n\n![text](181,343,961,464) i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare.\n\n![text](770,454,900,519) I. 52."
+}

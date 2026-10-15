@@ -1,0 +1,16 @@
+{
+ "id": "32-0414",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.54,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](30,249,509,317) Nescher, D G\n\n![text](33,364,970,498) Se: Läkemedel, Allehanda, och sympathikurer. X. 79."
+}

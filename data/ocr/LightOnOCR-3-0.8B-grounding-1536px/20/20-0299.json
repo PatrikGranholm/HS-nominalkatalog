@@ -1,0 +1,16 @@
+{
+ "id": "20-0299",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](166,202,738,267) Hornborga socken, Skarab.län.\n\n![text](166,311,454,380) F.h.9. avd.60.\n\n![text](164,424,616,497) F.h.9. \" [II]:32,37."
+}

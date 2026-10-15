@@ -1,0 +1,16 @@
+{
+ "id": "02-0052",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](129,148,909,272) [ A n d e r s e n, Nexö Martin (1869-1954) Da förf. ]\n\n![text](127,439,801,557) E k, Emy. Excerpter och anteckningar i: L 147:6\n\n![image](464,804,537,925) black circular stamp with vertical white stripe"
+}

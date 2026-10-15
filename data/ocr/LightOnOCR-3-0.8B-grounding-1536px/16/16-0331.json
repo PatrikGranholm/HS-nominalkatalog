@@ -1,0 +1,16 @@
+{
+ "id": "16-0331",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](757,36,964,107) i: Vt.128.\n\n![text](42,174,864,247) Gröndahl, Anna Lucretia Hambraea\n\n![text](42,290,637,360) Verser vid hennes graf 1740.-"
+}

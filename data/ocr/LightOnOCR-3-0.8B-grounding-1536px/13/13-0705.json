@@ -1,0 +1,16 @@
+{
+ "id": "13-0705",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](72,92,436,160) Flyktingar\n\n![text](75,207,628,264) m.m. efter andra världskriget.\n\n![text](75,318,537,377) Ahnlund, Nils, excerpter.\n\n![text](132,428,321,489) i: L 69:78"
+}

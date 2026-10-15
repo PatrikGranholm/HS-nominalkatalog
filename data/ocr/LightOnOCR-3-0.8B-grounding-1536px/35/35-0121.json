@@ -1,0 +1,16 @@
+{
+ "id": "35-0121",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.76,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](33,251,342,316) \"P a n d o r a\"\n\n![text](35,366,299,428) Se: Voltaire.\n\n![text](805,356,953,431) Vp. 11."
+}

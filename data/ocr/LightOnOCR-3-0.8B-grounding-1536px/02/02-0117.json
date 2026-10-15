@@ -1,0 +1,16 @@
+{
+ "id": "02-0117",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,214,794,393) Andesvärmaren eller Den förtrollade öen. Lustspel.\n\n![text](179,438,633,503) Se : Stiernstolpe, I.M."
+}

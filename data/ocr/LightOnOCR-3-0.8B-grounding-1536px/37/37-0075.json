@@ -1,0 +1,16 @@
+{
+ "id": "37-0075",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.74,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](27,148,716,217) P å s k t a b e l l f ö r å r e n 760-911\n\n![text](81,262,456,321) Se: Dionysius Parvus"
+}

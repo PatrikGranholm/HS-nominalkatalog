@@ -1,0 +1,16 @@
+{
+ "id": "52-0353",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/353",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.51,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](159,249,731,324) Älvestads socken, Österg.län.\n\n![text](157,369,446,436) F.h.7. avd.72.\n\n![page_number](818,814,870,888) 353 75"
+}

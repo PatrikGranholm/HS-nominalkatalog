@@ -1,0 +1,16 @@
+{
+ "id": "17-0153",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](34,217,331,280) Gårdsrätt\n\n![text](33,387,498,454) Erik av Pommerns gårdsrätt.\n\n![text](256,501,431,567) I: B. 130,\n\n![text](307,613,433,680) B. 115."
+}

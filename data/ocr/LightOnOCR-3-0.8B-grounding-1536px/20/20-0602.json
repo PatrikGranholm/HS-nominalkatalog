@@ -1,0 +1,16 @@
+{
+ "id": "20-0602",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](710,15,997,83) Kempes autogr.\n\n![text](43,222,839,351) H ä g g, Jacob (Jacques) (1839-1934) konteramiral, målare\n\n![text](43,397,875,462) Kvitto, dat. 12 dec. 1875. Tv.8:o. 1 bl."
+}

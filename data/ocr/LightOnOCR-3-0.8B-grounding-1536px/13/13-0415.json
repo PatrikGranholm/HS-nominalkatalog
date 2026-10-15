@@ -1,0 +1,16 @@
+{
+ "id": "13-0415",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](214,198,644,266) Films socken, Ups. län.\n\n![text](214,309,421,379) F.h.2:125."
+}

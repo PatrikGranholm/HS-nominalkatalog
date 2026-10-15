@@ -1,0 +1,16 @@
+{
+ "id": "07-0756",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/756",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,166,597,236) Christiern, C\n\n![text](40,276,961,409) Se: Wertmüller, A.U.: Brev till C- och F. Ch. 1796-1800. - = Ep.V. 13."
+}

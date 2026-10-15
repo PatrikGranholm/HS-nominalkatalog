@@ -1,0 +1,16 @@
+{
+ "id": "51-0042",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](794,22,946,103) Vu. 75.\n\n![text](18,246,437,317) V int l e r , Hans\n\n![text](19,361,490,427) Blumen der Tugend. Fol.\n\n![text](701,798,875,874) LbO LS"
+}

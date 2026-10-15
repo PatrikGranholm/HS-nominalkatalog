@@ -1,0 +1,16 @@
+{
+ "id": "12-0387",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](814,15,962,90) Vo. 12.\n\n![text](44,190,355,261) \" E p r e u v e\n\n![text](44,301,922,480) de la Patience,\" Handlingar rörande Sällskapsorden E- d- l- P- . Stockholm 1753. - 1 Konv. 4:0. 6 bl."
+}

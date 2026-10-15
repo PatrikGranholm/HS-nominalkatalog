@@ -1,0 +1,16 @@
+{
+ "id": "06-0850",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/850",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](44,122,862,224) B u r e, Olaus (1578-1655) läkare, ämbetsman före adlandet Bureus\n\n![text](46,286,364,341) Se: Bureus, Olaus"
+}

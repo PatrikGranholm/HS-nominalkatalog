@@ -1,0 +1,16 @@
+{
+ "id": "47-0298",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](835,66,957,129) U 40 b\n\n![text](44,151,603,206) Tholander: Per Vilhelm\n\n![text](42,266,937,380) Kronologisk förteckning öfver svenska periodiska skrifter ...\n\n![text](44,372,598,441) [Sthlm, tr. S. Rumstedt, u.å.]\n\n![text](42,493,729,554) Med marginalanteckningar av Klemming.\n\n![page_number](703,807,872,883) 47 297"
+}

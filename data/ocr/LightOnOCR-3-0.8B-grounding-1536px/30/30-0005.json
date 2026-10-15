@@ -1,0 +1,16 @@
+{
+ "id": "30-0005",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](29,132,911,301) Mac - Dougall, Jakob (omkr. 1589-1634) överkommendant, friherre Duwall\n\n![text](33,364,353,419) Se: Duwall, Jakob"
+}

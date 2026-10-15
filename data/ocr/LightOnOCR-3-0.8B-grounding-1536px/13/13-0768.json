@@ -1,0 +1,16 @@
+{
+ "id": "13-0768",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/768",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,177,437,247) Folkmelodi\n\n![text](42,296,801,366) Se: Musikkaleidoskop.- = S. 139."
+}

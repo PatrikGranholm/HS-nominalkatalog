@@ -1,0 +1,16 @@
+{
+ "id": "49-0024",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](94,103,577,174) [W a d é n, August, stud.]\n\n![text](91,218,982,337) Almqvist, Johan Magnus (1799-1873) hovpredikant, kontraktsprost\n\n![text](92,394,706,456) Intyg för stud. August Wadén 1829\n\n![text](148,511,444,567) i: Autografsaml.\n\n![page_number](701,807,874,884) E20 67"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0390",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](798,36,944,105) I.å. 8.\n\n![text](42,157,925,292) D a n c k w a r d t , Peter von (1662-1732) Frih. Landshöfding.\n\n![text](42,312,946,440) Anteckningar i almanackor från åren 1687, 88 och 1719. - Orig. 12:o."
+}

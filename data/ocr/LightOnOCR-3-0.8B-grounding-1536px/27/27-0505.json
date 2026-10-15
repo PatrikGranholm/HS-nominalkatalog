@@ -1,0 +1,16 @@
+{
+ "id": "27-0505",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](657,13,901,81) i: L.37:14c.\n\n![text](42,237,840,306) Levertin, Oscar Ivar (1862–1906)\n\n![text](44,353,994,534) Från Dybböl. 8:o. 10 beskr.bl. – I sadeln.8:o. 2 bl. – Till Farbror Moje... 8:o. 2 bl. [ 3 st. egenh. ms.]"
+}

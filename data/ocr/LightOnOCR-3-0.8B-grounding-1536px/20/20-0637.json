@@ -1,0 +1,16 @@
+{
+ "id": "20-0637",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/637",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](35,92,505,157) H ä l s i n g e l a g e n\n\n![text](38,206,151,264) Gräns.\n\n![text](38,321,498,381) Ahnlund, Nils, excerpter.\n\n![text](91,434,283,497) i: L 69:53"
+}

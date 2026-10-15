@@ -1,0 +1,16 @@
+{
+ "id": "09-0358",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,18,925,96) Ep.D. 5.\n\n![text](44,172,645,239) Dalman, Wilhelm Fredrik\n\n![text](44,287,883,409) Bref till och från Vilhelm Fredrik D- . - 1 Vol. Fol."
+}

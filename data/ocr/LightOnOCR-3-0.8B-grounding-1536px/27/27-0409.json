@@ -1,0 +1,16 @@
+{
+ "id": "27-0409",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,244,644,314) Leopold, Carl Gustaf af\n\n![text](26,354,925,482) Till Konungen d. 24 Augusti 1790. 6 bl. 4:o. Afskr. med ändringar af förf.\n\n![text](131,529,987,598) i: Leopoldiana (Westbergs saml.) Vf.135."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0452",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,172,683,245) Hermanstorps skola\n\n![text](40,280,927,414) Se: Nylén, H.: Elever vid Hermanstorps skola 1851-60.- = I. 55 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0693",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/693",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,179,538,247) Gotlands sjörätt\n\n![text](188,287,655,355) = Rålamb. Fol., nr.163."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0589",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/589",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](809,34,957,106) U. 210.\n\n![text](37,148,648,211) Gustaf III:s bibliotek.\n\n![text](36,264,955,384) Indication des livres français et svedois de la collection du roi en ville.- 1 Vol. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0562",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,164,982,233) Cronstrand, Simon Anders, professor.\n\n![text](40,279,533,343) Tal öfver C- . 4/3 1850.\n\n![text](162,337,942,454) i: Ekström, K.P.: Minnesord... - 4:0. I. 19."
+}

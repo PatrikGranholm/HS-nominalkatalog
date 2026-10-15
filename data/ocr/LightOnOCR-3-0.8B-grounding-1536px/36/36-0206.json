@@ -1,0 +1,16 @@
+{
+ "id": "36-0206",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,21,934,101) Vu. 41.\n\n![title](29,258,265,317) Poemer\n\n![text](29,358,997,601) Franska poemer och vitterhetsstycken, från olika tider och olika författare. Mindre häften och lösa blad, samlade från flera håll. Avskrifter. Fol. Karduspapperskonvolut."
+}

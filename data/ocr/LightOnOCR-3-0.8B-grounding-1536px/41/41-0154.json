@@ -1,0 +1,16 @@
+{
+ "id": "41-0154",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/154",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](692,51,903,120) I s 11:5:56\n\n![text](47,161,938,232) [S c h o l a n d e r, Fredrik Wilhelm och Carin]\n\n![text](46,282,775,344) Bredberg, Henrik W., Bröllopsdagsverser\n\n![text](46,399,624,459) Strömberg, T., Bröllopsdagsvers\n\n![image](468,807,540,928) black circle with vertical white line inside"
+}

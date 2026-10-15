@@ -1,0 +1,16 @@
+{
+ "id": "38-0435",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,247,481,312) R o o t h , Sv Jon\n\n![text](25,357,990,544) Anteckningar rörande i Traheryd [Traryd] socken omtalade naturväsenden, fenomener, fördomar o. dyl. 1844.\n\n![text](111,590,988,709) i: Hyltén-Cavallius, G.O., Svenska folksägnер och folkseder. Fol. V.s. 7:1:2."
+}

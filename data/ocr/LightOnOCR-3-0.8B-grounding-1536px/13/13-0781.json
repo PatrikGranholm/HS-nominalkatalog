@@ -1,0 +1,16 @@
+{
+ "id": "13-0781",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/781",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](835,99,918,157) LA 7\n\n![text](74,183,915,288) Folkpartiets Stockholmsavdelnings arkiv\n\n![text](75,324,933,550) Protokoll, kallelser, mötesprogram, cirkulär, personförteckningar, rapporter, korrespondens, proseminarieuppsats, amerikansk doktorsavhandling, diverse handlingar\n\n![image](468,804,540,925) black circle with vertical white line inside"
+}

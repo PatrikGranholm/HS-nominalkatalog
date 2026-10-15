@@ -1,0 +1,16 @@
+{
+ "id": "15-0140",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,174,441,247) [ G a r t z , Claes\n\n![text](46,284,681,359) Se: Eckerbom, C.: Åminnelsetal.-"
+}

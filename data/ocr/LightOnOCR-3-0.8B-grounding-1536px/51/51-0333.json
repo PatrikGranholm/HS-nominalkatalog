@@ -1,0 +1,16 @@
+{
+ "id": "51-0333",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,198,651,265) Vrena socken, Söderm.län.\n\n![text](162,306,451,380) F.1.5:6 bl.21.\n\n![text](696,798,866,874) 332 LS"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1108",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](816,50,951,125) A 82 a\n\n![title](34,241,266,305) B ö n b o k\n\n![text](33,348,999,834) från Vadstena kloster. Utförd för en nunna i Vadstena under 1400-talet. Skriven av olika händer. Inneh.: litania, böner, rimmade och på prosa, åkallelser. Omväxl.på latin och forn-svenska.(Beskr.av T.Schmid & E.Nygren i: En bön bok från Vadstena kloster. Tvenne uppsatser om en år 1950 nyupptäckt handskr. 1952.) 1 skinn-bd. 16,3 x 11 cm.\n\n![image](462,816,533,935) black circle with vertical white line"
+}

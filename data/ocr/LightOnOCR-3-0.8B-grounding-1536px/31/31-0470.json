@@ -1,0 +1,16 @@
+{
+ "id": "31-0470",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](722,22,896,90) L 113:2:7\n\n![text](51,139,853,259) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](55,306,409,375) [Om Raskens.] 1 bl.\n\n![text](54,402,241,456) Maskinskr."
+}

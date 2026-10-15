@@ -1,0 +1,16 @@
+{
+ "id": "46-0100",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,27,944,101) I. 169.\n\n![text](25,247,518,312) S v e d e r u s , Magnus\n\n![text](24,361,961,542) Förteckning öfver lärare och lärjungar uti M-S-s Undervisningsinstitut i Stockholm 1815-22. 4:0.\n\n![footer](700,806,870,884) 660 97"
+}

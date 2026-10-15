@@ -1,0 +1,16 @@
+{
+ "id": "30-0473",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](25,248,587,316) Materia medica\n\n![text](29,367,418,547) Collegium in M- M-. Se: Bromell, M.v. \" : Törnbohm 1759.\n\n![list](818,409,948,551)\nx. 46. x. 67."
+}

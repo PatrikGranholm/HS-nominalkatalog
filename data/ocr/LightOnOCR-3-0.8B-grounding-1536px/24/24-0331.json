@@ -1,0 +1,16 @@
+{
+ "id": "24-0331",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](737,31,925,102) H.k. 3.a.\n\n![text](27,248,462,321) Kreuger, Ätten\n\n![text](29,374,618,440) Stamtavla över ätten Kreuger."
+}

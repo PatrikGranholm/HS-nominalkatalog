@@ -1,0 +1,16 @@
+{
+ "id": "11-0445",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](772,51,906,118) 1967/91\n\n![text](54,109,446,166) Eichhorn, Christopher\n\n![text](53,217,906,337) Förteckning över Christopher Eichhorns samling i Stadsarkivet. (Kopia av original.)"
+}

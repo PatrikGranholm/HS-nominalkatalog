@@ -1,0 +1,16 @@
+{
+ "id": "13-0069",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.63,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,172,402,240) F a l c k , Johan\n\n![text](46,281,803,352) Se:[Falkenstedt]: Släktanteckningar.-"
+}

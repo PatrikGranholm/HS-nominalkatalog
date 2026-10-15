@@ -1,0 +1,16 @@
+{
+ "id": "32-0006",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](60,131,727,199) [Mühlenfels, von, assessor]\n\n![text](58,241,999,356) Engelbrechten, Johan Gustaf Fredrik von (1733-1806) assessor, kansler\n\n![text](56,414,837,478) Resepass für assessor von Mühlenfels, 1787\n\n![text](113,531,409,585) i: Autografsaml."
+}

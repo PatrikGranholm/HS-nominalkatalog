@@ -1,0 +1,16 @@
+{
+ "id": "06-0891",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/891",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,22,962,96) F. a. 20.\n\n![text](42,187,638,257) B ureus , Johannes Thomae\n\n![text](42,300,977,483) Den Svenska runerefsten uti Literatura Danica antiquissima vulgo Gothica dicta Olavi Wormii. - Orig. 8:0."
+}

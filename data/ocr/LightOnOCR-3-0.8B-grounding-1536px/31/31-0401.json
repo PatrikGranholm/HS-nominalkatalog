@@ -1,0 +1,16 @@
+{
+ "id": "31-0401",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](718,74,817,139) L 113\n\n![text](50,221,848,339) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](52,385,966,507) Manuskript m.m. (se separata kort i denna katalog samt förteckning i realkatalogen)"
+}

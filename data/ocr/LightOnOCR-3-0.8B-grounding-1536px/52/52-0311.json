@@ -1,0 +1,16 @@
+{
+ "id": "52-0311",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](159,240,633,330) Åsbo socken, Österg.län.\n\n![text](159,363,429,437) F.m.30 bl.18.\n\n![text](159,478,446,551) F.h.7. avd.99.\n\n![page_number](809,821,862,899) 314 79"
+}

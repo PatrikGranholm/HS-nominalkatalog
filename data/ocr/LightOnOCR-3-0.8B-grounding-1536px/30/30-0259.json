@@ -1,0 +1,16 @@
+{
+ "id": "30-0259",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](762,23,930,99) I. m. 8.\n\n![text](24,252,992,437) Manderström, Christoffer Rutger Ludvig Journal från Upsala. 4:0. 1 vol.\n\n![text](27,469,951,594) (Om förf.-skapet jfr. T.Berg, L.Manderströms efterl. papper, i: Donum Boëthianum, 1950, s. 27.)"
+}

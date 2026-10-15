@@ -1,0 +1,16 @@
+{
+ "id": "29-0535",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](164,201,653,262) Länna socken, Söderm.län.\n\n![text](164,311,331,377) F.1.9:2.\n\n![text](164,424,331,490) F.h.5:2.\n\n![text](161,531,777,605) F.1.5:6 bl.59 (\"Molänna borg\")"
+}

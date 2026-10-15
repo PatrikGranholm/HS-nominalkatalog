@@ -1,0 +1,16 @@
+{
+ "id": "23-0361",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](161,244,718,322) Kimstads socken, Österg. län.\n\n![text](162,364,451,434) F.h.7. avd.26."
+}

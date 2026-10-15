@@ -1,0 +1,16 @@
+{
+ "id": "04-0532",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  973
+ ],
+ "text": "![header](774,62,981,122) B.409:1-2.\n\n![text](42,214,580,277) B i b e r g , Nils Fredrik\n\n![text](42,322,968,494) Civila lagstiftningens theorie.- Anteckningar efter föreläsningar vårterminen och höstterminen 1820."
+}

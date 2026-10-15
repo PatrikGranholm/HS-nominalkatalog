@@ -1,0 +1,16 @@
+{
+ "id": "21-0473",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](783,22,951,90) A. 24 b.\n\n![text](34,177,711,246) Johannes de Turre Cremata\n\n![text](33,306,994,660) Excommunicationes et declarationes super nonnullis articulis de libris reuelacionum beate Birgitta, avgifna på begäran av Vadstena klosters generalkonfessor Magnus Unonis och Olavus Magni conventsbroder därsammastädes, enl.beslut av Baselkonsiliet 1435.- Perg. 1 Vol. Fol."
+}

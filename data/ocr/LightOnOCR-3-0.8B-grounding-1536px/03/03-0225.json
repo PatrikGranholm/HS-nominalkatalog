@@ -1,0 +1,16 @@
+{
+ "id": "03-0225",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](51,134,925,257) Barnekow, Christian (1694-1762) general-löjtnant, landshövding\n\n![text](53,310,980,438) Anhållan om resepass för stalldrängen Matts Österberg 1726\n\n![text](111,492,405,548) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0408",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](838,27,968,107) X. 59.\n\n![text](24,246,604,316) N e s c h e r , Daniel Georg\n\n![text](27,361,908,487) Oeconomiska och medicinska skrifter samlade och delvis skrifna af D.G.N. 4:0."
+}

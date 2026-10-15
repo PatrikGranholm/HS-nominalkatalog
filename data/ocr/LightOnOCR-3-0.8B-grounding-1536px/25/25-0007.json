@@ -1,0 +1,16 @@
+{
+ "id": "25-0007",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](727,0,955,122) H 38 6\n\n![text](26,143,662,205) Kugelbergska samlingen\n\n![text](24,317,955,375) Står i kompaktussystemet nära Islandica-samlingen.\n\n![text](27,464,842,583) Tryckta böckerna har återgått till Sv. saml. (Romanbotten)\n\n![text](638,578,790,640) 82.11.08"
+}

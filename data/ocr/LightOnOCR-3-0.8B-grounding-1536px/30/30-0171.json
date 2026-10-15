@@ -1,0 +1,16 @@
+{
+ "id": "30-0171",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](729,31,856,109) L 6 a.\n\n![text](40,177,573,247) [Malmsten, släkten]\n\n![text](37,296,999,590) Dikter, tillfällighetsvers m.m. anknytande till Pehr Henrik Malmsten (1811-83) och hans hustru, samt till hans moder, Sara Malmsten och dennas föräldrar, prosten Peter P:son Ekelund (1756-1819) och hans hustru ... 1 pf. 4:0.\n\n![footer](40,801,187,879) 1959/47"
+}

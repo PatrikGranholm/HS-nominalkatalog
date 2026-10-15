@@ -1,0 +1,16 @@
+{
+ "id": "38-0043",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](52,107,907,179) R i b b i n g, Catharina f. Bielke (1662-1689)\n\n![text](56,227,449,284) Se: Bielke, Catharina"
+}

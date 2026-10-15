@@ -1,0 +1,16 @@
+{
+ "id": "12-0082",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](78,117,653,200) [Ellborg, Jonas, betjänt]\n\n![text](75,235,966,353) Arfwedson, Carl Christolffer (1735-1826) köpman, kommerserad\n\n![text](74,408,968,527) Anhållan om resepass för betjänten Jonas Ellborg 1786\n\n![text](131,587,426,645) i: Autografsaml."
+}

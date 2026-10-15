@@ -1,0 +1,16 @@
+{
+ "id": "07-0357",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](801,33,948,103) I.c. 4.\n\n![text](46,150,944,231) C a v a l l i u s , Sara Helena (1792-1810).\n\n![text](46,266,618,339) Stambok. - Orig. Tvär-8:o."
+}

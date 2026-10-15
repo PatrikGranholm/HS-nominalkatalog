@@ -1,0 +1,16 @@
+{
+ "id": "02-0338",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/338",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,50,927,120) * B.185\n\n![text](37,167,818,240) Arboga Stadz Lagbook.\n\n![text](38,279,694,350) Stadslagen. Hs från 1400-talet."
+}

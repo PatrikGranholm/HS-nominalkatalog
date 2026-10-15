@@ -1,0 +1,16 @@
+{
+ "id": "31-0304",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](66,85,514,147) Milles, Carl och Olga\n\n![text](67,199,786,260) Stiftelsen Carlooch Olga Milles Lidingöhem\n\n![text](66,312,685,374) Se förteckning L 211 i Realkatalogen"
+}

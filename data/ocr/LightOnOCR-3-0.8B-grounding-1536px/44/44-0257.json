@@ -1,0 +1,16 @@
+{
+ "id": "44-0257",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,27,957,97) F d 4:4\n\n![text](40,111,803,181) S ti e r n h i e l m, Georg (1598-1672)\n\n![text](44,227,510,287) Collectanea philosophicum\n\n![text](701,807,872,887) 44 255"
+}

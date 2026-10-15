@@ -1,0 +1,16 @@
+{
+ "id": "48-0469",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/469",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](22,237,668,317) [Ulrica Eleonora]\n\n![text](25,357,968,481) Se: Dokumenter, Otryckta, i Svenska historien. KD. 825.\n\n![page_number](709,803,881,877) 468 48"
+}

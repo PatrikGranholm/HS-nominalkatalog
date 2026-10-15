@@ -1,0 +1,16 @@
+{
+ "id": "06-0912",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/912",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](27,217,790,287) B ü r l d e r i n (?), Uristopfer von\n\n![text](27,335,994,511) Allerunterthanigstes Memoriale. 1. Dass Pernow nicht unter dass Mandatum gratia gehöret. 2. Dass mein Jus nicht præscribiret ...\n\n![text](109,554,640,628) Engestr. B.I.1.1. (nr 60)."
+}

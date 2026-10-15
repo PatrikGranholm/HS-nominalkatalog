@@ -1,0 +1,16 @@
+{
+ "id": "21-0463",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.98,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](39,191,812,262) Johannes de Grignoliis (ägare)\n\n![text](39,304,774,375) Se: Seneca: Tragaediae.- = Va 26."
+}

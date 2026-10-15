@@ -1,0 +1,16 @@
+{
+ "id": "38-0173",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,248,603,327) Riksdagen 1755-56.\n\n![text](29,364,990,499) Se: Estenberg, Carl, Riksdagsmemorialer 1755-56. $\\times$ D. 929."
+}

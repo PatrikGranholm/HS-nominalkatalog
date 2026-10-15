@@ -1,0 +1,16 @@
+{
+ "id": "02-0352",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](42,135,817,202) [Arckenholtz, Eric, fältnotarie]\n\n![text](39,240,819,303) Frisenheim, Daniel (1679-1725) överauditör\n\n![text](40,359,999,473) Anhållan om resepass för fältnotarien Eric Arckenholtz och bokhållare Anders Rücker, 1718\n\n![text](98,534,393,588) i: Autografaml."
+}

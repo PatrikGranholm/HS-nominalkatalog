@@ -1,0 +1,16 @@
+{
+ "id": "02-0243",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](38,202,478,274) Ansökningar\n\n![text](40,317,611,385) till K. M:tt rörande Banken.\n\n![text](224,491,631,554) = Engestr. B.IV.1.6."
+}

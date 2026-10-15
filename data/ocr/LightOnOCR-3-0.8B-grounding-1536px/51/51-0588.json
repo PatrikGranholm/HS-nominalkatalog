@@ -1,0 +1,16 @@
+{
+ "id": "51-0588",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](698,16,966,90) i: M. 37: 2.\n\n![text](26,237,477,311) Växiö (apoteket)\n\n![text](25,354,985,541) Köpekontrakt å apoteket i Wexiö mellan R. F. Apiarie, säljare, och B. F. Ekerot, köpare, af den 24 febr. 1849. De bägge sigillin borttagna.\n\n![page_number](703,800,875,872) 285 15"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0051",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,248,698,320) Brahe, Per d.y. (1602- 1680)\n\n![text](46,364,919,484) Se:[Örnstierna, L.M.], Hovrättsutslag 7 apr. 1666 undert av bl.a. P- B-.\n\n![text](592,511,877,631) Kempes autogr. Brahe"
+}

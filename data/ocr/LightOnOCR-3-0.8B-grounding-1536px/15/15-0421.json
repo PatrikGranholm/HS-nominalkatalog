@@ -1,0 +1,16 @@
+{
+ "id": "15-0421",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](777,12,968,87) * Fm. 47.\n\n![text](49,188,464,254) G e r s s , J W\n\n![text](48,299,968,537) Beskrifning hörande till den på Kongl.Maj:ts nådiga befallning skedde undersökning af sär- skilte fornlemningar på Gottland. Upprättad år 1807. Samtida skrift.-\n\n![image](468,831,540,948) black circle with vertical white line inside"
+}

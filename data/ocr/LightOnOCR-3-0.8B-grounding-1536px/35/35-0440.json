@@ -1,0 +1,16 @@
+{
+ "id": "35-0440",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](24,249,524,318) Petrejus, Petrus\n\n![text](27,362,996,541) En kort och nyttig chrönika om alle Sveriges och Giöthers konungar ... intill Carl then IX<sup>de</sup>. Afskr. fr. 1700-t. af tryck.\n\n![text](170,581,579,657) Engestr. B.III.1.14."
+}

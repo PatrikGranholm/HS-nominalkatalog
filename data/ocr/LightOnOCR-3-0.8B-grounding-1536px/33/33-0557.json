@@ -1,0 +1,16 @@
+{
+ "id": "33-0557",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/557",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](779,29,948,103) S. 61 a.\n\n![title](24,251,259,320) O b j e t s\n\n![text](25,360,992,542) suédois conservés au Musée de l’Arsénal Imperial à Moscou, dessinés par N. Martynoff 1862. Stor fol., blått sammetsband."
+}

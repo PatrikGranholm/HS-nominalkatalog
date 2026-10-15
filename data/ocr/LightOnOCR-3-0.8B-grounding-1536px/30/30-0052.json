@@ -1,0 +1,16 @@
+{
+ "id": "30-0052",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,86,977,214) [Magnus Eriksson (1316-1374) svensk-norsk konung]\n\n![text](44,262,546,319) Magnus Eriksson och Blanka.\n\n![text](44,375,509,437) Ahnlund, Nils, excerpter.\n\n![text](100,487,309,548) i: L 69:86a"
+}

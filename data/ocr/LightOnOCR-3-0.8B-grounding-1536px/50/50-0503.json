@@ -1,0 +1,16 @@
+{
+ "id": "50-0503",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](25,244,212,313) W i b e ,\n\n![text](638,241,926,302) dansk minister\n\n![text](27,348,820,424) Relation om Sveriges stat 1642. Öfvers.\n\n![text](192,468,616,534) Rålamb. Fol. N:o 100.\n\n![text](703,801,874,877) 205 05"
+}

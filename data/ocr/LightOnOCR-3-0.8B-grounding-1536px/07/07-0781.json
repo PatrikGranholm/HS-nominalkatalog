@@ -1,0 +1,16 @@
+{
+ "id": "07-0781",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/781",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](51,118,572,177) Chronander, Abraham\n\n![text](49,222,607,287) Kvitto på mottagna pengar 1692\n\n![text](107,344,404,399) i: Autografsaml."
+}

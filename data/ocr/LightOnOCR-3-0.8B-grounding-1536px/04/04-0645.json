@@ -1,0 +1,16 @@
+{
+ "id": "04-0645",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/645",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](55,90,453,154) Biographica\n\n![text](57,204,758,266) Blandade biographica från olika tider.\n\n![text](55,318,518,381) Ahnlund, Nils, excerpter.\n\n![text](111,431,318,491) i: L 69:166"
+}

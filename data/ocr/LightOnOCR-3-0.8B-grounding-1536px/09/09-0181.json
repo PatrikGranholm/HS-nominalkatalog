@@ -1,0 +1,16 @@
+{
+ "id": "09-0181",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](768,3,887,66) Id 5:2\n\n![text](102,137,938,212) [Dahlgren, Fredrik August (1816-1895)]\n\n![text](100,261,900,377) Dahlgren, Lotten, En värmländsk visdiktare. En liten silhuettbild. Fol. 7 s."
+}

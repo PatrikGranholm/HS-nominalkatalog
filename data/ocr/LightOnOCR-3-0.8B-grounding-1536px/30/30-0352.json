@@ -1,0 +1,16 @@
+{
+ "id": "30-0352",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,244,931,427) Maria Eufrosyna, sv. prinsessa Se: De la Gardie, M.E."
+}

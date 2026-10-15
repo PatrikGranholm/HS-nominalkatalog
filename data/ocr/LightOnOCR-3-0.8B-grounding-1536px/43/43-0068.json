@@ -1,0 +1,16 @@
+{
+ "id": "43-0068",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](770,50,890,118) Is 65\n\n![text](85,158,980,277) Smirnoff, Karin f. Strindberg (1880-1973) förf.\n\n![text](86,336,388,393) Minnen 1893-1912\n\n![text](86,617,313,683) acc 1978/123\n\n![text](716,799,887,877) 290 Eb"
+}

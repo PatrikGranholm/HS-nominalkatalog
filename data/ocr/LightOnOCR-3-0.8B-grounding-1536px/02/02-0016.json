@@ -1,0 +1,16 @@
+{
+ "id": "02-0016",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](779,81,890,145) X.577\n\n![text](40,185,744,255) Ankarström, Jacob Johan\n\n![text](42,298,966,541) Chemiske tankar och rön, isynnerhet rörande chrystallisationer och salpetersjuderier samt genväg til de chemiska operationers lättare verkställande. - Afskrift från 1700-talet.\n\n![text](205,541,290,601) Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0642",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/642",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,240,655,307) Benzelius, Erik d.y.\n\n![text](40,351,996,471) Se: [ Brenner, E. ], Auctarium Thesauri Brenneriani in Musaeo Er. Benzelii.\n\n![text](244,522,674,588) = Engestr. C. IX. 1. 12."
+}

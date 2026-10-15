@@ -1,0 +1,16 @@
+{
+ "id": "14-0716",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/716",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  922
+ ],
+ "text": "![text](214,274,725,339) Färeds socken, Skarab. län.\n\n![text](214,388,500,454) F.h.9. avd.13."
+}

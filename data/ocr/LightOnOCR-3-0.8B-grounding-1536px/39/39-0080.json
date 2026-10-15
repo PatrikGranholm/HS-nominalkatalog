@@ -1,0 +1,16 @@
+{
+ "id": "39-0080",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,242,583,306) Rudenschöld, Joh\n\n![text](26,354,970,480) Underdånice fägnerim öfwer den upprättade fri- den ... 3 dec. 1720 upläsne af J- R-.\n\n![text](168,519,740,593) Engestr. B.II.2.19.(N:o 10)."
+}

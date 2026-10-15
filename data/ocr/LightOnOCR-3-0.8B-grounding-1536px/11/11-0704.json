@@ -1,0 +1,16 @@
+{
+ "id": "11-0704",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/704",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](774,23,999,87) B. 548:1-2.\n\n![text](44,177,335,244) Ekman, Is\n\n![text](44,292,959,530) Cameralistiska Anteckningar, samlade ur förordningar m.fl. ställen och i alfabetisk ordning redigerade af \"Is.Ekman.\" - Från slutet af 1700-talet. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0001",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](24,0,868,627) START 28 Li-Liv"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0309",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,251,668,319) Peringskiöld, Johan\n\n![text](28,363,975,546) Swea och Götha folketz gambla loford med runer j bärg och stenar från hedenhöös förwarat.- Konc.\n\n![text](133,588,968,707) i: Peringskiöld, J.: Monum. Sveo-Goth. 1. F. h. 1."
+}

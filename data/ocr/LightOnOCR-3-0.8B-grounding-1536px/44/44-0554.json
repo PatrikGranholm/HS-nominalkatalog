@@ -1,0 +1,16 @@
+{
+ "id": "44-0554",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/554",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](620,39,904,110) Vp 11e:1973/74-\n\n![text](66,154,849,214) Stockholm Stadsteater\n\n![text](64,266,513,333) Uppförda pjäser 1973/74-\n\n![text](66,352,624,419) [Se förteckning realkatalogen.]"
+}

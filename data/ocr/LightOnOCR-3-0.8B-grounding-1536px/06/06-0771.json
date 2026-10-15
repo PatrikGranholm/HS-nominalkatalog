@@ -1,0 +1,16 @@
+{
+ "id": "06-0771",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/771",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,161,229,222) Buch.\n\n![text](41,269,901,394) Ein B- darinn allerhand zur Ergötzlichkeit dienende Lieder Anno 1692 d.29 Nov.\n\n![text](145,387,942,564) i: Visbok, innehållande tyska, franska o. svenska visor inskrifna 1692-1763. - Tv.-8:0. S.1-114. - Vs. 31."
+}

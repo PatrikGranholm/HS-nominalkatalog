@@ -1,0 +1,16 @@
+{
+ "id": "50-0326",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,244,529,318) [W e s s i n g, släkten]\n\n![text](39,366,921,487) Se: Karlsson, K.H., Stamtavlor över släkten Wessing. Fol.\n\n![text](424,481,629,542) X.210a:38.\n\n![text](703,800,875,872) SZE 05"
+}

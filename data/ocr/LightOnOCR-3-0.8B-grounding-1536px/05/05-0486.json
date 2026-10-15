@@ -1,0 +1,16 @@
+{
+ "id": "05-0486",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](730,33,958,101) B. 316:1-6.\n\n![text](37,181,656,244) Boethius, Jacob Edvard\n\n![text](38,294,921,416) Föreläsningar i juridik, hållna vid Uppsala universitet."
+}

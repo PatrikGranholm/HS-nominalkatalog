@@ -1,0 +1,16 @@
+{
+ "id": "01-0631",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](212,206,479,266) Almarestäket.\n\n![text](211,318,457,377) Runsten.m.m.\n\n![text](209,424,616,494) F.b.18. sid.365-373."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0266",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](25,64,916,129) 2. I j 12:1-13\n\n![text](100,176,639,237) Jacobsson, Niclas von\n\n![text](101,296,270,349) Dagböcker\n\n![list](79,352,837,754)\n7. april 1802 - juli 1804  \n8. juli 1804 - aug. 1805  \n9. aug. 1805 - maj 1807  \n10. maj 1807 - april 1810  \n11. april 1810 - dec. 1814  \n12. fragm., 5 bl., sept. 1816 - juni 1817  \n13. aug. 1817 - aug. 1829\n\n![image](457,824,530,944) black circle with vertical white line inside"
+}

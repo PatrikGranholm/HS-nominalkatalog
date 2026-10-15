@@ -1,0 +1,16 @@
+{
+ "id": "40-0028",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](616,31,970,149) NS 1983/136 Tegen [L 90]\n\n![text](66,142,680,207) [Saa c h s, Nelly (1891-1970)]\n\n![text](64,261,907,321) Gunhild Tegens papper rörande Nelly Sachs\n\n![text](64,374,864,434) Se förteckning i realkatalogen: L Sachs"
+}

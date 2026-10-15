@@ -1,0 +1,16 @@
+{
+ "id": "38-0090",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,287,607,352) R i d d e r m a r c k , Lars\n\n![text](29,404,805,467) Svensk och fransysk talande ordbok ...\n\n![text](192,508,601,579) Rålamb. 4:o N:o 104."
+}

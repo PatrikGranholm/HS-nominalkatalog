@@ -1,0 +1,16 @@
+{
+ "id": "15-0079",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/79",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](46,154,596,224) Galäretakkling.\n\n![text](46,269,987,391) Se: Raab, A. U.: Skepps och Galeretakkling. 1791.- 4:0. = X. 814."
+}

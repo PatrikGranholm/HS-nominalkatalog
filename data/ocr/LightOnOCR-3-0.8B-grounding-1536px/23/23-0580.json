@@ -1,0 +1,16 @@
+{
+ "id": "23-0580",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](639,22,944,90) Cod.orient. 97.\n\n![title](24,187,424,259) K lä d e d r ä k t\n\n![text](27,306,968,541) Ritningar öfver Persiska, Turkiska, Grekiska och flera Österländska folks klädedrägter. Utförda i tousche med penna 1612. Har tillhört C. G. Tessin."
+}

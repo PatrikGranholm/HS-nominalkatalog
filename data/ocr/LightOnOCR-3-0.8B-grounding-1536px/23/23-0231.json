@@ -1,0 +1,16 @@
+{
+ "id": "23-0231",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,209,439,274) K e s e l l , Johan\n\n![text](46,327,257,390) Biografica\n\n![text](109,367,977,442) i: Eichhorn: Konsthist.saml.6.- = I. 15."
+}

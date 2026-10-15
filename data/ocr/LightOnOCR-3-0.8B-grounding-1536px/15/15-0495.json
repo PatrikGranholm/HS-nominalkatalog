@@ -1,0 +1,16 @@
+{
+ "id": "15-0495",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](57,117,268,181) Gillen\n\n![text](57,229,520,294) Ahnlund, Nils, excerpter.\n\n![text](112,342,304,411) i: L 69:74"
+}

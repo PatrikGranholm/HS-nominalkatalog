@@ -1,0 +1,16 @@
+{
+ "id": "05-0833",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/833",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.69,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](42,214,459,287) Botin, Anders af\n\n![text](42,317,999,567) Kammar råd. Botins förklaring 1767 16 jan. \"för det jag på en gammal klädeskappräck burit en smal krage af svart sammet, som påstås vara stridande emot ... öfwerflödsförordningen ...\"\n\n![text](188,598,740,680) Engestr. B.II.2.31.(nr 69)."
+}

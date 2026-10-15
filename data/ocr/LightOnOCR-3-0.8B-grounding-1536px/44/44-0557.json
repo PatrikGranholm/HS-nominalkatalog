@@ -1,0 +1,16 @@
+{
+ "id": "44-0557",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/557",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,257,774,324) Stockholms-Näs socken, Ups.län.\n\n![text](162,368,694,438) F.h.3 bl.210-215 (Stäket).\n\n![page_number](829,801,883,874) 44 553"
+}

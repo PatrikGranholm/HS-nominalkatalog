@@ -1,0 +1,16 @@
+{
+ "id": "28-0285",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/285",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](738,25,962,96) i: Vt. 128.\n\n![text](11,244,725,319) [L i n d a h l , Augusta Catharina]\n\n![text](11,379,953,509) Verser vid hennes graf 1748 af Gabriel Zachar. Torpadius."
+}

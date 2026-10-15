@@ -1,0 +1,16 @@
+{
+ "id": "11-0646",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/646",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](1,187,488,261) +E k e r m a n, Släkten\n\n![text](33,314,748,401) Se Löwenadler, H., Släkten Ekerman. H.e.4."
+}

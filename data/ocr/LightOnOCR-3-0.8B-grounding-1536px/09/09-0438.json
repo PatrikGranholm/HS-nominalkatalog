@@ -1,0 +1,16 @@
+{
+ "id": "09-0438",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,52,942,122) Hu. 4.\n\n![text](46,166,375,237) [Danmark]\n\n![text](41,281,960,404) Drottning Sofia Amalias af Danmark stantafla; med målade vapen. Rulle."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0362",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](803,49,924,117) I h 45\n\n![text](38,131,938,199) U g g l a, Emilie, g. von Heidenstam (1856-1938)\n\n![text](37,245,905,371) Dagbok 20 okt. 1880 - 6 okt. 1893 [äktenskapet med Verner von Heidenstam].\n\n![text](711,801,883,875) L98 87"
+}

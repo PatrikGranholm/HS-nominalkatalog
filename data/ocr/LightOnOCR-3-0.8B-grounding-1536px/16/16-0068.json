@@ -1,0 +1,16 @@
+{
+ "id": "16-0068",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,172,492,241) Granholm, Onni\n\n![text](40,292,670,411) Europas döda lem. - i: Ellen Keys saml. 25:4."
+}

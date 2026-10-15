@@ -1,0 +1,16 @@
+{
+ "id": "11-0476",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/476",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](198,249,670,319) Ekby socken, Skarab.län.\n\n![text](198,357,487,433) F.h.9. avd.38."
+}

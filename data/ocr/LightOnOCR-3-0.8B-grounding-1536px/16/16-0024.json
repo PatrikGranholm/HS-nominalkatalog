@@ -1,0 +1,16 @@
+{
+ "id": "16-0024",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](792,37,938,109) A. 663.\n\n![text](44,166,474,230) Grafström, A\n\n![text](44,279,916,401) Utkast till predikningar, griftetal ... 3 Portf. 4:0."
+}

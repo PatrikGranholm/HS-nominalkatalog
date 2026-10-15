@@ -1,0 +1,16 @@
+{
+ "id": "18-0246",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](766,29,916,96) X. 292.\n\n![text](40,192,412,252) Hamren, Olof\n\n![text](38,304,957,544) Manufacturs-Spegel ... Tryckt Stockholm u.å. med handskrivna anteckningar av Laurentz Pauli eller Christopher Pauli från åren 1736-39 eller närmast följande år.-"
+}

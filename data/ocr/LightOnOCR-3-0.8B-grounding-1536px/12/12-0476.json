@@ -1,0 +1,16 @@
+{
+ "id": "12-0476",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/476",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,19,75,91) 2.\n\n![text](27,212,320,289) E r i k XIV\n\n![text](27,324,904,457) Riksrådets bref om konung Erik 9 mars 1575.\n\n![text](87,495,721,575) Engestr. B.I.1.10 (nr 13 & 21).\n\n![image](464,831,536,949) black circle with vertical white line inside"
+}

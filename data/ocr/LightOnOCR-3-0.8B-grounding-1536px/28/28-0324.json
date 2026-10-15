@@ -1,0 +1,16 @@
+{
+ "id": "28-0324",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](30,159,844,280) Lindblad, Adolf Fredrik (1801-1878) tonsättare\n\n![text](33,303,920,370) Dagbok förd under resa i Tyskland 31/7-6/11 1825\n\n![text](107,397,277,454) i: L 48:8"
+}

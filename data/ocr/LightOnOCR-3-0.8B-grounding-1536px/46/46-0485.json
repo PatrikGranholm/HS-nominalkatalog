@@ -1,0 +1,16 @@
+{
+ "id": "46-0485",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/485",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](27,246,425,316) Södertelje\n\n![text](29,357,951,484) Se: [Ragnhild], De sancta Ragnilde in Thelgis epitaphium ...\n\n![text](111,477,968,599) i: Peringskiöld, J., Monum. Sveo-Gothor. 6, 43. F. h. 6.\n\n![text](707,797,881,874) 483 96"
+}

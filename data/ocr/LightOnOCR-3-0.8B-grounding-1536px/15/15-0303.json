@@ -1,0 +1,16 @@
+{
+ "id": "15-0303",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](107,133,738,254) G e i t l i n, Gabriel (1804-1871) prof.\n\n![text](106,335,925,396) Anhållan om inrop av böcker på auktion, 1838\n\n![text](237,481,530,535) i: Autografsaml."
+}

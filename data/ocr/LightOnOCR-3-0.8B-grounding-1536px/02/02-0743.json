@@ -1,0 +1,16 @@
+{
+ "id": "02-0743",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/743",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,81,644,202) A s p l u n d , Karl (1890-1978) prof.\n\n![text](48,269,757,350) Brev till Jurgen Wrangel, 1 st. , 1926\n\n![text](104,399,381,457) i:Autografsaml."
+}

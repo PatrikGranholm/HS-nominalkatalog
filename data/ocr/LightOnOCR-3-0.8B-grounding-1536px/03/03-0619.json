@@ -1,0 +1,16 @@
+{
+ "id": "03-0619",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](712,42,981,116) * D.309, 310.\n\n![text](40,215,633,281) Benzelius, Eric d.y.\n\n![text](41,322,998,447) Collegium i Svenska historien och antiquiteterna hållit 1716, 1719. - 4:o. (Dohna-De Geer)\n\n![text](222,442,472,502) Afskr. 4:o.\n\n![text](224,501,470,559) Afskr. 4:o.\n\n![text](266,606,716,672) = Engestr. B.III.1.11."
+}

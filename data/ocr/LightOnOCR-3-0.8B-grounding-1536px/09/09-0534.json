@@ -1,0 +1,16 @@
+{
+ "id": "09-0534",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/534",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](35,124,948,254) De Carnall, Carl Constantin (1757-1832) generaladjutant, landshövding\n\n![text](36,297,910,368) Resepass för handelsmannen Carl Argilander 1819\n\n![text](91,416,388,472) i: Autografsaml."
+}

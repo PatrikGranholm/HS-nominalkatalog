@@ -1,0 +1,16 @@
+{
+ "id": "32-0251",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](48,234,999,372) Mörner, Axel Christer (1851–1941) komminister [övers.]\n\n![text](51,412,864,540) Se: Hunzinger, A.W., Ögat. A.694a:15."
+}

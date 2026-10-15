@@ -1,0 +1,16 @@
+{
+ "id": "18-0417",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.98,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](600,41,931,106) Vp 11e:1999/00:8\n\n![text](87,153,399,212) H a r e , David\n\n![text](87,264,910,331) ENLIGT AMY. Övers.: Klas Östergren, 1998\n\n![text](87,441,969,500) Pjäshäfte (duplic.), Stockholms Stadsteater\n\n![text](88,527,520,596) Se även Realkatalogen"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0290",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,12,948,94) S. 84.\n\n![text](27,243,747,311) Schützercrantz, Adolf\n\n![text](25,357,999,480) Konung Karl XIV Johans Hof- och Ordens Costumer. Ritade ... av S. 1844. 1 vol. stor 4:o."
+}

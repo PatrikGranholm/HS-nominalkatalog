@@ -1,0 +1,16 @@
+{
+ "id": "15-0035",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](40,176,781,243) Gahm, Johansson, Sigfrid\n\n![text](38,292,922,412) Kort beskrifning ... öfver Westerviks stads handelsrörelse och näringsfång. Afskrift.\n\n![text](648,411,879,471) 4:0. 31 s.\n\n![text](101,467,919,531) i: Tilas, D.: Svenska topogr. saml. 5. 4:0. i: = M. 23:5."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0531",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](31,15,81,91) 1.\n\n![text](5,247,992,327) Maximilian II Emanuel av Bajern\n\n![text](5,364,970,493) Brev till Karl XI 1681-96, 5 st., och till Karl XII 1697-98, 4 st. Avskr.\n\n![text](168,535,964,673) Engestr. B.II.1.12. (N:o 10,125,144 och 139,143,145,152)."
+}

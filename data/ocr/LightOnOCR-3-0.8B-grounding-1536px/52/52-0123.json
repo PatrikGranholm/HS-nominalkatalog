@@ -1,0 +1,16 @@
+{
+ "id": "52-0123",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](89,113,440,172) Zibet, Lars, Ebbe\n\n![text](89,227,481,284) Sköldebrev 6/8 1782\n\n![text](88,341,729,403) i: Sköldebrevssamlingen, skåp 2\n\n![image](472,827,544,946) black circular stamp with two vertical white stripes\n\n![text](688,818,864,893) E2L 25"
+}

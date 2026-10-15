@@ -1,0 +1,16 @@
+{
+ "id": "05-0548",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/548",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.3,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](51,112,831,182) Boije, Gustaf (1770-1834) generalmajor\n\n![text](51,224,905,293) Resepass för överadjutanten Carl Dannfelt 1805\n\n![text](111,348,405,404) i: Autografsaml."
+}

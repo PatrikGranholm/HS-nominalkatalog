@@ -1,0 +1,16 @@
+{
+ "id": "01-0609",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,220,668,294) # Allmogebyggnader\n\n![text](29,336,944,402) Svenska allmogebyggnader. Primäranteckningar.\n\n![text](69,451,993,574) i: Hyltén-Cavallius, G.O., Svenska folksägner och folkseder. Fol. V.s.7:1:4."
+}

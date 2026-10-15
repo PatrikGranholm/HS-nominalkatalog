@@ -1,0 +1,16 @@
+{
+ "id": "04-0050",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](755,6,922,80) * B.480.\n\n![text](44,229,683,299) Bergen, L M von\n\n![text](44,347,944,531) Handlingar i revisionssaken emellan medicine doktorn L.M.von Bergen och kassören Magnus Söderberg. - 1775-76."
+}

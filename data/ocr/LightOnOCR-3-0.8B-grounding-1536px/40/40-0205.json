@@ -1,0 +1,16 @@
+{
+ "id": "40-0205",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](820,27,967,98) A. 111.\n\n![title](25,251,300,324) Samling\n\n![text](25,362,950,488) av predikningar, skriven i Sverige vid mitten av 1400-t. 77 bl. 1 vol. 4:0."
+}

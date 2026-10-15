@@ -1,0 +1,16 @@
+{
+ "id": "03-0025",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](50,106,789,177) [Badendich, Sebastian, skeppare]\n\n![text](48,219,956,339) Creutz, Carl Johan (1688-1757) major, vice landshövding\n\n![text](48,394,918,460) Resepass för skepparen Sebastian Badendich 1743\n\n![text](105,510,400,566) i: Autografsaml."
+}

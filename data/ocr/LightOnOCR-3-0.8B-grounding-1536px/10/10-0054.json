@@ -1,0 +1,16 @@
+{
+ "id": "10-0054",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,132,964,247) Dino de Laurentiis cinematografica, Roma\n\n![text](37,361,998,590) Se Lagerkvist, Pär, Handlingar (brev, kontrakt, avräkningar m.m.) rörande filmatiseringen av Barabbas av Dino de Laurentiis cinematografica, Roma. 1958-62.\n\n![text](296,617,467,673) L 120:88a"
+}

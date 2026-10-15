@@ -1,0 +1,16 @@
+{
+ "id": "35-0489",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](57,54,999,132) [Olaus Petri (1493-1552) kyrkoreformator]\n\n![text](57,178,520,241) Ahnlund, Nils, excerpter.\n\n![text](113,290,321,354) i: L 69:130"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0156",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](37,148,391,219) Gårdrätt\n\n![text](37,252,916,397) Eriks, Gustaf I:s och Carls gårdsrätter ... = Rålamb. Fol., nr.126."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0424",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](724,24,914,86) L 113:3:27\n\n![text](51,162,850,276) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](54,337,829,451) Domaren. Filmmanus av Alf Sjöberg. 263 bl. [Inspelad 1960.]\n\n![text](54,480,830,539) Genomslagskopia med handskrivna ändringar."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0351",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/351",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](51,98,831,214) Helsingius, Aron Olai, (1614-1683), kyrkoherde\n\n![text](54,269,890,333) Dedikation 1683 från sonen Ericus Aar. Aaronius\n\n![text](107,388,390,444) i: Autografsaml."
+}

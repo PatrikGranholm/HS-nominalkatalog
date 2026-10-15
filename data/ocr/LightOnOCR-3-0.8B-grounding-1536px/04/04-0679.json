@@ -1,0 +1,16 @@
+{
+ "id": "04-0679",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/679",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](851,54,981,124) A. 67.\n\n![text](41,174,369,241) Birgitta.\n\n![text](42,284,981,518) Revelationer. Bok. 1-8 jämte magister Matthiae prolog, kanonisationsbullan o.s.v. Pappershandskr., utförd 1424 av Johannes de Gotha. - 1 Vol. Fol."
+}

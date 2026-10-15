@@ -1,0 +1,16 @@
+{
+ "id": "09-0480",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,77,994,201) D a r d e l , Nils Elias Christoffer von (1888-1943) konstnär\n\n![text](28,257,659,317) Porträtt i Olof Aschbergs gästbok:\n\n![text](28,367,938,551) av Olof Aschberg 12.10.34 i: Ia 27 a (fol. 89r) av Arthur Engberg 22.4.35 i: Ia 27 a (fol. 94r)"
+}

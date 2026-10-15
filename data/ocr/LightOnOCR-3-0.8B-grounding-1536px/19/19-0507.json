@@ -1,0 +1,16 @@
+{
+ "id": "19-0507",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,235,444,301) Hess, Ludwig von\n\n![text](29,348,964,418) Brev till överhovmarskalken 19 & 31 jan. 1758.\n\n![text](111,462,781,535) Engestr. B.II.2.31.(nr 33,35,38)."
+}

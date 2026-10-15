@@ -1,0 +1,16 @@
+{
+ "id": "02-0886",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/886",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,57,996,118) i:Vt.128:1\n\n![text](38,227,753,294) Avelin, Gabriel, bokhållare.\n\n![text](40,342,922,464) Verser vid hans bröllop med Helena Ramzelia 1733 af Carl Jean Avelin.- Fol."
+}

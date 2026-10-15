@@ -1,0 +1,16 @@
+{
+ "id": "03-0008",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](767,3,930,66) V.s.164.\n\n![text](40,233,474,297) Bacchanalia\n\n![text](40,330,972,571) Bacchanalia eller Samling af Sup-Visor. [Avskrifter efter tryck: Nya tidsfördrif på gäldstufvan, 1, 1784; Bacchanalia m.m.] 55, (3)s. & 6 blanka bl.\n\n![footer](41,874,229,944) 1962/20:1"
+}

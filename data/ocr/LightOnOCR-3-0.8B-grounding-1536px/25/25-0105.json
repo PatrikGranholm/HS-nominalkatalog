@@ -1,0 +1,16 @@
+{
+ "id": "25-0105",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](798,23,950,102) U. 138.\n\n![text](26,251,711,324) Kungl. biblioteket\n\n![text](29,374,974,549) Förteckning över Kungl. bibliotekets samling av consistorii-cirkulär. Uppställd av vaktmästaren M. Th. Zetterström. 1 vol. folio."
+}

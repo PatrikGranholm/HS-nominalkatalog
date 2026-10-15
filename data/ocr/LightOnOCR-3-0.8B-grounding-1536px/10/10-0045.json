@@ -1,0 +1,16 @@
+{
+ "id": "10-0045",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,174,472,249) [D i m b e r g, Sven]\n\n![text](40,292,938,359) Angående dennes bibliotek. (Palmskölds Saml.)\n\n![text](203,411,650,474) = Rålamb. 4:0, nr.108."
+}

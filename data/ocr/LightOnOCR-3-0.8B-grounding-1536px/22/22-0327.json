@@ -1,0 +1,16 @@
+{
+ "id": "22-0327",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](29,224,647,300) Karl II, konung av Spanien\n\n![text](29,340,991,464) Brev till Karl XII 1700, 3 st. Avskr. [Två från drottning Maria Anna].\n\n![text](131,511,758,587) Engestr. B.II.2.1.(nr 19 & 27)."
+}

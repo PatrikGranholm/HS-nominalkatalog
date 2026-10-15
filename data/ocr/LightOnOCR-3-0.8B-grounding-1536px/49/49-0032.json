@@ -1,0 +1,16 @@
+{
+ "id": "49-0032",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](657,18,925,99) i: V.s. 143.\n\n![text](25,242,561,306) Wadman, Johan Anders\n\n![text](26,352,990,597) [Verser m.m. av W-.] Romance. - Didaktisk oration, om skyldigheten att taga i akt och förmåner att fika efter, hållen af poeten Wadmans själ ...\n\n![text](701,807,872,887) LEO 67"
+}

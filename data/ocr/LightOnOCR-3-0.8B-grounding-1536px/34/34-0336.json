@@ -1,0 +1,16 @@
+{
+ "id": "34-0336",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,17,951,101) $\\times$ D. 649.\n\n![text](27,247,605,314) Oxenstjerna, Axel\n\n![text](27,359,954,540) Bref från rikskansleren grefve A. Oxenstjerna till hans måg, fältmarskalken grefve Gustaf Horn. 1642–45. Afskrifter."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0161",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](157,201,707,269) Trästena socken, Skarab.län.\n\n![text](155,314,443,383) F.h.9. avd.21.\n\n![text](707,804,877,879) 48 160"
+}

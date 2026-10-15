@@ -1,0 +1,16 @@
+{
+ "id": "26-0505",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](800,25,950,107) B. 187.\n\n![title](25,251,428,320) Landslagen\n\n![text](27,374,999,612) Kristoffers landslag. Konung Christophers landslag med Uplandslagens kyrkobalk och efter denna påfven Calixtus klockarestadga. Ofullbordad avskr. från 1500-t. Papp. 105 bl. 4:0."
+}

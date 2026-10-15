@@ -1,0 +1,16 @@
+{
+ "id": "10-0200",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.08,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](34,181,855,243) Drake, Olaf häradshövding i Västbo h:d\n\n![text](89,354,651,411) Se: Fastebrev ... = B 500 a: 2"
+}

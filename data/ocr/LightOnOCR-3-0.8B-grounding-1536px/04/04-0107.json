@@ -1,0 +1,16 @@
+{
+ "id": "04-0107",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,198,616,277) [ Berggren, släkten]\n\n![text](42,318,937,442) Se: Wijkström, F., Genealogiska utredningar. H.31 a."
+}

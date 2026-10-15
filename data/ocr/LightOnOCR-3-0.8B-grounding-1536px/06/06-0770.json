@@ -1,0 +1,16 @@
+{
+ "id": "06-0770",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/770",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](56,234,961,321) Bučar, Franjo (1866-19 ) prof., Zagreb\n\n![text](122,361,631,427) Se: Jensen, Alfred, Brev.\n\n![text](629,474,798,545) Ep. J 10"
+}

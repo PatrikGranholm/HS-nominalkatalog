@@ -1,0 +1,16 @@
+{
+ "id": "11-0494",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](42,170,879,237) E k e b l a d , Christina ,f.Hägerstierna\n\n![text](46,284,814,351) Bref till fru C- E- . - 4:0. Orig.\n\n![text](185,401,609,472) = Engestr. B.VI.1.6 $\\beta$"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0065",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](40,214,558,282) Berger, Carl Gustaf\n\n![text](42,329,722,394) Se: Sevallius, M.: Vid hennes graf"
+}

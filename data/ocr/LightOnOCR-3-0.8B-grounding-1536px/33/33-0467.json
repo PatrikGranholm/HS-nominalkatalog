@@ -1,0 +1,16 @@
+{
+ "id": "33-0467",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](761,66,921,137) R 58:8:4\n\n![text](94,172,735,294) N y m a n, Thure Josua (1899- ) konsthist.\n\n![text](96,352,419,411) Vem var kolingen?"
+}

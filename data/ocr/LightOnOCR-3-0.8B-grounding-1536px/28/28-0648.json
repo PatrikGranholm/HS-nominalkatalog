@@ -1,0 +1,16 @@
+{
+ "id": "28-0648",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](777,22,968,101) D.34:1-2.\n\n![text](27,247,969,480) Lissabon, Blind-o. Döfstumsinstitutet Handlingar rörande P. A. Borgs Blind- och Döfstumsinstitut."
+}

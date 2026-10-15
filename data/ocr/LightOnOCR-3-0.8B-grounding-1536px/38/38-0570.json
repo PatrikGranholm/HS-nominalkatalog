@@ -1,0 +1,16 @@
+{
+ "id": "38-0570",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,251,546,316) Rosettestenen\n\n![text](28,359,930,490) Åkerblads kopia av inskriptionen finnes i en folioportfölj, sign. N. 71 a."
+}

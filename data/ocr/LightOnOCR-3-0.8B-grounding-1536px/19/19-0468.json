@@ -1,0 +1,16 @@
+{
+ "id": "19-0468",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](748,19,944,91) B. 375 b.\n\n![text](41,188,540,257) Hernberg, Anders\n\n![text](42,301,964,424) Privata föreläsningar hösttermin år 1782. Up- tekade af Jonas Hult.-"
+}

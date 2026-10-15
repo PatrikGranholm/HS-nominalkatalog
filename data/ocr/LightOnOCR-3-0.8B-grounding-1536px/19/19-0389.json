@@ -1,0 +1,16 @@
+{
+ "id": "19-0389",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](41,193,355,254) Henrik IV\n\n![text](42,306,738,372) Scharfsinnige Apothegmata. - 4:0.\n\n![text](164,422,594,484) = Engestr. C.XII.1.1."
+}

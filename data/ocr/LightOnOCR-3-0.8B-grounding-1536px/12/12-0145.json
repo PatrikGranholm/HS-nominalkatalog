@@ -1,0 +1,16 @@
+{
+ "id": "12-0145",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](64,127,944,304) E n a n d e r, Johan Johansson (1660-1732) assessor, lagman, adlad Enanderhjelm\n\n![text](66,362,368,416) Se: Enanderhjelm"
+}

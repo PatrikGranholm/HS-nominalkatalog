@@ -1,0 +1,16 @@
+{
+ "id": "05-0386",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](64,98,939,172) [B l o m, Jacob Fredrik (1766-1832) exp. sekr.]\n\n![text](64,213,917,329) Börtzell, Johan Abraham (1763-1850) statssekr. vice pres. i kammarkoll.\n\n![text](61,387,992,729) Lista med följande namn: statssekr. Mathias Rosenblad, betjänten Sanderholm, exp.sekr. Johan Abraham Börtzell, kungl. sekr. Lars David von Troil, kungl.sekr. Johan Julius Beckmarck, kungl.sekr. Jacob Fredrik Blom, vaktmästaren Johan Hellström och betjänten Christopher Lundström\n\n![text](118,788,414,841) i: Autografsaml."
+}

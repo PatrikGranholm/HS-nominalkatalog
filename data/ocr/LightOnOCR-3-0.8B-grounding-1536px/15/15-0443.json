@@ -1,0 +1,16 @@
+{
+ "id": "15-0443",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](74,106,555,175) [G e t z e, Anders, dräng]\n\n![text](72,212,870,343) Aminoff, Henrik Georg (1718 (1720?) - 1787) generalmajor\n\n![text](73,390,999,512) Anhållan om resepass för sig själv och för drängen Anders Getze 1762\n\n![text](133,571,427,627) i: Autografsaml."
+}

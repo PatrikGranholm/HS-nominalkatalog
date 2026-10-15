@@ -1,0 +1,16 @@
+{
+ "id": "49-0206",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.67,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![page_number](848,12,896,92) 1)\n\n![text](36,102,872,217) Valentin, Karl Frithiof (1853-1918) tonsättare, musikhistoriker\n\n![text](36,269,910,385) L 112:11 - opusförteckning upprättad av sonen Valter Valentin\n\n![text](35,414,779,475) L 112:11 a - egna kompositioner op. 1-52\n\n![text](35,500,867,618) L 112:11 b - egna kompositioner utan opustal, omnämnda i VV:s opusförteckning\n\n![text](34,641,890,760) L 112:11 c - egna kompositioner, kompletta, ej nämnda i VV:s opusförteckning\n\n![text](755,811,868,869) forts."
+}

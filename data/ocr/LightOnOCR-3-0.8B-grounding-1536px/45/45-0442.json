@@ -1,0 +1,16 @@
+{
+ "id": "45-0442",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](58,50,1000,217) STRINDBERG S3 KB:2002/57pf\n\n![text](88,247,796,572) ÖK rustar! Mr. n' Soc.-Dem. 14/2 1912\n\n![text](703,804,875,888) 45 440"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0332",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/332",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](691,48,920,114) SgKB 91/129 a\n\n![text](45,124,509,191) S t r i n d b e r g, August\n\n![text](46,207,403,269) Ordalek och småkonst.\n\n![text](46,294,611,362) tr. ex. 1905 Se Dedikation\n\n![page_number](701,804,872,884) 033 57"
+}

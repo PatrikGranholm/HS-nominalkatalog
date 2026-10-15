@@ -1,0 +1,16 @@
+{
+ "id": "24-0312",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](791,46,910,110) Vf 21\n\n![text](52,160,704,272) Kraus, Josef Martin (1756-1792) tonsättare\n\n![text](53,334,948,500) Fiskarstugan. Ord av Bellman. Med en akvarell av Elias Martin. Dat. 28 Jan. 1792. Till E. Palmstedt och hans fru. - Tv.Fol."
+}

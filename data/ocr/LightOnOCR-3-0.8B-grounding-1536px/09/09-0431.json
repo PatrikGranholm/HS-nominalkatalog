@@ -1,0 +1,16 @@
+{
+ "id": "09-0431",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,112,744,232) Dankwort, Werner (1895- Dr.jur., ambassadör\n\n![text](52,280,912,464) \"Warum blieb Schweden vom Kriege verschont?\" P.M. (med svensk översättning), lämnad till UD hösten 1945 av Dr. Dankwort. Odat.\n\n![text](53,515,944,640) P.M. lämnad till UD hösten 1945 av Dr. Dankwort. Dat. 7.8.1945.\n\n![text](148,694,318,754) i: L 91:5"
+}

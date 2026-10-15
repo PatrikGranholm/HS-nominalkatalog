@@ -1,0 +1,16 @@
+{
+ "id": "24-0231",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](22,181,846,261) Kopparslagarne i Stockholm\n\n![text](25,292,459,369) Se: Skråväsen. $^{\\times}$ B.600c"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0069",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.71,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](809,54,923,124) N. 92\n\n![text](37,174,638,247) Andersson, Dios Pehr\n\n![text](37,281,978,362) Lexicon på Romani. Upsala år 1847.- Smal fol."
+}

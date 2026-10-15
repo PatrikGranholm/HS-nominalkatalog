@@ -1,0 +1,16 @@
+{
+ "id": "45-0843",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/843",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](759,19,987,94) i: Vt. 128.\n\n![text](28,244,475,433) [S u n d e l l , Erik, Vid hans graf 1839.\n\n![text](723,237,930,311) intendent]\n\n![text](700,803,870,883) 45 840"
+}

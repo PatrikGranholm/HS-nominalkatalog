@@ -1,0 +1,16 @@
+{
+ "id": "06-0908",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/908",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](40,127,396,185) Burgman, Lars\n\n![text](40,233,192,290) Autograf\n\n![text](94,349,391,407) i: Autografsaml.\n\n![text](577,135,822,191) grosshandlare"
+}

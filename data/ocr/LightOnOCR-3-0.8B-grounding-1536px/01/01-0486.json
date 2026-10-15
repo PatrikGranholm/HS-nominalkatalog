@@ -1,0 +1,16 @@
+{
+ "id": "01-0486",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](66,135,924,215) A h n f e l t, Arvid (1845-1890) fil.dr., red.\n\n![text](68,254,351,329) Autograf [1888]\n\n![text](127,376,425,437) i: Autografsaml."
+}

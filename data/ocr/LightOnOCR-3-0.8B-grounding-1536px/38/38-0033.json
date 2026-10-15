@@ -1,0 +1,16 @@
+{
+ "id": "38-0033",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,242,600,314) Rhyzelius, A. O.\n\n![text](25,357,952,484) Verser och tal till riksänkedrottning Hedewig Eleonora. Orig. ?\n\n![text](187,527,598,600) Rålamb. 4:o N:o 155."
+}

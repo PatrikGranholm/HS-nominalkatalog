@@ -1,0 +1,16 @@
+{
+ "id": "21-0613",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](49,167,355,234) Jonsson,\n\n![text](783,162,909,229) bagare\n\n![text](48,276,561,343) Tal öfver J- . 5/5 1846.-\n\n![text](131,333,844,400) i: Ekström, K.P.: Minnesord ... 4:0.\n\n![text](681,394,844,454) = I. 19."
+}

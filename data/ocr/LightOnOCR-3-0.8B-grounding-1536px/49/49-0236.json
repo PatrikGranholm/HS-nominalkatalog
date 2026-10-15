@@ -1,0 +1,16 @@
+{
+ "id": "49-0236",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](774,23,924,101) B. 353.\n\n![text](18,241,311,307) Wall, Nils\n\n![text](19,352,818,421) Föreläsningar öfwer Computatio Graduum.\n\n![page_number](707,806,879,876) L9Z 6b"
+}

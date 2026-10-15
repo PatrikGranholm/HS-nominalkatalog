@@ -1,0 +1,16 @@
+{
+ "id": "09-0722",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,127,598,197) [D e l a V a l l e, Johanna]\n\n![text](40,232,674,295) Elfcrona, Jean (1713-1790) överste\n\n![text](40,350,927,526) Anhållan om resepass för Hedvig De la Valle och hennes son Samuel Johan, Lisa Caisa De la Valle, Johanna och Brita Stina De la Valle, 1743\n\n![text](98,583,392,637) i: Autografsaml."
+}

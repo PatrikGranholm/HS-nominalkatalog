@@ -1,0 +1,16 @@
+{
+ "id": "28-0530",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](644,46,800,113) Vp 11h:5\n\n![text](87,127,875,194) Lindström, Börje (1952- ) förf.\n\n![text](88,238,981,361) [Hugo, Victor] Ringaren i Notre-Dame. Dramatis. av Börje Lindström. (Barnpjäls.)\n\n![text](88,409,462,478) [Duplic. pjäshäfte.]"
+}

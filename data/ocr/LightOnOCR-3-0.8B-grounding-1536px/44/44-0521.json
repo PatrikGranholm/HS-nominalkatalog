@@ -1,0 +1,16 @@
+{
+ "id": "44-0521",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,106,983,229) Stockholm. Stiftelsen L.J.Hiertas minne, Eriksbergsgatan 3\n\n![text](38,271,987,338) Förteckning över brev från och till L.J.Hierta.\n\n![text](257,443,999,564) uppställd bland kataloger och förteckningar.\n\n![text](733,801,903,874) 44 518"
+}

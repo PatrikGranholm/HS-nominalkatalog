@@ -1,0 +1,16 @@
+{
+ "id": "37-0131",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](801,18,952,106) B. 504.\n\n![text](16,240,635,321) [R a b e n i u s , Lars Georg ]\n\n![text](27,359,969,493) Cameral-collegium för L-G-R-. Skrifvet af Joh. Moberg."
+}

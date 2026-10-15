@@ -1,0 +1,16 @@
+{
+ "id": "02-0364",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](68,81,666,153) [Arcimboldus, Johannes]\n\n![text](74,197,905,263) 1518 nov. ff. Arcimboldi i Stockholm. Arboga.\n\n![text](74,310,537,374) Ahnlund, Nils, excerpter.\n\n![text](131,424,320,487) i: L 69:84"
+}

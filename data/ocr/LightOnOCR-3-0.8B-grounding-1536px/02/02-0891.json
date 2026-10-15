@@ -1,0 +1,16 @@
+{
+ "id": "02-0891",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/891",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  923
+ ],
+ "text": "![text](51,248,286,309) A v e s t a\n\n![text](51,361,961,480) Se: Elgenstierna, G., Anteckningar ur Avesta kyrkoböcker.\n\n![text](603,500,768,561) H.10c:4."
+}

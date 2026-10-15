@@ -1,0 +1,16 @@
+{
+ "id": "21-0243",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](44,207,274,272) I v e r u s\n\n![text](42,318,637,389) Se: Statsmaximer.- = P. 64.\n\n![text](674,211,922,279) Brukspatron."
+}

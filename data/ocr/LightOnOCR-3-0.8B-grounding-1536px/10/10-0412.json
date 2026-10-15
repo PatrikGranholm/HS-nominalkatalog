@@ -1,0 +1,16 @@
+{
+ "id": "10-0412",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](790,27,960,103) Vp. 157.\n\n![text](38,158,473,222) Duval, Alexander\n\n![text](37,271,959,454) Den Liffländske snickare-gossen eller De höge resande. Comedie i 3 akter. Öfvers. af C.G. Nordforss.- Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0286",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](798,29,972,111) $\\times$ D. 770.\n\n![title](24,255,340,317) Manifest\n\n![text](27,367,999,542) Dänisches Manifest ... 1709.- Gedancken eines Schwedischen Unterthanen über das Dänische Manifest. Afschrift."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0775",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/775",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](741,16,966,92) i: Vt. 128.\n\n![text](25,240,890,318) [S t å l h a m m a r , Carl Henrik Eduard]\n\n![text](27,357,999,433) Verser vid hans graf 1890 af Aug. Lhm [=Lindholm]\n\n![page_number](707,801,879,878) 45 772"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0515",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](37,107,837,175) Landsortsförhandlingar\n\n![text](40,223,498,282) Ahnlund, Nils, excerpter.\n\n![text](93,337,283,398) i: L 69:43"
+}

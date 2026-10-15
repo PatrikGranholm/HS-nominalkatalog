@@ -1,0 +1,16 @@
+{
+ "id": "11-0016",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](770,15,938,88) * D.838.\n\n![text](44,179,679,252) [ E c k l e f , G H ]\n\n![text](42,298,961,536) Protokoller öfver den på Kongl.Maj:ts befallning af d.ll Dec. 1718 verkstälda inventering af penningar, bref och akter hos holsteinska sekreteraren G.H.Eckleff."
+}

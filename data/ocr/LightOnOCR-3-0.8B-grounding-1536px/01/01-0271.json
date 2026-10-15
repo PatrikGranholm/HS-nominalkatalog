@@ -1,0 +1,16 @@
+{
+ "id": "01-0271",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](733,44,923,109) I.a.7 a:5\n\n![text](38,269,999,340) Adlersparre, Carin Sophie (1823–1895)\n\n![text](38,384,999,511) Biographica samt diverse anteckningar och handlingar m.m."
+}

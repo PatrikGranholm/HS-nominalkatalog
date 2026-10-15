@@ -1,0 +1,16 @@
+{
+ "id": "03-0316",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,202,382,281) [B e c k, Jochim]\n\n![text](29,326,987,509) Se: Andrarums alunbruk. Kongl. maij:tz sentens och dom ... 14 nov. 1671. i: Engestr. B.II. 1.11.(nr 11)."
+}

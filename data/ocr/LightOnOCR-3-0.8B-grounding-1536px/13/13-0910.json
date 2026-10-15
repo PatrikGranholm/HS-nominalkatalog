@@ -1,0 +1,16 @@
+{
+ "id": "13-0910",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/910",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](575,54,883,114) Vp11e:1996/97:7\n\n![text](68,158,885,227) F o r s s e l l , Lars (1928- ) förf.\n\n![text](71,274,271,333) KRÖNINGEN.\n\n![text](69,451,924,568) Duplic. pjäshäfte, Stockholms Stadsteater. Se realkatalogen!"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0032",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](42,145,357,220) Hallberg\n\n![text](42,257,964,397) Se: \"Vanadis\"; Visa om fgatten V:s världsomsegling 1883-85 ... - = Vt. 136."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0572",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/572",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,132,948,207) Widner, Nils (1870-1940), pastor primarius\n\n![text](51,252,744,317) Se även: Widner, Ruth, & Widner, Nils"
+}

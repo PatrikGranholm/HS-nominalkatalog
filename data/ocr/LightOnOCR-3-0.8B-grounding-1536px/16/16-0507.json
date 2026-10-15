@@ -1,0 +1,16 @@
+{
+ "id": "16-0507",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](22,197,605,289) [Gustav II Adolf]\n\n![text](24,318,948,460) Konung Gustaf Adolps dröm wid krigets begyn- nelse i Tyskland.\n\n![text](188,488,722,572) Engestr. B.IV.1.7.(nr 35)."
+}

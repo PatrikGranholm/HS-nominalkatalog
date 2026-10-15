@@ -1,0 +1,16 @@
+{
+ "id": "21-0381",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/381",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](90,90,419,147) Jernefelt, Johan\n\n![text](90,199,477,256) Sköldebrev 3/6 1651\n\n![text](89,309,725,372) i: Sköldebrevssamlingen, skåp 1"
+}

@@ -1,13 +1,16 @@
 {
  "id": "01-0022",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/22",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 21.5,
+ "temperature": 0.0,
+ "seconds": 4.1,
  "image_size": [
   1536,
   920
  ],
- "text": "![header](774,0,966,120) Biogr.Sv. (Br.)\n\n![text](39,241,944,367) [A b r a m s o n, Axel Natanael] (1855–1914) bankdirektör\n\n![text](38,416,999,483) 6 st. resepass (1895,1906–08, 1910) för A–N–A–.\n\n![footer](36,866,190,941) 1962/70"
+ "text": "![header](774,0,966,122) Biogr.Sv. (Br.)\n\n![text](40,244,944,367) [A b r a m s o n, Axel Natanael] (1855–1914) bankdirektör\n\n![text](38,416,999,484) 6 st. resepass (1895,1906–08, 1910) för A–N–A–.\n\n![text](36,867,190,942) 1962/70"
 }

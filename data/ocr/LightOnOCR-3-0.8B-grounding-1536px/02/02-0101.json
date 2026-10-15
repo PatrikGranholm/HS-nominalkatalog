@@ -1,0 +1,16 @@
+{
+ "id": "02-0101",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.74,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](53,82,535,140) Andersson, Kristofer\n\n![header](22,167,434,241) (Gylta, Göran)\n\n![text](48,279,968,406) Kurze Chronika der Könige in Schweden ... bis 1812.- Orig. 4:0.\n\n![text](250,419,942,484) delvis utförligare utskrift.- Fol.\n\n![text](248,494,474,555) Fol. Afskr.\n\n![text](250,568,838,633) Ofullständig afskrift.- Fol.\n\n![header](681,36,988,162) * D.377 = D.21, 378;379;380."
+}

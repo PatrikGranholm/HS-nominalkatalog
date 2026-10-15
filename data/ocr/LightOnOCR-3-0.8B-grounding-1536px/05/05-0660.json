@@ -1,0 +1,16 @@
+{
+ "id": "05-0660",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/660",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](811,57,977,131) * D.316.\n\n![text](40,183,413,249) B o n d e , Gustaf\n\n![text](42,288,937,467) Anmärkningar vid Ol.Dalins Svenska historia. Afskr. - 4:o. (Ant.Ark. D.25 ) Afskrift af D. Tilas. - 8:o."
+}

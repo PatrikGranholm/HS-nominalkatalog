@@ -1,0 +1,16 @@
+{
+ "id": "39-0005",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,247,424,314) Rubenius, O\n\n![text](26,361,905,490) Se: Rabenius, O; Critica nonnulla ... disp. præs . O. Rabenio, resp. O. Rubenio."
+}

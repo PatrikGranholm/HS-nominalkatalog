@@ -1,0 +1,16 @@
+{
+ "id": "39-0253",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,22,992,94) i: Vt. 128.\n\n![text](31,248,485,317) Rydström, Clas\n\n![text](31,359,894,487) Verser vid hans bröllop 1726 med Christina Ekman."
+}

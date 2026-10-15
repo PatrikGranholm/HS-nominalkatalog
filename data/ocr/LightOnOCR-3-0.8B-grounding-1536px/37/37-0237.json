@@ -1,0 +1,16 @@
+{
+ "id": "37-0237",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](781,23,953,106) D. 1264.\n\n![text](29,251,549,319) Rasis el Moro\n\n![text](29,366,463,493) Papp. fol. (Sparfwenfeldt nr 15)"
+}

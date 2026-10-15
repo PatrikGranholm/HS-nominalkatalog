@@ -1,0 +1,16 @@
+{
+ "id": "13-0918",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/918",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](668,50,974,122) Vp 11d:1963/64:6\n\n![text](74,162,946,277) F o r s s e l l, Lars Hans Carl Abraham (1928-förf.\n\n![text](77,338,412,392) Söndagspromenaden.\n\n![text](79,495,901,564) Pjäshäfte Dramaten spelåret 1963/64. [Dupl.]"
+}

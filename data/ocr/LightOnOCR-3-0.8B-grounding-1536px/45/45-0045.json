@@ -1,0 +1,16 @@
+{
+ "id": "45-0045",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](792,83,912,147) I s 66\n\n![text](92,164,909,294) S t r e h l e n e r t, Robert Wilhelm (1863-1935) civ.-ing.\n\n![text](90,338,892,516) Familjen Strehlenert. Slägtminnen. Tv.-4:0. Xeroxkopia av tryck 1918 med handskriftliga tillägg.\n\n![page_number](718,801,892,875) 45 044"
+}

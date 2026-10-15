@@ -1,0 +1,16 @@
+{
+ "id": "05-0015",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,114,801,184) B i e l k e, Elena g. Fleming (1592-1651)\n\n![text](42,227,398,287) Kvitto för mat 1642\n\n![text](100,344,396,401) i: Autografsaml."
+}

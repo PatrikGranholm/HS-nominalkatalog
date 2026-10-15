@@ -1,0 +1,16 @@
+{
+ "id": "21-0430",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](39,194,412,268) [ Johan III ]\n\n![text](37,311,916,437) Handlingar till k. J.III:s regering. - 4:0. (Afskrifter). -\n\n![text](222,457,631,525) = Engestr. B.I.1.10."
+}

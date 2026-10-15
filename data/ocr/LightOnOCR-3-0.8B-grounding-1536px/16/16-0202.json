@@ -1,0 +1,16 @@
+{
+ "id": "16-0202",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,218,664,294) [Gripenhjelm, Edmund]\n\n![text](24,331,969,466) Instruction gifwen den 24 november 1663 åt konung Carl XI:s præceptor E- G-. 1 vol. 4:o.\n\n![text](190,513,574,579) Engestr. B.II.1.13."
+}

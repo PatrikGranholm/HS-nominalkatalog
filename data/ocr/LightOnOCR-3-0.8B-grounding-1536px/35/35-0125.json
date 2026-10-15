@@ -1,0 +1,16 @@
+{
+ "id": "35-0125",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](22,251,381,322) P a p e g o j a n\n\n![text](26,356,700,425) Comedie. Öfvers. af E.S.Koersner.\n\n![text](87,444,501,507) Se: Kotzebue, A. von\n\n![text](798,436,966,511) Vp. 195."
+}

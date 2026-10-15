@@ -1,0 +1,16 @@
+{
+ "id": "07-0425",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,140,950,309) [C e d e r c r e u t z, Herman (1684-1754) statssekr.,pres. i kammarrev., riksråd]\n\n![text](38,360,651,424) Edenberg, Eva Gertrud (1695-1761)\n\n![text](38,477,987,590) Kvitto på pengar betalade av Matthias Benzelstierna och levererade till hovsekr. Herman Tersmeden, 1748\n\n![text](95,653,390,707) i: Autografsaml."
+}

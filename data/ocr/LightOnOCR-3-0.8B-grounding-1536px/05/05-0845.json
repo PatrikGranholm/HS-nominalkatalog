@@ -1,0 +1,16 @@
+{
+ "id": "05-0845",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/845",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](64,96,601,157) \"Bottnakarlar\",\n\n![text](66,207,732,267) \"alla de som segla till Norrbotten\".\n\n![text](65,326,530,383) Ahnlund, Nils, excerpter.\n\n![text](122,438,311,500) i: L 69:55"
+}

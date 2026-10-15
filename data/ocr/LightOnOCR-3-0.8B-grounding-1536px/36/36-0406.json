@@ -1,0 +1,16 @@
+{
+ "id": "36-0406",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](28,254,306,317) Potaska\n\n![text](29,364,913,430) Tractat om Pottaska och dess tillvärckning.\n\n![text](28,420,118,490) 4:0.\n\n![text](216,510,583,578) Engestr. C.XI.1.3."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0261",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,28,950,101) I. m. 9.\n\n![text](25,244,994,434) Manderström, Christoffer Rutger Ludvig Korrespondansbok 1843. 8:o. 1 vol."
+}

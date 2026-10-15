@@ -1,0 +1,16 @@
+{
+ "id": "23-0136",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](48,177,625,257) [ Katolska kyrkan ]\n\n![text](49,299,948,424) Orthodoxa confessio fidei catholicae et apostolicae. Afskr. -\n\n![text](190,446,640,513) = Rålamb. Fol.,nr. 84."
+}

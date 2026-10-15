@@ -1,0 +1,16 @@
+{
+ "id": "06-1026",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1026",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](696,25,961,95) i: Vt. 128:1.\n\n![text](38,185,681,257) Baekner, Brita Cicilia\n\n![text](40,302,980,372) Begræfningsverser till henne, 1743. - Fol. 4:0."
+}

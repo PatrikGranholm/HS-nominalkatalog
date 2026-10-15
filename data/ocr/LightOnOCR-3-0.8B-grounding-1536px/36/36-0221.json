@@ -1,0 +1,16 @@
+{
+ "id": "36-0221",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,244,381,312) P o h l , Michael\n\n![text](29,352,969,427) Se: Myntväsendet. Handlingar rörande *B. 936."
+}

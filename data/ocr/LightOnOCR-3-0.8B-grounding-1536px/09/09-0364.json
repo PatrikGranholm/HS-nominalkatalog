@@ -1,0 +1,16 @@
+{
+ "id": "09-0364",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,219,340,287) D a l s l a n d\n\n![text](27,324,928,454) Se: Hammarin, J., Utdrag ur dalsländska domböcker. i: D. 329:6:3 j"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0116",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](40,167,659,242) \"Codex Esplunda\"\n\n![text](40,287,983,466) = handskr. av Uplandslagen, förvarad i de Mörnerska saml. å Esplunda. Fotostatkopia finnes i K.Biblioteket."
+}

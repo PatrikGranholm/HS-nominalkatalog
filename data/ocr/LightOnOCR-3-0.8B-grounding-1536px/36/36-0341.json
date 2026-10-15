@@ -1,0 +1,16 @@
+{
+ "id": "36-0341",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](635,31,940,101) Vp 11e:1978/79:9\n\n![text](60,150,566,207) P o m e r a n c e , Bernard\n\n![text](61,264,322,319) Elefantmannen.\n\n![text](60,374,996,500) Stockholms Stadsteater spelåret 1978/79. Pjäshäfte [Duplic.]"
+}

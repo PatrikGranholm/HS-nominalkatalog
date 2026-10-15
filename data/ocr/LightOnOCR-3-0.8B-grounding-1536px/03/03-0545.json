@@ -1,0 +1,16 @@
+{
+ "id": "03-0545",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](31,86,933,157) [B e n e s, Edvard (1884-1948) tjeckisk statsman]\n\n![text](30,208,802,267) Benesj och Sudettyskarna under kriget m.m.\n\n![text](29,322,490,382) Ahnlund, Nils, excerpter.\n\n![text](83,436,290,496) i: L 69:112"
+}

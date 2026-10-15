@@ -1,0 +1,16 @@
+{
+ "id": "02-0325",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](750,33,942,93) X.116:1-2\n\n![text](38,181,391,250) Appia, Louis\n\n![text](40,283,916,584) Aphorismes sur les principaux points de la chirurgie militaire. Memoire couronné en janvier 1862 par l'académie de médicini à Naples. ( Tome 2: Planches explicatives..) - 2 Vol. 8:0"
+}

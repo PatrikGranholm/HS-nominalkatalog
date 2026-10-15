@@ -1,0 +1,16 @@
+{
+ "id": "06-0289",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.4,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,135,999,254) [B r e h m e r, Johan von (1677-1754) hovråd, guver- nör, landshövding]\n\n![text](38,303,988,419) Brehmer, Joel von (1680-1751) stadssekr, byggnings- och ämbetsborgmästare\n\n![text](38,473,968,648) Anhållan om resepass för landshövdingen Johan von Brehmer, kammartjänaren Johan Valentin Viebach och lakejen Anders Bergsteen 1746\n\n![text](94,704,390,760) i: Autografsaml.\n\n![image](464,811,537,928) black circle with vertical white line"
+}

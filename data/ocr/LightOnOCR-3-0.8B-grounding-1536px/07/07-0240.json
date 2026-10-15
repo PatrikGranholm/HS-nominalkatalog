@@ -1,0 +1,16 @@
+{
+ "id": "07-0240",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](50,91,705,212) [Carlson, Fredrik (1854-1927) kommendörkapten]\n\n![text](51,317,966,381) [Till löjtnant Fredrik Carlson ombord på Vanadis]\n\n![text](51,389,498,446) Den 10 april 1885. Dikt.\n\n![text](107,503,296,562) i: M 313:7"
+}

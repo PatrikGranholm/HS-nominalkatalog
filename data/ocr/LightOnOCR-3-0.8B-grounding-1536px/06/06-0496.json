@@ -1,0 +1,16 @@
+{
+ "id": "06-0496",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.28,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](201,229,692,294) Broby socken, Skarab.län.\n\n![text](201,340,507,407) F.h.9. avd.131."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0440",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.89,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,239,661,418) Wetslaria, Johannes de Se: Johannes de Wetslaria.\n\n![text](698,806,870,884) 50 439"
+}

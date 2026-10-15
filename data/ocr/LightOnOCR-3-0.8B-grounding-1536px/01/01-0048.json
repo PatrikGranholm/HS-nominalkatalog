@@ -1,13 +1,16 @@
 {
  "id": "01-0048",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/48",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 53.73,
+ "temperature": 0.0,
+ "seconds": 3.0,
  "image_size": [
   1536,
   901
  ],
- "text": "![text](48,191,605,317) A c r e l, Olof af (1717-1806) kirurg\n\n![text](49,364,935,428) Redogörelse för Alexander Funcks operation 1737.\n\n![text](106,486,312,542) i: L 70:2:2"
+ "text": "![text](48,188,605,316) A c r e l, Olof af (1717-1806) kirurg\n\n![text](49,364,935,428) Redogörelse för Alexander Funcks operation 1737.\n\n![text](106,484,312,543) i: L 70:2:2"
 }

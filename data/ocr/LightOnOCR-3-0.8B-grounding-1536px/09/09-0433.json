@@ -1,0 +1,16 @@
+{
+ "id": "09-0433",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](46,156,377,233) [Danmark]\n\n![text](44,274,836,403) Anteckningar af en Dansk på 1500-talet, kon.Christians bref 1536. - 4:0.\n\n![text](164,454,593,518) = Engestr. C.XII.1.7."
+}

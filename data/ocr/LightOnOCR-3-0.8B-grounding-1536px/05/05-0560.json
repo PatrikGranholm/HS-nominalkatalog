@@ -1,0 +1,16 @@
+{
+ "id": "05-0560",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](122,142,679,272) [ B o j e r, Johan (1872-1959) No. förf. ]\n\n![text](120,440,793,559) E k, Emy. Excerpter och anteckningar i: L 147:18"
+}

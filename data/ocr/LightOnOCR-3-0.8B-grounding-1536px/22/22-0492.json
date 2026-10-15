@@ -1,0 +1,16 @@
+{
+ "id": "22-0492",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](785,39,944,119) D 762 a\n\n![title](55,247,307,312) Karl XII\n\n![text](53,361,999,603) Tolv handlingar, 1698-1717, undertecknade av Karl XII. Fotogr.kopior efter originalen i Publicnaja biblioteka im M.E.Saltykova-Ščedri- na, Leningrad. 1 bd. 4:0."
+}

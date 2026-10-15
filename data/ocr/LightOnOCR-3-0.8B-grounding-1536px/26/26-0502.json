@@ -1,0 +1,16 @@
+{
+ "id": "26-0502",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](781,27,929,102) B. 180.\n\n![text](27,257,428,324) Landslagen\n\n![text](27,377,990,506) Kristoffers landslag. Hs från slutet av 1500-t. 213 bl. 4:0."
+}

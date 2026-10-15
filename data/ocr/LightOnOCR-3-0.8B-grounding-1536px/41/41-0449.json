@@ -1,0 +1,16 @@
+{
+ "id": "41-0449",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.56,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](737,21,909,104) $\\times$ D. 231.\n\n![text](27,247,383,314) Seidelius\n\n![text](25,363,438,427) Mscr In Re Nummaria."
+}

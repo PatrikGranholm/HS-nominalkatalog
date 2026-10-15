@@ -1,0 +1,16 @@
+{
+ "id": "30-0295",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.23,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](659,25,909,109) i: V.s. 143.\n\n![text](28,248,692,318) Mannerheim, L A\n\n![text](31,364,683,431) Appendix till Afzelii Folkvisor."
+}

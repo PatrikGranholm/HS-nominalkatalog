@@ -1,0 +1,16 @@
+{
+ "id": "49-0104",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/104",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,144,877,270) [W a d s t r ö m, Catharina Sophia, f. Boström (1803-1859)]\n\n![text](17,350,479,407) Bouppteckningshandlingar.\n\n![text](109,492,298,551) i: L 87:44"
+}

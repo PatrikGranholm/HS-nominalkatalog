@@ -1,0 +1,16 @@
+{
+ "id": "34-0004",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,234,568,314) [Ohlsson, G R]\n\n![text](29,358,990,488) Se: Josephson, L., Biografier öfver teaterfolk. I. 43."
+}

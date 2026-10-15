@@ -1,0 +1,16 @@
+{
+ "id": "20-0722",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,38,933,102) I.h. 41.\n\n![text](37,193,489,259) Höjer, Benjamin\n\n![text](37,295,957,608) Besvärsskrift öfver det af Konsistorium vid Åbo universitet upprättade förslag till återbesättande af den 1804 efter Porthan lediga eloquentiae professuren.- 1 Vol. Fol.,grönt klotband. Egenh."
+}

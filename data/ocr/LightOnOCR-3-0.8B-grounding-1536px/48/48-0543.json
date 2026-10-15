@@ -1,0 +1,16 @@
+{
+ "id": "48-0543",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,15,948,106) $\\text{D. 283.}$\n\n![text](22,247,461,314) $\\text{Unionsvapen}$\n\n![text](22,347,987,434) $\\text{Förslag till unionsvapen [1844]. 4 pl. st. 4:0.}$\n\n![text](709,804,879,877) $\\text{48 542}$"
+}

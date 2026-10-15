@@ -1,0 +1,16 @@
+{
+ "id": "49-0429",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.32,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](37,129,666,311) Walter, Gustaf Esaias von Se: Winblad von Walter, G.E.\n\n![page_number](707,803,878,879) 454 67"
+}

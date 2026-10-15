@@ -1,0 +1,16 @@
+{
+ "id": "45-0890",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/890",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,234,177,303) S u s o\n\n![text](27,351,538,417) Gudeliga snilles väckare.\n\n![text](89,464,966,537) i: Klosterläsning. 3, bl. 37-92. A. 27.\n\n![text](707,801,877,876) 288 Sb"
+}

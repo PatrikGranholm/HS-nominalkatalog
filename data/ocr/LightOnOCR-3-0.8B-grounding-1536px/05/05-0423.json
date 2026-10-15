@@ -1,0 +1,16 @@
+{
+ "id": "05-0423",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,191,598,267) Blum, Joachim Christian\n\n![text](46,306,961,451) Lyrische Gedichte. Neuere Gedichte. Smb. m. Gessner: Idyllen... - Vu. 80."
+}

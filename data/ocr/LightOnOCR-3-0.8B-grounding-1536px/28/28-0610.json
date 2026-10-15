@@ -1,0 +1,16 @@
+{
+ "id": "28-0610",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,251,444,318) Linné, Carl von\n\n![text](29,362,983,484) Archiaterns Carl Linnæi enskylte föreläsningar i naturhistorien. Anteckn. 1758 af C. Liedgren.\n\n![text](135,536,966,661) i: Georgii, C.F., Collegium historicum. *D. 375."
+}

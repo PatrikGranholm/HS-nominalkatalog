@@ -1,0 +1,16 @@
+{
+ "id": "06-0875",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/875",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,174,488,240) Bureus, Joh. Th.\n\n![text](27,276,916,406) Anmärkningar vid Burei Monumenta Danica (!) certiori lectioni restituta.\n\n![text](140,391,918,519) i: Strödda litteraturhistoriska handlingar och uppsatser. - R. 28."
+}

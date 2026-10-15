@@ -1,0 +1,16 @@
+{
+ "id": "02-0732",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/732",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,142,605,212) A s p l u n d, Karl (1890-1978) förf. prof.\n\n![text](25,309,585,382) Vid Bruno Liljefors död [1939]\n\n![text](100,491,309,551) i: L 111:29"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0091",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,136,714,199) G r a v e, Elsa (1918- förf.\n\n![text](42,247,861,314) Midnattsmässa. [Med missiv.] Handskrivet ms.\n\n![text](99,366,733,426) = Erik Lindegrens papper L 105:990"
+}

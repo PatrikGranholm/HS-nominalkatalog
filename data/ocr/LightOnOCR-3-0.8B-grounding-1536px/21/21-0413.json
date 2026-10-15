@@ -1,0 +1,16 @@
+{
+ "id": "21-0413",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,214,320,283) Johan III\n\n![text](27,324,996,461) Kon. Johans bref til ... kon. Sigismund i Pålen 6 nov. 1587.\n\n![text](131,496,661,571) Engestr. B.I.1.11.(nr 27)."
+}

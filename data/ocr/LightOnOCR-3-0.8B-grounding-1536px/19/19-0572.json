@@ -1,0 +1,16 @@
+{
+ "id": "19-0572",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/572",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](748,18,937,91) U. 175 a.\n\n![text](37,187,571,257) Hildebrand, Sune\n\n![text](38,301,916,424) Bibliografiska anteckningar m.m.- 1 Portf. Fol."
+}

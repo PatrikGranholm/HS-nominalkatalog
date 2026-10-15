@@ -1,0 +1,16 @@
+{
+ "id": "09-0685",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/685",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](25,204,785,282) [De la Gardie, Maria Sophia]\n\n![text](25,318,941,625) Se: [Gyllenstierna, Chr.], Kongl. maij:tz ... declaration ... emillan ... Christopher Gyllenstierna och ... Maria Sophia de la Gardie ... 11 juli 1687. i: Engestr.B.II. 1.2. (nr 21)."
+}

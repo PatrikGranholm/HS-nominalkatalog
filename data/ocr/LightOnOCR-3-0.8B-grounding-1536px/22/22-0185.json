@@ -1,0 +1,16 @@
+{
+ "id": "22-0185",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](631,36,954,106) Vp 11e:1983/84:10\n\n![text](39,124,229,177) KAFE KLARA\n\n![text](37,207,929,324) en rågad timme musik, poesi, komik och dramatik. Musik: Bengt Ernryd\n\n![text](38,543,799,614) [Duplic. pjäsex., Stockholms Stadsteater]"
+}

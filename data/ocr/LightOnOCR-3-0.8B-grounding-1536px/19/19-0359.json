@@ -1,0 +1,16 @@
+{
+ "id": "19-0359",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,224,261,292) Helvig\n\n![text](29,337,457,407) opera i tre akter ...\n\n![text](150,449,477,519) Se: Key, Helmer.\n\n![text](657,442,864,515) V.p.132 a."
+}

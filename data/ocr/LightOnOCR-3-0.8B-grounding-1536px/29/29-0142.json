@@ -1,0 +1,16 @@
+{
+ "id": "29-0142",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,224,281,296) [Lübeck]\n\n![text](37,374,999,489) Se: Collijn, I., Samlingar till Lübecks boktryckeri-historia.\n\n![text](331,515,485,579) U 387:42"
+}

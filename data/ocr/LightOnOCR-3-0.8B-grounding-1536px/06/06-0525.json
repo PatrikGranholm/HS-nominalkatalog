@@ -1,0 +1,16 @@
+{
+ "id": "06-0525",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](788,37,916,109) U. 97.\n\n![text](38,168,517,236) Broeman, N R\n\n![text](38,279,916,402) Bibliotheca juridica Lundensis. - 1 h. 4:0. Orig."
+}

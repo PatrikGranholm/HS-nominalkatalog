@@ -1,0 +1,16 @@
+{
+ "id": "09-0006",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](30,231,468,296) Dackefejden\n\n![text](30,340,929,412) Utdrag ur Växjö consistorie akter 1672-1679.\n\n![text](72,457,969,585) i: Hyltén-Cavallius, G.O., Ur Smålands domböcker. V.s.7:2:4."
+}

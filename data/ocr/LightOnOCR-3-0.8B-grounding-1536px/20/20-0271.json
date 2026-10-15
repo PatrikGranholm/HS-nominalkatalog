@@ -1,0 +1,16 @@
+{
+ "id": "20-0271",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 9.04,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](711,19,938,84) M. 159:1-5.\n\n![text](40,159,918,227) Holmboe, Christian Anker (1797-1884)\n\n![text](40,275,982,456) Militair-topographisk og Statistisk Beskrivelse over Kongeriget Norge ... Bd.1-5. Christiania 1843-51.- Orig. 5 Vol. Fol.\n\n![list](101,456,816,527)\n1). Smalehnenes og Agershus Amter.\n\n![list](102,518,535,584)\n2). Hedemarkens Amt.-\n\n![list](102,577,514,641)\n3). Christians Amt.-\n\n![list](100,636,757,701)\n4). Jarlsberg og Lauervigs Amt.-\n\n![list](102,693,514,757)\n5). Budskeruds Amt.-"
+}

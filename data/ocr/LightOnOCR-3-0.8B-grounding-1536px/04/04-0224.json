@@ -1,0 +1,16 @@
+{
+ "id": "04-0224",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](657,77,886,137) S 78 c 1 a-b\n\n![text](85,187,848,299) Bergman, Holger Herman (1909- ) konstnär\n\n![text](85,361,883,474) Arbetsbok. Tuschteckningar. Del I. Musik. - Del II. Bildmusik och lyrik. 2 vol. 1971."
+}

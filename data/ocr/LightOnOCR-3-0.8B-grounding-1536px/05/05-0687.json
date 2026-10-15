@@ -1,0 +1,16 @@
+{
+ "id": "05-0687",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/687",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](766,31,957,106) * D. 941.\n\n![text](37,187,920,307) Bondeupproret i Västergötland 1766.\n\n![text](38,319,961,443) Handlingar rörande det i Vestergötland maj år 1766 utbrutna bondeupproret."
+}

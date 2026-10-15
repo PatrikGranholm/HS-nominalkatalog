@@ -1,0 +1,16 @@
+{
+ "id": "39-0204",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](53,109,970,181) [R y d b e r g, Victor Abraham (1828–1898) förf.]\n\n![text](51,457,730,571) E k, Emy, Excerpter och anteckningar i: L 147:128–130"
+}

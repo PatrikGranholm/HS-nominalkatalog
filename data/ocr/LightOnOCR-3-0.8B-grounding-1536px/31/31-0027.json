@@ -1,0 +1,16 @@
+{
+ "id": "31-0027",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,242,584,311) Mé h u l , Etienne Nicolas\n\n![text](27,361,537,422) Ouverture till \"Ariodan\".\n\n![text](109,474,946,595) i: Musikstycken; Samling av musikstycken. S. 184."
+}

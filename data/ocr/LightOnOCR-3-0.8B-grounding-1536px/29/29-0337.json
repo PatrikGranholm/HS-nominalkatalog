@@ -1,0 +1,16 @@
+{
+ "id": "29-0337",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](675,17,946,98) B. 346 h:1-6.\n\n![text](27,301,500,368) Lundius, Carolus\n\n![text](27,411,950,540) Anteckningar efter professor Lundius föreläsningar över landslagen."
+}

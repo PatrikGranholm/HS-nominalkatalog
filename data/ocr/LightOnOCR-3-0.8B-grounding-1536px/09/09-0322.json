@@ -1,0 +1,16 @@
+{
+ "id": "09-0322",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,177,453,241) D a l i n , Olof von\n\n![text](42,294,894,412) Verser om den arge Calott-Predikanten. - i: Vitterhetsstycken.M.S. = Vs. 128."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0886",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/886",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](38,167,435,248) [ Forsmark ]\n\n![text](37,287,959,416) Se: Ekstrand, C.H.: Resan till Dannemora gruva 1823.- = M. 176."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0185",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](53,134,885,252) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](44,339,954,460) Til Pär Lagerkvists 60-årsdag. [Tal i dansk radio av Alf Henriques.]\n\n![text](118,484,987,546) i: L 120:1 Bil. till brev från A. H. till P. L."
+}

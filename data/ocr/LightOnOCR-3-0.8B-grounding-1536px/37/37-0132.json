@@ -1,0 +1,16 @@
+{
+ "id": "37-0132",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](724,31,931,97) I. r. l a.\n\n![text](29,242,766,319) R a b e n i u s , Nils (1648-1717).\n\n![text](29,364,909,492) Brev från N. R-s och handlingar rör. honom. Fol. 1 pf."
+}

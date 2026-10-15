@@ -1,0 +1,16 @@
+{
+ "id": "30-0311",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](798,27,948,109) A. 104.\n\n![text](26,252,298,319) Manuale\n\n![text](26,364,841,439) dioecesis Upsalensis. Perg. 4:0. 1 vol."
+}

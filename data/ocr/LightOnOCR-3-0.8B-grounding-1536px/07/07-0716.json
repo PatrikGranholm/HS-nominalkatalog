@@ -1,0 +1,16 @@
+{
+ "id": "07-0716",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/716",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](37,229,425,301) [Chenon, Olof]\n\n![text](644,229,957,289) lanträntmästare\n\n![text](35,342,956,464) Se: Armfelt, G.M., Förordnande för landträntmästare Olof Chenon, dat.d. 4 maji 1789.\n\n![text](566,514,953,633) Beskow-Dahlgrens autografsamling."
+}

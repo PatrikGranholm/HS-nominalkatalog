@@ -1,0 +1,16 @@
+{
+ "id": "47-0313",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](20,237,664,307) Thomas ab Aquino\n\n![text](20,354,433,421) De pacionibus fidei.\n\n![text](60,437,985,572) Se: Henricus de Frimaria, Exposicio super x precepta ... A. 199.\n\n![text](698,801,872,880) ZLE 47"
+}

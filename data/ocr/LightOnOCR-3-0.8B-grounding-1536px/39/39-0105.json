@@ -1,0 +1,16 @@
+{
+ "id": "39-0105",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](31,251,242,322) [Rükel målare]\n\n![text](31,371,257,432) Notis om R.\n\n![text](114,474,992,597) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52."
+}

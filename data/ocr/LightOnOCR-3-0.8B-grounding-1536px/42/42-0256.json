@@ -1,0 +1,16 @@
+{
+ "id": "42-0256",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](698,61,833,128) L 96:32\n\n![text](46,141,755,260) S i w e r t z, Per Sigfrid (1882-1970) författare\n\n![text](46,313,827,384) T e a t e r r e c e n s i o n e r, 35 st.,\n\n![text](46,432,609,494) Se förteckning i realkatalogen"
+}

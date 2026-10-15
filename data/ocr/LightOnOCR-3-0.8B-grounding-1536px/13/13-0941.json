@@ -1,0 +1,16 @@
+{
+ "id": "13-0941",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/941",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](753,31,957,98) i: M. 178.\n\n![text](38,171,631,241) Forsström, Johan Er.\n\n![text](39,279,880,414) Botaniska anmärkningar under Roslagsresan 1801. - Orig. 8:0.\n\n![text](161,391,985,572) Smnskr.m.: Forsström, J.E.: Journal under resan ifrån Upsala till Norrige... Orig. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0687",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/687",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,22,929,98) U. 96.\n\n![text](26,244,422,314) Livijn, Claes\n\n![text](27,354,948,481) Anteckningar om juridiska handskrifter i Linköpings och Åbo bibliotheker. 1 h. fol. Orig."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0500",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](612,46,904,158) Autogr. Böcker Levertin\n\n![text](20,214,818,321) Levertin, Oscar Ivar (1862-1906) förf.\n\n![text](24,382,994,550) Dedikationsdikt till Ebba Levertin, 2 dec. 1899. (Glädjestunder, sorgestunder...) i: Levertin, O., Rococonoveller, Sthlm 1899.\n\n![text](102,817,244,875) 1963/54"
+}

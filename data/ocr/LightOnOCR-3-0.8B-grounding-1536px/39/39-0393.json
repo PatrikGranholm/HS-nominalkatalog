@@ -1,0 +1,16 @@
+{
+ "id": "39-0393",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/393",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](20,106,543,170) R ä d d a barnen (Stockholm)\n\n![text](25,220,378,277) 1 cirkulärskrivelse\n\n![text](77,333,248,393) i: L 90:1"
+}

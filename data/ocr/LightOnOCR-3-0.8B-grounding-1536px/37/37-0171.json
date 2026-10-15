@@ -1,0 +1,16 @@
+{
+ "id": "37-0171",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](768,27,953,109) D. 1058.\n\n![text](29,247,487,310) Rahm n , M W\n\n![text](29,361,955,647) Reflexions par rapport aux mots de monsieur C.M. Falsen, juge territorial en Norvège, dediées à ses compatriotes; ecrites et soumises au jugement du grand gouverneur de Norvège le marechal comte d'Essen."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0686",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,191,781,262) De la Gardie, Marie Sophie\n\n![text](46,304,824,431) Se: Lånehandlingar...från 1670-1699. - = X. 429."
+}

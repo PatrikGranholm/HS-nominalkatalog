@@ -1,0 +1,16 @@
+{
+ "id": "12-0327",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](798,21,944,90) V.r.54.\n\n![text](40,251,927,372) Engström, Albert Laurentius Johannes (1869–1940)\n\n![text](41,422,717,487) Skeppar Vesterbom. Fol. bl. 1–15.\n\n![footer](39,904,188,980) 1962/53"
+}

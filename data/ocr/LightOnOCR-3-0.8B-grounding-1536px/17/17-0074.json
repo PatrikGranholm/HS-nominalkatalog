@@ -1,0 +1,16 @@
+{
+ "id": "17-0074",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](92,84,357,142) Gyllenknoster\n\n![text](89,199,907,259) se Realkatalogen: Heraldik (efter D 299)"
+}

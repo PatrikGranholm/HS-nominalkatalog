@@ -1,0 +1,16 @@
+{
+ "id": "09-0471",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](744,48,903,127) B 737 d\n\n![title](57,244,290,315) Danzig\n\n![text](57,354,979,540) Exposition des usages et des prétentions que les bourgeois de Dantzick appellent Law droit d'étappe. Senare hälften av 1700-talet. 1 bd."
+}

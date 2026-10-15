@@ -1,0 +1,16 @@
+{
+ "id": "02-0316",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.59,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](52,101,961,180) [A p p e l b o m, Gustaf Adam ( -1732) kapten]\n\n![text](50,218,872,285) Fleming, Herman (165(4)-1718) kapten, lagman\n\n![text](52,333,999,626) Inlaga till kungl. hovrätten med förfrågan huruvida den anbefallda rannsakningen genom Gustaf Appelboms utlåtande kommer att förfalla eller ej, då Appelbom undandragit sig utlåtande i saken, varför Pehr Körning är angiven, 1700\n\n![text](111,682,407,739) i: Autografsaml.\n\n![image](462,807,533,927) black circle with vertical gray line"
+}

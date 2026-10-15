@@ -1,0 +1,16 @@
+{
+ "id": "37-0224",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](785,47,935,121) M. 288.\n\n![text](29,254,362,324) R a p p e , Carl\n\n![text](27,368,955,565) Dagbook for skeppet Rycksens Ständer på resan till Surrat och Canton åhr 1760–62; jämte Remarquer, och Rådplägningsbok. Orig. Fol."
+}

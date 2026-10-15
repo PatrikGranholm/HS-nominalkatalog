@@ -1,0 +1,16 @@
+{
+ "id": "43-0222",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](55,105,871,220) Sommelius, Gustaf Lorens (1811-1848) skald\n\n![text](57,251,949,371) Figurteckning från en Kille-Bal, behandlad fritt efter naturen. [Avskrift.]\n\n![text](114,424,355,482) i: R 53:s.462\n\n![footer](712,802,882,880) LZZ Eb"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0283",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](803,27,949,95) X. 100.\n\n![text](27,248,427,318) R e c e p t - B o k\n\n![text](27,357,947,491) Chemisk-Pharmaceutisk Receptur-Bok. På tyska. 4:0."
+}

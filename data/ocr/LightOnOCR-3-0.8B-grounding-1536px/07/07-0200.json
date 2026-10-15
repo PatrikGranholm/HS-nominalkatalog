@@ -1,0 +1,16 @@
+{
+ "id": "07-0200",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,144,994,254) C a r l e s o n, Carl Fredrik (1778-1837) riddarhusdir., vice pres. i Svea hovrätt\n\n![text](46,313,937,432) Anhållan om resepass för fröken Gustava Frestare 1827\n\n![text](102,490,397,542) i: Autografsaml."
+}

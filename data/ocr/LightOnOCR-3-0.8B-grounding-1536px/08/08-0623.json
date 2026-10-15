@@ -1,0 +1,16 @@
+{
+ "id": "08-0623",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/623",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](3,217,401,299) [C u r i o, Henrik]\n\n![text](4,337,983,522) Kungl. brev 5 okt. 1693 ang. tvist mellan boktr. H. Curios änka Disa Rudbeckia och consist. acad. i Uppsala.\n\n![text](210,554,757,634) Engestr. B.II.1.2. (nr 88)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0063",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](20,215,601,284) Bergenhjelm, Johan\n\n![text](23,333,969,459) Korta anmärkningar till kg. Erics den XIV:s af AEgidio Girss beskrefne historia.\n\n![text](164,502,698,573) Engestr. B.I.1.2. (nr 13).\n\n![text](251,624,475,683) Annan avskr.\n\n![text](168,742,722,817) Engestr. B.I.1.11. (nr 48)."
+}

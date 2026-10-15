@@ -1,0 +1,16 @@
+{
+ "id": "09-0126",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](737,58,1000,122) M 171 a 21:1-2\n\n![text](94,192,852,312) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](96,374,981,434) Excerpter rör. biografien om Louis De Geer d. ä.\n\n![image](466,797,537,931) circular black stamp with vertical white line"
+}

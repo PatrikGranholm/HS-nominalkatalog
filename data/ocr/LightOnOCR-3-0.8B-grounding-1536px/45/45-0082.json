@@ -1,0 +1,16 @@
+{
+ "id": "45-0082",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](731,51,957,112) SgKB 94/62 pf\n\n![text](70,137,532,194) S t r i n d b e r g, August\n\n![text](70,247,853,424) Assistons - Nous à une dissolution ou à une évolution de l'idée religieuse et du sentiment religieux?\n\n![text](70,452,492,509) Avskrift med ändr. av Sg.\n\n![text](72,540,392,590) Se vidare real-kat.\n\n![page_number](703,807,872,884) L80 Sb"
+}

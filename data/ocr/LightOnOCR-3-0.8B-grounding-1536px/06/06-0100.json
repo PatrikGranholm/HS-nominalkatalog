@@ -1,0 +1,16 @@
+{
+ "id": "06-0100",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](29,104,900,177) [B r a n d k u l a, Johan Ludvig, styckjunkare]\n\n![text](44,220,972,339) Dalman, Lars Reinhold (1734-1809) överstelöjtnant, vice landshövding\n\n![text](44,393,971,511) Resepass för styckjunkaren Johan Ludvig Brandkula, undertecknat av bl.a. L.R. Dalman 1783\n\n![text](100,564,397,621) i: Autografsaml."
+}

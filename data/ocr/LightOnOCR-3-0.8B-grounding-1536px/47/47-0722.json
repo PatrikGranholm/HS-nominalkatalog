@@ -1,0 +1,16 @@
+{
+ "id": "47-0722",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](740,22,927,92) i: R. 7.\n\n![text](27,244,516,311) T o r t s c h , Andr. E.\n\n![text](27,359,930,483) Epitheta tam Scriptorum Sacranum quam profanorum. Anteckn. av A. E. T. (?) 1656.\n\n![text](709,797,881,869) 222 47"
+}

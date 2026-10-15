@@ -1,0 +1,16 @@
+{
+ "id": "45-0490",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](633,79,1000,145) Sg KB doss. biblic\n\n![text](138,199,701,269) $\\left[ \\text{S t r i n d b e r g, August} \\right]$\n\n![text](143,321,740,494) Höglund, Erik Strindbergiana I-II, Höglunds Strindbergskataloger.\n\n![page_number](703,804,874,879) 45 488"
+}

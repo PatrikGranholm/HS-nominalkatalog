@@ -1,0 +1,16 @@
+{
+ "id": "36-0181",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,32,951,108) I. p. 19.\n\n![text](29,247,998,433) [Plomgren, Anders (1700-66), Kommerse-råd] Acta biographica rörande A- P-. Orig. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0176",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,203,674,277) Isaac, Heinrich (d.1517)\n\n![text](40,317,940,393) Se: Lutebok ... från 1500-talet.- = S. 226."
+}

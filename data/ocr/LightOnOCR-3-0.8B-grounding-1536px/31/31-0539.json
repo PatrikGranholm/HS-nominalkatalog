@@ -1,0 +1,16 @@
+{
+ "id": "31-0539",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](705,47,936,113) M 171 a 17:4\n\n![text](101,207,877,279) [M o d é e, Reinhold (1629-1691) överste ]\n\n![text](98,333,914,454) Dahlgren, Erik W., Excerpter angående Bergsregementet 1674-1680."
+}

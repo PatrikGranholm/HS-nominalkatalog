@@ -1,0 +1,16 @@
+{
+ "id": "13-0497",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/497",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](50,164,611,240) [ F j ä l l - l e m l a r ]\n\n![text](50,284,970,524) Se: Blomström, L.: Relation ...om ... Sabelmö ...1698. - i: Dahlberg, E.: Bref o. handl. rörande Svecia ant. et hod.8. = M. 11."
+}

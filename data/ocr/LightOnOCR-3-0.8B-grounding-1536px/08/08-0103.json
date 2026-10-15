@@ -1,0 +1,16 @@
+{
+ "id": "08-0103",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](831,33,960,101) D. 71.\n\n![text](41,150,616,212) Cochlaeus, Johannes\n\n![text](41,261,998,383) Vita Theodorici regis Ostrogothorum et Italiae. - Afskr. ex Cod.Prag.1697.- Fol.(Ant.Ark.).\n\n![image](466,826,538,946) black circular stamp with vertical white line"
+}

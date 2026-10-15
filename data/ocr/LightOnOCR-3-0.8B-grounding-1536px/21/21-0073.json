@@ -1,0 +1,16 @@
+{
+ "id": "21-0073",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](830,11,957,76) N. 55.\n\n![text](42,203,777,266) I hr st a d i u s , Lars Johansson\n\n![text](40,317,899,551) Liber phraseus, quas ex optimus quibusdam auctoribus maxima , qva fieri potuit diligencia, identidem excerpsit L.J.Ihrstadius initiam faciens 1732. -"
+}

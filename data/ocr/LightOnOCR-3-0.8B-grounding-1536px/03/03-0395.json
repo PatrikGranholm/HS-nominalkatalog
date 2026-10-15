@@ -1,0 +1,16 @@
+{
+ "id": "03-0395",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,48,883,119) S.28.\n\n![text](44,219,724,284) Beinstertzen, Jeremias\n\n![text](44,333,905,456) Neues Schriftenbuch. Praktskr. på perg. - Avl.4:0."
+}

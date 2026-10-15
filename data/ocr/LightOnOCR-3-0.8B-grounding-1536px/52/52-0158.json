@@ -1,0 +1,16 @@
+{
+ "id": "52-0158",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,16,930,102) K. 85.\n\n![text](25,242,542,306) Zwendius, Andreas\n\n![text](25,354,999,537) Album. (Stambok). Interfol. ex. av Nicolai Reusneri Icones sive Imagines virorum literis illustrium ... Argentorati 1590.\n\n![footer](696,818,866,891) 85L 25"
+}

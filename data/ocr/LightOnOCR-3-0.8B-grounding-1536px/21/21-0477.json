@@ -1,0 +1,16 @@
+{
+ "id": "21-0477",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](51,81,927,227) [Johannes Gerechini ( -1433) ärkebiskop]\n\n![text](51,262,514,331) Ahnlund, Nils, excerpter.\n\n![text](107,375,314,442) i: L 69:115"
+}

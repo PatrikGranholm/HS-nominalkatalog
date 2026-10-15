@@ -1,0 +1,16 @@
+{
+ "id": "30-0486",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](22,252,440,319) Matsen, Gustaf\n\n![text](24,361,947,550) Köpebrev upprättat mellan \"Göstaff Matzen aff vaben\" och \"erliigh oc volburdiige mand Arill Griissij Hellerup\", 1530. Orig.\n\n![text](209,584,798,659) Engestr. B.III.2.19.(N:o 15)."
+}

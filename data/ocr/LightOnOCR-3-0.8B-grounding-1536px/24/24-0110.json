@@ -1,0 +1,16 @@
+{
+ "id": "24-0110",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](28,192,261,254) Kokbok\n\n![text](28,301,966,371) Se: Cruus, B., Kokbok. i: Rålamb. Fol. N:o 13."
+}

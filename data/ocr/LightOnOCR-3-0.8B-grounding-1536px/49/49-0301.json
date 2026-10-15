@@ -1,0 +1,16 @@
+{
+ "id": "49-0301",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](157,192,388,259) Vallentuna.\n\n![text](157,306,794,372) Prester i Vallentuna kyrka m.m.\n\n![text](158,416,406,489) 1290 - 1633.\n\n![text](155,531,548,603) F.b.5. sid.130-138.\n\n![text](705,806,875,881) 978 67"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "43-0454",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/454",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](27,239,968,371) [S t a a f f , Carl Theodor, f.1816, d.1880, målare] Biografiska notiser om S.\n\n![text](90,475,983,599) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52.\n\n![text](701,801,872,877) $\\mathcal{E}S\\mathcal{b} \\quad \\mathcal{E}\\mathcal{b}$"
+}

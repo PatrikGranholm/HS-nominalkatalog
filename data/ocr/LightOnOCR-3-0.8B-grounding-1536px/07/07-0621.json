@@ -1,0 +1,16 @@
+{
+ "id": "07-0621",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](729,37,937,106) i: U.373.\n\n![text](37,152,366,227) [Celsing]\n\n![text](35,267,979,441) Summarisk förteckning öfver Celsingska Arkivet på Hellefors, flyttadt 1905 till Biby. - Fol. 1 konv."
+}

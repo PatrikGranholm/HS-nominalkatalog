@@ -1,0 +1,16 @@
+{
+ "id": "30-0443",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.91,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](153,120,929,254) Martinson, Moa (1890-1964) L 222 förf.\n\n![text](151,478,962,544) Arkiv. [Se förteckning i realkatalogen]."
+}

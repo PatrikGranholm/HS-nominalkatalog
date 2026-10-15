@@ -1,0 +1,16 @@
+{
+ "id": "41-0289",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/289",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](820,10,951,98) S. 34.\n\n![text](29,240,870,303) Schützercrantz, Adolf Ulrik\n\n![text](28,353,951,474) Några anteckningar om byggnaden af Stockholms slott."
+}

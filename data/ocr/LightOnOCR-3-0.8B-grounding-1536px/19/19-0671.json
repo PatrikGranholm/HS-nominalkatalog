@@ -1,0 +1,16 @@
+{
+ "id": "19-0671",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/671",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](794,0,948,79) H.p. 2.\n\n![text](44,185,518,259) [ Hjertström ]\n\n![text](42,306,966,430) Uppgifter om medlemmar av denna släkt i Palmstedtska släktboken.-"
+}

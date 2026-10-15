@@ -1,0 +1,16 @@
+{
+ "id": "50-0477",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](16,239,698,307) W e t t e r s t e d t , Gustaf af\n\n![text](16,347,756,421) Bref till A. N. Edelcrantz 1821. (1)\n\n![text](101,464,998,537) Se: Edelcrantz, Bref till. D.4. Ep. E. 1.\n\n![text](698,803,870,881) 92b 05"
+}

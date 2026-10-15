@@ -1,0 +1,16 @@
+{
+ "id": "22-0181",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,24,979,96) i: Vt.128.\n\n![text](41,187,554,251) J ö r a n s s o n , J ö r a n\n\n![text](39,300,941,426) Verser vid hans bröllop med Catharina Regina Borling 1738.-"
+}

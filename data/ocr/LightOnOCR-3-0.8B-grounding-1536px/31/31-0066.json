@@ -1,0 +1,16 @@
+{
+ "id": "31-0066",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,19,990,99) Vö. 16:1-55.\n\n![text](25,244,664,311) Melander, Samuel Edvard\n\n![text](26,354,931,484) Översättningar till svenska av romerska författare. Vol. 1-55. 4:0."
+}

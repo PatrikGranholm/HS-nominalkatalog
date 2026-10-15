@@ -1,0 +1,16 @@
+{
+ "id": "20-0314",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](22,213,424,282) H o v o r d n i n g\n\n![text](27,320,990,446) Then stormägtigste högborne furste ... Eric den XIV:s ... hefordning ...\n\n![text](127,484,657,560) Engestr. B.I.1.2. (nr 21)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0510",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](33,195,812,267) [E k e b l a d, Christoffer Johansson]\n\n![text](31,307,977,436) Se: Lilliehöök, B., Brev till svärfadern C- J- E- 1646-62 ... i: Engestr. B.IV.2.15."
+}

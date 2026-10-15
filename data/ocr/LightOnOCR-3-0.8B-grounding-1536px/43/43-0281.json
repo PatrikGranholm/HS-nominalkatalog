@@ -1,0 +1,16 @@
+{
+ "id": "43-0281",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/281",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](820,28,951,107) D. 72.\n\n![text](27,247,970,431) Sparfvenfeldt, Johan Gabriel (1655-1727) Collectanea Sparfvenfeldiana. 1 portf. fol.\n\n![text](707,801,879,877) 082 87"
+}

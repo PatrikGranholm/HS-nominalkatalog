@@ -1,0 +1,16 @@
+{
+ "id": "36-0058",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](98,127,979,307) P i h l m a n, Jöran (omkr. 1640-1713) general-krigskommissarie, landshövding, adlad Adlersten\n\n![text](98,356,475,417) Se: Adlersten, Jöran"
+}

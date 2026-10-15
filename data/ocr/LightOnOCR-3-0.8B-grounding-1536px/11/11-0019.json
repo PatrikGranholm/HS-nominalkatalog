@@ -1,0 +1,16 @@
+{
+ "id": "11-0019",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,34,961,111) * A.1017.\n\n![text](42,151,920,282) Ecklesiastikverket i Lappmarken.\n\n![text](40,293,961,417) Handlingar rörande ecklesiastikvärket i Lappmarken. - Fol."
+}

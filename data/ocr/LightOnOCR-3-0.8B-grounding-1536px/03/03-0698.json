@@ -1,0 +1,16 @@
+{
+ "id": "03-0698",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/698",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,212,738,281) Benzelierna, Gustaf\n\n![text](38,328,935,451) Anteckningar om adel.privil.; öfver böcker; ur Canzlicoll- coll.protoc. m.m.\n\n![text](220,488,859,564) = Engestr. B.IV.1.6. (nr 26-30)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0171",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](166,261,800,327) Kungs-Barkarö socken, Västm.län.\n\n![text](164,369,475,444) F.m.18. n:o 52."
+}

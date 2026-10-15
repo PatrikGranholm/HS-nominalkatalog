@@ -1,0 +1,16 @@
+{
+ "id": "07-0600",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/600",
+ "engine": "lightonocr",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "NVIDIA GeForce RTX 3060",
+ "workers": 1,
+ "grounding": true,
+ "temperature": 0.2,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](787,55,937,125) U. 288.\n\n![text](37,182,491,247) Celse, Magnus von\n\n![text](37,289,998,418) Catalogus Bibliothecae Fukeröensis Cronstedti- nae. Auctore Magnus von Celse. - 1 Vol. Fol."
+}

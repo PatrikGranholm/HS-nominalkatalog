@@ -1,0 +1,16 @@
+{
+ "id": "34-0256",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](764,19,948,101) D. 1107.\n\n![text](27,248,298,316) Oscar II\n\n![text](25,357,992,488) Diplome de S.A.R. le prince Oscar, duc d'Ostrogothie ... de la Société des sauveteurs."
+}

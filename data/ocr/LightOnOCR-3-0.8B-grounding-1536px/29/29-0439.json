@@ -1,0 +1,16 @@
+{
+ "id": "29-0439",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](730,95,902,152) L 68:18:2\n\n![text](49,181,681,314) [Lütz höft, Ida ( -1928)] (Roskilde)\n\n![text](47,362,938,479) Div. papper och handlingar rör. Ida Lütz höft och hennes dotterdotter Elsa Hellström."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0452",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](28,81,278,145) D ö d s d a g\n\n![text](31,197,344,255) och helgonfester.\n\n![text](30,311,492,371) Ahnlund, Nils, excerpter.\n\n![text](85,424,274,488) i: L 69:39"
+}

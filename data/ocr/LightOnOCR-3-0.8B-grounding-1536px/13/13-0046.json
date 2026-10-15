@@ -1,0 +1,16 @@
+{
+ "id": "13-0046",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](829,35,960,107) M. 79.\n\n![text](38,150,588,213) Fahlman, Nicolaus S.\n\n![text](37,265,980,442) Oratio de clarissima Sveonum civitate Fahluna ... Ups.1667. Med handskrifna tillägg och anmärkningar. - Fol."
+}

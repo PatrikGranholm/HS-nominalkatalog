@@ -1,0 +1,16 @@
+{
+ "id": "33-0331",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](738,17,983,90) A.987a (nr 20)\n\n![text](44,255,572,309) N o r r m a n n u s, Laurentius\n\n![text](44,427,890,542) Laudatio funebris summi viri Petri Lagerlöfwii ... dicta Upsaliae die martii 22 A. christiani 1699."
+}

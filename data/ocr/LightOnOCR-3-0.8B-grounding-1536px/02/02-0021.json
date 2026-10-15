@@ -1,0 +1,16 @@
+{
+ "id": "02-0021",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](88,138,944,258) A n c k a r s t r ö m, Jacob Johan (1762-1792) kapten\n\n![text](92,311,337,372) Autograf 1789\n\n![text](148,428,444,484) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0012",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,181,746,265) Knud, Biskop i Viborg (Danmark)\n\n![text](27,304,727,371) Se: Kanutus, Episcopus Viburgensis"
+}

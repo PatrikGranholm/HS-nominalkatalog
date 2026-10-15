@@ -1,0 +1,16 @@
+{
+ "id": "23-0065",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](734,13,980,70) X 210 a:20-22\n\n![text](52,206,788,324) Karlsson, Karl Henrik (1856-1909) historiker, bibl.-amanuens\n\n![text](52,412,938,527) Anteckningar rörande Revelationes beatae Birgit-tae [samt kanoniseringen m.m.]"
+}

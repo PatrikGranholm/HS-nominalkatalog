@@ -1,0 +1,16 @@
+{
+ "id": "03-0661",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/661",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,194,959,311) Benzelius, Jacob, ärkebiskop, f.1683, d.1747.\n\n![text](44,311,924,442) Se: [Skåne], Anteckningar och handlingar om skånska härader, samlade af J.B-.\n\n![text](248,481,777,557) = Engestr. B.VIII.2.52-60."
+}

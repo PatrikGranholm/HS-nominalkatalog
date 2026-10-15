@@ -1,0 +1,16 @@
+{
+ "id": "18-0359",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.07,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](172,202,683,272) Hangvars socken, Gotl.län.\n\n![text](172,314,500,387) F.h.8. avd.44,3.\n\n![text](172,433,461,502) F.1.9:3 bl.91."
+}

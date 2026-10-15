@@ -1,0 +1,16 @@
+{
+ "id": "13-0412",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](742,23,966,90) i: M. 37:3.\n\n![text](46,174,646,246) Filipstads bergslag\n\n![text](46,292,991,472) En sanfärdig relation om Philipstads bergslags beskaffenhet och tillstånd...1697. Samtida avskrift. - Fol. 4 s."
+}

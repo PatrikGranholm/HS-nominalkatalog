@@ -1,0 +1,16 @@
+{
+ "id": "07-0594",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/594",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](812,52,960,119) A. 921.\n\n![text](38,167,494,237) C e l s e , Magnus von\n\n![text](36,285,981,524) Apparatus ad historiam sveo-gothicam quo monumentorum et scriptorum..cognitio datur, sectio de scriptis ecclesiasticis post reformationem ... 1 Vol., 4:o, mod.pappb."
+}

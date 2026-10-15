@@ -1,0 +1,16 @@
+{
+ "id": "01-0556",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/556",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](725,66,954,132) i: Vt.128:1\n\n![text](31,184,525,256) A l e g r e n, notarie\n\n![text](33,294,848,427) ¹ Bäste wän¹. Verser 3 sid. Fol. 1787, undert. R......"
+}

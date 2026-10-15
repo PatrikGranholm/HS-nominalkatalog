@@ -1,0 +1,16 @@
+{
+ "id": "17-0035",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](788,12,942,87) X. 980.\n\n![text](41,150,439,221) G y l l e n b o r g\n\n![text](40,259,924,382) Rapport om Stockholms Höfdingedöme, 1771. - 4:0."
+}

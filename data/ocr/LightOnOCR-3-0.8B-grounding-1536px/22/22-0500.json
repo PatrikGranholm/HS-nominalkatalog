@@ -1,0 +1,16 @@
+{
+ "id": "22-0500",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](29,224,325,302) [Karl XII]\n\n![text](29,347,999,531) En kort berättelse om det som sig tildragit hos H.K.M. af Sverige efter slaget vid Pultava. 4:0 av samtida hand.\n\n![text](133,577,500,650) Engestr. B.II.2.9."
+}

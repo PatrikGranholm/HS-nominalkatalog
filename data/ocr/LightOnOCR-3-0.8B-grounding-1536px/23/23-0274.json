@@ -1,0 +1,16 @@
+{
+ "id": "23-0274",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](560,25,957,87) Ellen Keys saml. 68:8\n\n![text](135,219,996,402) K e y, Ellen Karolina Sofia (1849-1926) förf:a Teckningsböcker, 2 st., 1871-72."
+}

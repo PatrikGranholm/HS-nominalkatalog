@@ -1,0 +1,16 @@
+{
+ "id": "44-0058",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](155,251,725,329) Stegeborgs slott, Österg.län.\n\n![text](153,364,705,441) F, m. 30 bl. 41 (planritning).\n\n![page_number](714,801,885,879) 44 057"
+}

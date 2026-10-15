@@ -1,0 +1,16 @@
+{
+ "id": "13-0241",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](834,39,970,111) Hf 1- a\n\n![text](41,124,390,196) F a x e (släkten)\n\n![text](44,239,966,369) Släkten Faxes ursprung. 16 bl., 4:0. [Maskinskript.]"
+}

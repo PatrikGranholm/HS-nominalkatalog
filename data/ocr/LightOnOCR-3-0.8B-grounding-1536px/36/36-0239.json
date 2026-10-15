@@ -1,0 +1,16 @@
+{
+ "id": "36-0239",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](681,15,933,94) i: X. 264 a.\n\n![text](27,248,547,312) Polhem, Christopher\n\n![text](29,364,999,488) Anmärkningar om Barometerns stigande och fallande påföljande luftens förändring. Renskrift."
+}

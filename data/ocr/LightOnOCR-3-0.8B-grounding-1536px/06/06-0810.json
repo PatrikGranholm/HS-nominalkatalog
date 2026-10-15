@@ -1,0 +1,16 @@
+{
+ "id": "06-0810",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/810",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,112,992,175) B u n g e, Carl (1734-1816) kammarråd, landshövding\n\n![text](42,221,951,281) Förpassning för trosskusken Fredrich Rosberg 1792\n\n![text](98,337,394,389) i: Autografsaml."
+}

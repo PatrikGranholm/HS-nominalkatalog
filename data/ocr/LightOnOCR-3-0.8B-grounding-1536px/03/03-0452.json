@@ -1,0 +1,16 @@
+{
+ "id": "03-0452",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](831,46,972,120) Vf 36 b\n\n![text](55,107,798,227) Bellman, Carl Michael (1740-1795) skald\n\n![text](55,283,944,461) Mantals: Skrifningen. Divertissement i 1 act. upförd på Konungens Födelse dag. d: 1 Nov: 1794. 23 1/2 bl. Fol. Egenh.\n\n![image](122,461,320,784) signature\n\n![text](55,854,300,924) Acc. 1969/147"
+}

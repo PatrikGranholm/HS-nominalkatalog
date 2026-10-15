@@ -1,0 +1,16 @@
+{
+ "id": "39-0185",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](166,181,637,247) Ryds socken, Sthlms län.\n\n![text](166,288,454,361) Se: Östra Ryd.\n\n![text](166,406,594,472) Ryds socken, Upps. län.\n\n![text](166,520,472,584) Se: Västra Ryd."
+}

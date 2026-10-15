@@ -1,0 +1,16 @@
+{
+ "id": "03-0354",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](62,124,925,251) Beckmark, Johan Julius (1764–1847) kansliråd, adlad Fredenstam\n\n![text](63,293,586,357) Se: Fredenstam, Johan Julius"
+}

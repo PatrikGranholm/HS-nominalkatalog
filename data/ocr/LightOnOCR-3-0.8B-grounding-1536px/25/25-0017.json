@@ -1,0 +1,16 @@
+{
+ "id": "25-0017",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,240,685,320) Kullberg (övers.)\n\n![text](29,357,968,480) Se: Woelffl., Sångstämman till Sjö-andarna. S. 160."
+}

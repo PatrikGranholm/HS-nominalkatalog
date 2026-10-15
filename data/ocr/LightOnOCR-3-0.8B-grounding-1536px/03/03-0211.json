@@ -1,0 +1,16 @@
+{
+ "id": "03-0211",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](568,52,870,124) Vp 11d:1977/78:1\n\n![text](106,169,462,227) Barker, Howard\n\n![text](106,312,587,372) Vargen - en upptäcktsresa.\n\n![text](109,390,518,460) Övers.: Lars Björkman.\n\n![text](102,534,922,606) Pjäshäfte Dramaten spelåret 1977/78. [Dupl.]"
+}

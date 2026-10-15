@@ -1,0 +1,16 @@
+{
+ "id": "47-0169",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/169",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,16,948,103) $\\text{D. 223.}$\n\n![text](27,247,542,311) Tessin, Carl Gustaf\n\n![text](25,362,970,481) Numismatiska uppsatser, mynt- och medalj- för-teckningar, m.m.\n\n![footer](707,804,877,877) 891 47"
+}

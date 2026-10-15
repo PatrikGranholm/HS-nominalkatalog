@@ -1,0 +1,16 @@
+{
+ "id": "02-0838",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/838",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](798,19,946,86) A. 213.\n\n![title](46,171,444,240) Augustinus\n\n![text](44,279,951,746) De spiritu et anima. Liber de septiformi distinctione rerum. Därjämte Homeliae S.Gregorii papae in Evangelia samt Homilier av Beda Venerabilis, Maximus Taurinensis, Augustinus, Paulus Diaconus, Origines , Leo papa, Rhabanus Maurus, Haymon av Halberstadt Handskrift från 1300-1.1400-talet. - Perg. 1 Vol. Fol."
+}

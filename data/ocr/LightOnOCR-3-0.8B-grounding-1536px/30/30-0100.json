@@ -1,0 +1,16 @@
+{
+ "id": "30-0100",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](562,42,866,112) Vp 11e:1984/85:4\n\n![text](44,161,330,220) M a l m , Ernst\n\n![text](45,277,417,333) Wien dansar och ler.\n\n![text](45,388,972,451) Pjäshäfte Stockholms Stadsteater spelåret 1984/85.\n\n![text](44,500,217,571) [Duplic.]"
+}

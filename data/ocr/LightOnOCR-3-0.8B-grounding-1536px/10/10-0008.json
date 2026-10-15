@@ -1,0 +1,16 @@
+{
+ "id": "10-0008",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,23,961,94) i: K.47.\n\n![text](41,195,718,262) \"Om Didrik af Bern\"\n\n![text](40,307,988,517) eller \"Dvergkungen Laurin\". Bl. 153 v - 169 r (Är ett utdrag ur Heinrich von Ofterdingens \"König Laurin oder der kleine Rosengarten\")."
+}

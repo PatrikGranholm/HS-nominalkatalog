@@ -1,0 +1,16 @@
+{
+ "id": "41-0199",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](25,254,730,324) S c h r ö d e r , Friedrich Ludvig\n\n![text](25,357,988,442) Se: Trollflöjten, operette i 4 a. 4:o. Vp.247."
+}

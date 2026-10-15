@@ -1,0 +1,16 @@
+{
+ "id": "05-0035",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.54,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,187,492,261) [ B i e l k e , Nils ]\n\n![text](40,303,853,375) Se: Esbergius, Z.: Guds barnas kamp, 1718."
+}

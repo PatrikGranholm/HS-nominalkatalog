@@ -1,0 +1,16 @@
+{
+ "id": "05-0498",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  926
+ ],
+ "text": "![text](48,239,849,363) [B o h e m a n, Carl Adolf] (1764–1831) hovsekr.\n\n![text](46,416,990,592) Se: Wahlström, L., Ur Lydia Wahlströms papper. 4. Bohemanska papper. L.38:4m."
+}

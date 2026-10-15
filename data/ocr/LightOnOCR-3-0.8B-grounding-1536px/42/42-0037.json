@@ -1,0 +1,16 @@
+{
+ "id": "42-0037",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/37",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](22,249,581,324) Sigill-avtryck\n\n![text](22,364,998,555) Se: Nescher, D., Samling av sigill-avtryck.1-4. D. 276, D. 277, D. 278, D. 279."
+}

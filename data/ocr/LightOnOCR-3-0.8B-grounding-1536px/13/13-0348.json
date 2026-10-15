@@ -1,0 +1,16 @@
+{
+ "id": "13-0348",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](809,24,933,96) D. 963\n\n![text](44,140,780,206) F e r s e n, Fredrik Axel (1719-1794) ?\n\n![text](46,256,945,371) Konung Gustaf den tredjes annaler ifrån åhr 1771 till 1790."
+}

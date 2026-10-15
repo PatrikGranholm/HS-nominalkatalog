@@ -1,0 +1,16 @@
+{
+ "id": "30-0371",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](592,51,896,118) Vp 11e:1970/71:7\n\n![text](51,129,781,196) M a r i v a u x , Pierre de (1688-1763)\n\n![text](52,242,916,361) Den farliga vänskapen. Övers.: C G Bjurström & Maj Ödman.\n\n![text](52,415,987,481) Pjäshäfte Stadsteatern spelåret 1970/71. [Duplic.]"
+}

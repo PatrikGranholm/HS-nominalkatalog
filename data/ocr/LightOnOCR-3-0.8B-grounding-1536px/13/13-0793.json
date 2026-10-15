@@ -1,0 +1,16 @@
+{
+ "id": "13-0793",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/793",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](40,169,396,234) Folkvisor\n\n![text](38,284,983,409) Brev och papper rör. utg. av Geijers och Afzelius folkvisesamling. = Vs. 126 och 126 a."
+}

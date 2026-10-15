@@ -1,0 +1,16 @@
+{
+ "id": "05-0511",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](44,164,962,234) [B o h l i n , Daniel (1801- ), kyrkoherde]\n\n![text](42,280,857,349) Se:[Bohlin]: Biografiska handlingar rör.\n\n![text](653,396,820,461) I.b. 55."
+}

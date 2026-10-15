@@ -1,0 +1,16 @@
+{
+ "id": "08-0051",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](31,79,959,207) [C l a s o n, Samuel (1867-1925) historiker, poli- tiker]\n\n![text](32,257,493,318) Ahnlund, Nils, excerpter.\n\n![text](87,368,293,432) i: L 69:113"
+}

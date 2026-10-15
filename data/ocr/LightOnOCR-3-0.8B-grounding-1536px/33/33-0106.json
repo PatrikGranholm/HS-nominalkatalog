@@ -1,0 +1,16 @@
+{
+ "id": "33-0106",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](800,81,946,154) B. 325.\n\n![text](29,251,667,317) N o r d s t r ö m , Johan Jacob\n\n![text](31,362,992,487) Anteckningar och uppsatser i juridik, statsrätt och politisk ekonomi. Orig."
+}

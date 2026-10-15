@@ -1,0 +1,16 @@
+{
+ "id": "39-0256",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](37,109,931,222) [R y l a n d e r, Lars Gustaf (1816-1883) gross-handlare]\n\n![text](35,259,890,322) Dybeck, Richard (1811-1877) fornforskare, red.\n\n![text](34,375,968,437) Kvitto på pengar utbetalade av L.G. Rylander, 1850\n\n![text](91,493,389,547) i: Autografsaml."
+}

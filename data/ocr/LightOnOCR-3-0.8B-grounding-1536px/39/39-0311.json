@@ -1,0 +1,16 @@
+{
+ "id": "39-0311",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](777,17,931,103) U. 346.\n\n![text](29,249,444,314) Rålamb, Anders\n\n![text](29,362,994,544) Catalogus orationum diversa sortis ac generis etiam funebrium anno 1745.- Anders Rålams samling. 1 bd 4:0."
+}

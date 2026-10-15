@@ -1,0 +1,16 @@
+{
+ "id": "02-0106",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](61,114,655,187) [Andersson, Måns, bonde]\n\n![text](60,237,302,296) Empting, A.J.\n\n![text](60,344,916,463) Kvitto för insänd ved av befallningsman Anders Olsson och bonden Måns Andersson, 1709\n\n![text](119,521,418,583) i; Autografsaml."
+}

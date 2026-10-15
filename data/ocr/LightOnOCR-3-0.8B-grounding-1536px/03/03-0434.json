@@ -1,0 +1,16 @@
+{
+ "id": "03-0434",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](811,49,929,111) Vf 21\n\n![text](51,158,738,267) Bellman, Carl Michael (1740-95) förf.\n\n![text](51,331,946,503) Fiskarstugan. Musik av Kraus. Med en akvarell av Elias Martin. Dat. 28 Jan. 1792. Till E. Palmstedt och hans fru. - Tv.Fol."
+}

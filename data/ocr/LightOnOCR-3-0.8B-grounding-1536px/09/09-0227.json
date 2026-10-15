@@ -1,0 +1,16 @@
+{
+ "id": "09-0227",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](559,22,875,96) i: V.s.142:1:22\n\n![text](40,66,418,192) Se även Dahlsterna.\n\n![text](28,229,790,297) Dahlstierna, Gunno Eurelius\n\n![text](29,341,949,470) Giötha kiämpa wijsa om konungen å herr Päder, avskr. år 1742 [m.fl. visor]."
+}

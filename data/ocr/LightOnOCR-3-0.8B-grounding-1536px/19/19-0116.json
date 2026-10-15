@@ -1,0 +1,16 @@
+{
+ "id": "19-0116",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](750,29,916,96) D. 1012.\n\n![text](41,174,535,239) H e d i n , Svante Adolf\n\n![text](42,281,983,462) Avskrifter ur Archives des affaires étrangères i Paris. Rapporter från 1780- och 1790-talet. En Portf. 4:0."
+}

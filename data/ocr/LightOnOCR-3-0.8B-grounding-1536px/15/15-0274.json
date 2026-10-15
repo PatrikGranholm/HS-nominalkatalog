@@ -1,0 +1,16 @@
+{
+ "id": "15-0274",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](105,155,497,229) [Geijer, Jacob]\n\n![text](105,304,924,425) Se: Geijer, E.G., Ringa gåfvan tag i vänskap opp ...\". ...\n\n![image](462,810,534,929) black circular icon with vertical gray line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0352",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,31,940,96) B. 502 f.\n\n![text](44,179,801,244) Ehrenstråle, David Nehrman\n\n![text](45,297,903,414) Svenska Juris Prudentia Cameralis utgifven och förklarad af David Nehrman. -"
+}

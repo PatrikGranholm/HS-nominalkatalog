@@ -1,0 +1,16 @@
+{
+ "id": "04-0125",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](58,151,931,276) B e r g h m a n, Bengt Georg (1710-1764) sekr., häradshövding, lagman\n\n![text](59,321,875,444) Anhållan om resepass för packhusvaktmästaren Carl Friedrich Borgström 1744\n\n![text](116,496,411,552) i: Autografsaml."
+}

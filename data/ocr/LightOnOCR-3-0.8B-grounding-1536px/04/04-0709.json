@@ -1,0 +1,16 @@
+{
+ "id": "04-0709",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/709",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,196,390,265) Birgitta.\n\n![text](42,309,907,451) Se: Breviarium med böner... - A. 36. \": Bönbok, Märita Thuresdotter.- A. 37."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0270",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.95,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](807,6,965,72) L 39:1-9\n\n![text](29,229,889,351) Lind-Goldschmidt, Johanna Maria (Jenny) (1820-1887) operasångerska\n\n![text](29,402,957,517) Jenny Lind-Goldschmidts efterlämnade papper. Brev, biographica m.m.\n\n![text](27,515,90,579) 1-9\n\n![text](46,598,331,777) 1-6 Brevsamling 7-8 Biographica 9 Diverse\n\n![footer](29,912,377,984) 1955/30,46, 1963/63"
+}

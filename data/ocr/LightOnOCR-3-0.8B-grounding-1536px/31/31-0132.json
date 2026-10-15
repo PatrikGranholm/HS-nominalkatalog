@@ -1,0 +1,16 @@
+{
+ "id": "31-0132",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](740,17,911,110) *A. 475.\n\n![title](27,249,549,316) Memorialsbook\n\n![text](27,361,974,549) med theolog. innehåll. Ant. från föreläsningar i Uppsala under början av 1700-talet. 4:0. s. 14–125."
+}

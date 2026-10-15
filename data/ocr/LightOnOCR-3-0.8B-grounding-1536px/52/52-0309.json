@@ -1,0 +1,16 @@
+{
+ "id": "52-0309",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](161,182,433,262) Åsaka socken.\n\n![text](161,299,551,372) Se: Kållands-Åsaka.\n\n![page_number](698,814,872,891) 608 25"
+}

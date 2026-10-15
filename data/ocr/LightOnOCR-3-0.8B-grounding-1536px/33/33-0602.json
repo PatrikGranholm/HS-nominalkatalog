@@ -1,0 +1,16 @@
+{
+ "id": "33-0602",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,246,490,311) O d h e l i u s , Erik\n\n![text](31,361,890,424) Brevis de philosophia in genere tractatus.\n\n![text](114,471,951,598) i: Odhelius, E.: Anteckningsbok 1636-42. I. o. 2."
+}

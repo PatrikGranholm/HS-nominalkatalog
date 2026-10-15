@@ -1,0 +1,16 @@
+{
+ "id": "03-0331",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](42,106,964,224) Beck - Friis, Johan (1729-1796) general-major, landshövding\n\n![text](45,279,737,348) Intyg för adjutanten Lars Hierta 1782\n\n![text](102,402,400,458) i: Autografsaml."
+}

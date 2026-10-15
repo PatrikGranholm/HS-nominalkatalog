@@ -1,0 +1,16 @@
+{
+ "id": "35-0310",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,244,671,312) Peringskiöld, Johan\n\n![text](31,354,827,422) Stockholms stadz stora kyrkia ... Orig.\n\n![text](92,469,930,597) i: Peringskiöld, J.: Monumenta Sveo-Goth. 10,31"
+}

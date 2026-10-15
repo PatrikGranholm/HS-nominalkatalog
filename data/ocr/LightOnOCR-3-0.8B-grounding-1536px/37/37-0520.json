@@ -1,0 +1,16 @@
+{
+ "id": "37-0520",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](35,158,944,281) Reuterswärd, Anders Wilhelm (1803-1887) kapten\n\n![text](90,332,774,397) Se: Rotenbergs säteri, Handlingar ...\n\n![text](90,444,263,509) L 70:55:3"
+}

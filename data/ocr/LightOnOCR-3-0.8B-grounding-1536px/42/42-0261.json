@@ -1,0 +1,16 @@
+{
+ "id": "42-0261",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](674,33,848,100) L 96:10:3\n\n![text](43,147,751,263) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](44,319,659,384) Vindros, Dikter. [Tr. 1919]\n\n![text](47,441,180,497) 40 blad\n\n![text](46,557,416,612) Ofullst. manuskript."
+}

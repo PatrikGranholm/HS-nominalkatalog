@@ -1,0 +1,16 @@
+{
+ "id": "02-0081",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,25,895,82) L 91:8\n\n![text](21,163,675,281) Anderson, Axel Ivar (1891–1980) fil. dr, chefredaktör\n\n![text](25,336,962,460) [Lindman, Arvid]. Material till boken om Arvid Lindman, (avskrifter av brev anteckningar m.m.)\n\n![text](28,758,149,817) 1984/59\n\n![image](466,832,538,951) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0714",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,224,707,292) Benzeltjerna, Gustaf\n\n![text](26,339,962,407) V\n\nHvarjehanda merendels historiska anteckningar.\n\n![text](129,448,969,581) Se: Benzeltjerna, G., Åtskilliga samlade uppsatser."
+}

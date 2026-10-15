@@ -1,0 +1,16 @@
+{
+ "id": "01-0560",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](81,118,768,188) [A l e x a n d e r, Eric, glasförare]\n\n![text](79,227,951,349) Cederbielke, Johan (1677-1752) justitiekansler, landshövding\n\n![text](77,405,951,574) Resepass för glasföraren Eric Alexander och hans hustru, undertecknat av bl.a. Johan Cederbielke 1746\n\n![text](136,633,431,687) i: Autografsaml."
+}

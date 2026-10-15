@@ -1,0 +1,16 @@
+{
+ "id": "21-0330",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,55,918,127) V.r.49.\n\n![text](41,246,794,319) J a n s o n, Gustaf (1866–1913) förf.\n\n![text](41,360,982,482) [Nils Dobblare. Historisk roman]. 565 numrera- de bl. 1/2-fol.\n\n![footer](38,867,327,935) acc.1958/41:17"
+}

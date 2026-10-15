@@ -1,0 +1,16 @@
+{
+ "id": "50-0132",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](733,12,981,90) i: Vt. 128.\n\n![text](20,235,559,309) [Welzin, Carolina]\n\n![text](22,354,946,477) Verser till henne vid fru Westbergs kista. Af C. G. Leopold.\n\n![text](707,803,879,874) LCL 05"
+}

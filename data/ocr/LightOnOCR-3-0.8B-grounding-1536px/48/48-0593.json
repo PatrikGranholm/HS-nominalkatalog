@@ -1,0 +1,16 @@
+{
+ "id": "48-0593",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](162,247,512,314) Uppsala domkyrka.\n\n![text](161,359,531,427) Gravinskriptioner.\n\n![text](159,471,529,544) F.b.2. sid.7r; 64.\n\n![page_number](703,800,875,877) 592 48"
+}

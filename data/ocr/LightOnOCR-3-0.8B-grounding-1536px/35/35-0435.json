@@ -1,0 +1,16 @@
+{
+ "id": "35-0435",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](27,251,529,321) Petrejus, Christ\n\n![text](32,366,501,431) Se: Danica. Varia. III.\n\n![text](846,361,958,440) K. 7."
+}

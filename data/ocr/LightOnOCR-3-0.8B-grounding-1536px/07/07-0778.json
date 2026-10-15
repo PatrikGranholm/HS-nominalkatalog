@@ -1,0 +1,16 @@
+{
+ "id": "07-0778",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/778",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,24,922,94) F.1. 7.\n\n![text](39,166,680,239) Christoferson, Ulf\n\n![text](37,286,921,412) Wästergötlands Antiqviteter (allenast Runestenar) uti Skaraborgs lähn, afritade 1687."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0857",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/857",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](809,17,937,90) 0. 36.\n\n![text](35,160,814,225) B u r e n s k ö l d , Fale Henrik Lohe\n\n![text](35,271,996,400) Mémoires pour un jeune homme, qui veut se pousser dans le monde. - Orig."
+}

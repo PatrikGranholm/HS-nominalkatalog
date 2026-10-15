@@ -1,0 +1,16 @@
+{
+ "id": "16-0128",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](777,69,916,136) B 689 c\n\n![text](83,152,496,214) Gregorius IX\n\n![text](82,242,897,357) Decretalium Gregorii IX cum Glossa ordinaria Bernardi Parmensis, Fragment,"
+}

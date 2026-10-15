@@ -1,0 +1,16 @@
+{
+ "id": "01-0725",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](87,111,944,227) A l m q v i s t, Johan Magnus (1799-1873) hov-predikant, kontraktsprost\n\n![text](88,281,703,343) Intyg för stud. August Wadén 1829\n\n![text](144,401,441,457) i: Autografsaml."
+}

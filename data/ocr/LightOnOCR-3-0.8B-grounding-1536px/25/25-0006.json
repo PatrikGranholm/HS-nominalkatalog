@@ -1,0 +1,16 @@
+{
+ "id": "25-0006",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.32,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](77,206,362,267) Kugelberg, Otto\n\n![text](78,319,217,384) Samling\n\n![text](153,434,842,494) Se provisorisk förteckning i realkat.\n\n![text](746,537,811,616) [L]\n\n![text](636,661,881,724) Kugelberg, O.\n\n![text](585,0,868,109) (Acc. 1985/79)\n\n![text](592,110,870,261) [H 38 b]"
+}

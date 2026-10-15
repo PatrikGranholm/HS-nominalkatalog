@@ -1,0 +1,16 @@
+{
+ "id": "18-0364",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](746,15,937,90) * D. 898.\n\n![text](37,198,716,262) Hannover ska alliansen\n\n![text](35,306,974,432) Handlingar rörande Sveriges tillträdande till den Hannoverska alliansen 1726-27.- Afskrift."
+}

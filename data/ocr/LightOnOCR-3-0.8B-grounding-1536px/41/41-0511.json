@@ -1,0 +1,16 @@
+{
+ "id": "41-0511",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](812,37,971,103) L 93:2:3\n\n![text](66,117,760,183) S e r g e l, Johan Gustaf (1793-1858)\n\n![text](67,230,953,407) Verser, som tillhört J. G. S., skrivna av olika händer (även tryckta verser, bl. a. två sånger vid Bellmanska årsfesten 1832)."
+}

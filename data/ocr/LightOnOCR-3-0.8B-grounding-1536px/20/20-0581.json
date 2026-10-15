@@ -1,0 +1,16 @@
+{
+ "id": "20-0581",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](825,24,955,96) U. 19.\n\n![text](37,168,757,249) Hägerstrand, J. Oscar\n\n![text](38,277,919,414) Anteckningar om Svenska tidningspressen och dess män...1888.- Orig. Fol."
+}

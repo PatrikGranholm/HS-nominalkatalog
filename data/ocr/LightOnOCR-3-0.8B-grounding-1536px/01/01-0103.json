@@ -1,0 +1,16 @@
+{
+ "id": "01-0103",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](27,207,890,279) A d e l c r a n t z, Göran Josua Törnqvist\n\n![text](27,321,966,448) Se: Racine, J., Comedia agerad om Ester, 1693. 1 vol. 4:o. V.p. 20."
+}

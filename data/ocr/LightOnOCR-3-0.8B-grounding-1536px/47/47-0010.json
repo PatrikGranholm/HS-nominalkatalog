@@ -1,0 +1,16 @@
+{
+ "id": "47-0010",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](35,117,436,185) Teauber-Arp\n\n![text](37,232,358,295) Se: Bonniér, Olle\n\n![page_number](703,801,876,879) 600 47"
+}

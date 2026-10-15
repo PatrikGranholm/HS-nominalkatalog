@@ -1,0 +1,16 @@
+{
+ "id": "48-0064",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![page_number](849,84,935,146) S 86\n\n![text](27,184,592,316) T r o i l, Uno von (1746-1803) ärkebiskop\n\n![text](28,368,970,546) En Prests Tal till sina medbröder, rörande Svenska National-drägten, samt om Svenska Presterskapets fordna drägt.\n\n![text](707,800,879,870) C90 87"
+}

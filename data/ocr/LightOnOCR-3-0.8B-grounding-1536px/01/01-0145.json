@@ -1,0 +1,16 @@
+{
+ "id": "01-0145",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](724,16,866,124) Vr. 5a.\n\n![text](24,209,256,270) Adenor\n\n![text](24,372,988,497) En angenäm historia fattad om en af gammal adelig härkomst wid namn Adenor. 1 vol., 8:00\n\n![footer](22,870,151,957) 1948/6"
+}

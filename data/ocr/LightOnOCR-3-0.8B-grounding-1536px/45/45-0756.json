@@ -1,0 +1,16 @@
+{
+ "id": "45-0756",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/756",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.9,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![page_number](19,29,72,113) 3.\n\n![text](27,181,624,252) S t å h l , Magnus Laurentius\n\n![text](27,299,968,427) Se: Schröder, J.H.: Vesterås stifts matrikel 1817. I. 158.\n\n![text](27,418,992,544) \" : Hjelmerus, J.Z.: Matrikel öfver Wexjö stift 1799. I. 159.\n\n![text](27,536,965,655) \" : Forssander, M.E.: Wexjö stifts matrikel 1810. Orig. 4:o. I. 160.\n\n![text](711,796,881,872) 852 5b"
+}

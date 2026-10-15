@@ -1,0 +1,16 @@
+{
+ "id": "13-0686",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/686",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,42,948,112) Va. 16.\n\n![text](50,153,626,220) F l o r u s , Lucius Annaeus\n\n![text](50,269,905,337) Epitome rerum Romanorum. - Fol. Perg.-bd."
+}

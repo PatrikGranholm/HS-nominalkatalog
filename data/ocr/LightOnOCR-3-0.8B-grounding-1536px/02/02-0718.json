@@ -1,0 +1,16 @@
+{
+ "id": "02-0718",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/718",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](529,62,827,131) Vp 11d:1983/84:1\n\n![text](85,172,938,244) As p e n s t r ö m , Werner (1918- ) förf.\n\n![text](86,292,566,354) Höga berg och låga kullar.\n\n![text](85,456,938,524) Pjäshäfte Dramaten spelåret 1983/84. [Duplic.]\n\n![image](460,824,531,941) black circle with vertical gray line inside"
+}

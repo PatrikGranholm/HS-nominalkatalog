@@ -1,0 +1,16 @@
+{
+ "id": "03-0127",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,117,875,195) B a n é r, Johan (1659-1736) generallöjtnant\n\n![text](51,231,966,354) Anhållan om resepass för ryttmästare Erik Fleming och två lakejer\n\n![text](108,409,405,467) i: Autografsaml."
+}

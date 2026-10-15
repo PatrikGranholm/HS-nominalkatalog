@@ -1,0 +1,16 @@
+{
+ "id": "05-0090",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](696,27,942,99) i: V.s. 143.\n\n![text](40,174,316,248) B j u g g , M\n\n![text](42,284,861,361) [Verser av B-.] Fredstidningen år 1802.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0314",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,251,670,317) Peringskiöld, Johan\n\n![text](29,364,949,547) Monumenta Sveo-Gothorum selectiora certiorlectioni, justæque explicationi restituta ... Orig.konc.\n\n![text](114,593,951,712) i: Peringskiöld, J.: Monum. Sveo-Goth. l. F. h. l."
+}

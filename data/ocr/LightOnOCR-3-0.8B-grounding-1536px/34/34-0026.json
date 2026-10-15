@@ -1,0 +1,16 @@
+{
+ "id": "34-0026",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](51,81,942,209) [Olav Haraldsson (-1030) norsk konung]\n\n![text](51,261,514,323) Ahnlund, Nils, excerpter.\n\n![text](107,376,314,439) i: L 69:130"
+}

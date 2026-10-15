@@ -1,0 +1,16 @@
+{
+ "id": "11-0721",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](675,27,848,91) 1. L.19:1-8\n\n![text](44,248,883,374) Ekmarck, Lars August (1785-1869) förste exp.-sekr.\n\n![text](43,424,997,772) Brev till och från L- A- E- samt dagböcker och andra manuskript av honom, biographica, gårdshandlingar m.m.; brev till och från andra medlemmar av Ekmarckska familjen och den besläkta de familjen Martin. [Se förteckn. i realkat.] 1-8."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0310",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,248,444,314) Rålamb, Anders\n\n![text](28,362,868,427) Anteckningsbok för sentenser och citerer.\n\n![text](211,471,622,542) Rålamb. Fol. N:o 67."
+}

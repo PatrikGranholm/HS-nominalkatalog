@@ -1,0 +1,16 @@
+{
+ "id": "18-0461",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](774,19,981,92) i: Vt.128.\n\n![text](34,183,533,254) Hasselbom, Nils\n\n![text](37,301,551,370) Verser vid promotionen. -"
+}

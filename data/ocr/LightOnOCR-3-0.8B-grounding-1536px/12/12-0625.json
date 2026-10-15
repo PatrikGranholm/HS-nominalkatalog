@@ -1,0 +1,16 @@
+{
+ "id": "12-0625",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,116,918,192) E s t e n b e r g, Carl (1728-1815) hovrättsråd\n\n![text](41,224,951,462) Anhållan om resepass för sig, hustrun Christina Reiss, svågern Christian Ernst Reiss, kammarjungfrun Caisa Carlquist, drängen Anders Felzberg, 1764\n\n![text](96,518,392,577) i: Autografsaml."
+}

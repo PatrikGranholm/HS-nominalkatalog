@@ -1,0 +1,16 @@
+{
+ "id": "14-0412",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](787,39,937,103) M. 295.\n\n![title](37,159,309,221) Frondat\n\n![text](38,266,961,506) Journal du voyage du Perou en Chine et retour en France, repassant par le Perou et Chily, dans le vaisseau le S:t Antoine ...; commandé par Mr de Frondat. - Orig. 95 bl."
+}

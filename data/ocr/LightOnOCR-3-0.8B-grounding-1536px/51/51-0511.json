@@ -1,0 +1,16 @@
+{
+ "id": "51-0511",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](18,239,785,309) Västerorrlands län\n\n![text](18,352,985,480) Se: Falkengren; Rapport om Wester Norrlands Höfdingedöme 1771. X. 982.\n\n![text](696,801,866,872) 51 510"
+}

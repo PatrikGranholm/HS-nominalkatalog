@@ -1,0 +1,16 @@
+{
+ "id": "01-0116",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](818,42,963,109) I. 174.\n\n![text](45,175,642,252) [Adelsmatrikel]\n\n![text](42,290,949,420) Matrickel på Sveriges rijkes ridderskap och adell 1726. Med register. Fol."
+}

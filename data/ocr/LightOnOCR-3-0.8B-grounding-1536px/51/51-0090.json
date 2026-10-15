@@ -1,0 +1,16 @@
+{
+ "id": "51-0090",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](11,41,121,118) 1687.\n\n![header](814,16,964,96) Vs. 30.\n\n![text](22,244,255,309) Visbok\n\n![text](22,352,908,484) En lijten Wijsebook att fördrifwa den långa tiden medh. Anno 1687. 8:o. 21 s.\n\n![footer](698,794,874,871) 680 LS"
+}

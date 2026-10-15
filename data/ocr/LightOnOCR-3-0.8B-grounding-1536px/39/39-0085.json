@@ -1,0 +1,16 @@
+{
+ "id": "39-0085",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,10,951,101) x. 425.\n\n![text](25,241,544,307) Rudenschöld, U\n\n![text](24,356,910,480) Plan till Stockholms förseende framgent med tillräcklig brännved för billigt pris ..."
+}

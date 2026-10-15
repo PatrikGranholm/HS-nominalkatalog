@@ -1,0 +1,16 @@
+{
+ "id": "28-0245",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.49,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](162,224,674,292) Lillkyrka socken, Ups.län.\n\n![text](161,330,370,400) F.h.4: IX."
+}

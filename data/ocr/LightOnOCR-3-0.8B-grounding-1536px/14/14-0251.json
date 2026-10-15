@@ -1,0 +1,16 @@
+{
+ "id": "14-0251",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](211,252,722,317) Fresta socken, Sthlms län.\n\n![text](209,361,580,434) F.h.3. bl.186-194."
+}

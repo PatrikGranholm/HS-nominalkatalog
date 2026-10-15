@@ -1,0 +1,16 @@
+{
+ "id": "33-0306",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](801,29,950,101) B. 571.\n\n![title](27,247,429,317) Norrköping\n\n![text](27,362,988,598) Fotografisk reproduktion af staden Norrköpings äldsta privilegiibref: kon. Albrekts 1384, kon. Karl Knutssons 1450 och kon. Gustaf I:s 1529; med transkriberad text.- 1 konv. fol."
+}

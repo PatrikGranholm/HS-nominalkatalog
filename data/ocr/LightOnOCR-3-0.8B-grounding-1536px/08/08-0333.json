@@ -1,0 +1,16 @@
+{
+ "id": "08-0333",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](768,25,938,101) * A.960.\n\n![title](38,172,228,237) C o r e t\n\n![text](38,284,996,527) Die heilige Vereinigung des jungfräwlichrn ehe- wittwe und geistlichen Stands vorgestellt in der heiligen Princessin Catharina von Schweden ... übers. durch Joannem Sotier 1752.- 4:0."
+}

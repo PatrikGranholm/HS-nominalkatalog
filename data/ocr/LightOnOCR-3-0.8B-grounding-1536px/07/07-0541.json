@@ -1,0 +1,16 @@
+{
+ "id": "07-0541",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/541",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](48,112,977,277) Cederström, Gustaf Albrecht Bror (1780-1877) generallöjtnant, statsråd\n\n![text](48,338,979,451) Resepass för köpmannen L.P. Hallberg, undertecknat av bl.a. Gustaf Cederström 1803\n\n![text](106,512,401,564) i: Autografsaml."
+}

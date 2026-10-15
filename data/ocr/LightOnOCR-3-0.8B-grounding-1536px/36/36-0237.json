@@ -1,0 +1,16 @@
+{
+ "id": "36-0237",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/237",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.15,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](630,25,918,92) i: X. 281a: 11\n\n![text](39,135,999,321) Polheimer, Anders d.ä. (1746-1811) bergs-hauptman, & Quensel, Isak Johan (1776-1833) bergmästare\n\n![text](42,338,955,461) Transumpt af ... relation om Nasafjälls silfververk. Fol. bl. 5-37.\n\n![text](83,476,977,657) [Utgör avskrift i Bergmästarrelationerna för Väster- och Norrbotten 1800-21. - Orig. insänt till K. M:t 1807 11/2]."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0004",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](837,17,970,98) P. 15.\n\n![text](27,240,379,302) Tractatus\n\n![text](26,348,842,422) brevis de reductione syllogismorum. 8:o.\n\n![page_number](699,803,872,883) 003 87"
+}

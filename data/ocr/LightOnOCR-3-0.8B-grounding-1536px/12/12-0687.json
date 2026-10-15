@@ -1,0 +1,16 @@
+{
+ "id": "12-0687",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/687",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](646,46,854,101) L 178:24:6\n\n![text](51,157,627,221) Euripides (ca 480-406 f.Kr.)\n\n![text](51,271,979,391) MEDEA. Tolkad av Hjalmar Gullberg. Bearb. för Dramaten av Olof Molander. Regiex.\n\n![text](57,448,403,512) (Duplic. pjäsex.)"
+}

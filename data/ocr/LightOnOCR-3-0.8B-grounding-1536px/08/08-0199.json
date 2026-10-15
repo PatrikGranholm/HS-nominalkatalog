@@ -1,0 +1,16 @@
+{
+ "id": "08-0199",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](737,33,890,97) U 387:48\n\n![text](37,227,867,295) C o l l i j n, Isak Gustaf Alfred (1875-1949)\n\n![text](38,376,755,436) Anteckningar i spansk bibliografi 1935."
+}

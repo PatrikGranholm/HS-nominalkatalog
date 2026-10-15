@@ -1,0 +1,16 @@
+{
+ "id": "22-0577",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](768,34,916,105) U. 224.\n\n![text](40,203,568,264) Karl XIII:s bibliotek.\n\n![text](40,316,942,737) Catalogue des livres imprimés & manuscrits, des notes de musique, Cartes geographiques, gravures et esquisses, qui se trouvent au Chateau de Stockholm dans la Bibliotheque du feu le roi Charles XIII á présent appartenant á Sa Maj.le roi Charles XIV Jean , red. ... par L.Hammarsköld,1818. - Fol."
+}

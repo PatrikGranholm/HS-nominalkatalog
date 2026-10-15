@@ -1,0 +1,16 @@
+{
+ "id": "16-0253",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](29,205,466,284) [Grotius, Hugo]\n\n![text](30,324,994,506) Libellus memorialis eorum qua ... cancellarius regni Sveciae D:no Hugoni Grotio expedienda commisit ... 26 dec. 1634.\n\n![text](153,546,703,618) Engestr. B.I.2.10. (nr 21)."
+}

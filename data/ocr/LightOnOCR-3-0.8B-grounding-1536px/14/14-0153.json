@@ -1,0 +1,16 @@
+{
+ "id": "14-0153",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](714,11,938,74) i: V.s.143.\n\n![text](38,168,839,234) Fredholm, Johan Henrik Gotthard\n\n![text](40,279,940,411) [Verser av F-.] \"I lugn och frid och i för- troligt samspråk ... \"-\n\n![image](462,830,534,951) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0446",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](729,0,975,68) i: Vt.128:1.\n\n![text](37,179,553,252) Berzelius, Jakob\n\n![text](38,284,918,424) Verser vid förlofningsdagen, bröllopet samt till hans friherrinna. - 4:0."
+}

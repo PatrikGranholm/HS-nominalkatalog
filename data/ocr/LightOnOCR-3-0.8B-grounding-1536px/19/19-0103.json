@@ -1,0 +1,16 @@
+{
+ "id": "19-0103",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,164,234,227) H e d i n\n\n![text](40,267,964,397) Melodiska Preludier för Orgel. Fr. Carl XV:s bibl.\n\n![text](144,388,922,454) i: Musikstycken,Smärre... = S. 221."
+}

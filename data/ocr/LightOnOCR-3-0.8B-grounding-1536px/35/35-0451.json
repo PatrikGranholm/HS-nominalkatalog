@@ -1,0 +1,16 @@
+{
+ "id": "35-0451",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](27,251,488,316) Petri, Laurentius\n\n![text](30,363,999,544) Laurentius Petri archiepiscopi Upsal. pastori in Sightuna [Johannes Erici Rogg, ang. tattares barn]. Dat. Uppsala Bartholomei dag 1573.\n\n![text](155,587,687,660) Engestr. B.I.1.1.(N:o 22)."
+}

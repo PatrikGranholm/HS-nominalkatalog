@@ -1,0 +1,16 @@
+{
+ "id": "42-0622",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](27,247,918,317) Skrädarämbetet i Lidköping\n\n![text](30,367,316,431) Se: Skråväsen.\n\n![text](785,353,951,424) *B. 606."
+}

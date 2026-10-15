@@ -1,0 +1,16 @@
+{
+ "id": "46-0436",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](31,111,353,172) S ö d e r m a l m\n\n![text](31,227,494,289) Ahnlund, Nils, excerpter.\n\n![text](87,340,276,404) i: L 69:35\n\n![page_number](707,801,879,876) 46 434"
+}

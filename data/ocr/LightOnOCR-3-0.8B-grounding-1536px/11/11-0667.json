@@ -1,0 +1,16 @@
+{
+ "id": "11-0667",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](40,184,980,257) [ E k l u n d , Anders, målare.]\n\n![text](38,301,999,477) Biografiska uppgifter om E- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I.52."
+}

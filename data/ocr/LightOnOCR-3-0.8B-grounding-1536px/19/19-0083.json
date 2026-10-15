@@ -1,0 +1,16 @@
+{
+ "id": "19-0083",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 12.01,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![page_number](44,34,92,103) 2.\n\n![text](44,164,898,233) Hedenborg, Johan, Handskrifter.\n\n![table](44,267,968,787) <table>\n  <tr>\n    <td>17</td>\n    <td>25 = Cod.orient. 85.</td>\n  </tr>\n  <tr>\n    <td>18 = Cod. orient. 38.</td>\n    <td>26 = \" \" 12.</td>\n  </tr>\n  <tr>\n    <td>19</td>\n    <td>27 = \" \" 53.</td>\n  </tr>\n  <tr>\n    <td>20 = \" \" 65.</td>\n    <td>28 = \" \" 74.</td>\n  </tr>\n  <tr>\n    <td>21 = \" \" 58.</td>\n    <td>29 = \" \" 69.</td>\n  </tr>\n  <tr>\n    <td>22</td>\n    <td>30 = \" \" 61.</td>\n  </tr>\n  <tr>\n    <td>23 = \" \" 90.</td>\n    <td>31 = \" \" 55.</td>\n  </tr>\n  <tr>\n    <td>24 = \" \" 59.</td>\n    <td>32 = \" \" 70.</td>\n  </tr>\n  <tr>\n    <td></td>\n    <td>33 = \" \" 73.</td>\n  </tr>\n</table>"
+}

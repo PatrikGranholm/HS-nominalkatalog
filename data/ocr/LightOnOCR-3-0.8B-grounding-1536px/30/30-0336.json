@@ -1,0 +1,16 @@
+{
+ "id": "30-0336",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,246,744,318) \"Marcus Wimmerberg\"\n\n![text](27,354,846,433) Comedie 13 acter. (Lovisas roll.) 4:0.\n\n![text](27,442,968,515) Se: Molière, J.B.P., dit Vp. 169."
+}

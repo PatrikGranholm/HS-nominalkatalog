@@ -1,0 +1,16 @@
+{
+ "id": "42-0095",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](818,22,972,116) x. 400.\n\n![text](27,251,809,436) S il f v e r h i e l m , Friherrinna Kok- och Sylte-bok. 1784."
+}

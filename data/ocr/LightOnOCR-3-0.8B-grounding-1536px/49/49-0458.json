@@ -1,0 +1,16 @@
+{
+ "id": "49-0458",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,241,342,311) Vapenbok\n\n![text](25,350,503,480) Se: [Danmark, Vapenbok] \" : [Italien, Vapenbok]\n\n![text](698,803,870,880) 49 483"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0066",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](648,32,896,106) N. 100: 3 e.\n\n![text](40,171,924,246) Norden, Eduard (1868- ) ty. filolog\n\n![text](42,286,996,412) Cicero. Av Norden. Berlin 1909. [Anteckningar av Einar Löfstedt efter Nordens föreläsningar]."
+}

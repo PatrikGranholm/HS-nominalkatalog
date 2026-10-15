@@ -1,0 +1,16 @@
+{
+ "id": "38-0574",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/574",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](759,27,948,101) i: K. 29.\n\n![text](26,254,340,319) Roskilde\n\n![text](29,367,761,434) Catalogus episcoporum Roscildensium."
+}

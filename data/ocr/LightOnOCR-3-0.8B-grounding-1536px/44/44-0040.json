@@ -1,0 +1,16 @@
+{
+ "id": "44-0040",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,250,300,313) Stechau\n\n![title](677,239,931,311) [avskrivare]\n\n![text](27,357,999,657) Se: Gjörwell, C.C., Essai d’un Tableau ... de la littérature ... en Suède. R. 12. \" : Gjörwell, C.C., Samlingar, Litteraturhistoriska och vittra. 7 häften. Vs. 97:1-7. \" : Gessner, S., Idyllen ... Vu. 80.\n\n![text](705,801,875,877) 680 bb"
+}

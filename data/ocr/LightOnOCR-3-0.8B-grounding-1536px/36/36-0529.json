@@ -1,0 +1,16 @@
+{
+ "id": "36-0529",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.05,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](820,27,969,99) M. 259.\n\n![text](27,137,585,201) P r y t z , Claes Johansson\n\n![text](27,254,999,834) Itinerarium per nonnullas Russiæ et Poloniae partes ...; eller En lijten tractat angående Rysslandz innrijkes staat och Muscou stadz beskrifning med en landcharta öfver Siberien ...sampt reesan till och ifrån Rysslandh; Item ett...Diarium på allt remarquabelt, som widh dhen Polniske konungens Wisnowietzkis election och...Claes Tottz ambassade... föreföll... 1669; Item ett Project, huru en ung karl sin reesa... med nytta anwenda kan. Orig. 4:o. 146 sid."
+}

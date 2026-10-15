@@ -1,0 +1,16 @@
+{
+ "id": "38-0444",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](51,107,718,175) [R o s b e r g, Fredrich, trosskusk]\n\n![text](50,220,927,284) Bunge, Carl (1734-1816) kammarråd, landshövding\n\n![text](49,334,961,397) Förpassning för trosskusken Fredrich Rosberg 1792\n\n![text](107,454,403,509) i: Autografsaml."
+}

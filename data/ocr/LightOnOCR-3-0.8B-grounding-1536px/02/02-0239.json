@@ -1,0 +1,16 @@
+{
+ "id": "02-0239",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](768,52,901,118) H.l. 1\n\n![text](39,214,877,284) [ Anrep, Herman Henrik, ryttmästare]\n\n![text](38,332,937,456) Brev till H.H. Anrep från div. personer rör. det Lambertska arvet. - 1 portf. Fol.\n\n![text](244,506,957,624) i: Brev o. handl:r rör. det Lambertska arvet (ryttm.H.H. saml.)"
+}

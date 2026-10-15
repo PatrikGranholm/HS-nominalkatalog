@@ -1,0 +1,16 @@
+{
+ "id": "36-0269",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/269",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](762,31,909,104) x. 251.\n\n![text](27,252,545,317) Polhem, Christopher\n\n![text](28,364,975,598) Memorial vid nya sluss-byggnaden i Stockholm, som företogs d. 15 Maj 1744; jemte beskrivning af en modell till Södersluss i Stockholm. Fol. Samtida avskrifter."
+}

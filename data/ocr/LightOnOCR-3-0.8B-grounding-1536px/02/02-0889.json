@@ -1,0 +1,16 @@
+{
+ "id": "02-0889",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/889",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](118,155,642,214) Avertissement...\n\n![text](116,266,180,326) Se:\n\n![text](118,382,273,437) Metatron\n\n![text](325,611,792,669) i: von Engeström osign. 2\n\n![image](463,827,535,944) black circular stamp with vertical white line"
+}

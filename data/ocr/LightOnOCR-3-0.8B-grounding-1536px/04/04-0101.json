@@ -1,0 +1,16 @@
+{
+ "id": "04-0101",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](74,146,931,272) Bergfalk, Pehr Erik (1798-1890) prof. i lagfarenhet o. ekonomi, förf.\n\n![text](73,313,852,385) Kvitto på lån från Kungl. Biblioteket 1841\n\n![text](131,434,427,492) i: Autografsaml."
+}

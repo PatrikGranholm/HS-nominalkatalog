@@ -1,0 +1,16 @@
+{
+ "id": "31-0511",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,34,974,106) Moberg, Carl Arthur Vilhelm (1898–1973) förf.\n\n![text](44,122,993,183) Manuskript – div. anteckningar o. excerpter\n\n![text](50,235,736,296) 1 omslag inneh. ospecificerat material;\n\n![text](49,294,988,468) 1 häfte m. juryutlåtanden i FIB:s romanpristävling 1940, tills.m. Marika Stiernstedt, Ture Nerman, Ernst J. Lundqvist o. Ivar Öhman.\n\n![text](48,494,271,551) i: L 144:2 E\n\n![image](461,826,532,944) black circle with vertical white line"
+}

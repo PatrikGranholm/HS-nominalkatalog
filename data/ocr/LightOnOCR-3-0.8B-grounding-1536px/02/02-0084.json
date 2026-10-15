@@ -1,0 +1,16 @@
+{
+ "id": "02-0084",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](796,39,925,96) L 91:10\n\n![text](29,144,679,207) A n d e r s o n, Axel Ivar (1891–1980)\n\n![text](29,316,950,384) Tidningsurklipp, 1917. Författningsfrågor o.d., 1 vol."
+}

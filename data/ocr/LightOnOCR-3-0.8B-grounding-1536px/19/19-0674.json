@@ -1,0 +1,16 @@
+{
+ "id": "19-0674",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/674",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,197,257,277) Hjo.\n\n![text](162,309,453,384) F.h.9. avd.52."
+}

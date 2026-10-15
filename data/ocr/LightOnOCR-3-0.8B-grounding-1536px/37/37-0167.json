@@ -1,0 +1,16 @@
+{
+ "id": "37-0167",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/167",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](103,134,816,196) Ragvaldus Ingemundus\n\n![text](105,248,556,309) Se: Ragvald Ingemundsson"
+}

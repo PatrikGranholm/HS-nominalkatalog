@@ -1,0 +1,16 @@
+{
+ "id": "02-0936",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/936",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](59,54,601,123) A y c k b o r n , Alan (1939-\n\n![text+](633,16,933,127) ) Vp 11d:1992/93:1 eng. förf.\n\n![text](57,223,935,344) DE OSYNLIGA VÄNNERNA. Övers.: Anita Dahl & Leif Zern.\n\n![text](59,393,912,466) [Pjäshäfte Dramaten spelåret 1992/93. Duplic.]"
+}

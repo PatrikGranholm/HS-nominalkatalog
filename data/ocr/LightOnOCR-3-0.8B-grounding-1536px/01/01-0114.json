@@ -1,0 +1,16 @@
+{
+ "id": "01-0114",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](837,27,981,95) I. 173.\n\n![text](48,227,642,303) [Adelsmatrikel]\n\n![text](44,343,968,474) Matrickel på Sweriges Rijkes Ridderskapp och Adell 1689. Fol."
+}

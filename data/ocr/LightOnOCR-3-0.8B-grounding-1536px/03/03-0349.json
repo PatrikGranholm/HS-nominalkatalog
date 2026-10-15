@@ -1,0 +1,16 @@
+{
+ "id": "03-0349",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](766,57,885,121) I b 83\n\n![text](120,112,733,229) [B e c k m a n, Nils (1902–1971)] justitieråd\n\n![text](119,334,603,446) Beckman, Sven (1929– ) hovrättsassessor\n\n![text](117,451,975,675) Justiterådet Nils Beckmans sista sjukdom och död. Vittnesmål av den avlidnes son Sven Beckman. (Släktföreningen Beckman av år 1970, Meddelanden II)"
+}

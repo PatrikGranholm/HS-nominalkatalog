@@ -1,0 +1,16 @@
+{
+ "id": "01-0812",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/812",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](87,107,979,227) Aminoff, Carl Mauritz (1728-1798) general-major, riddarhusdir.\n\n![text](90,279,905,403) Anhållan om resepass för sonen löjtnant Carl Gustaf Aminoff, 1777\n\n![text](148,462,442,517) i: Autograffsaml."
+}

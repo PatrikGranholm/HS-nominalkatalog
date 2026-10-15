@@ -1,0 +1,16 @@
+{
+ "id": "47-0213",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](22,247,594,316) Tessin, Nicodemus d.y.\n\n![text](20,359,927,491) Memorial ang. gårsrätten, uppläst i rådet 7 jan. 1726.\n\n![text](164,527,738,599) Engestr. B.II.2.18.(N:o 21).\n\n![footer](696,804,868,884) 212 47"
+}

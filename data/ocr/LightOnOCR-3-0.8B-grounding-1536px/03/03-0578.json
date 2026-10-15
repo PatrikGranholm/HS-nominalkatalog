@@ -1,0 +1,16 @@
+{
+ "id": "03-0578",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/578",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](40,212,555,293) [Bentionelli]\n\n![text](42,321,875,404) Carl XIII:s tavlor, inköpta från B. 1795.\n\n![text](183,381,924,510) i: Fredenheim, C.F.: Beskrivning över statuer m.m. i Kongl.Museum.\n\n![text](668,496,777,560) S.19."
+}

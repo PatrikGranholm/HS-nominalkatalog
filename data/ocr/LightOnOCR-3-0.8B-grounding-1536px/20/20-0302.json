@@ -1,0 +1,16 @@
+{
+ "id": "20-0302",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](22,165,881,242) [Hornska papperen, fr. Fogelvik]\n\n![text](40,284,981,467) Se: Samlingar, Vittra, ur de Hornska papperen. Afskr. fr. 1700-talets förra hälft och midt.- Fol. Portf.- = Vs. 44."
+}

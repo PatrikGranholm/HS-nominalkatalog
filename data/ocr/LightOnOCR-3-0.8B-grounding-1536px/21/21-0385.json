@@ -1,0 +1,16 @@
+{
+ "id": "21-0385",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](529,54,833,125) Vp 11d:1983/84:8\n\n![text](83,164,848,286) J e r s i l d , Per Christian (1935- ) med.lic., förf.\n\n![text](83,347,345,407) Lit de parade.\n\n![text](83,510,940,579) Pjäshäfte Dramaten spelåret 1983/84. [Duplic.]\n\n![image](457,827,529,946) black circle with vertical gray line"
+}

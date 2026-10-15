@@ -1,0 +1,16 @@
+{
+ "id": "41-0114",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,19,868,102) L 14:38\n\n![text](42,237,928,370) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt\n\n![text](40,411,574,488) Dockspelsfigurer. (6 st.)\n\n![text](111,530,783,604) (i: Sven Scholander, Papper, 38.)"
+}

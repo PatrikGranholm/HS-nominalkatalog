@@ -1,0 +1,16 @@
+{
+ "id": "07-0201",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](98,90,914,213) [C a r l e s o n, Conrad (1868-1954) industriman, politiker, finansminister]\n\n![text](95,264,938,381) Ivar Andersons papper, uppsats av Eric Beren- creutz, 1962\n\n![text](207,436,381,497) i: L 91:2"
+}

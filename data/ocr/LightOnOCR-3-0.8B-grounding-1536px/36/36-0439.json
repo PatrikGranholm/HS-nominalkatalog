@@ -1,0 +1,16 @@
+{
+ "id": "36-0439",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](805,25,953,103) A. 760.\n\n![title](29,246,835,312) Predikodispositioner\n\n![text](31,358,990,597) Predikodispositioner på finska med inströdda svenska stycken. Förf. är troligen Isaac Lagus, kaplan i Lappojärvi fr. 1763. Lappojärvi omnämnd bl. 195 1 vol. 4:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0318",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](800,15,949,99) x. 823.\n\n![text](27,242,462,311) Sjöbom, Fredric\n\n![text](26,357,990,598) Exempel uti navigation med dertill hörige taylor och logaritmer. Orig. dat. 12 juli 1793. (Tryckt i utvidgad avfattning Carlscrona 1795.) 1 vol. 8:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0495",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](40,160,680,231) F j e l l s t r ö m , Nathanael\n\n![text](41,276,999,397) Beskrifning öfver Lycksele och Sorsele kyrkor samt Lycksele lappschola 1771. - Orig. Fol.6 s.\n\n![text](124,417,964,598) i: Tilas,G.: Topogr.saml. öfv. Sverige. - Fol. = M. 22 ."
+}

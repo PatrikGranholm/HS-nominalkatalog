@@ -1,0 +1,16 @@
+{
+ "id": "31-0303",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](68,79,583,142) M i l l e s, Wilhelm Carl Emil\n\n![text](72,191,618,257) (1875-1955) skulptör, professor\n\n![text](68,307,398,371) Carl Milles samling\n\n![text](68,419,687,484) Se förteckning L 211 i Realkatalogen"
+}

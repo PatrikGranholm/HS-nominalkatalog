@@ -1,0 +1,16 @@
+{
+ "id": "15-0083",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](38,188,583,260) \" Gam le Gö t h e r \".\n\n![text](57,300,959,374) Se: Lilljehorn, F.: Tal ...1793.- = Vt. 99."
+}

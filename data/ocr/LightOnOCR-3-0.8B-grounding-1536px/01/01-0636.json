@@ -1,0 +1,16 @@
+{
+ "id": "01-0636",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](50,219,404,294) Almén, Sigge\n\n![text](51,337,522,404) Några ord om Ellen Key.\n\n![text](194,390,726,462) i: Ellen Keys saml. 47:5."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0573",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](151,257,379,319) Eskilstuna.\n\n![text](152,371,992,431) Donationsbrev till munkarne i Eskilstuna.\n\n![text](152,483,540,545) F.b.6. sid.221-222."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0462",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,108,872,222) Brinkman, Carl Gustaf von (1764-1847) diplomat, skriftställare\n\n![text](56,279,988,457) Kallelsebrev till skönhetsspelet \"Den lifeslefvande orleanska Jungfrun\" för hovmarskalken Bernhard von Beskow 1836\n\n![text](115,514,412,569) i: Autografsaml."
+}

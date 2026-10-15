@@ -1,0 +1,16 @@
+{
+ "id": "29-0401",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.94,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,249,666,317) Lunell, Carolina Eleonora\n\n![text](29,362,601,427) Se: Linnell, C.E., f. Lunell"
+}

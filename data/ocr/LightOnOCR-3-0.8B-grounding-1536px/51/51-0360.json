@@ -1,0 +1,16 @@
+{
+ "id": "51-0360",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](18,232,753,318) [Vult von Steijern]\n\n![text](24,357,999,541) Sköldebref för sekreteraren i Generaltull-arrende-societeten Johan Julius Vult, adl. Vult von Steyern 1743. Orig. Fol.\n\n![text](77,557,999,777) \"Återlämnat 4/3 1907 cul. aneckning i realstat.\n\n![text](692,796,866,875) 696 LS"
+}

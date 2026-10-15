@@ -1,0 +1,16 @@
+{
+ "id": "45-0046",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](57,133,612,204) [S t r e l i n, Carl, torpare]\n\n![text](56,243,999,361) Cederström, Bror (1754-1816) generallöjtnant, pres. i krigskoll., ståthållare\n\n![text](54,417,983,527) Rekommendationsintyg för statorparen Car, Strelin med hustru 1812\n\n![text](111,590,406,647) i: Autografsaml.\n\n![page_number](701,804,873,884) 5b0 5b"
+}

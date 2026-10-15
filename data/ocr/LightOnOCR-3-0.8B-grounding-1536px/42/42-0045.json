@@ -1,0 +1,16 @@
+{
+ "id": "42-0045",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,77,974,162) [Sigismund III (1566-1632) svensk konung]\n\n![text](27,196,489,262) Ahnlund, Nils, excerpter.\n\n![text](79,306,288,374) i: L 69:149"
+}

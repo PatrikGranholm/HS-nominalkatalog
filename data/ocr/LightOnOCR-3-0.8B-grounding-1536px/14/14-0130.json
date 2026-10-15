@@ -1,0 +1,16 @@
+{
+ "id": "14-0130",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](710,25,937,92) X. 305:1-2.\n\n![text](25,175,755,246) [F r e d e n h e i m , Carl Fredrik]\n\n![text](40,288,959,474) Bref om Grufvorna 1799-1801 från Bergmästare, Bergshauptmänner, Bergfiskaler m.fl.till F- . Orig."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0044",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](82,82,925,142) Hogenius, Magn.Nic. i: A 1039:6\n\n![text](84,193,908,361) Kort relation öfwer thet som passerat är wid ransakningen om det stora trolleriet i Mohra sochn i Österdalarna åhr 1670."
+}

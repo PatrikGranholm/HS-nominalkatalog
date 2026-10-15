@@ -1,0 +1,16 @@
+{
+ "id": "42-0050",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,188,827,267) [Sigismund, konung af Sverige]\n\n![text](27,309,520,377) Kon. Sigismundi Cröningh\n\n![text](166,417,698,491) Engestr. B.IV.1.6.(N:o 3).\n\n![text](27,562,970,696) (Till K. Sigismundi Drotningz Cröning) Kyrkio- ceremonier ther Drotning krönas skall.\n\n![text](169,709,700,787) Engestr. B.IV.1.6.(N:o 3)."
+}

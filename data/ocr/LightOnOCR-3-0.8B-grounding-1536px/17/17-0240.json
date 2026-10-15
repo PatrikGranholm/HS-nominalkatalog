@@ -1,0 +1,16 @@
+{
+ "id": "17-0240",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](40,151,538,227) \"Götha Lejon\"\n\n![text](40,267,979,450) Rättegångshandlingar i målet angående skeppet Götha Lejon 1796-97 på grund av översten frih. Palmqvists angivelse... Avskr.\n\n![text](124,447,900,568) i: Platen, B.B.von: Ur P-s efterlämnade papper.- = X. 812."
+}

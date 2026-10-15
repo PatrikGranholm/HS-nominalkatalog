@@ -1,0 +1,16 @@
+{
+ "id": "21-0257",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/257",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](53,113,970,181) [J a c o b s e n, Carl Bertil Christian (1901- )\n\n![text](51,344,729,460) E k, Emy, Excerpter och anteckningar i: L 147:67"
+}

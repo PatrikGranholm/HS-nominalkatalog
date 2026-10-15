@@ -1,0 +1,16 @@
+{
+ "id": "25-0103",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](781,27,929,102) U. 136.\n\n![text](29,251,711,321) Kungl. biblioteket\n\n![text](30,377,948,557) Socken-och stadsbibliotek. Förteckning över deras tryckta kataloger i Kungl. biblioteket. Upprättad af Alfr. Victorin. 4:0. 52 s."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0007",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,206,585,283) [E l d s t i e r n a, Lars]\n\n![text](27,329,931,457) Till k. m:t ang. Lars E-s befordran, 13 mars 1674.\n\n![text](131,492,681,565) Engestr. B.II.1.11.(nr 28)."
+}

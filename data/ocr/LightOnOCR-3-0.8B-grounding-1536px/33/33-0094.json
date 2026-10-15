@@ -1,0 +1,16 @@
+{
+ "id": "33-0094",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/94",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,77,974,162) x. 564 a.\n\n![text](29,254,344,316) N o r d m a r k\n\n![text](29,364,997,543) Annotationer efter Prof. N:s föreläsningar i Physiken. Fragmentariska anteckningar av okänd hand."
+}

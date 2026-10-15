@@ -1,0 +1,16 @@
+{
+ "id": "38-0052",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,15,947,99) P. 36.\n\n![text](24,248,481,316) R i b b i n g , Sigurd\n\n![text](24,362,988,541) Schema till Prof. Boströms föreläsningar i Philosophiens historia. 1850- 4:o. Avskrift av o-känd hand; har tillhört Carl Burenstam."
+}

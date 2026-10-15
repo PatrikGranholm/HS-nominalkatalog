@@ -1,0 +1,16 @@
+{
+ "id": "18-0468",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](840,21,988,90) I.h. 9.\n\n![text](48,157,764,227) [Hasselqvist, Fr.]\n\n![text](44,272,947,456) Handlingar, anteckningar, m.m. rörande naturforskaren Fr. H- och hans resa i Orienten 1749-51.- Orig."
+}

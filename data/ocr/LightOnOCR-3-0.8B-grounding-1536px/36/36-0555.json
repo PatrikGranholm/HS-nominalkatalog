@@ -1,0 +1,16 @@
+{
+ "id": "36-0555",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/555",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](26,248,548,319) Presterskapet\n\n![text](29,362,924,546) Taxa clericorum leuata pro Anno dni 1541-43. Orig., levererad på Stegeborg i Kgl Maj:ts närvaro 2 aug. 1544. 4:0.\n\n![text](192,590,557,660) Engestr. B.X.1.41."
+}

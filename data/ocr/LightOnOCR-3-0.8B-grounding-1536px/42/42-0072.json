@@ -1,0 +1,16 @@
+{
+ "id": "42-0072",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,245,301,314) Sig t u n a\n\n![text](27,357,616,421) Se: Aschaneus, M.: Siggetuna."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0101",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,190,627,262) Kofferdi-fartyg\n\n![text](29,306,951,430) Se: Kofferdi-sjömän; Tabeller öfver Kofferdi-Sjömän... X. 988"
+}

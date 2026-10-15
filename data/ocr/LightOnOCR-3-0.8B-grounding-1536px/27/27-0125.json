@@ -1,0 +1,16 @@
+{
+ "id": "27-0125",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,16,931,101) Vp. 96.\n\n![text](27,227,443,296) L a y a , Jean Louis\n\n![text](26,351,907,481) Falkland eller Samvetet. Drame i fem akter. Öfvers. Fol. 53 s."
+}

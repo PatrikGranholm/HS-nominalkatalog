@@ -1,0 +1,16 @@
+{
+ "id": "37-0204",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](764,33,931,101) I. r. l.\n\n![text](27,256,382,318) R a n c k , Jacob\n\n![text](26,364,993,606) Relation huru jag 1699 med den churfurstl. Brandeburgische residenten M<sup>r</sup> Cizelskij uti sälskap råkade och den därav för mig olyckelige fölgd. Afskr. 4:o."
+}

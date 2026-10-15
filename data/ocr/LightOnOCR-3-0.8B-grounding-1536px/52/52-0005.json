@@ -1,0 +1,16 @@
+{
+ "id": "52-0005",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,237,600,309) Y a m e r (svensk läkare)\n\n![text](27,354,966,480) Se: Libro di segreti speciali ... sid. 212. X. 111.\n\n![page_number](694,814,868,890) 500 25"
+}

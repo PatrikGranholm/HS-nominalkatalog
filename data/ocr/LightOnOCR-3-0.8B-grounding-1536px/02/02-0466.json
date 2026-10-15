@@ -1,0 +1,16 @@
+{
+ "id": "02-0466",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](38,144,996,227) [A r m f e l t, Christopher (1765-1848) stabskapten]\n\n![text](35,264,940,388) Armfelt, Magnus Wilhelm (1725-1795) landshövding, generalmajor\n\n![text](33,444,848,517) Resepass för kapten Christopher Armfelt 1783\n\n![text](88,561,384,620) i: Autografsaml."
+}

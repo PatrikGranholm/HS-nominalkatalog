@@ -1,0 +1,16 @@
+{
+ "id": "09-0532",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](57,129,920,249) De Bruce, Johan Fredrik (1715-1789) hovrättsråd\n\n![text](59,303,212,363) Autograf\n\n![text](114,420,412,480) i: Autografsaml."
+}

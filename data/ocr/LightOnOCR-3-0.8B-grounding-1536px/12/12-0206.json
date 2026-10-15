@@ -1,0 +1,16 @@
+{
+ "id": "12-0206",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,148,848,216) Engelhardt, Henrik Kristoffer\n\n![text](51,264,259,329) Biografica\n\n![text](131,321,984,387) i: Eichhorn: Konsthist.saml.6. - = I. 15."
+}

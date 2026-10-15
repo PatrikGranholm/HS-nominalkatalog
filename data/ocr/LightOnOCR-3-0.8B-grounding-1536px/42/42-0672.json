@@ -1,0 +1,16 @@
+{
+ "id": "42-0672",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/672",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,241,222,311) Skåne\n\n![text](30,354,946,479) Strödda anteckningar om Skåne. 2 häften. Fol. Conceptor.\n\n![text](172,521,661,591) Engestr. B.VIII.2.28,29."
+}

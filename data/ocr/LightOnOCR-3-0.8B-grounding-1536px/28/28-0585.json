@@ -1,0 +1,16 @@
+{
+ "id": "28-0585",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,241,666,316) Linköping Stift\n\n![text](27,357,964,481) L - S - s herdaminne. Register. Se: Wedberg, J.O. Biogr.Saml.W. I.177:2."
+}

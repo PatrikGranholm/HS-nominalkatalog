@@ -1,0 +1,16 @@
+{
+ "id": "18-0415",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](770,35,942,109) * D. 124\n\n![text](40,191,575,253) H a r d t , Herman von der\n\n![text](40,302,977,537) Historia diluvii Noachi sive belli Scythici ex Europa in Asiam ex Ponto in Palaestinam. In memoriam belli inter Svecos et Russos 1721. Orig. Fol."
+}

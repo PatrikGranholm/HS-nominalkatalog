@@ -1,0 +1,16 @@
+{
+ "id": "29-0120",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](24,235,670,312) Lovisa, Drottning [övers]\n\n![text](27,354,970,425) Se: Winscome, J.A., Vingårdsarbetare. Vö. 1."
+}

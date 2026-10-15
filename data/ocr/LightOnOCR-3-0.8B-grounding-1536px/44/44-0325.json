@@ -1,0 +1,16 @@
+{
+ "id": "44-0325",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](783,25,951,106) A. 719.\n\n![text](27,252,525,319) S t i e r n m a n , Olof\n\n![text](26,364,950,494) Den tilkomande världens kraft ... förestäld uti en prädikan ... 5 aug. 1739. 1 häfte 4:o.\n\n![text](711,801,883,874) $\\mathbf{323} \\quad \\mathbf{44} \\quad \\mathbf{44}$"
+}

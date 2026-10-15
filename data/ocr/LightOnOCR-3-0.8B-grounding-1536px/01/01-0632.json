@@ -1,0 +1,16 @@
+{
+ "id": "01-0632",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/632",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](744,64,948,129) i: F.h. 3.\n\n![title](31,226,546,299) [ Almarestäk. ]\n\n![text](31,342,933,587) Redogörelse för huru Almarestäk förvärfvats af Uppsala domkyrka. Referat af handlingar 1444-1460.- Orig. fr. slutet af 1400-talet, latin.\n\n![text](216,569,968,696) i: Peringskiöld, J.: Monum.Sveo-Goth. 3,210."
+}

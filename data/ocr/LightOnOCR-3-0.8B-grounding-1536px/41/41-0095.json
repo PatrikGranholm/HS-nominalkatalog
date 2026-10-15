@@ -1,0 +1,16 @@
+{
+ "id": "41-0095",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](1,241,624,311) + Scholander, Släkten\n\n![text](48,416,920,537) Se: Scholander, A.H.E., Släkten Scholander. Biografiska uppgifter sammanställda.\n\n![text](790,541,948,667) J.s. 11:7."
+}

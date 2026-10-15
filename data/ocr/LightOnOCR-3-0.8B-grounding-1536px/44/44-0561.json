@@ -1,0 +1,16 @@
+{
+ "id": "44-0561",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/561",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](92,53,544,124) Stockholms Stadsteater\n\n![text](90,167,500,235) pjäshäften (duplic.)\n\n![text](88,279,708,357) Se:även i Realkatalogen Vp 11e\n\n![page_number](703,795,876,874) 44 557"
+}

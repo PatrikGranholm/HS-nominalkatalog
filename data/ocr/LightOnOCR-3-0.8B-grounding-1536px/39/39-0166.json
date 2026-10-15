@@ -1,0 +1,16 @@
+{
+ "id": "39-0166",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](438,57,787,122) Vp 11d:1998/99:12\n\n![text](88,167,358,232) Russel, Willy\n\n![text](88,280,761,351) Utflykten. Övers.: Bengt Ohlsson.\n\n![text](88,400,949,524) Duplic. pjäsmanuskript, Dramaten, spelåret 1997–1998. Se realkatalogen (efter signum)"
+}

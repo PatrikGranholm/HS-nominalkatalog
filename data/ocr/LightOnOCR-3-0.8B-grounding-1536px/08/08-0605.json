@@ -1,0 +1,16 @@
+{
+ "id": "08-0605",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,128,922,192) Cruus, Anna Maria g. Lewenhaupt (1642-1716)\n\n![text](42,237,922,415) Kvitto på pengar tillställda kommissarie Magnus Molijn som riksrådet Lars Fleming för A. Cruus räkning låtit insätta 1669\n\n![text](101,474,399,529) i: Autografsaml."
+}

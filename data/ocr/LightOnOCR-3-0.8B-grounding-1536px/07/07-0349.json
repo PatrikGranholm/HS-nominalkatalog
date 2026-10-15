@@ -1,0 +1,16 @@
+{
+ "id": "07-0349",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](39,168,351,235) Cats, Jacob\n\n![text](38,282,941,405) Excerpter av Holländska Riddarens Jacob Cats wärk. (på latin)\n\n![text](159,398,938,462) i: \"Samlingar A:o 1702\". - Vs. 37."
+}

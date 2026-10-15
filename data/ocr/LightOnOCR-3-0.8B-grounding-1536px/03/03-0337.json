@@ -1,0 +1,16 @@
+{
+ "id": "03-0337",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](734,11,964,72) L.34:12-14.\n\n![text](42,229,576,303) [Beckgren, släkten]\n\n![text](40,352,999,581) Papper rörande släkten Beckgren och ett par medlemmar av densamme, smedsmästaren Christian B- (1786-1829) och skådespelaren Christian Fredrik Bäckgren (1813-93)."
+}

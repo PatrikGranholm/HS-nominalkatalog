@@ -1,0 +1,16 @@
+{
+ "id": "26-0361",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,237,742,314) Landeryds socken, Österg.län.\n\n![text](164,356,516,427) F.h.7. avd.27,50."
+}

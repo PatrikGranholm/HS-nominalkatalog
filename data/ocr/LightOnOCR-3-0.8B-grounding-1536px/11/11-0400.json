@@ -1,0 +1,16 @@
+{
+ "id": "11-0400",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](41,161,677,240) Ehrensvärd, Augustin\n\n![text](44,281,961,524) Strödda poemer och vitterhetstycken. - i: Samlingar, Vittra, ur de Hornska papperen. Afskr. fr. 1700-t. - Fol. = Vs. 44."
+}

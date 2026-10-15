@@ -1,0 +1,16 @@
+{
+ "id": "01-0744",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/744",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](90,112,911,175) A l o p a e u s, Magnus (1755-1843) domprost\n\n![text](91,227,911,344) Intyg för linvävaregesällen Johan Henricsson Byman, 1797\n\n![text](148,401,444,456) i: Autografsaml."
+}

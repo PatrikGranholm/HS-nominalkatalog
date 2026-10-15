@@ -1,0 +1,16 @@
+{
+ "id": "45-0371",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](51,46,324,118) STRINDBERG\n\n![header](572,31,1000,140) Sg KB: 2000/83:2\n\n![text](56,222,900,364) Shakespeare Macbeth, Othello [..]\n\n![text](69,340,162,432) 1909\n\n![text](69,422,461,561) ex m. kors. andr.\n\n![text](61,592,792,751) Krop Stenhus austinsork. 4/12-00\n\n![text](712,796,883,877) 45 369"
+}

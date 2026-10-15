@@ -1,0 +1,16 @@
+{
+ "id": "09-0258",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](792,27,940,96) S. 147.\n\n![text](36,138,352,217) D'Alayrac\n\n![text](35,257,942,450) Sång-partitur och Instrumentalstämmor till Comedien \"Gubben i Bergsbygden.\" Musiken af D'Alayrac. - Stor-4:0."
+}

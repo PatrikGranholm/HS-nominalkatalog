@@ -1,0 +1,16 @@
+{
+ "id": "04-0697",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/697",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,179,353,249) Birgitta\n\n![text](40,284,935,407) Utdrag ur hennes skrifter i: Klosterläsning. A. 3."
+}

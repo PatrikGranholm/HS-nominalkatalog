@@ -1,0 +1,16 @@
+{
+ "id": "36-0352",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](825,25,972,101) Va. 24.\n\n![text](28,251,870,314) Pomponatius, Petrus, Mantuanus\n\n![text](30,364,972,601) Super septimum Librum Aristotelis de Physico Auditu. In almo Bononie Gymnasio. Anno domini M D XVIII. 4:o. Papper. Omslag av ett latinskt Breviarium på Pgt."
+}

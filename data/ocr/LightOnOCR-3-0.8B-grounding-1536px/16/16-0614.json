@@ -1,0 +1,16 @@
+{
+ "id": "16-0614",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/614",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](40,160,657,232) [ Gustaf IV Adolf ]\n\n![text](40,279,961,401) Afskrifter af Gustaf III:s och Lovisa Ulrikas brefvexling vid G- A-s födelse.-\n\n![text](140,397,959,517) i: Witterhetsstycken, mest fr.midten o. sen. delen af 1700-t.- 4:o. = Vs.58."
+}

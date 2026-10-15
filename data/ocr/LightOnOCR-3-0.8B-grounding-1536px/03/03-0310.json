@@ -1,0 +1,16 @@
+{
+ "id": "03-0310",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](5,136,971,301) Beaumarchais, Pierre Augustin Charonde (1732-1799) fr. förf.\n\n![text](7,340,842,462) Mémoire Justificatif donné au Roi. Egenh. untereckn. avskrift.\n\n![text](69,517,495,581) i: Autografsaml., Fr."
+}

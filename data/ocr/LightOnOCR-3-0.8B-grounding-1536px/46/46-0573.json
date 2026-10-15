@@ -1,0 +1,16 @@
+{
+ "id": "46-0573",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](111,111,254,164) Tattare\n\n![text](109,281,455,337) se Resandesläkter\n\n![page_number](700,802,871,884) 46 571"
+}

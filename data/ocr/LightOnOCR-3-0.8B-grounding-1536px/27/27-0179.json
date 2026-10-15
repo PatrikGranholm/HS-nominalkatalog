@@ -1,0 +1,16 @@
+{
+ "id": "27-0179",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](720,25,946,98) i: Vt. 128.\n\n![text](25,250,418,438) [L e f e b u r e , Personalia på vers.\n\n![text+](680,244,933,316) brukspatron]"
+}

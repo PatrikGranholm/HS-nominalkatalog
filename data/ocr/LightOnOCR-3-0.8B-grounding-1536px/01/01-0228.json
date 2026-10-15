@@ -1,0 +1,16 @@
+{
+ "id": "01-0228",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](20,224,661,294) Adler Salvius, Johan\n\n![text](22,344,984,598) Relation huru Hans maij:tt konung Gustav Adolph uti det dirschaueske slaget blef blesserad af en kula, och hwad der wid at observera ... 16 aug. 1627.\n\n![text](124,631,633,709) Engestr. B.IV.1.4.(nr 5)."
+}

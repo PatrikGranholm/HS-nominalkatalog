@@ -1,0 +1,16 @@
+{
+ "id": "17-0133",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/133",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,151,760,220) Gymnasi - och skolordningen\n\n![text](41,266,981,382) Den nya, öfversedd och förbättrad 1724.- 4:0. Afskr.\n\n![text](184,412,614,477) = Engestr. B.IX.1.67."
+}

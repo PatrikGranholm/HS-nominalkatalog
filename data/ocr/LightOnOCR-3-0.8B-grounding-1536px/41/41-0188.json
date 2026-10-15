@@ -1,0 +1,16 @@
+{
+ "id": "41-0188",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,15,948,98) $\\text{xD. 642.}$\n\n![title](27,251,383,312) Schreiben\n\n![text](27,359,951,538) $\\text{St Maj. des Königs Gustaf Adolf von Schweden an den Herzog Adolf Friedrich von Mecklenburg vom 8 September 1620.}$"
+}

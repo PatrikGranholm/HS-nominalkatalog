@@ -1,0 +1,16 @@
+{
+ "id": "40-0176",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](799,64,918,125) J 10:4\n\n![text](114,206,933,322) S a m k v ä m för kvinnor från olika yrkesområden (\"Tolfterna\")\n\n![text](114,376,670,437) Kassaböcker, 4 st., 1894-1964."
+}

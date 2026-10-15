@@ -1,0 +1,16 @@
+{
+ "id": "06-0959",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/959",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,190,616,262) Byrkop, Nils Jacobsson\n\n![text](37,306,568,374) Se: Nils Jacobsson Byrkop."
+}

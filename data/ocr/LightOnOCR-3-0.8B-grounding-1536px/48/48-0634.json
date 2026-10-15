@@ -1,0 +1,16 @@
+{
+ "id": "48-0634",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/634",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header_image](744,21,901,144) stamp \"O. 86.\"\n\n![text](27,188,790,259) Uppsala universitet\n\n![text](26,357,999,542) Kollegiebok förd av en - troligen adlig - studerande vid Uppsala akademie på 1680-talet. 1 vol. 4:o, 150 bl. perg-bd.\n\n![footer](22,857,154,939) 1947/4\n\n![page_number](712,806,883,879) 889 87"
+}

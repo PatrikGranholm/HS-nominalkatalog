@@ -1,0 +1,16 @@
+{
+ "id": "21-0265",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/265",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 10.67,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](35,46,890,113) 1. I j 12:1-13\n\n![text](90,174,866,297) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](93,358,264,412) Dagböcker\n\n![list](92,407,818,524)\n1. aug. 1782 - april 1792 jämte tillägg 1 dec. 1830\n\n![list](92,523,524,584)\n2. maj 1792 - aug. 1793\n\n![list](92,577,542,644)\n3. aug. 1793 - juni 1796\n\n![list](92,637,542,699)\n4. juni 1796 - jan. 1798\n\n![list](92,693,542,755)\n5. jan. 1798 - jan. 1800\n\n![list](92,750,559,811)\n6. jan. 1800 - april 1802\n\n![image](461,824,532,940) black circle with vertical white line"
+}

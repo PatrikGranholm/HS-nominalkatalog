@@ -1,0 +1,16 @@
+{
+ "id": "35-0436",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,242,570,314) Petrejus, Martinus\n\n![text](31,357,442,421) Se: Danica. Varia I.\n\n![text](825,354,937,434) K. 3."
+}

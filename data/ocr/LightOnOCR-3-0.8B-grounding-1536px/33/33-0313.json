@@ -1,0 +1,16 @@
+{
+ "id": "33-0313",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](677,33,922,106) i: F. e. 25.\n\n![text](24,242,781,316) Norrköping (Gamla slottet)\n\n![text](24,357,999,539) Porten till gamla slottet, sådan den såg ut 1767 är avtecknad i N.R. Broocmans Berättelse... om en resa &c."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0721",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](44,175,435,250) [ Birgitta ]\n\n![text](45,290,833,359) Italiensk öfversättning af en profetia.\n\n![text](207,404,774,471) i: Rålamb. s. Fol., nr 185."
+}

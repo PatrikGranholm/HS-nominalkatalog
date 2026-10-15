@@ -1,0 +1,16 @@
+{
+ "id": "04-0126",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,124,946,246) [B e r g h m a n, Bengt Georg (1710-1764) sekr., häradshövding, lagman]\n\n![text](53,301,942,417) Resepass för skepparen Anders Jacobson Fritalig, undertecknat av bl.a. B.G. Berghman 1743\n\n![text](112,477,408,531) i: Autografsaml."
+}

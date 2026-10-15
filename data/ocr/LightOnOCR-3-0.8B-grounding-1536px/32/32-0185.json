@@ -1,0 +1,16 @@
+{
+ "id": "32-0185",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](29,250,507,319) M ä s s a , Evangelisk\n\n![text](29,362,951,441) Evangelisk mässa på Svenska. Från omkr. 1530.\n\n![text](111,479,950,615) i: \"Thet Nyia Testamentit 1526\" N.R.Broocmans ex. S. 113."
+}

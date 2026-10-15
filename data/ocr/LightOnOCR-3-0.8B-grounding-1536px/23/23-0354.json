@@ -1,0 +1,16 @@
+{
+ "id": "23-0354",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](744,23,970,92) i: I.s. 10.\n\n![text](51,192,342,259) K i j l ; Nils\n\n![text](50,309,974,489) Brev angående en godstvist mellan honom och Henrik Hansson, utfärdadt av Johan Skytte och Carl Eriksson Oxenstierna den 23/10 1619.-"
+}

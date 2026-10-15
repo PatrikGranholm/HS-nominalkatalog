@@ -1,0 +1,16 @@
+{
+ "id": "26-0110",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](718,25,992,106) M. 104: 1-15.\n\n![text](25,252,687,329) Lagergren, Johan Edvard\n\n![text](27,375,953,505) Samlingar till Smålands historia och beskrifning. Original, afskrifter och anteckningar."
+}

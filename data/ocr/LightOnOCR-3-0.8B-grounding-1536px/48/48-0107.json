@@ -1,0 +1,16 @@
+{
+ "id": "48-0107",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](27,132,340,199) Trolldom\n\n![text](27,246,990,427) Se: Lützow, O.v., Consistorii i Lund utlåtande till K.M:tt rör. O.v.L-:s förbund med Djäfvulen ... Engestr. C.IV.1.18.\n\n![text](27,424,840,488) \" : Kyrkoceremonier. Engestr. B.X.1.83.\n\n![text](27,481,946,602) \" : Simming, P., Relation om de svåra anfäktningar ... Engestr. B.X.1.73.\n\n![text](27,596,969,707) \" : Austrel, O., Åtskillige mäns betänckianden ... Rålamb. 4:o N:o 82.\n\n![text](27,707,963,837) d:o d:o 1680. Fol. 292 s. A. 1029."
+}

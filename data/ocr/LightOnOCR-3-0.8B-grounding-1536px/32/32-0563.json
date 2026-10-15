@@ -1,0 +1,16 @@
+{
+ "id": "32-0563",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](818,42,921,111) Vr 55\n\n![text](44,107,957,284) Nilsson, Nils Fritiof Adam [pseud.: Fritiof Nilsson Piraten] (1895- ), förf.\n\n![text](47,342,600,397) Bokhandlaren som slutade bada.\n\n![text](46,454,904,572) Tryckms., 236 bl. samt ombr. korr. av de sista 19 sidorna med rättelser.\n\n![footer](48,824,182,898) 1968/15"
+}

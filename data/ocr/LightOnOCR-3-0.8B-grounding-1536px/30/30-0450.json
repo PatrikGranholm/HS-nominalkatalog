@@ -1,0 +1,16 @@
+{
+ "id": "30-0450",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](778,6,951,64) i: L 95:2\n\n![text](51,142,999,324) Martinson, Moa (1890-1964) författarinna manuskript till 62 st. artiklar, dikter och noveller"
+}

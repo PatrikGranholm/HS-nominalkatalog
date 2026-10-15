@@ -1,0 +1,16 @@
+{
+ "id": "51-0213",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](614,17,937,90) Vp 11d:1976/77:22\n\n![text](114,137,416,256) Wolf, Egon förf.\n\n![text](116,309,803,375) Pappersblommor. Övers.: Sun Axelsson.\n\n![text](107,545,927,624) Pjäshäfte Dramaten spelåret 1976/77. [Dupl.]\n\n![text](700,798,874,872) ZLZ LS"
+}

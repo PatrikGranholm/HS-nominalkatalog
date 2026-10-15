@@ -1,0 +1,16 @@
+{
+ "id": "06-0588",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,180,799,257) Bromanska samlingen\n\n![text](38,287,959,431) Se: Burensköldska och B.s = Schürer von Waldheim, Förteckning öfver...\n\n![text](692,401,900,471) i: U. 373."
+}

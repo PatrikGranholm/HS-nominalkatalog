@@ -1,0 +1,16 @@
+{
+ "id": "42-0673",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/673",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](26,248,220,317) Skåne\n\n![text](26,356,999,484) Bref och afhandlingar emellan skånska possessioner. Fol. Orig.\n\n![text](231,524,619,597) Engestr. B.IX.1.26."
+}

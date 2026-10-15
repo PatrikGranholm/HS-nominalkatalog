@@ -1,0 +1,16 @@
+{
+ "id": "22-0322",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](53,212,472,284) Kapten Puff\n\n![text](138,326,675,392) Se: Wahlberg, Johan Alfred"
+}

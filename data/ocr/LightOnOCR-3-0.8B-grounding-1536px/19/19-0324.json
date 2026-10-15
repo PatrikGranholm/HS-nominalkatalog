@@ -1,0 +1,16 @@
+{
+ "id": "19-0324",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](738,25,971,101) L 28: 16-19\n\n![text](57,212,921,287) Hellström, Erik Gustaf (1882-1953)\n\n![text](57,331,877,457) Adolf Hedin. Minnesteckning. Manuskript. 4 pf. 4:0."
+}

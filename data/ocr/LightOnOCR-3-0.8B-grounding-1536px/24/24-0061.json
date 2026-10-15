@@ -1,0 +1,16 @@
+{
+ "id": "24-0061",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](818,16,940,84) L 64:2\n\n![text](64,142,753,207) Koch, Martin (1882-1940) författare\n\n![text](68,321,386,374) Guds vackra värld\n\n![text](66,394,696,464) Tryckmanuskript. 1068 blad. (3 pf.)"
+}

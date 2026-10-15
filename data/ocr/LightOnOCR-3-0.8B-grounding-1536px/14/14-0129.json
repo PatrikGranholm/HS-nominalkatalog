@@ -1,0 +1,16 @@
+{
+ "id": "14-0129",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,175,746,242) F r e d e n h e i m , Carl Fredrik\n\n![text](46,287,927,411) Se: Aurora (ordenssamfund) affairer.- Från 1770-talet. - 4:0. = Vo. 7."
+}

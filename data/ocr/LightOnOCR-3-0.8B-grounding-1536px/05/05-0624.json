@@ -1,0 +1,16 @@
+{
+ "id": "05-0624",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](529,86,830,154) Vp 11d:1983/84:3\n\n![text](83,196,807,264) B o n d , Edward (1934- ) eng. förf.\n\n![text](83,310,977,427) Chikanen (Benådningen). Pastoral. Övers.: Thomas Warburton.\n\n![text](81,480,918,548) Pjäshäfte Dramaten spelåret 1983/84.[Duplic.]"
+}

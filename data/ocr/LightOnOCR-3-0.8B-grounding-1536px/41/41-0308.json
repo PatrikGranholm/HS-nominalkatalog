@@ -1,0 +1,16 @@
+{
+ "id": "41-0308",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](63,111,842,230) S c h w a r t z, Gustaf Magnus (1783-1858) fysiker, professor\n\n![text](64,251,679,319) Anteckningar. [Utdrag. Avskrift.]\n\n![text](122,370,366,431) i: R 53:s. 79"
+}

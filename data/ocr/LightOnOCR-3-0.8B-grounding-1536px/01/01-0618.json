@@ -1,0 +1,16 @@
+{
+ "id": "01-0618",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/618",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,22,900,84) A. 434.\n\n![text](26,239,311,300) A l m , Johan,\n\n![text](27,336,946,593) Första bokstäfverne af Guds ord eller grundläggningen till en san christendoms kundskap efter Luthers D. Luthers Lilla Chatheches... 1750. 4:0. 1 Vol."
+}

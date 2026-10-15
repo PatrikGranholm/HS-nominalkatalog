@@ -1,0 +1,16 @@
+{
+ "id": "06-0095",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,199,511,271) Brandes, J. Chr.\n\n![text](39,314,514,387) Se: \"Ariadne på Naxos.\"\n\n![text](607,372,757,441) S. 162."
+}

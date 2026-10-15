@@ -1,13 +1,16 @@
 {
  "id": "01-0242",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/242",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 36.84,
+ "temperature": 0.0,
+ "seconds": 3.17,
  "image_size": [
   1536,
   914
  ],
- "text": "![text](37,161,758,237) Adlersparre, Carl August\n\n![text](40,277,962,407) Brev från C- A- A-e. - Se: Adlersparre, G.: Brev ... = Ep.A. 1."
+ "text": "![text](38,162,757,234) Adlersparre, Carl August\n\n![text](40,277,961,404) Brev från C- A- A-e. - Se: Adlersparre, G.: Brev ... = Ep.A. 1."
 }

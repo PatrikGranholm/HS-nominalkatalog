@@ -1,0 +1,16 @@
+{
+ "id": "09-0231",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](692,27,980,90) Kempes autogr.\n\n![text](37,249,856,374) Dahlström, Carl Andreas (Anders) (1806–1869) litograf\n\n![text](42,424,980,546) Subskriptionsanmälan till Teckningar ur Sveriges historia..., dec.1848. 4:0. 1 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0145",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](837,12,965,92) S. 61.\n\n![text](22,242,498,307) Wendelius, Jac\n\n![text](21,354,948,481) Kopior af historiska planscher från Gripsholm 1722. Tvärfolio.\n\n![footer](707,803,881,877) bbl 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0200",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](748,19,957,94) * D.563 b.\n\n![text](35,197,187,257) Anna\n\n![text](35,303,999,488) Einiges über die Princessin Anna aus dem Hause Wasa. ( Lefnadsteckning öfv. Johan III:s dotter Anna....)"
+}

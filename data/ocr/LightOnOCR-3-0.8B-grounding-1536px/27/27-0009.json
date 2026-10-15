@@ -1,0 +1,16 @@
+{
+ "id": "27-0009",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](722,22,916,101) i: M. 37:4\n\n![text](25,248,628,320) L a p p l a n d , Lapptrumman\n\n![text](27,357,824,431) Beskrifning om Lapptrumman. Fol. 8 sid."
+}

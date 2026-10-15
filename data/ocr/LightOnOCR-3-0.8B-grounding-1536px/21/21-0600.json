@@ -1,0 +1,16 @@
+{
+ "id": "21-0600",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](696,66,885,135) i: Vt 128\n\n![title](54,289,638,364) J o l i n, Johan Christopher\n\n![text](57,406,962,716) Vid afskedsfesten för August Blanche den 28 dec.1863. Tr.Sthlm 1863. 8 s. (Med handskr. rättelser.) Därjämte i ms en hyllningsdikt [som t.inneh.ansluter sig t.ovannämnda dikt] vid Blanche s bortgång. (3)s."
+}

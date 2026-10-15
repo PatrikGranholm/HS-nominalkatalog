@@ -1,0 +1,16 @@
+{
+ "id": "01-0426",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](729,44,962,118) I. a. 5: 7a\n\n![text](51,155,999,424) Ahlberger, Harald (1817-1904) prost Predikan 2:a sünd. efter tref. (Var vaken etc. 8:o. 1 bl., 15 s."
+}

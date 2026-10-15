@@ -1,0 +1,16 @@
+{
+ "id": "38-0306",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](757,33,937,137) A.538a.\n\n![header](53,219,348,272) R i s t r e t t o\n\n![text](51,390,994,807) Ristretto delli capitoli spettanti alla Regola dettata dalla sacra bocca di Christo ... ; e costituzioni, che s'osservano nel monastero ... di Genova, insieme con le benedizione ... promesse a tutte le religiose di questo ... ordine cautio da libri delle diüne Rielazioni fatte dal Gigliuolo di Dio alla Serafica Madre S:ta Brigida. - 1 h., 8:o, 65 (3) s. 1600-t.\n\n![image](459,821,531,937) black circular stamp with vertical white stripe"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0317",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](794,24,964,99) Ep.B. 4.\n\n![text](42,158,705,231) Bergstedt, Carl Fredrik\n\n![text](41,269,940,347) Brev till och från bruksäg. och skriftställ.\n\n![text](44,331,272,393) C. F. B- . -"
+}

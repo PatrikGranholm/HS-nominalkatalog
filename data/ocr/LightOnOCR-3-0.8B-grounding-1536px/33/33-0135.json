@@ -1,0 +1,16 @@
+{
+ "id": "33-0135",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/135",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](757,51,915,117) Vf 166:2\n\n![text](55,134,764,257) Nordström, Ludvig (1882-1942) författare\n\n![text](57,314,707,375) Fotvandringen. Tryckms. 21 bl. 4:0."
+}

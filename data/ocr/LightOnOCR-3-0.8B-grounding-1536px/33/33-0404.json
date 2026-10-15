@@ -1,0 +1,16 @@
+{
+ "id": "33-0404",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](29,258,225,327) Nybom\n\n![text](30,371,765,434) Marche för Uplands nation. Ord av N.\n\n![text](92,452,969,517) Se: Tullberg, O.F., Marche ... i: S. 221."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0234",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![title](50,166,387,224) Göta kanal\n\n![text](48,281,994,512) Funck, Fredrik Alexander, Handlingar härrörande från hans offentliga verksamhet: handlingar rörande Göta kanal. [Funck var direktör för Östra distrik- tet 1863-1874.]\n\n![text](104,567,239,627) L 70:40"
+}

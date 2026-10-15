@@ -1,0 +1,16 @@
+{
+ "id": "10-0273",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](588,57,892,128) Vp 11d:1987/88:4\n\n![text](70,172,464,233) Druker, Michael\n\n![text](71,285,280,342) Under tiden\n\n![text](69,673,908,745) Pjäshäfte Dramaten spelåret 1987/88 [Duplic.]"
+}

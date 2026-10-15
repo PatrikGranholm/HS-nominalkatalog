@@ -1,0 +1,16 @@
+{
+ "id": "46-0110",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](51,91,196,161) S v e g\n\n![text](55,201,516,265) Ahnlund, Nils, excerpter.\n\n![text](111,308,300,376) i: L 69:60\n\n![text](704,796,877,877) 46 109"
+}

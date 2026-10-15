@@ -1,0 +1,16 @@
+{
+ "id": "09-0299",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](46,132,901,247) D a l i n, Olof von (1708-1763) bibliotekarie, kansliråd, skald\n\n![text](48,303,403,363) Logogryf med nyckel\n\n![text](104,417,401,475) i: Autografsaml."
+}

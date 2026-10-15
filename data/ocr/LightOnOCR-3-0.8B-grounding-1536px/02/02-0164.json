@@ -1,0 +1,16 @@
+{
+ "id": "02-0164",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](830,53,942,118) X.387\n\n![text](37,224,779,297) Angerstein, Johan Fr - son\n\n![text](38,340,938,407) Smärre uppsatser och rön i ekonomiska ämnen.\n\n![list](40,402,776,466)\n- Från slutet av 1700-talet. 4:0."
+}

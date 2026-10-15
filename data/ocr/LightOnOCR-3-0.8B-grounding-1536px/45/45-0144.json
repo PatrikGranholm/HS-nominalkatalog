@@ -1,0 +1,16 @@
+{
+ "id": "45-0144",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/144",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](683,57,928,122) SgA:Bonnier 2\n\n![text](55,172,558,348) Strindberg, August Dödsdansen. Orig.-ms.\n\n![text](714,803,884,877) 45 143"
+}

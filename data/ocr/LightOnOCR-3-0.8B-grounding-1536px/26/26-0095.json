@@ -1,0 +1,16 @@
+{
+ "id": "26-0095",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](653,15,946,99) H.l. 4 a: 1-4.\n\n![text](22,241,625,322) Lagergren, släkten 1 vol. fol., 2 vol. 4:0, 1 pf. fol."
+}

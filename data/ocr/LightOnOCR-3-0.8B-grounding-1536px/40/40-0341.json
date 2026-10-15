@@ -1,0 +1,16 @@
+{
+ "id": "40-0341",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](742,31,970,101) I. s. l. b.\n\n![text](28,251,300,314) S a n k i u s\n\n![text](28,364,892,490) Album tillhörande en S-, studerande i Jena 1751 och 1753. Orig. Tv. 8:o."
+}

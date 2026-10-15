@@ -1,0 +1,16 @@
+{
+ "id": "40-0121",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,242,625,309) S a l l u s t i u s , Crispus\n\n![text](25,356,884,421) De bello catilinario, de bello jugurthino.\n\n![text](109,466,987,537) i: Cicero, M.T., Liber de officiis. Va.13."
+}

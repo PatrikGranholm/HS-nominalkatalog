@@ -1,0 +1,16 @@
+{
+ "id": "24-0112",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,197,258,260) Kokbok\n\n![text](27,299,987,772) Se: Nyman, H., Kokboksanteckningar. Sl. av 1700. i:x.60. \" Fornelia, M., Enn Courieuse Koke-Book. X.396. \" Guntelia, G., Kook-Book... X.397. \" Kokbok X.398. \" Kook Book. Från senare hälften af 1700-t. X.399. \" Silfverhielm, Kok-och Sylltebok X.400. \" Kokebok från senare hälften av 1700-t. X.401.\n\n![image](466,832,537,950) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0708",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/708",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](777,12,916,80) L 55:37\n\n![text](57,154,602,220) Flyktingsfrågan\n\n![text](57,264,999,394) Brev (oregistr.), föredrag m.m. (i: Kerstin Hesselgrens efterlämnade papper)"
+}

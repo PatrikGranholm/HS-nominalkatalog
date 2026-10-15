@@ -1,0 +1,16 @@
+{
+ "id": "26-0542",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](151,254,705,314) Lannaskede socken, Jönk. län.\n\n![text](148,357,318,431) F.1.9:4."
+}

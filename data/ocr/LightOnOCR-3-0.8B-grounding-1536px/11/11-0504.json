@@ -1,0 +1,16 @@
+{
+ "id": "11-0504",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,148,944,277) E k e b l a d, Kristopher Johansson, öfverste f.1592, d.1664.\n\n![text](47,290,966,416) Utdrag och öfversättningar i theol.ämnen.1663 o. följ. - Fol. Egenh.\n\n![text](211,464,616,527) = Engestr. B.X.1.79."
+}

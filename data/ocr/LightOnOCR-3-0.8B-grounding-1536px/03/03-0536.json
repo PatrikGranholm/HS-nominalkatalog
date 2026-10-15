@@ -1,0 +1,16 @@
+{
+ "id": "03-0536",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](157,195,708,250) Benedicks, Carl (1875-1958)\n\n![text](198,307,869,369) Carl Benedicks´papper : brev m.m.\n\n![text](157,421,526,480) i: (L) Acc. 1959/6\n\n![text](155,593,935,717) Se provisorisk förteckning i realkatalogen [L] Benedicks\n\n![image](455,835,527,951) black circular stamp with vertical white stripe"
+}

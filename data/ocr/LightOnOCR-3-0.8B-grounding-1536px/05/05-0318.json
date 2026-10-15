@@ -1,0 +1,16 @@
+{
+ "id": "05-0318",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](48,172,438,247) [S. Blasius]\n\n![text](46,289,738,357) Se: Cod Oxenstierna. - A. 110."
+}

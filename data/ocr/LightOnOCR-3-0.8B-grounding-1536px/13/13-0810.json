@@ -1,0 +1,16 @@
+{
+ "id": "13-0810",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/810",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](40,181,274,248) Formey\n\n![text](42,288,924,464) Brev till Lovisa Ulrika. 1771,1778. - i: Brev till Lovisa Ulrika. = D.934, D.934 a."
+}

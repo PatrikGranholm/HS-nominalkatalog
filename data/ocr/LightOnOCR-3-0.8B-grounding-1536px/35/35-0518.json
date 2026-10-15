@@ -1,0 +1,16 @@
+{
+ "id": "35-0518",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](703,25,969,96) i: X. 215: 1.\n\n![text](25,237,797,314) Pettersson, Doktor/Abraham\n\n![text](26,361,926,487) Herr Doctor P:s Prädikan om yttersta Dommen. (s. 139-143)."
+}

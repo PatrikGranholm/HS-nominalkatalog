@@ -1,0 +1,16 @@
+{
+ "id": "46-0181",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.48,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](37,124,650,197) [Svensson, Måns, skeppare]\n\n![text](35,240,851,306) De la Gardie, Beata Johansdotter (1612-1680)\n\n![text](35,358,761,419) Kvitto för skepparen Måns Svensson 1655\n\n![text](91,476,388,531) i: Autografsaml.\n\n![text](707,800,881,875) 621 97"
+}

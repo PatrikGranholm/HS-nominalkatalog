@@ -1,0 +1,16 @@
+{
+ "id": "42-0274",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](818,33,966,105) Vo. 20.\n\n![text](25,247,992,372) S j u t t o n d e - F e b r u a r i i - b r ö - d e r n a\n\n![text](25,366,991,656) Handlingar rörande finska ordenssällskapet S- (instiftadt på Sveaborg 17/2 1799 med delvis samma medlemmar som Hypothense-orden) utgörande matrikel (36 nr, 1799-1800), stadgar, protokoller o. ceremoniel.\n\n![text](87,654,677,717) Samman med Hypothense-orden."
+}

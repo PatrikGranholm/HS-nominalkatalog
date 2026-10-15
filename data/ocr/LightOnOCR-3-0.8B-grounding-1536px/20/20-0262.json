@@ -1,0 +1,16 @@
+{
+ "id": "20-0262",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](812,22,960,96) I. 102.\n\n![text](37,180,509,252) Hofbetjante.\n\n![text](38,292,998,367) Upsatz på K.M:tz hoffbejtente 1722.- Fol. 2 bl."
+}

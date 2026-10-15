@@ -1,0 +1,16 @@
+{
+ "id": "30-0032",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](22,244,1000,439) Codex Magliabecchi, Cl. 36 nr 62 folio. Se: Örtagård, Jungfru Maria. A. 84 a."
+}

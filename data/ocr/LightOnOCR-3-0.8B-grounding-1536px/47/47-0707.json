@@ -1,0 +1,16 @@
+{
+ "id": "47-0707",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,229,637,352) [Torstensson, Andreas] boktryckare\n\n![text](26,437,968,555) Se: Collijn, I., Samlingar till svensk boktryckeri-historia. [Jfr. realkat.]\n\n![text](633,581,839,641) U 387:18:12\n\n![text](701,806,868,881) 202 47"
+}

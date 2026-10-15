@@ -1,0 +1,16 @@
+{
+ "id": "40-0375",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/375",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](607,112,903,170) Vp 11d:2000/01:14\n\n![text](64,232,354,282) Sartre, Jean-Paul\n\n![text](61,340,716,401) Lyckta dörrar. Övers.: Anders Bodegård\n\n![text](62,509,844,625) (Duplic. pjäsmanus, Dramaten spelåret 2000/01. Se realkatalogen)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0016",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](801,31,948,103) Va. 15.\n\n![text](25,254,562,324) Laertius, Diogenes\n\n![text](28,374,782,507) Vitæ in latinum translatae. Perg. fol. (Sparfwenfeldt N:o 10)"
+}

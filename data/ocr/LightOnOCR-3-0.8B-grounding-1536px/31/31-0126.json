@@ -1,0 +1,16 @@
+{
+ "id": "31-0126",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](740,19,909,109) *D. 675.\n\n![title](24,249,301,312) Memoria\n\n![text](25,362,974,600) del Passaggio che fece per questa città di Pesaro la regina Cristina unica figlia et herede del vittorioso Gustavo Adolfo ... Re della Suetia ..."
+}

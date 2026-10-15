@@ -1,0 +1,16 @@
+{
+ "id": "06-1025",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1025",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](88,112,887,229) Bäckmann, Ida Charlotta (1867-1950) förf.\n\n![text](87,250,964,372) Till Gustaf Frödings 75-årsdag... [Egenh. manuskript till artikel, 1935. 8 sid., A4]\n\n![text](181,398,427,459) i: Ep. K 14:1"
+}

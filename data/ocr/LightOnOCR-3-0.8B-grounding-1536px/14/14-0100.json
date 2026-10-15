@@ -1,0 +1,16 @@
+{
+ "id": "14-0100",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](40,31,87,99) 2.\n\n![text](44,164,618,242) [ Frankrike , Resor]\n\n![text](42,274,901,397) Se: Börstel: Journal de voyage 1711-14. - = M. 228.\n\n![text](64,418,970,557) \": Carleson, E.v.: Anteckn. under en utländsk resa 1726-27.- 12:o. = M. 229.\n\n![text](66,566,988,687) \": Celse, M.v.: Dagbok under en resa 1741-42.- = M. 231.\n\n![image](466,832,538,951) black circle with vertical white stripe"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0553",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](24,248,546,318) Prästerskapet\n\n![text](27,364,907,492) Regia confirmatio privilegiorum clericorum, 29 juni 1655.\n\n![text](171,524,724,601) Engestr. B.I.2.24.(N:o 11)."
+}

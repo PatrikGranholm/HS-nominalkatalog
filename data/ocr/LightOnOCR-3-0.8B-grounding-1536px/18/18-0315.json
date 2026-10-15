@@ -1,0 +1,16 @@
+{
+ "id": "18-0315",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,44,970,112) D. 1103.\n\n![text](46,184,444,249) H a n d l i n g a r\n\n![text](50,292,891,417) rörande folkpartiets uppgående i Liberala samlingspartiet 1900.-\n\n![text](111,410,762,474) Gåva 26/9 av Dr David Bergström."
+}

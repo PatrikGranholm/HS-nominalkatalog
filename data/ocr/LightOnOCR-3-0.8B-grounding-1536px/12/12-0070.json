@@ -1,0 +1,16 @@
+{
+ "id": "12-0070",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](142,137,867,262) [ Eliot, Thomas Stearns (1888-1965) ang.-Amer. förf. ]\n\n![text](140,432,816,559) E k, Emy. Excerpter och anteckningar i: L 147:34"
+}

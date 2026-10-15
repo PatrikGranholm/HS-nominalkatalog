@@ -1,0 +1,16 @@
+{
+ "id": "15-0470",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.6,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](618,32,923,107) Vp 11d:1970/71:4\n\n![text](120,144,700,264) G i e r o w, Karl Ragnar (1904- ) förf.\n\n![text](120,318,918,432) Den fjärde vise mannen. Triptyk med förspel av K.R.G.\n\n![text](119,589,938,657) Pjäshäfte Dramaten spelåret 1970/71. [Dupl.]\n\n![image](464,812,535,931) black circle with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1160",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](808,48,957,119) Vf. 57.\n\n![text](35,159,653,227) Böttiger, Carl Wilhelm\n\n![text](36,272,998,574) Sonette, deutsch von J. G. Schultz. (Innehåller: översättarens manuskript. Översättningen. Brev till utgivaren herr Th. Ekelund rörande översättaren J. G. Schultz. Tidningsnotiser rörande boken.) - 1 Vol. 4:0."
+}

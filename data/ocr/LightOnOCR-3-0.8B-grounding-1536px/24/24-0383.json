@@ -1,0 +1,16 @@
+{
+ "id": "24-0383",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](799,19,948,98) B. 570.\n\n![header](762,96,948,179) solennal 3/6 25\n\n![text](28,239,505,307) Kristiansand\n\n![text](30,357,905,431) Christianssands privilegier 1641, 42, 43. 4:0."
+}

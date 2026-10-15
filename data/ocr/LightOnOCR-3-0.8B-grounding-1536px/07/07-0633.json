@@ -1,0 +1,16 @@
+{
+ "id": "07-0633",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/633",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](53,114,918,181) C e l s i u s, Johan (1660-1710) häradshövding\n\n![text](54,225,934,399) Anhållan om resepass för hovkamrer Johan von Brehmer och drängarna Erich Holmgren och Märten Strandberg\n\n![text](112,455,411,509) i: Autografsaml."
+}

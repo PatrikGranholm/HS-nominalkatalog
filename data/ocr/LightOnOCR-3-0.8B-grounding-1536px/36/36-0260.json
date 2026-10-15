@@ -1,0 +1,16 @@
+{
+ "id": "36-0260",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,18,933,111) X. 413.\n\n![text](27,248,546,313) Polhem, Christoffer\n\n![text](27,362,887,483) Hus-reglor för ungt och nygift folk. Orig. Oavslutat. Fol."
+}

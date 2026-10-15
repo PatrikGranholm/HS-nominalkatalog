@@ -1,0 +1,16 @@
+{
+ "id": "45-0012",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](31,235,385,299) Stralsund\n\n![text](31,347,994,524) Utdrag af Stralsund stads besvär öfver Kongl. Oeconomice Commissionens förfarande emot staden och magistraten ... fol.\n\n![text](170,573,722,642) Engestr. B.IV.1.6.(N:o 42).\n\n![text](714,796,883,871) 45 071"
+}

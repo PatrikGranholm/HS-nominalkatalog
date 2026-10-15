@@ -1,0 +1,16 @@
+{
+ "id": "16-0494",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,206,568,281) Gustav II Adolf\n\n![text](27,321,972,506) Oratio Gustavi Magni R. ad ordines de milite perpetuo in Svecia ordinando, 10 mars 1625. På svenska.\n\n![text](190,541,724,624) Engestr. B.I.2.2. (nr 41)."
+}

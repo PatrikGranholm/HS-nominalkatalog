@@ -1,0 +1,16 @@
+{
+ "id": "05-0029",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](40,31,83,100) 1.\n\n![text](40,195,412,260) Bielke, Nils\n\n![text](42,304,992,535) Instruction för hans begge söner Carl och Ture, då de reste ifrån honom i Stetin at göra deras resa... 1697. Afskr. af orig. - I.b. 37.\n\n![text](103,541,900,661) i: Tessin, C.G.: Biografiskt-genealogiska saml. - Fol. I. 72.\n\n![text](161,671,872,735) Afskr. af år 1732. - 4:o. bl.50-71.\n\n![text](264,741,694,809) = Engestr. B.VI.1.20. ff."
+}

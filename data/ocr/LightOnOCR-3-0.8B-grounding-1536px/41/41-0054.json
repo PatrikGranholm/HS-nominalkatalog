@@ -1,0 +1,16 @@
+{
+ "id": "41-0054",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](700,15,970,96) i: D. 949: 3.\n\n![text](27,248,544,313) Schlyter, Severin\n\n![text](25,362,931,486) Inlaga rörande den teologiska undervisningen m.m., daterad den 10 jan. 1767."
+}

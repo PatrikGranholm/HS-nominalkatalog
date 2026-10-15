@@ -1,0 +1,16 @@
+{
+ "id": "12-0430",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](833,18,944,92) D. 9.\n\n![text](42,153,478,217) Ericus Olai\n\n![text](44,267,984,387) Chronica regni gothorum... scripta anno 1508.- - Fol. Helt skinnb. med metallbeslag."
+}

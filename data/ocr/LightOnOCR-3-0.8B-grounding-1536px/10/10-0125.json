@@ -1,0 +1,16 @@
+{
+ "id": "10-0125",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](60,133,964,202) D o h n a, Fredrik Carl (1721-1784) generallöjtn.\n\n![text](60,240,950,361) Resepass för Georg Christoff von Perbandt, pagen Goretskij samt två tjänsteflickor, 1698\n\n![text](118,412,412,468) i: Autografaml."
+}

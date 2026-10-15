@@ -1,0 +1,16 @@
+{
+ "id": "32-0243",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](51,254,501,327) [M ö r n e r, släkten]\n\n![text](49,372,997,493) Se: Klercker, Adolf Göran af, Genealogiska anteckningar...la-f.\n\n![text](581,512,807,572) H.18a:la-f."
+}

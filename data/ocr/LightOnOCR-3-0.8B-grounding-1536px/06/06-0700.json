@@ -1,0 +1,16 @@
+{
+ "id": "06-0700",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](707,7,894,133) * A.1031.\n* A.1032.\n\n![text](37,164,531,227) Brunnerus, Mart\n\n![text](37,274,896,401) Betänkande om trollwäsendet och these af- dömande..."
+}

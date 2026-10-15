@@ -1,0 +1,16 @@
+{
+ "id": "24-0069",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](659,56,984,124) L 64:1:3 & 4 a, b\n\n![text](83,166,796,235) Koch, Martin (1882-1940) författare\n\n![text](83,279,850,400) Diverse porträtt och andra teckningar och skisser i mindre och större format."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0199",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,244,297,314) Tulpeto\n\n![text](22,346,457,431) Kyrkan Sta Maria i T.\n\n![text](66,472,494,541) Se: Indulgensbrev ...\n\n![text](759,469,985,541) i: A. 912.\n\n![text](705,802,875,877) 86L 87"
+}

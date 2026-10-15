@@ -1,0 +1,16 @@
+{
+ "id": "51-0598",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.39,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](818,19,966,99) X. 950.\n\n![text](24,243,644,314) Växjö: Wittlockska boden\n\n![text](22,357,948,544) Memorialbok för den Wittlockska boden i Växjö år 1829. Innehåller ... anteckningar om inköp ... gjorda för Esaias Tegnérs räkning.\n\n![text](696,803,868,877) 265 LS"
+}

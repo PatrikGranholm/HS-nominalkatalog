@@ -1,0 +1,16 @@
+{
+ "id": "29-0500",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](29,247,468,317) Läckö slott\n\n![text](31,362,999,433) Se: Eichhorn, Konsthist. saml. 2. Stimmer. I.15"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0192",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](70,144,905,260) Bergman, Carl Johan (1817-1895) lektor, förf.\n\n![text](74,318,946,432) \"Och oförfärad dädan...\" Egenhändigt manuskript till dikt. 1 bl.\n\n![text](131,493,427,549) i: Autografsaml."
+}

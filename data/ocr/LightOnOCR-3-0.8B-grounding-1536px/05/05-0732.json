@@ -1,0 +1,16 @@
+{
+ "id": "05-0732",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/732",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  996
+ ],
+ "text": "![text](37,179,270,240) Boreel\n\n![text](38,282,839,396) Se: Statshandlingar rörande Danmark och Holland...\n\n![text](503,388,635,451) K. 65."
+}

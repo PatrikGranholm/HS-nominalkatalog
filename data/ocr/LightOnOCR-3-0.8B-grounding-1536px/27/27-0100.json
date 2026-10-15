@@ -1,0 +1,16 @@
+{
+ "id": "27-0100",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](30,241,547,307) Laurin, Carl Gustaf\n\n![text](31,357,744,427) Brev till Axel Möller, 57, 1922-39.\n\n![text](398,474,624,541) Ep. L. 9 a."
+}

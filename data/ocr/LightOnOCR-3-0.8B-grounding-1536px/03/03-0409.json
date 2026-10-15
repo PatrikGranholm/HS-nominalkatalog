@@ -1,0 +1,16 @@
+{
+ "id": "03-0409",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.23,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](574,46,879,110) Vp 11e:1971/72:3\n\n![text](70,155,951,327) BELLMAN BLOMMAN BABY OCH BRUDEN av Gösta Bredefelt, Lars Hanson, Lise-Lotte Nilsson, Suzanne Osten & Lena Söderblom. Musik: Gunnar Edander.\n\n![text](68,380,999,444) Pjäshäfte Stadsteatern spelåret 1971/72. [Duplic.]\n\n![image](457,833,530,950) black circular stamp with two vertical white stripes"
+}

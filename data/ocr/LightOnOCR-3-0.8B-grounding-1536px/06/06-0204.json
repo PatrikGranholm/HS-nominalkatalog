@@ -1,0 +1,16 @@
+{
+ "id": "06-0204",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](66,125,866,247) Braunerhjelm, Samuel (1704-1758) kammarråd\n\n![text](64,292,866,416) Resetillstånd för skräddaregesällen Fredric Karges 1744\n\n![text](121,469,418,530) i: Autografsaml."
+}

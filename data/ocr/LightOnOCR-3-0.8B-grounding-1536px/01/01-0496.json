@@ -1,0 +1,16 @@
+{
+ "id": "01-0496",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](648,52,931,167) L 178:24:1 -1a Fol\n\n![text](55,162,546,224) Aischylos (525-456 f.Kr)\n\n![text](55,277,912,476) ORESTIEN. Tolkad av Emil Zilliacus. Bearb. av Olof Molander. 1953. Dramaten. Regibok. (Duplic. pjäsex.) (Se realkatalogen !)"
+}

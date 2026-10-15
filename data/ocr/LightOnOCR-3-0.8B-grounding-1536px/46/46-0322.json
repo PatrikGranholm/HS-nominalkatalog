@@ -1,0 +1,16 @@
+{
+ "id": "46-0322",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.01,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](883,75,970,140) J 16\n\n![text](33,142,967,297) Sällskapet W.B. (Wänskapsbröderne)\n\n![text](122,319,948,561) A 1-2 Säkerhetshandlingar, protokoll, lag D 1-2 Medlemsförteckning G 1-16 Räkenskaper Ö 1-2 Hyreskontrakt, inventarium\n\n![text](66,667,202,789) acc. 1964/76\n\n![text](707,800,877,877) 028 97"
+}

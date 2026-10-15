@@ -1,0 +1,16 @@
+{
+ "id": "01-0643",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](52,127,866,199) [A l m g r e n, Pehr ( -1753) lantmätare]\n\n![text](49,240,979,360) Faggot, Jacob (1699-1777) överdir. för Lantmäteri-kontoret, pol.-ekon.förf.\n\n![text](49,414,959,536) Anhållan om resepass för lantmätaren Pehr Almgren 1750\n\n![text](107,592,401,646) i: Autografsaml."
+}

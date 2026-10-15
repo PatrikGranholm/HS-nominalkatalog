@@ -1,0 +1,16 @@
+{
+ "id": "41-0396",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](807,54,956,128) M. 267.\n\n![text](26,251,475,314) Schöner, Antoni\n\n![text](25,362,999,774) Eine kleine Raijss-beschreibung von Nürnberg nacher Ittalliam und wider zu rykh 1642-46 [jäm-te smärre anteckn. u resor i Tyskland 1646]. - Raijsbeschreibung nacher Hollant Engellandt, Franckreich und durch Schweitzer- und Schwaben- landt wider nach Nürnberg 1647-1649. Ej afslu- tad. Orig. Fol.\n\n![text](322,796,425,939) /fr."
+}

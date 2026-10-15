@@ -1,0 +1,16 @@
+{
+ "id": "19-0556",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/556",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](712,39,959,107) i: I.s. 10.\n\n![text](40,212,537,274) Hierta, Lars Johan\n\n![text](40,328,962,505) Kontrakt med Georg Scheutz ang. dennes anställning i Aftonbladets redaktion, dat.Sthlmden 29 dec. 1842. -"
+}

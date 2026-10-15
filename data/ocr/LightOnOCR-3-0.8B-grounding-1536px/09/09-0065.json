@@ -1,0 +1,16 @@
+{
+ "id": "09-0065",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](44,177,544,249) Dahlerup, Verner\n\n![text](44,292,907,419) Se: Feilitzen, H.v.: Brev från H.v.F-n till V- D- . - = Ep.F. 1 a."
+}

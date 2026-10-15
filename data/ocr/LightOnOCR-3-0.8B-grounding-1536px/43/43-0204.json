@@ -1,0 +1,16 @@
+{
+ "id": "43-0204",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,247,257,312) Soldat\n\n![text](24,361,535,425) Le soldat par Amour. Fol.\n\n![text](167,474,637,541) Engestr. osign. N:o 72.\n\n![page_number](703,803,875,881) 43 203 87"
+}

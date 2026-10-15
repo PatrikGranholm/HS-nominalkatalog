@@ -1,0 +1,16 @@
+{
+ "id": "43-0525",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](740,19,966,94) i: Vf. 188.\n\n![text](25,247,686,319) S t a g n e l i u s , Erik Johan\n\n![text](25,350,911,491) Eröfringen af Ceuta, m.m. Egenh. 1 kuv. 4:0 inom pappskivor.\n\n![page_number](718,789,892,874) 43 524"
+}

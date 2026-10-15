@@ -1,0 +1,16 @@
+{
+ "id": "03-0187",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,192,664,269) [ Barckhusen, Hans ]\n\n![text](46,307,911,442) Föreläsningsanteckningar i Upsala 1650 och 1660-talen.\n\n![text](233,426,824,496) i: Rålamb. s. 4:0, nr.48,49."
+}

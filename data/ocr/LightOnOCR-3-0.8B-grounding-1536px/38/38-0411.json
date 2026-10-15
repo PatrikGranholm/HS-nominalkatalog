@@ -1,0 +1,16 @@
+{
+ "id": "38-0411",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,114,305,191) [R o o s, page]\n\n![text](24,232,934,344) Düben, Anders von (1673-1738) kapellmästare, hovmarskalk\n\n![text](23,404,999,531) Anhållan om resepass för kammarherren Carl Gustaf von Düben, pagen Roos och lakejen Samuel Orbin, 1732\n\n![text](77,581,373,638) i: Autografsaml.\n\n![image](458,809,529,941) circular black stamp with vertical white line"
+}

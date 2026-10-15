@@ -1,0 +1,16 @@
+{
+ "id": "51-0379",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/379",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](20,239,298,317) Vågbalk\n\n![text](22,357,988,481) Se: Geissler, J.T., Om vågbalkar. Engestr. C. X.1.18.\n\n![text](700,803,870,875) 82£ 15"
+}

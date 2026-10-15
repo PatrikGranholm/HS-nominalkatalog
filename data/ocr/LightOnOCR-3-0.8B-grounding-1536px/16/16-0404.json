@@ -1,0 +1,16 @@
+{
+ "id": "16-0404",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](768,33,957,107) Ep.G. 24.\n\n![text](38,181,738,248) Guma elius, Gustaf Wilhelm\n\n![text](38,292,938,416) Brev till G-W-G-s från olika korrespondenter. 1833-74. - 1 cahier."
+}

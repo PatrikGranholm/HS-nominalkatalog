@@ -1,0 +1,16 @@
+{
+ "id": "06-0937",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/937",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,253,392,318) Buss on, Paul\n\n![text](43,364,981,433) Inledning till Melchior Drontes pånyttfödelse.\n\n![text](81,474,531,545) Se: Österling, Anders.\n\n![text](542,540,808,602) Autografsaml."
+}

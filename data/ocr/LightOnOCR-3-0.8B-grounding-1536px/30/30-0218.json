@@ -1,0 +1,16 @@
+{
+ "id": "30-0218",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/218",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,19,950,96) A. 1040.\n\n![title](27,307,220,372) Malmö\n\n![text](27,414,992,653) Utdrag af protokoll, hållna inför Malmö magistrat 3 sept.- 24 nov. 1739 och berörande spökerier hos en borgare i staden vid namn Per Nilsson Möller. 1 vol. Kart. Fol. Afskr."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0386",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](762,29,991,106) i: Vt. 128.\n\n![text](29,246,485,324) [Regnér, Gustaf]\n\n![text](31,369,598,435) Verser mot honom af Leopold."
+}

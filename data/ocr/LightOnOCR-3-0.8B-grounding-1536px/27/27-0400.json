@@ -1,0 +1,16 @@
+{
+ "id": "27-0400",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,246,646,318) Leopold, Carl Gustaf af\n\n![text](28,361,950,493) Stancer Till Gref Oxenstierna. Autor till Dagens stunder. 1786. 2 bl. fol. Orig.\n\n![text](112,530,986,601) i: Leopoldiana (Westbergs saml) Vf. 135."
+}

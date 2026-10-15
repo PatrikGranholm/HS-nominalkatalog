@@ -1,0 +1,16 @@
+{
+ "id": "38-0325",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](740,22,966,98) 1: Vt. 128.\n\n![text](25,237,729,324) [R o b e r g , Lars, professor]\n\n![text](25,354,396,434) Vid hans död 1742."
+}

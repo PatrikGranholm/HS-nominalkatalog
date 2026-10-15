@@ -1,0 +1,16 @@
+{
+ "id": "23-0132",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](6,207,511,284) +[ Katekesen 1686 ]\n\n![text](48,392,980,747) Se: Gezelius, J., Brevis discussio ... \" \" Notae ad observationes ... Holm, P., Wppå dhen swänske cattechismun ... på- minnelser... Pufendorf, S. v., Observationes quaedam ... A.987a (nr 33, 29, 35, 28)."
+}

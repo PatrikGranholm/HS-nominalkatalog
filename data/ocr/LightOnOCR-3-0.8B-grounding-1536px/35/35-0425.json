@@ -1,0 +1,16 @@
+{
+ "id": "35-0425",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,254,438,317) Petraus, Joh.\n\n![text](29,364,538,436) Tjänsteförteckning. 1732.\n\n![text](111,477,974,656) i: Amiralitetet; Handl. rörande Amiralitetet i Carlskrona 1713-43. Engestr. C.XVI.1.6."
+}

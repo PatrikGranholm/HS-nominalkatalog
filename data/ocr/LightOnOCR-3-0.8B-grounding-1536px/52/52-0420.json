@@ -1,0 +1,16 @@
+{
+ "id": "52-0420",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](161,195,670,277) Öglöga socken, Skarab.län.\n\n![text](159,311,447,384) F.h.9. avd.40.\n\n![page_number](696,819,868,898) 52 420"
+}

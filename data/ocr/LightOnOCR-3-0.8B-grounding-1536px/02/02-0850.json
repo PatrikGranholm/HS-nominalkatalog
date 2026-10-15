@@ -1,0 +1,16 @@
+{
+ "id": "02-0850",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/850",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](87,140,777,257) Aulin, Fredrik Rutger (1841-1923) skolman\n\n![text](88,314,850,432) PM rörande Strindbergs döttrars skolgång, avskrift\n\n![text](88,481,911,662) Bilaga till brev från August Strindberg till Fredrik Aulin. Kopia\n\n![text](147,718,356,780) i: Ep. S 53"
+}

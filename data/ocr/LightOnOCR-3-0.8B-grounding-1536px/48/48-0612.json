@@ -1,0 +1,16 @@
+{
+ "id": "48-0612",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.93,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](838,16,948,96) S. 7.\n\n![text](23,238,643,309) Upsala: Konst-Cabinett\n\n![text](26,354,985,479) Inventarium öfver Upsala Konst-Cabinett, dater. 14 oct. 1698. Orig.\n\n![text](712,801,883,874) LL9 87"
+}

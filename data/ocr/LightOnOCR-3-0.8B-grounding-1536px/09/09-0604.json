@@ -1,0 +1,16 @@
+{
+ "id": "09-0604",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,135,964,251) D e l a G a r d i e, Adam Carl (1664-1721) generellöljtnant, landshövd.\n\n![text](37,296,912,368) Resepass för löjtnant Gotfrid Swigtenberg, 1714\n\n![text](93,415,390,471) i: Autografsaml."
+}

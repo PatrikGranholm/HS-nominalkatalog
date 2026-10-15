@@ -1,0 +1,16 @@
+{
+ "id": "07-0726",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/726",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](37,162,349,227) Chiewitz\n\n![text](37,279,957,397) Handteckning i Konstnärs gillets album. Se: Stockholm: Konstnärs gillet. - S. 49."
+}

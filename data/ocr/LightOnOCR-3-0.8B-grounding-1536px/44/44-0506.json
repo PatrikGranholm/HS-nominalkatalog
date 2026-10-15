@@ -1,0 +1,16 @@
+{
+ "id": "44-0506",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/506",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,224,626,289) Stockholm: Rosenhill\n\n![text](54,341,765,407) Se: Ekmarck, L.A., Gårdshandlingar.\n\n![text](803,421,969,484) L.19:6b.\n\n![text](707,800,876,874) 44 503"
+}

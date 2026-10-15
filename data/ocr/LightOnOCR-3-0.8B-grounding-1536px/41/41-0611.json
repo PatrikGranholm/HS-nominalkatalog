@@ -1,0 +1,16 @@
+{
+ "id": "41-0611",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](532,43,859,107) Vp11e:1995/96:14\n\n![text](104,155,981,219) S h a k e s p e a r e , W i l l i a m (1564-1616)\n\n![text](105,270,999,387) ROMEO OCH JULIET. Övers.: Göran O. Eriksson. Bearb.: Carlo Barsotti.\n\n![text](105,443,818,508) Duplic. pjäsex. [Se Realkatalogen!]"
+}

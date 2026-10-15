@@ -1,0 +1,16 @@
+{
+ "id": "02-0389",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](61,117,935,247) Arfwedson, Carl Christoffer (1735-1826) köpman, kommerserad\n\n![text](61,290,733,366) Borgen för herr Alexander Baron 1783\n\n![text](118,408,414,468) i: Autografsaml."
+}

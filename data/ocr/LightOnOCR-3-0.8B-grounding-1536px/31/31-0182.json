@@ -1,0 +1,16 @@
+{
+ "id": "31-0182",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](29,253,224,319) Merry\n\n![text](30,361,974,540) Négociations de Mr Merry, relativement aux vaisseaux arrêtés au port de S:t Laurent ou de Nootka. Afskr. 8:o.\n\n![text](218,587,685,655) Engestr. osign. N:o 37."
+}

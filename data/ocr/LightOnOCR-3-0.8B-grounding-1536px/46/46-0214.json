@@ -1,0 +1,16 @@
+{
+ "id": "46-0214",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](39,128,841,196) Sveriges liberala parti\n\n![text](40,274,337,336) Div. handlingar.\n\n![text](134,419,338,478) i: LA 4:4:1\n\n![page_number](700,803,872,884) 46 212"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "29-0510",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,199,259,261) # Läkare\n\n![text](29,310,968,436) Se: Beijer, G.: Instruction för läkare på Örlogsflottan X.5.\n\n![text](29,427,994,666) \" : Skraggenstierna, S.: Kårt författning över then åtskilnad som är emellan en rättskaffens medico och en fältskär. 1711. i: Rål. 4:o.N:o 35.\n\n![text](29,659,994,842) \" : Reuterholm, N.E.v.: Kongl. förordningar om farsoot ... läkare ... 1712-1752. 1 vol.4:o X.21."
+}

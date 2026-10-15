@@ -1,0 +1,16 @@
+{
+ "id": "04-0088",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](53,111,966,277) Bergenstråhle, Rudman (1724-1813) kammarherre. hovrättsråd\n\n![text](53,332,486,396) Fragment av inlaga 1766\n\n![text](112,452,409,508) i: Autografsaml."
+}

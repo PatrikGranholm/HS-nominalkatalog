@@ -1,0 +1,16 @@
+{
+ "id": "08-0277",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](777,21,929,101) F.g. 5.\n\n![text](48,150,583,219) C o m e n i u s , Johannes\n\n![text](49,266,972,391) Janua Linguarum reserata aurea. Öfwersatt på Isländska.- Isl.papp.- 8:o. 24."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0133",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/133",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](411,42,1000,122) 1: B. 691, bl. 247 r:o-249 v:o.\n\n![text](24,254,827,319) Salomon och Marcolfus\n\n![text](22,361,970,493) Fragment av en högtysk 1400-talsversion av sagan om Salomon och Marcolfus."
+}

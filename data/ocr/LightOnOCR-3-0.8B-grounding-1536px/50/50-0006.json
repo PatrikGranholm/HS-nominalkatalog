@@ -1,0 +1,16 @@
+{
+ "id": "50-0006",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,239,762,309) Wecholius, Benedictus Petri\n\n![text](25,351,985,484) Se: Smid, Hendr. : En skön lustig ny örthegård. 1607. X. 38.\n\n![text](707,798,881,875) 500 05"
+}

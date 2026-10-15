@@ -1,0 +1,16 @@
+{
+ "id": "27-0323",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](746,33,972,106) i: Vt. 128.\n\n![text](27,234,977,324) [Lenberg, borgmästare i Venersborg.]\n\n![text](27,354,999,431) Bref på vers till L. från landmätaren W. Kruse."
+}

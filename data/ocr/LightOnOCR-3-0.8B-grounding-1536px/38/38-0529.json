@@ -1,0 +1,16 @@
+{
+ "id": "38-0529",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](788,15,949,98) $^xA. 486.$\n\n![text](27,244,518,312) Rosenius, M. G.\n\n![text](28,361,930,483) Om det laiska elementets befogenhet inom den kyrkliga synoden. 1881."
+}

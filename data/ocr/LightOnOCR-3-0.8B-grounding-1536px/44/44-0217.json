@@ -1,0 +1,16 @@
+{
+ "id": "44-0217",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](644,84,896,148) M 171 a 5:1-5\n\n![text](92,198,583,259) S t i l l a O c e a n e m\n\n![text](92,312,927,375) Dahlgren, Erik W., Stilla Oceanen. Excerpt.\n\n![text](705,802,877,879) 44 275"
+}

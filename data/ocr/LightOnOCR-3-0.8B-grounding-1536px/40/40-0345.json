@@ -1,0 +1,16 @@
+{
+ "id": "40-0345",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](29,240,466,324) [S : t .H e l e n a]\n\n![text](31,364,580,435) Se: Engström, C.C.: Minnen.\n\n![text](840,357,988,429) M. 170."
+}

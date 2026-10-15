@@ -1,0 +1,16 @@
+{
+ "id": "50-0317",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](504,47,825,118) Vp 11e:1986/87:17\n\n![text](42,134,420,193) Wesker, Arnold\n\n![text](43,244,674,307) RÖTTER. Övers.: Göran O. Eriksson.\n\n![text](42,418,968,482) Pjäshäfte Stockholms Stadsteater spelåret 1986/87.\n\n![text](44,474,214,541) [Duplic.]\n\n![text](698,804,870,880) 91£ 05"
+}

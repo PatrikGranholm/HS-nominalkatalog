@@ -1,0 +1,16 @@
+{
+ "id": "09-0252",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](198,262,364,324) Dalarne.\n\n![text](196,366,585,434) F.h.4: LXX - LXXIV."
+}

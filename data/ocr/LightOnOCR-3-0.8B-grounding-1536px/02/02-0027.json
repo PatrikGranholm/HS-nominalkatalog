@@ -1,0 +1,16 @@
+{
+ "id": "02-0027",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](29,224,733,291) Anckarsvård, C H\n\n![text](29,339,994,465) Se: Bref och anteckningar ang. C.H. Anckarsvärds utmanande på duell ... D. 1076"
+}

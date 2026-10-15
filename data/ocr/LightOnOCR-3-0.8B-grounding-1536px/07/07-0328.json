@@ -1,0 +1,16 @@
+{
+ "id": "07-0328",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](759,34,946,109) * D. 132.\n\n![text](50,187,546,254) Cassström, S N\n\n![text](48,303,990,540) Anteckningar över märkvärdigare händelser och statsämnen i Polen, Bataviska republiken och England under 1790- och första åren af 1800-talet.- Orig. Fol."
+}

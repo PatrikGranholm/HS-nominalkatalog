@@ -1,0 +1,16 @@
+{
+ "id": "46-0361",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](816,12,948,106) 0. 40.\n\n![text](24,241,462,431) Söderberg, A Profsidor. 1827.\n\n![text](703,801,875,884) 46 359"
+}

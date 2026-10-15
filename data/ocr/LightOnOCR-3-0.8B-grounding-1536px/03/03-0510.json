@@ -1,0 +1,16 @@
+{
+ "id": "03-0510",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](0,237,677,319) + [ Bellman, Carl Michael ]\n\n![text](40,357,959,487) Se: Bellman, Ad.: Utkast till en lefvernesbeskrifning.\n\n![text](61,481,980,659) \": Silfverstolpe, G.A.: Parentation öfver C.M. B-, i Pouncheologiska faculteten.\n\n![text](57,656,957,787) \": Leopold, C.G.af, Oden, eller asarnas utvandring. Med egenh.dedik. 1790. Vp. 187\n\n![image](466,834,538,951) black circle with vertical gray line"
+}

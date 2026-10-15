@@ -1,0 +1,16 @@
+{
+ "id": "09-0107",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](796,31,964,106) Vp. 251.\n\n![text](45,148,664,213) Dahlgren, Carl Fredrik\n\n![text](44,258,966,498) Ulla Winblads födelsedag eller Paris dom. Ett divertissement i två akter med sång. Musiken arr. af Edv.Brendler. Text, partitur och 16 stämmor. - Fol."
+}

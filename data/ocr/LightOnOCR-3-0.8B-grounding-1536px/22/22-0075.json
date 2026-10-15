@@ -1,0 +1,16 @@
+{
+ "id": "22-0075",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,66,912,128) B 682b\n\n![text](59,216,450,269) Justinianus\n\n![text](57,329,961,553) Instituciones seu Elementa domini imperatoris Flavii Justiniani. Lib. I-IV. Constitucionis Imperatoris Justiniani. Lib. I-IX. Constituciones Feudorum.\n\n![text](164,609,516,673) Även MfH 446 (pos.)\n\n![image](459,809,530,927) black circular mark with vertical white stripe"
+}

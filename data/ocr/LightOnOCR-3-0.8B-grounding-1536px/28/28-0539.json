@@ -1,0 +1,16 @@
+{
+ "id": "28-0539",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  972
+ ],
+ "text": "![text](25,233,562,294) Lindström, Gustaf\n\n![text](25,334,944,461) Se: Strindberg, A., Brev från S- 1881-1904. Ep. S. 53."
+}

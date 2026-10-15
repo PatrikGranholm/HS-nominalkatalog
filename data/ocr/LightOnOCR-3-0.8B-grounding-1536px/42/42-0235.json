@@ -1,0 +1,16 @@
+{
+ "id": "42-0235",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](692,66,830,132) L 96:20\n\n![text](38,148,750,299) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](38,350,675,417) Pagoden. Roman. [Tr. 1954]\n\n![text](39,467,194,526) 871 blad\n\n![text](37,583,230,640) Manuskript"
+}

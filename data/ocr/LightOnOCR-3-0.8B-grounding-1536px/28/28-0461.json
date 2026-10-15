@@ -1,0 +1,16 @@
+{
+ "id": "28-0461",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](770,56,880,117) L 175\n\n![text](79,140,938,281) Lindhagen, Claes Albert (1823-1887) Justitieråd\n\n![text](81,403,488,462) Efterlämnade papper.\n\n![text](81,487,968,662) Se förteckning i realkatalogen (Hammar-Skjöld) \"övriga arkivbildare\" Pärm 13"
+}

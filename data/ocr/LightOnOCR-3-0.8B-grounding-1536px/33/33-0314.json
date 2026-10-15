@@ -1,0 +1,16 @@
+{
+ "id": "33-0314",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](51,234,453,312) Norrköping\n\n![text](55,357,631,413) H.allm.läroverkets bibliotek\n\n![text](118,471,994,649) Se: Läroverks- och landsbibliotek. Material och förarbeten t. betänkande 1923. U 87 b:9."
+}

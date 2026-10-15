@@ -1,0 +1,16 @@
+{
+ "id": "21-0251",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](42,162,922,303) [ Jacob Ulfsson (Örnfot) Ärkebiskop.]\n\n![text](40,321,981,457) Se: Benzelstierna, G.: Anteckningar rörande ... = I. j. l."
+}

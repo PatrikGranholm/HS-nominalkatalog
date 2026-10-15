@@ -1,0 +1,16 @@
+{
+ "id": "18-0083",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](23,129,585,196) H a l l s t r ö m, Olle (1941-\n\n![text](23,244,155,302) Dikter.\n\n![text](151,333,785,393) = Erik Lindegrens papper L 105:992"
+}

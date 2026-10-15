@@ -1,0 +1,16 @@
+{
+ "id": "52-0333",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](22,244,424,327) Åtskilliga\n\n![text](24,357,927,490) mäst diplomatiska handlingar mellan 1568 och 1639. Afskr. Fol.\n\n![text](190,534,574,601) Engestr. B.IV.1.20.\n\n![page_number](696,814,868,890) CCC 75"
+}

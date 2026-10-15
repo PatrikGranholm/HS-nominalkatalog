@@ -1,0 +1,16 @@
+{
+ "id": "07-0101",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,125,861,252) [C a r d e l l, Carl Fredrik von (1764-1821) generellöjtnant]\n\n![text](43,301,751,372) Boije, Gustaf (1770-1834) generalmajor\n\n![text](42,418,935,651) Order till generaladjutant Carl Fredrik von Cardell, att han till generaladjutantens expedition inlämnar yttrande om hur lång tid som erfordras för att dressera hästarna 1805\n\n![text](98,705,394,762) i: Autografsaml."
+}

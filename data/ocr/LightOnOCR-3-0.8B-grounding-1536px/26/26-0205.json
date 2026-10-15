@@ -1,0 +1,16 @@
+{
+ "id": "26-0205",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,39,194,96) Barabbas\n\n![text](34,142,868,264) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](33,351,699,410) Sjöberg, Alf, Barabbas filmsynopsis.\n\n![text](142,487,927,607) i: L 120:1 Bil. till brev från Alf Sjöberg till Pär Lagerkvist"
+}

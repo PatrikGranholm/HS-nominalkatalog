@@ -1,0 +1,16 @@
+{
+ "id": "10-0315",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,241,525,303) D ü b e n, Emerentia von\n\n![text](28,351,975,474) Sur le mort de la Reine de Svede, faite par la Mlle de Duben.\n\n![text](150,518,701,591) Engestr. B.II.2.21.(nr 13)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0422",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,224,461,297) Söderköping\n\n![text](24,343,414,402) Dom- och tenkiebok.\n\n![text](66,454,961,576) Se: Brocman, N.R., Historiskt-topografiska samlingar. M. 10: 1-12.\n\n![text](703,804,871,877) 46 420"
+}

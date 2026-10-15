@@ -1,0 +1,16 @@
+{
+ "id": "18-0373",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](17,123,594,203) [H a n s e n, Pehr, kontrollör]\n\n![text](14,240,727,317) Blix, Magnus (1743-1805) häradshövding\n\n![text](16,359,742,427) Intyg för kontrollören Pehr Hansen 1765\n\n![text](70,474,368,532) i: Autografsaml."
+}

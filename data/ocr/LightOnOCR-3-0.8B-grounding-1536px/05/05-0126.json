@@ -1,0 +1,16 @@
+{
+ "id": "05-0126",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](24,16,940,211) Björck, Staffan (1915–1995) prof., litt.hist. \"Ölandsrussen som Pegas\". Manuskript 1973\n\n![text](27,244,724,307) i: L 128:5 B – Olle Holmbergs papper"
+}

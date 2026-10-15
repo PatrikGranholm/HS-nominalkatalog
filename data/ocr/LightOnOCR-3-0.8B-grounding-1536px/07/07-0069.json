@@ -1,0 +1,16 @@
+{
+ "id": "07-0069",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](25,221,790,302) [Campenhause n, Herman von]\n\n![text](26,345,972,583) Utaf wisse skiäl ... ärkenner rätten Herman Camphusen ... till sin sal. swärfaders Erich Larsson von der Lindes efterlåtnе egendom mera berättigat ... 18 nov. 1646.\n\n![text](130,627,679,698) Engestr. B.I.2.11. (nr 39)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0302",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](22,247,540,313) VerWilt, Dominicus\n\n![text](24,361,500,427) Se: Wilt, Dominicus Ver\n\n![text](703,804,875,878) 50 301"
+}

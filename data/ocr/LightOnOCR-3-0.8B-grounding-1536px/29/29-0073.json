@@ -1,0 +1,16 @@
+{
+ "id": "29-0073",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](800,16,970,98) *A. 688.\n\n![text](25,247,522,314) L o h m a n , Carl Johan\n\n![text](24,361,999,497) Das Gebet als ein geistliches Ackerwerck... pre- dikan 1 maj 1821. 7"
+}

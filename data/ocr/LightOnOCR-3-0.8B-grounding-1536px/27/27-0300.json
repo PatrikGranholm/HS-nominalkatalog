@@ -1,0 +1,16 @@
+{
+ "id": "27-0300",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](24,237,844,319) Leipzig, (slag d. 23 okt. 1642).\n\n![text](25,354,844,432) Uppställningsplan i: X.852 a, N:o 29-30."
+}

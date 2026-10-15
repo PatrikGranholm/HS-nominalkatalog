@@ -1,0 +1,16 @@
+{
+ "id": "38-0104",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/104",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](498,80,827,140) Vp11e:1997/98:13\n\n![text](87,198,375,259) Ridley, Philip\n\n![text](85,310,993,541) PITCHFORK DISNEY. Orig.: \"The Pitchfork Disney\". Übers.: Jacob Hirdwall. Spelversion Stockholms Stadsteater Backstage. Pjäshäfte (duplic.).\n\n![text](87,598,456,655) Se realkatalogen!>\n\n![image](457,830,530,950) black circular stamp with vertical white line"
+}

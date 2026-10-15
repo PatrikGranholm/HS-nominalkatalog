@@ -1,0 +1,16 @@
+{
+ "id": "07-0581",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](74,133,954,257) Cederwald, Anna Margareta g. Cederström (1794–1873)\n\n![text](72,299,635,370) Se: Cederström, Anna Margareta"
+}

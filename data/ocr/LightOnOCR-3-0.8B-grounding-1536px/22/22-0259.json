@@ -1,0 +1,16 @@
+{
+ "id": "22-0259",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](754,12,981,79) i: Vt. 128.\n\n![text](35,181,611,250) Kalsenius, Lars (?)\n\n![text](37,299,924,421) Verser vid hans bröllop med Susanna Barckeaa 1701 af Anth.Brodenbergh.-"
+}

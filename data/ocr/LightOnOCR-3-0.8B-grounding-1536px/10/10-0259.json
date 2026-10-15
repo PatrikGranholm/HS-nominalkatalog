@@ -1,0 +1,16 @@
+{
+ "id": "10-0259",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,140,640,219) [ Drottningholm ]\n\n![text](42,257,985,504) Catalogue i sammandrag öfver det kongl.Bibliotheket på lustslottet Drottningholm af Fornander,bibliothekarie. S.E.Hallencreutz' handstil. - Tv.-4:0.\n\n![text](166,548,637,618) = Engestr. C.XVIII.1.4."
+}

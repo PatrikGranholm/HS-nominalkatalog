@@ -1,13 +1,16 @@
 {
  "id": "01-0039",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/39",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 83.07,
+ "temperature": 0.0,
+ "seconds": 5.75,
  "image_size": [
   1536,
   910
  ],
- "text": "![header](18,64,983,135) 2. rEp.A.2b:1-4.\n\n![text](40,222,961,355) A c k e, Johan Axel Gustaf (1859–1924) & A c k e, Eva, f. Topelius (1855–1929)\n\n![text](44,409,248,471) 50 brev...\n\n![list](62,493,351,554)\n3. Skissalbum.\n\n![list](64,552,511,614)\n4. Div.teckningar m.m.\n\n![page_number](40,850,194,928) 1960/60"
+ "text": "![header](18,64,983,132) 2. nEp.A.2b:1-4.\n\n![text](40,222,961,355) A c k e, Johan Axel Gustaf (1859–1924) & A c k e, Eva, f. Topelius (1855–1929)\n\n![text](44,408,248,471) 50 brev...\n\n![list](62,493,351,554)\n3. Skissalbum.\n\n![list](64,551,512,614)\n4. Div.teckningar m.m.\n\n![text](40,851,194,927) 1960/60"
 }

@@ -1,0 +1,16 @@
+{
+ "id": "02-0547",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](750,52,918,122) i: X.727\n\n![text](39,172,553,242) Arrhenius, Jacob\n\n![text](40,282,950,414) Notitia 4. Monarchiarum tradita a... Arrhenio 1690."
+}

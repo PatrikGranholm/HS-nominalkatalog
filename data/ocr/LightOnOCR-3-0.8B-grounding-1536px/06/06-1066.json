@@ -1,0 +1,16 @@
+{
+ "id": "06-1066",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1066",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](716,33,944,107) i: U. 50 a.\n\n![text](42,176,519,242) Böcker, Förbjudna\n\n![text](42,287,907,466) Förteckning öfver de i detta [18:e] seculo f- b- i Sverige...af C-l J-b Ö-r. - 1 h. Fol."
+}

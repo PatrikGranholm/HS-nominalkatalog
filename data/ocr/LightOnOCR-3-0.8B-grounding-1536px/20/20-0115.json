@@ -1,0 +1,16 @@
+{
+ "id": "20-0115",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](603,39,926,116) Vp 11d:1964/65:30\n\n![text](64,151,572,277) Holmberg, Åke (1907-förf.\n\n![text](68,336,606,392) Ture Sventon, privatdetektiv.\n\n![text](67,501,887,569) Pjäshäfte Dramaten spelåret 1964/65. [Dupl.]"
+}

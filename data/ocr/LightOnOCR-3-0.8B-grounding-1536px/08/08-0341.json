@@ -1,0 +1,16 @@
+{
+ "id": "08-0341",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](744,35,809,98) SBD\n\n![text](26,138,931,267) [Cornell, Johan Henrik (1890-1981) prof. i konsthist.]\n\n![text](25,267,692,324) Dedikationsexemplar av särtryck m.m."
+}

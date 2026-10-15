@@ -1,0 +1,16 @@
+{
+ "id": "38-0477",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](775,17,966,104) X. 958 a.\n\n![text](24,247,602,319) Rosenberg, Wolfgang\n\n![text](26,356,800,431) Schuldtbuech. 1531 - 1534. Fol. 1 vol."
+}

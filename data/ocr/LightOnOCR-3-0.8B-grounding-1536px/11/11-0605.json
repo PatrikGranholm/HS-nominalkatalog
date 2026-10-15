@@ -1,0 +1,16 @@
+{
+ "id": "11-0605",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/605",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](807,37,938,108) X. 15.\n\n![text](36,170,309,234) Ekelund\n\n![text](37,279,940,403) Om hofslagarekonsten. - 1 Vol. 4:0. - Från senare hälften af 1700-talet."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0741",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/741",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](264,42,688,307) STOP\n\n![text](0,412,851,822) 4 Berg-Bi"
+}

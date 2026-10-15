@@ -1,0 +1,16 @@
+{
+ "id": "28-0575",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/575",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.02,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](27,180,790,254) Linköping's Stiftsbibliotek\n\n![text](29,296,990,414) Se: Gahm Pehrsson, S.L.: Handlingar rör. allmänna bibliotheken. U. 87.\n\n![text](29,408,990,540) \" : Livijn, Cl.: Anteckningar om juridiska handskrifter i L- och Åbo bibliotheken. U. 96.\n\n![text](29,528,983,770) \" : Pasch, E.: Alphabetiskt namnregister över de 17 brefbanden til äb. E. Benzelius d. y. - i: Strödda handl., förteckn. m.m. rör. offentl. bibliotek. U. 86."
+}

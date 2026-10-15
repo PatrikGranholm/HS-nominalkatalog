@@ -1,0 +1,16 @@
+{
+ "id": "23-0565",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](694,0,933,103) I: V.s. 143\n\n![text](22,240,462,317) i\n\nK l o p p e r t , Joh\n\n![text](25,357,340,431) [Verser av K-.]"
+}

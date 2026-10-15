@@ -1,0 +1,16 @@
+{
+ "id": "08-0221",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](835,2,972,67) U 387:7\n\n![text](42,227,873,290) C o l l i j n, Isak Gustaf Alfred (1875-1949)\n\n![text](42,377,892,491) Studier till Johanniterklostrets i Eskilstuna historia (pärmtitel: Necrologium Eskiltunense)\n\n![image](459,824,531,943) black circular stamp with vertical white line"
+}

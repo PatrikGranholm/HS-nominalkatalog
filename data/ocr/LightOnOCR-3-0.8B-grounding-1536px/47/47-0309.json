@@ -1,0 +1,16 @@
+{
+ "id": "47-0309",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](707,12,997,77) Kempes autogr.\n\n![text](35,230,916,360) Thomander, Johan Henrik (1798-1865) biskop\n\n![text](37,409,976,521) Vid Sophie Louise Bodells graf d.24 sept.1831. 8:o. 2 bl.\n\n![text](701,806,874,881) 80E 47"
+}

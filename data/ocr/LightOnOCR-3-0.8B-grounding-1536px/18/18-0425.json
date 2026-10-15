@@ -1,0 +1,16 @@
+{
+ "id": "18-0425",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](757,12,944,84) * D. 104.\n\n![text](44,171,707,244) Harlingsson, Lektor\n\n![text](44,284,948,471) Historiska föreläsningskollegier från Linköpings gymnasium 1794-95. Antecknade af Jacob Norén. 8 häften.- 8:0."
+}

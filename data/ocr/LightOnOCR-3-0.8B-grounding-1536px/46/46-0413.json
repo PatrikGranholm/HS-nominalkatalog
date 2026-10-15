@@ -1,0 +1,16 @@
+{
+ "id": "46-0413",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,261,372,327) Söderhamn.\n\n![text](162,370,331,446) F.1.9:5.\n\n![text](709,797,881,876) 46 411"
+}

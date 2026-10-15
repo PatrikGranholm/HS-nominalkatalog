@@ -1,0 +1,16 @@
+{
+ "id": "04-0251",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](72,122,983,255) [ Bergquist, Bengt Jacobsson (1785-1847) teolog\n\n![text](70,305,945,481) Peter Wieselgren: Carolinska Academien Karaktäristiker av lärare vid Lunds universitet p. 361\n\n![text](129,533,280,594) i: X 223"
+}

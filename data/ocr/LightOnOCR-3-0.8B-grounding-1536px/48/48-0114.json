@@ -1,0 +1,16 @@
+{
+ "id": "48-0114",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![page_number](774,64,842,133) B 4\n\n![text](70,250,413,312) T r o l l e, Arvid\n\n![text](70,368,450,429) Arvid Trolles lagbok\n\n![text](125,533,485,667) Även MfH 321 (neg.) 322 (pos.)\n\n![text](698,798,872,876) ELL 87"
+}

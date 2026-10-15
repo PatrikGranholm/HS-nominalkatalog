@@ -1,0 +1,16 @@
+{
+ "id": "40-0463",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/463",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,250,554,318) Schefferus, Joh.\n\n![text](24,340,968,547) Collegium *Πολυμαδέας* seu de optimo librorum genera commentarius. Efter föreläsning. antecknat av Sam. Terserus 1684.\n\n![text](107,581,991,716) i: Collegia in historia literaria et historia politica. R. 7."
+}

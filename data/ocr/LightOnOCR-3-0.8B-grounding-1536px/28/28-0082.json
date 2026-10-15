@@ -1,0 +1,16 @@
+{
+ "id": "28-0082",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,242,444,314) Lidner, Bengt\n\n![text](29,357,751,427) Inpromptu till herr Schröd ...h...m\n\n![text](109,471,994,606) i: Samlingar ifrån den Gustavianska skalde- perioden. (s.23) Vs. 75."
+}

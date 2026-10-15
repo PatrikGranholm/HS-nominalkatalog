@@ -1,0 +1,16 @@
+{
+ "id": "05-0211",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](72,133,968,247) Björner, Erik Julius (1696-1750) hovrättsassessor, fornforskare\n\n![text](74,302,855,362) Anteckningar i fornforskning om Bjarmaland\n\n![text](131,418,426,472) i; Autografsaml."
+}

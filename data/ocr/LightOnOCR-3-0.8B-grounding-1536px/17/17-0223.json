@@ -1,0 +1,16 @@
+{
+ "id": "17-0223",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,36,961,109) i: X. 215:1.\n\n![text](46,168,456,230) G ö r t z - dalrarne\n\n![text](44,269,948,403) Wers öfver Görtz-dalrarne (skrifven 1774 den 2 Martii), (s.188). -"
+}

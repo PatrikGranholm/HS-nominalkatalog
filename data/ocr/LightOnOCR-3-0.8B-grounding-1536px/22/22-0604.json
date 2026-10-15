@@ -1,0 +1,16 @@
+{
+ "id": "22-0604",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](790,22,938,91) Vf. 64.\n\n![text](39,198,270,262) Carl XV\n\n![text](38,311,918,487) Kleinere Gedichte von C-. [Carl XV]. Ins Deutsche übertragen von Herman Paul. - 4:0. 66 s."
+}

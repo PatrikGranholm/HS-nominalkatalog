@@ -1,0 +1,16 @@
+{
+ "id": "21-0611",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](51,191,325,262) Jónsbók\n\n![text](48,309,938,437) Isländsk pergamentshandskrift. Jfr Gödel nr 287.\n\n![text](133,484,866,553) Engeströmska samlingen. Osign nr 97."
+}

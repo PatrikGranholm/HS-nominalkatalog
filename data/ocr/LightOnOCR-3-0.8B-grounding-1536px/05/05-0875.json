@@ -1,0 +1,16 @@
+{
+ "id": "05-0875",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/875",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](31,225,568,299) Bousquet, J L\n\n![text](31,336,990,408) Brev till Ch.E.Lewenhaupt, 27 jan. 1742. Avskr.\n\n![text](137,451,746,522) i: Engestr. B.II.2.20.(nr 53)."
+}

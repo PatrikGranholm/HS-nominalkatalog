@@ -1,0 +1,16 @@
+{
+ "id": "38-0513",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](792,19,925,111) H. 45.\n\n![text](25,251,804,314) Rosenhane, Schering Johansson\n\n![text](25,364,988,601) Hortus regius (eller drotning Christina stamträd med emblemata politica); Viretum in quo imperatorum, regum archiducum, ducum, principum hodie viventium nomina ... 1645. Orig. Fol.\n\n![text](85,651,999,784) [Häri även ett porträtt av drottning Kristina i helfigur.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0233",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](638,64,814,130) M 171 a 9\n\n![text](85,201,977,269) Grisbådarna (grund utanför Strömstad)\n\n![text](87,322,661,383) Dahlgren, Erik W., Grisbådarna."
+}

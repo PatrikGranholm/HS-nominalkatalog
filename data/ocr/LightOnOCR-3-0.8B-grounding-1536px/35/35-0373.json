@@ -1,0 +1,16 @@
+{
+ "id": "35-0373",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](40,137,508,212) [Personverser]\n\n![text](40,261,981,379) Se: Collijn, I., Material till bibliografi över likpredikningar och personverser på 1600-talet.\n\n![text](722,460,931,522) U 387:72-76"
+}

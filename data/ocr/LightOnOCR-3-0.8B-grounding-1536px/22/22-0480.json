@@ -1,0 +1,16 @@
+{
+ "id": "22-0480",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](807,11,959,91) Vp.270.\n\n![text](37,193,472,272) \" Carl der XII \"\n\n![text](37,300,920,427) König von Schweten [ in drey Acten].- 47 s. 4:0."
+}

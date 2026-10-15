@@ -1,0 +1,16 @@
+{
+ "id": "44-0355",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  992
+ ],
+ "text": "![text](27,230,828,294) Stiernunds manufakturverk\n\n![text](28,333,987,448) Se: Polhem, Chr., Strödda handl. ... rörande Stiernunds manufakturverk. X. 262.\n\n![text](707,734,880,804) 44 352"
+}

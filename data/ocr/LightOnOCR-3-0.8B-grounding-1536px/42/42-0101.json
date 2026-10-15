@@ -1,0 +1,16 @@
+{
+ "id": "42-0101",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](42,187,911,318) [Silfverschöld, Carl (1797-1836)] friherre, överstelöjtnant\n\n![text](40,389,999,503) Fullmakt för C. Silfverskjöld 1834 att vara Överste-Lieutenant i Artilleriet. Undert. av Carl XIV Johan.\n\n![text](94,562,265,622) L 70:71:3"
+}

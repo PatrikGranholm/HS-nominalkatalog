@@ -1,0 +1,16 @@
+{
+ "id": "51-0350",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.75,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](31,96,812,168) [Wrång, Åke (1612-1679) häradshövding]\n\n![text](29,212,761,279) Berling, Olof (1604-1679) häradshövding\n\n![text](30,331,982,557) Inlaga till Svartlössa häradsting ang. tvist mellan översten Hendrich Flemming och häradshövdingen Åke Wrång om ägoskillnad mellan gårdarna Anderstadh och Fullerstadh 1662\n\n![text](85,619,383,675) i: Autografsaml.\n\n![image](459,811,530,939) circular stamp with black center and vertical white stripe\n\n![text](692,801,864,876) 6bC LS"
+}

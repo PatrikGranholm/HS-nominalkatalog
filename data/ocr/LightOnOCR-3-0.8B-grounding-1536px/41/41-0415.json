@@ -1,0 +1,16 @@
+{
+ "id": "41-0415",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](638,36,918,113) V.p. 11 b : 6\n\n![text](64,206,992,372) S e r i b e, Augustin Eugène & D u v e y r i- e r, Anne Honoré Joseph\n\n![text](64,446,955,683) Sannl jugaren. Comedie i en akt. Af Scribe-& Mélesville. Öfversättning. 1840-talet. Fol."
+}

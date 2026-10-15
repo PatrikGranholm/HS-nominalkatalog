@@ -1,0 +1,16 @@
+{
+ "id": "03-0664",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/664",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  922
+ ],
+ "text": "![header](788,53,922,124) A. 505.\n\n![text](28,139,527,198) Benzelius, Jacob\n\n![text](29,254,978,548) Repetitio theologica summa doctrinae christianae capita ad verbi normam sistens in usum iuventutis patriae collecta. Holmiae A. 1737. - Interfolierat ex. med anteckningar av Håkan Sjögren (1727-1815), lektor och lexicograf."
+}

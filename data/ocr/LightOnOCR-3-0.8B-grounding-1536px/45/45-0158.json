@@ -1,0 +1,16 @@
+{
+ "id": "45-0158",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](557,57,840,123) SgA:Börjesson 5\n\n![text](92,167,598,232) S t r i n d b e r g, August\n\n![text](91,283,538,345) En ny blå bok. Orig.-ms.\n\n![text](90,397,909,459) = s. 437-833 i En blå bok, den fullständiga.\n\n![page_number](701,804,874,882) 95L 57"
+}

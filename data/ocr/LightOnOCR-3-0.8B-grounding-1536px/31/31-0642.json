@@ -1,0 +1,16 @@
+{
+ "id": "31-0642",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/642",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](698,25,948,112) i: V.s. 143.\n\n![text](24,251,483,322) Molin, C A\n\n![text](27,354,819,437) Inpromtu på Cronoberg d. 29 april 1784."
+}

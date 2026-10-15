@@ -1,0 +1,16 @@
+{
+ "id": "17-0043",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,204,748,280) G y l l e n b o r g, Gustaf Fredrik\n\n![text](27,314,972,453) Till hennes mayestet änke drottningen [vid konungens död, 1771.]\n\n![text](211,487,761,564) Engestr. B.II.2.31.(nr 73)."
+}

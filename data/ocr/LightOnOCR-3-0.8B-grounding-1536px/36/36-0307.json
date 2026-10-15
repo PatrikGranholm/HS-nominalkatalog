@@ -1,0 +1,16 @@
+{
+ "id": "36-0307",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](780,27,928,102) X. 256.\n\n![text](27,244,544,306) Polhem, Christopher\n\n![text](28,354,970,595) Strödda uppsatser rör. åtskilliga handwerk: Musikaliske instrumentmakeri, Mathematische instrumentmakeri, Tröskmaskiner, Låås, Bäljmakeri, Tunnbinderi, o.s.v. Orig."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0414",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](807,32,934,103) Vf.19.\n\n![text](36,191,610,259) Bellman, Carl Michael\n\n![text](35,296,996,428) Bellmaniana, inneh. Bröllopskväde 20/6 1793 med vignett af Sergel och musik af Uttini, m.m.-4:0."
+}

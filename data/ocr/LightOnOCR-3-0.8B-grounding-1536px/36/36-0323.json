@@ -1,0 +1,16 @@
+{
+ "id": "36-0323",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](764,39,940,104) U 395:1-4\n\n![text](79,152,365,208) Politisk\n\n![text](80,267,271,322) litteratur\n\n![text](135,381,863,551) Se: Eneström, Gustaf Förteckning över Sveriges politiska litteratur\n\n![image](462,804,534,927) circular black stamp with two vertical white stripes"
+}

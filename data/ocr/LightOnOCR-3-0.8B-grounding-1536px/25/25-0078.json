@@ -1,0 +1,16 @@
+{
+ "id": "25-0078",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,31,950,103) U. 118.\n\n![text](27,193,710,262) Kungl. biblioteket\n\n![text](27,318,992,551) Inventariekatalog, iordningsställd delvis efter U.116 för inventeringen efter bibliotekarien Falck 1695. Bd 1-10 (bd 5 saknas sedan äldre tid) = 9 volymer."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0389",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](798,27,988,99) I. s. 17.\n\n![text](25,247,561,313) Schönberg, Anders\n\n![text](25,358,964,484) A- S-s lefnad. Tecknad af honom sjelf i bref till bergshauptman Berndtson 1800. Afskr. 4:0."
+}

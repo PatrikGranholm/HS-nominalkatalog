@@ -1,0 +1,16 @@
+{
+ "id": "17-0042",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](802,68,912,128) Vt 76\n\n![text](32,179,667,242) G y l l e n b o r g, Carl Johan\n\n![text](31,294,830,407) Tal till kronprins Gustafs femårsdag på Riddarhuset.\n\n![text](32,408,862,525) (Tr. Sthlm, Lars Salvius 1751, med titel: Suea-Rikes mognande lycka ... )"
+}

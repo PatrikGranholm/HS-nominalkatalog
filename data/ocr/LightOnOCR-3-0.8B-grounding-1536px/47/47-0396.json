@@ -1,0 +1,16 @@
+{
+ "id": "47-0396",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](31,35,311,122) Benzelius, E. d. a.\n\n![header](779,22,968,96) I. b. 14.\n\n![text](27,250,359,317) Thun, Joseph\n\n![text](24,354,992,548) Memoria ... archiepiscopi Erici Benzelii (1632-1739) ... Orig. (2 olika utkast, det senare fragm.) 4:0.\n\n![footer](707,798,879,875) 968 47"
+}

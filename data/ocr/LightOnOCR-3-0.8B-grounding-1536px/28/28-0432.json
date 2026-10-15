@@ -1,0 +1,16 @@
+{
+ "id": "28-0432",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](509,127,701,198) Vp 11h:35\n\n![text](220,242,791,319) Lindgren, Astrid (1907-2002)\n\n![text](221,327,855,472) Karlsson på taket. Dramatis. av Staffan Götestam.\n\n![text](225,547,859,689) Dupl. pjäsmanus + teaterprogram från Oslo Nye Centralteatret\n\n![image](467,820,538,938) black circular stamp with vertical gray line"
+}

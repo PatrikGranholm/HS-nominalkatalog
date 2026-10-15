@@ -1,0 +1,16 @@
+{
+ "id": "50-0606",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](35,97,598,275) Wiert h, John Welam (1920- Dikter. [Med två missiv.]\n\n![text](109,327,765,393) = Erik Lindegrens papper L 105:1029\n\n![text](701,806,875,882) 604 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0449",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](548,94,941,161) Vp 11d:1999/2000:12\n\n![text](203,266,469,324) Renhäll, Hans\n\n![text](204,438,448,494) Vildhundarna\n\n![text](202,782,936,896) Duplic. pjäsmanus, Stockholms Stads- teater"
+}

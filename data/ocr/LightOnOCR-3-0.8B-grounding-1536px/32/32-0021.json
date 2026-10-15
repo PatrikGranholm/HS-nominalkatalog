@@ -1,0 +1,16 @@
+{
+ "id": "32-0021",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](824,27,974,112) A. 558.\n\n![text](27,252,357,319) Müller, N.\n\n![text](29,364,933,544) Statskommissarien N. Müllers egenhändigt antecknade böner och uppbyggelige tractater. 1 vol. 8:0."
+}

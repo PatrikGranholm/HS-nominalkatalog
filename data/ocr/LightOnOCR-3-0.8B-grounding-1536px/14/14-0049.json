@@ -1,0 +1,16 @@
+{
+ "id": "14-0049",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](831,10,944,87) N. 5.\n\n![text](37,187,396,257) Fragmenta\n\n![text](40,303,614,367) Indicis Vocum Islandicorum.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0423",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](792,3,919,64) X.534.\n\n![text](42,169,557,234) Berthold, Andreas\n\n![text](42,277,942,571) Terrae Sigillatae nuper in Germania repertae Vires atgue virtutes admirandae 1586, Impressum Francoforti ad Moenum A:o 1586. Smnb. med diverse af och om B:s upptäckter i mineralogi samt poesi."
+}

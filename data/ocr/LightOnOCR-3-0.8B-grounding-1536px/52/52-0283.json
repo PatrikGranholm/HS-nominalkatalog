@@ -1,0 +1,16 @@
+{
+ "id": "52-0283",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](151,187,646,272) Ålems socken, Kalmar. län.\n\n![text](151,301,440,381) F.h.8. avd.34.\n\n![page_number](694,818,866,894) C8Z ZS"
+}

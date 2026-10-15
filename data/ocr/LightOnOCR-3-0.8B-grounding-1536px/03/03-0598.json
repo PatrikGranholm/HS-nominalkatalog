@@ -1,0 +1,16 @@
+{
+ "id": "03-0598",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](775,56,903,122) M.220.\n\n![text](49,222,640,287) Benzelius, Eric d.ä.\n\n![text](47,337,906,518) Memoria itineris ad exteros suscepti, annis 1663,1664. Afskrift af N.R.Brocman efter orig. i Linköping. - 4:o. 12 sid."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0011",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](161,227,331,293) Yngaren.\n\n![text](162,339,507,401) Se: Södermanland.\n\n![text](700,816,870,891) 52 011"
+}

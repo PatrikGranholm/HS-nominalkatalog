@@ -1,0 +1,16 @@
+{
+ "id": "22-0134",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](164,227,717,301) Järstads socken, Österg.län.\n\n![text](162,341,433,409) F.m.30 bl.21.\n\n![text](162,454,433,527) F.h.7 avd.97."
+}

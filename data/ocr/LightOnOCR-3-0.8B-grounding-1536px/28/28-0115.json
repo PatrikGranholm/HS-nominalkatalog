@@ -1,0 +1,16 @@
+{
+ "id": "28-0115",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,254,301,321) Lifland\n\n![text](28,369,999,491) Se: Brocman, N.R., B⁻ s topografiska samlingar. M. 10."
+}

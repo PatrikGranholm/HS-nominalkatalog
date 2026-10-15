@@ -1,0 +1,16 @@
+{
+ "id": "46-0083",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](29,234,955,314) [S v e d e n b o r g s - l i t t e r a t u r]\n\n![text](31,354,966,426) Se: Klemming, G.E.: Bibliograf. anteckn. II.9. U. 20.\n\n![text](31,477,966,654) \" : Björnstjerna, J.: Böcker och skrifta som af Emanuel Svedenborg blifvit författade. 1 vol. fol. U. 59.\n\n![text](705,803,875,876) 280 9b"
+}

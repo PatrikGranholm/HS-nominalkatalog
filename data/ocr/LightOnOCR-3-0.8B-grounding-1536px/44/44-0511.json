@@ -1,0 +1,16 @@
+{
+ "id": "44-0511",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](131,197,333,261) Stockholm.\n\n![text](129,314,535,375) Om skräddareämbetet.\n\n![text](128,424,414,494) F.b.3. Bl.182.\n\n![text](711,797,883,875) 44 508"
+}

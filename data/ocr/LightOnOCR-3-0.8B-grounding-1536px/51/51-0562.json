@@ -1,0 +1,16 @@
+{
+ "id": "51-0562",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](157,199,711,264) Västra Ryds socken, Ups. län.\n\n![text](157,309,507,381) F.h.3 bl.206-209.\n\n![text](698,801,870,879) 561 54"
+}

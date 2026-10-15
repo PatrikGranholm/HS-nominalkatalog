@@ -1,0 +1,16 @@
+{
+ "id": "33-0610",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](762,77,900,137) B 852 a\n\n![text](60,185,657,242) O e c o n o m i e - Commissionen\n\n![text](59,301,935,534) Kongl. Oeconomie Commissionens bref till herrar landshöfdingarne af den 6 october 1725 med svar ifrån efterföljande. [Saml. avskrifter från 1700-talet. 1 vol. 4:0.]"
+}

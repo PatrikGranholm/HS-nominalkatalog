@@ -1,0 +1,16 @@
+{
+ "id": "46-0365",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,25,938,98) V.p.25 ca.\n\n![text](40,251,844,376) Söderberg, Hjalmar Emil Fredrik (1869–1941) förf.\n\n![text](40,384,999,550) \"Aftonstjärnan\". Pjäs i 1 akt. 4:0. 2 opag.bl., bl.1–46, 46b, 47–51.\n\n![footer](37,852,242,924) 1962/57:1.\n\n![text](701,804,874,879) 898 9b"
+}

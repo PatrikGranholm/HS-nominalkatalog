@@ -1,0 +1,16 @@
+{
+ "id": "16-0502",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](714,27,983,102) * D. 629:1-2.\n\n![text](25,151,598,251) [Gustaf II Adolf]\n\n![text](41,289,905,529) Strödda anmärkningar rörande konung Gustaf Adolf och hans regements-tid. - (Det lilla som finnes skrifvet är af Gjörwells hand.) -"
+}

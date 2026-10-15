@@ -1,0 +1,16 @@
+{
+ "id": "08-0283",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![title](18,143,555,220) [Commissar]\n\n![text](40,260,962,434) Carl XI:s Instruction hvarefter Herrar C- sig vid utskrifningen rätta skola, utg.1683. - Fol. Afskrift.\n\n![text](181,457,611,527) = Engestr. B.IX.1.69."
+}

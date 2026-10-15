@@ -1,0 +1,16 @@
+{
+ "id": "31-0113",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](164,254,472,314) Mellösa socken.\n\n![text](164,364,816,431) Se: Lilla Mellösa. (Söderm.län).\n\n![text](164,479,470,540) Mellösa socken.\n\n![text](162,587,795,657) Se: Stora Mellösa (Örebro län)."
+}

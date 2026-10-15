@@ -1,0 +1,16 @@
+{
+ "id": "05-0666",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/666",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](29,199,383,266) B o n d e, Gustaf\n\n![text](27,309,992,442) Grefwe Gustaf Bondes skrift [om hans återinträ- dande i rådet], 18 nov. 1746.\n\n![text](170,487,699,557) Engestr. B.IV.1.8.(nr 64)."
+}

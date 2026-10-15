@@ -1,0 +1,16 @@
+{
+ "id": "07-0493",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/493",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](811,27,962,101) B. 393.\n\n![text](38,164,855,234) Ceder schiöld, Fredrik Johan\n\n![text](40,280,735,347) Collegium i Enskilda naturrätten."
+}

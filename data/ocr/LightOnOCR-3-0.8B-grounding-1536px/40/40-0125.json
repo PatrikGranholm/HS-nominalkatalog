@@ -1,0 +1,16 @@
+{
+ "id": "40-0125",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](57,107,968,237) [S a l m i n e n, Sally Alma Ingeborg (1906- förf.)]\n\n![text](53,393,728,511) E k, Emy, Excerpter och anteckningar i: L 147:130"
+}

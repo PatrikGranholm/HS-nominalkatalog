@@ -1,0 +1,16 @@
+{
+ "id": "09-0603",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,131,964,252) D e l a G a r d i e, Adam Carl (1664-1721) generellöljtnant, landshövd.\n\n![text](37,300,931,371) Resepass för ryske köpmannen Hindrich Rust, 1718\n\n![text](93,417,390,474) i: Autografsaml."
+}

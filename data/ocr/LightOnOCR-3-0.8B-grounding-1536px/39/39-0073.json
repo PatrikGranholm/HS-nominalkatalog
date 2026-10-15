@@ -1,0 +1,16 @@
+{
+ "id": "39-0073",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](683,31,994,92) Acc.-nr 1984/104\n\n![text](12,147,793,271) Rudelius, Nicolaus Petri kyrkoherde i Östberga\n\n![text](11,322,977,501) Rudelii Genealogiska Samling. Kopia av original i Stifts- och landsbiblioteket i Linköping, sign. B 8:1"
+}

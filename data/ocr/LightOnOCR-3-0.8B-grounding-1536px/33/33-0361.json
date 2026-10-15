@@ -1,0 +1,16 @@
+{
+ "id": "33-0361",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](800,81,948,152) Vo. 27.\n\n![title](29,248,587,317) N. S. Sällskapet\n\n![text](30,362,990,709) Kallelse till medlemskap av den M.M. och M. Senaten i det V.V. och V. Sällskapet N.S. ställd till Sigfrid Wieselgren och undertecknad av ordensgeneralen Philip Leman, sekreteraren A.V. Ljungman och vice presidenten Pontus Wikner. 1 bl. tv.fol. i kartonband."
+}

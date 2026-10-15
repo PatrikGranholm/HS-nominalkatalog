@@ -1,0 +1,16 @@
+{
+ "id": "44-0250",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](849,56,974,124) F d 6d\n\n![text](57,137,819,207) S ti e r n h i e l m, Georg (1598-1672)\n\n![text](56,250,487,317) Astrologica (ryggtitel)\n\n![text](56,310,818,376) Nativitates (Georgii Stiernhielmi et al.)\n\n![page_number](707,806,877,882) 44 248"
+}

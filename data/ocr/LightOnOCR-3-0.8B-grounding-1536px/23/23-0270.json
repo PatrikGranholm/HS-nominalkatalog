@@ -1,0 +1,16 @@
+{
+ "id": "23-0270",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](64,192,824,260) K e y , Ellen Karolina Sofia (1849-1926)\n\n![text](68,313,696,372) \"Rösta och rädda\", manuskript 1921\n\n![text](140,397,744,460) i Märta Lindqvists papper L 52:22"
+}

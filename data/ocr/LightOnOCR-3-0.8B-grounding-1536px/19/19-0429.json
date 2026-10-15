@@ -1,0 +1,16 @@
+{
+ "id": "19-0429",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![page_number](720,72,820,135) Vu 14\n\n![text](22,220,655,274) H e r b e r t le Duc de Danmartin\n\n![text](24,336,797,392) Folque de Candie. 1300-talet. 8:o. 118 bl.\n\n![text](24,564,392,630) Även MfH 261 (neg.)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0730",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,247,257,307) Sköfe\n\n![text](24,351,783,424) Läroverkskataloger 1870–80, spr.term.\n\n![text](89,471,988,588) i: Läroverkskataloger insända af rektorerna. I. 132."
+}

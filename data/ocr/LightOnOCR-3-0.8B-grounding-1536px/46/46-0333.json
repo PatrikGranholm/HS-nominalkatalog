@@ -1,0 +1,16 @@
+{
+ "id": "46-0333",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](742,34,988,109) i: I. a. 13.\n\n![text](27,250,605,314) S ä t h e r b e r g , Herman\n\n![text](25,363,969,549) Brev till Arvid Ahnfeldt ang. C.J.L. Almquist och hans försök att skaffa sig gift, dat. 28/6 1877.\n\n![page_number](707,801,879,879) LCC 9b"
+}

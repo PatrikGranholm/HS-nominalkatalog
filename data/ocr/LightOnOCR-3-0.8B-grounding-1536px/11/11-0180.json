@@ -1,0 +1,16 @@
+{
+ "id": "11-0180",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,47,940,114) U. 292.\n\n![text](42,166,877,234) Eggers, Jacob de (f.1704, d.1773).\n\n![text](42,279,983,522) Collection de cartes, plans et manuscrits militaires par Mr le Baron Jacob de Eggers, major general aux armes de S.M. le roi de Suède. - 1 Vol., 4:0."
+}

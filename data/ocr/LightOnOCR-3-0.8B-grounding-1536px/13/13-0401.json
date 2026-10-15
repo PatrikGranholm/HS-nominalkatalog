@@ -1,0 +1,16 @@
+{
+ "id": "13-0401",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](616,27,948,90) Kempesautograaf\n\n![text](45,272,861,346) F i e a n d t, Otto Carl von (1758–1825)\n\n![text](46,402,987,636) Situations-Charta öfver Trachten omkring Ny-slotts fästning. Recognoserad under kriget år 1788. Ritad af O.C.von Fieandt. Tv.8:o. 1 bl. 22 x 32,3 cm."
+}

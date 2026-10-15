@@ -1,0 +1,16 @@
+{
+ "id": "27-0439",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](694,66,848,132) Vp 11h:8\n\n![text](80,177,457,237) Lerner, Anders\n\n![text](79,340,788,414) Åsneprinsen. [Duplic. pjäshäfte.]"
+}

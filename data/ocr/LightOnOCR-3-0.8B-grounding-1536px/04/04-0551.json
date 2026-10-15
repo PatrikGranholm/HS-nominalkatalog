@@ -1,0 +1,16 @@
+{
+ "id": "04-0551",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/551",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](764,19,996,82) U 387:47:1-2\n\n![text](48,246,772,306) Bibliotekskongresser\n\n![list](48,386,1000,503)\n2. världskongressen för biblioteksväsen 1935. Madrid - Barcelona."
+}

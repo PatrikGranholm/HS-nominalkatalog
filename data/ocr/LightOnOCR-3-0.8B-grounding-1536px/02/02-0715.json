@@ -1,0 +1,16 @@
+{
+ "id": "02-0715",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/715",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](14,130,571,191) Aspenström, Werner\n\n![text](16,240,814,301) Dikter övers. till tyska av Nelly Sachs\n\n![text](79,357,570,412) i: NS 1970/107:11 Edfelt"
+}

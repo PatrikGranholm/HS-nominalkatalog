@@ -1,0 +1,16 @@
+{
+ "id": "32-0305",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](51,201,418,261) Narva, slaget vid\n\n![text](54,370,963,539) Die mit Gottes Hilfe, ... ehrhaltenen gross und preis wurdigen, Victorie bey Entsetzen der hart belagerten Stadt Narva. A:o 1700 d. 20 November.\n\n![text](274,587,637,657) I: V.s.33 a (nr 16)."
+}

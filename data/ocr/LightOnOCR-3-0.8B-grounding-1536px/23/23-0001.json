@@ -1,0 +1,16 @@
+{
+ "id": "23-0001",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.71,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](244,11,798,299) START\n\n![title](16,361,918,690) 23 Karla-KI"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0499",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](803,46,953,127) B. 171.\n\n![text](27,254,426,320) Landslagen\n\n![text](31,379,907,504) Kristoffers landslag. Skriven under 1500-t. Fragment."
+}

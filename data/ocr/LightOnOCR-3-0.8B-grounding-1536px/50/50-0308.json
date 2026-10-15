@@ -1,0 +1,16 @@
+{
+ "id": "50-0308",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,242,381,313) Werwing, J\n\n![text](25,344,990,427) Se: Lånehandlingar ... från 1670-1699. x. 429.\n\n![text](707,800,880,876) 307 05"
+}

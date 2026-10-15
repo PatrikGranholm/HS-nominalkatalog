@@ -1,0 +1,16 @@
+{
+ "id": "02-0915",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/915",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](37,209,762,289) Avskriftssamlingen\n\n![text](40,318,981,467) Därmed avses vanligen en i Riksarkivet befintlig samling kopieböcker."
+}

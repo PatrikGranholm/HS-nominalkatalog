@@ -1,0 +1,16 @@
+{
+ "id": "04-0576",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](705,6,950,75) A.987a (nr 24)\n\n![text](44,246,440,304) Bilberg, Johannes\n\n![text](42,412,985,540) Utlåtande till K. Maj:t ang. Nicolaus Tiblaeus 'Mysteria prophetica [1696].\n\n![text](46,592,504,655) [Annan avskrift i D.290:3.]"
+}

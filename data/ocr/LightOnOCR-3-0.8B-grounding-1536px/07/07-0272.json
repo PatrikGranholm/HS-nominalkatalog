@@ -1,0 +1,16 @@
+{
+ "id": "07-0272",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](63,116,988,185) [C a r l s u n d, Claës Rudolf, skeppsbyggmästare]\n\n![text](63,227,990,350) Carlsund, Anton Gustaf (1796-1834) major, fartygsbyggare\n\n![text](62,394,916,516) Borgensförbindelse för skeppsbyggmästare Claës Rudolf Carlsund 1832\n\n![text](120,574,416,631) i: Autografsaml."
+}

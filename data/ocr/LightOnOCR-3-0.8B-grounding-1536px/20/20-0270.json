@@ -1,0 +1,16 @@
+{
+ "id": "20-0270",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,241,486,309) Howitt, Margaret\n\n![text](53,354,959,481) Se: Bremer, Fr., Brev till Mary Howitt. 1846-1863.\n\n![text](424,472,624,539) i: L 2:30."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0445",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](714,27,922,101) * D. 1014.\n\n![text](41,179,738,251) Finska kriget 1788-90.\n\n![text](42,290,986,416) Handlingar rörande Finska kriget 1788-90. Samlade af Lektor E.G.Borg. Afskrifter."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "17-0190",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](207,211,337,279) Gävle.\n\n![text](207,322,476,394) F.h.5. avd.5.\n\n![text](208,437,376,509) F.1.9:5."
+}

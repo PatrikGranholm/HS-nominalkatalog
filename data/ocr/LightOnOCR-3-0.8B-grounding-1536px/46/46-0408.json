@@ -1,0 +1,16 @@
+{
+ "id": "46-0408",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,238,950,318) [S ö d e r g r e n , målare]\n\n![text](26,364,251,424) Notis om S.\n\n![text](88,476,983,600) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52.\n\n![text](709,796,881,877) 90b 9b"
+}

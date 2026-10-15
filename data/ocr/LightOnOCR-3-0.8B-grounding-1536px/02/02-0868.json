@@ -1,0 +1,16 @@
+{
+ "id": "02-0868",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/868",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](800,54,987,122) Vt.128:1.\n\n![text](46,232,662,295) Aurivillius, Samuel\n\n![text](48,346,988,411) Verser vid hans död 1767 af Bourdonnier.- 4:0."
+}

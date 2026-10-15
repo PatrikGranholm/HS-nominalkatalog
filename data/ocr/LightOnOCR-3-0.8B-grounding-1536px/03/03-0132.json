@@ -1,0 +1,16 @@
+{
+ "id": "03-0132",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](814,39,962,109) I.b. 4.\n\n![text](39,202,471,274) [ B a n é r , Johan ]\n\n![text](36,321,979,443) Salig general-lieutenant Johan Baneers Journal (1680-1720). - Afskr. Fol."
+}

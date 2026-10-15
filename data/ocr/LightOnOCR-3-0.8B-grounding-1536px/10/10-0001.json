@@ -1,0 +1,16 @@
+{
+ "id": "10-0001",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.2,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](26,31,812,707) START 10 Di-Dö"
+}

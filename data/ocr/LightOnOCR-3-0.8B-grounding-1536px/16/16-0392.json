@@ -1,0 +1,16 @@
+{
+ "id": "16-0392",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header_image](718,6,892,141) handwritten annotation \"Vf 108 b\"\n\n![text](66,272,707,344) Gulberg, Hjalmar Robert\n\n![text](66,387,885,457) Dösmask och lustgård. Manuskript, 1952."
+}

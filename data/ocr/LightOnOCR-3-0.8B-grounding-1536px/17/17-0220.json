@@ -1,0 +1,16 @@
+{
+ "id": "17-0220",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](812,24,981,103) I.g. 19.\n\n![text](41,144,959,384) [ G ö r t z , Georg Henric von Handlingar och skrifter rörande baron G- H- v. G- , dels tryckta, dels handskrifna.- 4:0."
+}

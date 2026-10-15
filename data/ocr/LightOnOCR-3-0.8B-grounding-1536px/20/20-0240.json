@@ -1,0 +1,16 @@
+{
+ "id": "20-0240",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/240",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](807,17,957,86) X. 604.\n\n![text](38,183,467,245) Horn, Joh. Bernh.\n\n![text](38,296,942,657) Synopsis Metallurgica eller kort men tydlig anledning till den högst nyttiga och nöje-samma edla Prober-konsten ... av tyskan försvenskat och till trycket befordrat af M. L[agerström]. Anno 1728. Synes vara över-sättarens hs. -"
+}

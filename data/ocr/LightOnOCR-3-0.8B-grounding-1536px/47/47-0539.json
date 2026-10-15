@@ -1,0 +1,16 @@
+{
+ "id": "47-0539",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](735,47,962,121) i: Vt. 128.\n\n![text](19,207,497,287) [T i l l æ u s , Johan]\n\n![text](20,327,816,393) Verser vid hans död 1750 af G. Tillæus.\n\n![page_number](703,803,875,876) 8CS 47"
+}

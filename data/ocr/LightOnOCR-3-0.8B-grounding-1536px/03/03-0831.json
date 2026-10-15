@@ -1,0 +1,16 @@
+{
+ "id": "03-0831",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/831",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](74,106,820,167) B e r c h, Fredric (1738-1802) kansliråd\n\n![text](76,213,637,275) \"Tekning af Rudolph Humelhielm\n\n![text](74,334,894,447) Se: Berch, Fredric, Brev till \"Wälborne Herr Cantzlie Råd ...\n\n![image](466,812,537,929) black circle with vertical white line"
+}

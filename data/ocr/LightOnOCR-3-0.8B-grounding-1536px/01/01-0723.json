@@ -1,0 +1,16 @@
+{
+ "id": "01-0723",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](83,127,806,244) A l m q u i s t, Johan Axel (1870–1950) arkiv-, biblioteksman\n\n![text](85,304,977,412) Samtida skrifter rör. Sveriges förhållanden till främmande makter\n\n![text](177,472,960,587) se: K l e m m i n g, G.E., Samling af sam- tida berättelser... U 22 a : 1–3"
+}

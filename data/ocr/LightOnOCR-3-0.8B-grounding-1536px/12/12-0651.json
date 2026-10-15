@@ -1,0 +1,16 @@
+{
+ "id": "12-0651",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/651",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](811,74,950,140) Vp 95 a\n\n![text](87,185,906,245) Ett minnesblad. Drame i 5 akter.\n\n![text](87,301,887,362) Egenh. manuskript m. rättelser och tillägg.\n\n![text](88,415,392,472) Se: Jolin, Johan"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0003",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](287,0,712,109) $\\text{Samma som föreg.}$\n\n![text](42,150,916,222) Graaner, Johan Adam, major, f.1782.\n\n![text](40,264,920,394) Major G-s sista bref till Generaladj. baron Björnstierna. - 4:o. Orig.\n\n![text](205,437,631,507) = Engestr. C.IV.1.39."
+}

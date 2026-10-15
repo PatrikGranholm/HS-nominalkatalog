@@ -1,0 +1,16 @@
+{
+ "id": "51-0413",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](159,199,770,274) Väckelsångs socken, Kronob.län.\n\n![text](157,309,325,384) F.1.9:4.\n\n![text](696,804,870,883) 51 412"
+}

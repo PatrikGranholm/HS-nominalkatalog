@@ -1,0 +1,16 @@
+{
+ "id": "07-0565",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,147,618,217) Cederström, Rudolf\n\n![text](39,258,917,387) 2 bref till Carl XIII, dat. Visby 1810 10/10, 1811 13/3.\n\n![text](202,421,633,487) = Engestr. Osign. 19."
+}

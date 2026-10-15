@@ -1,0 +1,16 @@
+{
+ "id": "17-0333",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,27,946,109) F.f. 8.\n\n![text](42,190,477,262) Hadorph, Johan\n\n![text](41,304,901,436) Anteckningar till Rimkrönikan m.m.,alfabetiskt ordnade.- Orig. 8:0."
+}

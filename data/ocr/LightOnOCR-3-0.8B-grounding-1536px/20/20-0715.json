@@ -1,0 +1,16 @@
+{
+ "id": "20-0715",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/715",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,108,411,172) Hög t i d s t a l\n\n![text](53,231,131,281) m.m.\n\n![text](107,337,848,457) Ahnlund, N., Excerpter och anteckningar. l portf.\n\n![text](677,446,834,511) L 69:186"
+}

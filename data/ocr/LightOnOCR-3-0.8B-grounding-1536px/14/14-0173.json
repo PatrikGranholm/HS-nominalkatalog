@@ -1,0 +1,16 @@
+{
+ "id": "14-0173",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](27,206,364,274) Fredrik I\n\n![text](26,316,977,448) Hans kongl. höghets bref [konungaförsäkran], 27 febr. 1720.\n\n![text](149,492,681,566) Engestr. B.IV.1.8.(nr 19)."
+}

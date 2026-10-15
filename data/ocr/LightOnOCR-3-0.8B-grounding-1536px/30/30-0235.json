@@ -1,0 +1,16 @@
+{
+ "id": "30-0235",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](742,54,898,130) B 737 c\n\n![title](48,254,323,316) Mandate\n\n![text](49,364,935,484) und Edicte von König Friedrich Wilhelm I in Preussen, 1713-1714. (5 st.) 1 hft. 4:0."
+}

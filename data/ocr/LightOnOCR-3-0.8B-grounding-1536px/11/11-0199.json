@@ -1,0 +1,16 @@
+{
+ "id": "11-0199",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](581,103,953,169) Vp 11d:1999/2000:3\n\n![text](190,257,520,327) Egner, Thorbjörn\n\n![text](187,374,927,611) Klas Klättermus och de andra djuren i Hackebackeskogen. Musik: Christian Hartman. Övers.: Ulf Peder Olrog & Håkan Norlén\n\n![text](184,666,922,784) Duplic. pjäsmanus, Stockholms Stads- teater"
+}

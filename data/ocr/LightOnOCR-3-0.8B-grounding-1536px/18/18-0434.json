@@ -1,0 +1,16 @@
+{
+ "id": "18-0434",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,169,240,237) Harpa\n\n![text](48,274,968,346) Se: Musikstycken satta för harpa.- = S. 185.\n\n![text](68,354,966,472) \": \" ,Samling av ...satta för harpa.- = S. 186.\n\n![text](68,483,968,541) \": \" för harpa.- = S. 187."
+}

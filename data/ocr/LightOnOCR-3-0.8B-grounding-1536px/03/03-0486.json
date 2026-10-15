@@ -1,0 +1,16 @@
+{
+ "id": "03-0486",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.38,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](48,172,627,242) Bellman, Carl Michael\n\n![text](50,287,420,351) Verser i afskrift.\n\n![text](170,346,977,467) i: Bleumer, J.G.: Vice-bok[!] uplagd åhr 1760.- Tv.-4:o. Vs.57\n\n![text](170,478,972,652) \": Witterhetsstycken, mest fr. midten o. sen.delen af 1700-t. - Afskr. 4:o. Vs.58.\n\n![text](170,647,971,827) \": \"Allehanda\". En samling visor... fr. 1764-1790, sammanskrifven af P.J. Hielm. 1-3. - 4:o. Vs.65:1-3."
+}

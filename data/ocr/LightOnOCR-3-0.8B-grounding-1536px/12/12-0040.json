@@ -1,0 +1,16 @@
+{
+ "id": "12-0040",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,136,900,244) E l f v i n g, Jean (1713-1790) överste, adlad Elfcrona\n\n![text](42,304,381,362) Se: Elfcrona, Jean"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0227",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](738,62,911,129) L 96:29:3\n\n![text](54,147,758,262) S i w e r t z, Per Sigfrid (1882-1970) författare\n\n![text](54,299,210,357) Essay om\n\n![text](53,404,873,467) Mauriac, François (1885-1970) fr. författare\n\n![text](54,526,354,579) Manusk. 72 blad"
+}

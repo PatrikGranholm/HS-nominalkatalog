@@ -1,0 +1,16 @@
+{
+ "id": "48-0150",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](22,242,999,431) Trädgårskötsel i Frankrike & Holland på 1600-t. Se: Hoffwenius, G., Iakttagelser ... X. 392.\n\n![text](705,809,875,884) 671 87"
+}

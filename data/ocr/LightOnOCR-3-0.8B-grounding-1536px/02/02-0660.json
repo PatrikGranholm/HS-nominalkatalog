@@ -1,0 +1,16 @@
+{
+ "id": "02-0660",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/660",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.62,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](81,113,992,224) A s c h l i n g, Carl Fredrik (1751-1820) konter- amiral, landshövding\n\n![text](83,287,237,348) Autograf\n\n![text](122,403,418,460) i: Autografsaml."
+}

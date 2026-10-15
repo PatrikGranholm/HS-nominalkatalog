@@ -1,0 +1,16 @@
+{
+ "id": "06-0986",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/986",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](51,114,463,185) [B å t h, borgmästare]\n\n![text](51,227,866,291) Colling, Lars Johan (1714-1786) prof. i jur.\n\n![text](51,344,908,461) Anhållan om en genealogisk underrättelse om en borgmästare Båth i Ystad 1632\n\n![text](108,519,404,574) i: Autografsaml."
+}

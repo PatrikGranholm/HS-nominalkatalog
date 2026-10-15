@@ -1,0 +1,16 @@
+{
+ "id": "03-0547",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,133,999,211) [Beneš, Edvard (1884-1948) Tj.-slov:s president]\n\n![text](42,319,973,494) Hagen, Ellen, Till Eduard Benesj. Adress med fr. övers. Stockholm, oktober 1938. [Hyllning för Eduard Benesj från svenskar]\n\n![text](172,606,345,664) i: L 87:8"
+}

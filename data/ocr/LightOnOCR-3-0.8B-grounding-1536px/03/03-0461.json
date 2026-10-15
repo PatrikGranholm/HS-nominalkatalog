@@ -1,0 +1,16 @@
+{
+ "id": "03-0461",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,234,618,301) Bellman, Carl Michael\n\n![text](44,347,920,471) Platz gemacht. [Övers. av Teresia Eurén, f. Eneroth].\n\n![text](248,464,922,530) i: Ellen Keys saml. 55:12: Eurén."
+}

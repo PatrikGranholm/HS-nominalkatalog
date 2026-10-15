@@ -1,0 +1,16 @@
+{
+ "id": "44-0498",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](28,103,606,168) Stockholm : Prästerskap\n\n![text](28,217,513,276) Se: Hildebrand, Bror Albin\n\n![page_number](735,801,907,874) 44 495"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0178",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](742,15,950,102) i: *D. 944.\n\n![text](25,248,784,437) Plomgren, A von Ödmukt memorial 12 febr. 1761. 5 bl."
+}

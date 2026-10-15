@@ -1,0 +1,16 @@
+{
+ "id": "09-0363",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](27,234,342,306) [D a l s l a n d]\n\n![text](25,384,999,447) Se: Collijn, I., Isak Collijns efterlämnade papper...\n\n![text](777,554,934,620) U 387:33"
+}

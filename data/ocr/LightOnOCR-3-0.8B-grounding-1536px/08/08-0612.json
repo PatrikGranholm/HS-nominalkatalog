@@ -1,0 +1,16 @@
+{
+ "id": "08-0612",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.12,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](50,169,762,247) [C r u u s ,Gustaf Jesper (1702-27)\n\n![text](46,286,970,409) Personalier öfver G- J- C- , den siste af sin ätt. Renskrift. - Fol.\n\n![text](166,456,638,523) = Rålamb. Fol., nr.158."
+}

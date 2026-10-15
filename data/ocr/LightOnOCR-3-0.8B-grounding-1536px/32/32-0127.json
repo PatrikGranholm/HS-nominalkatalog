@@ -1,0 +1,16 @@
+{
+ "id": "32-0127",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](40,109,325,169) M y n t f y n d\n\n![text](43,219,411,277) i och vid Stockholm.\n\n![text](42,337,500,399) Ahnlund, Nils, excerpter.\n\n![text](96,450,285,513) i: L 69:44"
+}

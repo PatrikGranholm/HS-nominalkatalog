@@ -1,0 +1,16 @@
+{
+ "id": "16-0498",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/498",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](24,212,566,289) Gustav II Adolf\n\n![text](25,327,996,524) Konung Gustaf Adolps tahl och valediction, som han själv hölt till samtliga ständer på riksdagen åhr 1630.\n\n![text](211,554,742,634) Engestr. B.IV.1.7.(nr 33)."
+}

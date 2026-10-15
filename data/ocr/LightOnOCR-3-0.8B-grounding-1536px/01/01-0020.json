@@ -1,13 +1,16 @@
 {
  "id": "01-0020",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/20",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 20.99,
+ "temperature": 0.0,
+ "seconds": 4.19,
  "image_size": [
   1536,
   904
  ],
- "text": "![text](77,116,992,237) Abrahamsson, Petter (1668-1741) häradshövding\n\n![text](79,292,999,584) Stämning å \"hustru Marreta Mattsdåtter... så och des dätter pijgan Ingeborg Johansdåtter\" till ting i Åkarps skeppslag 1708. - Fragment av ytterligare två rättegångshandlingar efter 1712 och efter 1714.\n\n![text](137,644,433,699) i: Autografsaml."
+ "text": "![text](77,116,992,238) Abrahamsson, Petter (1668-1741) häradshövding\n\n![text](79,290,999,583) Stämning å \"hustru Marreta Mattsdätter... så och des dätter pijgan Ingeborg Johansdätter\" till ting i Åkarps skeppslag 1708. - Fragment av ytterligare två rättegångshandlingar efter 1712 och efter 1714.\n\n![text](137,644,433,698) i: Autografsaml."
 }

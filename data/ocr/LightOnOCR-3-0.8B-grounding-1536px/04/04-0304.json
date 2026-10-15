@@ -1,0 +1,16 @@
+{
+ "id": "04-0304",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](35,207,596,281) Bergskollegium\n\n![text](38,317,979,501) Se: Register öfwer allahanda måhl och ärender, så uti justitien som oekonomien wid bergwärken ... 4:0. B.517 b."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0047",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](26,254,303,317) Pietism\n\n![text](27,354,644,433) Dissertatio de pietistis. 4:o.\n\n![text](151,474,519,548) Engestr. B.X.1.87."
+}

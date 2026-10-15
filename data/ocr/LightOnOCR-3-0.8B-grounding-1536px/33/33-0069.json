@@ -1,0 +1,16 @@
+{
+ "id": "33-0069",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,254,527,321) Nordenberg, B\n\n![text](29,368,968,433) 2 st. handteckningar i Konstnärgillets album.\n\n![text](90,451,988,521) Se: Stockholm: Konstnärgillet. S. 49."
+}

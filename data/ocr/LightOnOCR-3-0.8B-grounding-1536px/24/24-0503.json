@@ -1,0 +1,16 @@
+{
+ "id": "24-0503",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](88,111,520,166) Kristinehamn\n\n![text](89,219,922,333) Adlersparre, Carl August (1810-1862), löjtn., skriftställare\n\n![text](90,394,644,451) Christinehamns nya kyrka. 2 s.\n\n![text](146,510,440,563) i: Autografsaml.\n\n![image](463,824,535,942) black circle with vertical white line"
+}

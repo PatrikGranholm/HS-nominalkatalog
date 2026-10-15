@@ -1,0 +1,16 @@
+{
+ "id": "48-0730",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](20,244,256,318) U t t h o g\n\n![text](22,355,942,484) aff thet 30:de åhrs varande Thyske kriigh ... (Afskr. eft. tryck).\n\n![text](205,527,572,598) Engestr. B.I.2.16.\n\n![page_number](701,804,874,879) 622 8b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0452",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](54,71,464,151) [K l a s s o n, Jakob]\n\n![text](53,193,425,257) Jakob Klassons resa.\n\n![text](51,306,514,375) Ahnlund, Nils, excerpter.\n\n![text](107,419,314,484) i: L 69:125"
+}

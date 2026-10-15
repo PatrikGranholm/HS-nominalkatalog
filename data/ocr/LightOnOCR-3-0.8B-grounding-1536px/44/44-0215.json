@@ -1,0 +1,16 @@
+{
+ "id": "44-0215",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,247,985,371) Stigzius, Laurentius, ärkebiskop, f.1598, d.1676.\n\n![text](29,366,844,487) Se: Boeclerus, J.H., Epistolee ad L- S-. Engestr. C.IV.1.36.\n\n![text](707,801,879,879) $\\mathcal{E}LZ \\quad bb$"
+}

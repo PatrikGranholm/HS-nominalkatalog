@@ -1,0 +1,16 @@
+{
+ "id": "05-0205",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](112,148,324,207) Byrsta\n\n![text](114,262,932,432) Se: Furubom, Samuel, Räkning på reparationer vid husesyn i Byrsta, som bebos av Pär Johansson med fader, 1672\n\n![text](261,521,556,574) i: Autografsaml."
+}

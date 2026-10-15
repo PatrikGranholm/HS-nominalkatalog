@@ -1,0 +1,16 @@
+{
+ "id": "39-0140",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,250,426,314) Runius, Johan\n\n![text](29,359,909,431) Räkning emellan J. R. ... och emellan N. N.\n\n![text](114,471,969,540) i: Vitterhetsstycken. M.S. Vs. 128."
+}

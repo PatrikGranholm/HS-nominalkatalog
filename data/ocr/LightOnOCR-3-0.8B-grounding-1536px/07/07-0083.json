@@ -1,0 +1,16 @@
+{
+ "id": "07-0083",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](22,164,312,237) [Canton]\n\n![text](39,280,837,406) Se: De Frese, S.U.: Utdrag af journalen. - M. 278."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0700",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](39,187,416,254) Asl a c , Conrad\n\n![text](38,297,981,474) Se: Chronologia danica, inchoata a Nic.Petraeo deducta per Contr.Aslacum, cont.Olao Wormio. i: K.3."
+}

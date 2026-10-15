@@ -1,0 +1,16 @@
+{
+ "id": "15-0399",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,125,864,222) [G e r é n, Cathrina f. Ramgren (1775- )]\n\n![text](44,244,914,371) Dahlgren, Carl Fredrik (1791-1844) kommihister, förf.\n\n![text](44,412,999,543) Anhållan om resepass för kyrkoherdeänkan Cathrina Gerén, 1825\n\n![text](103,598,399,655) i: Autografsaml.\n\n![image](468,811,540,936) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0416",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](24,198,546,284) [Karl X Gustav]\n\n![text](27,318,962,448) Se: Ehrensteen, E., Vita regis Caroli Gustavi. i: Engestr. B.I.2.24.(nr 39)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0146",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](679,33,871,102) M 171 a 39\n\n![text](88,142,851,261) Dahlgren, Erik Wilhelm (1848-1934) riksbibli:ie\n\n![text](91,321,831,383) Anteckningar ur Riksregistratur 1628 ff."
+}

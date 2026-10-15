@@ -1,0 +1,16 @@
+{
+ "id": "01-0837",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/837",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](703,46,885,112) i: Vo.49.\n\n![text](46,209,807,279) A m i t i é et C o n f i d e n c e\n\n![text](46,322,890,447) Sällskapet pour l'A - et C- . Matrikel 1780-85. 1 bl. Fol."
+}

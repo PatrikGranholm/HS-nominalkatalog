@@ -1,0 +1,16 @@
+{
+ "id": "20-0408",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](34,114,283,175) H u p p, Otto\n\n![text](36,218,816,342) Se: Wappenbuch, Stuttgarter. 1430-1446. i: Arvid Berghmans heraldiska samling.\n\n![text](792,390,897,458) Y 107"
+}

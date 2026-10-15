@@ -1,0 +1,16 @@
+{
+ "id": "21-0720",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,192,787,271) [ Joseph on , Ludvig Oskar ]\n\n![text](50,311,985,441) Se: Protokoll vid möten d. 25 jan. och 2 febr. 1889 ... = T. 24."
+}

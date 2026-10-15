@@ -1,0 +1,16 @@
+{
+ "id": "18-0226",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,157,761,227) Hammarsedsordning\n\n![text](40,274,653,396) 1649. - = Rålamb, 4:o., nr.163."
+}

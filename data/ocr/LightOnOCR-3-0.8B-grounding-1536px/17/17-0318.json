@@ -1,0 +1,16 @@
+{
+ "id": "17-0318",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/318",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](214,235,744,306) Hablingbo socken, Gotl.län.\n\n![text](211,341,498,418) F.h.8. avd.43."
+}

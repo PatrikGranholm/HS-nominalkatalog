@@ -1,0 +1,16 @@
+{
+ "id": "01-0328",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.73,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](24,211,725,294) [Adolf Johan, pfalzgreve]\n\n![text](25,338,999,587) Remonstration till hertig Adolps durchleuchtig- het hwij hans durchleuchtighet icke kan qualifi- ceras att agera k. marsch., 25 maj 1664. Ex To- mo 36 Troiliano in Bibl. R.\n\n![text](168,622,676,698) Engestr. B.II.1.1.(nr 9)."
+}

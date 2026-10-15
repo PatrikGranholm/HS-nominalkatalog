@@ -1,0 +1,16 @@
+{
+ "id": "44-0014",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](779,22,946,113) $^{\\times}$ D. 177.\n\n![text](25,247,625,318) Statshandlingar\n\n![text](27,367,920,488) Svenska statshandlingar och resolutioner ... 1625–1667. Afskr. Fol.\n\n![text](687,806,857,894) $\\mathcal{E}10 \\quad 44$"
+}

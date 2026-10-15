@@ -1,0 +1,16 @@
+{
+ "id": "27-0053",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.39,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](737,19,872,81) L 87:30\n\n![text](37,133,742,249) Larsson, Sture Herbert (1889-civ.-ingenjör, organist\n\n![text](36,337,999,562) Horn-Wittenbergska gravkoret i Badelunda kyrka, Västmanland. Avhandling till förmån för: \"Horn-Wittenbergska kistornas restaureringsfond\". Badelunda pr Västerås den 10 december 1938"
+}

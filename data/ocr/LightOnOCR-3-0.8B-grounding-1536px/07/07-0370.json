@@ -1,0 +1,16 @@
+{
+ "id": "07-0370",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](498,54,807,119) Vp11e:1997/98:5\n\n![text](87,167,905,232) $\\checkmark$ C e c h o v, Anton (1860-1904) ry. förf.\n\n![text](88,284,966,461) MÅSEN. Bearb.: Joakim Groth efter Staffan Skotts översättning. Pjäshäfte (duplic.) Stockholms Stadsteater.\n\n![text](88,517,435,574) Se realkatalogen!"
+}

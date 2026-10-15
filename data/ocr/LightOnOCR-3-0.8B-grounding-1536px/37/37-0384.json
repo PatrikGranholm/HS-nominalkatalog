@@ -1,0 +1,16 @@
+{
+ "id": "37-0384",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](679,25,926,109) i: V.s. 143.\n\n![text](27,251,362,322) Regnér, G\n\n![text](28,364,882,434) Ode öfwer tornér-spelet i Swerige år 1777."
+}

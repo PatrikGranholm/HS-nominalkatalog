@@ -1,0 +1,16 @@
+{
+ "id": "13-0209",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,11,981,90) * A. 970.\n\n![text](39,184,348,252) Fant, E. M.\n\n![text](39,301,903,427) De apostatis Svecanis. Disp.1791. Tr. med handskr.-tillägg. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0023",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](28,247,444,311) Rhodin, Anders\n\n![text](29,350,620,424) Om menedis straff, 2 bl. 4:o.\n\n![text](112,474,966,592) i: Samf:s Pro fide et christianismo arkiv, 18:4:28."
+}

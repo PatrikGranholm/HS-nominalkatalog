@@ -1,0 +1,16 @@
+{
+ "id": "06-0059",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](729,44,896,162) Vp. 123, 124.\n\n![text](38,181,472,241) Brah m , Moriz von\n\n![text](39,288,975,411) Gustaf Ericsson Wasa. Sångspel. Stockholm 1772. - Fol. 38 bl. (G'III:s hd-bibl.nr 126).\n\n![text](39,433,939,610) — En opera heroique i tre acter. (Endast 1:a akten; annan öfvers. än föreg.) - 4:0. 18 bl. Renskr."
+}

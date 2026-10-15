@@ -1,0 +1,16 @@
+{
+ "id": "06-0101",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](738,51,925,128) i: Vp. 8.\n\n![text](44,184,757,264) \"Brandskattningen\".\n\n![text](41,301,983,481) Komedi i en akt af Kotzebue (originalets titel Die Brandschatzung). Spelad på Nya Kom.Theatern okt.1813.\n\n![text](162,481,984,664) i: Samling af teaterstycken. - 1 Vol. Fol. Blått pappbd med brun skinnrygg."
+}

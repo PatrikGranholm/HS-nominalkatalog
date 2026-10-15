@@ -1,0 +1,16 @@
+{
+ "id": "09-0268",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/268",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](44,106,662,167) DʹA l b e d y h l l, Gustaf Ernst\n\n![text](44,209,920,269) Resepass för Catharina Jonasdotter Florens 1709\n\n![text](101,326,398,381) i: Autografsaml."
+}

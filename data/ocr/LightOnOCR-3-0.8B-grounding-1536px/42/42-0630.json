@@ -1,0 +1,16 @@
+{
+ "id": "42-0630",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](35,162,842,234) Skydds-syskonförbund\n\n![text](37,279,961,400) Se: Forsell, C.G. af, Brev rörande skyddssyskonförbund ... Ep. F. 5 a"
+}

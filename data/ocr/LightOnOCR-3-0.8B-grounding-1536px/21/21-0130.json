@@ -1,0 +1,16 @@
+{
+ "id": "21-0130",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,175,580,244) Innocentius IV.\n\n![text](66,287,954,418) Se: Bulla, utfärdad av påven Innocentius IV i Lyon den 15 maj år 1247.- = A. 247."
+}

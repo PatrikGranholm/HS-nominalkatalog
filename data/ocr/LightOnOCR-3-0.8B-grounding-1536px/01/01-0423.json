@@ -1,0 +1,16 @@
+{
+ "id": "01-0423",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](35,132,962,247) Ahlberg, Daniel (1761-1828) överståhållare, landshövding, adlad Edelcreutz\n\n![text](37,306,447,364) Se: Edelcreutz, Daniel"
+}

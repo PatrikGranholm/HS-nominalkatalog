@@ -1,0 +1,16 @@
+{
+ "id": "20-0077",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,191,271,267) [ Holm ]\n\n![text](40,311,986,491) Se: Fredholm, J.H.G.: Genealogiska anteckningar om släkten Fredholm o. de m.densamma befryndade släkterna. - = H.f. 3."
+}

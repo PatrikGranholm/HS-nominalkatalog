@@ -1,0 +1,16 @@
+{
+ "id": "07-0540",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](51,141,961,306) C e d e r s t r ö m, Gustaf Albrecht Bror (1780-1877) generallöjtnant, statsråd\n\n![text](51,363,722,422) Intyg för drängen Ola Andersson 1824\n\n![text](107,480,403,535) i: Autografsaml."
+}

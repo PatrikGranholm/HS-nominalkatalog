@@ -1,0 +1,16 @@
+{
+ "id": "01-0537",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/537",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](716,52,881,118) i: Vu 1.\n\n![title](46,215,627,284) Albertus Magnus\n\n![text](47,331,930,681) Utdrag ur Albertus Magnus och andra anteckningar om sensationes etc : Albertus primo de generatione quid ad nos de dei miraculis ac de natura loguitur. Bl. 96-111 samt bl. 121 i Vu 1 ( hs från medlet och senare hälften av 1400-talet.)"
+}

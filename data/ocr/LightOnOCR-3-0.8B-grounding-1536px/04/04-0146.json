@@ -1,0 +1,16 @@
+{
+ "id": "04-0146",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](54,132,966,242) B e r g i u s, Olof (Andersson)(1627-1692) kyrkoherde\n\n![text](54,299,633,364) Kvitto på emottagna pengar 1669\n\n![text](112,419,409,475) i: Autografsaml."
+}

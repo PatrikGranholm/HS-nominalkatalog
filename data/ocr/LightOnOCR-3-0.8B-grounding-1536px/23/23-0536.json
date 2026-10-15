@@ -1,0 +1,16 @@
+{
+ "id": "23-0536",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](768,52,925,128) X 807 a\n\n![text](53,244,977,318) K l i n g s p o r, Gerhard Justin (1829-1911)\n\n![text](53,361,961,541) Svenska örlogs-flottan från äldre till nuvarande tid. Med teckningar och urklipp i texten. Påbörjad nov.1853. 1 bd. 4:o."
+}

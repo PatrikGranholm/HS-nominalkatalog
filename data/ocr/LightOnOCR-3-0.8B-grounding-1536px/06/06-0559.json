@@ -1,0 +1,16 @@
+{
+ "id": "06-0559",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,171,677,244) B r o g r e n , [Per Axel] Erik\n\n![text](38,284,811,354) Advent. Dikter under vapenvilan. 1919.\n\n![text](181,401,690,468) i: Ellen Keys saml. 55:9."
+}

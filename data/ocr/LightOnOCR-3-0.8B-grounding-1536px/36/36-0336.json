@@ -1,0 +1,16 @@
+{
+ "id": "36-0336",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.47,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](22,252,301,322) Polyfem\n\n![text](26,361,600,431) Se: Askelöf, J.C.: Papper 1."
+}

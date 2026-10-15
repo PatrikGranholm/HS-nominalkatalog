@@ -1,0 +1,16 @@
+{
+ "id": "45-0527",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![list](11,209,590,279)\n+ [ Strindberg, August ]\n\n![text](54,384,703,446) Se: Ruhe, A., Besöket hos Strindberg.\n\n![text](53,496,788,557) I : Ruhe, A., Efterlämnade papper. V.f. 178 b.\n\n![page_number](705,801,877,880) 525 57"
+}

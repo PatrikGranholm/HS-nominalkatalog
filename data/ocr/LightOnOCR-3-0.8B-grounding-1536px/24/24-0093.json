@@ -1,0 +1,16 @@
+{
+ "id": "24-0093",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](748,23,887,92) L 55:63\n\n![text](42,162,437,229) K o c k, Karin (1891-\n\n![text+](857,164,956,233) prof.\n\n![text](42,280,999,401) Anförande i Canadas radio om Kerstin Hesselgren, 1948 (i: Kerstin Hesselgrens efterlämnade papper)"
+}

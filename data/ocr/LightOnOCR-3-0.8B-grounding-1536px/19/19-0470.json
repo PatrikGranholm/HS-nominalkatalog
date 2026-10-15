@@ -1,0 +1,16 @@
+{
+ "id": "19-0470",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](692,22,961,94) * B. 452:1-2.\n\n![text](40,199,537,264) Herrnberg, Anders\n\n![text](40,313,945,433) Professor Hernbergs privata föreläsningar om privile.domsäten i riket, vårt.1783.-"
+}

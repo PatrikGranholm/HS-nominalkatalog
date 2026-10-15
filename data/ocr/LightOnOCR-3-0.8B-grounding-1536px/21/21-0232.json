@@ -1,0 +1,16 @@
+{
+ "id": "21-0232",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,149,588,221) [I w a r s o n, Nils, matros]\n\n![text](47,267,959,388) Ehrenstolpe, Carl Henrik (1753-1825) överstelöjtnant, landshövding\n\n![text](48,444,846,500) Förpassning för matrosen Nils Iwarson, 1811\n\n![text](104,558,401,613) i: Autografsaml."
+}

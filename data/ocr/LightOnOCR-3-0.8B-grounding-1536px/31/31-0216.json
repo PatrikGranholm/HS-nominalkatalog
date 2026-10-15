@@ -1,0 +1,16 @@
+{
+ "id": "31-0216",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](759,17,934,108) *D. 343.\n\n![text](27,247,524,314) Messenius, Joh.\n\n![text](30,361,935,481) Series regum Sveciæ (på tyska). Von Adam bis auff die Sündlfluth."
+}

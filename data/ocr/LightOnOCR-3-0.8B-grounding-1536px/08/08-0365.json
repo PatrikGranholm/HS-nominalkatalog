@@ -1,0 +1,16 @@
+{
+ "id": "08-0365",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](770,39,956,106) i: S. 27.\n\n![text](40,155,269,224) Coypel\n\n![text](39,265,998,390) Réponse au present discours [=Oudry, J.B., Reflexions sur la manière d'étudier la couleur..]"
+}

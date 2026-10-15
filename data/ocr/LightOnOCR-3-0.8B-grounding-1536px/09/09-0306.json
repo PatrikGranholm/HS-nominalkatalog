@@ -1,0 +1,16 @@
+{
+ "id": "09-0306",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,137,896,242) D a l i n, Olof von (1708-1763) bibliotekarie, kansliråd, skald\n\n![text](44,299,900,418) \"War wälkommen från de döda. Fröken Ulla fagra ros...\" Egenh. dikt\n\n![text](101,477,398,532) i: Autografsaml."
+}

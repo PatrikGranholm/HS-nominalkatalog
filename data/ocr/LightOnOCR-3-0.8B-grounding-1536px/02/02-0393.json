@@ -1,0 +1,16 @@
+{
+ "id": "02-0393",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/393",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,29,898,95) X 741\n\n![text](54,112,875,234) Arfwedson, Charlotta, g. Mörner (1776-1862)\n\n![text](53,283,762,520) Charlotta Arfwedsons Ungdoms Öfningar. Första delen. 1790. Geometrie. [Andra delen. Aritmetik.] 1 vol. 4:o. Helmarokängband."
+}

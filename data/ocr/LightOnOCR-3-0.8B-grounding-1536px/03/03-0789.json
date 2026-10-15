@@ -1,0 +1,16 @@
+{
+ "id": "03-0789",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/789",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,111,840,224) Benzestierna, Nils (1686-1737) kapten\n\n![text](44,274,750,341) Intyg för löjtnanten Daniel Green 1724\n\n![text](100,392,394,447) i: Autografsaml."
+}

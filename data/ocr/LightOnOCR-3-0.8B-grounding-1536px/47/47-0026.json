@@ -1,0 +1,16 @@
+{
+ "id": "47-0026",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](37,79,546,146) Tegelslagerier\n\n![text](39,190,170,252) 1660-t.\n\n![text](38,306,500,370) Ahnlund, Nils, excerpter.\n\n![text](93,421,283,483) i: L 69:48\n\n![page_number](700,806,870,884) 520 47"
+}

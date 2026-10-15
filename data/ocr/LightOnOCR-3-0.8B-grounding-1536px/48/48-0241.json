@@ -1,0 +1,16 @@
+{
+ "id": "48-0241",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,244,664,312) Turkiska dräkter\n\n![text](150,354,618,428) i: Rålamb. 8:o. N:o 10.\n\n![page_number](701,803,872,883) 48 240"
+}

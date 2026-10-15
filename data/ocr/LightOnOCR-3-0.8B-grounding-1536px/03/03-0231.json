@@ -1,0 +1,16 @@
+{
+ "id": "03-0231",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](35,235,577,303) Barnekow, K C\n\n![text](38,350,570,418) Bref på vers 1801. - Orig.\n\n![text](181,412,999,533) i: Miscellanea af poesie o. andra roliga skrifter. - Fol.\n\n![text](281,528,773,591) = Rålamb.s. nr.187, Fol."
+}

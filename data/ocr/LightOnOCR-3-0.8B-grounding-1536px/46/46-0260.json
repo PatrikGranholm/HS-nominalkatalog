@@ -1,0 +1,16 @@
+{
+ "id": "46-0260",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](606,53,957,117) Vp 11e:1999/00:17\n\n![text](89,154,893,342) S y n g e , John Millington (1871-1909) HJÄLTEN PÅ DEN GRÖNA ÖN. Övers.: Bengt Anderberg\n\n![text](88,441,990,566) Pjäshäfte (duplic.), Stockholms Stadsteater. Se även Realkatalogen\n\n![text](698,800,870,880) 852 9b"
+}

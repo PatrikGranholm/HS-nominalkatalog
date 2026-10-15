@@ -1,0 +1,16 @@
+{
+ "id": "06-0333",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](757,45,903,113) Vf. 54.\n\n![text](46,155,819,224) Bremer, Fredrika (1801-65), Förf.\n\n![text](46,260,863,394) Årsta Dagblad. Nr 1, Måndagen d. 2 April 1827. - 1 bd. 4:0."
+}

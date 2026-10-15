@@ -1,0 +1,16 @@
+{
+ "id": "05-0025",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](24,224,381,292) Bielke, Nils\n\n![text](26,331,970,518) Överenskommelse ang. arvs- och sätesgårdar 30 sept. 1617 mellan Nils Bielke d.y. och Gabriel Gustafsson Oxenstierna.\n\n![text](129,556,659,637) Engestr. B.I.1.1. (nr 56)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0791",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/791",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,221,444,289) Buhre, Christina\n\n![text](109,333,725,401) Se: Hiulhammar, Chr., f. Buhre"
+}

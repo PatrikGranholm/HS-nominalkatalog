@@ -1,0 +1,16 @@
+{
+ "id": "23-0320",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/320",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](48,112,777,174) Key-Åberg, Sandro (1922-1991), förf.\n\n![text](48,284,798,342) Manuskript till *Nära är oss...*, 1 bl.\n\n![text](111,457,517,510) i: Acc. nr 2002/41:2"
+}

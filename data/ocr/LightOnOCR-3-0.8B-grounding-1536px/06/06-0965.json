@@ -1,0 +1,16 @@
+{
+ "id": "06-0965",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/965",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](601,86,903,151) Vp 11d:1981/82:4\n\n![text](100,197,587,372) B y s t r ö m, Margaretha & T e r n s t r ö m, Solveig\n\n![text](100,481,396,535) VI SES I BERLIN.\n\n![text](99,704,955,774) Pjäshäfte Dramaten spelåret 1981/82. [Duplic.]\n\n![image](466,812,538,930) black circular stamp with vertical gray line"
+}

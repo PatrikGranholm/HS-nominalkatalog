@@ -1,0 +1,16 @@
+{
+ "id": "16-0520",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](24,209,603,293) [Gustav II Adolf]\n\n![text](25,332,970,524) Se: Adler Salvius, J., Relation huru ... G- A- uti det dirschaueske slaget blef blesserad ... 1627. Engestr. B.IV.1.4.(nr 5)."
+}

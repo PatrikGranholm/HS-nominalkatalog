@@ -1,0 +1,16 @@
+{
+ "id": "14-0210",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](833,81,918,145) Va 2\n\n![text](72,184,764,321) [F r e d r i k, tysk-romersk kejsare] (1128-1190)\n\n![text](68,366,986,540) Historia Friderici imperatoris magni ... [tryck!] Se: Aristoteles, Aristotelis Ethicorum Libri X etc."
+}

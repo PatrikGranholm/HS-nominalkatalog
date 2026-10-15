@@ -1,0 +1,16 @@
+{
+ "id": "42-0597",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](781,19,931,104) B. 594.\n\n![text](25,247,383,316) Skrävasen\n\n![text](25,357,764,431) Dragare Skråån. – Från 1502 1. 1503."
+}

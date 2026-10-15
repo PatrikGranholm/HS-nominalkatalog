@@ -1,0 +1,16 @@
+{
+ "id": "02-0461",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](54,106,911,172) Armfelt, Carl Gustaf (1666-1736) general\n\n![text](53,217,855,331) Intyg för korpralen Hindrich Sperrings änka Maria Johansdotter 1720\n\n![text](111,392,407,446) i: Autografsaml."
+}

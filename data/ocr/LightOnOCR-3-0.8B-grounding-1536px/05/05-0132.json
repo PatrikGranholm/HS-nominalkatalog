@@ -1,0 +1,16 @@
+{
+ "id": "05-0132",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](740,64,946,130) Vt. 128:1.\n\n![text](48,179,457,247) Björk, Elias R.\n\n![text](48,294,866,417) Verser vid B:s bröllop med Sophia Iverus 1832. - 4:0."
+}

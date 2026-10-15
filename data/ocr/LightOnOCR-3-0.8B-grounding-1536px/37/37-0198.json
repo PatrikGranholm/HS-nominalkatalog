@@ -1,0 +1,16 @@
+{
+ "id": "37-0198",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,244,527,322) [R a m s t e n , Olivia]\n\n![text](28,366,988,494) Se: Josephson, L., Biografier öfver teaterfolk. I. 43."
+}

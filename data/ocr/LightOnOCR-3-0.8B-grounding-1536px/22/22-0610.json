@@ -1,0 +1,16 @@
+{
+ "id": "22-0610",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](49,116,920,244) [K a r l XV (Carl Ludvig Eugen (1826-1872) sv. konung]\n\n![text](46,289,937,406) Ekeblad, Karl Johan Gustafsson (1817- ) red., hästslaktare\n\n![text](46,462,607,530) Dédikation till konung Carl XV\n\n![text](101,577,399,639) i: Autografsaml."
+}

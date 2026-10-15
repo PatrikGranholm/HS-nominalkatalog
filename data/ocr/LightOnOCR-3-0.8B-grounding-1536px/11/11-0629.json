@@ -1,0 +1,16 @@
+{
+ "id": "11-0629",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](135,101,861,231) [ E k e l ö f, Bengt Gunnar (1907-1968) förf. ]\n\n![text](131,394,808,518) E k, Emy. Excerpter och anteckningar i: L 147:32"
+}

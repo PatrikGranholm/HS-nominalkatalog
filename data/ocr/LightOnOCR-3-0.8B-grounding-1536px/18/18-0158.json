@@ -1,0 +1,16 @@
+{
+ "id": "18-0158",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,227,443,297) Hammarin, Joh\n\n![text](27,341,677,409) Utdrag ur dalsländska domböcker.\n\n![text](67,451,377,527) i: D. 329:6:3 j"
+}

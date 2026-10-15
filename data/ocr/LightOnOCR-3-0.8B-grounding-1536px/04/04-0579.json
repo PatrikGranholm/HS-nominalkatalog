@@ -1,0 +1,16 @@
+{
+ "id": "04-0579",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/579",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](27,162,685,287) [Billberg, Joh., biskop]\n\n![text](42,313,331,377) Verser till B-\n\n![text](205,377,858,497) i: Hjärne, Betänkande om Paykulls guldmakeri.\n\n![text](546,488,696,561) I.p. 3."
+}

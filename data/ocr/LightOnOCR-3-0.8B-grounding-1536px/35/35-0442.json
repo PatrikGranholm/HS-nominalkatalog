@@ -1,0 +1,16 @@
+{
+ "id": "35-0442",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/442",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](55,79,944,207) [P e t r e j u s, Petrus (1570-1622) diplomat, historiker]\n\n![text](55,259,518,319) Ahnlund, Nils, excerpter.\n\n![text](111,371,318,433) i: L 69:130"
+}

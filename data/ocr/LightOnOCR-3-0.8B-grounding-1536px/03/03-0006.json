@@ -1,0 +1,16 @@
+{
+ "id": "03-0006",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](814,31,958,95) i: M.6.\n\n![text](36,198,855,325) Baazius, Johannes d.y. (1626-1681) Ärkebiskop.\n\n![text](37,372,961,556) De ratione temporum primae et secundae monarchiae.... - 4:0. Smnb. m. Collegium geographicum."
+}

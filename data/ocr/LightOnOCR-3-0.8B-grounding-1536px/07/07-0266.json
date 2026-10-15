@@ -1,0 +1,16 @@
+{
+ "id": "07-0266",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](846,28,941,111) T 39\n\n![text](14,200,977,444) Carlsten, Rune (f.1890), förste regissör Skådespelaren möter en roll. [Föredrag i ABF.] 1 vol. 4:o. [Maskinskrift.]"
+}

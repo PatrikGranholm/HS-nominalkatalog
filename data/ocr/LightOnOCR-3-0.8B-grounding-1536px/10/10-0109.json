@@ -1,0 +1,16 @@
+{
+ "id": "10-0109",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.89,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](750,10,981,82) Ep. D. 6 a.\n\n![text](39,174,554,240) Djurklou, Gabriel\n\n![text](40,290,961,524) Brev till Nils Silfverschöld, Klemming m.fl. angående förvärvet av den Djurklouska boksamlingen till K. Biblioteket. - Ett konv. Fol. Afskrifter."
+}

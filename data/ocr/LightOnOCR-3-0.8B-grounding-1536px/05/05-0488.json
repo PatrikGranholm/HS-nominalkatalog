@@ -1,0 +1,16 @@
+{
+ "id": "05-0488",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](44,154,870,235) Boévie, Carl Johan, bergsingeniör\n\n![text](46,274,988,400) Se: Föreläsningar, Diverse, i Philipstads Bergskola, 1849. - Fol.\n\n![text](672,394,825,461) X. 269."
+}

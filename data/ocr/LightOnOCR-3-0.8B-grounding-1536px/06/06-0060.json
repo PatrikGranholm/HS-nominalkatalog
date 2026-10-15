@@ -1,0 +1,16 @@
+{
+ "id": "06-0060",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,137,837,431) Brakel, Carl Adolf (1774-1861) kapten Intyg för löjtnant Carl Johan Ugglå 1847 i: Autografsaml."
+}

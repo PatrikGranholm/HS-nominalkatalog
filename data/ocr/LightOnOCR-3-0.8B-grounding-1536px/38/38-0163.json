@@ -1,0 +1,16 @@
+{
+ "id": "38-0163",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,235,526,317) Riksdagen 1734\n\n![text](27,357,992,490) Två skrifter angående riksdagens sammankallande 1734.\n\n![text](190,522,801,600) Engestr. B.IV.1.8.(N:o 44–45)."
+}

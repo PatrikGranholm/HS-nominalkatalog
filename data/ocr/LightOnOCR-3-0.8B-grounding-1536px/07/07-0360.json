@@ -1,0 +1,16 @@
+{
+ "id": "07-0360",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](790,27,996,92) i: L.26:6.\n\n![text](57,249,898,377) [C a v a l l i, Johan Gustaf] (1822-1888) apotekare\n\n![text](56,427,994,488) Strödda biografiska handlingar rörande J-G-C-."
+}

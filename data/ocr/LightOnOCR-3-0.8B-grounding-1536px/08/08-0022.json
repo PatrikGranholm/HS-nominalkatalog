@@ -1,0 +1,16 @@
+{
+ "id": "08-0022",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](48,146,898,229) Cirkusföreställningar\n\n![text](48,261,970,387) Se: Protokoll vid möten d.25 jan. och 2 febr. 1889. - T. 24."
+}

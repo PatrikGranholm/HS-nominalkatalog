@@ -1,0 +1,16 @@
+{
+ "id": "35-0302",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,248,669,427) Peringskiöld, Johan Gäddeholms herrskap. Orig.\n\n![text](92,474,969,601) i: Peringskiöld, J., Monum. Sveo-Goth. 2. 83-84. F. h. 2."
+}

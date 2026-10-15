@@ -1,0 +1,16 @@
+{
+ "id": "24-0430",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](779,19,948,98) xD. 681.\n\n![text](27,247,342,309) Kristina\n\n![text](27,364,964,482) Ouvrage de Loisir de Christine Reine de Suede. Afskrift."
+}

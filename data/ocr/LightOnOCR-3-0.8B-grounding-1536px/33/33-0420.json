@@ -1,0 +1,16 @@
+{
+ "id": "33-0420",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](781,74,972,151) A. 134 a.\n\n![text](29,242,588,313) Nydala kloster\n\n![text](27,352,970,481) Kopiebok (olim N.K.S. 1432, Khvn) 1 vol. fol. Skbd med metallbeslag."
+}

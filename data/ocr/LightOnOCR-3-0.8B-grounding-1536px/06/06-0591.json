@@ -1,0 +1,16 @@
+{
+ "id": "06-0591",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/591",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](751,64,935,124) i: B.920.\n\n![text](40,162,633,234) [B r o m e l l , Carl Magnus]\n\n![text](38,274,999,620) Reflexioner om swenska wexel coursen , till närmare uplysning af de vördsamme och oförgri- pelige anmärkningar, som blifvit författade vid Riksens ständers banco deputations finance pro- ject, ämnade at til Secrete Utskattet ingifvas. - 5 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0205",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](39,39,968,111) 3. L. 17:1-6\n\n![text](61,146,616,284) [Engelhardt, släkten] Handlingar...\n\n![list](111,318,816,516)\n6. Schmidt, Carl August af (1840-1902) skriftställare Dagbok omfattande åren 1859-1860"
+}

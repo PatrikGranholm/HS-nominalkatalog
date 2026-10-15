@@ -1,0 +1,16 @@
+{
+ "id": "23-0101",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](783,36,952,92) I s 68:2\n\n![text](7,144,320,200) Kassabok\n\n![list](7,254,927,430)\n1863. Strandberg, Fredrik Vilhelm (1793–1865) Kassabok 1863, 1 vol., 54 bl. & 1 löst bl. i ficka i bakpärmen.\n\n![footer](51,876,194,937) 1963/76"
+}

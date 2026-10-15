@@ -1,0 +1,16 @@
+{
+ "id": "20-0517",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](814,12,944,82) A. 98.\n\n![title](40,182,398,247) Hymnarium\n\n![text](39,293,981,534) Endast början av de olika hymnerna jämte kommentarier, därefter en serie hymner med noter. - Hs. från 1400-talet i utskrift av Peder Ambjörnsson. - Papp. 1 Vol. 8:0."
+}

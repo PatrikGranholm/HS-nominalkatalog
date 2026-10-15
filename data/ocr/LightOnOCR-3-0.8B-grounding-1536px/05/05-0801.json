@@ -1,0 +1,16 @@
+{
+ "id": "05-0801",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/801",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](38,182,233,249) Borås\n\n![text](40,297,797,361) Läroverkskataloger 1870-85, spr.term.\n\n![text](142,352,799,472) i: Läroverkskataloger insända af rektorerna.\n\n![text](569,464,718,526) I. 132."
+}

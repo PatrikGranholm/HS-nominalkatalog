@@ -1,0 +1,16 @@
+{
+ "id": "11-0029",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](594,42,898,111) Vp 11e:1980/81:3\n\n![text](38,155,620,227) E d b e r g , Ulla-Britt (1928- )\n\n![text](40,281,227,337) Besökaren.\n\n![text](40,384,968,454) Pjäshäfte Stadsteatern spelåret 1980/81. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0153",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,103,951,227) [S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor]\n\n![text](42,283,490,344) Papper rörande arvskifte\n\n![text](98,398,361,460) i: I s 11:4:44"
+}

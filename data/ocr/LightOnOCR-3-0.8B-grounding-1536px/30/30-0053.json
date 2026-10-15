@@ -1,0 +1,16 @@
+{
+ "id": "30-0053",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](51,58,922,196) [Magnus Henriksson ( -1161) konung]\n\n![text](50,238,586,299) Magnus Henriksson med bröder.\n\n![text](50,354,512,416) Ahnlund, Nils, excerpter.\n\n![text](105,466,314,527) i: L 69:128"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0277",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/277",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](825,11,979,102) J. b. 62c\n\n![text](11,240,964,360) Adlersparre, Carin Sophie, f. Leijonhufvud, & Leijonhufvud, Sigrid Amalia\n\n![text](12,414,962,529) Samlingar och anteckningar om Fredrika Bremer härrörande från olika personer ur hennes bekantskapskrets."
+}

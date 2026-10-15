@@ -1,0 +1,16 @@
+{
+ "id": "18-0098",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](51,242,364,306) Halmstad\n\n![text](52,361,631,418) H.allm.läroverkets bibliotek\n\n![text](116,477,996,594) Se: Läroverks- och landsbibliotek. Material o.förarbeten t.betänk. 1923.\n\n![text](785,585,974,658) U 87 b:3."
+}

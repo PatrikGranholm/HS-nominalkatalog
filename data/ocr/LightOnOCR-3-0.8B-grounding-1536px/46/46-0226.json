@@ -1,0 +1,16 @@
+{
+ "id": "46-0226",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](571,50,894,118) Vp 11e:1960/61:10\n\n![text](72,169,591,227) Swinarski, Artur M.\n\n![text](72,283,872,397) AKILLES OCH JUNGFRURNA. Komedi i tre akter. Övers.: Nils Åke Nilsson.\n\n![text](71,505,999,572) Pjäshäfte Stadsteatern spelåret 1960/61. [Duplic.]\n\n![page_number](705,800,877,872) 46 224"
+}

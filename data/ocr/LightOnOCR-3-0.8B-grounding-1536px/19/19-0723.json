@@ -1,0 +1,16 @@
+{
+ "id": "19-0723",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](159,181,714,262) Hjärtlanda socken, Jönk. län.\n\n![text](159,298,431,377) F.1.9:4 s.56."
+}

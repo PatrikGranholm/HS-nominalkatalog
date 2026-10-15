@@ -1,0 +1,16 @@
+{
+ "id": "09-0563",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](33,122,876,193) De Geer, Charles (1720-1778) hovmarskalk\n\n![text](35,234,670,302) Fragment av skrivelse, 1 st., 1763\n\n![text](90,354,388,411) i: Autografsaml."
+}

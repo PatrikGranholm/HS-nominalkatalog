@@ -1,0 +1,16 @@
+{
+ "id": "40-0441",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](24,250,296,314) Scheele\n\n![text](24,362,972,483) Se: Handlingar rörande släkterna Geringius och Scheele. 1 portf. fol. I. s. 2."
+}

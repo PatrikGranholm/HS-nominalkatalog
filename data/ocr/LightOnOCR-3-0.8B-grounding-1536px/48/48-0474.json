@@ -1,0 +1,16 @@
+{
+ "id": "48-0474",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](25,233,811,309) Ulrika Eleonora (berg)\n\n![text](29,355,975,534) Delinégation öfwer berget Ulrika Eleonora uti Westerbottens läns fierde fögderij ... Upprättad af Es.Hackzell.\n\n![text](112,584,972,707) i: Gyllengrijp, G., Berättelse om Westerbotten 1736. M. 138.\n\n![text](707,800,880,870) $\\mathcal{C}2b \\quad 8b$"
+}

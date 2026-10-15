@@ -1,0 +1,16 @@
+{
+ "id": "09-0075",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](757,38,929,98) L 41:88:3\n\n![text](19,146,760,265) Dahlgren, Anna (Alta) (1868-1908) fi. förf:a\n\n![text](19,324,981,383) Färd från Dickursby till Vasa samt ett novellutkast."
+}

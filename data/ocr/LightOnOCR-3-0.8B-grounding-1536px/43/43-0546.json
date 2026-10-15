@@ -1,0 +1,16 @@
+{
+ "id": "43-0546",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/546",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](24,38,71,107) 1.\n\n![title](25,222,424,285) Stamböcker\n\n![text](25,334,999,804) Se: Fabricius, J., Stambok 1638-47. I.f.1. \" : Helsingius, P.P., Stambok. 1581-83. I.h.15. \" : Humble, G.A., Album. 1696-99. I.h.35. \" : Sankius, Album tillhörande en S., studerade i Jena 1751,53. I. s. 1 b. \" : Törning, J., Album. 1645-55. I.t.26. \" : Wadström, C.B., Stambok och anteckningsbok I.v.1.\n\n![text](703,804,777,867) SbS Eb"
+}

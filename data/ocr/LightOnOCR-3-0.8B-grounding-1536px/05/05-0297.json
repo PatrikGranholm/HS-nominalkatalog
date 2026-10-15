@@ -1,0 +1,16 @@
+{
+ "id": "05-0297",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/297",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](50,148,924,212) B l a n c h e, August Theodor (1811-1868) förf.\n\n![text](50,261,946,431) Borgensförbindelse på kvitto för 1200 kr, som skall betalas till statens änke- och pupillkassa inom 12 mån.1867\n\n![text](107,490,403,544) i: Autografsaml."
+}

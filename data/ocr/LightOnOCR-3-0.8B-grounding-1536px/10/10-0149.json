@@ -1,0 +1,16 @@
+{
+ "id": "10-0149",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![title](42,169,455,251) [Domböcker]\n\n![text](42,287,979,460) Ur Smålands domböcker 1600-34. - i: Hylten-Cavallius, G.0.: Samlingar, Bd.2. Fol. = Vs. 7."
+}

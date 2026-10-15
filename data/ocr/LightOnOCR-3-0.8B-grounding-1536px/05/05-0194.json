@@ -1,0 +1,16 @@
+{
+ "id": "05-0194",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](72,114,896,220) Björnberg, Carl (1696-1775) general-löjtnant\n\n![text](73,271,950,393) Anhållan om resepass för betjänten Johan Hierpe 1738\n\n![text](132,451,426,506) i: Autografsaml."
+}

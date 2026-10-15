@@ -1,0 +1,16 @@
+{
+ "id": "04-0030",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](739,81,912,144) Vs 92:1-7\n\n![text](61,224,699,344) B e r g, Nils Svensson (1765- ) hovkamrer\n\n![text](62,401,955,574) Sånger och visor m.m. från omkring år 1800. Samlade och delvis afskr. af N.S-son B. - 7 vol. 4:0 & Fol.\n\n![text](751,567,887,640) 1909/15"
+}

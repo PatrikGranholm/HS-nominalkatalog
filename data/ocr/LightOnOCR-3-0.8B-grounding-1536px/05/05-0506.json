@@ -1,0 +1,16 @@
+{
+ "id": "05-0506",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/506",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,11,927,84) U. 61.\n\n![text](42,170,479,240) Bohlin, Abraham\n\n![text](46,284,999,418) Inventarie-katalog öfver A-B-s bokhandel 1842. - 1 Vol. Fol.\n\n![text](50,429,871,549) Svenska Bok- och Musikförläggare i början af 1830-talet. 12 bl. fol. i: U 61"
+}

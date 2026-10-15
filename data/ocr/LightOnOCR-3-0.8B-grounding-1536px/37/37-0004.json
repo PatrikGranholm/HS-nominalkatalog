@@ -1,0 +1,16 @@
+{
+ "id": "37-0004",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 9.18,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](809,51,972,131) A. 528.\n\n![title](28,141,428,202) Psalmboken\n\n![text](29,251,996,772) Then swenska psalmboken ... Uppå Kongl.Maj:ts nådigste befalning af thet wyrd. Predikoämbetet åhr 1693 med flit öfwersedel ... och åhr 1694 i Stockholm af tr. utgången ... Tr. interfol. ex. med ändringar och nytt handskr. titelbl.: Then Swänska Psalmboken ... 1695 öfwersedd och nödtorfteligen förbättrad\". Originalförsl. försett med underskr. av O.Svebilius, H.Spegel, P.Rudbeckius o. övriga biskopar."
+}

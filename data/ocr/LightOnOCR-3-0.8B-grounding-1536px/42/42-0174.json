@@ -1,0 +1,16 @@
+{
+ "id": "42-0174",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,22,944,106) $\\times$ D. 537.\n\n![text](28,252,559,314) Simonsson, Anders\n\n![text](27,364,985,722) Sann och rättmätig ordsak, hvarföre Kon. Johan III, Hertig Carl samt alle menige riksens råd och de förnämste ständer, endrachteligen hafva dömt K. Eric XIV, ifrån Sveriges krona och till lifstids fängelse. Actum Holmiæ d. 25 Jan. A:o 1589."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0087",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/87",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](837,42,968,120) K. 18.\n\n![text](46,150,474,227) Canutus, Bert.\n\n![text](42,264,924,352) De magnitudine danica Panegyricus. - 4:0."
+}

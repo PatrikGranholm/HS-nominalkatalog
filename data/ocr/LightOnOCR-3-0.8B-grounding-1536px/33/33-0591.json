@@ -1,0 +1,16 @@
+{
+ "id": "33-0591",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/591",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](207,204,535,267) Odensala socken.\n\n![text](207,321,370,378) Runsten.\n\n![text](206,427,616,501) F.b.18. sid.357-359."
+}

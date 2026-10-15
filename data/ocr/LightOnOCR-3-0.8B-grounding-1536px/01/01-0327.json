@@ -1,0 +1,16 @@
+{
+ "id": "01-0327",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](755,44,905,114) D. 654.\n\n![text](46,162,825,244) Adolph Johan, pfaltzgrefve\n\n![text](48,272,925,411) Räkenskaper efter Hertig Adolph Johans hofhållning. Fol."
+}

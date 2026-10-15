@@ -1,0 +1,16 @@
+{
+ "id": "17-0260",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,175,680,247) Göteborg : Amiralitetet\n\n![text](42,287,861,416) Koncept-Instructioner för Amiralitetet i Göteborg år 1737. - Fol.\n\n![text](183,462,592,529) = Engestr. B.IX.2.1."
+}

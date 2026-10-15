@@ -1,0 +1,16 @@
+{
+ "id": "37-0410",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](820,19,951,102) X. 88.\n\n![text](29,240,916,424) Reinaldus de Villanova Breviarium practice. Fol."
+}

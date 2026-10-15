@@ -1,0 +1,16 @@
+{
+ "id": "42-0066",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![title](164,201,329,264) Sigtuna.\n\n![text](162,317,961,497) Bytesbrev emellan Dominikaniske Clöster Kyrkien och staden Sigtuna. 1510.\n\n![text](161,542,506,610) F.b.6. sid.29-32."
+}

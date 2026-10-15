@@ -1,0 +1,16 @@
+{
+ "id": "31-0495",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](722,33,895,98) L 113:3:6\n\n![text](49,135,846,250) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](51,311,958,452) Våld. Skådespel i fyra akter. [Dat.:] 14 jan. - 6 mars 1933. [Omsl.:] Kopia 3. 83 bl. [Tr. 1933.]\n\n![text](51,463,941,579) Genomslagskopia med handskrivna ändringar. Blått papphäfte."
+}

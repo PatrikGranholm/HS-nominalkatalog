@@ -1,0 +1,16 @@
+{
+ "id": "10-0414",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](46,174,421,240) Duval, Gustaf\n\n![text](48,286,661,354) Reglemente för Falu hospital.-\n\n![text](190,399,618,464) = Rålamb. Fol., nr. 92."
+}

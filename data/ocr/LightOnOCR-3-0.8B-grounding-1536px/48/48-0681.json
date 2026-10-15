@@ -1,0 +1,16 @@
+{
+ "id": "48-0681",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/681",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](153,261,707,329) Urshults socken, Kronob.län.\n\n![text](151,364,320,443) F.1.9:4.\n\n![page_number](714,803,887,879) 089 87"
+}

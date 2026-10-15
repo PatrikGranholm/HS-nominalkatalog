@@ -1,0 +1,16 @@
+{
+ "id": "04-0675",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/675",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](61,103,569,164) Birgitta, den heliga\n\n![text](61,212,914,387) Regula Sancti Salvatoris (på italienska). - Relevationer om klosterregeln (på italienska). C:a 1500.\n\n![text](118,441,252,500) i: A 72\n\n![text](126,611,483,740) Även MfH 418 (neg.) \" 419 (pos.)"
+}

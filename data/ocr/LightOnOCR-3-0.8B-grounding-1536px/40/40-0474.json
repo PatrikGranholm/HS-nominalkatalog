@@ -1,0 +1,16 @@
+{
+ "id": "40-0474",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.7,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](835,25,962,101) U. 35.\n\n![title](26,250,644,312) Schefferus, Johannes\n\n![text](26,362,987,717) Svecia literata med anteckningar af Eric Benzelius d.y. Afskrift af J.A. Stechau, utförd på Gjörwells uppdrag och afslutad i Stockholm den 1 maj 1782. 4:o, hffr. bd., röd skinnrygg; på ryggen tryckt: \"Collectio C.C.G. Svecia literata. 1.\""
+}

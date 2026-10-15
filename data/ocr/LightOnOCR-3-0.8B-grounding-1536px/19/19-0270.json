@@ -1,0 +1,16 @@
+{
+ "id": "19-0270",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](192,132,801,279) Helgeandshusmissalet\n\n![text](146,317,448,434) = A 50a"
+}

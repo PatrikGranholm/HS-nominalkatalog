@@ -1,0 +1,16 @@
+{
+ "id": "31-0129",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](783,21,951,103) $^x$A. 999.\n\n![title](27,247,342,312) # Memorial\n\n![text](29,364,999,600) Capellanernas i Bohuslän underd. memorial om förbättrande av deras betryckta ställning, jämte ett däröver avgivet betänkande av Petr. Klefbeck."
+}

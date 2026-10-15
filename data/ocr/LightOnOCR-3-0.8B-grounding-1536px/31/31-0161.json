@@ -1,0 +1,16 @@
+{
+ "id": "31-0161",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,30,951,102) I. m. 18.\n\n![text](31,246,731,317) [M e n n a n d e r , Carl Fredrik]\n\n![text](30,364,968,486) Fredenheims anteckningar (i tidsföljd) till erkebiskop Mennanders biografi. 1 vol. folio."
+}

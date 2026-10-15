@@ -1,0 +1,16 @@
+{
+ "id": "52-0595",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/595",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](24,240,379,309) Österrike\n\n![text](25,356,983,534) Einrichtung der Studien in den kaiserl. königl. deutschen, böhmischen und hungarischen Erblan- den. Fol.\n\n![text](209,577,637,648) Engestr. C.XIII.1.40.\n\n![page_number](694,809,866,883) 565 75"
+}

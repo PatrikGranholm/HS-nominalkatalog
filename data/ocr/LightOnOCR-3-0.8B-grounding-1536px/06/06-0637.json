@@ -1,0 +1,16 @@
+{
+ "id": "06-0637",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/637",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,135,896,204) Browning, Elizabeth Barrett (1806-1861)\n\n![text](40,254,990,377) Sonetter från portugisiskan. Övers. av Birger Malmström.\n\n![text](191,427,748,494) i: L 41:55 (Malmström, Birger)"
+}

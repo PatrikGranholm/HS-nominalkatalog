@@ -1,0 +1,16 @@
+{
+ "id": "47-0017",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.59,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](681,19,970,109) $\\text{D. 518 - 523.}$\n\n![text](24,250,562,316) $\\text{T e g e l , Erik Jöransson}$\n\n![text](22,364,905,483) $\\text{Konung Eric den Fiortondes historie.}$\n\n$\\text{Flera exemplar delvis med avvikande titlar.}$\n\n![image](462,827,535,948) circular black stamp with vertical white line\n\n![text](701,806,874,881) $\\text{910 47}$"
+}

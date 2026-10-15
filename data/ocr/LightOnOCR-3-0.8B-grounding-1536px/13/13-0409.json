@@ -1,0 +1,16 @@
+{
+ "id": "13-0409",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](24,206,866,281) Filip af Sulzbach, pfalzgreve\n\n![text](24,311,909,452) K. m:t till F- af S- 8 dec. 1660 och dennes svar 17/27 jan. 1661.\n\n![text](109,487,659,565) Engestr. B.II.1.10.(nr 11)."
+}

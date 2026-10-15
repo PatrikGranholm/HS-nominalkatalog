@@ -1,0 +1,16 @@
+{
+ "id": "39-0430",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](785,17,953,101) $\\times$ D. 304.\n\n![text](5,252,422,318) R ö n b e c k , Jöns\n\n![text](5,359,999,496) Några anmärkningar om Helsingborg ... 1729. Afskr. m.fl. anteckningar rörande H-. 4:0 66 sid.\n\n![text](169,539,538,608) Engestr. B.IX.1.1.\n\n![text](194,661,361,718) Afskrift\n\n![text](70,709,972,831) Smnskr.m. Benzelius, E., Commentarii in historiam patriæ.\n\n![image](463,831,534,948) black circle with vertical white line"
+}

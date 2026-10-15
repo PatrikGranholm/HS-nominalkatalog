@@ -1,0 +1,16 @@
+{
+ "id": "18-0438",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.3,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](40,164,800,237) H a r s b y (Skönberga sn, Östergötland)\n\n![text](100,284,325,347) i: L 70:55:5"
+}

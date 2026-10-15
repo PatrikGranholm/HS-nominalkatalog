@@ -1,0 +1,16 @@
+{
+ "id": "12-0434",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,106,933,232) [Erik den helige ( -1160) svensk konung]\n\n![text](42,289,287,347) Minnesmärken?\n\n![text](42,404,510,466) Ahnlund, Nils, excerpter.\n\n![text](103,517,311,577) i: L 69:114"
+}

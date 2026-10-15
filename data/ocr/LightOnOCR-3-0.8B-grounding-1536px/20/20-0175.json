@@ -1,0 +1,16 @@
+{
+ "id": "20-0175",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,19,946,90) Vo. 19.\n\n![text](43,181,638,252) Hoppets ankare.\n\n![text](44,297,964,425) Lagar uti H- förbund underskrifne och gillade d. 5 Oct. 1823. - 10 s. Fol. Pb."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0133",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/133",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.23,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](770,36,919,94) L 33:12\n\n![text](21,139,877,199) Carlander, Carl Magnus (1837-1911)\n\n![text](21,242,999,590) Förteckning öfver en dyrbar och väl konditionerad svensk boksamling [C.M.Carlanders] ... som försäljes å Stockholms Bokauktionskammare onsd. den 27 april ... Sthlm 1892. 1 vol. 8:o Carlanders eget interfolierade ex. med priser o. köpare.\n\n![text](47,884,186,946) 1963/21"
+}

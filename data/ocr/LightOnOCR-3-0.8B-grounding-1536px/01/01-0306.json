@@ -1,0 +1,16 @@
+{
+ "id": "01-0306",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](85,138,979,254) Adlerwald, Carl Jakobsson Browall (1709-1788) brukspatron, bergsråd\n\n![text](86,306,961,427) \"Resolutio\" 1741 ang. nämndemannen Carl Ericks- son i Ekeby\n\n![text](142,483,438,537) i: Autografsaml."
+}

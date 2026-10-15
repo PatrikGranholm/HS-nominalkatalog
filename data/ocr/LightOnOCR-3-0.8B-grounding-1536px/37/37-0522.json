@@ -1,0 +1,16 @@
+{
+ "id": "37-0522",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](128,192,255,261) Reval.\n\n![text](129,304,927,375) Inskriptioner å gravstenar i domkyrkan.\n\n![text](128,415,518,484) F.b.6. sid.111-114."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0050",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](811,33,959,103) I.h. 4.\n\n![text](34,162,512,224) Hallencreutz\n\n![text](35,276,838,394) Biografiska handlingar rörande familjen Hallencreutz. - 1 Portf."
+}

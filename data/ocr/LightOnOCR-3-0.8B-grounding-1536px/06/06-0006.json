@@ -1,0 +1,16 @@
+{
+ "id": "06-0006",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](55,111,831,224) B r a d k e, Henrik Niklas von ( -1759) generellöljtnant\n\n![text](56,277,909,391) Anhållan om resepass för Elisabeth Silfver och hennes son Johan Andreas Silfver 1722\n\n![text](114,453,407,505) i: Autografsaml."
+}

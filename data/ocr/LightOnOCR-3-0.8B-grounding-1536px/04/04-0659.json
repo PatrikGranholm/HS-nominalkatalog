@@ -1,0 +1,16 @@
+{
+ "id": "04-0659",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/659",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,198,720,270) Birgerus Gregorii\n\n![text](38,367,955,436) Historia in solemnitatibus Sanctae Birgittae.\n\n![text](485,481,698,557) i A. 75 a."
+}

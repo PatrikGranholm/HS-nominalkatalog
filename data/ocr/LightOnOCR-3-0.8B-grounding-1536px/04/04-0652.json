@@ -1,0 +1,16 @@
+{
+ "id": "04-0652",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/652",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](39,173,475,247) Birger Jarl\n\n![text](42,287,571,352) Comedie ballet. [Utkastet]\n\n![text](142,352,450,412) Se: Gustaf III."
+}

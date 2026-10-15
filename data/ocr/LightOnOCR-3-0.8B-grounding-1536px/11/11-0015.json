@@ -1,0 +1,16 @@
+{
+ "id": "11-0015",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,142,900,214) E c k l e f f , C F af (avskrivare)\n\n![text](42,257,818,331) Se: Dygn; Ett helt dygn.- = Vr. 13.\n\n![text](63,341,818,414) \": Tusende och en dag.- = Vr. 40."
+}

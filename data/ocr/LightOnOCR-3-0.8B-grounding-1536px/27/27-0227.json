@@ -1,0 +1,16 @@
+{
+ "id": "27-0227",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,255,300,320) Leibniz\n\n![text](27,364,987,488) Se: Hiärne, U., Brev till L- trol. 1697. Avskr. av H. Wieselgren. Ep. H. 10."
+}

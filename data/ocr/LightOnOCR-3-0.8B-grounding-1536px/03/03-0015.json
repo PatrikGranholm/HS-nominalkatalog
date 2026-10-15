@@ -1,0 +1,16 @@
+{
+ "id": "03-0015",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,132,503,202) [B a c k m a n, Brigitta]\n\n![text](40,239,948,355) Ehrencreutz, Jesper (1648-1722) handlande, brukspatron\n\n![text](40,414,911,479) Intyg för fru Brigitta Backman med dotter, 1714\n\n![text](96,533,391,586) i: Autografsaml."
+}

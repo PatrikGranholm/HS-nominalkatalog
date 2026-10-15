@@ -1,0 +1,16 @@
+{
+ "id": "36-0365",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,244,869,317) P o p p i u s , Johanna Elisabeth (Betty)\n\n![text](29,359,683,424) Se: Berzelius, J.E., f. Poppius."
+}

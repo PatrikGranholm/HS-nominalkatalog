@@ -1,0 +1,16 @@
+{
+ "id": "25-0040",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](577,2,892,71) i: V.s.142:2:68\n\n![text](27,275,609,351) K u l l g r e n , K E\n\n![text](29,398,842,469) Wid en intim kollation d. 22 sept. 1855."
+}

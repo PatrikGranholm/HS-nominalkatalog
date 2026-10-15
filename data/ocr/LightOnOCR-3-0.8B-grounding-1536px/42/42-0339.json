@@ -1,0 +1,16 @@
+{
+ "id": "42-0339",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,111,652,172) S j ö f a r t s s t a t i s t i k\n\n![text](36,224,478,285) Import, export. 1535 ff.\n\n![text](36,343,497,401) Ahnlund, Nils, excerpter.\n\n![text](90,454,261,517) i: L 69:5"
+}

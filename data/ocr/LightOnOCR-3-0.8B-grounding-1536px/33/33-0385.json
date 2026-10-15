@@ -1,0 +1,16 @@
+{
+ "id": "33-0385",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](783,72,988,142) i: Vt.128.\n\n![text](25,232,616,327) [N y b e r g , Johan Mattsson]\n\n![text](31,354,972,484) Verser vid N:s bröllop med Christina Gusarfvia 1682."
+}

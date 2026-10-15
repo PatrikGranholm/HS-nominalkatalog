@@ -1,0 +1,16 @@
+{
+ "id": "40-0063",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,25,972,111) $\\times$ D. 673.\n\n![title](28,252,222,321) S a g e r\n\n![text](28,366,974,660) Dansk-svenske sager 1635–52. Afskrifter af bref, ministeriella skrivelser m.m. angående Sveriges och Danmarks förhållanden från danske residenten Peder Wibe, svenska rådet m.m."
+}

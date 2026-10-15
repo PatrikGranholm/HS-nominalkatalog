@@ -1,0 +1,16 @@
+{
+ "id": "05-0104",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/104",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](37,116,930,244) B j u r s t e n, Anders Herman (1825-1866) skolman, förf.\n\n![text](35,284,537,358) Manuskriptutkast. 3 s. fol.\n\n![text](90,402,387,467) i: Autografsaml.\n\n![text](67,821,201,898) 1964/72"
+}

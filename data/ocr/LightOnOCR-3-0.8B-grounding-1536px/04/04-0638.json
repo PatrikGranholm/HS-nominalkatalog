@@ -1,0 +1,16 @@
+{
+ "id": "04-0638",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/638",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](792,54,959,127) I.g. 13.\n\n![text](40,221,472,287) B i l m a r k , Johan\n\n![text](38,336,996,516) Minne öfver Michael Olai Wexionius Gyldenstolpe ... professor vid k.academien i Åbo och sedan assessor.... desammastädes. - Renskr. 4:0."
+}

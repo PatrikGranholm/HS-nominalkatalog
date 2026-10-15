@@ -1,0 +1,16 @@
+{
+ "id": "27-0204",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](801,27,950,103) A. 123.\n\n![text](25,244,464,314) Legendarium\n\n![text](25,364,999,491) Helga manna leverne. Vadstenahs. från omkr. 1500. Perg. 4 bl. 4:o."
+}

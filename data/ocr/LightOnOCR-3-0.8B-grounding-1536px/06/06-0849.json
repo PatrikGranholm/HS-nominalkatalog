@@ -1,0 +1,16 @@
+{
+ "id": "06-0849",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/849",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](35,87,961,214) [B u r e, Jonas, d.ä. (1575-1655) Diplomat, arkivman]\n\n![text](35,268,958,383) Jonas Bure till Axel Oxenstierna och Gabriel Oxenstierna m.m.\n\n![text](35,442,494,499) Ahnlund, Nils, excerpter.\n\n![text](89,554,295,612) i: L 69:112"
+}

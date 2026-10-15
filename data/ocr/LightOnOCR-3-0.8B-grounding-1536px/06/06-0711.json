@@ -1,0 +1,16 @@
+{
+ "id": "06-0711",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/711",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,129,767,198) Brunow, Magnus (1736-1797) överste\n\n![text](41,240,932,313) Borgensförbindelse för kusken Johan Nyström 1795\n\n![text](97,357,394,414) i: Autografaml."
+}

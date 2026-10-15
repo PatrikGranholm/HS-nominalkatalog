@@ -1,0 +1,16 @@
+{
+ "id": "26-0431",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,25,925,99) B. 155.\n\n![title](24,244,425,314) Landslagen\n\n![text](24,361,999,543) Magnus Erikssons landslag. Skriven under 1400-t. 116 bl. perg. 4:o. - Äldre sign. K.B. 186. - Schlyter, Söderml. XVIII, M.E.11. XXIX."
+}

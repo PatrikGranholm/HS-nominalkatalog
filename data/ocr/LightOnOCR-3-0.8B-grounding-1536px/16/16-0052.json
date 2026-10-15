@@ -1,0 +1,16 @@
+{
+ "id": "16-0052",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](753,22,942,96) * A. 664.\n\n![text](46,169,540,240) Granberg, Niclas\n\n![text](46,284,944,409) Nådens altar, till hvilket Guds barn sig endast hålla..."
+}

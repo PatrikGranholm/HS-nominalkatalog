@@ -1,0 +1,16 @@
+{
+ "id": "34-0214",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/214",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![text](42,86,216,144) Orter\n\n![text](44,198,833,257) byar och gårdar kring det äldsta Stockholm.\n\n![text](44,314,501,372) Ahnlund, Nils, excerpter.\n\n![text](97,427,285,488) i: L 69:45"
+}

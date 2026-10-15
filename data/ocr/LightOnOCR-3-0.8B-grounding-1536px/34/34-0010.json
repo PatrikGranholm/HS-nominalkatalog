@@ -1,0 +1,16 @@
+{
+ "id": "34-0010",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](72,166,762,241) Ohrlander, Gunnar Otto (1939- )\n\n![text](72,282,390,346) Se: Guillou, Jan.\n\n![text](494,627,796,697) Vp 11d:1977/78:9"
+}

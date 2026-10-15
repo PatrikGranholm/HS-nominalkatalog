@@ -1,0 +1,16 @@
+{
+ "id": "06-0851",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/851",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](38,117,985,227) B u r e, Olof Engelbertsson (1578-1655) livmedicus, vice president\n\n![text](40,282,952,396) Order att kyrkobyggandet på Södermalm skall fortsätta 1625\n\n![text](96,457,393,510) i: Autografsaml."
+}

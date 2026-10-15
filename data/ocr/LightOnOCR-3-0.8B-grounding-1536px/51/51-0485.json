@@ -1,0 +1,16 @@
+{
+ "id": "51-0485",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/485",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](572,37,879,109) Vp 11e:1970/71:9\n\n![text](53,118,712,185) Wästberg, Anna-Lena f. Eldh\n\n![text](54,234,580,297) Se: Per Wästberg. Röda Huset\n\n![page_number](696,801,868,874) 51 484"
+}

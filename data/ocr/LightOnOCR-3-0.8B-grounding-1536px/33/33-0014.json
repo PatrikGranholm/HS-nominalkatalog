@@ -1,0 +1,16 @@
+{
+ "id": "33-0014",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](740,72,968,147) i: Vt. 128.\n\n![text](18,227,494,324) [N o r b e c k , Petter]\n\n![text](25,351,972,488) Verser vid hans bröllop 1754 med Ulrica Kolmodin."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0279",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/279",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](157,187,509,270) Sånga. (Uppland.)\n\n![text](157,301,567,376) Se: Skå sid. 241-242.\n\n![page_number](707,799,881,881) 46 277"
+}

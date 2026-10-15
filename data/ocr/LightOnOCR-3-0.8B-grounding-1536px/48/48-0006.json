@@ -1,0 +1,16 @@
+{
+ "id": "48-0006",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](812,75,898,145) A 63\n\n![text](57,219,377,276) Tractatus\n\n![text](57,364,896,595) de methodo colligendi sermones et collaciones scriptus Uppsaliae per me Ericum Nicolai anno domini 1501. [Av Thomas de Tuderto.] Skriven i Upsala 1501 av Ericus Nicolai. Fol. 8 bl.\n\n![text](54,642,411,772) Även Mfh 374 (neg.) Mfh 375 (pos.)\n\n![image](467,805,538,925) black circle with vertical gray stripe\n\n![text](700,806,871,883) 500 87"
+}

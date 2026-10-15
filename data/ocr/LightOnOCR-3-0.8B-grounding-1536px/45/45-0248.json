@@ -1,0 +1,16 @@
+{
+ "id": "45-0248",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](62,58,999,192) STRINDBERG Sg KB 1999/18pf\n\n![text](64,217,984,372) *Intima Teatern. (Nåra berigtiganden.)*\n\n![text](116,500,540,724) i SV 64 o SS53 s.443\n\n![text](700,792,881,875) 45 246"
+}

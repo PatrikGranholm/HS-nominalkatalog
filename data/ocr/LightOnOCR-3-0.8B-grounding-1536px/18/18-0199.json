@@ -1,0 +1,16 @@
+{
+ "id": "18-0199",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](671,93,779,147) L 175\n\n![text](77,154,944,271) H a m m a r s k j ö l d, Hildur Signe Maria F. Fries (1894-1972)\n\n![text](79,381,698,496) Efterlämnade papper. Se förteckning i realkatalogen"
+}

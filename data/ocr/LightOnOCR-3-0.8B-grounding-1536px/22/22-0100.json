@@ -1,0 +1,16 @@
+{
+ "id": "22-0100",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](740,51,946,117) N.100:14c.\n\n![text](51,241,890,366) Jägerskiöld, Eduard Olof Hising (1906- arkivråd\n\n![text](50,414,971,591) V.P.M. [ang. förutsättningarna för de svenska urkundspublikationerna]. Dat. 21 febr. 1948. 4:0. 14 bl. Maskinskrift."
+}

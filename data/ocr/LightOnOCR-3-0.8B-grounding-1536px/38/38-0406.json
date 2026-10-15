@@ -1,0 +1,16 @@
+{
+ "id": "38-0406",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](27,251,361,317) Rommel, M\n\n![text](27,357,992,545) Se: Polhem, Chr., Facial- och Profilrijtning på oppfordringswärket ... wijd Hundbo järn- grufva ... X. 266."
+}

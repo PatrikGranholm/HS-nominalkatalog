@@ -1,0 +1,16 @@
+{
+ "id": "35-0243",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](738,17,924,99) i: *D. 944.\n\n![text](22,247,564,321) P e c h l i n , C F\n\n![text](25,354,740,433) Ödmjukt memorial 3 dec. 1760. 6 bl."
+}

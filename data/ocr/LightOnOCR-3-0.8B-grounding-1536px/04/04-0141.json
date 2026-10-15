@@ -1,0 +1,16 @@
+{
+ "id": "04-0141",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/141",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](39,117,990,232) B e r g i u s, Beda Helena Bernhardina f. Lundblad, (1822- )\n\n![text](41,284,733,341) Se: Lundblad, Beda Helena Bernhardina"
+}

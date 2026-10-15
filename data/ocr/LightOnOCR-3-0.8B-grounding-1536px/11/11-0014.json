@@ -1,0 +1,16 @@
+{
+ "id": "11-0014",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](41,155,681,227) E c k l e f f , Carl Fredrik von\n\n![text](41,267,881,344) Se: Tankebyggare-orden. = Vo. 38:1-3."
+}

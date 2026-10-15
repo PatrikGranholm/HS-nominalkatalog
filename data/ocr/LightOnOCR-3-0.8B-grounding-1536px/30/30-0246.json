@@ -1,0 +1,16 @@
+{
+ "id": "30-0246",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,250,972,379) Manderström, Christoffer & Erik Ludvig. Vs. 133.\n\n![text](32,367,442,439) Se: \"Papper, Gamla\"."
+}

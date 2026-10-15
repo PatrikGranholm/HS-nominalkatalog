@@ -1,0 +1,16 @@
+{
+ "id": "13-0468",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.92,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](48,101,298,164) Fiskare\n\n![text](51,216,458,279) o. dyl. 1500-talet ff.\n\n![text](48,333,512,402) Ahnlund, Nils, excerpter.\n\n![text](103,449,275,513) i: L 69:4"
+}

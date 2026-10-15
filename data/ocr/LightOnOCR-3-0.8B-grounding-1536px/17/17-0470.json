@@ -1,0 +1,16 @@
+{
+ "id": "17-0470",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](635,17,822,77) L 218:6:1\n\n![text](18,106,929,220) H a g e r m a n, Josef Leonard Primus (1864-1918)\n\n![text](19,281,128,337) Foton\n\n![image](459,832,531,950) circular hole with vertical black and gray stripes"
+}

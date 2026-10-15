@@ -1,0 +1,16 @@
+{
+ "id": "03-0581",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/581",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,137,892,250) Benzelia, Beata Jakobina (1728-1791) g. Plaan, adlad Benzelstierna\n\n![text](41,306,655,366) Se: Benzelstierna, Beata Jakobina"
+}

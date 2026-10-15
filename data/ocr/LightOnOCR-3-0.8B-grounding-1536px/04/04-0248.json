@@ -1,0 +1,16 @@
+{
+ "id": "04-0248",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](75,139,968,260) Bergmark, Abraham (1681-1737) kammarrvisionsråd, adlad Adelhielm\n\n![text](79,315,489,372) Se: Adelhielm, Abraham"
+}

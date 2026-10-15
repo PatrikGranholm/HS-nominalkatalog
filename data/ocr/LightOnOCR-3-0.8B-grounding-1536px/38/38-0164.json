@@ -1,0 +1,16 @@
+{
+ "id": "38-0164",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/164",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,19,946,101) $\\times$ D. 861.\n\n![text](25,244,522,322) Riksdagen 1738\n\n![text](25,362,968,551) Handlingar rörande riksdagen 1738. Manuskript af Gjörwell lemnadt för tryckning i statsjournalen 1768. D.I"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0600",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](55,109,992,230) De la Gardie, Adam Carl (1664-1721) generellöjtn., landshövding\n\n![text](57,279,304,341) Autograf 1718\n\n![text](114,398,412,454) i: Autografaml."
+}

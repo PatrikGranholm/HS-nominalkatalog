@@ -1,0 +1,16 @@
+{
+ "id": "03-0785",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/785",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](818,6,946,76) U.279.\n\n![text](42,230,719,299) Benzelstierna, Math.\n\n![text](44,348,942,413) Catalogus Bibliothecae Math. Benzelstiernae."
+}

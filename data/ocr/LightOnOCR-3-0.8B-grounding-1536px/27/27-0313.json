@@ -1,0 +1,16 @@
+{
+ "id": "27-0313",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](70,112,961,181) [ L e m k e, Karl Fredrik (1850-1876) fil kand.]\n\n![text](108,235,499,291) biografiska uppgifter\n\n![text](329,347,590,406) i: Ep. L 32:15"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0330",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](701,22,968,92) i: F. m. 18.\n\n![text](25,242,442,307) Wessman, Nils\n\n![text](25,354,996,535) Original berättelse om resan till Skåne 1756 ... (jämte åtskilliga andra handl. rör. nämnda resa).\n\n![text](701,800,875,877) GZE 05"
+}

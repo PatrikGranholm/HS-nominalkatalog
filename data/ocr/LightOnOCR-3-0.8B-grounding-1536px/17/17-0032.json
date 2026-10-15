@@ -1,0 +1,16 @@
+{
+ "id": "17-0032",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](28,219,544,292) G y l l e n b o r g, Carl\n\n![text](29,336,972,464) Två brev och en bil, utan adressat, från Carl G-20 aug. & 3 sept. 1742.\n\n![text](170,501,722,576) Engestr. B.II.2.20.(nr 54)."
+}

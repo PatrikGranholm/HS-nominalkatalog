@@ -1,0 +1,16 @@
+{
+ "id": "17-0194",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](24,207,218,276) Gäfle\n\n![text](25,324,964,457) Se: Behme, D., Om Gäfle seglation ... 1655. i: Engestr. B.IV.1.6.(nr 39)."
+}

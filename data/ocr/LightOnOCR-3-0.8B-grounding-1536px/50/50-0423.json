@@ -1,0 +1,16 @@
+{
+ "id": "50-0423",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](5,240,979,364) [Westmanska Familjen, Stockholm]\n\n![text](5,364,987,494) Se: Bellman, C.M., Versar 1791-94, mest till W-Vf. 34. Fol.\n\n![text](705,802,878,879) 22b 05"
+}

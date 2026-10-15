@@ -1,0 +1,16 @@
+{
+ "id": "10-0099",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](837,29,966,99) P. 82.\n\n![text](47,188,157,251) Diz\n\n![text](48,290,988,584) Les diz Moraulx. Börjas med denna överskrift: \"Sensuiunt Les Diz Moraulx des Philosophes translates de latin en francois par noble homme messire Guillaume Tignonuille Cheuallier.\" Fol. 4:0."
+}

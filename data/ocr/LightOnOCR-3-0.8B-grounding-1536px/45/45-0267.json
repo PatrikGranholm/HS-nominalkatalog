@@ -1,0 +1,16 @@
+{
+ "id": "45-0267",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.56,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](46,46,229,181) STRINDBERG\n\n![text](58,212,961,460) Kopial Blom efterträdes - (okänd ägare) Kopia Soc.Dem. 9/2-72\n\n![text](72,440,951,677) orig salt Stenms ankninsverk 4/12 2000 (SS. 53s327; SV68 s. 279)\n\n![text](592,50,1000,170) Sg Kopie-samt\n\n![text](692,800,762,883) 45 265"
+}

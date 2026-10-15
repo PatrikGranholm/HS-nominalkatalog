@@ -1,0 +1,16 @@
+{
+ "id": "06-1107",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](788,39,937,113) A. 242.\n\n![text](38,151,271,217) B ö n b o k\n\n![text](38,262,712,340) från 1400-talet. - Perg. 1 Vol."
+}

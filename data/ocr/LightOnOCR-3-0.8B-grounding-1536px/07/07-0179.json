@@ -1,0 +1,16 @@
+{
+ "id": "07-0179",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](50,244,924,321) [C a r l é n, Emilie Flygare- ] (1807-1892)\n\n![text](48,364,926,488) Se: Schöldström, B., Emilie Flygare-Carléns lefnadsteckning.\n\n![text](696,506,859,569) X.222:4."
+}

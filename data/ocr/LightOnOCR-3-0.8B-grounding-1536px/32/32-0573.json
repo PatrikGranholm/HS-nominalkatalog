@@ -1,0 +1,16 @@
+{
+ "id": "32-0573",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](531,57,861,118) Vp11e:1998/99:18\n\n![text](99,227,411,288) Nilsson, Magnus\n\n![text](99,402,942,516) Knäckebröd med hovmästarsås. Parkteaterns spelversion\n\n![text](99,666,982,727) Pjäshäfte Stockholms Stadsteater. (Duplic.)\n\n![image](457,832,530,951) black circular stamp with vertical white line"
+}

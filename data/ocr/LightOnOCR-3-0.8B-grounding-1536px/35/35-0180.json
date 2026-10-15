@@ -1,0 +1,16 @@
+{
+ "id": "35-0180",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](740,86,949,162) Vu. 85: 1.\n\n![text](25,254,381,316) P a s s i o n a l\n\n![text](25,366,906,494) Fragment av Das Passional, från 1300-talet. 4 perg.remsor."
+}

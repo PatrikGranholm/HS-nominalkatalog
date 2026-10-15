@@ -1,0 +1,16 @@
+{
+ "id": "33-0060",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](801,77,951,156) x. 278.\n\n![text](25,247,992,371) Nordborg, Olof (Kyrkoherde i Fredsberg, 1689-1745)\n\n![text](26,364,935,600) Gnomonomica eller konsten at göra solwisare författad uti en disputation af O.N., och nu försvänskad ... af Magnus M. Almberg, A.O.R. 17 $\\frac{13}{1}$ 51. 1 vol. 8:o."
+}

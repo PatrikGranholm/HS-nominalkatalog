@@ -1,0 +1,16 @@
+{
+ "id": "15-0700",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](51,133,964,244) Gottlieb, Fredrika Elisabeth, f. Bergstedt (1855-1948)\n\n![text](51,294,814,356) Se: Bergstedt, Fredrika Elisabeth"
+}

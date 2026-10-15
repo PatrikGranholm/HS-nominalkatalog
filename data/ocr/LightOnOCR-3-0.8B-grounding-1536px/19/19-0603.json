@@ -1,0 +1,16 @@
+{
+ "id": "19-0603",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](775,22,944,90) D. 38 b.\n\n![text](46,206,849,277) Heinrichson, Jon, af Meldorp\n\n![text](47,324,969,677) De ratione et via regiones setentrionales ad cultum sedis Romanae reducendi; item de causis propter quas Daniae suspecta esse debet regnorum Poloniae et Svetiae conjunctio auctore Jona Henricsonio Meldorpiano Ditmarso. - 4:0.\n\n![text](46,673,925,746) Denna skrift trycktes utan ort och år 1604."
+}

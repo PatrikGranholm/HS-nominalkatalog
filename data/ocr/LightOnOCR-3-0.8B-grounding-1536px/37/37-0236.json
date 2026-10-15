@@ -1,0 +1,16 @@
+{
+ "id": "37-0236",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,74,549,152) [R a s c h e, Chr Ludw ]\n\n![text](25,196,487,260) Ahnlund, Nils, excerpter.\n\n![text](78,307,286,371) i: L 69:147"
+}

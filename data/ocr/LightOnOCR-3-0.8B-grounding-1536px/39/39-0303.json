@@ -1,0 +1,16 @@
+{
+ "id": "39-0303",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](68,96,390,159) Rådstugan\n\n![text](69,207,789,267) 1440 ff. Rådstugan som politiskt forum.\n\n![text](69,324,532,381) Ahnlund, Nils, excerpter.\n\n![text](127,436,314,496) i: L 69:83"
+}

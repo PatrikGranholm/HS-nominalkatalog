@@ -1,0 +1,16 @@
+{
+ "id": "45-0638",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/638",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](27,249,220,311) S t r ö m\n\n![text](26,354,992,539) \"Lycksalig den, som stödd på eget stop\". Sång och piano. (Sammanskriven med Vogler: Adagio ur Hermann von Unna) Ur Karstens papper.\n\n![text](112,587,966,654) i: Musikstycken; Smärre ... S. 221.\n\n![text](711,803,872,879) 989 57\n\n![text](711,247,937,341) [av Wallin]"
+}

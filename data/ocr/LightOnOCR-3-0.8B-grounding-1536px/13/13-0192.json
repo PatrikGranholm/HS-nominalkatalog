@@ -1,0 +1,16 @@
+{
+ "id": "13-0192",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](38,133,494,212) [ Falu gruva ]\n\n![text](38,254,983,377) Se: Polhem,Chr.: Uppsatser...rör. P-s verksamhet vid Falu grufva. - = X. 254.\n\n![text](57,398,922,527) \": Daubrée,A.: Memoire sur le gisement des mines de la Suède... 1843. = X. 612."
+}

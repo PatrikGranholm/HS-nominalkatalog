@@ -1,0 +1,16 @@
+{
+ "id": "05-0192",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](37,166,753,249) Björn, Didrik Gabriel [övers.]\n\n![text](38,281,851,359) Se: \"Paul och Virginie\". Komedi med sång.\n\n![text](707,352,853,417) S. 153."
+}

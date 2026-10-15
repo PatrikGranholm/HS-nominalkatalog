@@ -1,0 +1,16 @@
+{
+ "id": "11-0160",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,219,444,282) Edwall, Laurenz\n\n![text](29,331,974,454) Se: Karl XII, Bref till drottning Ulrica Eleonora. Engestr. B.II.2.5."
+}

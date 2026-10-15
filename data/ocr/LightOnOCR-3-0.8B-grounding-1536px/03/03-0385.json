@@ -1,0 +1,16 @@
+{
+ "id": "03-0385",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,196,734,272) [ Behrens, Konrad Behrend ]\n\n![text](36,311,975,386) Se: Josephson, L.: Biografier öfver teaterfolk."
+}

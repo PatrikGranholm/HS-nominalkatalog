@@ -1,0 +1,16 @@
+{
+ "id": "31-0247",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](18,224,718,332) [Meyer, A B ]\n\n![text](29,354,969,482) Se: Stolpe, Hj., Brev till A.B.M. Dresden, 1882–1904. Ep. S. 50."
+}

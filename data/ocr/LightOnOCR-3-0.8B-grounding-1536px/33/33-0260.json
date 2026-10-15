@@ -1,0 +1,16 @@
+{
+ "id": "33-0260",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](35,137,829,262) [N o r l i n g, Gustaf Fredrik (1851-1926)] ornamentbildhuggare\n\n![text](35,347,241,404) Biographica\n\n![text](107,488,426,609) i: Ep. N 2 a Suppl. 2:3"
+}

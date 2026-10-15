@@ -1,0 +1,16 @@
+{
+ "id": "01-0685",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/685",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](769,72,919,139) Vf. 3:22\n\n![text](38,187,756,255) A l m q v i s t , Carl Jonas Ludvig\n\n![text](41,301,549,368) Om versbyggnaden. - Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0702",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/702",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,240,738,306) Benzelierna, Gustaf\n\n![text](40,354,999,484) Anteckningar till Gustaf I:s historia. Afskrifter.\n\n![text](204,471,672,538) = Engestr. C.XVII.1.18."
+}

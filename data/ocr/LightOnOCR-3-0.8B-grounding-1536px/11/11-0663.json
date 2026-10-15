@@ -1,0 +1,16 @@
+{
+ "id": "11-0663",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/663",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.04,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](781,24,949,96) Vs. 115.\n\n![text](45,179,421,252) E k h o l m , Carl\n\n![text](44,295,991,427) En samling poesi i afskr. fr. 1840-t., upplagd af C- E- 1842. - 8:o. 176 s."
+}

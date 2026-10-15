@@ -1,0 +1,16 @@
+{
+ "id": "03-0604",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](22,197,640,282) [Benzelius, Erik d.ä.]\n\n![text](22,317,968,452) Brev på upplåtelse av en reducerad åkerareal i Uppsala till E- B- d.ä. 30 mars 1686. Avskr.\n\n![text](125,491,716,567) Engestr. B.IV.1.6.(nr 26-30)."
+}

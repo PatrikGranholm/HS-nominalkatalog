@@ -1,0 +1,16 @@
+{
+ "id": "13-0119",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](35,133,892,250) Falkengréen, Christoffer (1722-1789) vice amiral, riksråd\n\n![text](37,306,985,428) Projekt till resolution ang. det yttrande som officererna avgivit vid dockbyggnaden, 1779\n\n![text](92,482,388,537) i: Autografsaml."
+}

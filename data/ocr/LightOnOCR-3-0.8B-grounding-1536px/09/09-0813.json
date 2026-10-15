@@ -1,0 +1,16 @@
+{
+ "id": "09-0813",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/813",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](42,177,722,260) [Deutsches Lyceum]\n\n![text](41,303,940,487) Se: Erichson, J.: Einige Nachricht... i: Tilas: Sv. Topogr.saml.1. - 4:0. = M. 23."
+}

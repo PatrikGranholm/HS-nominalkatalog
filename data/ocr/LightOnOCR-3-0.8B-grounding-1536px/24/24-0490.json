@@ -1,0 +1,16 @@
+{
+ "id": "24-0490",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](98,122,757,200) [Kristina, sv. drottning]\n\n![text](98,238,966,421) Se: Collijn, Isak, Anteckningar till studiet av Bibliotheca Reginae i Vatikanen .1928. U 203 a"
+}

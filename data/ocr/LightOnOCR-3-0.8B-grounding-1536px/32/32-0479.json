@@ -1,0 +1,16 @@
+{
+ "id": "32-0479",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.49,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](651,41,879,103) R 34:157:1-2\n\n![text](20,130,934,220) [N i c a n d e r, Karl August (1799-1839), förf.]\n\n![text](36,254,503,322) Warburg, Karl (1852-1918)\n\n![text](36,316,857,386) Föreläsningar vid Göteborgs högskola år 1889"
+}

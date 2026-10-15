@@ -1,0 +1,16 @@
+{
+ "id": "17-0270",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](822,6,957,96) U. 95a.\n\n![text](55,222,862,282) Göteborgs stadsbibliotek\n\n![text](53,400,993,633) Wieselgrenska samlingen. Maskinskriven avskrift av katalogen över P. Wieselgrens brevsamling. Förteckning i nummerföljd samt alfabetiskt korrespondentregister."
+}

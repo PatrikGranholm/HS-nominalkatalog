@@ -1,0 +1,16 @@
+{
+ "id": "34-0184",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/184",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,35,979,98) i: B.190 b.\n\n![title](35,227,309,296) Ordning\n\n![text](34,341,957,575) Ordning stelt för Konung [sic.] Maijts alles våhra nådigeste befalningsman.. uthi Östergöttlandt, ther sig hvar uthi synnerhet skall efterretta, Actum Anno 1577. s.3-4."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0039",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,114,412,180) Koburgshua\n\n![text](52,227,516,292) Ahnlund, Nils, excerpter.\n\n![text](109,340,298,403) i: L 69:60"
+}

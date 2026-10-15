@@ -1,0 +1,16 @@
+{
+ "id": "33-0225",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,252,220,318) Norge\n\n![text](27,357,972,483) Kurs för sjöfärd längs Norges kust från Bergen och norrut, från omkr. år 1600. Samtida afskr.\n\n![text](91,496,966,558) Smnb. m. Karl Knutssons historie. K. 29."
+}

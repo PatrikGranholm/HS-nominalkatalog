@@ -1,0 +1,16 @@
+{
+ "id": "26-0477",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](798,15,948,92) B. 140.\n\n![title](24,251,425,319) Landslagen\n\n![text](25,361,998,544) Kristoffers landslag. 147 bl. folio. Nr 265 i Tidö bibl. Äldre sign. K.B. 70. - Schlyter, K.11. XXXVI.\n\n![text](107,591,950,717) Har tillhört Landsh. Friherre Fr. Ridderstolpe."
+}

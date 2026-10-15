@@ -1,0 +1,16 @@
+{
+ "id": "17-0124",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](777,22,946,96) I.g. 15.\n\n![text](50,155,946,284) [G y l l e n s t j e r n a , Ulrica Juliana, f. Brahe.\n\n![text](47,301,950,593) Upteckning och wärdering öfver all framledna änkegrefvinnan ... Ulrica Juliana Brahes [g. 1).m.friherre C.G.Lieven, 2).m.grefve N.Gyl- lenstjerna] i Stockholm efterlämnade ägendom i fast och löst. Dat.1765. - Orig. Fol."
+}

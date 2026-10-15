@@ -1,0 +1,16 @@
+{
+ "id": "48-0011",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](814,12,966,106) x. 767.\n\n![text](21,241,577,313) Tracts, Astronomical\n\n![text](703,801,876,881) 010 87"
+}

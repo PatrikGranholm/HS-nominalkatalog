@@ -1,0 +1,16 @@
+{
+ "id": "03-0101",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](38,217,692,285) Banér, Anna, g. Oxenstierna.\n\n![text](38,333,975,457) Förteckning på några bröllop och begrafningar, samt föräringar till kyrkor. - Afskrift.\n\n![text](209,503,733,572) i : Rålamb.s. 4:0, nr.100."
+}

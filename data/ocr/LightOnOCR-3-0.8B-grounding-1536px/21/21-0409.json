@@ -1,0 +1,16 @@
+{
+ "id": "21-0409",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](31,196,344,262) Johan III\n\n![text](29,306,933,431) Brev till Claes Andersson Ekeblad (d. 1614), 1 orig. och 1 avskr., 1586,92.\n\n![text](172,477,727,544) Engestr. B.IV.2.13.(nr 15)."
+}

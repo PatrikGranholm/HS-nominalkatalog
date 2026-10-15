@@ -1,0 +1,16 @@
+{
+ "id": "10-0430",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](31,135,888,247) Dybeck, Richard (1811-1877) fornorskare, redaktör\n\n![text](33,309,187,368) Autograf\n\n![text](88,424,387,480) i: Autografsaml."
+}

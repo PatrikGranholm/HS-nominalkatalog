@@ -1,0 +1,16 @@
+{
+ "id": "11-0724",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/724",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,25,964,98) Vf. 94.\n\n![text](41,162,838,231) E k m a r c k , Lars August (1785-1869)\n\n![text](42,277,964,401) Dikter. - Orig. 8:0. ( Tillegnade drottn.Josefina.)\n\n![text](43,702,229,777) 1904/105."
+}

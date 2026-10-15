@@ -1,0 +1,16 @@
+{
+ "id": "19-0227",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/227",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](807,106,911,175) U 389\n\n![text](54,216,705,288) [ Heidenstam, Verner von]\n\n![text](51,342,412,404) Wieslander, Henning\n\n![text](51,457,983,574) Förteckning över Verner von Heidenstams boksamling på Övralid."
+}

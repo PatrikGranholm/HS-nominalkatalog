@@ -1,0 +1,16 @@
+{
+ "id": "52-0667",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](746,33,901,100) J 5:1-24\n\n![text](42,184,846,264) 1867 års män, Föreningen\n\n![text](42,304,968,485) Föreningen 1867 års mäns arkiv. Protokoll, handlingar, räenskaper och biographica. 1-24. 24 vol. fol. [Se vidare realkat.]\n\n![footer](40,794,175,871) 1961/53\n\n![page_number](696,814,866,888) 299 75"
+}

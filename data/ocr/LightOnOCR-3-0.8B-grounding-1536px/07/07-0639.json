@@ -1,0 +1,16 @@
+{
+ "id": "07-0639",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/639",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](735,33,962,101) F.m.60:1-2.\n\n![text](42,168,476,231) Celsius, Olaus\n\n![text](40,277,922,397) Runstenar afskrefne med Dr Olavi Celsii Patris Crisi."
+}

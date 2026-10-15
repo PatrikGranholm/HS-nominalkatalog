@@ -1,0 +1,16 @@
+{
+ "id": "01-0832",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/832",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](827,54,957,124) I. 121\n\n![text](50,209,525,279) A m i r a l i t e t e t\n\n![text](48,322,992,454) Rulla på Kongl. A-s militair- och civilstaterne 1771. - 4:0. Afskrift."
+}

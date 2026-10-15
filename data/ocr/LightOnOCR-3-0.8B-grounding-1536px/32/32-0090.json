@@ -1,0 +1,16 @@
+{
+ "id": "32-0090",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  983
+ ],
+ "text": "![header](804,18,954,96) S. 187.\n\n![text](27,232,508,297) Musiktycken\n\n![text](28,328,999,452) för harpa. Från förra fjärdedelen av 1800-talet. 1 vol. 4:0."
+}

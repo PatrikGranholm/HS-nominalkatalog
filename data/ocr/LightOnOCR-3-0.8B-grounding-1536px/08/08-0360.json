@@ -1,0 +1,16 @@
+{
+ "id": "08-0360",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](38,153,394,217) Cousineau\n\n![text](38,260,896,334) Se: Musikstycken för harpa. - S. 187."
+}

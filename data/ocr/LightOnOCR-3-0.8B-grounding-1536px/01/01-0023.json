@@ -1,13 +1,16 @@
 {
  "id": "01-0023",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/23",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 17.45,
+ "temperature": 0.0,
+ "seconds": 2.91,
  "image_size": [
   1536,
   909
  ],
- "text": "![header](770,18,961,94) * F. m. 40.\n\n![text](42,144,721,218) Abramsson, N Aschanius\n\n![text](42,254,841,394) Epitaphia nonnulla descripta in Templo Upsalensi A:1696."
+ "text": "![header](770,19,961,94) * F. m. 40.\n\n![text](42,142,722,217) Abramsson, N Aschanius\n\n![text](42,254,841,393) Epitaphia nonnulla descripta in Templo Upsalensi A:1696."
 }

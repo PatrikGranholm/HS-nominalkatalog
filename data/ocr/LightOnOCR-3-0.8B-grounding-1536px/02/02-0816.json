@@ -1,0 +1,16 @@
+{
+ "id": "02-0816",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/816",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](35,202,633,282) [ Atterbom, P.D.A. ]\n\n![text](33,314,936,448) Se: Rydén, A.J.: Om Atterboms lyriska poesi. - Orig.ms. R.27a"
+}

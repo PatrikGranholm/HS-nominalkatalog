@@ -1,0 +1,16 @@
+{
+ "id": "05-0617",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](774,16,944,90) X. 1011.\n\n![text](45,175,479,241) Bonatus, Gwido\n\n![text](46,287,945,414) Consideraciones spectantes ad judicia astrologiae. Skriven omkring 1487. - 4:0."
+}

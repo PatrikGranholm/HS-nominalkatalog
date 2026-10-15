@@ -1,0 +1,16 @@
+{
+ "id": "04-0149",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,207,632,277) B e r g i u s , Petrus Jonas,\n\n![text](41,318,979,441) Se: Rosén v. Rosenstein: De variolis curandis. X.65."
+}

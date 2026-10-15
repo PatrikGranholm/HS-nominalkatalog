@@ -1,0 +1,16 @@
+{
+ "id": "45-0715",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/715",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](735,19,925,99) M. 196 a.\n\n![text](25,249,379,312) Sturefors\n\n![text](25,357,994,483) Omtalas i Chr. Charl. Mörners Beskr. på en resa åt ÖsterGöthland ... 1790.\n\n![text](701,801,874,881) 45 712"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0390",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](698,22,924,101) 1: Vt. 128.\n\n![text](24,237,601,322) [M o b e r g lektor]\n\n![text](25,352,999,435) Sång till M. på hans födelsedag 1804 af Choræus."
+}

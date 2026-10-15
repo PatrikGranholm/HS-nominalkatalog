@@ -1,0 +1,16 @@
+{
+ "id": "48-0499",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,13,934,96) B. 538.\n\n![text](19,240,503,309) Undervisning\n\n![text](22,354,936,475) \"Vnderwijszning\" om ränttor från länen efter 1686 års riksd. beslut. 12:o.\n\n![footer_image](466,840,537,960) black circular stamp with vertical gray line\n\n![page_number](703,806,874,880) 86b 8b"
+}

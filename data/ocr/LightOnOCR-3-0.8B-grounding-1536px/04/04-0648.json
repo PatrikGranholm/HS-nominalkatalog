@@ -1,0 +1,16 @@
+{
+ "id": "04-0648",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,166,276,240) Birago\n\n![text](44,279,555,350) Se: Lapus de Castiglione."
+}

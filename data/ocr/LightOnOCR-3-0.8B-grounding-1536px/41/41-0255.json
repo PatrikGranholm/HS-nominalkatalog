@@ -1,0 +1,16 @@
+{
+ "id": "41-0255",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](724,29,950,95) I. s. 12 a.\n\n![text](27,247,831,311) S c h u l t e t u s , Christopher Ernst\n\n![text](27,359,994,651) Stambok från 1700-talets första decennium, upptagande huvudsakligen svenska och tyska namn (dessutom även några danska). Innehavaren har haft sina vänner främst inom universitetskretsarna."
+}

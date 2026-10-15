@@ -1,0 +1,16 @@
+{
+ "id": "26-0006",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](24,241,503,317) [L a b a t t , Leonard]\n\n![text](25,361,988,487) Se: Josephson, L., Biografier öfver teaterfolk. I. 43."
+}

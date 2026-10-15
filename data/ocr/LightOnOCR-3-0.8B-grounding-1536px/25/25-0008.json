@@ -1,0 +1,16 @@
+{
+ "id": "25-0008",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](12,230,559,319) [K u h l a u , Carl Henrik]\n\n![text](27,361,239,427) Biografica\n\n![text](151,466,988,539) i: Eichhorn, Konsthist. saml. 6. I.15."
+}

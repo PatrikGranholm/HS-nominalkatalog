@@ -1,0 +1,16 @@
+{
+ "id": "52-0197",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](133,187,348,272) Åby kyrka.\n\n![text](135,312,461,379) Gravinskription.\n\n![text](133,419,442,492) F.b. 22. sid. 48.\n\n![page_number](692,812,866,891) 52 197"
+}

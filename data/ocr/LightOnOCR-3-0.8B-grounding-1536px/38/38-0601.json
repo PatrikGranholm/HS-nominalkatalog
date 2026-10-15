@@ -1,0 +1,16 @@
+{
+ "id": "38-0601",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  921
+ ],
+ "text": "![text](133,107,476,167) Rosvall, Jan\n\n![text](133,217,252,277) Papper\n\n![text](190,328,880,387) Se provisorisk förteckning i realkat.\n\n![text](655,437,864,503) [L] 1981/84"
+}

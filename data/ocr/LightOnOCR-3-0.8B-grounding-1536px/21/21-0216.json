@@ -1,0 +1,16 @@
+{
+ "id": "21-0216",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](159,258,303,324) Istorp.\n\n![text](157,372,953,667) Salubrev av Hanis kyrkioprest i Surtaby å kyrkogods i Strömarijd i istatårp (Ytzsatorp) i Marks härad. 1397.\n\n![text](156,711,542,781) F.b.6. sid.205-206."
+}

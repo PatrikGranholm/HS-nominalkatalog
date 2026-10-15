@@ -1,0 +1,16 @@
+{
+ "id": "12-0717",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/717",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](788,17,940,88) X. 985.\n\n![title](56,171,291,240) Export\n\n![text](37,282,961,467) Charta öfwer Utskeppning af Sveriges och Finlands bergs- och bruksprodukter, åren 1762-1779. - 8:0."
+}

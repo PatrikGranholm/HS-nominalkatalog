@@ -1,0 +1,16 @@
+{
+ "id": "19-0658",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/658",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](722,24,877,99) S 128 a\n\n![text](81,124,539,196) H j e l m, Peter Jacob\n\n![text](83,214,744,287) Svenska choral-boken. 1771. 1 bd"
+}

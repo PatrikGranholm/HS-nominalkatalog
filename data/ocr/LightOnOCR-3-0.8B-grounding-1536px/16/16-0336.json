@@ -1,0 +1,16 @@
+{
+ "id": "16-0336",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](796,13,962,88) I.g. 11.\n\n![text](42,167,902,244) Gröning, Johannes Petri ( -1704)\n\n![text](42,284,881,357) Almanaksanteckningar 1671.- Orig. 12:0."
+}

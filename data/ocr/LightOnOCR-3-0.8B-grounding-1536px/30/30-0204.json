@@ -1,0 +1,16 @@
+{
+ "id": "30-0204",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,36,966,107) U. 112.\n\n![text](25,251,520,314) Malmström, Pehr\n\n![text](24,364,947,488) Memorial till K. Cansli-Collegium den 31 juli 1798 af K. Bibliotekarien P... M..."
+}

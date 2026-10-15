@@ -1,0 +1,16 @@
+{
+ "id": "52-0228",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](812,18,944,103) N. 71.\n\n![text](18,231,540,314) Å kerblad, J D\n\n![text](22,357,490,421) Lexikaliska förarbeten.\n\n![page_number](701,809,872,887) 822 29"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0173",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](30,86,278,146) Egendom\n\n![text](33,198,327,256) och lösören m.m.\n\n![text](31,307,492,371) Ahnlund, Nils, excerpter.\n\n![text](87,424,275,488) i: L 69:39"
+}

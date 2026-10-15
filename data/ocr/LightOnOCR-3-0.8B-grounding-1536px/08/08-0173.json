@@ -1,0 +1,16 @@
+{
+ "id": "08-0173",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](711,49,938,115) D. 798:1-2.\n\n![text](42,167,476,232) Collectanea\n\n![text](42,274,962,403) die Schwedische Invasion in Sachsen 1706-1708 betreffend."
+}

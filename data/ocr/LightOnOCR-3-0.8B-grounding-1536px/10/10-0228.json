@@ -1,0 +1,16 @@
+{
+ "id": "10-0228",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,175,877,247) Drissell, professor i Uppsala.\n\n![text](42,288,981,647) Collegium öfver Contracterne af professor Drissell 1806 vår och höst samt 1807 våren.- i: Juridiska manuskripter. Saml. af anteckningar från föreläsningar och kollegier i Upsala från 1700-t. och början af 1800-talet.[9]. = * B.239."
+}

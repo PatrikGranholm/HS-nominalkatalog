@@ -1,0 +1,16 @@
+{
+ "id": "02-0126",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](38,229,515,294) Andreae, Nicolaus\n\n![text](39,341,961,524) Har år 1618 utskrivit ett ex. av Peder Svarts krönika, som från Reuterholmska saml. kommit till K.Bibl. och där är sign. D.477 a."
+}

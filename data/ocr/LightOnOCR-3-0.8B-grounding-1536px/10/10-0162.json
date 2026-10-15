@@ -1,0 +1,16 @@
+{
+ "id": "10-0162",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](835,51,964,118) P. 13.\n\n![text](44,161,556,227) Dorpat, universitet\n\n![text](44,274,961,397) Anteckningar och uppsatser från universitetet i Dorpat under 1630-talet. - 4:0.\n\n![text](124,394,996,738) Innehåller: Vinculum scientiarum. - Expli- catio Q.Horatii Odae lib.1. - Poetica practica. - Dispositio orationis ciceronis ad Quirites. - Dispositio orationis pro lege Manila. - Oratoria practica och De memoria."
+}

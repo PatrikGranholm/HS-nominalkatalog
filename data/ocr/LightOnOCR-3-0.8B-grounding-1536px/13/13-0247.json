@@ -1,0 +1,16 @@
+{
+ "id": "13-0247",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](54,194,857,264) [ F a x e, Vilhelm, biskop i Lund (1767-1854) ]\n\n![text](55,374,666,431) Schönbeck, H. O., Anteckningar om F.\n\n![text](272,482,683,549) I: I. 68:1, bl. 93-129."
+}

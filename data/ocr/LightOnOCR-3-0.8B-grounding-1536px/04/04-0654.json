@@ -1,0 +1,16 @@
+{
+ "id": "04-0654",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/654",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](812,61,938,128) T. 12.\n\n![text](42,175,555,247) \"Birger Jarl\"\n\n![text](44,289,962,413) Inventarium på de kläder, som tillhöra piecen \"Birger Jarl\".\n\n![text](183,406,814,471) Drottningholms Bibl. Kat.nr.91."
+}

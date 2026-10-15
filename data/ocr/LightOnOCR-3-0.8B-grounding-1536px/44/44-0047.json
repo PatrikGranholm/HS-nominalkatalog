@@ -1,0 +1,16 @@
+{
+ "id": "44-0047",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,242,381,311) Steenhoff\n\n![text](25,354,999,487) Se: Sonetter på H(amburger) B(örs) d. 15 Oct. 1832. Vs. 116.\n\n![page_number](701,803,874,883) 44 046"
+}

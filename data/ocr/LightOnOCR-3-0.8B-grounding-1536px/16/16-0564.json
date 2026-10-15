@@ -1,0 +1,16 @@
+{
+ "id": "16-0564",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/564",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,182,455,257) [ Gustaf III ]\n\n![text](41,302,898,372) Partiskrifter angående Gustaf III. Afskr.\n\n![text](225,414,737,484) = Rålamb. 4:0., nr.174 a."
+}

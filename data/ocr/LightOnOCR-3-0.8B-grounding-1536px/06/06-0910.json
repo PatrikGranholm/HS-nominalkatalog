@@ -1,0 +1,16 @@
+{
+ "id": "06-0910",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/910",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](35,116,949,275) Burgner von Ritterstein, Carl Johan (1678-1745) kommendant\n\n![text](35,338,933,507) Fullmakt för sekr. Johan Hierpe att prosequera i processen mot kapten Hubert de Besches stärbhus- interessenter i Svea hovrätt 1731\n\n![text](93,571,390,624) i: Autografaml."
+}

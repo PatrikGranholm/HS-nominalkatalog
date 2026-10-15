@@ -1,0 +1,16 @@
+{
+ "id": "20-0543",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.39,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,135,618,199) Håkansson, Karin (1929-\n\n![text](44,306,918,423) Årstidernas och väderlekens betydelse i Hjalmar Söderbergs produktion\n\n![text](119,540,307,598) i: L 75:43"
+}

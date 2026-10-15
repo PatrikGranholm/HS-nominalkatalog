@@ -1,0 +1,16 @@
+{
+ "id": "06-0038",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/38",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](64,136,901,251) B r a h e, Peder (1520-1590) överbefälhavare, ståthållare, riksdrots\n\n![text](66,307,606,367) Intyg för Hans Erichson, 1570\n\n![text](122,424,418,479) i: Autografsaml."
+}

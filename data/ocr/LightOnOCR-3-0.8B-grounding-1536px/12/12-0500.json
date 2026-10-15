@@ -1,0 +1,16 @@
+{
+ "id": "12-0500",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.17,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![page_number](818,52,882,114) D 2\n\n![text](120,170,556,230) E R I K S K R Ö N I K A N\n\n![text](123,287,453,347) Se: Spiegelbergs bok\n\n![text](137,403,818,576) Erikskrönikan= Gamla krönikan finns även i D 3, D 4a, D 5, D 15 D 8, D 7, Rål. quarto nr. 22"
+}

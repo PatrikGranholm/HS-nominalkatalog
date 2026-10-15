@@ -1,0 +1,16 @@
+{
+ "id": "02-0887",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/887",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,48,961,117) I.a.32.\n\n![text](40,217,981,334) Avenarius, Lars Bengtsson (1675-1730) Komminister\n\n![text](44,400,614,466) Anteckningsbok.- Orig. 4:0."
+}

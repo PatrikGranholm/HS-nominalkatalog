@@ -1,0 +1,16 @@
+{
+ "id": "14-0228",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](27,206,507,279) F r e d s f ö r s l a g\n\n![text](28,321,916,447) Svenska riksrådets fredsförslag till polska riksrådet 22 juni 1621.\n\n![text](171,484,704,560) Engestr. B.I.1.1. (nr 53)."
+}

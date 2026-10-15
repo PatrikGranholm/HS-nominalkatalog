@@ -1,0 +1,16 @@
+{
+ "id": "07-0482",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.45,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](762,22,883,90) L 98:6\n\n![text](40,134,691,198) Cederlund, Anna (1884-1910)\n\n![text](393,223,842,284) författarinna, lärarinna\n\n![text](39,341,638,398) Uppsats om diktsamlingen Höst\n\n![text](39,404,83,452) av\n\n![text](37,452,731,516) Hammarsten, Ulla (1929- )\n\n![text](430,513,878,571) fil.lic,amanuens vid KB"
+}

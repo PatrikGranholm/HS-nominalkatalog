@@ -1,0 +1,16 @@
+{
+ "id": "42-0700",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,234,427,311) Skånelagen\n\n![list](24,344,968,479)\nB. 69–90, 116 a, 135, 211, 212, 213, 214, 215, 216, 217, 218."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0516",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](740,29,970,110) i: Vt. 128.\n\n![text](14,230,368,330) [K r o k , Samuel]\n\n![text](25,361,418,441) Vid hans graf 1734."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0543",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](56,36,899,111) 1. Ep. C 1 k:1-15\n\n![text](55,242,975,371) Cederström, Gustaf Olof (1845-1933) målare, professor\n\n![text](53,415,971,537) Gustaf Cederströms brevsamling. 1-15. 15 vol. 4:0.\n\n![text](118,530,957,764) 1-9. Brev till Cederström. Från släktingar (= 1). - Från svenska brevskrivare (2-7). - Från utländska brevskrivare (8-9)."
+}

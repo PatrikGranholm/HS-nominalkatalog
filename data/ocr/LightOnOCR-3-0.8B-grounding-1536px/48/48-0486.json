@@ -1,0 +1,16 @@
+{
+ "id": "48-0486",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,244,220,311) Undén\n\n![text](27,359,805,424) Handteckning i Konstnärgillets album.\n\n![text](68,466,972,541) Se: Stockholm: Konstnärgillet. S. 49.\n\n![text](701,804,872,879) 58b 8b"
+}

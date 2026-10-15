@@ -1,0 +1,16 @@
+{
+ "id": "05-0873",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/873",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,135,944,249) Bousquet, Jean Louis (1664-1747) general-löjtnant\n\n![text](57,301,796,369) Anhållan om resepass för fru Stobée 1743\n\n![text](113,421,409,477) i: Autografsaml."
+}

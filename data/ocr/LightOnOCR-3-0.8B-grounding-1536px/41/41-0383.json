@@ -1,0 +1,16 @@
+{
+ "id": "41-0383",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](55,224,768,287) S c h ö n b e c k, Henrik Olof (1810-1896)\n\n![text](53,396,751,461) Tvänne uppsatser om Tegnér jeme bilagor.\n\n![text](272,508,700,572) I: I. 68:2, bl. 160-187."
+}

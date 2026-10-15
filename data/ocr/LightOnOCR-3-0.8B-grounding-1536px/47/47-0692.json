@@ -1,0 +1,16 @@
+{
+ "id": "47-0692",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/692",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](159,257,627,324) Torpa socken, Västm.län.\n\n![text](157,364,464,434) F.h.6. avd.106.\n\n![text](157,477,445,551) F.1.5:6 bl.49.\n\n![page_number](705,803,876,879) 47 692"
+}

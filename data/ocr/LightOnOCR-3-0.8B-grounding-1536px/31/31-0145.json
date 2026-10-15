@@ -1,0 +1,16 @@
+{
+ "id": "31-0145",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](770,30,907,95) D 85 b\n\n![text](57,117,924,182) M e n i u s, Friedrich, professor i Dorpat\n\n![text](57,230,999,379) Memorial till regeringen, Stockholm 21 oktober 1635, om hans historiska arbeten om Livland.\n\n![text](58,403,144,467) 4:0."
+}

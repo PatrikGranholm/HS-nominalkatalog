@@ -1,0 +1,16 @@
+{
+ "id": "52-0570",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/570",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,123,819,240) Östergötlands liberala valkretsförbund\n\n![text](35,330,318,390) Div. handlingar\n\n![text](129,474,334,532) i: LA 4:4:1\n\n![text](688,814,862,898) 52 570"
+}

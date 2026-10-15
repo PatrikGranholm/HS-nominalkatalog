@@ -1,0 +1,16 @@
+{
+ "id": "38-0249",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,234,584,316) R i n g , Torbjörn [Pseud.]\n\n![text](26,356,379,426) Se: Högberg, Olof"
+}

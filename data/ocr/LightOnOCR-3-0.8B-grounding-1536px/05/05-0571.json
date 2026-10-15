@@ -1,0 +1,16 @@
+{
+ "id": "05-0571",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](825,46,931,119) U 409\n\n![text](53,140,467,201) Bokförsäljningskatalog\n\n![text](53,304,596,371) Se: Saluböcker 1930"
+}

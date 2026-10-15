@@ -1,0 +1,16 @@
+{
+ "id": "04-0120",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](42,202,477,281) [ Berghjelm ]\n\n![text](42,342,451,404) Förhörsakter med B-.\n\n![text](122,399,981,527) Se: [De la Gardie, M.G.]: Handlingar rörande M- G- D-. Afskrift. - Fol.\n\n![image](464,830,537,949) black circle with vertical white line inside"
+}

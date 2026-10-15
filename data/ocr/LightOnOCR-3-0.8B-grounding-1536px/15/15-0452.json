@@ -1,0 +1,16 @@
+{
+ "id": "15-0452",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](738,25,985,94) i: X. 215:1.\n\n![text](48,157,521,222) Gezelius, Johan\n\n![text](46,269,987,394) En relation av J. G. Dat.Stockholm d.22 April 1714. (s.174) -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0650",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/650",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,244,766,314) L i s s a b o n: Jordbävningen 1755\n\n![text](27,362,966,484) Se: Achrenius, A., Om den förskräckeliga ... jordbävningen ... Vt. 135.\n\n![text](27,477,999,593) \" : Achrenius, A., Sanningens vittnesbörd ... Vt. 135 a."
+}

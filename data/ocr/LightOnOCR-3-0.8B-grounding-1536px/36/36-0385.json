@@ -1,0 +1,16 @@
+{
+ "id": "36-0385",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](783,27,974,103) I. p. 30.\n\n![text](29,240,632,322) [Posse, Knut (1500)]\n\n![text](28,360,999,496) Äreminne öfver K- P- höfvidsman på Viborg. Orig. 4:0."
+}

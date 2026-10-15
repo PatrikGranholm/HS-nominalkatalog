@@ -1,0 +1,16 @@
+{
+ "id": "35-0389",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](55,77,448,157) [Persson, Knut]\n\n![text](55,199,517,264) Ahnlund, Nils, excerpter.\n\n![text](111,311,318,376) i: L 69:130"
+}

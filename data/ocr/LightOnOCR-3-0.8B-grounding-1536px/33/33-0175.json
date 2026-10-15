@@ -1,0 +1,16 @@
+{
+ "id": "33-0175",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![title](35,84,674,147) Nordens kristnande\n\n![text](92,199,834,317) Ahnlund, N., Excerpter och anteckningar. 2 kapslar.\n\n![text](740,306,931,374) L 69:64-65"
+}

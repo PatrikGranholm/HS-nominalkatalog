@@ -1,0 +1,16 @@
+{
+ "id": "49-0497",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/497",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](790,17,926,111) U. 47.\n\n![text](22,252,662,322) Warmholtz, Carl Gustaf\n\n![text](22,362,968,493) Bibliotheca historica Sveo-Gothica. Innehålls- öfversikt. 1 vol. 4:0.\n\n![page_number](711,797,881,872) L25 67"
+}

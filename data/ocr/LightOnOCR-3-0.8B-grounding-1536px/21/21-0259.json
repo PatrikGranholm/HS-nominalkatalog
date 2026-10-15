@@ -1,0 +1,16 @@
+{
+ "id": "21-0259",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](770,31,931,84) L 197:1-9\n\n![text](109,141,893,254) Jacobsson, Ernst Abraham (1839-1905) arkitekt, slottsintendent\n\n![text](107,314,877,427) Efterlämnade papper: brev, biographica, manuskript, m.m.\n\n![text](108,483,623,540) Se förteckning i realkatalogen\n\n![image](458,833,530,948) black circular stamp with vertical white line"
+}

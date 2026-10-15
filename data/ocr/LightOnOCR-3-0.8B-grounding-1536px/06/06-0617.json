@@ -1,0 +1,16 @@
+{
+ "id": "06-0617",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,112,901,180) B r o o c m a n, Carl Ulric (1783-1812) pedagog\n\n![text](29,231,181,290) Autograf\n\n![text](83,344,380,400) i: Autografsaml."
+}

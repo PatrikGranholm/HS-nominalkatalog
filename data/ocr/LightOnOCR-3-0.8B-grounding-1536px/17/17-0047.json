@@ -1,0 +1,16 @@
+{
+ "id": "17-0047",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](766,16,957,92) * D. 712.\n\n![text](38,168,529,238) G y l l e n b o r g , J.\n\n![text](38,274,935,464) ... Berättelse ang. det svaga ... tillstånd, kon.Carl XI ... befan Sweriges Rikes statswäsende och defensionswärken ...\n\n![image](466,826,538,946) black circle with vertical white line inside"
+}

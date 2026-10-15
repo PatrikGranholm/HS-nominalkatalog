@@ -1,0 +1,16 @@
+{
+ "id": "16-0060",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,174,575,241) Grandinson, Emil\n\n![text](40,289,881,357) Se: Strindberg, A.: 63 brev till E- G- . -"
+}

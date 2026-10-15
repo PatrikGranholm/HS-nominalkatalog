@@ -1,0 +1,16 @@
+{
+ "id": "09-0577",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](698,49,968,233) M 171 a 22:2 & M 171 a 22:3 & M 171 a 22:4\n\n![text](112,250,888,376) [D e G e e r, Louis (1587-1652) affärsman, bruksföretagare]\n\n![text](110,431,911,606) Dahlgren, Erik W., Louis De Geers brev och affärshandlingar 1614-1652.- Louis De Geers vapenaffärer.- Louis De Geers flotta."
+}

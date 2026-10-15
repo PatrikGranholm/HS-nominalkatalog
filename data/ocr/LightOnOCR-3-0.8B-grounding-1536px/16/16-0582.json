@@ -1,0 +1,16 @@
+{
+ "id": "16-0582",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/582",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](768,12,959,90) * D. 937.\n\n![text](40,166,492,237) [ Gustaf III:s ]\n\n![text](38,281,983,467) vistelse i Petersburg 1777. Afskr. af de i St.Petersburger Zeitung 1777 6/6 - 7/7 införda berättelser, jeme anmärkningar af C.Russwurm."
+}

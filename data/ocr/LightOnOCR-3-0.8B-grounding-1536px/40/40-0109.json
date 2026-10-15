@@ -1,0 +1,16 @@
+{
+ "id": "40-0109",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.62,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](64,116,607,175) Salazar, Juan Miguel de\n\n![text](62,219,962,284) Heraldisk handskrift (spansk). (75) bl. 4:0\n\n![text](120,340,825,401) i: Arvid Berghmans heraldiska samling.\n\n![text](783,448,888,511) Y 116\n\n![text](80,620,327,684) acc. 1982/125"
+}

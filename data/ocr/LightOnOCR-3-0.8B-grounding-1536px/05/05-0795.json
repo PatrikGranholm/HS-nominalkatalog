@@ -1,0 +1,16 @@
+{
+ "id": "05-0795",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/795",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![page_number](688,58,807,129) Vp 298\n\n![text](44,149,492,207) Borovino, Andrea\n\n![text](42,261,949,379) VILLA SANGUIGNA. Bagatell i 1 akt. Fri översätttn. av Nils Personne"
+}

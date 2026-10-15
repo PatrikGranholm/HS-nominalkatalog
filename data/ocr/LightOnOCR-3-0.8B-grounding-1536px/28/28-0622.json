@@ -1,0 +1,16 @@
+{
+ "id": "28-0622",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/622",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](753,18,925,102) U. 54 a.\n\n![title](28,241,485,317) [Linné, Carl von]\n\n![text](28,357,972,658) Förteckning på alla under archiatern v. Linnés Präsidio utgifne dissertationer. ✓ Detta märke betecknar att dissertationen är intagen uti Amoenitates Academica. 4:0. 8 bl., varav 6 med skrift."
+}

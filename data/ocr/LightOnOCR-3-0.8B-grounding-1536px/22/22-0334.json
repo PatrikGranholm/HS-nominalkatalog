@@ -1,0 +1,16 @@
+{
+ "id": "22-0334",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](41,155,618,240) [ Karl Knutsson ]\n\n![text](40,267,942,486) Se: Benzelstjerna, G.: Anteckningar till kon. Carl VIII Knutssons historia.- = Engestr. B.III.1.42."
+}

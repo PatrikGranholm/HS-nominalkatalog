@@ -1,0 +1,16 @@
+{
+ "id": "49-0324",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,100,946,216) Wallia, Catharina (1627-1719) adlad Wallenstedt\n\n![text](53,277,540,336) Se: Wallenstedt, Catharina\n\n![text](696,806,868,887) 349 67"
+}

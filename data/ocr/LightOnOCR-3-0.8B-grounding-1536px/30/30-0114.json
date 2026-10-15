@@ -1,0 +1,16 @@
+{
+ "id": "30-0114",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,154,938,270) M a l m b e r g, Bertil Frans Harald (1889-1958) förf.\n\n![text](42,324,977,448) Grottspindlarna. Skådespel i en akt. 29 s. [Genomslagskopia.]\n\n![text](98,503,272,567) L 74:13:3"
+}

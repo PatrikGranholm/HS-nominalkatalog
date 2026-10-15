@@ -1,0 +1,16 @@
+{
+ "id": "37-0003",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.71,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](53,88,414,151) Psalmboken\n\n![text](54,196,352,262) m.m. Även tryck.\n\n![text](109,314,849,431) Ahnlund, N., Excerpter och anteckningar. l portf.\n\n![text](700,429,853,496) L 69:164"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0550",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](746,5,955,80) * D. 1056.\n\n![text](38,158,307,222) Carl XIII\n\n![text](38,266,937,398) Originalbref, till en stor del helt egenhändiga. Samlade från olika håll. 1786-1810.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0058",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](483,114,781,174) Vp 11d:2000/01:06\n\n![text](91,241,353,294) Karlsson, Jonas\n\n![text](89,348,964,464) För kärleks skull. En liten föreställning med sång. Musik: Fredrik Meyer\n\n![text](91,575,878,692) (Duplic. pjäsmanus, Dramaten spelåret 2000/01. Se realkatalogen)"
+}

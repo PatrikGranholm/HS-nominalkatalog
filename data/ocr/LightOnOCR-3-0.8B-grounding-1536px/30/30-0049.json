@@ -1,0 +1,16 @@
+{
+ "id": "30-0049",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](44,191,794,260) Magnus Erikssons landslag\n\n![text](83,367,644,427) Se: Landslag, Magnus Erikssons"
+}

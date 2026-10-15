@@ -1,0 +1,16 @@
+{
+ "id": "39-0213",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.59,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](837,17,948,94) P. 7.\n\n![text](28,247,496,314) Rydelius, Andr.\n\n![text](27,361,999,594) Brevis delineatio collegii canonici vel fundamentatis, in quo opiniones quas voco fundamentales ... explicantur et adversus errores conbrarios muniuntur ... Afskrift. 1700-talet. 4:o."
+}

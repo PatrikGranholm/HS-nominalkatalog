@@ -1,0 +1,16 @@
+{
+ "id": "40-0467",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](777,31,944,97) F. e. 7.\n\n![text](27,246,644,309) Schefferus, Johannes\n\n![text](25,361,999,544) Lapponia. Id est, regionis Lapponum et gentis... descriptio. Francofurti 1673. 4:o. Tr. med egenhändiga anteckningar och tillägg af förf. 4:o."
+}

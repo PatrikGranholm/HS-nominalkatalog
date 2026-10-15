@@ -1,0 +1,16 @@
+{
+ "id": "10-0049",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](40,172,270,242) Diner.\n\n![text](40,287,990,534) Petit diner politique, ou Conversation amicale entre de gros fermiers et quelques pauvres paysans. Tragédie eu l a.1799. (Afskr. efter tryckta,makuler.uppl.) -\n\n![text](141,531,533,590) Se: Latoenaye, M.de"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0160",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](44,216,440,290) Berglind, S\n\n![text](48,331,857,404) 6 visor till polismästaren O. Wannqvist.\n\n![text](190,398,987,524) i: Anhanget, Wargiaden eller handlingar hörande till Anhangets qvartaler.\n\n![text](592,516,698,579) Vo.6."
+}

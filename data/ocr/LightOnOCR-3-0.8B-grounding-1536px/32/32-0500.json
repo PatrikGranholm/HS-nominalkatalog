@@ -1,0 +1,16 @@
+{
+ "id": "32-0500",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,29,950,106) A. 156.\n\n![title](29,247,674,317) Nicolaus de Lyra\n\n![text](30,364,992,657) Postilla super Actus apostolorum et super Epistolas canonicas scilicet Jacobi, Petri, Johannis et Jude cum eiusdem postillis super librum Apocalipsis ... Handskr. från 1300-t. Papper. 1 vol. folio."
+}

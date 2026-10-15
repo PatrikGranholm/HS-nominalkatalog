@@ -1,0 +1,16 @@
+{
+ "id": "16-0457",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](46,181,338,242) Gustaf I\n\n![text](46,294,968,472) Testamentum et donatio arcium et praefectura- rum in Finlandia Johanni filio Finlandiæ Principi.- Fol.\n\n![text](209,492,814,568) = Engestr. B.IV.1.6. (nr 36)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0460",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](818,17,947,98) A. 28.\n\n![text](24,249,544,324) Martyrologium\n\n![text](29,361,700,437) Strengense. Perg. 1 vol. folio.\n\n![text](92,539,466,673) Även: MfH 316 (neg.) 342 (pos.)"
+}

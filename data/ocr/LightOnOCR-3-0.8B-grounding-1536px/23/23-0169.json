@@ -1,0 +1,16 @@
+{
+ "id": "23-0169",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/169",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](783,21,935,99) Vp. 24.\n\n![text](29,209,651,280) K e l l g r e n , Johan Henrik\n\n![text](30,327,955,509) Aeneas i Carthago. Tragedie i fem acter med prolog [efter Gustaf III:s plan utarbetad]. - 4:o. (Afskr.fr.sl. af 1700-t.)"
+}

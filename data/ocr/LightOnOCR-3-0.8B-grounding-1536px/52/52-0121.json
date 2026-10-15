@@ -1,0 +1,16 @@
+{
+ "id": "52-0121",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](681,13,929,96) i: V.s. 143.\n\n![text](27,238,707,306) Z i b e t , Christopher Bogislaus\n\n![text](27,347,994,533) [Verser av Z-.] Kurréaden eller ett minnes-qvä- de öfver den oförliknelige ickornen ... som med döden afgick ... år 1765.-\n\n![text](696,816,866,887) LZL 25"
+}

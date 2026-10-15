@@ -1,0 +1,16 @@
+{
+ "id": "19-0430",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](750,27,976,95) i:H.10c:49.\n\n![text](54,246,607,322) [Herbst, Erik Abraham]\n\n![text](53,364,769,431) Skepparbrev. 1794. - Perg.atlasfol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0248",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](12,242,549,322) [Lagerlöf, Petrus]\n\n![text](26,367,258,431) Hans lefnad\n\n![text](153,461,970,598) i: Bjurbäck, Biographier etc.,1, sid. 40. I. 6."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0238",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/238",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](43,111,362,167) Barnhuset\n\n![list](45,218,503,282)\n- frimurarehuset 1623 ff.\n\n![text](43,335,502,398) Ahnlund, Nils, excerpter.\n\n![text](97,448,268,512) i: L 69:7"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1051",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1051",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](809,28,961,101) M. 118.\n\n![text](38,162,616,229) B a e i j e r , Georg Henric\n\n![text](40,272,944,397) Beskrifning öfver staden Ystad, författad år 1793. - Orig. Fol. 181 bl.\n\n![text](285,434,488,497) ———— Orig. Fol."
+}

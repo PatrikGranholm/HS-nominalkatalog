@@ -1,0 +1,16 @@
+{
+ "id": "31-0059",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](625,23,914,87) Kempes autogr.\n\n![text](31,242,955,361) Meissner, August Herman Ernst Bernhard (1833-1903) musiker\n\n![text](35,409,972,477) [Pianokomposition]. 20 nov.1891. Tv.8:o. 1 bl."
+}

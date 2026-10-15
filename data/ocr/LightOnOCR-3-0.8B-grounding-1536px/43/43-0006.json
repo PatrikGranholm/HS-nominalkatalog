@@ -1,0 +1,16 @@
+{
+ "id": "43-0006",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](162,254,651,333) Slaka socken, Österg. län.\n\n![text](162,372,450,444) F.h.7. avd.51.\n\n![text](707,801,876,879) 500 87"
+}

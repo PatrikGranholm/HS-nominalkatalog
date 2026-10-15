@@ -1,0 +1,16 @@
+{
+ "id": "14-0085",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,169,703,242) [ F r a n k f u r t a.d. Oder ]\n\n![text](42,284,966,411) Se: Börstel: Journal de voyage ... 1711-14. - = M. 228."
+}

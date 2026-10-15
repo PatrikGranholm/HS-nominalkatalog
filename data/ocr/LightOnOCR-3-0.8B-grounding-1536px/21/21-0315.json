@@ -1,0 +1,16 @@
+{
+ "id": "21-0315",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](604,39,936,102) Vp 11e:1994/95:6\n\n![text](71,151,750,216) Jalmert-Moritz, Inger (1942- )\n\n![text](357,216,385,266) &\n\n![text](72,269,483,331) Tinbäck du Rées, Kay\n\n![text](70,354,972,525) FLODHÄSTAR, FINNS DOM? Pjäs för Dockteatern. Fritt efter boken \"Sagan om flodhästen\" av Arne Norlin.\n\n![text](71,584,730,702) Pjäshäfte Stockholms Stadsteater spelåret 1994/95. Duplic.\n\n![image](459,827,531,944) black circular icon with vertical gray stripe"
+}

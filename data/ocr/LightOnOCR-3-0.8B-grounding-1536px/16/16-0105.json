@@ -1,0 +1,16 @@
+{
+ "id": "16-0105",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](90,135,704,262) [G r a y, Thomas (1716-1771) eng. skald, univ. lär.]\n\n![text](86,317,999,548) Arvid Stålanes översättning av Thomas Grays dikt Elegy written in a country church yard (1751); Elegi skriven på en lantkyrkogård (1943 i All världens lyrik)\n\n![text](201,600,703,663) i: R 58:1 (Stålane, Arvid)\n\n![image](462,823,533,941) black circular stamp with vertical white line"
+}

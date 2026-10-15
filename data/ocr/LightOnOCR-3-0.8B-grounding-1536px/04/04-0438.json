@@ -1,0 +1,16 @@
+{
+ "id": "04-0438",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](734,18,877,90) I.b.21.\n\n![text](40,181,678,370) Berzelius, Johan Jacob Autobiografi. - Orig. Fol."
+}

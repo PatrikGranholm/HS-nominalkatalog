@@ -1,13 +1,16 @@
 {
  "id": "01-0024",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/24",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 17.13,
+ "temperature": 0.0,
+ "seconds": 2.73,
  "image_size": [
   1536,
   907
  ],
- "text": "![text](37,58,974,213) [Abrahamus Andreae Angermannus]\n\n![text](42,239,505,312) Ahnlund, Nils, excerpter.\n\n![text](97,354,305,418) i: L 69:111"
+ "text": "![text](37,57,974,212) [Abrahamus Andreae Angermannus]\n\n![text](42,237,505,312) Ahnlund, Nils, excerpter.\n\n![text](97,354,305,418) i: L 69:111"
 }

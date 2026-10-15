@@ -1,0 +1,16 @@
+{
+ "id": "32-0197",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/197",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](27,252,467,319) M ö h l m a n , Jacob\n\n![text](29,362,685,437) Ägare till handskriften S. 173."
+}

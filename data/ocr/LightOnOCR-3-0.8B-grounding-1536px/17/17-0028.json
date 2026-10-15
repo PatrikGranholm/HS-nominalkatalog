@@ -1,0 +1,16 @@
+{
+ "id": "17-0028",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.42,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](59,137,931,250) G y l l e, Anders (1602-1665) president, legat, adlad Gyldenklou\n\n![text](60,309,471,368) Se: Gyldenclou, Anders"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0720",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,257,340,324) Skeninge\n\n![text](27,364,894,488) Se: Hadorph, J., Om Skeninge stad och dess monumenter.\n\n![text](109,476,974,605) i: Peringskiöld, J., Monumenta Sveo-Gothorum 7,83. F. h. 7."
+}

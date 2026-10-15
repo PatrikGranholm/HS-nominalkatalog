@@ -1,0 +1,16 @@
+{
+ "id": "48-0066",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](120,140,662,215) [ Troili, Jeanne Marie ]\n\n![text](157,340,498,402) Bouppteckning 1863\n\n![text](419,481,606,542) i: L 50:11\n\n![image](466,821,537,938) circular hole with vertical black stripe\n\n![text](703,798,875,872) 590 87"
+}

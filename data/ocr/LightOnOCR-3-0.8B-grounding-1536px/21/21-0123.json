@@ -1,0 +1,16 @@
+{
+ "id": "21-0123",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.28,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](562,21,938,83) efter A.247:Köpenhamn.\n\n![text](48,157,460,231) [ Ingrid, St.]\n\n![text](47,271,885,397) Fragmentum processus canonizationis beate Ingridis 1497. - 2 bl. Fol. Fotolitogr.\n\n![text](45,408,911,523) Efter original i Köpenhamns universitetsbibliotek (Addit. 645), som varit omsl. kring Ribe Stadsrett.\n\n![text](801,603,966,674) 1908/31."
+}

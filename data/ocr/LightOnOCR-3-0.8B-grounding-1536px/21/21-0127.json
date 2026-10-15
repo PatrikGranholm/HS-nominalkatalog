@@ -1,0 +1,16 @@
+{
+ "id": "21-0127",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](12,252,275,318) +Inlagor\n\n![text](45,428,946,486) Presterskapetz inlagor emot philosophiam Cartesii ...\n\n![text](48,537,657,601) Se: [Cartesius, R.]. A.987a (nr 7)."
+}

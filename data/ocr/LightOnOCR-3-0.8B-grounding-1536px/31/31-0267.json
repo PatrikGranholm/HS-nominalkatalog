@@ -1,0 +1,16 @@
+{
+ "id": "31-0267",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](851,58,938,124) T 42\n\n![text](40,113,618,227) M i c h a l, Emil Gustaf (1854- sufflör\n\n![text](42,281,971,460) Tal- och Sångpjeser uppförda å Stockholms samtliga teatrar och öfriga lokaler spelåren 1863-1913. [Fotogr. kopia.] 1 vol. fol.\n\n![text](42,566,932,629) Förteckning för åren 1737-1863 se Dahlgren, F.A.\n\n![image](459,806,531,931) circular black stamp with vertical white line"
+}

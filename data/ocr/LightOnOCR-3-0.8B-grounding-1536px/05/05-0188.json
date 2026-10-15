@@ -1,0 +1,16 @@
+{
+ "id": "05-0188",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](724,62,956,125) M 171 a 20:3\n\n![text](100,192,453,266) [Björn, Anders]\n\n![text](96,317,929,487) Dahlgren, Erik W., Excerpter för uppsatsen: \"Johan Mårtensson Aschaneus och Anders Björn. Två levnadsbilder från 1600-talet.\""
+}

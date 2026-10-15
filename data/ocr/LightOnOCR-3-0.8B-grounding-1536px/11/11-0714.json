@@ -1,0 +1,16 @@
+{
+ "id": "11-0714",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/714",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](29,224,999,279) Ekmarck, Anders, & Victorin, Jonas\n\n![text](29,336,946,409) Förbättringar vid katekesen. 1781. 7 bl. fol.\n\n![text](70,457,927,581) i: Samf:s Pro fide et christianismo arkiv, 3:1:30."
+}

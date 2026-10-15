@@ -1,0 +1,16 @@
+{
+ "id": "09-0328",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,177,455,244) D a l i n , Olof von\n\n![text](42,292,451,355) Verser. Afskrifter.\n\n![text](121,347,924,471) i: Bleumer, J.G.: Vice-bok[!] uplagd åhr 1760. - Tv.-4:0. = Vs. 57.\n\n![text](122,479,959,601) \": Witterhetsstycken, mest fr. midten o. sen. delen af 1700-t. - 4:0. = Vs.58."
+}

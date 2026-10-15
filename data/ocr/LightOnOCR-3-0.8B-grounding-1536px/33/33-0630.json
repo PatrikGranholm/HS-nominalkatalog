@@ -1,0 +1,16 @@
+{
+ "id": "33-0630",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](297,28,712,272) STOP\n\n![text](0,317,851,740) 33 No-of"
+}

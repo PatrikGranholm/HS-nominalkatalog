@@ -1,0 +1,16 @@
+{
+ "id": "19-0448",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](746,27,935,98) * D. 986.\n\n![text](37,174,897,247) Hermannson, Matthias von, greve\n\n![text](38,287,918,477) Reflexioner öfwer Sveriges svåra belägenhet vid 1789 års början.- Protocoll hållit på Riddarehuset i Stockholm.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0508",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/508",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](818,18,979,112) N. 96:1-2.\n\n![text](64,231,616,287) Johansson, Johan Fredrik\n\n![text](64,341,921,462) Anteckningar från doc. J.F. Johanssons kollegier i latinsk syntax. 1-2. Axel Raphael. 8:o.\n\n![text](102,511,372,575) [1.] H.T. 1869."
+}

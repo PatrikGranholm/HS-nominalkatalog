@@ -1,0 +1,16 @@
+{
+ "id": "42-0566",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](48,109,522,175) Skotteböcker\n\n![text](46,222,999,343) som tidigare funnits på KB, har sedermera överlämnats till Stockholms stadsarkiv."
+}

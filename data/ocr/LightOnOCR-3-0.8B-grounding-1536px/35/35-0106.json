@@ -1,0 +1,16 @@
+{
+ "id": "35-0106",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](718,18,929,102) I. p. 8 a.\n\n![text](24,247,604,313) Palmsvärd, Jan Eric\n\n![text](26,358,965,486) Egenhändig levernesbeskrivning. En vol. folio, blå pappärmar. 1 konvolut."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0405",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](798,17,994,224) A. 168. P. 82 Vu.15,16.\n\n![text](25,217,633,340) Petan, D = Petan\n\n![text](29,359,562,431) Handskrifter tillhöriga P."
+}

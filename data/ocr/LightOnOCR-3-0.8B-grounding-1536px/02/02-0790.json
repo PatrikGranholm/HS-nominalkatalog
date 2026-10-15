@@ -1,0 +1,16 @@
+{
+ "id": "02-0790",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/790",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](790,36,959,106) * D.139.\n\n![text](38,199,777,271) Atterbom, Per Daniel Amadeus\n\n![text](38,314,998,387) Korstågens historia. Föreläsningar. - Orig.4:0."
+}

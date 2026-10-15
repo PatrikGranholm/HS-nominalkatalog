@@ -1,0 +1,16 @@
+{
+ "id": "13-0870",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/870",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](94,137,933,252) Forseth, Carl Einar Andreas (1892-1988) konstnär\n\n![text](151,304,999,377) Se: [Landby, Torsten], Till T.L. den 7.3.1933."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0322",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](29,139,825,254) S a n d l e r, Rickard Johannes (1884-1964) statsminister\n\n![text](30,344,804,403) Tal till Ellen Hagen den 15 september 1943.\n\n![text](104,488,271,545) i: L 87:1"
+}

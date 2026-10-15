@@ -1,0 +1,16 @@
+{
+ "id": "08-0179",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](42,157,398,234) Collegium\n\n![text](42,276,194,347) i logik\n\n![text](142,339,983,464) i: Collegia logica, metaphysica et theologica. - P. 14."
+}

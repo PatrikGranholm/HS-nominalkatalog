@@ -1,0 +1,16 @@
+{
+ "id": "40-0298",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](761,22,990,99) i: Vt. 128.\n\n![text](23,239,646,319) [S a n d e l s , Johan August]\n\n![text](24,354,495,428) Verser till honom 1819."
+}

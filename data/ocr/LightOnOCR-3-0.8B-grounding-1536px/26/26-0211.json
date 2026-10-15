@@ -1,0 +1,16 @@
+{
+ "id": "26-0211",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,58,161,117) Dikter\n\n![text](37,132,868,254) [Lagerkvisit, Pär Fabian (1891-1947)] förf.\n\n![text](35,338,961,405) Hembygd. Text av P-L-. Musik av D. E. Andersson..\n\n![text](164,483,992,598) i: L 120:1 Bil. till brev från D. E. Andersson till P. L."
+}

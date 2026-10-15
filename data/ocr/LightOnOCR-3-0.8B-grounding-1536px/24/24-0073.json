@@ -1,0 +1,16 @@
+{
+ "id": "24-0073",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](96,177,799,242) Koch, Martin (1882-1940) författare\n\n![text](97,297,855,407) Självporträtt och Koch-porträtt av andra konstnärer. 16 st.\n\n![text](207,481,412,540) i: L 64:1:2"
+}

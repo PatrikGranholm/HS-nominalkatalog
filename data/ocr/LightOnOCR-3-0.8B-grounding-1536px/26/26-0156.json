@@ -1,0 +1,16 @@
+{
+ "id": "26-0156",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](737,31,942,104) L 120:1-103\n\n![text](32,143,831,261) Lagerkvist, Pär Fabian (1891-1974) förf.\n\n![text](31,345,999,524) Pär Lagerkvists samling. Brev till och från P- L-, dag- och anteckningsböcker, manuskript m.m. [Se för-teckning i realkat.]"
+}

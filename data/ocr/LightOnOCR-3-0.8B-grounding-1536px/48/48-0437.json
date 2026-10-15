@@ -1,0 +1,16 @@
+{
+ "id": "48-0437",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/437",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](777,12,948,106) $^{\\text{D. 733.}}$\n\n![text](24,234,666,314) [Ulrica Eleonora]\n\n![text](25,356,964,425) Drottning Ulrica Eleonora den mildas Historia.\n\n![text](705,802,877,877) 48 436"
+}

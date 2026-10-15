@@ -1,0 +1,16 @@
+{
+ "id": "05-0774",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/774",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.69,
+ "image_size": [
+  1536,
+  1002
+ ],
+ "text": "![text](53,72,870,231) B o r g h, Johan Aron (1742-1785) hovrättsråd, adlad Adelborg Se: Adelborg, Johan Aron"
+}

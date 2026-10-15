@@ -1,0 +1,16 @@
+{
+ "id": "52-0419",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](18,237,137,324) Ö g a\n\n![text](24,358,964,484) Se: Schützercrantz, H., Afhandling om ögats struktur ... X. 66.\n\n![text](692,814,866,891) 52 479"
+}

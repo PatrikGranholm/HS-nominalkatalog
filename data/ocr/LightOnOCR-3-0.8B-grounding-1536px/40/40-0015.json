@@ -1,0 +1,16 @@
+{
+ "id": "40-0015",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](529,27,922,87) NS 1974/98:5 Edfelt\n\n![text](19,143,772,261) S a c h s, Nelly (Leonie) (1891-1970) förf.\n\n![text](18,314,984,439) Flucht und Verwandlung, 9 s. [Maskinskr., varav 4 s. genomslagskop.]\n\n![text](17,429,940,547) Bil. till brev från Nelly Sachs till Johannes och Brita Edfelt 11.5.1958"
+}

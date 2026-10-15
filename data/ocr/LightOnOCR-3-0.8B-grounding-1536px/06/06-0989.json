@@ -1,0 +1,16 @@
+{
+ "id": "06-0989",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/989",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](87,109,761,172) Båtsmanshåll på Gotland\n\n![text](88,254,867,311) Handlingar rörande Klinters rote 1805-1841\n\n![text](200,336,369,398) i: 97:6:1"
+}

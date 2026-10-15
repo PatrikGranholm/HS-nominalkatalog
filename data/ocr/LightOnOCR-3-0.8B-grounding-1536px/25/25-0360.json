@@ -1,0 +1,16 @@
+{
+ "id": "25-0360",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](805,17,927,150) [L]\n\n![text](637,137,946,284) Acc. 1965/90\n\n![text](44,272,862,434) KÖRLINGSKA NOTSAMLINGEN\n\n![text](55,427,848,627) August, Sven och Felix Körling"
+}

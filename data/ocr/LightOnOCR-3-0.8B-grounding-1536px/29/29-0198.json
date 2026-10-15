@@ -1,0 +1,16 @@
+{
+ "id": "29-0198",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,27,927,102) D. 19.\n\n![text](24,249,603,319) Ludvigsson, Rasmus\n\n![text](24,354,944,427) Utkast till en chrönika ifrån 1238 till 1520.\n\n![text](27,429,234,491) Orig. Fol."
+}

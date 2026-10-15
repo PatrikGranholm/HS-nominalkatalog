@@ -1,0 +1,16 @@
+{
+ "id": "30-0125",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](87,240,484,303) Malmberg, Bertil\n\n![text](88,359,278,418) Änkans son.\n\n![text](124,461,822,590) Tryckmanus, Svenska Dagbladet, mars 1926. i: Autografsamlingen."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0052",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/52",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](753,11,912,96) B.821b.\n\n![text](66,244,600,300) Svedelius, Wilhelm Erik\n\n![text](64,354,958,530) Anteckningar från prof. Svedeli föreläsningar över Sveriges statskunskap under läsåret 1870. [Av Axel Raphael.] 8:o.\n\n![page_number](709,801,881,879) 46 051"
+}

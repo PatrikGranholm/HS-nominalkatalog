@@ -1,0 +1,16 @@
+{
+ "id": "22-0211",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.11,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](40,197,738,269) \" Kalifen i Bagdad \"\n\n![text](38,314,983,441) Romance ur Califen i Bagdad, med svenska ord.-i: Tonstycken, Samling ... = S. 180."
+}

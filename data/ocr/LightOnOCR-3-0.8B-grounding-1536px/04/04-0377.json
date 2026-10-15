@@ -1,0 +1,16 @@
+{
+ "id": "04-0377",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,231,955,357) [ B e r l i n, Christian Gissel, prost i Balkåkra (1800-1863) ]\n\n![text](54,410,664,467) Schönbeck, H. O., Anteckningar om B.\n\n![text](270,516,781,584) I: I. 68:1, bl. 37-41, 52-54."
+}

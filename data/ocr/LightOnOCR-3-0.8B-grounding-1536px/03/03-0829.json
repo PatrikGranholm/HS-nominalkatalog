@@ -1,0 +1,16 @@
+{
+ "id": "03-0829",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/829",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](77,131,824,197) B e r c h, Fredric (1738-1802) kansliråd\n\n![text](76,243,879,371) Kvitto på mottagande av en summa pengar för Kungl. sekr. von Engeströms räkning 1767\n\n![text](135,422,430,476) i: Autografsaml."
+}

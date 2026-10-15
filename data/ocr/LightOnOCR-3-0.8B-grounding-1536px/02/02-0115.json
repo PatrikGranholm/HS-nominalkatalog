@@ -1,0 +1,16 @@
+{
+ "id": "02-0115",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](31,203,914,281) [Andersson, Sven, från Stannums by]\n\n![text](31,324,998,451) Om drängen Sven Andersson i Stannums by ... som bekänt sig ha haft beblandelse med en skogsrå.\n\n![text](72,500,998,625) i: Hyltén-Cavallius, G.O., Svenska folksägner och folkseder. Fol. V.s.7:1:3."
+}

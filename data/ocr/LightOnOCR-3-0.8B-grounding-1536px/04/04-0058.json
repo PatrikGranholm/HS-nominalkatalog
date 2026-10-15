@@ -1,0 +1,16 @@
+{
+ "id": "04-0058",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](700,44,922,121) $\\dot{c} * D.944.$\n\n![text](44,212,724,287) Bergengren, Adam Ludvig\n\n![text](44,328,998,461) Allerödmjukaste memorial d.28 jan.1762 [ang. årlig bevillning jämte förslag till bevillning]"
+}

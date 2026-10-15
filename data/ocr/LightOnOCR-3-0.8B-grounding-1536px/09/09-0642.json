@@ -1,0 +1,16 @@
+{
+ "id": "09-0642",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/642",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](25,207,692,292) [De la Gardie, Jacob]\n\n![text](27,330,975,583) Memorial hwarefter K. M:t will, at feldtherren grefwe Jacob De la Gardie sig i Kongl. M:ts frånwaru rätta skall. Datum Elfsnabben d. 3 junij 1630.\n\n![text](151,607,685,687) Engestr. B.I.1.1. (nr 67)."
+}

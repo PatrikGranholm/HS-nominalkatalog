@@ -1,0 +1,16 @@
+{
+ "id": "33-0352",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/352",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.31,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](164,257,614,324) Norunda härad, Ups.län.\n\n![text](164,361,351,433) F.h.2:47."
+}

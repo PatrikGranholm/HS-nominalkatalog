@@ -1,0 +1,16 @@
+{
+ "id": "37-0525",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,18,930,101) Vu. 58.\n\n![text](22,240,790,431) Le Reveil d'Epiméide Prologue en musique. 1 vol. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0657",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/657",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](770,10,909,75) L 55:35\n\n![text](32,144,983,212) C e n t r a l f ö r b u n d e t f ö r socialt arbete\n\n![text](31,257,996,396) Handlingar (i: Kerstin Hesselgrens efterlämnade paper)"
+}

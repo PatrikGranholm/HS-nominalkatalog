@@ -1,0 +1,16 @@
+{
+ "id": "34-0104",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/104",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](27,249,505,316) Olofsson, Johan\n\n![text](26,361,951,484) Böneskrift till drottning Kristina från borgmäst. i Sala (förut i Norrtälje) J- O-. Odat.\n\n![text](233,531,781,600) Engestr. B.I.1.1.(N:o 133)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0286",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.56,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,246,707,317) Riseberga kloster\n\n![text](27,359,966,433) Se: Lista på själamässor. A. 134."
+}

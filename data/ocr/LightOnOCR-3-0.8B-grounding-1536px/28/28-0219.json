@@ -1,0 +1,16 @@
+{
+ "id": "28-0219",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.54,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,244,787,324) [Lillienberg, Erik Gustaf]\n\n![text](27,364,992,493) Se: Falck, J.I.: Berättelse om E-G-L-sista stunder i: Lillienbergiana I. $\\ell$ .12."
+}

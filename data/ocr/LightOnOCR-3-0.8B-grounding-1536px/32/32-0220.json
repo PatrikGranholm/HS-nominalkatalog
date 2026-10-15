@@ -1,0 +1,16 @@
+{
+ "id": "32-0220",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](572,72,875,142) Vp 11e:1982/83:6\n\n![text](53,187,635,254) M ö l l e r , Lotte (1938- )\n\n![text](56,306,796,365) En ren flicka. Med dikter av Karin Boye.\n\n![text](55,527,982,653) Pjäshäfte Stockholms Stadsteater spelåret 1982/83. [Duplic.]"
+}

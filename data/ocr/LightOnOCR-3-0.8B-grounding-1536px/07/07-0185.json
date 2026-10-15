@@ -1,0 +1,16 @@
+{
+ "id": "07-0185",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](57,112,909,224) C a r l é n, Johan Gabriel (1814–1875) jurist, förf.\n\n![text](57,279,725,348) \"Jakobsstegen\". Diktmanuskript. 1 s.\n\n![text](112,399,407,454) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0130",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](777,18,928,111) B. 873.\n\n![text](28,257,427,321) Riksbanken\n\n![text](29,357,907,436) Instruktioner rörande banken. 4:o, 1 portf."
+}

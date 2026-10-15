@@ -1,0 +1,16 @@
+{
+ "id": "21-0002",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](638,46,890,118) V.p. 11 b 29\n\n![text](67,247,97,307) I\n\n![text](67,412,975,564) I Ems. Proverbe i en akt. Öfversättning. Kan även kallas Rivaler i krinolin.\n\n![text](68,587,929,657) 1870-talet. 8:0."
+}

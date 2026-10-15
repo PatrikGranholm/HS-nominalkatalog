@@ -1,0 +1,16 @@
+{
+ "id": "21-0172",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![title](55,224,182,282) Iris\n\n![text](55,389,877,514) din a ögon blänka/ som himlen i sin klarhets högd/ ...\n\n![text](274,557,636,627) I: V.s.33 a (nr 27)."
+}

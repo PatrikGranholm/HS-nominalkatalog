@@ -1,0 +1,16 @@
+{
+ "id": "13-0848",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/848",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](39,181,618,252) Forselius, C A\n\n![text](40,297,962,424) Se: Sjöberg, E.: Brev från E- S- ... 1821-27.- = Ep.S. 18."
+}

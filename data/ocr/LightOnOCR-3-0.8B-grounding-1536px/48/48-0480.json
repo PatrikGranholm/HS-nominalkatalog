@@ -1,0 +1,16 @@
+{
+ "id": "48-0480",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](787,13,953,96) $^{xB.}$ 219.\n\n![text](25,244,97,311) U m\n\n![text](27,354,848,424) Styrilse Konunga och Höfdinga. Fragment.\n\n![text](705,803,879,878) 62b 8b"
+}

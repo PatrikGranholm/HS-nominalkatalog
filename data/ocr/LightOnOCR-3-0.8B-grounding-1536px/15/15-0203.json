@@ -1,0 +1,16 @@
+{
+ "id": "15-0203",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](84,138,625,214) [ Ge i j e r, Carl Fredrik ]\n\n![text](125,345,371,404) Bouppteckning\n\n![text](426,454,606,515) i: L 50:11"
+}

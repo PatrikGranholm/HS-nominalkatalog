@@ -1,0 +1,16 @@
+{
+ "id": "03-0407",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](111,142,687,260) [Bellin, Carl Christian trumslagare]\n\n![text](109,309,853,375) Funck, Carl (1708-1783) överste, riksråd\n\n![text](110,398,964,515) Anhållan om resepass för Sven Landvick, Carl Christian Bellin och Jan Jöran Rosendahl, 1756\n\n![text](204,576,497,630) i: Autografsaml."
+}

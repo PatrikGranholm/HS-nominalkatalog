@@ -1,0 +1,16 @@
+{
+ "id": "04-0392",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](45,101,562,159) Ps.- Bernardus Claraevallensis\n\n![text](131,209,428,269) De vita solitaria\n\n![text](796,108,957,167) Huseby 28\n\n![text](822,169,885,257) [A]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0713",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](41,184,437,257) Hiärne, Urban\n\n![text](41,301,777,376) Förvarsskrift för Paykull. Afskr.-\n\n![text](183,417,612,488) = Rålamb. Fol., nr. 94."
+}

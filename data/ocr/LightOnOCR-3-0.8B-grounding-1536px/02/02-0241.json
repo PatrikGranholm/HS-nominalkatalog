@@ -1,0 +1,16 @@
+{
+ "id": "02-0241",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.58,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](5,207,281,299) [A n s g a r]\n\n![text](27,322,462,404) Se: Rimbertus. A. 49"
+}

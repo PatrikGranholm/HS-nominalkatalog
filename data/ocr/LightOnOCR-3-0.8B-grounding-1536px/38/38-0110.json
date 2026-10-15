@@ -1,0 +1,16 @@
+{
+ "id": "38-0110",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](55,244,211,318) R i g a\n\n![text](57,360,590,424) Jesuitkollegiet. Bibliotek\n\n![text](98,474,970,541) Se: Bothvidi, Johannes, Inventarium...1622.\n\n![text](801,549,918,627) U 383"
+}

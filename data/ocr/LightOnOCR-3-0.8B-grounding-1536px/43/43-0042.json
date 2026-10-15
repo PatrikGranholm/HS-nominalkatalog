@@ -1,0 +1,16 @@
+{
+ "id": "43-0042",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](27,248,180,321) S l ä p\n\n![text](27,354,1000,548) Se: Supplique, Ödmiuk, til Mademoiselle Richardson wid 1765 års riksdag [om att få behålla släpen]. i: Vs. 56, pag. 6 ff.\n\n![text](707,804,879,881) LbO Eb"
+}

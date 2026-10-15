@@ -1,0 +1,16 @@
+{
+ "id": "34-0124",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](29,239,957,318) [01 s s o n , Per, talman +1693]\n\n![text](29,361,420,424) Grafverser öfver O.\n\n![text](170,469,580,543) Rålamb. 4:o N:o 155."
+}

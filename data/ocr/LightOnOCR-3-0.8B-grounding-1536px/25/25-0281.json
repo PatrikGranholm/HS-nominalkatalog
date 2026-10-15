@@ -1,0 +1,16 @@
+{
+ "id": "25-0281",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/281",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](816,42,985,116) i: K.47.\n\n![text](42,184,942,260) \"Den kyska drottningens räddning\"\n\n![text](40,301,924,424) eller \"Om en konung i Polen och en kounug i Böhmen\". Bl.196 v - 218 v."
+}

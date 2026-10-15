@@ -1,0 +1,16 @@
+{
+ "id": "20-0783",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/783",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](279,17,672,287) STOP\n\n![text](16,357,853,632) 20 Ho-Hö"
+}

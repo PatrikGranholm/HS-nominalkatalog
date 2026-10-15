@@ -1,0 +1,16 @@
+{
+ "id": "38-0150",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![list](3,207,505,284)\n+ Riksdagen 1713\n\n![text](51,379,755,461) Se: Frucht af Bender ... (I: V.s.33 a.)"
+}

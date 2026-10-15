@@ -1,0 +1,16 @@
+{
+ "id": "01-0616",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](724,43,946,106) i: M.104:8.\n\n![text](27,207,422,272) A l l v i n , Jonas\n\n![text](29,316,932,437) Anteckningar till en beskrifning öfver Norra och södra Wedbo samt Mo och Wista härad.\n\n![text](31,437,257,501) Orig. Fol.\n\n![text](190,485,992,609) i: Lagergren, J.E., Saml. till Smålands hist. o. beskrifning. 8."
+}

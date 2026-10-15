@@ -1,0 +1,16 @@
+{
+ "id": "43-0210",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](183,254,551,318) Sollentuna socken.\n\n![text](181,367,387,429) Runstenar.\n\n![text](179,474,692,550) F.b.18. sid.29-31; 36-52.\n\n![text](707,801,879,879) 607 87"
+}

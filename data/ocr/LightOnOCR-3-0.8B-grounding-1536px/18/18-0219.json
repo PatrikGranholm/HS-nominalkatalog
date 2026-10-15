@@ -1,0 +1,16 @@
+{
+ "id": "18-0219",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,185,678,248) Hammarsköld, Lorenzo\n\n![text](40,297,981,537) Den nya Hercules vid skiljovägen, eller Ilmoni vid Skeppsbron. Skådespel i en akt. - i: Hammarsköld, L., Efterlämnade handskrifter. III.- 4:0. = Vf. 112:3."
+}

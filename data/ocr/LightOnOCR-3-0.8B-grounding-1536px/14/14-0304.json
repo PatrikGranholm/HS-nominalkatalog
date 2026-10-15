@@ -1,0 +1,16 @@
+{
+ "id": "14-0304",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](818,23,970,96) X. 654.\n\n![text](46,158,966,242) F r i e s , Elias ( Professor, f. 1794, d. 1878).\n\n![text](42,277,988,529) Systematisk uppställning av de i oeconomiskt, medicinskt, tekniskt och physiologist hänseende märkvärdigaste växterna. 1852. Efter F-s föreläsningar i Upsala vårterminen 1852. -"
+}

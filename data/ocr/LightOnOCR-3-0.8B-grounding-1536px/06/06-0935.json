@@ -1,0 +1,16 @@
+{
+ "id": "06-0935",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/935",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](798,67,966,139) Vt. 106.\n\n![text](44,174,557,242) Busser, Joh. Bened.\n\n![text](43,284,924,477) På...Arfprins Carls...namnsdag den 28 Jan. 1768, underdålig fröjdebetygelse yttrad på Kongl. Cadet Corpsens wägnar. - Orig. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0009",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,251,466,321) Medborgaren\n\n![text](27,361,946,434) Den glade medborgaren. Divertissement [1790].\n\n![text](27,418,112,490) 8:0.\n\n![text](111,498,516,564) Se: Envallsson, C.M.\n\n![text](801,495,967,568) Vp. 112."
+}

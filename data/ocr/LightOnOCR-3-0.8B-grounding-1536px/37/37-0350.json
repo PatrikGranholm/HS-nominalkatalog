@@ -1,0 +1,16 @@
+{
+ "id": "37-0350",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,247,550,321) R e g e r i n g s f o r m\n\n![text](29,350,992,433) Konungh Sigismundi regementsform, 12 juli 1594.\n\n![text](194,467,746,544) Engestr. B.I.1.17.(N:o 16)."
+}

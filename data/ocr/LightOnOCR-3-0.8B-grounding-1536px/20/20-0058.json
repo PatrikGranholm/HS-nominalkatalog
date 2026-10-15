@@ -1,0 +1,16 @@
+{
+ "id": "20-0058",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.18,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,33,85,102) 1.\n\n![text](42,197,392,267) [ Holland ]\n\n![text](40,314,961,437) Se: Benzelstierna, G.: Anteckningar under vistelsen i Paris och H- . 1721. = M. 221.\n\n![text](60,450,961,566) \": Beronius, M. O.: Almanacks-anteckningar 1726.- = M. 223.\n\n![text](60,574,961,684) \": Börstel: Journal de voyage ...1711-14.- = M. 228.\n\n![text](60,687,961,806) \": Carleson, E.: Anteckn. under en utländsk resa 1726/27.- 12:o. = M. 229."
+}

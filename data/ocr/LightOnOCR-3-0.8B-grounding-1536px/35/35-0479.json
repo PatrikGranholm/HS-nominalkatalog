@@ -1,0 +1,16 @@
+{
+ "id": "35-0479",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](27,25,951,108) 5. ×D. 435, 436.\n\n![text](29,248,381,311) Petri, Olaus\n\n![text](30,368,994,661) Cronnicka Svecanna schreffvin i Mariæstadh anno 1613 [-14] af Nils Jönsson. Fol. 276 s. (Ex.28= Nils Jönssons, = ex. Meinander-Lindström a.) En Svensk chrönika. Fol. 180 s.Hfrb. (Ex. 29= ex. Meinander-Lindström b.)\n\n![image](461,829,533,948) black circular mark with vertical line"
+}

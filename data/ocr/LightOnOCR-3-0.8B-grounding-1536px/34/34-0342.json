@@ -1,0 +1,16 @@
+{
+ "id": "34-0342",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/342",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](805,19,974,91) I. o. 8.\n\n![text](27,129,999,250) Oxenstierna, Axel (1583–1654) Grefve, Rikskanslär\n\n![text](28,247,999,656) Fogde och gårdsräenskaper 1–2. Orig. 2 vol. fol. Innehåller: I:1: Kassaräkningar 1627–28;– I:2: Kassakonto 1630–42;– I:3: Specials räkning för Tidö gårds intrader med scaffaren Erich Joenson 1652;– I:4: Inventarium uppå boskapen wedh Tijdo 1655;– II: Landbofogden Johan Gilbertssons kassa-räkningar 1639–43."
+}

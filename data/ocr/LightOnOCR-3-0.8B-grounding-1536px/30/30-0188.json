@@ -1,0 +1,16 @@
+{
+ "id": "30-0188",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](85,188,888,319) M a l m s t r ö m, Bernhard Elis (1816-1865)\n\n![text](88,363,522,431) Angelika, elegi. 1840\n\n![text](516,477,748,544) i: Dep. 104"
+}

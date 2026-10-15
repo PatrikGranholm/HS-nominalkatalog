@@ -1,0 +1,16 @@
+{
+ "id": "09-0757",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/757",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](203,257,712,321) Delsbo socken, Gävleb.län.\n\n![text](201,368,531,437) F.h.5. avd.17 b.\n\n![text](201,477,774,550) F.m.18. n:o 76,77,planscher.\n\n![text](201,592,366,662) F.1.9:5."
+}

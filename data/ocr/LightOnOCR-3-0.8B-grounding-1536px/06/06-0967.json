@@ -1,0 +1,16 @@
+{
+ "id": "06-0967",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/967",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](757,29,999,101) i: Vt.128:1.\n\n![text](41,187,472,260) Byström, J. N.\n\n![text](40,301,959,436) An Byström d.29 Sept.1829 von Tegnér. Afskr. - 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0769",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/769",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](122,146,954,322) Brömssen, Tomas von Lindegren, Ola & Brömssen, Tomas von. Rycket.\n\n![text](655,627,957,696) Vp 11d:1975/76:7"
+}

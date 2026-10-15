@@ -1,0 +1,16 @@
+{
+ "id": "09-0489",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.17,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](798,27,949,107) Vp. 38.\n\n![text](41,183,541,257) D a r e l l i , Isak af\n\n![text](41,301,759,377) Auda, tragedie uti fem acter. - 8:0."
+}

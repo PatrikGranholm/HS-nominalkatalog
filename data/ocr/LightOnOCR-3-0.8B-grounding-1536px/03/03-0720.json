@@ -1,0 +1,16 @@
+{
+ "id": "03-0720",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](37,237,739,307) Benzelierna, Gustaf\n\n![text](40,351,937,540) Censura librorum, anteckningar af G- B- och afskrifter af kungl.bref om censuren. - 4:o. Orig. o. afskr.\n\n![text](203,581,611,651) = Engestr. C.V.1.25."
+}

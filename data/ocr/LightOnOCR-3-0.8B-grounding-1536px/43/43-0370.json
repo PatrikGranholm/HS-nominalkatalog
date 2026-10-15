@@ -1,0 +1,16 @@
+{
+ "id": "43-0370",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](762,66,925,157) $^x$A. 585.\n\n![text](25,251,418,322) Spiegel, Haqu.\n\n![text](26,367,396,434) Regium horologium.\n\n![text](250,481,437,545) Annat ex.\n\n![text](188,590,557,663) Engestr. B.X.1.78.\n\n![text](250,712,437,774) Annat ex.\n\n![text](779,699,968,779) A. 585 b.\n\n![text](703,799,875,879) 698 $\\mathcal{E}\\mathcal{D}$"
+}

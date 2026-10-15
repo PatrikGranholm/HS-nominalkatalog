@@ -1,0 +1,16 @@
+{
+ "id": "44-0180",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](774,54,931,119) K 92:1-2\n\n![text](50,139,931,252) S t e p h a n i u s, Stephen Hansen (1599-1650) Da. filolog och historiker\n\n![text](48,316,905,544) Excerpter och avskrifter, huvudsakligen av manuskript i Köpenhamns universitetsbibliotek. Se vidare realkatalog! Egenh. 2 vol. 4:0\n\n![text](62,638,381,699) även MfH 598 neg.\n\n![text](704,803,875,874) 821 bb"
+}

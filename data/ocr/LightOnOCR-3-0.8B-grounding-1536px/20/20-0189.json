@@ -1,0 +1,16 @@
+{
+ "id": "20-0189",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/189",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](679,25,927,102) i: V.s. 143.\n\n![text](16,206,316,337) [H o r n, Adam]\n\n![text](30,347,400,422) Ode [på franska].-"
+}

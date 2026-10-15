@@ -1,0 +1,16 @@
+{
+ "id": "22-0209",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](753,25,901,94) X. 772.\n\n![text](44,195,681,261) K a l e n d r i e r Perpetuel\n\n![text](44,307,985,544) Grand Kalender Perpetuel pour trouver á perpetuité toutes les fêtes et series mobiles de chaque année ... Skrifven omkring 1740. - 4:0."
+}

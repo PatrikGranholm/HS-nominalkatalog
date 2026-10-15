@@ -1,0 +1,16 @@
+{
+ "id": "28-0598",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,251,461,321) Linné, Carl von\n\n![text](44,361,907,485) Annotata pauca sub prælectionibus publicis diæteticis C-i L-i per Gustav Retzius.\n\n![text](250,533,637,599) Engestr. C.XI.1.10."
+}

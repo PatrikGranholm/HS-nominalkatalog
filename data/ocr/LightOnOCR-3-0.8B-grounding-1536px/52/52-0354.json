@@ -1,0 +1,16 @@
+{
+ "id": "52-0354",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](16,242,418,317) Älvkarleby\n\n![text](21,357,966,490) Copia af ett gamalt synebreef om Elfkarlby lax fijske, 1473.\n\n![text](162,524,735,601) Engestr. B.IV.1.16.(N:o 20).\n\n![page_number](694,812,866,890) 354 25"
+}

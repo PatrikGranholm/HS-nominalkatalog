@@ -1,0 +1,16 @@
+{
+ "id": "06-0180",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,140,948,247) Braun, Wilhelm August Detlof von (1813-1860) skald\n\n![text](57,306,892,427) \"Hildur\" och \"Witterlek\". Egenhändiga dikter. 4 s. (Tr. i Saml. arb. I)\n\n![text](114,484,409,537) i: Autografsaml.\n\n![page_number](57,840,172,915) 1941/2"
+}

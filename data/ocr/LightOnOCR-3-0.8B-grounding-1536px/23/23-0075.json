@@ -1,0 +1,16 @@
+{
+ "id": "23-0075",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![list](7,207,504,274)\n+ Karlstad gymnasium\n\n![text](55,375,768,442) Se: Gymnasialdisputationer ... 1762-1764.\n\n![text](738,313,825,381) 0.45."
+}

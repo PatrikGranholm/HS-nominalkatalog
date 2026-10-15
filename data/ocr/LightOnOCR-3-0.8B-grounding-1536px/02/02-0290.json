@@ -1,0 +1,16 @@
+{
+ "id": "02-0290",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](753,47,905,117) * B.467\n\n![text](40,211,622,276) Antonsson, Reinhold\n\n![text](40,328,987,563) Handlingar i revisionssaken emellan lagmannen R. Antonsson, handlanden Christian Arfwidsson och brukspatronen Salomon Gottschalk Geijer, 1740-60-talet."
+}

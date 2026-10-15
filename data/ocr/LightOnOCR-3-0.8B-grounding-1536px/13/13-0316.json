@@ -1,0 +1,16 @@
+{
+ "id": "13-0316",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](72,88,729,158) Femmannaregeringen\n\n![text](75,197,540,266) Ahnlund, Nils, excerpter.\n\n![text](132,314,322,379) i: L 69:78"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0312",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](838,22,990,103) X. 329.\n\n![text](22,240,725,307) Wallerius, Johan Gotskalk\n\n![text](22,354,718,424) Kort anledning till Proberkonsten.\n\n![text](555,466,999,541) s.165-220 i: X.59.\n\n![text](698,806,868,881) 288 6b"
+}

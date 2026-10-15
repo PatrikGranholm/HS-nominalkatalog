@@ -1,0 +1,16 @@
+{
+ "id": "03-0693",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/693",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,224,742,287) Benzelsjerna, Gustaf\n\n![text](44,338,941,404) Antekningar i bibliographien. - 2 Vol. 4:0.\n\n![text](185,451,614,517) = Engestr. C.V.1.8,9."
+}

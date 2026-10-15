@@ -1,0 +1,16 @@
+{
+ "id": "32-0482",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](24,251,381,317) Nicholaie\n\n![text](28,370,272,431) Antidotarie.\n\n![text](150,480,518,544) i: Medical tracts.\n\n![text](841,469,968,546) X. 91."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0008",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.86,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](155,247,688,322) Mularps socken, Skarab.län.\n\n![text](156,364,446,434) F.h.9. avd.79."
+}

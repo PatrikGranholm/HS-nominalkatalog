@@ -1,0 +1,16 @@
+{
+ "id": "03-0056",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,108,937,217) B a g g e, Lorenz Benjamin (1835-1916) bibliotekarie\n\n![text](47,277,917,394) Tjänsteskrivelse till doc. Erik Wilhelm Montan, 1 st., 1870\n\n![text](103,452,399,506) i: Autografsaml."
+}

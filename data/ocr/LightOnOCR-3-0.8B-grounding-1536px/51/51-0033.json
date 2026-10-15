@@ -1,0 +1,16 @@
+{
+ "id": "51-0033",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](153,194,769,269) Vinnerstads socken, Österg. län.\n\n![text](153,306,424,383) F.m.30 bl.34.\n\n![text](694,804,866,879) 51 032"
+}

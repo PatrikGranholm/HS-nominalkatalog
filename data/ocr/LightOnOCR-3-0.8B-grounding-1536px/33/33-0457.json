@@ -1,0 +1,16 @@
+{
+ "id": "33-0457",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,248,359,316) Nyman, Hans\n\n![text](27,356,862,428) Trädgårdsbok. Slutet af 1700-talet. Orig.\n\n![text](131,464,966,541) i: Nyman, H., Läkare-book ... X. 60."
+}

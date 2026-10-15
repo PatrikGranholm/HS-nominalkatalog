@@ -1,0 +1,16 @@
+{
+ "id": "27-0209",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](33,95,428,158) Léger, Alexis St.\n\n![text](34,210,374,271) Se:Parent, Monique"
+}

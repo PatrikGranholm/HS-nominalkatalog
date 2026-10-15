@@ -1,0 +1,16 @@
+{
+ "id": "45-0152",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/152",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](848,46,948,118) SgA:1\n\n![text](91,111,597,171) Strindberg, August\n\n![text](90,218,813,279) En berättelse från Stockholms skärgård.\n\n![text](701,799,874,879) 45 150"
+}

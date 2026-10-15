@@ -1,0 +1,16 @@
+{
+ "id": "08-0226",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.08,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](751,44,885,122) U 87 v\n\n![text](60,241,900,319) C o l l i n, Anders Harald (1774–1817)\n\n![text](60,354,983,541) Catalogue på Kongl. Gymnasii Bibliothequets i Wexjö Manuscripter. Den 19 Jun. 1805. Fotograf.kopia. 1 bd.\n\n![text](25,587,379,716) Även MfH 166 (pos.) 167 (neg.)"
+}

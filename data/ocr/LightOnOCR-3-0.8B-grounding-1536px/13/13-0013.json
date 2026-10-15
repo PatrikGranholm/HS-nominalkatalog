@@ -1,0 +1,16 @@
+{
+ "id": "13-0013",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,216,648,292) [Fabritius, Nathanael]\n\n![text](27,336,953,464) Kungl. brev till kammarkollegium ang. befallningsman N- F-i rest, 19 dec. 1685.\n\n![text](170,503,724,577) Engestr. B.II.1.23.(nr 20)."
+}

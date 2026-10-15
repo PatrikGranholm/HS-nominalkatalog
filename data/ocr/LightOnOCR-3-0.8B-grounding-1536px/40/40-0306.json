@@ -1,0 +1,16 @@
+{
+ "id": "40-0306",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.19,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](49,39,944,116) 1. L 8 a - q\n\n![text](51,239,809,317) S a n d e r, Nils Fredrik (1828-1900)\n\n![text](51,354,788,487) Efterlämnade papper. 1-16 (= a - q). 9 vol., 6 pf. & 1 kartong. Fol. & 8:0.\n\n![text](71,531,998,834) 1 (a). Biographica. 2 (b). Släktpapper m.m. 1804-82. 3 (c). Anteckningsböcker 1852-75. - Almanack- or m.ant.1851-99. - Räkenskapsböcker. 4 (d). Resedagbok. 1864."
+}

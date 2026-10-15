@@ -1,0 +1,16 @@
+{
+ "id": "28-0529",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](800,33,948,116) X. 380.\n\n![text](27,250,522,313) Lindström, Axel\n\n![text](28,362,931,485) Anteckningar i ekonomi (synas vara gjorda af statsgeologen L:s hand.)"
+}

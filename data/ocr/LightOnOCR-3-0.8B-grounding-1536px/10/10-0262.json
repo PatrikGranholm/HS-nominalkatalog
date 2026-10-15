@@ -1,0 +1,16 @@
+{
+ "id": "10-0262",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](718,74,888,142) S. 103 b.\n\n![text](111,177,611,254) [Drottningholm]\n\n![text](107,301,962,418) Se: Parodie öfver riddare spelet å Drottningholm d. 13 augusti 1779."
+}

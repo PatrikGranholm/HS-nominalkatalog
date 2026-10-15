@@ -1,0 +1,16 @@
+{
+ "id": "11-0110",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](18,137,759,198) E d f e l t, Johannes & Tegen, Einar\n\n![text](17,254,999,372) Intyg med anl. av Nelly Sachs ansökan om svenskt medborgarskap, 1951\n\n![text](79,428,979,543) Se Hepner, J., Brev till Moses Pergament ... i: 1970/107:1 Pergament"
+}

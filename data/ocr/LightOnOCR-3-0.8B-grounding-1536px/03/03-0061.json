@@ -1,0 +1,16 @@
+{
+ "id": "03-0061",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/61",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](37,97,885,169) [B a g g e, Olav Nilsson ( -1525) riksræad]\n\n![text](35,215,496,279) Ahnlund, Nils, excerpter.\n\n![text](90,331,297,391) i: L 69:112"
+}

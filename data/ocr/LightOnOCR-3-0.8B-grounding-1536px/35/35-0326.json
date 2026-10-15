@@ -1,0 +1,16 @@
+{
+ "id": "35-0326",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.64,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](766,31,953,98) F. h. 26.\n\n![text](29,250,672,317) Peringskiöld, Johan\n\n![text](33,364,957,483) Spicilegium Antiquitatis, eller Prof-strek af forna tiders Slott, ... Fasc. 2.\n\n![text](292,472,439,537) Skatt\n\n![text](70,533,994,652) Fasc. 1 överlämnad till Vitterhets-hist.-o. antikv.-akademien 1850."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0606",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](31,221,466,295) [Allianser]\n\n![text](31,337,785,409) Se : Du Mont, Svenska förbindelserna."
+}

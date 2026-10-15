@@ -1,0 +1,16 @@
+{
+ "id": "10-0027",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](37,173,427,242) Dieulafoy.\n\n![text](39,287,975,527) \"Michaël Cervantes porträtt\". Komedi i 3 ak- ter. Övers.(av C.G.Nordforss ?) - i: Samling av teaterpjäser i översättning. = Vp. 11."
+}

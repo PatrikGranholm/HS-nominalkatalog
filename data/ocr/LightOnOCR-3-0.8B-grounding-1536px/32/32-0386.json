@@ -1,0 +1,16 @@
+{
+ "id": "32-0386",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,96,999,170) [ Neovius, Maria Lovisa, f. Moring (1834-1926)\n\n![text](62,288,271,347) Biographica\n\n![text](118,454,308,512) i: L 89:18"
+}

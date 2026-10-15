@@ -1,0 +1,16 @@
+{
+ "id": "14-0172",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](790,0,961,79) * D.845.\n\n![text](38,184,390,251) Fredrik I.\n\n![text](38,292,966,427) Arfprinsen Fredriks försäkring till ständerna 1720. ..."
+}

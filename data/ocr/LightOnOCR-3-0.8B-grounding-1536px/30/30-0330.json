@@ -1,0 +1,16 @@
+{
+ "id": "30-0330",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](774,31,951,112) D. 507.\n\n![text](29,254,566,319) Marcilius, Petrus\n\n![text](29,369,948,547) Historia causarum belli inter potentissimos Arctos partis mundi Fridericum secundum ... et Ericum decimum quartum ... ab anno 1563..."
+}

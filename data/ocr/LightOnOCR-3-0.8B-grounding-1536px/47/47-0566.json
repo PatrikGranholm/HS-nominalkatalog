@@ -1,0 +1,16 @@
+{
+ "id": "47-0566",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](22,241,253,306) T i o n d e\n\n![text](20,352,940,424) Konung Johans brev 12 julij 1590 ang. tionde.\n\n![text](184,463,715,535) Engestr. B.I.1.10(N:o 39).\n\n![text](704,800,875,872) 595 47"
+}

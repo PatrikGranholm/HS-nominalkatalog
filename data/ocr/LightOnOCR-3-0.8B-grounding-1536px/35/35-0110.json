@@ -1,0 +1,16 @@
+{
+ "id": "35-0110",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](724,21,996,101) I. p. 6: 1-2.\n\n![text](29,242,509,318) [P a l m æ r , H B]\n\n![text](28,362,969,541) Palmæriana. 1. Anteckningsband, innehållande egenhändiga aforismer och minnes-anteckningar. 2. Anteckningsbok av H.B. Palmær. 2 bd. 8:o."
+}

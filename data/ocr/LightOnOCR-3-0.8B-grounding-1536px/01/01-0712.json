@@ -1,0 +1,16 @@
+{
+ "id": "01-0712",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/712",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.94,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](740,3,892,82) R 48:32\n\n![text](48,227,990,309) [A l m q u i s t, Carl Jonas Love] (1793–1866)\n\n![text](48,353,231,420) Lamm, M.,\n\n![text](42,465,911,592) Material till Studier i Almquists ungdoms- diktning, Samlaren 1915."
+}

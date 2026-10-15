@@ -1,0 +1,16 @@
+{
+ "id": "16-0464",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/464",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](41,172,338,237) Gustaf I\n\n![text](40,284,842,406) Se: Handlingar, strödda, rörande konung Gustaf I:s historia. - = D. 504."
+}

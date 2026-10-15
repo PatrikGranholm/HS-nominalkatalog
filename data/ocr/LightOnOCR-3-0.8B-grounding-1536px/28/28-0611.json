@@ -1,0 +1,16 @@
+{
+ "id": "28-0611",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.69,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](738,12,992,118) i Autograftsaml.\n\n![text](59,207,391,279) L i n n é, Carl von\n\n![text](59,390,964,511) Förslag till avdelningen Materia medica för Pharmaco- poea suecica 1775.\n\n![text](111,505,997,681) Vegetabilia. (Fotostat e. Karol. inst. ms. 151:22.) Animalia. ( \" \" \" \" \" 42.) Lapidea. ( \" \" \" \" \" 42.)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0005",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.01,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](774,15,926,96) * D. 799\n\n![text](47,131,990,199) Fabrice, Friedrich Ernst von, diplomat(1683-1750)\n\n![text](47,248,989,362) Konung Carl XII:s difference med turkarne och tartarerne wid Bender. - Avskrift.\n\n![text](47,419,954,534) Annan avskrift kallad \"Callabaliquen eller Carl XII:s difference...\" i: Rålamb. Fol. 120."
+}

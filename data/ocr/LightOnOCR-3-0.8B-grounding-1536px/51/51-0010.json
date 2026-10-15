@@ -1,0 +1,16 @@
+{
+ "id": "51-0010",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](798,22,946,98) X. 713.\n\n![text](20,244,600,307) Wimmermark, Petrus\n\n![text](19,357,990,537) De tre första böckerna af Euclides Elementa ... På svenska af P. W. 4:0. Avskrift. På titelbladet: Söderköping 15 Nov. [17]74.\n\n![text](694,804,866,875) 600 LS"
+}

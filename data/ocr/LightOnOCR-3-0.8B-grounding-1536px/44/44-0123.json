@@ -1,0 +1,16 @@
+{
+ "id": "44-0123",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](761,18,988,92) i: Vt. 128.\n\n![text](27,235,788,312) [S t e n b o c k , Magnus Gustafsson]\n\n![text](27,347,558,425) Verser vid hans graf 1804.\n\n![text](709,797,883,877) 44 122"
+}

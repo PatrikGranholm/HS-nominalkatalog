@@ -1,0 +1,16 @@
+{
+ "id": "01-0150",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](62,64,936,130) Adlerbaum, Hans (1675-1735) häradshövding\n\n![text](64,181,951,354) Utdrag ur protokollet vid tinget i Wåla härad 1722 i mål mellan överjägmästaren Anders Schönberg och handelsmannen Jacob Werner\n\n![text](120,422,400,474) i: Autografsaml."
+}

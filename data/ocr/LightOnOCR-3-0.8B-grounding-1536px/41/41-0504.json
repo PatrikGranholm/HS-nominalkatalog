@@ -1,0 +1,16 @@
+{
+ "id": "41-0504",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.32,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![page_number](859,32,946,103) L 93\n\n![title](62,120,462,183) S e r g e l, familjen\n\n![text](64,235,699,293) Papper rörande Sergelska familjen:\n\n![text](64,290,642,351) Johan Tobias Sergel (1740-1814)\n\n![text](64,347,643,409) Johan Gustaf Sergel (1792-1858)\n\n![text](64,404,924,522) Johanna Carolina Elisabeth Sergel (1793- ), g. Forelius"
+}

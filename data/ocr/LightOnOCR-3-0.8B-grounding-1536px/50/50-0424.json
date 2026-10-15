@@ -1,0 +1,16 @@
+{
+ "id": "50-0424",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](20,240,999,364) Westphalius, Andreas, moral. et hist. professor i Greifswald.\n\n![text](20,359,900,421) Historia litteraria universalis pragmatica.\n\n![text](22,417,999,536) Litteris consignavit Georgius Brockman. Grippiswaldiae a:o 1737. 4:o.\n\n![text](187,582,572,649) Engestr. C.IV.1.29.\n\n![page_number](698,801,870,881) 50 423"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0420",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](44,175,557,243) Carl X:s riddarorden\n\n![text](44,294,598,362) Afritning och beskrifning.-\n\n![text](227,381,674,450) = Rålamb. Fol., nr. 147.\n\n![text](227,494,674,562) = Rålamb. Fol., nr. 181."
+}

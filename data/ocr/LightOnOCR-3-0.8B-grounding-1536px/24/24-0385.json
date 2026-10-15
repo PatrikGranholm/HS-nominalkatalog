@@ -1,0 +1,16 @@
+{
+ "id": "24-0385",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](27,253,503,322) Kristianstad\n\n![text](29,366,950,491) Berättelse om siö och stapelstaden Christianstad... Koncept. Fol.\n\n![text](253,537,619,604) Engestr. B.IX.1.7."
+}

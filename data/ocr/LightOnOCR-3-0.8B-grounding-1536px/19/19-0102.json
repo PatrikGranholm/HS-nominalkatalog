@@ -1,0 +1,16 @@
+{
+ "id": "19-0102",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.76,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](21,150,381,211) Hedfors, Erik\n\n![text](57,265,712,324) Se Henrikson, Alf och Hedfors, Erik"
+}

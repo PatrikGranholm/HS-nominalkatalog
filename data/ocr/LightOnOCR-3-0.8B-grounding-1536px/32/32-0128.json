@@ -1,0 +1,16 @@
+{
+ "id": "32-0128",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  965
+ ],
+ "text": "![text](66,79,430,140) M y n t f y n d e t\n\n![text](68,175,718,244) Det stora, i Djuped i Ångermanland.\n\n![text](70,289,533,348) Ahnlund, Nils, excerpter.\n\n![text](127,392,316,453) i: L 69:60"
+}

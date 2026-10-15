@@ -1,0 +1,16 @@
+{
+ "id": "05-0528",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](712,81,937,144) B. 365:1-4.\n\n![text](40,181,370,247) Boije, Carl\n\n![text](38,296,977,537) Fortsättning af Drangel, eller Anmärkningar til Sveriges rikes lag, innehållande korta utdrag utur Kongl. förordningar, resolutioner, bref och kungörelser etc."
+}

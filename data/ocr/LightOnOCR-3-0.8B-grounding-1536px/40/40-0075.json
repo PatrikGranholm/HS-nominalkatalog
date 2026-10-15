@@ -1,0 +1,16 @@
+{
+ "id": "40-0075",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](638,29,992,148) NS 1982/23 Sahlin [L 90]\n\n![text](26,121,618,186) S a h l i n, Enar (1862-1950)\n\n![text](25,234,825,303) Enar Sahlins papper rörande Nelly Sachs\n\n![text](25,349,824,421) Se förteckning i realkatalogen: L Sachs"
+}

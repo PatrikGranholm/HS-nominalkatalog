@@ -1,0 +1,16 @@
+{
+ "id": "33-0400",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](518,54,940,124) i: Ellen Keys saml. 66\n\n![text](80,190,975,311) N y b l o m, Helene (Helena) Augusta (1843-1926) förf:a\n\n![text](84,372,733,431) Dikter till Ellen Key, 2 st., 1883."
+}

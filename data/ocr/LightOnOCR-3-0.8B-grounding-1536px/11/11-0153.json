@@ -1,0 +1,16 @@
+{
+ "id": "11-0153",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,175,524,251) Edsöre b a l k e n\n\n![text](46,291,946,372) Föreläsningar öfver E- . - 4:0. Afskrift.\n\n![text](188,411,596,480) = Engestr. B.IX.2.7."
+}

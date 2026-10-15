@@ -1,0 +1,16 @@
+{
+ "id": "15-0663",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/663",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](618,58,922,131) Vp 11e:1974/75:4\n\n![text](84,180,385,236) G o o c h, Steve\n\n![text](82,261,938,378) Kvinnotransport. Övers.: Jonas Cornell, Thomas Ryberger och Cecilia Önfelt.\n\n![text](83,469,979,539) Pjäshäfte Stadsteatern spelåret 1974/75. [Dupl.]"
+}

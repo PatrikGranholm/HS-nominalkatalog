@@ -1,0 +1,16 @@
+{
+ "id": "50-0589",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/589",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](800,21,948,96) Vt. 77.\n\n![text](26,242,522,304) Wiebe, Johan Didrik\n\n![text](27,352,999,534) Till Hans Kongl. Höghet, vår allernädigaste Cron-Printz uppå dess dyra födelsedag d. 24 Jan. 1769. 4:0.\n\n![page_number](705,801,877,876) 285 05"
+}

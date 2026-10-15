@@ -1,0 +1,16 @@
+{
+ "id": "46-0489",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](157,264,787,334) Södra Ljungs socken, Kronob.län.\n\n![text](154,371,443,448) F.h.8. avd.25.\n\n![page_number](716,801,887,879) 46 487"
+}

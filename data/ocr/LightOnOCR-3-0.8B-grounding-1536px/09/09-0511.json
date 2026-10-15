@@ -1,0 +1,16 @@
+{
+ "id": "09-0511",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](810,117,906,175) A 251\n\n![text](90,232,981,407) De summa rudium et scripta super quartum librum sententiarum. 1 vol. 4:0. Hs har urspr. tillhört Kartusianerklostret i Buxheim. Från 1400-talet."
+}

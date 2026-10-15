@@ -1,0 +1,16 @@
+{
+ "id": "47-0460",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](112,157,932,276) Tiderman-Dahl, Tora (Helsingfors) förf:a\n\n![text](114,333,319,390) 1 manuskript\n\n![text](198,447,338,501) i: L 180\n\n![page_number](704,804,876,879) 47 459"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0076",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](53,87,487,154) På v e b u l l o r n a\n\n![text](54,203,516,266) Ahnlund, Nils, excerpter.\n\n![text](110,314,299,379) i: L 69:80"
+}

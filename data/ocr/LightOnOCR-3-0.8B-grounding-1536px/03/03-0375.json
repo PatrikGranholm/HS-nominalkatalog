@@ -1,0 +1,16 @@
+{
+ "id": "03-0375",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/375",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](37,167,696,254) [Begräningssätt]\n\n![text](37,290,857,475) Se:Bioerner,E.J.: Fra utfararbuninge. \": \" \" : Berättelse om de gamla Swears och Giöthers begräningssätt."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0587",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/587",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,240,898,300) Boktryckerihistoria, Lübecks\n\n![text](44,383,999,497) Se: Collijn, I., Samlingar till Lübecks boktryckerihistoria.\n\n![text](355,527,599,587) U 387:42:1-11"
+}

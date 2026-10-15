@@ -1,0 +1,16 @@
+{
+ "id": "18-0150",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](87,218,275,282) Hammarby.\n\n![text](86,324,999,394) Ur Hammarby sockens arkiv.1354.Donationsbrev.\n\n![text](85,433,476,507) F.b.6. sid.154–156."
+}

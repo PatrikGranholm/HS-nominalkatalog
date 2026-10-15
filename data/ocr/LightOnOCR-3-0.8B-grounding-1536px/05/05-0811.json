@@ -1,0 +1,16 @@
+{
+ "id": "05-0811",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/811",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](790,24,919,92) P. 34.\n\n![text](41,199,722,271) B o s t r ö m , Christopher Jacob\n\n![text](42,310,942,501) Anteckningar i den Philosophiska Statsläran efter Prof.Boström. Läsåret [18]52-53. [Af] Carl J[onas] Dahlbäck. - 4:0.\n\n![text](797,531,942,603) 1916/3."
+}

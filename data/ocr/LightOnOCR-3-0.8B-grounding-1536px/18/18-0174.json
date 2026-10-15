@@ -1,0 +1,16 @@
+{
+ "id": "18-0174",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/174",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](772,15,918,117) B. 969.\n\n![text](65,254,687,311) Hammarskjöld, Carl Gustaf\n\n![text](66,368,941,597) Anteckningar i nationalekonomi efter föreläsningar 1870 h.t. [och] 1875 h.t. af adjunkten K.G. Hammarskjöld. 1<sup>st</sup> [Av] K.H. Blomberg [och Axel Raphael.] 8:0."
+}

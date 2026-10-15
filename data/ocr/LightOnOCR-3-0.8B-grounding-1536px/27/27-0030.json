@@ -1,0 +1,16 @@
+{
+ "id": "27-0030",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](79,113,531,198) [Larsson, Anders]\n\n![text](76,229,938,367) De la Gardie, Magnus Gabriel (1622-1686) rikskansler, riksdrots, pres. i Svea hovrätt\n\n![text](75,406,934,536) Kvitto på pengar utbetalade av bokhållare Hans Clason till Anders Larson, 1676\n\n![text](132,581,429,641) i: Autografsaml."
+}

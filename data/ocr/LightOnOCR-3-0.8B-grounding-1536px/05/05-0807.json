@@ -1,0 +1,16 @@
+{
+ "id": "05-0807",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/807",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](39,170,977,248) [B o s s i , miniatyrmålare].\n\n![text](38,289,998,527) Uppgift om B- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. I. 52."
+}

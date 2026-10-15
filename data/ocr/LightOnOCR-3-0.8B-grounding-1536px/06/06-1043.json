@@ -1,0 +1,16 @@
+{
+ "id": "06-1043",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1043",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](38,137,918,207) Bäckström, Per Johan Edvard (1841-1886)\n\n![text](38,252,954,322) Sten Sture. Tysk översättning av T. Eurén. (Kop.)\n\n![text](114,366,656,437) i: L 41:55 (Eurén, T., s. 66)"
+}

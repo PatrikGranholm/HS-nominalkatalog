@@ -1,0 +1,16 @@
+{
+ "id": "51-0514",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](24,253,381,319) Westervik\n\n![text](25,361,972,488) Konung Gustaf II Adolfs privilegier för staden Westervik.\n\n![text](88,484,985,597) Smnskr.m. Am Waldt, G.: Rättegångx-Ordningh. 1 vol. 4:0. B. 429.\n\n![text](698,800,868,872) ELS LS"
+}

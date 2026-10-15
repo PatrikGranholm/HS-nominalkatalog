@@ -1,0 +1,16 @@
+{
+ "id": "29-0348",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](755,27,946,113) B. 346 k.\n\n![text](25,257,499,324) Lundius, Carolus\n\n![text](25,369,964,501) Juris civilis interpretatio sub lectionibus privatis ... Caroli Lundii ... calamo excepta."
+}

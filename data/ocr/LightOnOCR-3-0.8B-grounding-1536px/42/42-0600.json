@@ -1,0 +1,16 @@
+{
+ "id": "42-0600",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](722,25,994,106) B. 598: 1-25.\n\n![text](29,251,387,321) Skråväsen\n\n![text](29,366,643,431) Guldsmeds-Embetets Handlingar."
+}

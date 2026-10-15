@@ -1,0 +1,16 @@
+{
+ "id": "25-0101",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![list](1,220,688,292)\n+ [ Kungl. biblioteket ]\n\n![text](51,398,664,461) Trycksamlingarnas uppställning 1872.\n\n![text](51,513,909,634) Se: Bagge, L.B., Liggare över Kungl. bibliotekets trycksamlingars uppställning 1872. N.134a.\n\n![image](464,803,534,941) circular hole with vertical black stripe"
+}

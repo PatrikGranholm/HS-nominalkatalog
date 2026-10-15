@@ -1,0 +1,16 @@
+{
+ "id": "10-0423",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](64,240,664,321) Duvert, Frédéric Auguste\n\n![text](130,417,950,605) Se: Boniface, J. X., Duvert, F. A. & Lauzanne de Vaux Roussel, A. T., En herre och en dam. 1857.\n\n![text](594,581,846,657) V. p. 11 b 14"
+}

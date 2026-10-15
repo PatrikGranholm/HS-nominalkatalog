@@ -1,0 +1,16 @@
+{
+ "id": "46-0395",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](776,76,916,148) R 36 a\n\n![text](50,219,807,293) Söderberg, Verner (1872–1932)\n\n![text](50,337,949,469) Brev till Nordisk familjebok (2.–?) 3 uppl. 34 st.\n\n![footer](69,842,224,921) 1959/19\n\n![page_number](829,799,881,875) 46 9b"
+}

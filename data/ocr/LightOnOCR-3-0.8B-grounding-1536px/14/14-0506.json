@@ -1,0 +1,16 @@
+{
+ "id": "14-0506",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/506",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](214,248,727,319) Frösöns socken, Jämtl. län.\n\n![text](212,354,380,432) F.1.9:5.\n\n![text](211,467,520,547) F.1.5:5. bl.36."
+}

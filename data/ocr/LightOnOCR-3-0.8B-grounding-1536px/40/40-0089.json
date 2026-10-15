@@ -1,0 +1,16 @@
+{
+ "id": "40-0089",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.21,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](55,137,638,206) Saint-Barthélemy\n\n![text](55,247,781,370) Se: Euphrasén, Bengt Anders, Resan till St. Barthelemi\n\n![text](181,427,284,490) M 300"
+}

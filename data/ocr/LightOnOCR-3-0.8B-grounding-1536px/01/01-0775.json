@@ -1,0 +1,16 @@
+{
+ "id": "01-0775",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/775",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,118,493,175) A l t e r m a n n, Nathan\n\n![text](25,227,859,289) Poèmes. Trad. de l´ hébreu par Nicolas Lazar.\n\n![text](60,344,714,402) = Erik Lindegrens papper L 105:1007"
+}

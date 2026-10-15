@@ -1,0 +1,16 @@
+{
+ "id": "07-0705",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/705",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](35,170,652,234) Chastellain, Pierre\n\n![text](34,284,940,461) Le contre passe temps Michault, i: Poèmes diverses. (Hs.från början av 1600-talet.) - Vu. 23."
+}

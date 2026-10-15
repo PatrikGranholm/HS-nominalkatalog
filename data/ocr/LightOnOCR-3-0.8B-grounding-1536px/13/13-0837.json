@@ -1,0 +1,16 @@
+{
+ "id": "13-0837",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/837",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,164,969,227) Forsander, J Domkyrkosyssloman\n\n![list](50,275,925,393)\nJ. Forsanders samlingar finnas i Växiö Stiftsbibliotek."
+}

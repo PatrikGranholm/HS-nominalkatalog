@@ -1,0 +1,16 @@
+{
+ "id": "42-0166",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.89,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,241,625,311) Simon de Cascia\n\n![text](25,351,985,429) Se: Birgitta; Rev., hs.från 1472. A. 68."
+}

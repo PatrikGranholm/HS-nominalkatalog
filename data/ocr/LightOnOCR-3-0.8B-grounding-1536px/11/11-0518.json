@@ -1,0 +1,16 @@
+{
+ "id": "11-0518",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](42,141,962,232) E k e b l a d , Claes , riksråd, f.1669, d.1737.\n\n![text](44,257,981,397) C- E-s Diarium öfver Akademiska mål 1725,1726. 2 Vol. 4:0.\n\n![text](183,434,655,514) = Engestr. B.VII.1.5,6."
+}

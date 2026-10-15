@@ -1,0 +1,16 @@
+{
+ "id": "50-0324",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,101,840,176) [W e s s e l, Johan Philip, fältskärgesäll]\n\n![text](23,204,861,324) Fuchs, Rutger (1682-1753) generalmajor, överståhållare\n\n![text](26,382,914,506) Intyg för fältskärgesällen Johan Philip Wessel, 1727\n\n![text](81,560,378,616) i: Autografsaml.\n\n![text](701,798,872,872) EZE 09"
+}

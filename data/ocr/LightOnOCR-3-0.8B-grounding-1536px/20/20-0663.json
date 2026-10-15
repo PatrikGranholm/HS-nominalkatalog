@@ -1,0 +1,16 @@
+{
+ "id": "20-0663",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/663",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](161,206,368,267) Härnösand.\n\n![text](159,318,429,390) F.h.5.avd.17.\n\n![text](159,431,328,503) F.1.9:5."
+}

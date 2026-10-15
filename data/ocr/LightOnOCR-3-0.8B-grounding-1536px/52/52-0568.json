@@ -1,0 +1,16 @@
+{
+ "id": "52-0568",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](81,98,553,179) [östergötland]\n\n![text](79,217,757,287) Alice Trolle, En bok om Östergötland\n\n![text](155,334,327,396) i: L 92:7\n\n![text](696,816,868,888) 895 75"
+}

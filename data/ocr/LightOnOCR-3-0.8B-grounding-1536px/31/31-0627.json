@@ -1,0 +1,16 @@
+{
+ "id": "31-0627",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](587,67,909,137) Vp 11d:1986/87:12\n\n![text](83,175,928,304) Molière, Jean Baptiste Poquelin (1622-1673)\n\n![text](87,352,959,468) Läkare mot sin vilja. Övers.: Allan Bergstrand. Bearb.: Per Sjöstrand.\n\n![text](86,745,942,813) Pjäshäfte Dramaten spelåret 1986/87. [Duplic.]\n\n![image](460,835,531,950) circular black stamp with two vertical gray stripes"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0112",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](27,249,629,314) Palmer, Henrik Bernhard\n\n![text](27,354,748,426) Bref till Theod. Sandström (15 st.)\n\n![text](90,451,458,514) Se: Sandström, Th.\n\n![text](781,440,970,518) Ep. S. 4."
+}

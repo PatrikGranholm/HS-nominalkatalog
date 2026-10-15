@@ -1,0 +1,16 @@
+{
+ "id": "22-0554",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/554",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](46,171,740,252) [Carl XIII, konung av Sverige]\n\n![text](42,277,999,480) Se: Adlersparre, G., Discours prononcé à Mariestad le 16 fevrier ... [vid Carl XIII:s död]. I. a. 5: 5b."
+}

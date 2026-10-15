@@ -1,0 +1,16 @@
+{
+ "id": "36-0101",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](653,62,894,122) Autografsaml.\n\n![text](46,187,804,311) [P i r a n e s i, Francesco (1756-1810)] it. grafiker\n\n![text](44,366,987,542) Discours prononcé sur la tombe de M. François Piranesi, par M. Chaudé, le 25 janvier 1810. Tryckt bil. till 4 brev från F. Piranesi 1790-1809.\n\n![image](464,822,537,941) black circle with vertical white line"
+}

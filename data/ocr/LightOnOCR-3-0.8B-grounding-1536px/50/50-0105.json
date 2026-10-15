@@ -1,0 +1,16 @@
+{
+ "id": "50-0105",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](20,246,540,319) V e l l e j u s , Andreas\n\n![text](22,361,983,541) Se: Brahe, Tycho, Relatio de statu suo post discessum suum ex Patriam in Germaniam et Bohemiam. 4:0. K. 84.\n\n![text](707,801,881,877) 50 104"
+}

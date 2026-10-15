@@ -1,0 +1,16 @@
+{
+ "id": "06-0900",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/900",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](748,29,897,152) F.1. 1. F.1. 2.\n\n![text](40,187,535,248) Bureus, Laurentius\n\n![text](42,297,733,419) Afritningar af Svenska Runstenar. Upland 1. 108 blad. - II. 95 blad.\n\n![text](104,471,489,530) Rättare: Rhezelius."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0841",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/841",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.72,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](575,84,883,140) Vp11e:1996/97:6\n\n![text](67,188,501,257) Forsberg, Ole\n\n![text](70,306,287,362) RIKSVÄG 61\n\n![text](68,480,924,595) Duplic. pjäshäfte, Stockholms Stadsteater. Se realkatalogen!\n\n![image](471,827,545,948) black circular stamp with vertical white line"
+}

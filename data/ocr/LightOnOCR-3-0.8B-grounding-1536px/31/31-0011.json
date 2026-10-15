@@ -1,0 +1,16 @@
+{
+ "id": "31-0011",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,247,225,312) Medea\n\n![text](29,362,400,429) Opera i tre akter.\n\n![text](30,424,318,487) Se: Lidner, B.\n\n![text](781,414,950,491) Vp. 173."
+}

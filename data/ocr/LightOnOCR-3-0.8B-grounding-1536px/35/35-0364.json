@@ -1,0 +1,16 @@
+{
+ "id": "35-0364",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.21,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](764,15,908,86) T. 23 b.\n\n![text](16,246,718,309) D\n\nP e r s o n n e, Nils Edvard (1850-1928)\n\n![text](14,306,218,374) Papper. 4.\n\n![text](17,364,955,647) Scenerier. [Regianvisningar för bl.a. Alfhild Agrells pjäser Ensam och En lektion, Björnstjerne Björnsons Geografi och kärlek, Edvard Brandes En brytning, Alexander Dumas fils Denise och densammes Francillon.] [H.] 1-7. 8:0.\n\n![footer](50,862,175,937) 1928/27"
+}

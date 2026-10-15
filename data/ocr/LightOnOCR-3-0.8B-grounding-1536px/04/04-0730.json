@@ -1,0 +1,16 @@
+{
+ "id": "04-0730",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](46,197,481,264) Birkenstock\n\n![text](48,312,838,454) Se: Sonate a Violino Solo Col Basso. - S. 177."
+}

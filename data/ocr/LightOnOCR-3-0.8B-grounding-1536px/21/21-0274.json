@@ -1,0 +1,16 @@
+{
+ "id": "21-0274",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/274",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](667,70,839,132) I j 12:21\n\n![text](77,177,851,293) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](75,347,946,524) \"Jag kom till Stockholm med Ångfartyget d. 24 May 1831 ---\". [Egh avskrift av] anteckningar från tiden 7 aug. 1831 till 23 nov. 1831. 12 s."
+}

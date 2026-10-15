@@ -1,0 +1,16 @@
+{
+ "id": "49-0178",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](842,19,946,86) U 405\n\n![text](85,71,890,139) Walde, Otto (1879-1963), biblioteksman\n\n![text](87,186,957,360) Se: Leiden. Bibliotheek der Rijks-universiteit. Catalogus librorum tam impressorum quam ... Lugduni apud Batavos 1716. Fol.\n\n![text](703,804,875,879) E0Z 6b"
+}

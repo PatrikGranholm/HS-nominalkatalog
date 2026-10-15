@@ -1,0 +1,16 @@
+{
+ "id": "03-0267",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](118,163,939,222) Bartholomeus Brixiensis\n\n![text](118,301,905,370) se: Decretum Gratiani ... B 689 a"
+}

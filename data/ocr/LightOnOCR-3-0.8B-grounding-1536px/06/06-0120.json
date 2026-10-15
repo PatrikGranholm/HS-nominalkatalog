@@ -1,0 +1,16 @@
+{
+ "id": "06-0120",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,148,938,264) Brannius, Johan Wilhelm (1747-1800) aktu-arie i riksarkivet\n\n![text](42,314,901,447) Pro Memoria till fru Fought ang. kungörelsen om den tillförordnade regeringens upphörande 1792\n\n![text](100,489,394,546) i: Autografsaml."
+}

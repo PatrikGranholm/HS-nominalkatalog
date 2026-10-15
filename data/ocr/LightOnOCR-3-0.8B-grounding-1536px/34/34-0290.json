@@ -1,0 +1,16 @@
+{
+ "id": "34-0290",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](520,54,812,120) Vp 11d:2000/01:11\n\n![text](62,173,425,230) Ostrovskij, Aleksandr\n\n![text](62,283,936,345) Skogen. Övers.: Kristina Rotkirch. Bearb.: J. Groth\n\n![text](63,454,844,570) (Duplic. pjäsmanus, Dramaten spelåret 2000/01. Se realkatalogen)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0697",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/697",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](41,143,351,217) Flottan.\n\n![text](41,260,942,391) Se: Gynther, W.: Samlingar rörande K.Maj:ts flotta. - = X. 801:1-19."
+}

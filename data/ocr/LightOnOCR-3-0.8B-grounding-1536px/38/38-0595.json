@@ -1,0 +1,16 @@
+{
+ "id": "38-0595",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/595",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,266,429,348) Ross tjänst\n\n![text](27,382,337,460) Se: Rusttjänst."
+}

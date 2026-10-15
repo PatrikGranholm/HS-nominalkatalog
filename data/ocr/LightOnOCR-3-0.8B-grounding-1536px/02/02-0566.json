@@ -1,0 +1,16 @@
+{
+ "id": "02-0566",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/566",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](48,211,501,289) [ Artilleri ]\n\n![text](48,330,962,399) Kort författat byxmesteri.... af G.G.A. 1705.\n\n![text](272,444,779,509) Rålamb. saml. 8:0. nr.5."
+}

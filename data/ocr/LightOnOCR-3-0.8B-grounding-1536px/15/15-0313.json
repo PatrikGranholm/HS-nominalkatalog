@@ -1,0 +1,16 @@
+{
+ "id": "15-0313",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](603,49,906,120) Vp 11e:1962/63:5\n\n![text](67,132,408,193) G e l b e r , Jack\n\n![text](66,242,753,312) THE CONNECTION. Övers.: Lars Kleberg.\n\n![text](64,357,996,424) Pjäshäfte Stadsteatern spelåret 1962/63. [Duplic.]"
+}

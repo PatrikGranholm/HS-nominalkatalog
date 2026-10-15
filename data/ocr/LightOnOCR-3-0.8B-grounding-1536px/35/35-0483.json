@@ -1,0 +1,16 @@
+{
+ "id": "35-0483",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](731,41,942,174) D4076\n\n![text](77,271,413,339) Petri, Olaus\n\n![text](79,390,811,508) Svenska Krönikan. 1500-talsutskrift. Fotostat av hs i UB, Greifswald."
+}

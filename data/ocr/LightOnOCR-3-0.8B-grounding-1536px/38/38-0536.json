@@ -1,0 +1,16 @@
+{
+ "id": "38-0536",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](775,27,924,101) R. 3 a.\n\n![text](27,250,908,312) Rosenkranz, Johann Karl Friedrich\n\n![text](27,357,999,606) [Handbuch einer allgem. Geschichte der Poesie.] \"Geschichte der Poesie\" i sammandrag af J.W. Broberg. [Avslutadt] d. 13 maj 1848. 4:o. 125 s. papp bd. skinnygg."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0210",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,162,661,237) [B r é a u t , sidenkrämare ]\n\n![text](44,277,638,351) Prof uppå åthskilligt tygh..."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0512",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](801,19,968,92) i: K. 7.\n\n![text](51,164,644,233) [ Gustaf II Adolf ]\n\n![text](48,281,938,406) Konningh Gostavi Adolphi Cronnings Historia wdi Sverrige 1617. - Pag.447-456."
+}

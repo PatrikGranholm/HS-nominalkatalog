@@ -1,0 +1,16 @@
+{
+ "id": "43-0112",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,240,998,424) Snickaregesällernas handt- verks regler *B. 612. Se: Skråväsen.\n\n![text](707,800,877,875) LL 87"
+}

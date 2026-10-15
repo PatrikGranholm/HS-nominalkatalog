@@ -1,0 +1,16 @@
+{
+ "id": "25-0323",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](800,13,949,106) x. 415.\n\n![text](24,237,583,317) König, E A (?)\n\n![text](28,367,999,501) Om sparris plantering och Forsythiska träd-smörjan. 8:o. 12 bl. 1 vol.\n\n![text](148,515,701,577) Ur A.U. Wertmüllers papper."
+}

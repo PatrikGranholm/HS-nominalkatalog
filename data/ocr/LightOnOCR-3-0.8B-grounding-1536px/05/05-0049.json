@@ -1,0 +1,16 @@
+{
+ "id": "05-0049",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](796,15,944,84) U. 285.\n\n![title](44,187,420,252) Bielke, Sten\n\n![text](45,299,967,541) Förteckningar öfver böcker, som tillhört rikskattmästaren grefve Sten Bielke. - Biblioteket såldes och införlivades med Kungl.Biblioteket. - 1 konv. Fol."
+}

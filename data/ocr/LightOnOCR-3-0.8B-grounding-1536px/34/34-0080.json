@@ -1,0 +1,16 @@
+{
+ "id": "34-0080",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](674,39,929,117) v.p. 11 b 26\n\n![text](64,214,560,284) O l l i v i e r, Francis\n\n![text](64,383,946,537) En strut. Komedi i en akt efter \"Le Tatter- sall brule\".\n\n![text](64,558,288,627) 1870-talet.\n\n![text](918,543,991,618) 4:0"
+}

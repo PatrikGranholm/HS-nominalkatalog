@@ -1,0 +1,16 @@
+{
+ "id": "37-0413",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,18,948,95) P. 88.\n\n![text](28,244,566,312) Reinhold, C L\n\n![text](27,364,944,542) Dictate über Moral- und Religionsphilosophie, nachgeschrieben von A. L. J. Michelsen, Kiel 1819-20. 4:o."
+}

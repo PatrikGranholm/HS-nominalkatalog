@@ -1,0 +1,16 @@
+{
+ "id": "16-0223",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](835,27,966,101) M. 67.\n\n![title](49,165,403,234) Gripsholm\n\n![text](48,277,966,512) Gripzholms jordbok på K.M:ts arfve- och köpegods, som äro lagde till Gripsholms slott år 1542. Afskr. i utdrag efter orig. i Riksarkivet 1829... - Fol. 22 s."
+}

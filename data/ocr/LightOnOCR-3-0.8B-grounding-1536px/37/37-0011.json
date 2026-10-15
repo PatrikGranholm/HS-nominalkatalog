@@ -1,0 +1,16 @@
+{
+ "id": "37-0011",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](24,254,382,321) Psalmvers\n\n![text](27,369,437,431) En svensk psalmvers.\n\n![text](88,479,999,600) i: Samling av huvudsakligen andligt och vit-tert innehåll fr. 1600. s. 174. Vs. 25.\n\n![image](466,827,540,948) black circular mark on off-white background"
+}

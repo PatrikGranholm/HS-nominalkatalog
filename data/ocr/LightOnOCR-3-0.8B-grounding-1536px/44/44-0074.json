@@ -1,0 +1,16 @@
+{
+ "id": "44-0074",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.58,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](161,262,427,322) Stena socken.\n\n![text](159,374,525,440) Se: Västra Stenby.\n\n![page_number](709,801,883,883) 44 073"
+}

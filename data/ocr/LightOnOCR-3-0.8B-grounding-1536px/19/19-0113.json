@@ -1,0 +1,16 @@
+{
+ "id": "19-0113",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,164,412,229) H e d i n , Svante\n\n![text](41,279,366,342) Verser av S. H-.\n\n![text](100,340,961,462) i: Akademiska studier. ( Tillfällighetsvers m.m. från Juvenalorden). = V.o. 21 a."
+}

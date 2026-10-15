@@ -1,0 +1,16 @@
+{
+ "id": "09-0157",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/157",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](25,62,890,135) 3. L.13:1-8\n\n![text](46,260,926,329) Dahlgren, Fredrik August (1816–1895)\n\n![text](51,377,783,441) F.A.Dahlgrens efterlämnade papper...\n\n![list](89,461,803,524)\n7. Tidskriftshäften med biographica.\n\n![list](88,520,911,640)\n8. Brev, kompositioner och biographica ur Uno Troilis efterlämnade papper.\n\n![footer](47,848,198,921) 1955/34"
+}

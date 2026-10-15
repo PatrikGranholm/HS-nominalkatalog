@@ -1,0 +1,16 @@
+{
+ "id": "41-0641",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/641",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](648,31,877,86) L 178:24:45\n\n![text](117,76,429,133) S h a w , Irwin\n\n![text](117,184,894,241) HYGGLIGA MÄNNISKOR(THE GENTLE PEOPLE).\n\n![text](116,271,880,388) Övers.: Herbert Grevenius. Regi: Olof Molander. Blancheteatern 1940.\n\n![text](121,411,467,472) (Duplic. pjäsex.)"
+}

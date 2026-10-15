@@ -1,0 +1,16 @@
+{
+ "id": "26-0287",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/287",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](37,108,351,177) (Lagerlöf, Selma)\n\n![text](33,222,318,292) Se: Silén, Stig\n\n![text](307,309,746,372) L 1 \"Om Selma Lagerlöf\""
+}

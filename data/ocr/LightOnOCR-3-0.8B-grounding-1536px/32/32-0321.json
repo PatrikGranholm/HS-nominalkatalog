@@ -1,0 +1,16 @@
+{
+ "id": "32-0321",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.03,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](27,247,385,312) N a t i v i t e t\n\n![text](29,359,970,427) Se: Bureus, J.T.: Nativitetsbok ... F. a. 2."
+}

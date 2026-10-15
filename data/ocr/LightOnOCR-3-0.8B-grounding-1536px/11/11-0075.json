@@ -1,0 +1,16 @@
+{
+ "id": "11-0075",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,152,664,232) E d e l s t e i n , G von\n\n![text](48,267,981,524) [ Slägten Drefflings härkomst.1700.- Afschrift. Fol. i: Lilljenberg [Lillienbergiana] 1. = I.1. 12."
+}

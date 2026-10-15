@@ -1,0 +1,16 @@
+{
+ "id": "15-0628",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/628",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,82,553,150) Godsavsöndring\n\n![text](48,196,307,254) ståndsstriden.\n\n![text](46,311,509,374) Ahnlund, Nils, excerpter.\n\n![text](101,424,290,484) i: L 69:96"
+}

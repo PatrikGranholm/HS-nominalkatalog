@@ -1,0 +1,16 @@
+{
+ "id": "21-0238",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/238",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](737,22,944,94) i: U. 373.\n\n![text](48,220,501,287) I v e r u s , J F\n\n![text](45,334,907,457) Handskrifna papper inköpta efter J.F.I- på Afhulta.- Fol. 14 bl."
+}

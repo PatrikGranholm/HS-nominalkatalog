@@ -1,0 +1,16 @@
+{
+ "id": "44-0596",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/596",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.88,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](162,217,737,302) Stora Åby socken, Österg.län.\n\n![text](162,341,431,411) F.m.30 bl.25.\n\n![text](162,454,469,521) F.h.7. avd.103.\n\n![text](162,566,328,637) F.1.9:3.\n\n![page_number](707,801,879,878) 44 592"
+}

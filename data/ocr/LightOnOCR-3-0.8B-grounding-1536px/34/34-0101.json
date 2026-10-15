@@ -1,0 +1,16 @@
+{
+ "id": "34-0101",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,254,485,319) Olofsson, Hans\n\n![text](31,367,974,658) Se: Skytte, J., Kommentar till Stadslagen, omarbetad och fortsatt af Hans Olofsson. Avskr. 1672. i: Saml. av juridiska avhandlingar. 1. *B. 306."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0334",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](716,24,964,106) i: * D. 944.\n\n![text](40,151,642,230) Grönhagen, C W\n\n![text](42,264,838,347) Ödmjukt memorial 19 jan. 1761.- 4 bl."
+}

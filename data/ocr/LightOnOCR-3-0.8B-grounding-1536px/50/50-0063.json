@@ -1,0 +1,16 @@
+{
+ "id": "50-0063",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](18,132,711,207) Weidenbach [kloster i Köln]\n\n![text](22,282,799,347) Se: Liber domus canonicorum in Weidenbach.\n\n![text](500,371,766,476) Huseby 4 [A]\n\n![text](705,801,877,872) 290 05"
+}

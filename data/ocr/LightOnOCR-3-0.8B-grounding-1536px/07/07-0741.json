@@ -1,0 +1,16 @@
+{
+ "id": "07-0741",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/741",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](657,24,946,90) Kempes autogr.\n\n![text](50,242,990,480) Choræus, Michael (1774–1806) förf., präst En suck från min sjuksäng. [Dikt. u.å.] 8:0. 2 bl."
+}

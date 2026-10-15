@@ -1,0 +1,16 @@
+{
+ "id": "37-0200",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](31,252,955,322) Ramsöe, E W kompositör\n\n![text](31,366,999,617) Se: Jansson, C.J., Westgötarne i Bagdad eller Kärleken segrar. Dram. framställn:ar i 4 akt. Sv. orig. med melodramer, körer o. kup letter. Text o. partitur. Fol. Vp.259:2."
+}

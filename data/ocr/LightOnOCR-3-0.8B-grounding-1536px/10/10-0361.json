@@ -1,0 +1,16 @@
+{
+ "id": "10-0361",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.51,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](526,77,799,152) V.p. 11 b: 11\n\n![text](17,224,530,299) Dumas, Alexandre d.y.\n\n![text](18,390,737,467) Marguerite Gautier. Dram i 5 akter.\n\n![text](22,487,247,548) 1880-talet.\n\n![text](168,562,614,632) (Omsl.: ) Kameliadamen.\n\n![text](877,464,964,534) Fol."
+}

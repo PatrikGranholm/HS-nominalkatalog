@@ -1,0 +1,16 @@
+{
+ "id": "08-0053",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/53",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](665,36,947,98) L 178:24:4 Fol\n\n![text](53,148,767,212) Claudel, Paul (1868-1955) fr. förf.\n\n![text](53,262,980,385) NÄR DAGEN VÄNDER. (PARTAGE DE MIDI). Tolkning av Erik Lindegren & Gunnel Vallquist. Läsex.\n\n![text](58,439,403,501) (Duplic. pjäsex.)"
+}

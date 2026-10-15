@@ -1,0 +1,16 @@
+{
+ "id": "42-0469",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/469",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.59,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](659,29,947,94) Kempes autogr.\n\n![text](48,234,927,357) Skarstedt, Carl Wilhelm (1815–1908) teol.prof.\n\n![text](48,407,999,641) I.G.Pauli. [Dikt t.superintendenten i Schöningen]. [U.å.] 8:o. 2 bl. – [Fragment av ms. till Göteborgs stifts herdaminne: Tjörn]. [U.å.] 8:o. 2 bl."
+}

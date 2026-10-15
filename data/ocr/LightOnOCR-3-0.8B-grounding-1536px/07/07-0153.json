@@ -1,0 +1,16 @@
+{
+ "id": "07-0153",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/153",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](757,19,946,96) * D. 773.\n\n![text](50,172,587,244) Carlberg, B W\n\n![text](49,287,966,530) Sanfärdig berättelse af några få omständigheter som sig tilldrogo den natten...vår kon. Carl XII uti Tranchéen för Fredrichshall olyckeligen blef skuten."
+}

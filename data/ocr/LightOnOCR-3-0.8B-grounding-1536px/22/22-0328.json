@@ -1,0 +1,16 @@
+{
+ "id": "22-0328",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](35,172,303,240) Karl IV.\n\n![text](37,282,855,354) Se: Gyllene bullan ... - = B. 717 a."
+}

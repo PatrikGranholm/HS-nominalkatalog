@@ -1,0 +1,16 @@
+{
+ "id": "06-0736",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/736",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](694,87,864,145) L 88:1-22\n\n![text](30,197,900,314) Brändström, Elsa, g. Ulich (1888-1948) sjuksköterska\n\n![text](29,404,991,690) Elsa Brändströms papper. Familjebrev, brev till E. B. från div. personer, dagböcker från Sibirien 1918-19, anteckningar och utkast till föredrag, biographica m.m. [Se innehålls- och brevförteckning i realkat.]\n\n![text](29,841,252,918) acc. 1970/15"
+}

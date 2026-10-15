@@ -1,0 +1,16 @@
+{
+ "id": "12-0323",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,154,844,274) Engström, Albert Laurentius Johannes (1869-1940) prof.\n\n![text](42,324,953,448) Teckningar (8 st.), div. manuskript av mindre omfång, biographica.\n\n![text](155,528,364,590) i: Ep. E 17"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0059",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,252,181,318) Ribe\n\n![text](31,364,971,486) Se: Danica. Varia IV. ... chronicon Ecclesiæ Ripensis ... K. 26."
+}

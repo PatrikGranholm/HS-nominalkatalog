@@ -1,0 +1,16 @@
+{
+ "id": "20-0019",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](705,57,825,127) I b 75\n\n![text](57,141,656,260) H o f f, Johan (1900- ) teol. kand., kyrkoherde\n\n![text](58,313,710,374) Tal hållet vid Karin Boyes bår 1941"
+}

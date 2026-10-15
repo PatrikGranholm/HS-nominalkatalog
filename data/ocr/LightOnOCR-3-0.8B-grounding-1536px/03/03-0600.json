@@ -1,0 +1,16 @@
+{
+ "id": "03-0600",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/600",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](772,45,918,113) I.o. 3.\n\n![text](42,215,955,289) Benzelius, Erik d.ä. Ärkebiskop.\n\n![text](40,339,938,522) Personalia öfver hœ Margaretha Laurelia, gift med doktor Erik Odhelius, anno 1680. - Orig. Fol."
+}

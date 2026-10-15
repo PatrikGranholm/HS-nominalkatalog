@@ -1,0 +1,16 @@
+{
+ "id": "01-0588",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](34,248,223,311) A l i n e\n\n![text](34,358,766,427) Aline, Drotning uti Golconda...1776.\n\n![text](74,475,422,537) Se: Sedaine, M.J."
+}

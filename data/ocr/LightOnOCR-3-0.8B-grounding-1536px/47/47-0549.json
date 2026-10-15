@@ -1,0 +1,16 @@
+{
+ "id": "47-0549",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,43,961,127) i: Vo. 49.\n\n![text](21,274,661,337) Timmermans-orden\n\n![text](20,387,922,511) Kallelsebref till IX:e graden för prof. Carl Trafvenfelt, dat. dec. 1811. 1 bl. fol.\n\n![page_number](705,804,877,881) 865 47"
+}

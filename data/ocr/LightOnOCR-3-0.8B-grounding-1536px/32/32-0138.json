@@ -1,0 +1,16 @@
+{
+ "id": "32-0138",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](777,24,950,101) $\\times$ B. 931.\n\n![text](25,244,504,316) Mynt-väsende\n\n![text](25,359,996,481) Kgl. Förordningar, Uppsatser m.m. rörande myntväsende. Afskrifter."
+}

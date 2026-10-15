@@ -1,0 +1,16 @@
+{
+ "id": "32-0477",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](759,24,928,98) I. n. 7.\n\n![text](29,242,666,319) [N i c a n d e r , Karl August]\n\n![text](31,359,600,431) Acta biographica. Orig. Fol."
+}

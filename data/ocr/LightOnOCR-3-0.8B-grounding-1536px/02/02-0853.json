@@ -1,0 +1,16 @@
+{
+ "id": "02-0853",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/853",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,211,696,279) A u l n o y , Marie Catherine d'\n\n![text](40,329,944,566) Kort sammandrag af Historien om Hypolite och Julie, ifrån Fransöskan verterad A:o 1730. Smbd m. Prichac, Den förträffeliga Frantzyskan. Vr.17\n\n![image](462,825,535,944) black circle with vertical line through center"
+}

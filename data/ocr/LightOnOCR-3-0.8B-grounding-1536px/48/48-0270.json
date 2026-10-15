@@ -1,0 +1,16 @@
+{
+ "id": "48-0270",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](20,25,68,96) 1.\n\n![text](24,135,520,202) Tyskland, Resor\n\n![text](25,248,985,834) Se: Adlerbeth, G.G.: Anteckningar under resor med Gustaf III. Orig. Fol. M.215. \" : Beronius, M.O.: Almanacks-anteckn. under vistelse i Holland och T- 1726. M.223. \" : Berzelius, J.J.: Resejournal...18/8/19. M.224. \" : Celse, M.v.: Dagbok under en resa 1741/42. M.231. \" : Crusell, B.H.: Dagboksanteckningar. 1811. M.234."
+}

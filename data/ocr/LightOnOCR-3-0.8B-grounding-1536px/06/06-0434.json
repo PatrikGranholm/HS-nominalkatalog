@@ -1,0 +1,16 @@
+{
+ "id": "06-0434",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](842,53,931,130) A 56\n\n![text](64,174,592,235) Breviarium Abense"
+}

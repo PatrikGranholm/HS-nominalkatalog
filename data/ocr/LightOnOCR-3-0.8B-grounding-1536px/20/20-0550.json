@@ -1,0 +1,16 @@
+{
+ "id": "20-0550",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](164,236,777,307) Håkanstorps socken, Skarab.län.\n\n![text](162,351,453,419) F.h.9. avd.71."
+}

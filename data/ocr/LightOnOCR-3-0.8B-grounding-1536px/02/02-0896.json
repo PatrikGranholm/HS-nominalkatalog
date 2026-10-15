@@ -1,0 +1,16 @@
+{
+ "id": "02-0896",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/896",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,13,921,83) A.430.\n\n![title](40,229,439,307) Avhandling\n\n![text](41,349,960,477) om sjunde budet. Synes varit avsedd att upphängas i ett rum, måhända Carl IX:s kansli."
+}

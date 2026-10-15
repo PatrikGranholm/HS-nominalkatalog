@@ -1,0 +1,16 @@
+{
+ "id": "08-0540",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](44,148,841,260) Cronstedt, Claes August (1785-1860) konteramiral\n\n![text](44,317,900,431) Borgensförbindelse för August Rudolf Cronstedt 1835\n\n![text](100,487,396,543) i: Autografaml."
+}

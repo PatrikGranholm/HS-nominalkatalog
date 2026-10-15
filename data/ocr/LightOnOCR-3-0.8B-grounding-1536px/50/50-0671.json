@@ -1,0 +1,16 @@
+{
+ "id": "50-0671",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/671",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](646,35,899,107) Ep. S 37 a-b\n\n![text](53,233,980,360) Wikblad, Sven Herman (1841-1904) president\n\n![text](53,407,870,533) Brev till Carl Snoilsky 1863-1887. 1-2. 1. 1863-82. 29 st. - 2. 1883-87. 32 st.\n\n![text](703,803,874,877) 699 05"
+}

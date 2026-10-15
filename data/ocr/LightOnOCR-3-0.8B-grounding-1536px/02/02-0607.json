@@ -1,0 +1,16 @@
+{
+ "id": "02-0607",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/607",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](42,204,374,283) [ A s a gård ]\n\n![text](42,324,919,444) Se: Rudbeck, P., Transsumt... 1692. Avskrift i: Smålands Märkvärddigheter nr 22."
+}

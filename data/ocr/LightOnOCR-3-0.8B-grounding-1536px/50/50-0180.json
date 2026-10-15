@@ -1,0 +1,16 @@
+{
+ "id": "50-0180",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](68,114,944,234) Wenngren, Christina Ulrica (1849-1921) f. Faxén Se: Faxén, Christina Ulrica\n\n![text](703,801,876,876) 621 05"
+}

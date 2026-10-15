@@ -1,0 +1,16 @@
+{
+ "id": "12-0448",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](766,27,957,103) * D. 535.\n\n![text](37,163,290,231) E r i k XIV\n\n![text](38,263,921,401) Argumentationer pro Jure Haereditario Regis Erici 14. -"
+}

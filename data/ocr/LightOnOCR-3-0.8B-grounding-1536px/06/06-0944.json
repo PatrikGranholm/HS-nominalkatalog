@@ -1,0 +1,16 @@
+{
+ "id": "06-0944",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/944",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,82,280,145) By f o g d e\n\n![text](32,194,460,255) Borggreve. Ståthållare.\n\n![text](33,309,496,371) Ahnlund, Nils, excerpter.\n\n![text](88,424,277,487) i: L 69:39"
+}

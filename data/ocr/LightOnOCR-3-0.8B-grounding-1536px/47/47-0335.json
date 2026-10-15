@@ -1,0 +1,16 @@
+{
+ "id": "47-0335",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](66,139,944,266) Thomé, Johan Christian (1737-1798) landshövding, adlad Adelsköld\n\n![text](69,324,631,388) Se: Adelsköld, Johan Christian\n\n![page_number](701,804,874,877) 334 47"
+}

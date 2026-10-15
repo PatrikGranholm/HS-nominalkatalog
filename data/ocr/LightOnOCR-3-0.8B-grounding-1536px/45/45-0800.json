@@ -1,0 +1,16 @@
+{
+ "id": "45-0800",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/800",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](798,11,948,96) x. 308.\n\n![text](27,241,425,312) Stämpelbok\n\n![text](25,348,862,425) med Stockholms jernvåg inrättad åhr 1768.\n\n![text](703,800,874,879) 45 797"
+}

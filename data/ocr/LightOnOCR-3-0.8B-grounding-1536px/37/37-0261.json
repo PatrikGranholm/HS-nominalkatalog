@@ -1,0 +1,16 @@
+{
+ "id": "37-0261",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](781,36,933,117) B. 514.\n\n![title](27,254,507,319) Realregister\n\n![text](27,367,999,722) Alphabetiskt real-register öfver alla förordningar, resolutioner, förklaringar, publicationer, placater, instructioner, bref och stadgar, som ifrån 1620 års början utkommit, och angå bergverken och bruken, deras uptagande, inrättning, drifvande och hushålning. 4:o. [c:a 1700.]"
+}

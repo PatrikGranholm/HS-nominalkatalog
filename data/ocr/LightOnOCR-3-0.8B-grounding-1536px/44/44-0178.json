@@ -1,0 +1,16 @@
+{
+ "id": "44-0178",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](164,252,453,324) Stenåsa kyrka.\n\n![text](164,371,411,437) Inskription.\n\n![text](161,479,470,551) F.b.22. sid.41.\n\n![page_number](714,796,887,879) 44 176"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0253",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](761,27,951,101) $\\times$ D. 1102.\n\n![text](31,248,772,314) Manderström, C R L\n\n![text](31,363,955,483) Diplomatiska arkiv, koncept, original och afskrifter."
+}

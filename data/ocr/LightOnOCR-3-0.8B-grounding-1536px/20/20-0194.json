@@ -1,0 +1,16 @@
+{
+ "id": "20-0194",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](40,196,660,263) Horn, Ad & Wrangel\n\n![text](43,311,822,491) Vid O.v.Dalins grav.- i: Vittra samlingar ur de Hornska papperen.- = Vs. 44."
+}

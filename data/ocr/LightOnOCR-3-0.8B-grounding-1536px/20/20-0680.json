@@ -1,0 +1,16 @@
+{
+ "id": "20-0680",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/680",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](51,179,768,260) [ H ax o r och troll i folktron ]\n\n![text](49,295,953,487) Se: Nyblén, J.N.: Samlingar i folkmedicin och närliggande folklore. - 4:0, nr.9. - = Vs. 9."
+}

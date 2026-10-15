@@ -1,0 +1,16 @@
+{
+ "id": "45-0623",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/623",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](154,196,361,262) Strängnäs.\n\n![text](153,307,950,381) Testamentsbrev till Strängnäs domkyrka.\n\n![text](152,412,259,488) 1480.\n\n![text](153,533,540,601) F.b.6. sid.211-212.\n\n![image](464,801,536,933) black circular stamp with vertical line\n\n![text](701,801,872,881) 45 621"
+}

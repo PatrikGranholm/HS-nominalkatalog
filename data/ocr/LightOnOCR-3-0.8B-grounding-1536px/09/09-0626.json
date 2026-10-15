@@ -1,0 +1,16 @@
+{
+ "id": "09-0626",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/626",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](37,129,985,307) De la Gardie, Beata Johansdotter g. 1. Torstensson, 2. Brahe (1612-1680)\n\n![text](36,352,780,421) Kvitto för skepparen Måns Svensson, 1655\n\n![text](92,471,389,529) i: Autografsaml."
+}

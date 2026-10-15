@@ -1,0 +1,16 @@
+{
+ "id": "02-0520",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](775,46,946,112) I.a.21 a\n\n![text](22,212,716,283) Arnoldi, Joach. Rektor.\n\n![text](24,324,919,512) Skolrektorns i Bauschenburg, sedan i Mitau J- A- från Fridland i Mecklenburg Album - begynt 1606 [=Alb.Dureri Icones sacre].-4:0."
+}

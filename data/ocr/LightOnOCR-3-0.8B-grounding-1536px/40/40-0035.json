@@ -1,0 +1,16 @@
+{
+ "id": "40-0035",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](657,58,835,139) B. 716 a\n\n![text](109,164,669,242) S a c h s e n s p i e g e l\n\n![text](107,284,997,414) Sachsenspiegel. Landrecht. [Fragment.] 8: o 4 bl. i konvolut."
+}

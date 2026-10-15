@@ -1,0 +1,16 @@
+{
+ "id": "26-0424",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](777,27,925,99) B. 107.\n\n![title](27,254,427,322) Landslagen\n\n![text](29,366,987,552) Magnus Erikssons landslag. Skriven 1388. 88 bl. perg. 4:0. Äldre sign. K.B.Nr 16.- Schlyter M. E.11.XVIII."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0577",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](532,31,855,101) Vp 11e:1981/82:10\n\n![text](53,154,449,212) S h a f f e r , Peter\n\n![text](54,265,703,324) AMADEUS. Övers.: Göran O. Eriksson.\n\n![text](51,372,981,505) Pjäshäfte Stockholms Stadsteater spelåret 1981/82. [Duplic.]"
+}

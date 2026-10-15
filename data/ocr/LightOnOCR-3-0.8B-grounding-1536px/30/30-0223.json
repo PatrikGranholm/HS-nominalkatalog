@@ -1,0 +1,16 @@
+{
+ "id": "30-0223",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,240,648,317) Malmö recess 1662\n\n![text](27,360,974,484) Vidimerad afskr. af P.G. Hagström och A.S. Rålamb.\n\n![text](231,524,642,600) Rålamb. 4:o N:o 167."
+}

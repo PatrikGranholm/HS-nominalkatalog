@@ -1,0 +1,16 @@
+{
+ "id": "24-0148",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](30,87,463,145) Komministrar\n\n![text](30,202,254,262) Biographica.\n\n![text](33,317,494,377) Ahnlund, Nils, excerpter.\n\n![text](88,431,275,492) i: L 69:41"
+}

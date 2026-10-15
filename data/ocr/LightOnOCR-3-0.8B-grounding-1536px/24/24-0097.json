@@ -1,0 +1,16 @@
+{
+ "id": "24-0097",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/97",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](722,31,946,101) i: Vt. 128.\n\n![text](27,197,340,260) K o c k , Peter\n\n![text](27,319,931,444) Verser vid K:s bröllop med Sophia Margaretha Wrange."
+}

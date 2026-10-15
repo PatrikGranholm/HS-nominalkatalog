@@ -1,0 +1,16 @@
+{
+ "id": "04-0369",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](37,204,353,271) Bergverk\n\n![text](38,316,942,488) Se: Förordningar, Kongl., bref, resolutioner etc. om Bergwärcken. 1-3. - 4:0. B.512:1-3."
+}

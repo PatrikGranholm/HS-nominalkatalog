@@ -1,0 +1,16 @@
+{
+ "id": "08-0385",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,114,842,396) C r e u t z, Carl Johan (1725-1793) envoyé Intyg för svågern kapten Daniel Caméen 1746 i: Autografsaml."
+}

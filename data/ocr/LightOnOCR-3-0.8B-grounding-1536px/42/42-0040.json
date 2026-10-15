@@ -1,0 +1,16 @@
+{
+ "id": "42-0040",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,254,383,324) Sigismund\n\n![text](27,366,925,492) Kon. Sigismundi försäkring om Liffland. Dat. Cracow 20 jan. 1588.\n\n![text](150,508,700,580) Engestr. B.I.1.10.(N:o 35).\n\n![text](209,587,503,660) [Andra avskr.]\n\n![text](148,687,761,760) Engestr. B.I.1.17.(N:o 2 & 5)."
+}

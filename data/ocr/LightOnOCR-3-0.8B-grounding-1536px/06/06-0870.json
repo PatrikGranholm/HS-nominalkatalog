@@ -1,0 +1,16 @@
+{
+ "id": "06-0870",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/870",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,137,901,254) Buraeus, Börje Olofsson (1622-1673) räntmästare, adlad Cronberg\n\n![text](42,308,568,369) Se: Cronberg, Börje Olofsson"
+}

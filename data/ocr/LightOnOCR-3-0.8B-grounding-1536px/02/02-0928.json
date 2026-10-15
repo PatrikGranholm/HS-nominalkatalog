@@ -1,0 +1,16 @@
+{
+ "id": "02-0928",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/928",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](88,116,891,224) Axelson, Axel von (1729-1790) slotts- fogde, underståthållare\n\n![text](89,284,687,344) Resepass för Angelo Penalia 1777\n\n![text](148,402,444,456) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0161",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](41,203,431,274) [B r a u n , Johan]\n\n![text](38,317,549,389) Se:[Braun]. Sköldebref..."
+}

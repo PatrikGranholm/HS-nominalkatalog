@@ -1,0 +1,16 @@
+{
+ "id": "04-0421",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,192,579,257) Bertelsson, Erik\n\n![text](42,306,962,482) Avteckning av ett av honom gjutet mässingsfat i: Broocman, N.R.: Berättelse om en resa...1767.\n\n![text](548,477,696,540) F.e.25."
+}

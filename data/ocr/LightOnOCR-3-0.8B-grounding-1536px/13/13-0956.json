@@ -1,0 +1,16 @@
+{
+ "id": "13-0956",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/956",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,15,946,94) X. 869.\n\n![text](42,185,594,257) Fortifikation.\n\n![text](42,306,577,371) Handbok i fortifikation. -"
+}

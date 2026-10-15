@@ -1,0 +1,16 @@
+{
+ "id": "27-0175",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](781,41,902,107) D 1481\n\n![text](27,162,568,217) Leczinski, Stanislaus\n\n![text](28,270,940,416) Originalbrev och handlingar rörande förhållandena i Polen 1702-08."
+}

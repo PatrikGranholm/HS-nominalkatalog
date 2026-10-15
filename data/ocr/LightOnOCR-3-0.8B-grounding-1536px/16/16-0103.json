@@ -1,0 +1,16 @@
+{
+ "id": "16-0103",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](603,71,935,132) Vp 11e:1999/00:6\n\n![text](89,239,851,302) Granhammer, Ann (1948- )\n\n![text](90,356,953,474) ATT SNIFFA SEJ FRAM. Litet drömspel om ett förbisett organ, från 6 år (Långa Näsan)\n\n![text](90,532,974,590) Pjäshäfte (duplic.), Stockholms Stadsteater\n\n![text](88,629,520,697) Se även Realkatalogen\n\n![image](461,830,533,949) black circular icon with vertical gray line"
+}

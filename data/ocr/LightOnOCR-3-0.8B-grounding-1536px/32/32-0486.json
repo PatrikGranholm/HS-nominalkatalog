@@ -1,0 +1,16 @@
+{
+ "id": "32-0486",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/486",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](785,27,955,113) x A. 426.\n\n![text](31,256,387,319) Nicodemus\n\n![text](31,367,994,437) Wårs Herres och frälsares Jesu Christi Pina ...\n\n![text](31,424,118,497) 4:0."
+}

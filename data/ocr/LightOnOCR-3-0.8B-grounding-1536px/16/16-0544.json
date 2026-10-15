@@ -1,0 +1,16 @@
+{
+ "id": "16-0544",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](775,12,966,106) * D. 994.\n\n![text](46,182,377,251) Gustaf III\n\n![text](42,301,926,437) Sexton egenhändiga bref från Kon.Gustaf III till statssekreteraren Elis Schröderheim..."
+}

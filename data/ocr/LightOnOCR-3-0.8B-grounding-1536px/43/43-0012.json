@@ -1,0 +1,16 @@
+{
+ "id": "43-0012",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.14,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](777,51,953,114) Huseby 58\n\n![title](40,195,583,251) Slacktare-Bänk\n\n![text](40,307,968,587) Hertig Carls Slacktare-Bänk. Det är En Sannfärdig och viss Berättelse om det ymkeliga Fängslande, Pinande och Mördande... jämte Copia af Konung Carl 9des Bref, till Grefve Axel Stensson [Leijonhufvud]. Avskrift från 1700-talet. 8:o.\n\n![text](707,806,874,874) LLO Eb"
+}

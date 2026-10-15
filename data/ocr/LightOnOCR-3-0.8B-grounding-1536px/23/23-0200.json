@@ -1,0 +1,16 @@
+{
+ "id": "23-0200",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](30,214,868,284) K e l l m a n ( Kjellman, Källman etc. )\n\n![text](31,331,970,407) Se: Löwenadler, Kjellman-slägter.- = H.k. 2 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0205",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,172,888,250) [ F r e d r i k III, konung af Danmark ]\n\n![text](48,289,888,414) Se:[ Danmark]. Kon. F-:s ... stantafla. - = Hu. 5."
+}

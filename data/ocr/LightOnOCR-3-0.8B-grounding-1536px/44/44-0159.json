@@ -1,0 +1,16 @@
+{
+ "id": "44-0159",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/159",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](30,235,688,307) [S t e n h a m m a r , Fredrika]\n\n![text](31,357,988,484) Se: Josephson, L., Biografier öfver teaterfolk. I. 43.\n\n![text](701,803,871,881) 851 44"
+}

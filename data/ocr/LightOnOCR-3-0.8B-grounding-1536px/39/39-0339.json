@@ -1,0 +1,16 @@
+{
+ "id": "39-0339",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,240,465,315) [Rålamb, Claes]\n\n![text](30,357,788,539) Turkiska bref och pass m.m. för C- R- Rålamb. Fol. N:o 195."
+}

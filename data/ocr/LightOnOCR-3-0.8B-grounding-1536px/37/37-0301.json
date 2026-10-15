@@ -1,0 +1,16 @@
+{
+ "id": "37-0301",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](796,13,929,99) Vp. 4.\n\n![title](28,252,300,317) Recueil\n\n![text](29,361,946,491) de pieces de theatre, soit operas, tragedies, comedies & opera comiques. 4:0.\n\n![text](28,472,992,717) Inneh. 1. Une heure de mariage. Comedie par C. G. Etienne. - 2. Prologue [danz le temple d' Esculape]. - 3. Poesien till Henric IV. - 4.Oedip i Athen. - (Dr. Hedv. Elisab. Charlottas bibl.)"
+}

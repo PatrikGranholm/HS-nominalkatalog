@@ -1,0 +1,16 @@
+{
+ "id": "50-0201",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](775,24,942,101) Vf. 227.\n\n![text](24,252,498,316) Verelius, Olaus\n\n![text](17,360,1000,547) Peregrinatio cosmopolitana. Wandring i Stora Wärlden. Svensk öfversättning af M[agnus] A[dlerstam]. Dat. 1795. 4:o. 1 vol.\n\n![text](707,803,877,877) 002 05"
+}

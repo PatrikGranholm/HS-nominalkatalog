@@ -1,0 +1,16 @@
+{
+ "id": "45-0231",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](750,0,936,62) I.s.61:1.\n\n![text](34,251,935,321) Strindberg, Johan August (1849–1912)\n\n![text](33,366,999,543) Herr Redaktör! [Insändare ang. Aug. Strindbergs diktargage, dat. Grez 21 jan.1886]. 8:o. 12 bl. = \"Kupitaket om litteraturen\" SS 54 s 233\n\n![text](34,547,999,717) Samlingsvolym innehållande div. tryck och tidningsurklipp samt ett brev från Emil Hillberg till A.L.Lindeblad 21 febr.1886.\n\n![footer](32,882,181,954) 1962/33\n\n![text](705,806,877,881) 622 Sb"
+}

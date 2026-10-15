@@ -1,0 +1,16 @@
+{
+ "id": "28-0370",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/370",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,252,561,319) L i n d e b e r g , Anders\n\n![text](25,363,999,484) Se: Hugo, V., Lucretia Borgia. Sorgespel. Vp. 159. \" : Kotzebue, A. v., Slägtingarne. Komedie. Vp. 226."
+}

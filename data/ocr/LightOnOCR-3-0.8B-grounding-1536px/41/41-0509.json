@@ -1,0 +1,16 @@
+{
+ "id": "41-0509",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](777,51,930,116) L 93:2:1\n\n![text](131,219,818,342) S e r g e l, Johan Gustaf (1792-1858) godsägare\n\n![text](132,397,898,513) Räkningar mellan lagmannen F. C. Landberg m.fl. och J. G. S., 1814-15"
+}

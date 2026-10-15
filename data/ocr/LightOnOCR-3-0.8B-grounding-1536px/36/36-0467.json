@@ -1,0 +1,16 @@
+{
+ "id": "36-0467",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/467",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,242,822,311) \"Prinsen och soldaten\"\n\n![text](26,361,331,425) Se: Moupeslier."
+}

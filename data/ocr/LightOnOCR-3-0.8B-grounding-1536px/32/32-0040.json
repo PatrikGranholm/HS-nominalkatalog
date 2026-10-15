@@ -1,0 +1,16 @@
+{
+ "id": "32-0040",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](719,42,909,118) Ep. M. 9.\n\n![text](18,244,981,375) [Munck af Rosenschöld, Eberhard Zacharias]\n\n![text](27,368,974,492) Brev till prof. med. dr E-Z-M af R-1802-22 med tillhörande bil. Orig. 1 bd 4:o."
+}

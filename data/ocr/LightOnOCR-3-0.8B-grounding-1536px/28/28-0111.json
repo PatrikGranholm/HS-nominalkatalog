@@ -1,0 +1,16 @@
+{
+ "id": "28-0111",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,123,809,187) L i f f n e r, Axel (1919- förf.\n\n![text](26,240,159,296) Dikter.\n\n![text](61,354,718,412) = Erik Lindegrens papper L 105:1008"
+}

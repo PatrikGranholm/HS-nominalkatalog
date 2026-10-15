@@ -1,0 +1,16 @@
+{
+ "id": "28-0425",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](79,107,516,169) Lindgren, Astrid\n\n![text](81,217,181,272) Arkiv\n\n![text](137,332,919,394) Se provisorisk förteckning i huvudrealkat.\n\n![text](640,449,865,512) [L] 1980/141"
+}

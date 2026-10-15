@@ -1,0 +1,16 @@
+{
+ "id": "04-0429",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](792,27,920,96) S.201.\n\n![text](40,227,474,289) Berwald, Franz\n\n![text](42,340,940,524) Cantat i anledning av högtidligheterna den 5 Nov. 1821. H.K.M:t underdåligt tillägnad. - 4:0.\n\n![text](96,570,469,640) Även: MfH 388 (neg.)"
+}

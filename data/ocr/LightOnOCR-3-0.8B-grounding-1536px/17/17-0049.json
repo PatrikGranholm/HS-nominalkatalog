@@ -1,0 +1,16 @@
+{
+ "id": "17-0049",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](42,161,661,240) [ G y l l e n b o r g , Olof ]\n\n![text](42,280,962,461) Obs. att flera på K.B. förgäves sökta dikter av honom finnas i avskr. i Linköpings Stifts- bibliotek! -"
+}

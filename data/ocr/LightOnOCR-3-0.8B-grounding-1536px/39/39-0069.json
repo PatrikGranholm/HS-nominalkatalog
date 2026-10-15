@@ -1,0 +1,16 @@
+{
+ "id": "39-0069",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](50,168,544,252) [R u d e b e c k, Peter]\n\n![text](50,272,934,409) Se: Söderberg, V., Öfversikt af Peter Rudebecks folkvisesamlingar.\n\n![text](133,450,974,579) = Söderberg, V., V. Söderbergs papper ... 1:d. D. 142 f: 1 d."
+}

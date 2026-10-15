@@ -1,0 +1,16 @@
+{
+ "id": "13-0789",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/789",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,164,640,245) [ F o l k u n g a ä t t e n ]\n\n![text](42,284,572,414) Om F- i: Engestr. B.III.2.1."
+}

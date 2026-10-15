@@ -1,0 +1,16 @@
+{
+ "id": "49-0170",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](21,244,561,314) Wak up, wak up\n\n![text](24,357,922,482) En förmanings wjse, till Sweriges Rijke ... Afskr.\n\n![text](207,521,616,595) Rålamb. 4:o N:o 129.\n\n![text](711,801,883,875) 561 67"
+}

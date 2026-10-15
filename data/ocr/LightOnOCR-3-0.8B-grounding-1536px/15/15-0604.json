@@ -1,0 +1,16 @@
+{
+ "id": "15-0604",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](51,234,483,292) G l a v a: Glasbruket\n\n![text](50,350,951,469) Se: Fredholm, J.H.G., Ur J.H.G.Fredholms efterlämnade papper.42. Historik...1884.\n\n![text](722,492,927,552) D.1112:42."
+}

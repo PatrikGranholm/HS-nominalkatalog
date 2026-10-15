@@ -1,0 +1,16 @@
+{
+ "id": "04-0212",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](640,46,964,124) Vp 11d:1965/66:44\n\n![text](67,164,996,282) B e r g m a n, Hjalmar Fredrik Elgérus (1883-1931) förf.\n\n![text](66,344,642,400) Markurells i Wadköping. Komedi.\n\n![text](70,508,890,575) Pjäshäfte Dramaten spelåret 1965/66. [Dupl.]"
+}

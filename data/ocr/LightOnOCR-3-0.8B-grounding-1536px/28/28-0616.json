@@ -1,0 +1,16 @@
+{
+ "id": "28-0616",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/616",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](768,43,880,123) x 661\n\n![text](37,222,434,295) Linné, Carl von\n\n![text](35,342,998,629) Systema naturæ per regna tria naturæ... T.2. Ed.10:a, reformatæ. Holmie 1759. Ex.inneh.Linnes egenhändiga tillägg och rätelser. Systematisk översikt och index tillskrivna av senare hand. 1 bd. 8:o."
+}

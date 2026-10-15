@@ -1,0 +1,16 @@
+{
+ "id": "13-0703",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.58,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,112,955,233) [F l ÿ g g e, Chrispin (1628-1673) generalinspektor]\n\n![text](46,277,937,346) Cronberg, Börje Olofsson (1622-1673) räntmästare\n\n![text](44,394,882,573) Kvitto på pengar givna till arrendator Anders Groot av generalinspektoren Chrispinus Flygge 1668\n\n![text](103,629,400,686) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0112",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](944,56,988,121) 1.\n\n![text](40,114,999,204) [Runneberg, Arvid von (1645-1697) tygmästarg\n\n![text](37,229,853,344) Falkenklo, Jakob (1649-1716) assessor i Svea hovrätt\n\n![text](32,404,977,704) Memorial ang. skuldförbindelse från häradshövding Hans Bergman till tygmästaren Arfved von Runneberg, Hans Bergmans obligationskopia för lån av Arfved von Runneberg 1686, Brev till konung Karl XXI från Hans Bergman om överleverering, 1700"
+}

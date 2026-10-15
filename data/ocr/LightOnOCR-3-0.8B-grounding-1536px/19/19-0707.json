@@ -1,0 +1,16 @@
+{
+ "id": "19-0707",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/707",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,11,925,90) X. 608.\n\n![text](42,204,437,274) H j ä r n e , Urban\n\n![text](40,322,940,454) Een ganska lijten Berg-Lychta ... Anno 1689. Avskrift från 1700-talet. - Fol."
+}

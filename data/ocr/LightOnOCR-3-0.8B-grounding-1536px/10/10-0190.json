@@ -1,0 +1,16 @@
+{
+ "id": "10-0190",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](798,44,960,107) I.d. 16.\n\n![text](42,141,416,207) Drake, Anders\n\n![text](44,256,962,498) Inventarium uprättat öfver framledne praesidentens i Commerciecollegio Anders von Drakes qvarlåtenskap. Dat.Stockholm 1744. Afskrift. Fol."
+}

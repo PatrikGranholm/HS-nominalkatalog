@@ -1,0 +1,16 @@
+{
+ "id": "09-0751",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/751",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.81,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](785,34,933,103) V.ö.37.\n\n![text](47,225,872,360) D e l l, Ethel M ( -1939) eng. förf:a\n\n![text](52,398,749,471) [Hennes riddare]. 8:o (1), 1003 s.\n\n![text](90,511,993,685) Stenografisk handskrift utförd av Agnes Sofia Hansson, f.d. lärarinna vid Påhlmans handelsinstitut.\n\n![text](48,867,202,942) 1961/65"
+}

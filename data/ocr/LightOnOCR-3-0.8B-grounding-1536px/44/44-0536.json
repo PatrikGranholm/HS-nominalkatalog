@@ -1,0 +1,16 @@
+{
+ "id": "44-0536",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](562,47,950,107) L.22:10 & L.22:13d.\n\n![text](37,227,852,288) Stockholm: Ulrika Eleonora kyrka\n\n![text](37,342,955,515) Ulrika Eleonora eller Kungsholms församlings kyrkas 250-årsjubileum 1938. Tal, fotografier m.m.\n\n![page_number](705,804,875,879) CCS 44"
+}

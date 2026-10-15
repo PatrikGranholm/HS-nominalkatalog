@@ -1,0 +1,16 @@
+{
+ "id": "37-0048",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](762,24,949,100) I. p. 32.\n\n![text](29,240,953,424) Pufendorf, Samuel (1632–94), Frih., Rikshistoriegraf Handlingar rörande S– P–. Afskr. Fol."
+}

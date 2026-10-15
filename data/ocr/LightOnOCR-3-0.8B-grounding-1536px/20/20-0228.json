@@ -1,0 +1,16 @@
+{
+ "id": "20-0228",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.93,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,166,922,291) [ Horn af Åminne, Claes Fredrik, Greve, 1763-1823.\n\n![text](46,310,922,548) [Acta biographica. 1 st.].- i: Horn af Åminne: Acta biographica ... rör.friherrar och grevar av ätten Horn af Åminne.- = I.h. 25:2:7."
+}

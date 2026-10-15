@@ -1,0 +1,16 @@
+{
+ "id": "20-0190",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](22,219,296,287) Horn, Adam\n\n![text](22,327,929,457) Project till några ändringar i reger.-formen wid 1762 års riksdag. Koncept.\n\n![text](144,489,698,571) Engestr. B.II.2.30.(nr 84)."
+}

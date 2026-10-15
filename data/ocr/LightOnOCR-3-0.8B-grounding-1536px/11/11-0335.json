@@ -1,0 +1,16 @@
+{
+ "id": "11-0335",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/335",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](762,42,951,111) B. 352 b.\n\n![text](66,144,827,212) Ehrenstråle, David Nehrman\n\n![text](48,262,990,488) Anteckningar efter föreläsningar: 1. Juris prudentia oeconomia; 2. Jus publicum; 3. Processus criminalis; 4. Juris prudentia criminalis."
+}

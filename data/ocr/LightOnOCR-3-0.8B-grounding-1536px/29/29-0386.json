@@ -1,0 +1,16 @@
+{
+ "id": "29-0386",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](55,166,748,290) Lundström, Anders (1741- prof., jurist\n\n![text](113,345,914,519) Se: Funck, Gustaf Johan, Anteckningar efter föreläsningar vid Uppsala universitet 1793-1795.\n\n![text](112,572,249,636) L 70:26"
+}

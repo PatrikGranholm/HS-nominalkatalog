@@ -1,0 +1,16 @@
+{
+ "id": "05-0293",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](41,172,272,237) Blaise\n\n![text](46,279,674,351) och Babet. Comedie i två akter.\n\n![text](144,346,490,407) Se: Monvel, J.M.B."
+}

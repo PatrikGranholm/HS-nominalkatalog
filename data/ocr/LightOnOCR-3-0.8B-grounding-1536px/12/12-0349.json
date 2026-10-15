@@ -1,0 +1,16 @@
+{
+ "id": "12-0349",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  925
+ ],
+ "text": "![text](211,202,805,269) Enköpings-Näs socken, Ups. län.\n\n![text](211,309,479,376) F.h.4: XVIII."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0703",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/703",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![title](144,199,352,264) Mora sten.\n\n![text](144,314,922,380) De investigatio Electionij Regis Erici\n\n![text](144,428,795,495) XIV tempore in lapide Morasteen.\n\n![text](142,537,794,609) F.b.14. J.Messenius.Collectanea."
+}

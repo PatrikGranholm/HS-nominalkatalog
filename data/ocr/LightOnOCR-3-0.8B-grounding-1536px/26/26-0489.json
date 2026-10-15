@@ -1,0 +1,16 @@
+{
+ "id": "26-0489",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/489",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](800,17,950,97) B. 156.\n\n![title](28,252,430,322) Landslagen\n\n![text](31,387,999,569) Stadslagen och Kristoffers landslag. Äldre sign. K.B. 181. - Schlyter, Söderml. XXXIX, Stads1. XXXI, K.11, XLV."
+}

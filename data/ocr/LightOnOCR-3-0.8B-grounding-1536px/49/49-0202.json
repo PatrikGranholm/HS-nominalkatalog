@@ -1,0 +1,16 @@
+{
+ "id": "49-0202",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.79,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![header](40,43,898,107) Karl Valentin, sign. L 112:8, fortsättn.blad 1\n\n![text](318,127,972,295) L 112:8 b 2 skisser till manus för föreläsningar i allmän musikhistoria\n\n![text](318,327,990,559) L 112:8 b 3 skisser till manus för föreläsningar i musik- historia, ordnade efter länder/tonsättare\n\n![text](318,587,840,646) L 112:8 c övriga skrifter\n\n![text](700,799,870,874) LZZ 6b"
+}

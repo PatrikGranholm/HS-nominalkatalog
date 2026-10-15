@@ -1,0 +1,16 @@
+{
+ "id": "25-0095",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,31,970,102) U. 125 f.\n\n![text](26,244,709,312) Kungl. biblioteket\n\n![text](27,367,999,544) Catalog öfver böcker i Gamla litteraturen. Alfabetisk förteckning, upprättad av Anders Wilde. 1 h. folio."
+}

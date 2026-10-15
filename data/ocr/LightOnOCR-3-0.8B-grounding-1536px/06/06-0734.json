@@ -1,0 +1,16 @@
+{
+ "id": "06-0734",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/734",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.63,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](211,260,783,327) Bräkne-Hoby socken, Blek.län.\n\n![text](211,367,601,441) F.1.9:4 [II] bl.18."
+}

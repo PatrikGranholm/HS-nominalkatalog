@@ -1,0 +1,16 @@
+{
+ "id": "16-0550",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/550",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](664,25,929,147) Autografaml. Kungl.\n\n![text](35,169,733,240) Gustaf III, konung av Sverige\n\n![text](32,272,915,411) Paroll och lösen för lätta dragonerna 22-31 dec. 1788. 1 bl. 15,5 x 10,5 cm.\n\n![text](37,804,187,884) 1956/56"
+}

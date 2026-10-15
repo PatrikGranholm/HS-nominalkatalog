@@ -1,0 +1,16 @@
+{
+ "id": "46-0015",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](66,84,941,217) S w e b i l i u s, Jöran (1662-1706) major, adlad Adlerberg\n\n![text](64,256,427,324) Se: Adlerberg, Jöran\n\n![page_number](709,800,881,879) 46 014"
+}

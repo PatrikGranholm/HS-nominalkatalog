@@ -1,0 +1,16 @@
+{
+ "id": "33-0101",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.77,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,252,730,320) Nordström, boktryckare\n\n![text](30,358,972,489) Se: Tryckfrihet. Handlingar i tryckfrihetsmål 1802. U. 78."
+}

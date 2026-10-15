@@ -1,0 +1,16 @@
+{
+ "id": "38-0416",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.53,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](664,29,895,99) Acc. 1972/43\n\n![text](105,147,410,204) Roos, Anna Maria\n\n![text](105,257,243,321) Samling\n\n![text](160,374,851,434) Se provisorisk förteckning i realkat.\n\n![text](716,474,783,558) [L]\n\n![text](681,572,870,637) Roos, A.M.\n\n![image](468,794,540,938) circular hole with vertical white stripe"
+}

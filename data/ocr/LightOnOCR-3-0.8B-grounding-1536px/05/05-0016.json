@@ -1,0 +1,16 @@
+{
+ "id": "05-0016",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,111,803,181) B i e l k e, Elena g. Fleming (1592-1651)\n\n![text](44,233,287,292) Kvitto, odat.\n\n![text](101,347,398,404) i: Autografsaml."
+}

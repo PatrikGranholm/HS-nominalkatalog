@@ -1,0 +1,16 @@
+{
+ "id": "41-0598",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](688,37,917,144) L 178:24:24 Fol\n\n![text](54,144,709,203) *Shakespeare*, William (1564-1616)\n\n![text](52,251,912,431) KÖPMANNEN I VENEDIG. Übers.: C.A. Hagberg. Fri bearb.: Olof Molander. Malmö 1947/48. Regiex.\n\n![text](55,484,402,547) (Duplic. pjäsex.)"
+}

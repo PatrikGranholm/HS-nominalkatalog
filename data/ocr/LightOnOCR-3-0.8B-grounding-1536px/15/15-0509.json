@@ -1,0 +1,16 @@
+{
+ "id": "15-0509",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.28,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](770,18,961,98) * D. 491.\n\n![text](42,166,415,232) G i r s , AEgidius\n\n![text](40,280,961,409) Histoire du Roi Gustave I. Fransk öfversättning. -"
+}

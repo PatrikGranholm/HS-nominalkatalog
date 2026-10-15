@@ -1,0 +1,16 @@
+{
+ "id": "02-0495",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](59,148,805,217) Arne1l, Carl (1734-1811) brigadchef\n\n![text](61,266,750,327) Betyg för betjänten Anders Bilow 1763\n\n![text](118,383,414,438) i: Autografsaml."
+}

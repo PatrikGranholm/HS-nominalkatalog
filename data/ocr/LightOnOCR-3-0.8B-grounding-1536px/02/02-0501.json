@@ -1,0 +1,16 @@
+{
+ "id": "02-0501",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/501",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,225,979,345) Arnell, Lars, kyrkoherde i Jakobs församling, f.1689, d.1743.\n\n![text](42,394,899,517) Anteckningsbok af år 1715 (om framstående personer han träffat.) - 4:0.\n\n![text](246,621,692,684) = Engestr. C.XVI.1.20."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0482",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](27,24,931,107) 8. *D. 14; 440.\n\n![text](29,252,385,316) Petri, Olaus\n\n![text](31,366,999,434) Svenska krönika. Dansk öfversättning af år 1591. Fol.\n\n![text](255,480,807,552) Från början af 1600-t. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0466",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,240,974,316) [Resenberg, Anders målare]\n\n![text](28,364,254,424) Notis om R.\n\n![text](91,471,968,594) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52."
+}

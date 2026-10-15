@@ -1,0 +1,16 @@
+{
+ "id": "07-0725",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](829,34,958,106) S. 82.\n\n![text](37,147,490,213) Chievitz, Elis\n\n![text](38,263,874,380) Componerade Militair uniformer. - Fol. Ur Karl XV:s bibl."
+}

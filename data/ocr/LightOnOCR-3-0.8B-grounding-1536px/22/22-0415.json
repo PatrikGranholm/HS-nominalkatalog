@@ -1,0 +1,16 @@
+{
+ "id": "22-0415",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,179,625,257) [ Carl X Gustaf ]\n\n![text](48,301,681,370) Se: Ehrensteen, Edv.: Vita ...\n\n![text](233,391,660,458) = Rålamb. Fol., nr. 87."
+}

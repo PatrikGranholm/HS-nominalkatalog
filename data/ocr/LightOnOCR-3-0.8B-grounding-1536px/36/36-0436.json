@@ -1,0 +1,16 @@
+{
+ "id": "36-0436",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](722,17,931,96) $\\times$ A. 646 b.\n\n![text](27,246,507,314) Predikningar\n\n![text](31,357,999,481) Tre predikningar utg. af kapl. Gedda, Nauclerus, Johan Eckendal ..."
+}

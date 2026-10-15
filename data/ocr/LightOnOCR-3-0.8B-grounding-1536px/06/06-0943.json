@@ -1,0 +1,16 @@
+{
+ "id": "06-0943",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/943",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,225,261,293) B y c h o w\n\n![text](27,340,931,468) Accords & capitulationspuncta der Vestung B- übergegeben anno 1707 d. 25 julij.\n\n![text](109,509,659,579) Engestr. B.II.2.2.(nr 109)."
+}

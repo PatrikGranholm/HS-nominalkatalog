@@ -1,0 +1,16 @@
+{
+ "id": "31-0462",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](722,31,914,94) L 113:3:23\n\n![text](48,127,846,252) M o b e r g, Carl Artur Vilhelm (1898-1973) förf.\n\n![text](50,309,825,431) Mans kvinna. Skådespel i fem akter. 84 bl. [Tr. 1953.]\n\n![text](49,485,511,547) Maskinskr. Blå pappärmar."
+}

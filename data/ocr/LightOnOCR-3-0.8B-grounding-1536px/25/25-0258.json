@@ -1,0 +1,16 @@
+{
+ "id": "25-0258",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](822,19,972,102) B. 630.\n\n![title](25,242,344,315) Kyrkolag\n\n![text](25,367,977,611) Kirchen-Gesetz und Ordnung, so ... Carl der Eilfte ... 1686 hat verfassen und ... 1687 im Druck ausgehen ... lassen. Sthlm [1687]. 4:o. Med handskr. tillägg."
+}

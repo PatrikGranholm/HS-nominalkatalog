@@ -1,0 +1,16 @@
+{
+ "id": "24-0041",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](750,27,948,101) Ep. K 9 a\n\n![text](62,206,927,334) Koch, Richert Gerard Halfred von (1872-1948) kansliråd\n\n![text](58,374,998,669) Brev till modern, Agathe von Koch, f.Wrede, 202 st., 1889-97 (där ibland några brev till fadern, Richert von Koch, brodern, Helge von Koch, och mormodern, Aurore Wrede, f.De Geer). 1 pf. 4:0."
+}

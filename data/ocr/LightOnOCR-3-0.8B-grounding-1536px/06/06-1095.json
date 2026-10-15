@@ -1,0 +1,16 @@
+{
+ "id": "06-1095",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1095",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](41,201,333,279) [B ö h m e n ]\n\n![text](36,317,981,401) Mémoires sur la guerre de Boheme 1741. - 4:0.\n\n![text](202,442,631,509) = Engestr. C.XIV.1.2."
+}

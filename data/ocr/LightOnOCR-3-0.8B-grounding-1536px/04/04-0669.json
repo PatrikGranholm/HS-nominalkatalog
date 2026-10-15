@@ -1,0 +1,16 @@
+{
+ "id": "04-0669",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/669",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](788,24,957,94) A. 65 a.\n\n![text](40,199,388,267) Birgitta.\n\n![text](42,311,979,493) Latinsk originalutskrift av Birgittas uppenbarelser, bok. 3, kap.8-9, utförd av Petrus av Skenninge. Vadstenahandskr. - 1 bl. 4:0."
+}

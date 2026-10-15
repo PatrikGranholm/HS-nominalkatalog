@@ -1,0 +1,16 @@
+{
+ "id": "09-0561",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/561",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,127,881,200) De Geer, Charles (1720-1778) hovmarskalk\n\n![text](39,239,193,299) Autograf\n\n![text](92,354,392,412) i: Autografsaml."
+}

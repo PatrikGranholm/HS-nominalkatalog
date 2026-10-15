@@ -1,0 +1,16 @@
+{
+ "id": "07-0417",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/417",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](86,133,961,212) Cedercrantz, Isak (1689-1754) överste\n\n![text](86,241,904,367) Anhållan om resepass för generalmajor Daniel Isak Cronström 1731\n\n![text](141,421,437,480) i: Autografsaml."
+}

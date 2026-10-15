@@ -1,0 +1,16 @@
+{
+ "id": "01-0724",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/724",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.21,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![page_number](811,61,919,119) L 175\n\n![text](81,144,856,287) Allmquist, John Gustaf Fridolf (1868-1931) Godsägare\n\n![text](83,401,488,460) Efterlämnade papper.\n\n![text](84,487,698,545) Se förteckning i realkatalogen\n\n![text](87,571,677,631) \"Övriga arkivbildare\" Pärm 13"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0449",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,175,394,244) Hasenbalg\n\n![text](37,274,962,354) Se: Musikstycken satta för harpa.- = S. 185."
+}

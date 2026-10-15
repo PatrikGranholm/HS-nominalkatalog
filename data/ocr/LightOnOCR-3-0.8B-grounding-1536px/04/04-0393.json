@@ -1,0 +1,16 @@
+{
+ "id": "04-0393",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/393",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.91,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](133,112,632,165) Ps.-Bernardus Claraevallensis\n\n![text](134,225,409,280) Contemptus mundi\n\n![text](133,339,342,397) i: Huseby 28\n\n![text](779,106,999,172) Huseby 28 [A]\n\n![image](460,833,532,951) circular hole with vertical dark stripe"
+}

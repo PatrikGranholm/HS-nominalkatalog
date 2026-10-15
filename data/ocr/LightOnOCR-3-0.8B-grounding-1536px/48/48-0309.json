@@ -1,0 +1,16 @@
+{
+ "id": "48-0309",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](755,17,927,109) $\\text{D. 353.}$\n\n![text](26,250,442,314) Törner, Fabian\n\n![text](26,354,820,431) Collegium över Svenska historien. 4:0.\n\n![text](709,801,879,875) 808 87"
+}

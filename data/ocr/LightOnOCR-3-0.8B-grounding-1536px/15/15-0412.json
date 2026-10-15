@@ -1,0 +1,16 @@
+{
+ "id": "15-0412",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](733,31,942,92) i: L.16:4c\n\n![text](38,257,999,383) Gernandt - Claine, Jane [Elise Wilhelmina] (1864-1944)\n\n![text](38,433,981,618) Purisima. Teckning från Podolina. - U.å. 4:0. 47 bl. - Han är svart eller Moren i Venedig. - U.å. 4:0. 40 bl. - Egenh."
+}

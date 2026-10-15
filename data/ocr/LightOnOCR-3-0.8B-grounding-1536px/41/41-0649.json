@@ -1,0 +1,16 @@
+{
+ "id": "41-0649",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/649",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](586,50,908,120) Vp 11d:1984/85:10\n\n![text](54,164,412,227) Shepard, Sam\n\n![text](53,276,926,391) Den svältande klassens förbannelse. Övers.: Sun Axelsson.\n\n![text](51,500,904,568) Pjäshäfte Dramaten spelåret 1984/85. [Duplic.]"
+}

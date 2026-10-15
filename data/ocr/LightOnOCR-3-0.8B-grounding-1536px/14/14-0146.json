@@ -1,0 +1,16 @@
+{
+ "id": "14-0146",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,145,434,217) [ Fredholm ]\n\n![text](40,257,983,387) Se: Fredholm, J.H.G.: Genealogiska anteckningar om släkten F- . = H.f. 3."
+}

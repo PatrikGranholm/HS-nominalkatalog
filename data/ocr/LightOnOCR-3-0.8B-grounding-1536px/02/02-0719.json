@@ -1,0 +1,16 @@
+{
+ "id": "02-0719",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/719",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](588,48,911,124) Vp 11d:1967/68:75\n\n![text](69,162,798,284) Aspenström, Karl Werner (1918-förf.\n\n![text](72,333,909,405) Jag måste till Berlin. (Alt. titel: Isadora.)\n\n![text](74,535,895,602) Pjäshäfte Dramaten spelåret 1967/68. [Dupl.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0263",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](503,43,808,115) Vp 11e:1971/72:6\n\n![text](57,157,716,337) Bergquist, Jan (1942- ) & Bendrik, Hans\n\n![text](59,391,988,507) 2172 - A kind of cabaret. Music: Thomas Johansson. Transl.: Claude Stephenson.\n\n![text](58,557,990,623) Pjäshäfte Stadsteatern spelåret 1971/72. [Duplic.]\n\n![image](455,836,527,954) black circular stamp with vertical white stripe"
+}

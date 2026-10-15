@@ -1,0 +1,16 @@
+{
+ "id": "22-0547",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/547",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,157,698,230) Carl, Hertig av Södermanland\n\n![text](38,269,901,521) explication et relation de la surprise du camp de gardes par S.M.le Roy le 16 Juin 1768. - Orig. 4:0. Skänkt av hertigen till greve Claes Ekeblad. -\n\n![text](181,536,819,672) = Engestr. C.XIX.3.12.(avl.till Krigsarkivet.)"
+}

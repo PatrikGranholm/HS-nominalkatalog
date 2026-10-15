@@ -1,0 +1,16 @@
+{
+ "id": "45-0445",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](38,25,248,148) STRINDBERG\n\n![header](562,25,955,154) SgKB 2000/83:3\n\n![text](38,177,825,347) ~ Oprena bref til Intima Teatern 1909\n\n![text](53,362,440,541) ex. m. kr. ånds.\n\n![text](41,550,831,711) Kjøp Stenens autokitsvekk 4/12-00\n\n![page_number](700,812,811,909) 45 443"
+}

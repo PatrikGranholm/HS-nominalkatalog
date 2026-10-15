@@ -1,0 +1,16 @@
+{
+ "id": "39-0308",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![title](29,237,305,317) [Rålamb]\n\n![text](31,357,927,427) Verser skrifna till Rålamska familjefester.\n\n![text](194,469,622,541) Rålamb. Fol. N:o 156."
+}

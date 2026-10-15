@@ -1,0 +1,16 @@
+{
+ "id": "35-0014",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](24,240,999,367) Paikul, Otto Arnold, Sachisk generallojtnant, f.1662, d.1707\n\n![text](29,361,988,481) Se: Hjärne, U., Korta bevis att O- A- P- varit en Sannfärdig adeptus. Engestr. C.X.1.32."
+}

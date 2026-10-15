@@ -1,0 +1,16 @@
+{
+ "id": "26-0511",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,249,428,317) Landslagen\n\n![text](29,352,683,431) Collegium öfver landslagen. 4:0.\n\n![text](214,476,600,543) Engestr. B.IX.2.23."
+}

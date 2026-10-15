@@ -1,0 +1,16 @@
+{
+ "id": "12-0555",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/555",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](83,113,675,178) [E r s o n, Jacob, myntarbetare]\n\n![text](83,230,862,285) Careelberg, Lorentz, myntmästare, assessor\n\n![text](80,341,879,400) Resepass för myntarbetaren Jacob Erson 1731\n\n![text](139,457,435,510) i: Autografsaml."
+}

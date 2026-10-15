@@ -1,0 +1,16 @@
+{
+ "id": "52-0055",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](777,12,950,106) Vp 102a\n\n![text](124,118,666,197) Zapolska, Gabriella\n\n![text](124,200,944,397) Fru Dolskas moral. Tragi-fars i 3 akter. I öfversättning af Grigorij Alexandroff och Sven Hedblom. 1 portf. 1913.\n\n![page_number](690,815,864,894) 550 75"
+}

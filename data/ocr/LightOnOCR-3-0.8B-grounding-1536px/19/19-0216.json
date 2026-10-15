@@ -1,0 +1,16 @@
+{
+ "id": "19-0216",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](827,35,931,109) Ih 46\n\n![text](92,137,924,302) [Heidenstam, Verner von (1859-1940), författare]\n\n![text](89,349,279,406) Bang, Kate\n\n![text](87,435,942,663) Redogörelse och dokument om Verner von Heidenstams ålderdom och sjukdom. Omständigheterna kring Bangs och Heidenstams brytning, samt Heidenstams olika testamenten."
+}

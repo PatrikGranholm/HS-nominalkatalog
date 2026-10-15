@@ -1,0 +1,16 @@
+{
+ "id": "02-0456",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](696,49,861,113) Vt.128:1\n\n![text](46,217,837,456) Armfelt, Adolf Fredrik, kornett, Verser vid hans graf af ett fruntimmer. 1776. 4:0."
+}

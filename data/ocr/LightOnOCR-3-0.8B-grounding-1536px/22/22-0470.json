@@ -1,0 +1,16 @@
+{
+ "id": "22-0470",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](3,242,320,312) +[ Karl XI ]\n\n![text](44,421,875,600) Se:[Gripenhielm, E.], Instruction, hwar efter K. may:ttz praceptor ... sig hafwer at regulera. 1663. A.987a (nr 2)."
+}

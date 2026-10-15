@@ -1,0 +1,16 @@
+{
+ "id": "06-0802",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/802",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](775,31,944,112) * A.938.\n\n![text](44,166,400,239) Bullarium\n\n![text](44,280,857,360) Strengnese. 1406-1518. Avskr. av Berch."
+}

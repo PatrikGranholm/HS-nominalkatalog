@@ -1,0 +1,16 @@
+{
+ "id": "26-0127",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](72,257,506,319) Lagergren, Olga\n\n![text](72,367,555,432) Brev från Harald Molander,\n\n![text](72,484,947,660) Se: Molander, Harald \"På fotvandringar\". Komedi med sång i två akter. Ett utkast av J.H.M. Bil.: Brev till Olga Lagergren"
+}

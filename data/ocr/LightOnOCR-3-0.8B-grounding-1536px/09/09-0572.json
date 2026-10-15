@@ -1,0 +1,16 @@
+{
+ "id": "09-0572",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/572",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](42,179,457,245) De Geer, Louis\n\n![text](43,292,859,362) Se: Finspångs boksahl 1757. = U. 290."
+}

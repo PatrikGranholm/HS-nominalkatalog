@@ -1,0 +1,16 @@
+{
+ "id": "04-0430",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.81,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](811,68,937,133) S.194.\n\n![text](38,217,474,287) Berwald, Franz\n\n![text](37,333,994,694) Stor Polonaise componerad på begäran för den Fête, som Stockholms Magistrat och Borgerskap till firande av...Carl XIV Johans 25:e regeringsår, å Stora Börssalen...gifvit den 6 Febr. 1843. [Satt för full orkester.] - 1 Vol. avl. liten Fol."
+}

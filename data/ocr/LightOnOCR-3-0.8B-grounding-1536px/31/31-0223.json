@@ -1,0 +1,16 @@
+{
+ "id": "31-0223",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.64,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](785,31,972,102) I. m. 21.\n\n![text](33,240,588,314) [Messenius, Johan]\n\n![text](31,360,954,480) Handlingar om Messenierna. N:o 1-39. Mest avskrifter. 1 vol., fol.\n\n![text](31,530,204,600) N:o 1-25\n\n![text](784,529,968,595) I. m. 20.\n\n![image](465,831,538,950) black circle with vertical white line inside"
+}

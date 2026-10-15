@@ -1,0 +1,16 @@
+{
+ "id": "23-0543",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/543",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](738,19,914,102) Ep. K. 8\n\n![text](25,244,425,313) Klint, Erik af\n\n![text](27,311,994,497) Brev till E- af K- (1813-77) från flera korrespondenter."
+}

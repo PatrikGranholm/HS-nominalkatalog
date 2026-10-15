@@ -1,0 +1,16 @@
+{
+ "id": "12-0374",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](812,12,981,90) Vp. 112.\n\n![text](35,175,718,244) Envalisson, Carl Magnus\n\n![text](36,292,957,585) Den glade medborgaren. Divertissement i anledning utaf Konungens lyckliga återkomst ifrån kriget samt friden med Ryssland [1790]. 8:0. 31 s. (Från C.XIII:s bibl.)"
+}

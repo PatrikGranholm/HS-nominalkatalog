@@ -1,0 +1,16 @@
+{
+ "id": "19-0148",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,217,625,292) Hedvig Eleonora\n\n![text](44,324,987,444) Se: Dokumenter, Otryckta, i Svenska historien.- = * D. 825."
+}

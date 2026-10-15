@@ -1,0 +1,16 @@
+{
+ "id": "28-0603",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,27,968,107) X. 56 a.\n\n![text](28,247,538,314) L i n n é , Carl von d.ä.\n\n![text](29,354,992,488) Föreläsningar öfwer Diäten. Hällne i Upsala åhr 1747. 1 vol. 4:0."
+}

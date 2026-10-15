@@ -1,0 +1,16 @@
+{
+ "id": "25-0175",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](31,116,429,176) Kungsholmen\n\n![text](31,227,366,288) Bromma, Klara sjö.\n\n![text](32,343,496,402) Ahnlund, Nils, excerpter.\n\n![text](88,454,278,521) i: L 69:33"
+}

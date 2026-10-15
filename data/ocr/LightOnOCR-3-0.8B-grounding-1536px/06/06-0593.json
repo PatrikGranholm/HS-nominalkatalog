@@ -1,0 +1,16 @@
+{
+ "id": "06-0593",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](806,41,956,108) X. 511.\n\n![text](35,162,572,227) Bromelius, Magnus\n\n![text](37,272,975,392) Praelectiones in regnum animale et vegetabile. 1714. Afskr. af Jac.Troilius. - 1 bd. 4:0."
+}

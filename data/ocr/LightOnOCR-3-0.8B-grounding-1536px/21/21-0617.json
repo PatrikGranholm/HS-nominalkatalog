@@ -1,0 +1,16 @@
+{
+ "id": "21-0617",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](672,18,879,87) Vs 2, reg.\n\n![text](18,124,488,187) Jonsson, Bengt R.\n\n![text](17,235,814,377) Handskrifterna till Svenska fornsånger. Register. [Maskinskr., genomslagskop.]"
+}

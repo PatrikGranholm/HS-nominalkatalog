@@ -1,0 +1,16 @@
+{
+ "id": "02-0035",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](775,47,905,115) I.15:2\n\n![text](40,218,801,287) Anckarsvård, Michael Gustaf\n\n![text](42,337,450,404) Biograf. handlingar.\n\n![text](226,447,842,511) i: Eichhorn, Konsthist.saml. 2"
+}

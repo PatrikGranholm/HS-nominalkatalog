@@ -1,0 +1,16 @@
+{
+ "id": "11-0546",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/546",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,150,901,237) Ekeblad, Claes d.y., f.1708, d.1771.\n\n![text](42,262,924,397) Se: Fersen, F.A.v.: Bref till Cl.Ekeblad och (ett) till Claes Julius Ekeblad. -\n\n![text](205,441,653,507) = Engestr. B.VII.2.11."
+}

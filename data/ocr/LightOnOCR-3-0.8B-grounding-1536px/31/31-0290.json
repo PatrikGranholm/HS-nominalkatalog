@@ -1,0 +1,16 @@
+{
+ "id": "31-0290",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.05,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![page_number](879,111,980,168) Va 22\n\n![text](96,154,957,282) M i l i c h, Jacob (d.1559), magister, Med Dr, professor i Wittenberg\n\n![text](98,305,978,593) Scholia in Caii Plinii Librum II, a M. Mylichio 1530 prelecta. [Tysk handskrift från början av 1500-talet.] 175 blad papper. 1 vol. 16x10 cm. Förvaras i skyddsportfölj.\n\n![text](103,659,659,728) (Cod. Schürer v. Waldheim 112)"
+}

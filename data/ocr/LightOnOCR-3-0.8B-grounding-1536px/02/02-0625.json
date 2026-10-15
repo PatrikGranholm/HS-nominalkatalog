@@ -1,0 +1,16 @@
+{
+ "id": "02-0625",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.31,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](737,43,883,113) F.b.12.\n\n![text](44,242,581,421) Aschaneus, Martin Investigatio Antiquitatis."
+}

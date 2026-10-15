@@ -1,0 +1,16 @@
+{
+ "id": "07-0545",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/545",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](55,42,901,122) 3. Ep. C 1 k:1-15\n\n![text](59,244,716,309) Cederström, Gustaf Olof\n\n![text](59,357,690,424) Gustaf Cederströms brevsamling.\n\n![list](120,412,772,482)\n14. Brev till Carola Cederström.\n\n![list](120,474,983,594)\n15. Brev till övriga från skilda brevskrivare."
+}

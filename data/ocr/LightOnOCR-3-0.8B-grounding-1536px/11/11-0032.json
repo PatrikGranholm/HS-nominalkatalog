@@ -1,0 +1,16 @@
+{
+ "id": "11-0032",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,128,577,196) [E d e b o h m, Elisabeth F.]\n\n![text](37,231,875,306) Fortelius, Gabriel (1700-1788) biskop, lektor\n\n![text](40,351,709,416) Intyg för Elisabeth F. Edebohm, 1759\n\n![text](94,466,390,524) i: Autografsaml."
+}

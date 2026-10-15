@@ -1,0 +1,16 @@
+{
+ "id": "42-0540",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,256,712,324) Skogstibble socken, Ups. län.\n\n![text](164,367,450,438) F. h. 2: 255, 256."
+}

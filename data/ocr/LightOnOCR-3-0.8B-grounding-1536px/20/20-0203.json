@@ -1,0 +1,16 @@
+{
+ "id": "20-0203",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](29,217,544,292) [H o r n, Arvid Bernhard]\n\n![text](28,339,992,467) Drottningens svar på A. B. Horns avskedsansökan 10 april 1719.\n\n![text](170,507,700,580) Engestr. B.II.2.18.(nr 7)."
+}

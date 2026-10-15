@@ -1,0 +1,16 @@
+{
+ "id": "31-0243",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,31,949,101) Vr. 12.\n\n![text](26,249,668,314) Meurman, Carl Constantin\n\n![text](27,364,885,487) Esko Kovero. Saga berättad för Stensture. Renskrift. 4:o. Grått kardusp.-omslag."
+}

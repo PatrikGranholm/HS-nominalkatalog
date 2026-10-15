@@ -1,0 +1,16 @@
+{
+ "id": "10-0198",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,157,616,227) Drake, Erik (d.1673)\n\n![text](46,271,905,394) General Erik Drakes stambok äges av Kapten Folke Rudelius, Stockholm. -\n\n![text](135,427,696,493) (Uppvisad i K.B. 12/2 1932)."
+}

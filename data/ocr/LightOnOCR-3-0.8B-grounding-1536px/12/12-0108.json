@@ -1,0 +1,16 @@
+{
+ "id": "12-0108",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.82,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](781,6,970,82) * D. 505.\n\n![text](51,127,506,201) E l o f s s o n , Sven\n\n![text](50,240,949,488) Paralipomena eller Bijhandlingar mycket nyt-tiga att weta, som lyda till konung Göstafs, k.Erichs och k.Johans regementes handlingar. Afskrift från 1600-talet. -"
+}

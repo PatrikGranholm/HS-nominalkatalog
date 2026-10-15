@@ -1,0 +1,16 @@
+{
+ "id": "03-0104",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/104",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,162,825,242) Banér, Axel, landsh. i Västerås\n\n![text](44,277,681,412) Brev till Axel Banér 1626-42. - i: Banérbrev.- = Ep.B. 1."
+}

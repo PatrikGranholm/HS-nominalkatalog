@@ -1,0 +1,16 @@
+{
+ "id": "22-0571",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,13,918,80) U. 218.\n\n![text](41,202,591,266) Karl XIII:s bibliotek.\n\n![text](42,314,921,495) Catalogue des livres appartenants à son altesse royale monseigneur Le Prince Charles, Grand Amiral de Suède 1772.- Fol. 1 Vol."
+}

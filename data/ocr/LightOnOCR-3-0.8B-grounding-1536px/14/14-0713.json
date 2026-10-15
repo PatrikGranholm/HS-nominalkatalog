@@ -1,0 +1,16 @@
+{
+ "id": "14-0713",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,82,368,151) Fälttåget\n\n![text](46,196,144,264) 1517.\n\n![text](46,311,507,374) Ahnlund, Nils, excerpter.\n\n![text](103,424,292,487) i: L 69:78"
+}

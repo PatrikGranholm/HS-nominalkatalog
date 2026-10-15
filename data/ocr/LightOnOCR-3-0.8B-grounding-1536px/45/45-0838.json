@@ -1,0 +1,16 @@
+{
+ "id": "45-0838",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/838",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,254,258,322) S u n d e l\n\n![text](29,367,987,497) Se: Rosenadlerska boksamlingen. Alphabetisk katalog ... U. 341.\n\n![text](701,801,872,877) 835 57"
+}

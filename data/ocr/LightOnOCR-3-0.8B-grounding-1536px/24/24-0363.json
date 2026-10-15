@@ -1,0 +1,16 @@
+{
+ "id": "24-0363",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](764,76,911,144) U.23 a.\n\n![text](52,241,807,312) Kristersen, Nils (1841–1908)\n\n![text](52,358,998,646) Pseudonymförteckning upprättad av N– K– . 1887 Pag.1–54= (216)s.; 24 s.lösa blad i 8:o; därjämte en handskr. P.M. av Christopher Eichhorn och ett tryckt cirkulär 1861 av dens. båda 4:o.\n\n![footer](49,884,202,958) 1960/64"
+}

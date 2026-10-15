@@ -1,0 +1,16 @@
+{
+ "id": "03-0143",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.58,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![header](814,43,999,113) I.b. 1 a.\n\n![text](37,181,633,257) Banér, Sigrid( -1669)\n\n![text](38,301,999,428) Sigrid Banérs Stambok, hufvudsakligen innehållande böner och likpredikningar. - Orig.Fol.\n\n![text](98,441,999,634) Ann. Tillhörde 1632,33 systern svägerskan Anna Margareta Bjelke, g.Brahe, och 1644 hennes syster Christina Sigrid Bjelke."
+}

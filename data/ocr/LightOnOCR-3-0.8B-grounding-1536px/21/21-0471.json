@@ -1,0 +1,16 @@
+{
+ "id": "21-0471",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/471",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](733,29,940,99) i: X. 767.\n\n![text](40,187,677,254) Johannes de Sacro Bosco\n\n![text](40,306,491,369) Tractatus Quadrantis.-"
+}

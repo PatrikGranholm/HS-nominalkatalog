@@ -1,0 +1,16 @@
+{
+ "id": "32-0072",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,13,951,96) $\\times$ A. 1006\n\n![text](24,247,456,312) Murbeck, Petr.\n\n![text](25,360,990,541) Skrifter ang. v. pastorn Petr. Murbecks process mot högv. consistorium i Lund åren 1741-46. 1 vol. folio."
+}

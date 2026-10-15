@@ -1,0 +1,16 @@
+{
+ "id": "44-0290",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.07,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](29,240,668,316) [Stiernhielm, Georg]\n\n![text](29,364,274,424) Hans lefnad.\n\n![text](112,471,992,594) i: Bjurbäck, Biographier etc. 1, sid. 17. I. 6.\n\n![page_number](705,803,877,879) 887 44"
+}

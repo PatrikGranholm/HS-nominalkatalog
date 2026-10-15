@@ -1,0 +1,16 @@
+{
+ "id": "48-0416",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](722,22,972,96) i: Vt. 128.\n\n![text](24,240,999,431) [U l l g r u n d , Sven, mag.] Verser vid hans graf 1766 af Arv. Erl. Ullgrund.\n\n![text](705,801,877,871) 517 87"
+}

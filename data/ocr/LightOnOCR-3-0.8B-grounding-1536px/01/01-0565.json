@@ -1,0 +1,16 @@
+{
+ "id": "01-0565",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](803,44,990,111) V.u.20 a.\n\n![title](29,200,630,275) Alexanderssagan\n\n![text](29,316,945,548) Fragment av en latinsk handskrift av Alexanderssagan från 11- eller möjligen 1200-talet. Ett blad med tvåspaltig skrift, illa skadat. Inlagdt i ett foliokonvolut."
+}

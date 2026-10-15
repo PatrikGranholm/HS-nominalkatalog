@@ -1,0 +1,16 @@
+{
+ "id": "31-0630",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](481,75,828,135) Vp 11d:1994/95:11\n\n![text](69,187,623,248) Molière, J.B.P. (1622-1673)\n\n![text](69,299,788,358) MISANTROPEN. Övers.: Hans Alfredson\n\n![text](72,528,603,587) [Duplic. pjäsex. Dramaten]\n\n![image](461,827,533,946) black circular stamp with vertical gray stripe"
+}

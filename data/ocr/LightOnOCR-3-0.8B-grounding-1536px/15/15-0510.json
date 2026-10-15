@@ -1,0 +1,16 @@
+{
+ "id": "15-0510",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.89,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](770,17,962,101) * D. 524.\n\n![text](42,144,415,211) G i r s , AEgidius\n\n![text](41,256,859,322) Konung Erichz then fiortondes Historia.-"
+}

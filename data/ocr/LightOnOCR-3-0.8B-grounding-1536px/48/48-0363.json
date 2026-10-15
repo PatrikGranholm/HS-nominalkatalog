@@ -1,0 +1,16 @@
+{
+ "id": "48-0363",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](740,25,972,109) i: Vo. 49.\n\n![text](22,244,996,487) Uggla, Göran Gustaf, f.1781, d.1844, kammarrättsråd [Anförande], uppläst inför det Göthiska förbundet, å dess stämma den 30 maj 1811.\n\n![page_number](700,801,872,879) 798 87"
+}

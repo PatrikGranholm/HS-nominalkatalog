@@ -1,0 +1,16 @@
+{
+ "id": "26-0108",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](740,0,929,90) i: N. 43.\n\n![text](25,242,687,424) Lagergren, Johan Edvard \"Smålandsmålet\". Ant:r 1837-41."
+}

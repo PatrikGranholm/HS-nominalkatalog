@@ -1,0 +1,16 @@
+{
+ "id": "19-0002",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,195,394,257) Head, Richard\n\n![text](40,311,977,431) Relation om den förtrollade on O-Brazilie uti Norr-Island belägen.- 4:o. Tr. i Sthlm 1675.\n\n![text](224,494,672,558) = Engestr. C.XII.1.16."
+}

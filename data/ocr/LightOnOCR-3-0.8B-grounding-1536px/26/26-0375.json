@@ -1,0 +1,16 @@
+{
+ "id": "26-0375",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/375",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](757,17,948,101) i: B. 827.\n\n![text](25,247,666,318) Landshövdingarna\n\n![text](27,361,983,435) Kungl. Maj:ts instruktion för landshövdingarna."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0323",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](38,207,355,277) # Appelman\n\n![text](39,318,924,560) Mineurie ritningar. Öfverlämnade till .... Öfverste Lieutenant.. Jonas Fältstjerna i djuipaste ödmukhet af Nils Friedrich Ehrenström. Helsingfors d.28 Okt. 1778.\n\n![text](246,653,988,731) = Engestr. C.XIX.4.5. (avl.till KRA)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0565",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](157,249,812,324) Västra Stenby socken, Österg. län.\n\n![text](159,363,427,436) F.m.30 bl.36.\n\n![text](159,482,466,548) F.h.7. avd.117.\n\n![page_number](707,799,881,878) 51 564"
+}

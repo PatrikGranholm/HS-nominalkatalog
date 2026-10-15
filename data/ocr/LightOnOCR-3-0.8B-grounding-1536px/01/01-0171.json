@@ -1,0 +1,16 @@
+{
+ "id": "01-0171",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](818,72,944,139) Vs.75.\n\n![text](46,234,562,301) Adlerbeth, Göran\n\n![text](47,354,333,412) Handelen. Ode.\n\n![text](48,412,999,537) i: Samlingar ifrån den Gustavianska skaldeperi- oden. (s.100.)"
+}

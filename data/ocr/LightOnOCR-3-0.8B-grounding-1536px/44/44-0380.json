@@ -1,0 +1,16 @@
+{
+ "id": "44-0380",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,125,361,184) Stockholm\n\n![text](42,235,522,298) Djurgården. Ladugårdsland.\n\n![text](96,353,909,472) Se: Ahnlund, N., Excerpter och anteckningar. Förteckn. i realkat. 5 portf.\n\n![text](756,470,948,537) L 69:27-31\n\n![text](718,787,890,870) 44 377"
+}

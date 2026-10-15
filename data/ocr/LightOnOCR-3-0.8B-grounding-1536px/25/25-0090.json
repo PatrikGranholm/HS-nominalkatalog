@@ -1,0 +1,16 @@
+{
+ "id": "25-0090",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](781,29,970,101) U. 125 a.\n\n![text](27,249,710,318) Kungl. biblioteket\n\n![text](28,371,996,547) Påbegynt Inventarieförteckning öfver Kongl. Bibliotheket. Sign. B.l.l. Endast en sida skriven (med M.von Celses hand). 1 vol. folio."
+}

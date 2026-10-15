@@ -1,0 +1,16 @@
+{
+ "id": "07-0655",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/655",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](44,157,292,227) Censur.\n\n![text](42,272,944,351) Se: Tryckfrihet, Handlingar ang. - U. 77."
+}

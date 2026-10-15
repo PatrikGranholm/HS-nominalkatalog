@@ -1,0 +1,16 @@
+{
+ "id": "38-0362",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](28,249,746,319) R o h a n , Marguerite, duchesse de\n\n![text](28,360,924,431) Brev till Karl X Gustaf, 23 maj 1657. Avskr.\n\n![text](171,470,721,546) Engestr. B.I.2.24.(N:o 23)."
+}

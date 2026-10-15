@@ -1,0 +1,16 @@
+{
+ "id": "15-0431",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![title](209,232,481,292) Gerums socken\n\n![text](209,341,800,407) Se: Västra Gerum, Skånings h:d.\n\n![text](270,451,801,521) Östra Gerum ,Vartofta h:d."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0312",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](68,124,477,190) Casparson,\n\n![text](70,237,216,291) släkten\n\n![text](68,352,744,412) se: L 190, Anna Casparssons arkiv\n\n![text](67,467,701,532) se förteckning i realkatalogen!"
+}

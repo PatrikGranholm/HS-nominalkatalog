@@ -1,0 +1,16 @@
+{
+ "id": "02-0852",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/852",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](41,210,698,279) A u l n o y , Marie Catherine d'\n\n![text](40,326,944,504) Gref Hypolite Douglas Historia, öfwersatt af Fransöskan på swänska språket af Frijherrinnan Fru Greta Oxenstierna.\n\n![text](285,551,768,615) = Rålamb. s. Fol. nr 50."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0003",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.73,
+ "image_size": [
+  1536,
+  970
+ ],
+ "text": "![header](772,51,912,113) D 127 c\n\n![text](51,154,962,219) S t r a d a von Rosberg, Ottavio de (1550-1607)\n\n![text](52,269,925,381) Simbola Romanorum Pontificum, Imperatorum, Regumque, Cardinalium, Principium Electorum ...\n\n![text](55,406,259,457) 1 vol. fol.\n\n![text](704,747,874,816) 200 Sb"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0326",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](633,39,933,107) Vp 11e:1982/83:1\n\n![text](59,152,692,217) Beckett, Samuel (1906–1989)\n\n![text](61,272,228,327) SLUTSPEL.\n\n![text](59,384,985,508) Pjäshäfte Stockholms Stadsteater spelåret 1982/83. [Duplic.]"
+}

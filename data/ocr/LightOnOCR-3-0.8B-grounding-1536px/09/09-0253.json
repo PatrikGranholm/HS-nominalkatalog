@@ -1,0 +1,16 @@
+{
+ "id": "09-0253",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/253",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](40,151,371,222) [Dalarne]\n\n![text](38,262,962,444) Se: Engeström, J.v.: Afskrifter af permbref. - = Engestr. B.IV.1.16."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0598",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,195,520,262) Bilefeld, David\n\n![text](44,303,860,376) Se: C. 80 (Skriven av David Bilefeld)"
+}

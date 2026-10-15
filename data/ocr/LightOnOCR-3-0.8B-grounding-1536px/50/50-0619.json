@@ -1,0 +1,16 @@
+{
+ "id": "50-0619",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](20,232,650,312) [Wieselgren, Harald]\n\n![text](25,352,497,421) Se: Verser till H-W-n.\n\n![text](805,350,972,424) Vt. 127.\n\n![text](707,807,883,888) 50 617"
+}

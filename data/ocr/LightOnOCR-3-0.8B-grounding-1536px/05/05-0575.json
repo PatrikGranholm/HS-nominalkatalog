@@ -1,0 +1,16 @@
+{
+ "id": "05-0575",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/575",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.39,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](730,27,960,98) X. 723:1-2.\n\n![text](40,161,494,235) [Bokhåller i]\n\n![text](40,277,896,346) Lärobok i Bokhåller i: 2 häften. - 4:0.\n\n![list](159,362,572,427)\n1. Köpmansbokhåller i\n\n![list](159,419,853,486)\n2. Lands- eller Kameralbokhåller i. -\n\n![text](300,487,894,557) Hs från början av 1700-talet."
+}

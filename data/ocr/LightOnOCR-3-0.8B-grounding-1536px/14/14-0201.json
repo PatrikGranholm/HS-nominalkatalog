@@ -1,0 +1,16 @@
+{
+ "id": "14-0201",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](807,18,957,92) Vu. 63.\n\n![text](37,163,407,230) Fredrik II.\n\n![text](33,274,976,525) Skaldestycken (på franska), jämte några poemer till och om honom. Avskrifter, till allra största delen utförda för drottning Lovisa Ulrika av Sverige. - St.-Fol. Kardusp.-konv.\n\n![text](116,529,627,596) Från Drottningholms bibl."
+}

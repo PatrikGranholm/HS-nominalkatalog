@@ -1,0 +1,16 @@
+{
+ "id": "19-0612",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](39,171,961,254) [ H i s i n g , Michael, köpman i Stockholm.]\n\n![text](38,290,922,409) Se: Aerenius,H.: De meritis M. Hisingi. - = I.h. 18."
+}

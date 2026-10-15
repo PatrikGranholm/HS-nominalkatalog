@@ -1,0 +1,16 @@
+{
+ "id": "22-0118",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](211,217,535,277) Järfälla socken.\n\n![text](209,331,414,391) Runskrift.\n\n![text](207,438,535,511) F.b.18. sid.356."
+}

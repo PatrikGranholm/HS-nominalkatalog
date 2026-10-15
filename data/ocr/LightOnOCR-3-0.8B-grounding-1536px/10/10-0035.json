@@ -1,0 +1,16 @@
+{
+ "id": "10-0035",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](42,192,497,257) Dijkman, Petter\n\n![text](42,303,940,429) Uppsats om en rätt idé af landssekreterare- tjensten.1706. -\n\n![text](185,476,612,537) = Rålamb. Fol., nr.92."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0414",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](66,111,551,179) [S c h a m b a c h, Johan]\n\n![text](65,210,885,277) Banér, Carl (1598-1632) guvernör, statssekr.\n\n![text](64,330,925,448) Kvitto på pengar betalade till Johan Schambach 1631\n\n![text](124,503,421,558) i: Autografsaml."
+}

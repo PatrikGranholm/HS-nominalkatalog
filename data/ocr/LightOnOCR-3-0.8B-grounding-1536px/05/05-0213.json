@@ -1,0 +1,16 @@
+{
+ "id": "05-0213",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.04,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](812,66,979,132) F.m. 10.\n\n![text](40,187,594,250) Biörner, Eric Julius\n\n![text](40,296,983,428) Berättelse om de gamla Swears och Gjöthars begrafningssätt. Samtida afskrift. - Fol."
+}

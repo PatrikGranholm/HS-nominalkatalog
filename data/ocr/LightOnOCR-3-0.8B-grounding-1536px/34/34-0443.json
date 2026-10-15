@@ -1,0 +1,16 @@
+{
+ "id": "34-0443",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/443",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](705,31,930,103) i: B. 23 a.\n\n![text](27,247,914,312) Oxenstiernska laghandskrifter\n\n![text](27,361,914,540) Konung Kristoffers landslag, utskriven för Bengt Jönsson Oxenstierna (olim G.K.S. 1209 fol. K.B., Köpenhamn)."
+}

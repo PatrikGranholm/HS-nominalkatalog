@@ -1,0 +1,16 @@
+{
+ "id": "20-0020",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](46,161,624,224) Hoffman, Anders Johan\n\n![text](46,272,968,516) Dictata ad Physicam Johannis Sperlingz a ... A.J.Hoffmanno G(ymnasii) Wex(ionensis) L(ec- tor) physices. - i: Sperling,J.: Synopsis physica. = X.506."
+}

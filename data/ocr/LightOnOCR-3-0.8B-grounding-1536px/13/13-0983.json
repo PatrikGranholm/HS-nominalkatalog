@@ -1,0 +1,16 @@
+{
+ "id": "13-0983",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/983",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](31,127,909,193) F o u g t, Henric (1720-1782) boktryckare, red.\n\n![text](37,237,999,303) Intyg för boktryckerilärpojken Jonas Bergström, 1779\n\n![text](90,352,388,409) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0316",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/316",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![title](25,224,460,294) Consultatio\n\n![text](25,332,959,467) de bello Polonico [trol. från 1652 eller 1653, enl. anteckning av And. Fryxell].\n\n![text](148,511,512,583) Engestr. B.I.2.27."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0535",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](729,22,990,109) $^{\\times}$ A. 812: 1-5.\n\n![text](25,249,646,317) Rosenkrands, Holger\n\n![text](27,361,904,431) Oligeri Rosencrantz$^{\\prime}$ Opera theologica. 1-5."
+}

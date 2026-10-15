@@ -1,0 +1,16 @@
+{
+ "id": "06-0350",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](753,61,898,125) S. 152.\n\n![text](42,199,537,262) Brendler, Edvard\n\n![text](44,311,816,377) \"Brendleriana\". - 1 Vol. avl.-4:o.\n\n![text](164,396,937,575) Innehåller: Chor och balett ur \"Ryno\", s.65-73. Chor ur \"Ryno\", s.76-77. Öfriga blad oskrifna."
+}

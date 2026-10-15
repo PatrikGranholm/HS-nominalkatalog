@@ -1,0 +1,16 @@
+{
+ "id": "06-0524",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](727,31,914,102) * D. 246.\n\n![text](38,167,636,239) Brocman, Nils Reinhold\n\n![text](40,277,977,521) Collectanea heraldica eller heraldiska anteckningar vid genomgåendet af originalbref i Kongl.Antiqv.archivo. (Sigillbeskrifningar). - Orig. 4:0."
+}

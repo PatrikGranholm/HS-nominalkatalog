@@ -1,0 +1,16 @@
+{
+ "id": "05-0786",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/786",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](212,227,846,290) Borgsjö socken, Västernorrllän.\n\n![text](212,334,377,404) F.1.9:5."
+}

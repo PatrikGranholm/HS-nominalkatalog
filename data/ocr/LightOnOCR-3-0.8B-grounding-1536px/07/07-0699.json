@@ -1,0 +1,16 @@
+{
+ "id": "07-0699",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/699",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](787,11,937,74) M. 173.\n\n![text](37,181,798,247) Charpin-Fougerolles\n\n![text](35,294,962,412) Recuerdos de Suecia [1843]. Spansk och Fransk text. Renskrift, undert. af förf. - Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "29-0422",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,251,444,315) Luther, Martin\n\n![text](25,354,974,492) Utläggning öfver evangelisten Johannes 14<sup>e</sup> och 15<sup>e</sup> kapitel. Öfvers. samt 16<sup>e</sup> och 17<sup>e</sup> kap.\n\n![text](272,529,722,607) Rålamb. 4:o N:o 59,65."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0323",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](798,23,946,101) S. 156.\n\n![title](29,194,501,260) L a l i n , Lars Samuel\n\n![list](25,311,992,666)\nH. Kongl.Maj:t öfverlemnas Musiken uppå de till dess eget höga originalskådespel \"Gustaf Adolfs Ädelmod\" eller \"Märta Banér och Lars Sparre.\" hörande sångpjeser jämte Fackeldansen med sine på nådigaste befallning tillsatte variationer. Allerunderdånigast af L. Lalin. 1 vol. fol."
+}

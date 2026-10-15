@@ -1,0 +1,16 @@
+{
+ "id": "08-0215",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](659,34,833,97) U 387:8 a\n\n![text](15,144,846,260) C o l l i j n, Isak Gustaf Alfred (1875-1949) riksbibliotekarie\n\n![text](14,350,904,464) Material till Magister Virgilius Wellendorffer i Leipzig och hans svenska förbindelser."
+}

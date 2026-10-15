@@ -1,0 +1,16 @@
+{
+ "id": "28-0051",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/51",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,257,375,329) Lükköping.\n\n![text](164,369,481,441) F.h.9. avd.133.\n\n![text](164,481,453,554) F.1.9:3 bl.63."
+}

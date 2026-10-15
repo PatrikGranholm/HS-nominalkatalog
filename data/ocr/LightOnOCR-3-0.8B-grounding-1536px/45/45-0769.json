@@ -1,0 +1,16 @@
+{
+ "id": "45-0769",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/769",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](798,21,996,94) Vf. 197a\n\n![text](24,247,605,318) Stålberg, Wilhelmina\n\n![text](25,361,931,488) Dikter, prosauppsatser m.m. Original och afskrifter. 1 portfölj 4:0.\n\n![text](711,794,885,874) 992 5b"
+}

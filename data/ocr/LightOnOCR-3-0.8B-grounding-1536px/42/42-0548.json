@@ -1,0 +1,16 @@
+{
+ "id": "42-0548",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/548",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](585,60,813,124) U 346 b:1-22\n\n![text](35,231,904,291) Skoklosters biblioteks katalog, A-Ö.\n\n![text](35,348,830,406) Xeroxkopia av cardskatalogen på Skokloster."
+}

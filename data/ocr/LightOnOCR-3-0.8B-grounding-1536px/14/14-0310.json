@@ -1,0 +1,16 @@
+{
+ "id": "14-0310",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](40,148,364,205) Fries, Erik B\n\n![text](727,137,913,205) (New York)\n\n![text](40,256,952,377) Should Compulsory Military training be introduced into Public High School?\n\n![text](171,434,398,490) i: L 41:85:2"
+}

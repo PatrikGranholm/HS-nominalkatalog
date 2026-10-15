@@ -1,0 +1,16 @@
+{
+ "id": "16-0356",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](567,29,870,100) Vp 11e:1986/87:9\n\n![text](67,140,517,202) Gubarev, Vladimir\n\n![text](64,254,888,380) SARKOFAGEN. Pjäshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]"
+}

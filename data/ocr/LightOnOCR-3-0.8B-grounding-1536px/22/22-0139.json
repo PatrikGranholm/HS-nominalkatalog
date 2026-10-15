@@ -1,0 +1,16 @@
+{
+ "id": "22-0139",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](739,17,985,82) Vf.127:1-12.\n\n![text](50,179,379,242) J ä r t a , Hans\n\n![text](47,293,988,533) Skrifter. (Samling gjord af just.-rådet Södergren, innehållande tryck, afskrifter, originalbref och samlarens anteckningar.)- 7 bd 8:0 och 2 bd 4:0, samt 1 konvol. 4:0."
+}

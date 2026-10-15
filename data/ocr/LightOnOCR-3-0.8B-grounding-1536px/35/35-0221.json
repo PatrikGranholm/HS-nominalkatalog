@@ -1,0 +1,16 @@
+{
+ "id": "35-0221",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.78,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](785,27,975,104) I. p. 12.\n\n![text](30,246,359,427) Paulinus Album. Tv. 4:0.\n\n![text](601,247,975,311) biblioteksamanuens"
+}

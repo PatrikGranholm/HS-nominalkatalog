@@ -1,0 +1,16 @@
+{
+ "id": "38-0496",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](40,192,875,264) Rosenborg, Gustava Sophia (1779-1860)\n\n![text](42,374,175,434) Verser.\n\n![text](98,488,270,551) L 70:71:2"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0500",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,242,994,317) Reuterholm, Axel Gottlieb (1714–1763)\n\n![text](28,362,968,484) Se: Reuterholm, Nils E-n : Samling uti läkekonsten. X. 64."
+}

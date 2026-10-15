@@ -1,0 +1,16 @@
+{
+ "id": "01-0302",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](81,136,975,249) Adlerström, Johannes Gustaf (16--1721) lagman, vice landshövding\n\n![text](82,307,978,474) Domslut vid Säbrå häradsting 1717 i tvist mellan Pär Thomasson i Solom och Lars Pärson i Bonsjö o.h.h. Märita Nillsdotter\n\n![text](141,538,437,591) i: Autografsaml."
+}

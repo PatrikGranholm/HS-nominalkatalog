@@ -1,0 +1,16 @@
+{
+ "id": "16-0137",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](718,31,939,106) * D. 1084.\n\n![text](42,154,209,237) Grès,\n\n![text](42,281,984,409) Spionbref till kronprinsen Carl Johan och hans adjutant De Camps, dat.Köbenhavn 1812. ..."
+}

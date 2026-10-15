@@ -1,0 +1,16 @@
+{
+ "id": "06-0110",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](41,138,770,202) B r a n d t, Georg (1694-1768) bergsråd\n\n![text](42,249,992,366) Promemoria ang. anhållan om assessorsheder i bergs- kollegium\n\n![text](100,425,395,478) i: Autografsaml."
+}

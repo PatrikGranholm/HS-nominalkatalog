@@ -1,0 +1,16 @@
+{
+ "id": "17-0020",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.71,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](770,15,940,90) X. 1008.\n\n![text](42,135,681,218) G y l d e n s t o l p e , Nils\n\n![text](42,249,778,329) Alchymistische Processen. - 4:0."
+}

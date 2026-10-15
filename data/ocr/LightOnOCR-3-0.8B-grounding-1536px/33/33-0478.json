@@ -1,0 +1,16 @@
+{
+ "id": "33-0478",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/478",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,247,666,327) Nyrén, C (övers.)\n\n![text](27,363,969,491) Se: Virgilius, Maronis Georgica eller Landtbruksquäden ... 1757. Vö. 13."
+}

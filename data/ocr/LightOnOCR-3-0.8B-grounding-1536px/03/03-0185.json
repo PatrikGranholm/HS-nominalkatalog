@@ -1,0 +1,16 @@
+{
+ "id": "03-0185",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](59,117,928,225) Barck, Ulrik (1718-1772) guvernör, överste, riksråd\n\n![text](59,286,948,406) Utslag på skolmästarens i Enköping Eric Wellstadius besvär 1771, undertecknat av U. Barck\n\n![text](116,461,411,515) i: Autografsaml."
+}

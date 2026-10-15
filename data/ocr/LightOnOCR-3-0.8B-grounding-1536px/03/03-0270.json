@@ -1,0 +1,16 @@
+{
+ "id": "03-0270",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](33,219,858,287) Barzizi [is] de Bergamo, Cristoforo\n\n![text](35,339,896,402) Se: Christophoros de Barziziis de Pergamo."
+}

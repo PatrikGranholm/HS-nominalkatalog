@@ -1,0 +1,16 @@
+{
+ "id": "23-0418",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/418",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](537,31,714,99) L 95:2:16\n\n![text](34,138,781,255) K j e l l é n, Johan Fredrik (1881-1959) författare\n\n![text](34,316,429,375) Efteråt. Sthlm 1957.\n\n![text](34,426,639,486) Med ded.-brev till Moa Martinson\n\n![image](470,806,543,931) black circular stamp with vertical white line"
+}

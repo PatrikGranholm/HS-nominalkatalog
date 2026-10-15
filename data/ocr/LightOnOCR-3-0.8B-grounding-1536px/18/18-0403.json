@@ -1,0 +1,16 @@
+{
+ "id": "18-0403",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.31,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](41,85,546,140) Hantverkshuset\n\n![text](42,193,949,313) 1668 f., arbetshus o. dyl. 1773, \"Gustafs inrättning\" 1799.\n\n![text](44,370,501,427) Ahnlund, Nils, excerpter.\n\n![text](97,482,267,544) i: L 69:7"
+}

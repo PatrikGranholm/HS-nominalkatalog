@@ -1,0 +1,16 @@
+{
+ "id": "05-0788",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/788",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](39,204,488,277) Borgström, J\n\n![text](40,317,794,384) Se: Geijer, J. M.: Verser till henne.\n\n![text](555,431,816,500) i: Vt. 128:2."
+}

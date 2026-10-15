@@ -1,0 +1,16 @@
+{
+ "id": "38-0509",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/509",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](777,29,964,97) I. r. 10.\n\n![text](24,242,962,487) Rosenhane, Schering (1609-63), Frih. Öfverståthåll. Berättelse om sitt lefvernes lopp 1609-1660. Afskr. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0433",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,209,320,279) Gustav I\n\n![text](25,319,994,458) Ett märkeligt bref, utgågit i alla landsändar 30 dec. 1542. Avskr.\n\n![text](291,492,824,568) Engestr. B.IV.1.7.(nr 12)."
+}

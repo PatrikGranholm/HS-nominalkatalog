@@ -1,0 +1,16 @@
+{
+ "id": "51-0089",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](14,27,161,103) 1600-t.\n\n![header](792,12,944,94) Vs. 23.\n\n![text](23,241,256,309) Visbok\n\n![text](22,350,718,422) Harald Olufssons v-. Bred 16:0 Vb.\n\n![text](700,792,872,869) 880 LS"
+}

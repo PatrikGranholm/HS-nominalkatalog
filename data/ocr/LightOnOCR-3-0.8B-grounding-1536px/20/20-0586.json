@@ -1,0 +1,16 @@
+{
+ "id": "20-0586",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/586",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](72,108,577,222) Hägg, Arvid (1875-1955) kommendör\n\n![text](74,252,870,375) Juridiska dokument, affärshandlingar o.dyl. rörande Arvid Hägg\n\n![text](187,401,338,460) i: L97:5"
+}

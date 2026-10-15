@@ -1,0 +1,16 @@
+{
+ "id": "15-0637",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/637",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](750,24,958,90) X.755:1-2.\n\n![text](42,150,959,466) Goldmayer, Andreas, (1603-1664) Tysk astrolog. Nativitet und Geburtsstunde dess durchleütigsten ... Fräuleins Christinae, der Schweden ... Königin... - 2 Vol. 4:0."
+}

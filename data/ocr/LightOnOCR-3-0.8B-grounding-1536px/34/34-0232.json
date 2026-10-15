@@ -1,0 +1,16 @@
+{
+ "id": "34-0232",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](24,247,562,317) O s a n d e r , Peter Olof\n\n![text](27,361,999,484) Se: Annotationes ad jurisprudentiam oeconomicam B. 501."
+}

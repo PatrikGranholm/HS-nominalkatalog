@@ -1,0 +1,16 @@
+{
+ "id": "07-0369",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](583,33,904,102) Vp 11d:1973/74:15\n\n![text](122,137,679,269) Čechov, Anton (1860-1904) ry. förf.\n\n![text](120,323,903,496) Morbror Vanja. Scener ur livet på landet. Översättning: Astrid Baecklund och Herbert Grevenius.\n\n![text](116,590,935,663) Pjäshäfte Dramaten spelåret 1973/74. [Dupl.]"
+}

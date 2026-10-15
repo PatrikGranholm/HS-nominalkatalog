@@ -1,0 +1,16 @@
+{
+ "id": "06-0050",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](787,68,928,130) S 226 a\n\n![text](49,150,626,268) B r a h e, Per (1602-1680) d.y. riksdrots\n\n![text](52,328,868,441) Visbok. 1620. Fotostat 1964 efter original i Skosklosters bibliotek."
+}

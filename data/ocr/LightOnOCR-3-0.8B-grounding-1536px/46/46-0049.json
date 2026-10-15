@@ -1,0 +1,16 @@
+{
+ "id": "46-0049",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/49",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header_image](846,1,940,98) stamp \"J.c.l.\"\n\n![text](37,197,798,262) $\\mathcal{J}.\\mathcal{c}.\\mathcal{l.}$\n\nS v e d e l i u s, Carl Frithiof (1828-1916)\n\n![text](35,372,899,497) Utkast och materialier till lefnadsteckning öfver Mattias Calonius (1737-1817). 55 s. Fol. Pappbd.\n\n![text](714,797,883,872) 870 97"
+}

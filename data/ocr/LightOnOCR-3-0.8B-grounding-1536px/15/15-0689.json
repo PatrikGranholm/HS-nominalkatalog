@@ -1,0 +1,16 @@
+{
+ "id": "15-0689",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/689",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,157,623,227) Gotlands fornminnen\n\n![text](48,277,900,456) Se: Säve, P.M.A.: Fornminnen från Gotland Östergötland och Vestergötland.- Fol. = Fm. 26."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0135",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/135",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](798,21,927,94) U. 77.\n\n![title](26,242,464,317) Tryckfrihet\n\n![text](27,354,992,483) Handlingar rörande tryckfrihet, censur och förbudna böcker samt tryckfrihetsmål. 1 pf. folio.\n\n![text](707,800,879,869) bcl 87"
+}

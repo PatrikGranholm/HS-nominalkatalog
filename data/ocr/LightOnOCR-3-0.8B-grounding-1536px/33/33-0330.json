@@ -1,0 +1,16 @@
+{
+ "id": "33-0330",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.67,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](742,13,986,80) A.987a (nr 22)\n\n![text](42,251,574,306) N o r r m a n n u s, Laurentius\n\n![text](44,425,928,715) Musarum upsaliensium sollemnia charisteria epinicia sollemnia vota Deo opt. max. ob partam ... regis Caroli XII ... a:o 1700 die 20 novemb. de russis incomparabilem victoriam ... a:o 1701 8 idus febr. ... indicta."
+}

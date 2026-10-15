@@ -1,0 +1,16 @@
+{
+ "id": "33-0140",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](759,66,916,131) Vf 166:3\n\n![text](54,179,764,303) Nordström, Ludvig (1882-1942) författare\n\n![text](57,356,968,480) Tjocka à 50 öre timmen. Tryckms., SvD febr. 1922. 21 bl. 4:0."
+}

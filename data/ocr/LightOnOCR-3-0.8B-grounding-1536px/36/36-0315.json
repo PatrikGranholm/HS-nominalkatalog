@@ -1,0 +1,16 @@
+{
+ "id": "36-0315",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](744,25,930,101) I. p. 26.\n\n![text](27,254,545,317) Polhem, Christopher\n\n![text](29,367,974,542) Afskrifter (tagna 1911) af handlingar, inlagor och uppsatser af och om C-P-. Efter orig. i Riksarkivet och Linköpings Stiftsbibl. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0396",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](61,118,831,178) S j ö k a p t e n s - S o c i e t e t e n\n\n![text](65,232,274,287) i Stockholm\n\n![text](62,347,626,404) Se: Stockholms Skepparsocietet"
+}

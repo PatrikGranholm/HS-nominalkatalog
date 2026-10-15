@@ -1,0 +1,16 @@
+{
+ "id": "46-0469",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/469",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](740,22,1000,90) Vf. 202: 1-2.\n\n![text](27,234,806,307) Söderström, Carl Emil August\n\n![text](25,348,985,422) Dikter, svenska och latinska. Orig. 2 vol. 4:o.\n\n![page_number](712,798,885,879) 46 467"
+}

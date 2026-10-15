@@ -1,0 +1,16 @@
+{
+ "id": "17-0273",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](724,29,929,97) i: X. 957.\n\n![text](51,158,584,227) Göteborgs handel\n\n![text](48,271,968,394) Uppsats om Göteborgs handel. Odaterad. - (slutet av 1600 eller början av 1700-talet)."
+}

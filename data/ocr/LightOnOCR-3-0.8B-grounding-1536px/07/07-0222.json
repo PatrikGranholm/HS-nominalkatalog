@@ -1,0 +1,16 @@
+{
+ "id": "07-0222",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](61,93,527,168) [Carlqvist, Anna]\n\n![text](59,200,973,277) D'Orchimont, Fredrik (1784-1833) generalintendent\n\n![text](59,317,898,391) Anhållan om resepass för Anna Carlqvist, 1824\n\n![text](117,436,412,492) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0080",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](816,19,944,91) N. 53.\n\n![text](42,166,518,227) Holm, Anders Gustaf\n\n![text](43,281,963,406) Vocabularium Persico-Latinum e Lexico Castelliano excerptum. - Orig."
+}

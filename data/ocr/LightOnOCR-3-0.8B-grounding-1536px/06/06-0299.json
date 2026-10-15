@@ -1,0 +1,16 @@
+{
+ "id": "06-0299",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/299",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,93,875,210) Breitholtz, Claes Joseph (1788-1834) överstelöjtnant\n\n![text](39,264,877,321) Reseintyg för löjtnant Viktor Nordensvan 1832\n\n![text](96,380,394,434) i: Autografsaml."
+}

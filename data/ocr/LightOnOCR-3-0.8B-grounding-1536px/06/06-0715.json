@@ -1,0 +1,16 @@
+{
+ "id": "06-0715",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/715",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](744,13,912,79) L.34:5b.\n\n![text](52,253,411,314) Bruzaholm\n\n![text](36,362,999,536) [Handlingar ang. det av Fredrik August Jungbeck (1844- ) en tid ägda Bruzaholms järnbruk]. 5 st."
+}

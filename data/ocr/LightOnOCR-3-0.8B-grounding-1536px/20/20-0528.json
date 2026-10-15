@@ -1,0 +1,16 @@
+{
+ "id": "20-0528",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](125,192,375,267) Håbo-Tibble.\n\n![text](127,309,884,384) Inskriptioner i \"Håtuna Tibble\" kyrka.\n\n![text](124,422,435,497) F.b.12. sid.34."
+}

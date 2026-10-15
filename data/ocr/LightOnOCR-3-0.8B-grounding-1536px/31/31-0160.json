@@ -1,0 +1,16 @@
+{
+ "id": "31-0160",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,234,730,317) [M e n n a n d e r , Carl Fredrik]\n\n![text](27,357,946,431) Handlingar om ... monument över ärkebiskop M.\n\n![text](88,438,972,564) Se: Fredenheim, C.F., Handlingar om F:s Minerva Pacifera och ... i: S. 19."
+}

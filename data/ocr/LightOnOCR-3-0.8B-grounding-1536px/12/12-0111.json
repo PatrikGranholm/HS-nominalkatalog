@@ -1,0 +1,16 @@
+{
+ "id": "12-0111",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](44,174,621,242) Elovson ,[John] Harald\n\n![text](46,290,959,471) Lärande lek. Till Ellen Key i tacksamhet och tillgifvenhet av En ung människa. - I väntan. i: Ellen Keys saml. 55:12."
+}

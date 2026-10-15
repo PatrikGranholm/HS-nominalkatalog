@@ -1,0 +1,16 @@
+{
+ "id": "04-0649",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/649",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](711,31,877,104) Vp. 134.\n\n![text](41,174,837,241) Birch-Pfeiffer, Charlotte\n\n![text](41,288,916,412) Hinko, skådespel i fem akter med en prolog. Öfvers.[af A.Lindeberg] - Fol. 29 bl."
+}

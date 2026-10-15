@@ -1,0 +1,16 @@
+{
+ "id": "08-0528",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](50,114,944,220) Cronstedt, Carl Olof (1756-1820) kommandant\n\n![text](50,279,961,398) Kejsarens föreskrift ang. förmånerna för Finlands alla officerare och andra tjänstemän\n\n![text](107,454,403,509) i: Autografsaml."
+}

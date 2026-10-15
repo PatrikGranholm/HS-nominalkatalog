@@ -1,0 +1,16 @@
+{
+ "id": "30-0268",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/268",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,244,994,317) M a n d e r s t r ö m , Kristoffer Rutg. Ludvig\n\n![text](27,350,927,431) Se: Svenska Bokgillet. 1847. i: Vo 49."
+}

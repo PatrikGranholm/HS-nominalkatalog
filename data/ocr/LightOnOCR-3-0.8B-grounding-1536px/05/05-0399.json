@@ -1,0 +1,16 @@
+{
+ "id": "05-0399",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](774,29,938,96) I.b. 50.\n\n![text](42,192,896,322) Blombergsson, Svante Albert, (1810-75), Målare.\n\n![text](43,366,837,494) Sjelfbiografiska anteckningar - 1873. - Orig. 8:0."
+}

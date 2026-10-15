@@ -1,0 +1,16 @@
+{
+ "id": "21-0455",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/455",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.37,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](22,199,635,267) + Johannes Ardernus\n\n![text](66,374,355,436) Se: John Arderne."
+}

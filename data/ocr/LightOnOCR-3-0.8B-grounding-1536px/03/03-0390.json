@@ -1,0 +1,16 @@
+{
+ "id": "03-0390",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](33,207,574,287) B e i j e r , Georg Henrik\n\n![text](37,329,387,398) Se: Baeijer, G.H."
+}

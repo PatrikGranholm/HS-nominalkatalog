@@ -1,0 +1,16 @@
+{
+ "id": "52-0084",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](720,24,970,98) i: Vt. 128.\n\n![text](20,240,605,317) [Zethelius, Adolph]\n\n![text](19,357,951,484) Verser till honom och hans vittra sällskap på malmgården 1807.\n\n![page_number](696,812,872,892) 52 084"
+}

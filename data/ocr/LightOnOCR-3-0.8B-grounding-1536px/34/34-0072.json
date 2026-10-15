@@ -1,0 +1,16 @@
+{
+ "id": "34-0072",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,16,949,132) X. 119.\n\n![text](27,197,744,262) Olivecrona, Marika, f. af Ugglas.\n\n![text](28,318,946,438) [Anteckningar om kinesisk läkekonst.] 1 konvolut, fol. 192 bl.\n\n![footer](25,877,137,960) 1947/8"
+}

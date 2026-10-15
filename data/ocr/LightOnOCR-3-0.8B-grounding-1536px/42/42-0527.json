@@ -1,0 +1,16 @@
+{
+ "id": "42-0527",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](144,311,253,384) Skog.\n\n![text](144,428,551,487) Om namnets härkomst.\n\n![text](142,534,451,603) F.b.12. sid.86."
+}

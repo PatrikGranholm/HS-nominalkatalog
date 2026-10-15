@@ -1,0 +1,16 @@
+{
+ "id": "36-0493",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/493",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,39,946,111) M. 309.\n\n![title](24,251,424,316) P r o g r e s s u s\n\n![text](27,363,998,600) itineris orientalis.- Kortfattad dagbok över en resa från hamnen i Pisa till Candia, förestagen mellan den 5 augusti 1471 - 19 februari 1472. Texten på italienska uppblandad med latin."
+}

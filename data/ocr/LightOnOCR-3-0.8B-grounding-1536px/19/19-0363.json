@@ -1,0 +1,16 @@
+{
+ "id": "19-0363",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/363",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.86,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](177,239,270,302) Hemm\n\n![text](179,351,342,416) Se:Hömb."
+}

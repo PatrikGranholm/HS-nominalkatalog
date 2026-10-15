@@ -1,0 +1,16 @@
+{
+ "id": "02-0939",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/939",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.64,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](566,61,866,132) Vp 11e:1992/93:1\n\n![text](46,162,883,240) A y e k b o r n , Alan (1939- ) eng. förf.\n\n![text](45,276,733,350) EN PLATS I SOLEN (MAN OF THE MOMENT).\n\n![text](45,359,640,432) Övers.: Göran O. Eriksson. 1992.\n\n![text](44,532,843,607) Pjäshäfte Stockholms Stadsteater. [Duplic.]"
+}

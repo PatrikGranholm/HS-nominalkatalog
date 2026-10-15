@@ -1,0 +1,16 @@
+{
+ "id": "08-0310",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](37,170,433,240) Conspectus\n\n![text](37,282,938,401) Conspectus scipionis runici in usum Gymnasi Wexionensis adornata.\n\n![text](75,450,998,576) 1: [Anteckningar, Kalenderiska och runologiska.] F. m. 77."
+}

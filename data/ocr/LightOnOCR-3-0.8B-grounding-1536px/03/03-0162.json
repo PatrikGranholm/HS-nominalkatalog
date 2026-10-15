@@ -1,0 +1,16 @@
+{
+ "id": "03-0162",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](22,111,485,180) [B a r c h, Gretha, piga]\n\n![text](20,222,800,285) Frisenheim, Daniel (1679-1725) överauditör\n\n![text](21,338,999,744) Anhållan om resepass för landshövd. Johan Frisenheim, bokhållaren Anders Rücker, kocken Johan Gottman, drängarna Simon Kesler, Hinrich Wandelin, Gustaf Roberg, Jochim Wendel, Joseph Andersson, husjungfrun Sophia Schults, pigorna Gretha Barch 9. Annika Bröms jungfru Marg. Laurentz, pigorna Lena Schultz, regementsfältskärare Anders Jahn, 1724\n\n![text](77,799,374,860) i: Autografsaml."
+}

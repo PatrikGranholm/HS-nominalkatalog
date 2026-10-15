@@ -1,0 +1,16 @@
+{
+ "id": "20-0380",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](787,22,936,91) Vö. 27.\n\n![text](35,201,736,267) Humble, Christopher Nilsson\n\n![text](36,314,982,437) Svenska öfversättningar från olika olika språk fr.början af 1800-t. - 4:0.\n\n![text](39,447,979,572) Efter bl.a. Barjaud, Bieleps, Bürger, Herder, v.Kleist, Klopstock, Ossian, Pope, m.fl."
+}

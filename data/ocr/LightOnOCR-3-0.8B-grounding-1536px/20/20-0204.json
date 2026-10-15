@@ -1,0 +1,16 @@
+{
+ "id": "20-0204",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](755,3,985,77) i: Vt. 128.\n\n![text](40,229,354,296) Horn, Arvid\n\n![text](42,343,368,411) Verser till H-."
+}

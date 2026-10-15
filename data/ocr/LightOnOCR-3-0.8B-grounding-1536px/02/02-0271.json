@@ -1,0 +1,16 @@
+{
+ "id": "02-0271",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/271",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](766,27,877,90) S.223\n\n![title](35,198,555,266) Antiphonarium\n\n![text](36,311,918,671) Danskt antiphonarium (fragm.) och ritualanordning med Christian IV:s fördordning om Geistligheden m.m. Hs från 1600-talets förra hälft... I tunnt häfte 4:o, i konvolut. I samma konvul.: Blad ur en dansk kyrkosångbok."
+}

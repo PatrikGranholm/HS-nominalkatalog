@@ -1,0 +1,16 @@
+{
+ "id": "41-0403",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,241,968,367) [S c h ö n s t r ö m , Albrecht, kapten (Carl XII:s krig]\n\n![text](25,357,949,536) Journal 1705-09 under fälttågen uti Polen och Hemresan därifrån till Sverige. Af kapten A. Schönströms betjänt. 8:o. Orig.\n\n![text](209,577,677,650) Engestr. Osign. N:o 89."
+}

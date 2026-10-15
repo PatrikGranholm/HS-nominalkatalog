@@ -1,0 +1,16 @@
+{
+ "id": "20-0012",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,181,488,247) H o f, Sven (1703-86)\n\n![text](38,297,919,476) Företal till Svensk grammatika i: Bref till C.C.Gjörwell 1786:1. = Ep.G. 7:14."
+}

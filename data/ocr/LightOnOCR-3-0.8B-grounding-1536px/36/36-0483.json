@@ -1,0 +1,16 @@
+{
+ "id": "36-0483",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](25,251,547,311) Proberkonsten\n\n![text](29,362,953,771) Se: Wallerius, J.G., Kort anledning till Proberkonsten X.329 & i: X. 59. \" : Fischer, J., Proberkonsten X. 277. \" : Altrogen, F.F., Metallische Probierkunst. 1734. X. 533. \" : Horn, J.B., Synopsis Metallurgica... 1728. X. 604."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0598",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,24,942,101) Vp. 253.\n\n![text](44,177,640,242) J o l i n , Johan Christoffer\n\n![text](43,292,900,411) Ung-Hanses dotter. Operatext.- 4:o. 37 bl. 1 Vol.\n\n![text](81,396,551,459) Ur L.Josephsons papper.\n\n![text](82,454,605,516) Bearb.av L.Josephson (?)."
+}

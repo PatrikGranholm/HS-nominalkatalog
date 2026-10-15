@@ -1,0 +1,16 @@
+{
+ "id": "19-0020",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,168,842,289) Heckscher, Eli (1879-1952) prof. i nationalekonomi\n\n![text](44,344,970,403) Diverse föreläsningar, tal & radioföredrag 1947-51\n\n![text](138,457,326,517) i: L 67:89"
+}

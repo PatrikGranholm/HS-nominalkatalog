@@ -1,0 +1,16 @@
+{
+ "id": "01-0385",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](96,113,918,222) A f z e l i u s, Pehr von (1760-1843) prof.i med., rektor, generaldir.\n\n![text](96,279,787,340) Handstilsprov, 2 st., 1842 - Autograf\n\n![text](154,400,451,454) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0068",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](50,137,981,207) Bergenschöld, Erik (1699-1769) bergsråd\n\n![text](50,249,888,374) Resepass för kopparsmältaren Hans Christopher Friebel, undertecknat av E. Bergenschöld 1736\n\n![text](108,424,403,480) i: Autografsaml."
+}

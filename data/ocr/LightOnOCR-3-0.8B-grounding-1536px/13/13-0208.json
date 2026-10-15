@@ -1,0 +1,16 @@
+{
+ "id": "13-0208",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](818,34,946,106) I. 24.\n\n![text](44,174,498,242) Fant, Eric Michael\n\n![text](44,282,964,409) Biographia Sudermannica. Utdrag. - Afskrift. 4:0."
+}

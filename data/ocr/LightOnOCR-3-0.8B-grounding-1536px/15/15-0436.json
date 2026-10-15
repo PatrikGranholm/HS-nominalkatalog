@@ -1,0 +1,16 @@
+{
+ "id": "15-0436",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](714,6,961,72) i: V.s. 143.\n\n![text](41,198,987,274) G e s t r i n g , Lars, kyrkoherde i Stockholm\n\n![text](40,316,959,559) Epitaphia gjort aff S.Mester Lars Gestring Kerkioherde J Stockholm öffuer (Saligh medh Gudh) Her Stenn Sthure och pedher Banners be- graffninghzlyker.-"
+}

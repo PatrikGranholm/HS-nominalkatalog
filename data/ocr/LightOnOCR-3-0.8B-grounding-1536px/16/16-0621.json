@@ -1,0 +1,16 @@
+{
+ "id": "16-0621",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](829,12,958,82) H. 50.\n\n![text](40,140,655,212) [ Gustaf IV. Adolf ]\n\n![text](38,255,979,384) Hans Maj:ts konung Gustaf IV Adolps ättartal i sex leder eller sextio fyra ahnor.- Tv.-Fol."
+}

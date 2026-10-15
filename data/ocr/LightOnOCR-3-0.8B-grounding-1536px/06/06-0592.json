@@ -1,0 +1,16 @@
+{
+ "id": "06-0592",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](731,18,916,90) i: B.920.\n\n![text](40,172,634,249) [Bromell, Carl Magnus]\n\n![text](38,287,901,421) Reflexioner öfver deras skjäl, som besvara frågan om lån på exporter med ja. - 10 bl."
+}

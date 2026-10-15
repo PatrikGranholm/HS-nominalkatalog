@@ -1,0 +1,16 @@
+{
+ "id": "16-0176",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/176",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,25,961,96) Vt. 113.\n\n![text](46,171,718,244) Griffon, C. & Parelon, P.\n\n![text](44,287,957,469) Union Scandinave. ... Tillegnat Carl XV med anledning av Skandinaviska studentmötet 1869. St.-4:0."
+}

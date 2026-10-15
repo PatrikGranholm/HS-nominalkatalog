@@ -1,0 +1,16 @@
+{
+ "id": "37-0190",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](724,22,951,96) i: Vt. 128.\n\n![text](11,235,550,321) [Ramsay, löjtnant]\n\n![text](11,367,380,431) Verser till honom."
+}

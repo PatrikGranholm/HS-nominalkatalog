@@ -1,0 +1,16 @@
+{
+ "id": "06-1053",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1053",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.03,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](127,314,533,390) Bälinge. (Uppland)\n\n![text](127,431,351,492) Gravskrift.\n\n![text](124,537,780,611) F.b.14. J.Messenius.Collectanea."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0365",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/365",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](760,32,926,98) Vs. 126.\n\n![text](44,174,901,299) Afzelius, Arvid August & Geijer, Erik Gustaf,\n\n![text](44,347,949,644) Bref och papper rörande utgifningen af Geijers och Afzelius Svenska folkvisor (bref från Geijer och Haeffner till Afzelius, melodiuppteckningar, textredaktioner o.s.v.). 1 portf. Fol."
+}

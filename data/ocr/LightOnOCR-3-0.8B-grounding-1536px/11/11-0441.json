@@ -1,0 +1,16 @@
+{
+ "id": "11-0441",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](805,81,889,149) R 51\n\n![text](52,165,811,231) E i c h h o r n , Christopher (1837-1889)\n\n![text](55,282,827,397) Anteckningar om Bellman och hans skrifter. 1 kapsel.\n\n![footer](55,814,190,891) 1951/37"
+}

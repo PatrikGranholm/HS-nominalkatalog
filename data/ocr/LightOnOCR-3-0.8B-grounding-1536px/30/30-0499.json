@@ -1,0 +1,16 @@
+{
+ "id": "30-0499",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](764,30,883,101) L 65:9\n\n![text](38,137,992,214) Matthias, Lisa (1894-1982) journalist\n\n![text](41,260,992,440) 2 artiklar skrivna 1933 och 1934 för mitt eget \"Kom ihåg\": Und wieder einmal Revolution... Sthlm 1933; Ohne Deckung... Juni 1934."
+}

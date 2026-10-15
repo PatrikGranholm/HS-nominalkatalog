@@ -1,0 +1,16 @@
+{
+ "id": "03-0423",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.22,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](768,39,916,106) Vf. 31.\n\n![text](38,158,614,232) Bellman, Carl Michael\n\n![text](40,261,996,521) Dedikation (i ett tryckt ex. af \"Underrättelse om Canariefoglar och deras ansning.\" 2:a uppl. Sthlm 1787) på fyra rader vers till fru Gustava Palmstedt. - Egenh. af B-. Liten-8:0."
+}

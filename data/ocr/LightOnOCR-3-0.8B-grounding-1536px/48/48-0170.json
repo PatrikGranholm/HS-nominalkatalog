@@ -1,0 +1,16 @@
+{
+ "id": "48-0170",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](749,26,870,101) L 65:7\n\n![text](5,140,994,211) Tucholsky, Kurt (1890-1935) journalist, förf.\n\n![text](5,258,696,324) Schloss Gripsholm von Kurt Tucholsky.\n\n![text](707,804,878,877) 691 87"
+}

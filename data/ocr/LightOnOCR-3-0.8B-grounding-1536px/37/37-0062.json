@@ -1,0 +1,16 @@
+{
+ "id": "37-0062",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,256,302,317) # Punkter\n\n![text](27,367,999,780) Dhij förnämste punchter wthij war Swerighe kronika 1215-1561. Orig. fr. omkr. 1600. Fol. $^{\\text{x}}$ D.359. Annotata, hvarutinnan finnes hvad som remarquable sedan 1215-1561 ... passerat är. Afskr. 1649 af N.Stiernflycht. Fol. $^{\\text{x}}$ D.349. Crönika hvarutinnan finnes ... Afskr. af C.J. $^{\\text{x}}$ D.360. Prytz. 4:0."
+}

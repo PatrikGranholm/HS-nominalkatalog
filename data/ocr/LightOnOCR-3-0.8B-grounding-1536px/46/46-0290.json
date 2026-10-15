@@ -1,0 +1,16 @@
+{
+ "id": "46-0290",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,240,261,316) Sånger\n\n![text](25,352,949,481) \"Mytiska sånger och folkvisor\" = äldre benämning på nuvarande V.s. 20.\n\n![page_number](703,803,874,881) 887 97"
+}

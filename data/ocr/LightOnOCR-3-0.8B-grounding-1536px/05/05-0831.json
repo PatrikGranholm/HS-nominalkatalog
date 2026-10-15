@@ -1,0 +1,16 @@
+{
+ "id": "05-0831",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/831",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](772,52,877,124) U 396\n\n![text](70,147,595,205) Botilsäters kyrka\n\n![text](68,229,891,464) Samlingsband med svenska 1500-talstryck (med handskrivna tillägg) i Botilsäters kyrka. Xeroxkopia. [Med inledning av Erik Eriksson.] 1 vol. A4."
+}

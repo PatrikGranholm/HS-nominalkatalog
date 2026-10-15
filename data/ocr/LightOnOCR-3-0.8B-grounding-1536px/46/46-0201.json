@@ -1,0 +1,16 @@
+{
+ "id": "46-0201",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](29,120,914,241) Sveriges Dramatikerförbund\n\n![text](33,296,625,356) 1948-1951. Diverse handlingar\n\n![text](69,406,934,529) i: L 218:26 Hagerman, Helge, Övriga ämnesordnade handlingar\n\n![page_number](707,801,880,874) 661 97"
+}

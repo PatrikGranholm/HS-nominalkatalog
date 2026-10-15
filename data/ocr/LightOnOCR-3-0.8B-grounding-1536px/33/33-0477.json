@@ -1,0 +1,16 @@
+{
+ "id": "33-0477",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,247,361,322) N y r é n , Carl\n\n![text](29,350,970,431) Se: Poemer till Gustaf III:s ära ... Vt. 81."
+}

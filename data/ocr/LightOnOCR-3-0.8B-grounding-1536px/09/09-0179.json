@@ -1,0 +1,16 @@
+{
+ "id": "09-0179",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](664,56,876,122) L.13:3c:10\n\n![text](51,252,934,322) Dahlgren, Fredrik August (1816–1895)\n\n![text](53,371,953,492) Versbrev till H.H.Afze Afzelius, Hammarby d. 17 sept.u.å. Fol. 3 bl."
+}

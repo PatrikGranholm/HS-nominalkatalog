@@ -1,0 +1,16 @@
+{
+ "id": "41-0516",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](735,27,942,102) Ep. S. 13.\n\n![text](24,248,560,319) S e r g e l , Johan Tobias\n\n![text](20,352,942,431) Brev från J- T- S- 1811-13. Orig. 1 vol. 4:o."
+}

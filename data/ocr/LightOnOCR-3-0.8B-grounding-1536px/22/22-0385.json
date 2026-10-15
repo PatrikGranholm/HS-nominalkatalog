@@ -1,0 +1,16 @@
+{
+ "id": "22-0385",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.04,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,170,357,247) [ Karl IX ]\n\n![text](46,288,985,364) Porträtt av Karl IX på frampärmen av B.121 b."
+}

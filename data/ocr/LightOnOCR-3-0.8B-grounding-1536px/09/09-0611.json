@@ -1,0 +1,16 @@
+{
+ "id": "09-0611",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](37,121,911,254) D e l a G a r d i e, Axel Gabriel (1772-1838) överste, landshövding\n\n![text](37,289,894,366) Resepass för hushållerskan Sophia Sundin, 1818\n\n![text](92,406,390,466) i: Autografsaml."
+}

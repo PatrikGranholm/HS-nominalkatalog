@@ -1,0 +1,16 @@
+{
+ "id": "23-0143",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](547,91,875,150) Vp 11d:1998/99:7\n\n![text](121,202,429,259) Kaufman, Moisés\n\n![text](118,313,851,430) Oscar Wilde – Rättegångarna. Övers.: Per Erik Wahlund\n\n![text](118,489,977,607) Duplic. pjäsmanuskript, Dramaten, spelåret 1998–1999. Se realkatalogen"
+}

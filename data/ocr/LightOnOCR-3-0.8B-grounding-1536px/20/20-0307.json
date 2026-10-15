@@ -1,0 +1,16 @@
+{
+ "id": "20-0307",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](38,177,550,251) [ Hornstedt, Fr.\n\n![text](37,293,777,367) Se: Hypothense-orden.- = Vo. 20."
+}

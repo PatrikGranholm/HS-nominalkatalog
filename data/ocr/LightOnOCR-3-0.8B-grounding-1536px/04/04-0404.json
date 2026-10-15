@@ -1,0 +1,16 @@
+{
+ "id": "04-0404",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](22,143,732,202) Bernhard av Clairvaux\n\n![text](22,259,353,312) De vita solitaria.\n\n![text](22,372,890,427) Se: Densammes Epistula ad fratres de Monte Dei.\n\n![text](593,458,764,517) Huseby 13"
+}

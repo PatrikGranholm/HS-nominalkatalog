@@ -1,0 +1,16 @@
+{
+ "id": "17-0425",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](753,29,977,94) i: M. 37:1.\n\n![text](37,192,616,261) Hagelstam, O J\n\n![text](37,307,941,488) Plan och beskrivning för upptagande av en ny brunn i Vaxholm, uppgjord 4.9.1858 och överlämnad till fästningens kommendant. -\n\n![image](467,833,538,950) black circular stamp with vertical white line"
+}

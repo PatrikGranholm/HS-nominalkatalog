@@ -1,0 +1,16 @@
+{
+ "id": "05-0162",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](788,46,900,123) I 7 b\n\n![text](40,242,961,367) Björkman, Gunnar Lorentz (1879– bankdirektör\n\n![text](42,421,962,661) Personregister med kortare anteckningar till Vimmerby stads dombok och protokoll (bevarade renovationer) för åren 1614–1725. Upprättat 1957. 1 bd. 4:0. [Maskinskrift.]"
+}

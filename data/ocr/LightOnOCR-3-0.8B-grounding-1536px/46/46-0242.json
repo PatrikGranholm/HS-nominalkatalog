@@ -1,0 +1,16 @@
+{
+ "id": "46-0242",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/242",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,118,879,237) S y l v a i n, Jules [pseu. för Stig Hansson] (1900-70), kompositör\n\n![text](79,287,863,405) Se Attorps, Gösta, Gierow, Karl Ragnar och Sylvain, Jules\n\n![page_number](716,801,887,882) 062 96"
+}

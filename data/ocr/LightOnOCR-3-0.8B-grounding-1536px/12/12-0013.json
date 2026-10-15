@@ -1,0 +1,16 @@
+{
+ "id": "12-0013",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/13",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,172,350,239) Electra.\n\n![text](44,282,694,353) Opera i tre acter. 1787. - 4:0.\n\n![text](105,348,451,407) Se: Guillard, N.F."
+}

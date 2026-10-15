@@ -1,0 +1,16 @@
+{
+ "id": "09-0171",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](844,33,954,103) T. 4.\n\n![text](35,157,691,230) Dahlgren, Fredrik August\n\n![text](36,262,976,494) Förteckning över teaterpjäser uppförda i Göteborg 1780-85. - Inskriften i en \"Annotationsalmanack 1874.\" 1 Vol. 12:0."
+}

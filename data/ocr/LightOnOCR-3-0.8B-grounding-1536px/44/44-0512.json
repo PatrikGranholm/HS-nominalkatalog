@@ -1,0 +1,16 @@
+{
+ "id": "44-0512",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](744,25,992,94) i: F. m. 18.\n\n![text](25,234,672,329) Stockholm (s) slott\n\n![text](29,354,992,490) Brev rörande slottsbyggets framåtskridande m.m. av Nicodemus Tessin.\n\n![text](705,803,875,879) 609 44"
+}

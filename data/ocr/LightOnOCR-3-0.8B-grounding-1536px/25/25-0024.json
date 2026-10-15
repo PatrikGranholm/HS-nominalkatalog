@@ -1,0 +1,16 @@
+{
+ "id": "25-0024",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/24",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](679,25,948,107) $\\times$ D. 1065:1-2.\n\n![text](12,234,692,333) [Kullberg, A C af]\n\n![text](27,369,912,497) Historiska handlingar från åren 1809-14, ur Kullbergs papper."
+}

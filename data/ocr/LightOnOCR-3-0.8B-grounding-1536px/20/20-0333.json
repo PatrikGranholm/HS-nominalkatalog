@@ -1,0 +1,16 @@
+{
+ "id": "20-0333",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.07,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](669,61,825,129) Vp 11h:5\n\n![text](80,138,341,209) [Hugo, Victor]\n\n![text](77,229,687,299) Lindström, Börje(1952- ) förf.\n\n![text](77,314,999,436) Ringaren i Notre-Dame. Dramatiserad av Börje Lindström. (Barnpjäs.)\n\n![text](78,481,450,552) [Duplic. pjäshäfte.]"
+}

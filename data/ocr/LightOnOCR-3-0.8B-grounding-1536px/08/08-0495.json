@@ -1,0 +1,16 @@
+{
+ "id": "08-0495",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](712,0,881,67) L.34:9b.\n\n![text](39,254,924,487) Cronholmska bokhandeln, Malmö [Handlingar ang. C- b- i Malmö]. 1868,71. Fol. & 4:0. 2 st."
+}

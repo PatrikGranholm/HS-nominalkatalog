@@ -1,0 +1,16 @@
+{
+ "id": "31-0288",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](837,12,968,98) N. 86.\n\n![text](27,244,483,318) Milbergh, Eric\n\n![text](27,359,618,437) Dictionaire François-Alemand."
+}

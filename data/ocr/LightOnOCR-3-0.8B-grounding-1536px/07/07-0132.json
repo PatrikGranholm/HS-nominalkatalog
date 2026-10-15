@@ -1,0 +1,16 @@
+{
+ "id": "07-0132",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](787,30,870,90) I 8a\n\n![text](107,141,885,259) Carlander, Carl Magnus (1837-1911) samlare\n\n![text](107,324,590,376) Anteckningar om konstnärer"
+}

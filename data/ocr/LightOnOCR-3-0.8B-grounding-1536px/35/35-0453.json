@@ -1,0 +1,16 @@
+{
+ "id": "35-0453",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,249,864,317) P e t r i , Laurentius, ärkeb. Ups.\n\n![text](30,364,477,429) Bref till k. Erik XIV.\n\n![text](190,469,722,545) Engestr. B.I.1.2.(N:o 60)."
+}

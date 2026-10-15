@@ -1,0 +1,16 @@
+{
+ "id": "38-0549",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](30,240,708,314) [Rosenstein, Nils von]\n\n![text](31,357,800,425) Viktiga meddelanden till R:s biografi.\n\n![text](233,466,701,540) Engestr. Osign. N:o 14."
+}

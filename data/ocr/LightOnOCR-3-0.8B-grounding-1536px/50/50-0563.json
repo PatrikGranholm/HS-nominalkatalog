@@ -1,0 +1,16 @@
+{
+ "id": "50-0563",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](42,107,454,176) [W i d e s t r ö m, M]\n\n![text](42,211,549,272) Dahlström, C F gravör\n\n![text](42,330,955,389) Borgensförbindelse för jungfrun M. Wideström 1831\n\n![text](98,446,395,501) i: Autografaml.\n\n![text](709,801,883,875) 795 05"
+}

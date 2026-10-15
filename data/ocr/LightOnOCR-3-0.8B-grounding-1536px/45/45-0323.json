@@ -1,0 +1,16 @@
+{
+ "id": "45-0323",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](592,60,894,123) SgA:Börjesson 14\n\n![text](74,169,578,233) S t r i n d b e r g, August\n\n![text](72,282,760,346) Näktergalen i Wittenberg. Orig.-ms.\n\n![page_number](712,794,883,872) 45 321"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0377",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/377",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,175,625,244) Henander, A Laurent\n\n![text](49,294,457,359) Se: Hedemoraesus, A. L."
+}

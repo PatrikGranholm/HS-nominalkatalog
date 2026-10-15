@@ -1,0 +1,16 @@
+{
+ "id": "06-0127",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](714,31,938,93) i: L.16:4c.\n\n![text](37,222,959,352) B r a n t i n g, Anna [Mathilda Charlotta],f. Jäderin (1855-1950) förf:a\n\n![text](40,401,959,533) Den tredje maj. [Dikt]. - U.å.8:o. 2 opag.bl. Egenh."
+}

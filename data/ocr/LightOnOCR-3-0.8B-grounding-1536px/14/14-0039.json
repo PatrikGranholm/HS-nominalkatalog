@@ -1,0 +1,16 @@
+{
+ "id": "14-0039",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.77,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](75,140,505,201) Franzén, Frans M.\n\n![text](76,244,524,314) Skaldestycken, Åbo 1810.\n\n![text](208,354,879,430) se: [Strindberg, August] Sg KB 73/12"
+}

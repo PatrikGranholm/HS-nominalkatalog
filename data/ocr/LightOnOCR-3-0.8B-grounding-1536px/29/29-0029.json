@@ -1,0 +1,16 @@
+{
+ "id": "29-0029",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](738,31,946,109) i: U. 373.\n\n![text](24,251,542,324) Ljunggren, Thure\n\n![text](24,360,890,486) Register på undertecknads Samling af gamla Permebref och Handlingar. Fol. 2 blad."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0674",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/674",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.71,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,107,994,233) Benzelstierna, Adolf (1718-1775) löjtnant, skogsintendent\n\n![text](44,272,287,332) Autograf 1772\n\n![text](42,386,952,512) Se: Benzelstierna, Matthias (1713-1791) överpostdir., statssekr., Autografer"
+}

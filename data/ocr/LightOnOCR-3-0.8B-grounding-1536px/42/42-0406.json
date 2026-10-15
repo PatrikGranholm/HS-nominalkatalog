@@ -1,0 +1,16 @@
+{
+ "id": "42-0406",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](3,212,590,292) + Sjömätniskåren\n\n![text](55,392,977,564) Se: Hagelstam, O. J., Tankar om sjömätnings- corpsens nytta ... 1819. X. 822a."
+}

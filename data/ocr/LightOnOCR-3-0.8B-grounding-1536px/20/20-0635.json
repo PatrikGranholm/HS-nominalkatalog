@@ -1,0 +1,16 @@
+{
+ "id": "20-0635",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/635",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.8,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](39,239,481,309) Hälsingborg\n\n![text](39,350,962,586) Hälsingborgs museum. Selma Lagerlöfs ms. mm. Depos.160; 1957 21/11. Dep.: Hälsingborgs museum. Inga villkor; bör dock ej utlånas utom KB.\n\n![text](368,631,677,694) Skåp. 1 pf fol.\n\n![image](462,811,534,929) circular black stamp with vertical white line"
+}

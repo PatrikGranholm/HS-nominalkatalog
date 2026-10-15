@@ -1,0 +1,16 @@
+{
+ "id": "37-0357",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](779,12,948,99) $^{\\times}$ B. 741.\n\n![text](27,242,587,314) R e g e r i n g z F o r m\n\n![text](29,352,992,479) giord och stadgat i Stockholm A:o 1660 d. 3. Novembris.- Afskrift från 1700-talet."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "04-0194",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](811,6,994,109) J. b. 20 d.\n\n![text](7,249,466,311) [Bergman, Carl J:son]\n\n![text](20,361,942,586) Utdrag ur minnesanteckningar över fanjunkaren vid Smålands husarer Carl J:son Bergman av sonen Bengt C:son Bergman. Sthlm 1950. Skrivmaskinstyper. 1 vol. 8:o. Omsl.: Carl J:son Bergman 1878-1921.\n\n![page_number](18,860,130,937) 1951/4"
+}

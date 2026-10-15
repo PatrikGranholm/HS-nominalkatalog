@@ -1,0 +1,16 @@
+{
+ "id": "33-0202",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.09,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](531,57,859,121) Vp11e:1998/99:19\n\n![text](100,229,572,289) Norén, Lars (1944- )\n\n![text](98,402,939,514) De saknade. (Och plötsligt är det afton.) 1995\n\n![text](100,739,980,802) Pjäshäfte Stockholms Stadsteater. (Duplic.)\n\n![image](457,833,529,951) black circular stamp with vertical gray line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0477",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.1,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](814,10,944,88) N. 84.\n\n![text](25,246,398,307) Varell, Hans\n\n![text](24,354,966,598) Slavonisch-Russisches Dictionarium abgesprochen nach des Secret. H. Varells Exemplar im Kloster Woskresenskvi zu Anfang des 1715es Jahres.\n\n![text](709,798,880,872) 505 67"
+}

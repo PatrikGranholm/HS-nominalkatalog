@@ -1,0 +1,16 @@
+{
+ "id": "06-0536",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](787,18,938,90) F.m. 5.\n\n![text](37,203,447,271) Brocman, N.R.\n\n![text](38,306,977,427) Runstaf,kalender. Samlingar och anteckningar. - 4:0."
+}

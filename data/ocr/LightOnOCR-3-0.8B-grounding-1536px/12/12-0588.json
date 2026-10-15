@@ -1,0 +1,16 @@
+{
+ "id": "12-0588",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/588",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](40,150,983,379) Essen, Gustaf Johan von (1700-1774) överste Resetillstånd för livdrabanten Carl Fredrik Starck, 1759\n\n![text](98,437,392,492) i: Autografsaml."
+}

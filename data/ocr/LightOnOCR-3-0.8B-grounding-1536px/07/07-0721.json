@@ -1,0 +1,16 @@
+{
+ "id": "07-0721",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.11,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,207,831,287) [C hes n e c o p h e r u s, Nicolaus]\n\n![text](27,327,988,459) Se: Långbro. D. Nilsses Ch- begärde sentens ... i: Engestr. B.I.2.2. (nr 4)."
+}

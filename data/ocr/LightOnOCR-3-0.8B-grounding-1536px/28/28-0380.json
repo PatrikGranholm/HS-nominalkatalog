@@ -1,0 +1,16 @@
+{
+ "id": "28-0380",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/380",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](698,23,946,103) i: V.s. 143.\n\n![text](27,250,544,319) L i n d e b l a d , Assar\n\n![text](27,361,701,431) Lunds tärnor. 1823. 3 var. avskr."
+}

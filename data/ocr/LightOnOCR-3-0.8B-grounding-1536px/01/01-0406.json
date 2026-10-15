@@ -1,0 +1,16 @@
+{
+ "id": "01-0406",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](91,137,967,251) A g r e l l, Carl Magnus (1764–1840) kontraktsprost., teol.dr.\n\n![text](90,305,930,424) Folkbokföring från Stenbrohults pastorat samt förteckning över socknarna i Allbo härad\n\n![text](148,481,444,536) i: Autografsaml."
+}

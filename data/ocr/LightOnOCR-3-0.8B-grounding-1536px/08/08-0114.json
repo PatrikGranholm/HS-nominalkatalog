@@ -1,0 +1,16 @@
+{
+ "id": "08-0114",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.39,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header_image](681,76,744,129) handwritten annotation \"ae\"\n\n![text](40,148,720,231) Codex diplomaticus Polonice\n\n![text](40,264,979,461) Förteckning på handlingar ang. Svenska Historien, som finnas i de handskrifna Codex Diplomaticus Polonice. - Fol.\n\n![text](185,501,593,572) = Engestr. C.V.1.33.\n\n![image](466,829,537,948) black circular stamp with vertical white line"
+}

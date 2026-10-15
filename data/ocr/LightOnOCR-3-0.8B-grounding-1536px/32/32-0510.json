@@ -1,0 +1,16 @@
+{
+ "id": "32-0510",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](801,58,931,133) K. 27.\n\n![text](28,281,566,347) Nicolaus, Vilhadus\n\n![text](29,390,996,572) Documentum de Origine regni Daniæ ex Dane Israelita. Avskr. Boken dedicerad til K. Christian IV. Stald emot Lyschander. 4:0."
+}

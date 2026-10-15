@@ -1,0 +1,16 @@
+{
+ "id": "15-0111",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](111,132,759,252) G a r d e l l, Nicolaus (1736-1813) teol. dr, biskop\n\n![text](110,331,947,448) Äktenskapsintyg för Johan Fredr. Lundgren och Engel Callander, 1809\n\n![text](222,507,515,561) i: Autografsaml."
+}

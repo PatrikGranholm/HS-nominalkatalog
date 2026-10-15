@@ -1,0 +1,16 @@
+{
+ "id": "42-0413",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,247,300,318) S j ö r ä t t\n\n![text](28,360,861,431) Siöö- eller skiepz rätten, 30 april 1635.\n\n![text](191,472,740,544) Engestr. B.I.2.10.(N:o 26)."
+}

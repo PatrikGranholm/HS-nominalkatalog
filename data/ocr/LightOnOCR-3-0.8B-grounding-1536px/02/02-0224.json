@@ -1,0 +1,16 @@
+{
+ "id": "02-0224",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](42,196,522,261) # Annotationer\n\n![text](44,304,925,488) i alphabetisk ordning tjenaande till upplysning om ärendernas gång från Gustaf I till Adolph Fredrik. - 8:0.\n\n![text](248,587,720,657) = Engestr. B.IV.1.17."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0519",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](28,249,384,311) Stockholm\n\n![text](30,369,192,427) Slussen.\n\n![text](69,474,994,594) Se: Polhem, Chr., Memorial vid nya slussbyggnaden i Stockholm ... X. 251.\n\n![text](701,801,872,877) 44 516"
+}

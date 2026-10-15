@@ -1,0 +1,16 @@
+{
+ "id": "05-0513",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](40,179,957,314) [B o h l i n , Johan (1726- ), Mönster- skrifvare]\n\n![text](38,313,712,384) Se:[Bohlin]: Biograf. handl. rör.\n\n![text](648,433,814,498) I.b. 55."
+}

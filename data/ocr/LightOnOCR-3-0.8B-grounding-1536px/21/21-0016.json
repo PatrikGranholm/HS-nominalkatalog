@@ -1,0 +1,16 @@
+{
+ "id": "21-0016",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](579,36,901,109) Vp 11d:1968/69:97\n\n![text](77,152,619,272) I b s e n, Henrik (1828-1906) no. förf.\n\n![text](79,325,750,390) Gengångare. Övers.: Tore Zetterholm.\n\n![text](80,525,904,598) Pjäshäfte Dramaten spelåret 1968/69. [Dupl.]"
+}

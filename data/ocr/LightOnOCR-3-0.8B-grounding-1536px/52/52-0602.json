@@ -1,0 +1,16 @@
+{
+ "id": "52-0602",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](50,87,372,156) Östersjön\n\n![text](51,204,348,262) m.m. 1600-talet.\n\n![text](51,321,514,381) Ahnlund, Nils, excerpter.\n\n![text](108,432,296,496) i: L 69:69\n\n![text](696,814,868,890) 52 602"
+}

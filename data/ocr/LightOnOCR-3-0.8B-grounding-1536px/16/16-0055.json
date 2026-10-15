@@ -1,0 +1,16 @@
+{
+ "id": "16-0055",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/55",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](794,19,944,90) X. 990.\n\n![text](50,188,542,260) Granberg, P A\n\n![text](46,304,983,484) Esquisse de la statistique de la Suède. 1816. Traduite en français en 1820 par Charles Backman. - 1 Vol. Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0735",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/735",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.18,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](812,10,981,80) * B.491.\n\n![text](41,177,778,246) Deléen, Benjamin, stadsadvokat\n\n![text](40,294,983,643) Handlingar i revisionssaken emellan stadsadvokaten B. Deléen och riksrådet greve Adam Horn, ang. ett av Horn d.23 dec. 1760 till överkammarherren Johan David von Reichenbech eller ordres utgivet skuldebrev på 50.000 daler smt. -1767-68. -\n\n![image](461,826,533,946) black circle with vertical gray line inside"
+}

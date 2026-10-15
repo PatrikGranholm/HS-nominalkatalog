@@ -1,0 +1,16 @@
+{
+ "id": "52-0627",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/627",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.49,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](162,214,716,306) Östra Ny socken, Österg.län.\n\n![text](161,337,450,409) F.h.7. avd.13.\n\n![page_number](696,814,870,896) 429 25"
+}

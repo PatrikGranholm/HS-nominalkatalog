@@ -1,0 +1,16 @@
+{
+ "id": "04-0001",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](288,0,801,299) START\n\n![title](42,370,846,811) 4 Berg-Bi"
+}

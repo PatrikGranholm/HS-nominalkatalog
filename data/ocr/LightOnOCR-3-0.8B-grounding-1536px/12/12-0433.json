@@ -1,0 +1,16 @@
+{
+ "id": "12-0433",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,124,392,184) Erik Emune\n\n![text](51,236,514,301) Ahnlund, Nils, excerpter.\n\n![text](108,351,538,411) i: L 69:125:Knut Lavard"
+}

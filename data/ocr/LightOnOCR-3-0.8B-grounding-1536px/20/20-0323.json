@@ -1,0 +1,16 @@
+{
+ "id": "20-0323",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,193,514,261) Hramers Saga\n\n![text](35,303,957,374) Se: Hjalmars och Hramers saga ... = V.r. 1 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0005",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,162,840,234) Braberg (Skönbergsn, Östergötland)\n\n![text](100,281,327,343) i: L 70:55:5"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0720",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](792,22,940,92) Vf. 95.\n\n![text](40,170,938,294) Ekmarck, Lars August, Exped.-sekret. (1785-1869)\n\n![text](40,302,957,492) \"Anna Maria Lenngren.\" Dikt jämte tillegnan på vers till Drottningen[Josefina]. - 1 Vol. 8:o. Orig."
+}

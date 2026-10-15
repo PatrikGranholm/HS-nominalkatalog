@@ -1,0 +1,16 @@
+{
+ "id": "05-0756",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/756",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  996
+ ],
+ "text": "![header](811,54,961,133) A. 655.\n\n![text](46,165,422,224) Borg, Per Aron\n\n![text](46,261,946,379) De döfstumma i templet. Utkast till predikningar. - 1 portf. Fol."
+}

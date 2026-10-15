@@ -1,0 +1,16 @@
+{
+ "id": "31-0625",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/625",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.78,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](501,72,824,140) Vp 11d:1979/80:18\n\n![text](37,154,801,224) Molière, Jean Baptiste (1622-1673)\n\n![text](40,274,744,334) Hustruskolan. Övers. av Lars Forssell.\n\n![text](40,390,953,509) Anm.: Rev. övers. av Lars Forssell i Fenix årg. 9 1991/92:1/2\n\n![text](40,696,894,766) Pjäshäfte Dramaten spelåret 1979/80. [Duplic.]\n\n![image](458,835,530,952) black circular stamp with vertical white stripe"
+}

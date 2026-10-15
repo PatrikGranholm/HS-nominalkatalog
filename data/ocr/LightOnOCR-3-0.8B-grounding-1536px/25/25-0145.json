@@ -1,0 +1,16 @@
+{
+ "id": "25-0145",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](757,31,907,111) U. 178.\n\n![text](25,254,688,324) Kungl. bibliotek Fortsättningar och kompletteringar inom Kongl. Biblioteket 1811. 1 konv. folio."
+}

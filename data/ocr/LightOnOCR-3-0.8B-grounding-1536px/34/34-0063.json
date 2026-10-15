@@ -1,0 +1,16 @@
+{
+ "id": "34-0063",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](30,238,772,306) O l i v e c r a n t z , Johan Paulin\n\n![text](30,349,992,546) Se: [Haagkonferensen], Fragment af bulletiner och bref, tillsända J. O-. Engestr. C.XIV. 1.15."
+}

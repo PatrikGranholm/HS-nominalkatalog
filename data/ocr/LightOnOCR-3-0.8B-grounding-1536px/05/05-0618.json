@@ -1,0 +1,16 @@
+{
+ "id": "05-0618",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/618",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](790,56,939,127) A. 117.\n\n![text](38,167,509,234) Bonaventura.\n\n![text](40,279,957,409) Betraktelser över Kristi leverne. Fragment. Perg. 2 bl.- 4:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0232",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](499,76,808,136) Vp11e:1997/98:3\n\n![text](87,190,967,252) B r e c h t , Bertolt (1898-1956) ty. förf.\n\n![text](87,304,993,425) MOR KURAGE OCH HENNES BARN. Övers.: Lars Bjurman. Bearb.: Lars Bjurman & Jan Håkanson\n\n![text](88,477,987,539) Pjäshäfte (duplic.). Stockholms Stadsteater.\n\n![text](88,594,435,652) Se realkatalogen!"
+}

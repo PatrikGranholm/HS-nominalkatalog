@@ -1,0 +1,16 @@
+{
+ "id": "28-0085",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.35,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](698,11,905,91) i: X. 214.\n\n![text](25,242,444,317) Lidner, Bengt\n\n![text](30,367,518,434) Spastara. Fransk övers."
+}

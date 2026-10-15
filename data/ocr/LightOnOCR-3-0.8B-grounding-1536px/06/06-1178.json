@@ -1,0 +1,16 @@
+{
+ "id": "06-1178",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](35,109,985,220) B ö ö s, Vilhelm (1625-1687) generaltullförvaltare, kammarråd, adlad Drakenhielm\n\n![text](38,268,487,325) Se: Drakenhielm, Vilhelm"
+}

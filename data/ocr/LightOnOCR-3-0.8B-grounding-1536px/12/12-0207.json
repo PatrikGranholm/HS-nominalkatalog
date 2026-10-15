@@ -1,0 +1,16 @@
+{
+ "id": "12-0207",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,133,961,240) Engelhart, Johan Henrik (1759-1832) prof. i med., prost\n\n![text](55,294,318,353) Autograf, 1808\n\n![text](111,414,406,469) i: Autografsaml."
+}

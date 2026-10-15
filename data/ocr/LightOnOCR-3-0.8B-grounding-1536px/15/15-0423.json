@@ -1,0 +1,16 @@
+{
+ "id": "15-0423",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](74,102,922,233) [ Gerstenmaier, Eugen (1906- ) vä. ty. politiker]\n\n![text](70,274,942,402) Ivar Änserssons papper, Harry Johansson, (brevkopia fr. Gerstenmaier)\n\n![text](71,450,242,509) i: L 91:1"
+}

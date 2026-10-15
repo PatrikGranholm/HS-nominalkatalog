@@ -1,0 +1,16 @@
+{
+ "id": "05-0426",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](57,104,987,172) [B l y b e r g, Eric Jonas ( -1679) kyrkoherde]\n\n![text](56,211,999,330) De la Gardie, Axel Julius (1637-1710) fältmarskalks löjtnant, riksråd, generalguvernör\n\n![text](54,385,984,787) Revisionssak och dom emellan krigsfiskalen Jacob Falkenclou och framl:e kyrkoherden Eric Blybergs arvingar ang. preferensen och företräde till fram- l:e tygmästaren Arvid Runnerbergs kvarlämnade egendom, revisionen, undertecknad av Joh. Hierpe och Greta Blyberg, domen av A.J. De la Gardie, 1705\n\n![text](112,842,407,897) i: Autografsaml."
+}

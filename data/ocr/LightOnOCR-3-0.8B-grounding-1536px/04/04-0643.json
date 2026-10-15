@@ -1,0 +1,16 @@
+{
+ "id": "04-0643",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](56,106,454,170) Biographica\n\n![text](58,218,574,281) och Svenska män och kvinnor.\n\n![text](110,333,851,451) Ahnlund, N., Excerpter och anteckningar. 1 kapsel.\n\n![text](737,454,890,521) L 69:167"
+}

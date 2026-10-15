@@ -1,0 +1,16 @@
+{
+ "id": "11-0535",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.86,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](41,176,572,252) E k e b l a d , Claes d.y.\n\n![text](42,293,857,371) Brev till greve C- E- d.y.- Orig. 4:0.\n\n![text](184,413,633,478) = Engestr. B.VII.2.17."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0025",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,237,685,304) Tranberg, Jonas Pehrsson\n\n![text](24,353,999,536) Underrättelse om Säby kyrka och församling i Jönköpings lähn ... 1764. Afskr. af Gahm Persson \"ex orig.\" 4:0. 3 sid.\n\n![text](107,582,999,707) i: Gahm Persson, S.L., Saml. om Småland och Öland. 1. N:o 5. i: M. 102:1.\n\n![text](701,804,872,879) bzo 8b"
+}

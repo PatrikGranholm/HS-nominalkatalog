@@ -1,0 +1,16 @@
+{
+ "id": "39-0279",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/279",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](5,199,318,270) + Ryssland\n\n![text](53,368,924,497) Se: [Relation, dat.] Moscou d. 18 7:ris 1700. (I: V.s.33 a.)"
+}

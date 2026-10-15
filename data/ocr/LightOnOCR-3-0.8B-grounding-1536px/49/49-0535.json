@@ -1,0 +1,16 @@
+{
+ "id": "49-0535",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](161,239,714,302) Vassunda socken, Sthlms län.\n\n![text](161,348,448,417) F.h.2:182-187.\n\n![text](707,796,879,871) 655 67"
+}

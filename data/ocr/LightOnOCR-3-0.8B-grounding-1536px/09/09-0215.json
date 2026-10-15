@@ -1,0 +1,16 @@
+{
+ "id": "09-0215",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.62,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](534,36,997,154) Beskow-Dahlgrens autografsaml. Adolf Fredri\n\n![text](44,229,951,301) [D a h l i n, Johan ] (1709–1790) kyrkoherde\n\n![text](43,347,951,519) Fullmagt för Johan Dalin att vara kyrkoherde uti Fagereds församling i Götheborgs stift. Stockholm d.19 octob.1751."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0875",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/875",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](794,43,940,112) A.1029.\n\n![title](40,206,457,274) Austrel, Olof\n\n![text](40,314,964,562) Åtskilliga förnäme och lärde herrars och mäns betänkiande öfwer det beklagelige Trolldomswäsendet som A 1676 uthi... Stockholm begynte ... Skrifwit 1680.- Fol. 292 s."
+}

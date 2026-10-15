@@ -1,0 +1,16 @@
+{
+ "id": "51-0101",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](17,19,242,82) 1700-1800-t.\n\n![header](778,31,946,101) Vs. 101.\n\n![text](27,254,294,317) \"Wisbok\"\n\n![text](25,368,950,547) Afskrifter af verser fr. slutet af 1700-talet o. början af 1800-talet. (Har tillhört bankokommiss. Adr. Göthe.). 4:0.\n\n![text](701,803,874,874) 001 15"
+}

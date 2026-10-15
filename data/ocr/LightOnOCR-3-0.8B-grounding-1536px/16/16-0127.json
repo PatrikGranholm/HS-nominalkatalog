@@ -1,0 +1,16 @@
+{
+ "id": "16-0127",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](48,198,481,267) Gregorius I\n\n![text](48,314,924,491) Homilier. - Se: Augustinus, De spiritu et anima ... = A. 211."
+}

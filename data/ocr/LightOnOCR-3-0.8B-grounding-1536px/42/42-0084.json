@@ -1,0 +1,16 @@
+{
+ "id": "42-0084",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](27,247,999,321) Codex Silfverhjelm = B. 150."
+}

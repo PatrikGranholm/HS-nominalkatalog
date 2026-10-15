@@ -1,0 +1,16 @@
+{
+ "id": "45-0282",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](648,0,972,202) $\\text{SvB 99/88}$\n\n![text](54,167,418,311) $\\text{STRINDBERG}$\n\n![text](64,367,381,491) $\\text{LEGENDER}$\n\n![text](72,547,298,683) $\\text{orig-ms}$\n\n![text](705,801,877,879) \\$45 \\quad 280\\$"
+}

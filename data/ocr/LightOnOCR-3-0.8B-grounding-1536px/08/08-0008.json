@@ -1,0 +1,16 @@
+{
+ "id": "08-0008",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](814,46,963,115) Va. 11.\n\n![text](40,157,616,219) Cicero, Marcus Tullius\n\n![text](38,267,959,506) Libri de oratore. Smskr. med ett utdrag ur Plutarchus av Ciceros levnadsbeskrivning. (Bl. 94). Hs. från början av 1500-talet. - Fol., prässat skinnbd."
+}

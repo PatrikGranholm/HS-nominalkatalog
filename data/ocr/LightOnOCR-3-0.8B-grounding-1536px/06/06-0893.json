@@ -1,0 +1,16 @@
+{
+ "id": "06-0893",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/893",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](42,183,637,247) Bureus, Johannes Thomae\n\n![text](44,293,653,357) Ur Bures collectanea (F.a.12.)\n\n![text](146,348,898,466) i: Hyltén-Cavallius, G.O.: Samlingar Bd.3. Fol. - Vs. 7."
+}

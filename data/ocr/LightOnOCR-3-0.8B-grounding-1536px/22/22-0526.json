@@ -1,0 +1,16 @@
+{
+ "id": "22-0526",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/526",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](29,214,325,292) [Karl XII]\n\n![text](29,334,999,582) Se: Carlberg, B.W., Sanfärdig berättelse af några få omständigheter som sig tilldrogo den natten då k. Carl XII i tranchén för Friedrichshall blef skjuten ... [Flera ex.]"
+}

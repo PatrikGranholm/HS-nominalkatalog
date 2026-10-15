@@ -1,0 +1,16 @@
+{
+ "id": "15-0401",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](41,185,472,249) Gerhard, Johan\n\n![text](40,294,733,362) Fromme hiertans andeliga klenodh.-\n\n![text](224,406,670,474) = Rålamb. Fol., nr. 23."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0009",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](816,23,942,92) R. 10.\n\n![text](42,170,481,242) Franzén, Fanny\n\n![text](43,282,909,407) Kort utdrag ur versläran. Anteckningar ur Estetiken. Av F-s hand 1833. - 4:0."
+}

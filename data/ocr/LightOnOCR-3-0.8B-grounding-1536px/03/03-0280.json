@@ -1,0 +1,16 @@
+{
+ "id": "03-0280",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](31,221,450,287) Bassi, Giovanna\n\n![text](31,334,975,682) Uppgifter om henne i brev från Flodmark till Carl Forsstrand den 5/9 1917, grundade på ett brev från en korrespondent i Sthlm till bruks- patron Strokirk i Örebro. F.har citatet från sin vän Carl Broberg. Originalet är icke längre bekant(förkommet?)."
+}

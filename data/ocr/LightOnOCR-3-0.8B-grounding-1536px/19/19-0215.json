@@ -1,0 +1,16 @@
+{
+ "id": "19-0215",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/215",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,181,788,287) H e i d e n s t a m, Verner von (1859-1940) förf.\n\n![text](59,344,448,462) 1 skissbok 1874 i: Autografsaml."
+}

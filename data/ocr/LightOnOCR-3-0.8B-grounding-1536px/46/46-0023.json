@@ -1,0 +1,16 @@
+{
+ "id": "46-0023",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](66,93,960,214) S w e b i l i u s, Samuel (1660-1708) assessor i Göta hovrätt, adlad Adlerberg\n\n![text](69,267,460,328) Se: Adlerberg, Samuel\n\n![page_number](703,801,875,881) 220 9b"
+}

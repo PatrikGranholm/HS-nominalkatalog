@@ -1,0 +1,16 @@
+{
+ "id": "07-0348",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](131,98,273,154) Ps.-Cato\n\n![text](131,214,274,271) Disthica\n\n![text](131,319,409,396) I: Huseby 28 [A]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0462",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/462",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,11,944,79) Vt.128:1.\n\n![text](46,234,581,299) Ahlman, Georg Richard\n\n![text](46,351,948,474) Harangue till konrektorn A., af K.G. Wadström i Gefle 1802. 3 sid. 4:0."
+}

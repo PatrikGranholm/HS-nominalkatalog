@@ -1,0 +1,16 @@
+{
+ "id": "09-0326",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.11,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![page_number](29,19,75,88) 1.\n\n![text](37,184,452,254) D a l i n , Olof von\n\n![text](37,299,981,775) [Verser av D-.] En tanka af högvälborna fru grevinnan Hedevig Douglas i rim utförd. - \"Fader vår som från det höga ... \" - Parodie. - Et bref till en fröken från en gammal vän ang:de hennes tre friare.- Orda-book.- \"Du altings far den alla prisa ... \" - \"Wi Ulrica Christina ... fru till Ulrichsborg ... \" - Ät a lite, dricka watn ... \" - (Forts.)"
+}

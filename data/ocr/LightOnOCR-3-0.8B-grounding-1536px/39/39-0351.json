@@ -1,0 +1,16 @@
+{
+ "id": "39-0351",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/351",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,251,424,317) Rålamb, Claes\n\n![text](25,351,953,485) Rapport t. K. M<sup>t</sup> om den Konstantinopolitanska resan.\n\n![text](233,533,640,600) Rålamb. Fol. N:o 55."
+}

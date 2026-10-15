@@ -1,0 +1,16 @@
+{
+ "id": "11-0528",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](49,111,883,221) E k e b l a d, Claes (1708-1771) kanslipres., kansler\n\n![text](51,273,866,339) Resepass för lögaren Petter Wetterberg, 1755\n\n![text](109,396,405,453) i: Autografsaml."
+}

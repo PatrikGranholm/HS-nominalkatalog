@@ -1,0 +1,16 @@
+{
+ "id": "24-0315",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,197,544,262) Kraus, Joseph Martin\n\n![text](26,307,990,438) Ouverture till musiken vid Gustaf III:s begravning.\n\n![text](170,427,964,491) i: Musikstycken, Smärre... S. 221."
+}

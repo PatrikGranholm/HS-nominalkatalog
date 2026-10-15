@@ -1,0 +1,16 @@
+{
+ "id": "40-0311",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](53,227,810,299) Sander, Nils Fredrik (1828-1900)\n\n![text](51,347,934,414) Minne af professorn Carl Fredrik von Breda.\n\n![text](137,462,974,533) i: Sander, N.F., Efterlämnade papper. 14.\n\n![text](807,550,911,622) L80"
+}

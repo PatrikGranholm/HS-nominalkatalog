@@ -1,0 +1,16 @@
+{
+ "id": "15-0007",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](38,152,188,216) G a d d\n\n![text](38,267,919,388) Beskrifning öfver Orijerfvi Koppar grufwa i Finland.-\n\n![text](76,384,857,506) Se: Archenholtz, Considerations sur la France ... = * D. 855."
+}

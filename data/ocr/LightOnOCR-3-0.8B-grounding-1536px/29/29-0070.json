@@ -1,0 +1,16 @@
+{
+ "id": "29-0070",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](51,224,450,280) L o h m a n, Carl Johan\n\n![text](51,384,979,507) Förgänglighet i kunga kroner/ sin spindel-waf [.] in- wirka tör/ ... [Anon.] - Avskr., 1700-t.\n\n![text](272,556,616,625) I: V.s.33 a (nr 8)."
+}

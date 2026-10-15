@@ -1,0 +1,16 @@
+{
+ "id": "20-0223",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](27,202,364,282) [H o r n, Claes]\n\n![text](29,322,972,452) Fullmakt för Claes Horn att vara riksstallmästare, 9 jan. 1612.\n\n![text](151,482,744,564) i: Engestr. B.I.1.1. (nr 46)."
+}

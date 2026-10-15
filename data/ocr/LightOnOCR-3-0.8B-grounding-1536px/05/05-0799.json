@@ -1,0 +1,16 @@
+{
+ "id": "05-0799",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/799",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](20,174,737,250) \"Bortfördafästmön\"\n\n![text](38,284,901,420) Duo ur operan: \"Bortfördafästmön\" (given i Stockholm 1802).\n\n![text](181,414,735,483) i: Sångstycken ur operor...\n\n![text](768,458,918,522) S. 179."
+}

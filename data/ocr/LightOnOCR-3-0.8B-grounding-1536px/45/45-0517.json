@@ -1,0 +1,16 @@
+{
+ "id": "45-0517",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/517",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](94,89,903,159) $\\text{Strindberg, August} \\quad \\text{SgKBdoss1}$\n\n![text](116,204,910,437) Svenska sällskapet för antropologi och geografi kallar som sin ledamot herr August Strindberg. 1879. gåva, dep. 110\n\n![text](109,427,425,594) $\\text{acc 1993/168}$\n\n![text](705,801,877,877) 45 515"
+}

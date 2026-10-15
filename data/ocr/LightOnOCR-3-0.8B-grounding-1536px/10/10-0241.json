@@ -1,0 +1,16 @@
+{
+ "id": "10-0241",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/241",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](714,18,918,87) i: X. 727.\n\n![text](42,157,438,220) Drossander\n\n![text](42,272,940,457) Novum Collegium Physiologicum. De constitutione Corporis humani... Upsala 1684. - Anteckn. av Askbom och Fröling."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0619",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](774,66,962,136) A. 161 a.\n\n![text](41,169,512,241) Bonaventura.\n\n![text](41,287,905,412) Fragment av biografien över Franciscus af Assisi. - 1 konv. Fol."
+}

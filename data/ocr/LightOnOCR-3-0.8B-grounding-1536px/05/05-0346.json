@@ -1,0 +1,16 @@
+{
+ "id": "05-0346",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,161,414,236) [B l i x , Magnus]\n\n![text](42,279,855,401) Se: Westberg, B.G.: Strödda uppsatser... X. 217."
+}

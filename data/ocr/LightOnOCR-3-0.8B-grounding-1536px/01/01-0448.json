@@ -1,0 +1,16 @@
+{
+ "id": "01-0448",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](87,137,943,254) A h l g r e n, Johan Samuel (1764-1816) skåde- spelare\n\n![text](86,306,664,370) Kvitto på emottagna pengar 1813\n\n![text](144,425,424,479) i: Autografsaml\n\n![text](87,787,255,916) 1932/1121 1955/57"
+}

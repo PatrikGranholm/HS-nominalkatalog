@@ -1,0 +1,16 @@
+{
+ "id": "05-0503",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,54,944,128) I.b. 55.\n\n![text](43,139,331,214) [Bohlin]\n\n![text](39,258,957,516) Biografiska handlingar rörande apotekaren Carl Henrik Bohlin (1756- ), kyrkoherden Daniel Bohlin (1801- ) och mönsterskrif- varen Johan Bohlin (1726- ). - Orig. Fol."
+}

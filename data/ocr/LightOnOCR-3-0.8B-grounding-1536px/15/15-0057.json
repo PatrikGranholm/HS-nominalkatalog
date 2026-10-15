@@ -1,0 +1,16 @@
+{
+ "id": "15-0057",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![header](772,21,959,94) i: I. 88.\n\n![text](41,165,838,232) Gahm Persson, Sigfrid Lorens\n\n![text](40,281,894,407) Series historiographorum regni Sueciae ... 1766. - Orig. 4:0."
+}

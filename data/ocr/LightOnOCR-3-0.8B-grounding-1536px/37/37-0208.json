@@ -1,0 +1,16 @@
+{
+ "id": "37-0208",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](30,240,670,315) R a n d u l f hin spakes saga\n\n![text](29,351,744,429) Randulf hin spakes saga [i utdrag].\n\n![text](172,469,762,541) Engestr. B.III.1.19.(N:o 17)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0030",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](62,217,275,287) Yttergran.\n\n![text](188,329,619,402) Se: Tibble sid.34-36.\n\n![text](694,811,866,891) 030 25"
+}

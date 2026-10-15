@@ -1,0 +1,16 @@
+{
+ "id": "38-0256",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,244,931,315) Ringh, Severin, kyrkoherde i Skeplanda\n\n![text](25,357,909,483) Predikningar i Göteborg och därtill hörande handlingar 1731, 1732. 4:o. Afskr.\n\n![text](188,529,557,597) Engestr. B.X.1.70."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0311",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](22,239,427,319) [S t j e r n k l o]\n\n![text](26,361,929,482) Sköldebref för häradshöfdingen Anders Daniel Westman, adl. Stiernklo 1692. Orig. Fol.\n\n![page_number](711,801,883,879) 44 309"
+}

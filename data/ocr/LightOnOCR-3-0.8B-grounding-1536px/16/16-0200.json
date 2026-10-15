@@ -1,0 +1,16 @@
+{
+ "id": "16-0200",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.39,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](724,10,949,74) A.987a (nr 2)\n\n![text](46,244,607,306) [ G ripenh i e l m, Edmund ]\n\n![text](44,418,967,658) Instruction hwar efter Kongl. may:ttz praceptor Emund Gripenhielm, uti Kongl. may:ttz information och lärdom sig hafwer att regulera och rätta gifwen i Stockholm d. 24 novembr. a:o 1663.\n\n![image](462,798,533,933) black circular stamp with vertical gray line"
+}

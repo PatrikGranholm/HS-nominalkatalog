@@ -1,0 +1,16 @@
+{
+ "id": "48-0430",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](488,47,907,117) Strindbergssamlingen\n\n![text](18,161,392,224) Ulrich, Arvid\n\n![text](18,277,985,511) Strindbergssamling. 1: Genealogiska anteckningar; 2: Strindbergs födelse, dop, död, testamente m.m., hustru, barn, Giftasåtalet; 3: Strindbergs bostäder m.m.; 4: tidningsurklipp.\n\n![footer](714,794,887,867) 62b 8b"
+}

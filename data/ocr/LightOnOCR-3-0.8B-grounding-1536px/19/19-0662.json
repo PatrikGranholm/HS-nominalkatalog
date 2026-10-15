@@ -1,0 +1,16 @@
+{
+ "id": "19-0662",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,192,726,269) [H j e l m b o r g, Gabriel Johan]\n\n![text](28,307,972,444) Regerings råd. H-s afsändning till några tyska furstliga hof 1712 [med instruktion].\n\n![text](171,486,598,554) i: Engestr. B.IV.2.8."
+}

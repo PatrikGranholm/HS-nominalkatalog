@@ -1,0 +1,16 @@
+{
+ "id": "20-0010",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](11,148,587,264) H o d i n, Josef Paul (1905- konstkritiker, förf.\n\n![text](12,377,699,438) Skrifter från 1937-1942. Förteckning.\n\n![text](179,552,962,666) i: L 120:1 Bil. till brev från J. P. Hodin till Pär Lagerkvist."
+}

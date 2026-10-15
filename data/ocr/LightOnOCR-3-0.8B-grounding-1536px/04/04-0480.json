@@ -1,0 +1,16 @@
+{
+ "id": "04-0480",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](790,47,957,118) Vf.45:1.\n\n![text](36,206,651,384) Beskow, Bernhard von Skämtdikter. - 1 h. 4:0. 56 s."
+}

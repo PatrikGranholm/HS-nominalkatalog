@@ -1,0 +1,16 @@
+{
+ "id": "09-0436",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/436",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.41,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](831,18,959,87) K. 39.\n\n![text](38,174,346,235) Danmark.\n\n![text](38,282,983,698) De regni Daniae statu praesente expositio; cui accessit Chorographia Daniae in pracipuas distributae Provincias et Insulas, et aliqvot in his civitatum, in opere poligraphico Georgii Brunonius praetermissarum ... sicut et in fine succincta de regno Scotiae narratio. ... \"Man finner deruthi åtskilligt om Skåne\". -"
+}

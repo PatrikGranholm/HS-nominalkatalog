@@ -1,0 +1,16 @@
+{
+ "id": "06-0921",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/921",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.87,
+ "image_size": [
+  1536,
+  948
+ ],
+ "text": "![text](39,193,314,259) Burrish\n\n![text](40,303,875,424) Se: Tessin, C. G.: General Förteckning... S. 12."
+}

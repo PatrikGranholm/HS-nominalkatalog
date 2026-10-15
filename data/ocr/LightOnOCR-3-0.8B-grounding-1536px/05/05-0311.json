@@ -1,0 +1,16 @@
+{
+ "id": "05-0311",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](688,48,917,113) R 34:163:1-2\n\n![text](18,139,822,227) [B l a n c h e, August (1811-1868), förf. ]\n\n![text](34,263,503,331) Warburg, Karl (1852-1918)\n\n![text](34,322,857,394) Föreläsningar vid Göteborgs högskola år 1890"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0025",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![list](11,197,690,264)\n+ Gagnef socken, Kopparbergs län\n\n![text](55,364,921,441) Se: Bergslagen, Förordning om kolhandeln ... 1654.\n\n![text](53,480,396,547) I : D. 151, s. 147."
+}

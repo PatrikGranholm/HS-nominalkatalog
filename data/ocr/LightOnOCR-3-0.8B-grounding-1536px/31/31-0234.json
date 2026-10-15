@@ -1,0 +1,16 @@
+{
+ "id": "31-0234",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](742,27,977,103) X. 306: 1-2\n\n![title](27,248,465,311) Metall-bruk\n\n![text](30,362,968,486) Sveriges metall-bruk och Bergwerk, med deras tillvärkningar, stämplar m.m. 1777. 2 bd. 4:o."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0074",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](720,22,948,96) i: Vt. 128.\n\n![text](27,235,385,317) [P a l m f e l t]\n\n![text](27,351,497,431) Verser till en P. 1744."
+}

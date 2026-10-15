@@ -1,0 +1,16 @@
+{
+ "id": "30-0074",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,253,546,324) Maillard, Olivier\n\n![text](31,361,969,498) (En predikan av Olivier Maillard finnes i cod. A. 534 c, bl.199 ff.)"
+}

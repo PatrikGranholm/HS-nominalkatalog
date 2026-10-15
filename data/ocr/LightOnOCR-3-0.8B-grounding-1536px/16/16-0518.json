@@ -1,0 +1,16 @@
+{
+ "id": "16-0518",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](831,11,962,84) Vt. 7.\n\n![text](42,157,657,227) [ Gustaf II Adolf ]\n\n![text](40,271,962,393) Spridda tal, verser m.m. till och över Gustaf II Adolf.- 1 Konv. Fol."
+}

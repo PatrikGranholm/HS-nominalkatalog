@@ -1,0 +1,16 @@
+{
+ "id": "02-0825",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/825",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,18,983,88) V.r. 2 a.\n\n![text](38,204,614,271) Audiguier, Vital de\n\n![text](40,312,896,379) \"Lysandri och Calistae Kiärlekshistoria\".\n\n![text](38,371,997,439) Svensk öfvers. 1 Vol., 4:0, 239 bl. Perg.-bd."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0138",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](798,13,948,90) M. 264.\n\n![text](27,250,503,317) R u n g e von\n\n![text](24,358,931,544) Mon journal de Rome ... depuis mon depart de Vienne ... 1793 jusqu'a mon arrivée à Petersbourg ... 1795. Orig. 4:0."
+}

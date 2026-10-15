@@ -1,0 +1,16 @@
+{
+ "id": "12-0562",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,114,937,227) E s b e r g, Carl Henrik (1700-1779) vice pres., adlad Bergenskjöld\n\n![text](48,282,588,341) Se: Bergenskjöld, Carl Henrik"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "29-0617",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,237,807,314) Löwenhjelm, C. G., riksråd\n\n![text](27,362,298,421) Paskill öfver\n\n![text](131,466,988,594) i: [Löwenhjelm] : Samlingar rörande ätten I. L. 33."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0935",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/935",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](714,29,924,102) Ep.F. 6 a.\n\n![text](42,190,578,257) Forsstrand, Carl\n\n![text](42,303,962,427) Brev till dr C-F-d från skilda korrespondenter. - 1 Konvol.\n\n![text](101,457,859,577) Ej tillgängliga: tillst. av handskr.- avd:s förest."
+}

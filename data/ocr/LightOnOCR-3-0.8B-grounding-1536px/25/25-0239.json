@@ -1,0 +1,16 @@
+{
+ "id": "25-0239",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](724,29,953,103) i: Vt. 128.\n\n![text](12,241,548,335) [K y h s e l , Hieronimus]\n\n![text](28,364,542,442) Nyårsönskan till K. 1745."
+}

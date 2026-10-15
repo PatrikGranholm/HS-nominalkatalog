@@ -1,0 +1,16 @@
+{
+ "id": "42-0349",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/349",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](729,77,940,145) U 386: 2: 1\n\n![text](100,222,807,339) Sjögren, Carl Arthur (1874-1951) bokkonstnär\n\n![text](103,404,846,576) Bokhistoriska anteckningar. Typografiska anteckningar och kommentarer till äldre boktitlar m. m."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0508",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/508",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](709,21,979,90) * D. 831:1-2.\n\n![title](37,170,368,247) [ Carl XII ]\n\n![text](37,282,988,469) Strödda handlingar och uppsatser rörande Sveriges historia under konung Carl XII. Från olika håll samlade. Mest afskrifter (samtida)."
+}

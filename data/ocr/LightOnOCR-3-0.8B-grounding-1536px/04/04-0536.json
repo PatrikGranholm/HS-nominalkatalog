@@ -1,0 +1,16 @@
+{
+ "id": "04-0536",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/536",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](816,56,963,128) A. 166.\n\n![text](38,214,307,281) Biblia.\n\n![text](39,324,999,514) Latinsk text med prologer till de flesta av böckerna av Hieronymus. Handskr. från 1300-t. Perg. 1 Vol. Fol."
+}

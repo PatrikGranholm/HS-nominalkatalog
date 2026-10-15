@@ -1,0 +1,16 @@
+{
+ "id": "13-0082",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](610,39,916,107) Vp 11e:1991/92:3\n\n![text](54,152,339,211) Falk, Peder\n\n![text](54,321,635,385) SISTA SKRIKET ! - en nyårsrevy\n\n![text](55,434,999,559) [Pjäshäfte Stockholms Stadsteater spelåret 1991/92. Duplic.]"
+}

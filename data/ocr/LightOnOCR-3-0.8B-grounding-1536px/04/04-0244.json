@@ -1,0 +1,16 @@
+{
+ "id": "04-0244",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/244",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](53,108,931,221) Bergman, Torbern Olof (1735-1784) prof. i kemi o. farmakologi\n\n![text](55,274,967,506) Inlaga till Svea hovrätt med hovcouriern Lorentz Kihlgrens besvär över att ha blivit hänvisad till domstolen för utredning av inteckning i hans och rektor Wenströms fasta egendom 1771\n\n![text](114,566,410,621) i: Autografsaml.\n\n![image](465,807,537,931) black circular stamp with vertical white line"
+}

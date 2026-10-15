@@ -1,0 +1,16 @@
+{
+ "id": "05-0291",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/291",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](770,44,958,112) B. 927 a.\n\n![text](42,166,637,233) Blackstone, William\n\n![text](44,271,990,461) [Kort översikt av Englands statshushållning, efter Blackstones \"commentarier\" meddelad Patriotiska sällskapet.] - 1 häfte, 4:0. 29 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0397",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](20,242,505,317) Ulf s b y kyrka\n\n![text](26,357,974,545) Se: Gagnerus: Pro Memoria ... i: Peringskiöld, J., Monumenta Sveo-Gothorum 5. F. h. 5.\n\n![footer](707,798,880,874) 96c 8b"
+}

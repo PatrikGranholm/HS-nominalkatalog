@@ -1,0 +1,16 @@
+{
+ "id": "13-0290",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/290",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](35,132,948,195) F e i f, Peter (1675-1736) amiral, amiralitetsråd\n\n![text](37,250,946,369) Resepass för perukmakaren Joachim Calissendorff och hans moder Anna Catharina Calissendorff, 1733\n\n![text](94,428,388,479) i: Autografsaml."
+}

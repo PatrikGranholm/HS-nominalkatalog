@@ -1,0 +1,16 @@
+{
+ "id": "38-0139",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.22,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![list](3,224,507,306)\n+ Riksdagen 1613\n\n![text](55,398,500,466) Se även: Älvsborgs lösen."
+}

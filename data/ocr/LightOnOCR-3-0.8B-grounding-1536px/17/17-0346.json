@@ -1,0 +1,16 @@
+{
+ "id": "17-0346",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](809,19,959,94) F.f. 9.\n\n![text](38,157,473,224) H a d o r p h , Johan\n\n![text](38,271,961,448) De sepultura veterum apud Suecos et Gothos in Scandia, juxta Messenii tumbas.- Orig.koncept Fol."
+}

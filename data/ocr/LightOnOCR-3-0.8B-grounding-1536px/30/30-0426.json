@@ -1,0 +1,16 @@
+{
+ "id": "30-0426",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](759,16,950,96) A. 942 a.\n\n![title](27,247,464,314) Martini, Olaus\n\n![text](26,362,999,714) Orsaker hvarföre man ingalunda kan samtyckia ... att then Booken ... Catechismus eller rätt [christeligh kennedom] om våre christelige troos [nödtorfteligeste] artikler ...[1604] skall uthsprijdas ibland menige man. 4:0, 8 bl. [Anon.]"
+}

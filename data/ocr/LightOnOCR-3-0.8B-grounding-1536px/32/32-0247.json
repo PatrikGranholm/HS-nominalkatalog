@@ -1,0 +1,16 @@
+{
+ "id": "32-0247",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/247",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](837,12,972,101) M. 83.\n\n![text](26,244,444,311) Mörner, Adolph\n\n![text](28,355,925,424) Oekonomisk beskrifning öfwer Wermlland 1762.\n\n![text](29,421,237,482) Orig. Fol."
+}

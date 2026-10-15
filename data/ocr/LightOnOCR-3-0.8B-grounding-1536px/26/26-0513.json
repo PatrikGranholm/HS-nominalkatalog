@@ -1,0 +1,16 @@
+{
+ "id": "26-0513",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,249,429,319) Landslagen\n\n![text](27,354,994,485) Kommentar till Lands- och stadslagen [fr. 1600-talet] 102 bl. Fol. Vb."
+}

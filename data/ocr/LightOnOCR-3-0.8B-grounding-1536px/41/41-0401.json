@@ -1,0 +1,16 @@
+{
+ "id": "41-0401",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](790,54,903,117) L 175\n\n![text](80,147,838,212) S c h ö n m e y r, Victor ( -1872)\n\n![text](87,281,496,361) Efterlämnade papper.\n\n![text](86,367,704,534) Se förteckning i realkatalogen \"Övriga arkivbildare\" Pärm 13"
+}

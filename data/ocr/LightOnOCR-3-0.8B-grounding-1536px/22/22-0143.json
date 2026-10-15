@@ -1,0 +1,16 @@
+{
+ "id": "22-0143",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,175,633,242) J ä r t a , Hans (1774-1847)\n\n![text](40,287,957,414) Visa. Afskr. i ett tryckt ex.: 'Några tankar om sättet at uprätta ... franska monarchien'.\n\n![text](244,463,651,529) = Engestr. Osign.82."
+}

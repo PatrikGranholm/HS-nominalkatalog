@@ -1,0 +1,16 @@
+{
+ "id": "16-0130",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](44,151,659,217) Greiff, Johan Ludvig von\n\n![text](42,257,924,388) Berättelse om konungens arresterande den 13 mars 1309.-\n\n![text](127,377,979,449) i: Ströskrifter, Samlade ... = Vs. 132."
+}

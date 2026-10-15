@@ -1,0 +1,16 @@
+{
+ "id": "42-0336",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,82,272,145) S j ö f a r t\n\n![text](26,193,577,254) Skeppsvarv m.m. 1600-talet ff.\n\n![text](25,307,485,371) Ahnlund, Nils, excerpter.\n\n![text](77,422,251,485) i: L 69:7"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0266",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/266",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](810,25,903,99) A.96\n\n![text](39,209,517,281) Antifonarium\n\n![text](42,311,961,448) Pappershs från början av 1500-talet. - 1 Vol. Fol. Brocman 55(b)"
+}

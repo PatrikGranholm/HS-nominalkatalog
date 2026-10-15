@@ -1,0 +1,16 @@
+{
+ "id": "17-0111",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,213,709,299) [G y l l e n s t i e r n a, Jean]\n\n![text](27,327,927,410) Notiser ang. J- G-s arrestering 8 mars 1741.\n\n![text](111,442,662,524) Engestr. B.II.2.20.(nr 48)."
+}

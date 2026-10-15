@@ -1,0 +1,16 @@
+{
+ "id": "35-0128",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](25,254,505,322) Papke, Christianus\n\n![text](29,364,996,549) Se: Hahn, C., Papke, C., & Linnerius, J., Skrivelse till k. m:t i katekesfrågan. 1680-t.? Engestr. B.IV.1.6.(N:o 5)."
+}

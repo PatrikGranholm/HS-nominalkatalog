@@ -1,0 +1,16 @@
+{
+ "id": "45-0369",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](55,124,561,184) S t r i n d b e r g, August\n\n![text](55,232,908,351) Semele. I översättning till tyska av Schering. Scherings hand.\n\n![text](205,406,501,465) i: SgKB: doss. 1\n\n![page_number](703,804,875,884) 45 367"
+}

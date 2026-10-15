@@ -1,0 +1,16 @@
+{
+ "id": "31-0611",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/611",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](24,246,803,316) Molière, Jean Baptiste Poquelin\n\n![text](25,357,981,483) De löjeliga fröknar (Les précieuses ridicules). Öfvers. fr. 1600-talet.\n\n![text](189,533,574,600) Engestr. C.VI.1.22."
+}

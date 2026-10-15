@@ -1,0 +1,16 @@
+{
+ "id": "18-0346",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](785,25,924,94) D 1464\n\n![text](70,150,472,222) Handlingar\n\n![text](74,272,937,347) Strödda handlingar till Livlands historia.\n\n![text](74,347,161,410) 8:0."
+}

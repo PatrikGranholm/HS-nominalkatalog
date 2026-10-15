@@ -1,0 +1,16 @@
+{
+ "id": "41-0270",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,255,727,319) Schulzen, Johan Kristoffer\n\n![text](27,369,333,434) Biograf. handl.\n\n![text](90,482,987,551) i: Eichhorn, Konsthist. saml. 2. I. 15."
+}

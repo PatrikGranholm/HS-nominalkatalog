@@ -1,0 +1,16 @@
+{
+ "id": "20-0245",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](764,0,953,70) * B. 473.\n\n![text](38,188,576,257) Horr n, Joh Laur\n\n![text](38,306,996,607) Handlingar i revisionssaken emellan boktryckaren J.L.Horrn, sadelmakareåldermannen Joh. Ullberg och glasmästaren Anders Nordström kärande samt bokbindaren Johan Wernberg svarande.- 1760-70-talet. -"
+}

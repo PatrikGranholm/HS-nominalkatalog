@@ -1,0 +1,16 @@
+{
+ "id": "19-0401",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](68,157,929,267) Henrikson, Alf (1905- ) och Hed - f o r s, Erik\n\n![text](70,325,534,382) Vet ni vad, radiokabaret.\n\n![text](162,439,390,497) i L 107:22:5"
+}

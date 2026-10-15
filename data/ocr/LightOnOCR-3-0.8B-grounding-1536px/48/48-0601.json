@@ -1,0 +1,16 @@
+{
+ "id": "48-0601",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.17,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,10,964,84) Vt. 132.\n\n![title](21,237,257,307) Upsala\n\n![text](24,351,988,705) Satirisk inbjudning till bildande af ett bolag för inköp af en planka att utlägga över en särskild plats i Luthagen, Upsala. Undertecknad: \"Smutshatande Luthagsbor\". 12 pennteckningar i margerna. Ur doc. K.v. Feilitzens efterlämnade papper.\n\n![page_number](712,800,883,874) 009 8b"
+}

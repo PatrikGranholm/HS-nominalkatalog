@@ -1,0 +1,16 @@
+{
+ "id": "09-0740",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/740",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](57,133,999,242) D e l e e n, Carl Erik (1767-1850) auskultant i Svea hovrätt, bokhandlare, boktryckare\n\n![text](57,297,967,417) Kvitto på pengar, utbetalade av landshövding Carl Bunge, 1790\n\n![text](114,474,411,532) i: Autografsaml."
+}

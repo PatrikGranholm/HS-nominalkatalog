@@ -1,0 +1,16 @@
+{
+ "id": "42-0122",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](755,24,961,101) i: U. 373.\n\n![text](24,244,696,313) Silfverstolpe, Gudm.\n\n![text](24,354,879,431) Anteckningar om S. bibliotek. 8:o, 2 blad."
+}

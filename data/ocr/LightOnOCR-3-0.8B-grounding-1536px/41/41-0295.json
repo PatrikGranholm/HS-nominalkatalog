@@ -1,0 +1,16 @@
+{
+ "id": "41-0295",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/295",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](800,27,992,103) I. s. 14.\n\n![text](27,247,768,434) Schützercrantz, Herman Rese-album 1740-42. tv. 8:0. Orig."
+}

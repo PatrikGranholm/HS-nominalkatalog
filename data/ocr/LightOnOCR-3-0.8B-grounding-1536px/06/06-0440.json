@@ -1,0 +1,16 @@
+{
+ "id": "06-0440",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](692,64,854,130) I.b. 64.\n\n![text](38,170,756,237) Brewichius, Peter Andreae\n\n![text](38,281,916,411) Annotationes variae annis 1656-59. - Orig. 12:0."
+}

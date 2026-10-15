@@ -1,0 +1,16 @@
+{
+ "id": "09-0422",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](769,31,966,111) V.f. 85 a\n\n![text](77,197,961,327) Danielsson, Johan Gustaf journalist, förf., f.1863, d.1934\n\n![text](77,370,996,438) Dikter. Tillfällighetspoesi. Egenh. utskrift."
+}

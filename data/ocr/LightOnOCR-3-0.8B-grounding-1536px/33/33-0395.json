@@ -1,0 +1,16 @@
+{
+ "id": "33-0395",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](640,94,988,167) i: I. n. 10 a: 1.\n\n![text](28,248,544,319) Nyblom, Carl Rupert\n\n![text](28,363,475,431) Brev till Johan Nybom."
+}

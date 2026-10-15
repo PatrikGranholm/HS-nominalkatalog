@@ -1,0 +1,16 @@
+{
+ "id": "03-0336",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/336",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](49,102,977,327) Beck - Friis, Maria Sofia g. Ramel (1768-1848) & Beck - Friis, Barbara Wittrup g. Wrangel (1736-1810)\n\n![text](52,379,627,440) Autografer, 2 st., 1807 & odat.\n\n![text](108,496,739,554) i: Autografsaml: Beck-Friis, Sofia\n\n![image](467,809,538,927) black circular stamp with vertical white line"
+}

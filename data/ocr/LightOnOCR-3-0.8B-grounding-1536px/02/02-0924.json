@@ -1,0 +1,16 @@
+{
+ "id": "02-0924",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/924",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](616,48,868,125) V.p. 11 b 35\n\n![text](68,225,218,288) Axel\n\n![text](67,392,943,724) Axel och Anna eller En glad midsommarafton. Folk-komedi i en akt med sång och dans af D... 1871. 8:0."
+}

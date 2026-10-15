@@ -1,0 +1,16 @@
+{
+ "id": "12-0030",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.51,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,135,999,229) [E l f b e r g, Olof Gottfrid (1797-1846) apotekare\n\n![text](38,270,954,393) Berzelius, Jöns Jacob (1779-1848) prof. i medicin o. farmakologi, kemist\n\n![text](37,442,933,527) Intyg för pharm.kand. Olof Gottfrid Elfberg 1827\n\n![text](91,558,390,621) i: Autografsaml."
+}

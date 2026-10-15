@@ -1,0 +1,16 @@
+{
+ "id": "16-0346",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](45,135,601,207) [G r ö n m a n, Jacob Wilhelm]\n\n![text](44,246,768,315) Creutz, Carl Gustaf (1660-1728) general\n\n![text](43,366,768,427) Resepass für Jacob Wilhelm Grönman 1723\n\n![text](101,481,397,537) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0413",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](75,108,816,187) [ R o o s , Alfred Brynolf (1824-1873)]\n\n![text](94,292,453,354) se: R o o s, Alarik"
+}

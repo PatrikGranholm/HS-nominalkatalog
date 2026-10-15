@@ -1,0 +1,16 @@
+{
+ "id": "17-0044",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](729,0,977,70) i: V.s. 143.\n\n![text](35,185,777,257) G y l l e n b o r g , Gustaf Fredrik\n\n![text](35,298,957,431) [Verser av G-.] Fragment från 1760 års riksdag.-"
+}

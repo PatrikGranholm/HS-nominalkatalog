@@ -1,0 +1,16 @@
+{
+ "id": "33-0488",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](53,129,883,257) [N y s t r ö m, Per Axel (1793-1868) arkitekt, intendent]\n\n![text](53,311,500,370) Papper rörande arvskifte\n\n![text](108,426,372,487) i: I s 11:4:44"
+}

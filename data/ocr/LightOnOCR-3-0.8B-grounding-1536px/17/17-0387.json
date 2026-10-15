@@ -1,0 +1,16 @@
+{
+ "id": "17-0387",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/387",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](42,167,962,247) [ Hagander, S målare.]\n\n![text](42,294,942,472) Notis om H- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare.- = I. 52."
+}

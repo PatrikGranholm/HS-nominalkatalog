@@ -1,0 +1,16 @@
+{
+ "id": "42-0351",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/351",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![header](722,50,881,123) U 386: 3\n\n![text](98,224,801,344) Sjögren, Carl Arthur (1874–1951) bokkonstnär\n\n![text](99,404,964,461) Bokhistoriska samlingar. Illustrationsmaterial."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0166",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,250,261,312) Oratio\n\n![text](25,352,580,431) de malo consortio etc. 4:o.\n\n![text](190,467,540,545) Engestr. C.V.1.4."
+}

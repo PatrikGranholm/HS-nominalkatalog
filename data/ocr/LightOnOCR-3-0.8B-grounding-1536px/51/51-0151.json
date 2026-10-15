@@ -1,0 +1,16 @@
+{
+ "id": "51-0151",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](20,242,459,314) W i s t e h ä r a d\n\n![text](22,354,777,431) Se: Åse härad. Engestr. C.VII.1.17.\n\n![text](696,798,868,874) 051 150 15"
+}

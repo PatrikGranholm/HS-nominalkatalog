@@ -1,0 +1,16 @@
+{
+ "id": "15-0202",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](91,132,832,211) [ Ge i j e r, Carl Fredrik (1784-1855)]\n\n![text](125,277,774,350) D a h l g r e n, Lotten (1851-1934)\n\n![text](126,397,959,555) Kamrern. En karakteristik av E. G. Geijers broder (urklipp)\n\n![text](348,631,518,688) i: L 50:8"
+}

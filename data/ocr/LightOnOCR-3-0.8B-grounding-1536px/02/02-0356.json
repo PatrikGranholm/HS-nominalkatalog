@@ -1,0 +1,16 @@
+{
+ "id": "02-0356",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/356",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](42,199,479,267) A r e k e n h o l t z\n\n![text](42,307,962,381) Sveriges förhåll. till utländska makter 1738.\n\n![list](44,381,231,439)\n- Afskr.\n\n![text](266,419,861,490) i: Rålamb. saml. Fol. nr 22."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1130",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.41,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](811,22,964,103) Vu. 82.\n\n![text](35,135,616,209) Börlum handskrifter"
+}

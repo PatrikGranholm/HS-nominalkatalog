@@ -1,0 +1,16 @@
+{
+ "id": "03-0397",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/397",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,5,940,84) * A.439.\n\n![text](37,231,468,303) \"a\n\nBekennelse.\n\n![text](38,353,609,418) Ehn kort troenes bekennelse."
+}

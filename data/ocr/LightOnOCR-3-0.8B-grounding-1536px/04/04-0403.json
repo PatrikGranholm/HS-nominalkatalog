@@ -1,0 +1,16 @@
+{
+ "id": "04-0403",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](572,55,870,124) Vp 11d:1989/90:1\n\n![text](72,167,523,227) Bernhard, Thomas\n\n![text](73,279,744,339) Teatermakaren. Övers.: Susanne Widén\n\n![text](70,618,926,687) Pjäshäfte Dramaten spelåret 1989/90. [Duplic.]\n\n![image](459,835,531,956) circular hole with vertical dark stripe"
+}

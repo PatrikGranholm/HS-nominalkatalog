@@ -1,0 +1,16 @@
+{
+ "id": "34-0278",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/278",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.15,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](712,51,938,118) L.25:2:f 4.\n\n![text](46,246,797,375) [Osterman, Christopher Didric] (1765-1808) löjtn.\n\n![text](44,421,755,485) Bouppteckning efter Chr.D.Osterman."
+}

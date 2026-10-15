@@ -1,0 +1,16 @@
+{
+ "id": "12-0544",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](755,13,963,87) i: Vt.128.\n\n![text](38,153,722,224) Ernest, Christina Charlotta\n\n![text](40,267,535,337) Verser vid hennes bår. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0414",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/414",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.15,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](35,131,631,207) [Ericson, Göran, fil.mag.]\n\n![text](35,267,961,390) Christiernin, Per Niclas (1725-1799) prof. i jur., logik o. metafysik, kyrkoherde\n\n![text](33,441,947,558) Borgen för rättegångskostnader för fil.mag. Göran Ericson 1764\n\n![text](89,614,387,671) i: Autografsaml.\n\n![image](465,826,537,946) black circle with vertical white line inside"
+}

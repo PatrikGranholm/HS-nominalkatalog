@@ -1,0 +1,16 @@
+{
+ "id": "14-0004",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](730,77,831,147) A 105\n\n![text](46,309,917,429) Fragment av svenska manualer. Codd. Rit. Fragm. 29-33\n\n![text](105,476,332,541) Även MfH 313"
+}

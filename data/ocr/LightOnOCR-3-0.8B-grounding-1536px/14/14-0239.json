@@ -1,0 +1,16 @@
+{
+ "id": "14-0239",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](775,41,966,117) * A. 453.\n\n![text](40,155,577,224) F r e m l i n g , Matthias\n\n![text](41,269,962,390) Collegium theologiae naturalis anno 1799. ... a N. Blohm.-"
+}

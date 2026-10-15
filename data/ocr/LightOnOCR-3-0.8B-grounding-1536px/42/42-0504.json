@@ -1,0 +1,16 @@
+{
+ "id": "42-0504",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,254,731,324) Skepptuna socken, Sthlms län.\n\n![text](161,366,529,437) F.h.3 bl.89,90-99."
+}

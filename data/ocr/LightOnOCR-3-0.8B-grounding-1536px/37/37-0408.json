@@ -1,0 +1,16 @@
+{
+ "id": "37-0408",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](770,39,999,113) i: Vt. 128.\n\n![text](11,247,285,327) [Reimer]\n\n![text](15,369,383,437) Verser till honom."
+}

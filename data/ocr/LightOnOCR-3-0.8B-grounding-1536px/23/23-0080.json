@@ -1,0 +1,16 @@
+{
+ "id": "23-0080",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](811,66,894,131) T 43\n\n![text](92,150,948,261) Karlström, Agneta Birgitta (1944- ) Fil.stud.\n\n![text](92,324,964,608) Marionetteatern i Stockholm - Fem verksamhetsår 1958-1964. Trebetygsuppsats i teatervetenskap, framlagd vid Institutionen för teater och filmvetenskap, Stockholms universitet, vårterminen 1973."
+}

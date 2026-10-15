@@ -1,0 +1,16 @@
+{
+ "id": "03-0116",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](24,218,423,297) [Banér, Gustaf]\n\n![text](25,340,968,522) Se: Sentens, Sweriges rijkes ständers, och mening öfwer någre af Sweriges rijkes rådh ... 1590 ... Engestr. B.I.1.32. (nr 3).\n\n![text](48,517,890,638) \": Caussa quinque regni senatorum tempore Caroli IX:ni. Engestr. B.I.1. 33."
+}

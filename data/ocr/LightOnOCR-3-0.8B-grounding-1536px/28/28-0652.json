@@ -1,0 +1,16 @@
+{
+ "id": "28-0652",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/652",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](161,289,651,354) Lista socken, Söderm.län.\n\n![text](161,402,549,468) F.h.6. avd.101,106.\n\n![text](161,515,328,584) F.1.9:2.\n\n![text](161,624,448,695) F.1.5:5 bl.44.\n\n![text](161,735,508,809) F.1.5:6 bl.43,44."
+}

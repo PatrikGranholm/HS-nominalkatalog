@@ -1,0 +1,16 @@
+{
+ "id": "06-0494",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](757,27,905,101) R. 3 a.\n\n![text](40,185,901,266) Broberg, Johan Valentin (1825-1887)\n\n![text](38,301,944,496) Rosenkranz's \"Geschichte der Poesie\" i sammandrag. [Avslutadt] d.13 maj 1848. - 4:0. 125 s. pappbd,skinnrygg."
+}

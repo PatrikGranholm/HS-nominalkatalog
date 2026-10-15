@@ -1,0 +1,16 @@
+{
+ "id": "04-0460",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](25,227,424,290) B e r ä t t e l s e\n\n![text](27,339,990,463) till konungen af Danmark rörande Sveriges tillstånd i afseende på underhandling. På danska.\n\n![text](188,506,576,576) Engestr. B.II.1.24."
+}

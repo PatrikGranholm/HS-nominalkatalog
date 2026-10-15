@@ -1,0 +1,16 @@
+{
+ "id": "30-0405",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](781,67,938,143) I. 193 a\n\n![text](37,230,334,294) Marstrand\n\n![text](37,348,734,414) Badgäster i Marstrand år 1847. 2 bl. fol.\n\n![footer](50,857,161,940) 1951/7"
+}

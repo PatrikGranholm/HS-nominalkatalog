@@ -1,0 +1,16 @@
+{
+ "id": "03-0819",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/819",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](72,114,983,282) B e r c h, Carl Reinhold (1706-1777) kommissionssekr., chef för antikvitetsarkivet, numismatiker\n\n![text](71,344,798,406) Katalogisering av Sagan om kung Arthur\n\n![text](129,461,425,516) i: Autografsaml."
+}

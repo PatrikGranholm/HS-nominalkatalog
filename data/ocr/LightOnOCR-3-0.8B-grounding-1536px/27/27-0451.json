@@ -1,0 +1,16 @@
+{
+ "id": "27-0451",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![page_number](796,65,898,132) 11 36\n\n![text](59,181,914,298) Lettström, Harald Wilhelm (1877-1967), bankdirektör, överintendent\n\n![text](59,356,964,473) Utdrag ur Harald Lettströms dagbok, oktober 1962. 20 bl. fol. maskinskr. kopia."
+}

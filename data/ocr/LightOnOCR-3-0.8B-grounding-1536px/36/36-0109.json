@@ -1,0 +1,16 @@
+{
+ "id": "36-0109",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](50,237,242,305) P i t e å\n\n![text](54,358,462,413) Samskolans bibliotek\n\n![text](114,471,992,651) Se: Läroverks- och landsbibliotek. Material och förarbeten t. betänkande 1923. i: U 87 b:17."
+}

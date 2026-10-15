@@ -1,0 +1,16 @@
+{
+ "id": "32-0209",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,150,934,217) Möller, Fritz Gustav (1884- ) statsråd\n\n![text](38,298,946,418) PM ang. arbetslöshetsförsäkringen dat. den 8 nov. 1929.\n\n![text](185,498,999,562) i: LA 3:1 (Möller, G., Brev till Carl Ekman)"
+}

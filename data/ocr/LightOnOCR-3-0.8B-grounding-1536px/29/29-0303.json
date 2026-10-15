@@ -1,0 +1,16 @@
+{
+ "id": "29-0303",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](79,127,996,207) [L u n d g r e n, Anders Petter, trädgårdsmästare]\n\n![text](77,249,951,368) Adelcrantz, Carl Fredrik (1716-1796) överintendent\n\n![text](76,432,839,493) Resepass utfärdat av C.F. Adelcrantz 1782\n\n![text](135,549,431,605) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0091",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/91",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](107,138,242,192) G a m s\n\n![text](255,192,592,250) legationspredikant\n\n![text](107,334,981,448) Förteckning över böcker rörande Franska revolutionen\n\n![text](218,536,514,590) i: Autografsaml."
+}

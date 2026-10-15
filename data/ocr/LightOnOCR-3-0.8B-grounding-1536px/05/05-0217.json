@@ -1,0 +1,16 @@
+{
+ "id": "05-0217",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/217",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](39,162,472,234) Björner, E. J.\n\n![text](40,274,611,341) Svea Rikens hävdaålder, 1748.\n\n![text](101,330,979,448) Se: Brocman, N.R.: Anmärkningar och tillägg. F.m. 6."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0123",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,72,914,206) Banér, Gustav Carlsson (1629-1680) riksråd, guvernör, pres. i krigskoll.\n\n![text](42,252,288,319) Autograf 1668\n\n![text](100,371,399,429) i: Autografsaml."
+}

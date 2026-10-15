@@ -1,0 +1,16 @@
+{
+ "id": "03-0515",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,209,558,275) Bellmanshuset\n\n![text](42,322,964,496) Handlingar rörande B-huset. - Fol. i: [Bellman] Bellmaniana, avlämnade från Riksbanken 1910. I.b. 11.\n\n![image](466,830,539,948) black circle with vertical line through center"
+}

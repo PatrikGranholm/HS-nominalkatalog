@@ -1,0 +1,16 @@
+{
+ "id": "48-0008",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](801,22,948,92) A. 200.\n\n![title](25,240,380,306) Tractatus\n\n![text](24,354,948,540) de virtutibus et viciis. Därjämte ett flertal andra traktater till uppbyggelse m.m. Handskrift från 1400-talet. Papper 1 vol. 4:0.\n\n![text](698,806,868,881) 200 87"
+}

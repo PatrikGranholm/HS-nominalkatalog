@@ -1,0 +1,16 @@
+{
+ "id": "02-0282",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,232,833,302) Antikvitetskolllegium\n\n![text](31,344,692,416) Se: Runstenar. F.m.65a"
+}

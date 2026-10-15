@@ -1,0 +1,16 @@
+{
+ "id": "32-0532",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](11,199,590,267) N k l s Gunnarsson\n\n![text](12,364,624,437) Se: Fastebrev ... B. 500 a: 6."
+}

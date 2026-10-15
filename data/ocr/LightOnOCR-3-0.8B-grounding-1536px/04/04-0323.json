@@ -1,0 +1,16 @@
+{
+ "id": "04-0323",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,137,888,248) Bergstedt, Erik (1760-1829) diplomat, kanslråd, statssekr.\n\n![text](55,311,891,480) En icke undertecknad skrivelse ang. konungens proposition, som kommer att remitteras till statsutskottet\n\n![text](114,544,409,598) i: Autografsaml."
+}

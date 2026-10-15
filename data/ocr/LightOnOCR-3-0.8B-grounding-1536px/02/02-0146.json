@@ -1,0 +1,16 @@
+{
+ "id": "02-0146",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](812,54,921,127) Vr.l.\n\n![text](37,174,597,241) Anekdotssamling\n\n![text](40,287,898,407) från 1700-talet. Renskrift. Börjar med \"Berättelser om brott och straff\". - 4:0."
+}

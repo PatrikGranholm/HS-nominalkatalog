@@ -1,0 +1,16 @@
+{
+ "id": "20-0592",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](85,112,704,227) H ä g g, Axel Herman (1835-1921) etsare, arkitekt\n\n![text](85,255,575,321) Se: H ä g g, Axel Herman"
+}

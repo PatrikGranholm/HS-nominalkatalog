@@ -1,0 +1,16 @@
+{
+ "id": "10-0231",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](25,209,544,292) [D r o p e n, Sophia von]\n\n![text](25,322,996,464) Gustav II Adolfs gåvobrev för S- v- D- på vissa gårdar i Uppland, dat. 2 juli 1613.\n\n![text](148,487,681,575) Engestr. B.I.1.1. (nr 48)."
+}

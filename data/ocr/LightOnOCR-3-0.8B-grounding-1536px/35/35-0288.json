@@ -1,0 +1,16 @@
+{
+ "id": "35-0288",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](783,25,931,103) S. 235.\n\n![text](26,249,607,323) Pergolese, Giovanni\n\n![text](29,357,888,434) \"Stabat mater\". Partitur. 1 vol. avl. 4:0."
+}

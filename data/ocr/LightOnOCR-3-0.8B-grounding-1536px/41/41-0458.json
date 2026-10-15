@@ -1,0 +1,16 @@
+{
+ "id": "41-0458",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.17,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](24,241,881,311) S e l a n d e r , Hjalmar, Teaterdir.\n\n![text](24,355,990,483) Brev till Teaterdir. Selander från Gustaf Fredrikson, Selma Lagerlöf, Aug. Strindberg m.fl.\n\n![text](27,527,988,657) Finnes ej i Kungl. Bibl. saml. har varit erbjuden hit, men har möjligen hamnat i Sv. akad."
+}

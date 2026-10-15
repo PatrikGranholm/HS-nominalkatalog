@@ -1,0 +1,16 @@
+{
+ "id": "51-0366",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](762,29,922,98) L 56: 10\n\n![text](42,118,918,237) Vult von Steyern, Hedvig Louise Charlotta, f. Reuterskiöld (1854-1933)\n\n![text](44,287,472,357) Biographica (kallelse).\n\n![text](692,797,866,875) S98 LS"
+}

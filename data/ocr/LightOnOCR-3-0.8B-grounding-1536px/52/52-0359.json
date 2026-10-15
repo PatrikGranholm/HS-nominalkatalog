@@ -1,0 +1,16 @@
+{
+ "id": "52-0359",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  889
+ ],
+ "text": "![text](28,83,422,147) Ämbetsboken\n\n![text](30,201,380,262) Tänkeboksregistren.\n\n![text](29,318,489,380) Ahnlund, Nils, excerpter.\n\n![text](83,432,271,494) i: L 69:81\n\n![text](698,809,870,887) 658 75"
+}

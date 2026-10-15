@@ -1,0 +1,16 @@
+{
+ "id": "48-0410",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](735,42,885,119) A 644 b\n\n![text](61,259,966,388) U l l a n d e r, Johan Erik, pappersmästare vid Tumba\n\n![text](61,431,992,666) Annotationer öfver Ingångs-Språk och Betrack- telser, 1788-1812. Anteckningar om gudstjänster, spec.predikningar, i kyrkor i Stockholm samt i Salems och Bo kyrkor. 1 bd. 8:o.\n\n![text](707,806,875,874) 60b 8b"
+}

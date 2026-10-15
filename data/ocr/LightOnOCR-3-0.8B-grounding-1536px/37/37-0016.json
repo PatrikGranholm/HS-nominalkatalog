@@ -1,0 +1,16 @@
+{
+ "id": "37-0016",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![page_number](828,67,929,128) A 781\n\n![text](70,98,396,155) Psaltaren\n\n![text](70,179,948,322) Les pseaumes de David. Escrit par Esther Inglis le XV de Sept: 1612."
+}

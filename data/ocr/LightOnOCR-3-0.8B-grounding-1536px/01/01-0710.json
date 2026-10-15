@@ -1,0 +1,16 @@
+{
+ "id": "01-0710",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/710",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](140,133,775,261) [ A l m q u i s t, Carl Jonas Love (1793-1886) förf. ]\n\n![text](137,423,812,541) E k, Emy, Excerpter och anteckningar i: L 147:2-4"
+}

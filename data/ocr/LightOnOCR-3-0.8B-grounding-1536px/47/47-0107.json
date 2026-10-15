@@ -1,0 +1,16 @@
+{
+ "id": "47-0107",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](80,157,604,219) Terrafilm, Stockholm\n\n![text](80,270,842,337) Brev till Waldemar Hammenhög, 1 st., 1942\n\n![text](138,386,324,445) i: L 124:1\n\n![text](709,803,881,877) 90L 47"
+}

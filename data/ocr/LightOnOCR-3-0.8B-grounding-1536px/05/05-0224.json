@@ -1,0 +1,16 @@
+{
+ "id": "05-0224",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](776,48,942,117) I.b. 47.\n\n![text](46,169,985,254) [B j ö r n k l o u , Margareta, f.Wallenstedt]\n\n![text](42,287,998,481) Handlingar rörande arfsfördelningen efter riksrådet Mathias Björnlous enka Margareta Wallenstedt (d.1692) - Orig. Fol."
+}

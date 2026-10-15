@@ -1,0 +1,16 @@
+{
+ "id": "05-0112",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](214,257,705,324) Bjuvs socken, Malmöh. län.\n\n![text](212,361,624,439) F.1.9:4. [II] bl.12."
+}

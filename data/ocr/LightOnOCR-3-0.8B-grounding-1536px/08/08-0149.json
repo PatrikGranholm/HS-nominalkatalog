@@ -1,0 +1,16 @@
+{
+ "id": "08-0149",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](66,129,890,245) C o i j e t, Wilhelm Julius (1647-1709) vice pres., hovkansler\n\n![text](66,299,224,361) Autograf\n\n![text](126,414,424,472) i: Autografsaml."
+}

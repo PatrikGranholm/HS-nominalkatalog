@@ -1,13 +1,16 @@
 {
  "id": "01-0193",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/193",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 60.75,
+ "temperature": 0.0,
+ "seconds": 5.49,
  "image_size": [
   1536,
   908
  ],
- "text": "![text](100,101,916,229) [Adlercreutz, Gustaf Magnus (1775-1845) generallöjtn.]\n\n![text](100,274,988,391) Adlercreutz, Carl Johan (1757-1815) generaladjutant, statsråd\n\n![text](98,448,969,677) Skrivelse till Konungen ang. placering av officererna överste Carl von Otter, överstelöjtn. Eric Georg Ulfsparre och överstelöjtn. Gustaf Magnus Adlercreutz\n\n![text](154,737,449,794) i: Autografsaml."
+ "text": "![text](100,101,916,229) [Adlercreutz, Gustaf Magnus (1775-1845) generallöjtn.]\n\n![text](100,274,988,390) Adlercreutz, Carl Johan (1757-1815) generaladjutant, statsråd\n\n![text](99,448,969,677) Skrivelse till Konungen ang. placering av officererna överste Carl von Otter, överstelöjtn. Eric Georg Ulfsparre och överstelöjtn. Gustaf Magnus Adlercreutz\n\n![text](154,737,449,793) i: Autografsaml."
 }

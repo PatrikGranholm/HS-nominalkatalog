@@ -1,0 +1,16 @@
+{
+ "id": "03-0012",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](822,56,950,128) S.206.\n\n![text](46,224,320,289) B a c k m a n\n\n![text](44,335,997,466) Souvenir Villageois. Fantaisie pour le Violon avec accomp. d'Orchestre.... 1 hâte avl.,4:o."
+}

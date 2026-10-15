@@ -1,0 +1,16 @@
+{
+ "id": "35-0083",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/83",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](646,39,930,112) i: D. 329:6:1.\n\n![title](27,219,548,292) Palm sköld, Elias\n\n![text](27,335,975,630) Afskrift af en i Svenska rikskrivet befintlig förteckning öfver publika acter, förordningar och documenter. Afskriften går från 1660-1685; och blef år 1844 gjord på bekostnad af And. Fryxell."
+}

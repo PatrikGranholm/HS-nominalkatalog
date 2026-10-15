@@ -1,0 +1,16 @@
+{
+ "id": "47-0323",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/323",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](26,244,292,311) Thomas,\n\n![text+](557,244,949,311) biskop av Strengnäs\n\n![text](26,357,999,479) Visan om friheten, Engelbrekt m.m. finnes i cod. B. 42.\n\n![text](707,796,881,871) 228 47"
+}

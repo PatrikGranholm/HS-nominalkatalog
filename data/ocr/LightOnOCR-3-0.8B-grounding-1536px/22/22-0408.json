@@ -1,0 +1,16 @@
+{
+ "id": "22-0408",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,199,596,271) [ Carl X Gustaf ]\n\n![text](40,316,940,387) Handlingar rör. k. C.X G:s regering.- 4:0.\n\n![text](205,434,612,500) = Engestr. B.I.2.24."
+}

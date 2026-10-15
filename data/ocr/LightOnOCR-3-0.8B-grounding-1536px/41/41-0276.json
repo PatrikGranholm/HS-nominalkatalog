@@ -1,0 +1,16 @@
+{
+ "id": "41-0276",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.1,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](28,246,730,314) S c h ü m a n , M Heinrich, Meijer\n\n![text](29,360,683,427) Se: Meijer, M. Heinrich Schüman."
+}

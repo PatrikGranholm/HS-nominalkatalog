@@ -1,0 +1,16 @@
+{
+ "id": "08-0358",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](29,217,546,289) [Courlatz, Paul de\n\n![text](27,327,997,524) Befallningh [fullmakt] för capitein de Courlatz med sine underhafwande officerer datum 22 juni 1615.\n\n![text](133,552,662,630) Engestr. B.I.1.1. (nr 52)."
+}

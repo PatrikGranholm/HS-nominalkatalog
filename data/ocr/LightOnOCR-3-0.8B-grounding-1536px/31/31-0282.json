@@ -1,0 +1,16 @@
+{
+ "id": "31-0282",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](844,11,974,91) S. 44.\n\n![title](27,252,305,324) Mignard\n\n![text](29,363,972,487) Description de la galerie et des deux Salons dans le Chateau de Versailles, peint par M<sup>r</sup> M.\n\n![text](403,516,992,587) (en vol. liten fol.) S.66 a.\n\n![image](464,831,537,951) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0011",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/11",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.56,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](612,31,935,103) Vp 11d:1964/65:26\n\n![text](74,144,690,260) D a g e r m a n, Stig (1923-1954) förf.\n\n![text](77,292,431,351) Den yttersta dagen.\n\n![text](77,429,896,497) Pjäshäfte Dramaten spelåret 1964/65. [Dupl.]"
+}

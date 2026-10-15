@@ -1,0 +1,16 @@
+{
+ "id": "10-0376",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,134,417,202) Dupuy, Edvard\n\n![text](41,244,247,307) Polonaise.\n\n![text](122,304,904,425) Se: Musikstycken, Saml.av... satta för harpa. = S. 186."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0002",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](800,19,946,92) I. 118.\n\n![text](24,239,950,314) Svea Artilleriregimente\n\n![text](24,337,950,481) Rulla öfver 4<sup>de</sup> 6 a batteriet af Kongl. S- A- vid generalmönstringen 1844. Tv. fol.\n\n![page_number](705,804,874,880) 46 001"
+}

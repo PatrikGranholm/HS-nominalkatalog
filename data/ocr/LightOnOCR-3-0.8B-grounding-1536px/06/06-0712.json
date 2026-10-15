@@ -1,0 +1,16 @@
+{
+ "id": "06-0712",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/712",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,15,961,84) Vt.128:1.\n\n![text](38,181,822,254) Brun sell , borgmästare i Trosa\n\n![text](40,298,737,370) Då B- föll i sion. Verser. - 4:0."
+}

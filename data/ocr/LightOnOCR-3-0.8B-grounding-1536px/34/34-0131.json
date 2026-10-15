@@ -1,0 +1,16 @@
+{
+ "id": "34-0131",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](57,111,392,180) [O l s o n, Simon]\n\n![text](55,224,911,289) Aurivillius, Magnus (1673-1740) superintendent\n\n![text](55,342,540,402) Intyg för Simon Olson 1722\n\n![text](112,457,409,512) i: Autografsaml."
+}

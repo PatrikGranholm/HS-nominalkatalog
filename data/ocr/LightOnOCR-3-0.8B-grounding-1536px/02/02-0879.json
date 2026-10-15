@@ -1,0 +1,16 @@
+{
+ "id": "02-0879",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/879",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](64,227,293,280) Auxerre\n\n![text](64,398,990,622) Saint Germain Blad ur en räenskapsbok, förd år 1401 av prästen Johannes Arnulphi, prokurator vid kyrkan Saint Germain i Auxerre. - 1 bl., fol.\n\n![text](305,681,527,744) efter A. 247."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-1049",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1049",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,100,714,171) [B ä h r, Petter (1680-1739) kapten]\n\n![text](44,212,877,331) Fersen, Hans von (1683-1736) generallöjtnant, guvernör, pres. i Svea hovrätt\n\n![text](44,387,953,558) Anhållan om resepass för kapten Petter Bähr och underofficererna Christian Blanckenberg och Hindrich Slorff, 1713\n\n![text](101,617,396,670) i: Autografsaml."
+}

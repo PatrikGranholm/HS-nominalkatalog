@@ -1,0 +1,16 @@
+{
+ "id": "03-0032",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](772,48,948,122) * B.476.\n\n![title](39,227,416,295) Bager, Haquin\n\n![text](40,338,927,634) Handlingar ang. handelsmannen Haquin Bagers överklagande av Malmö magistrats resolution och kommerskollegii utslag, vari Bager för olovligt uppköp å annan ort än Malmö torg dömts att plikta 10 daler smt.- 1776-77."
+}

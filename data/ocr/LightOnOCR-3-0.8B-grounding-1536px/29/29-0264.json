@@ -1,0 +1,16 @@
+{
+ "id": "29-0264",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/264",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](37,122,350,189) Lund, Per af\n\n![text](40,187,809,270) Se: Stockholmiade. Satir i tre sånger.\n\n![text](544,304,676,372) Vf 193"
+}

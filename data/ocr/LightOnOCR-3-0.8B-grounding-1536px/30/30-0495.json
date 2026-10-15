@@ -1,0 +1,16 @@
+{
+ "id": "30-0495",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](57,216,490,277) Matthias, magister\n\n![header](855,216,985,287) d. 1350\n\n![text](58,386,997,503) Concordantie veteris ac novi testamenti. Fragment. - 23 bl. + 11 bl. efter original i Helsingfors univ.-bibl.\n\n![text](296,554,518,616) efter A. 247."
+}

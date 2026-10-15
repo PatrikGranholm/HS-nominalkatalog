@@ -1,0 +1,16 @@
+{
+ "id": "01-0761",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/761",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.4,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](824,22,931,92) I. 1.\n\n![text](48,177,750,250) Alström, O. C., Östersund\n\n![text](49,294,992,411) Samlingar af personhistoriskt och genealogiskt innehåll, till största delen i matrikelform.\n\n![text](50,411,624,472) 94 Vol. Fol. - 4:0. 0. 8:0.\n\n![text](804,450,954,525) 1910/30"
+}

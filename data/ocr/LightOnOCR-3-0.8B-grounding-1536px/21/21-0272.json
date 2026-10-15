@@ -1,0 +1,16 @@
+{
+ "id": "21-0272",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](668,40,839,103) I j 12:19\n\n![text](79,150,852,267) Jacobsson, Niclas von (1758-1837), överdirektör\n\n![text](80,319,877,497) Anteckningar om \"grefve Liljecrantz\" [Johan Westerman, adlad Liljencrantz (1730-1815), riksråd] och familjen Henric Hope. 2 s."
+}

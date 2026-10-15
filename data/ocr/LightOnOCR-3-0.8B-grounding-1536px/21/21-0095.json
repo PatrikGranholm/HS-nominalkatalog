@@ -1,0 +1,16 @@
+{
+ "id": "21-0095",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/95",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](786,108,886,162) U 210\n\n![text](66,279,424,333) I n d i c a t i o n\n\n![text](67,396,922,506) Indication Des Livres François & Svedois de la collection du Roi, en Ville. 8:0. Skinnband.\n\n![image](464,802,536,927) black circular stamp with vertical white line"
+}

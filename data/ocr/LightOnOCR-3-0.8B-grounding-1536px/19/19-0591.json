@@ -1,0 +1,16 @@
+{
+ "id": "19-0591",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/591",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](683,31,931,102) i: V.s. 143.\n\n![text](27,217,568,289) Hillgren, A G\n\n![text](33,329,646,403) [Verser av H-.] Dryckesvisa.-"
+}

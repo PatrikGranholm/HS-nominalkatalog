@@ -1,0 +1,16 @@
+{
+ "id": "44-0409",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](823,24,972,101) B. 577.\n\n![text](26,241,384,306) Stockholm\n\n![text](27,354,994,475) Stockholms stads privilegier. Afskr. från 1600-talet. Fol.\n\n![page_number](707,797,883,875) 44 406"
+}

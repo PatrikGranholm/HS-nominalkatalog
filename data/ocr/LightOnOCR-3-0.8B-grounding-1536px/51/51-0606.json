@@ -1,0 +1,16 @@
+{
+ "id": "51-0606",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.47,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![title](18,0,846,550) STOPP 51 Viin-Vö\n\n![text](698,806,868,879) 51 609 LG"
+}

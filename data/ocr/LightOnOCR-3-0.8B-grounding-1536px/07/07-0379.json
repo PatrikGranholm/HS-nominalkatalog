@@ -1,0 +1,16 @@
+{
+ "id": "07-0379",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/379",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](427,79,794,143) Vp 11d:1999/2000:1\n\n![text](170,219,440,280) Cêchov, Anton\n\n![text](168,330,861,397) Tre systrar. Övers.: Lars Kleberg.\n\n![text](170,448,907,565) Duplic. pjäsmanus, Stockholms Stads-teater"
+}

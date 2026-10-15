@@ -1,0 +1,16 @@
+{
+ "id": "04-0500",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](774,61,900,125) A.122.\n\n![title](44,185,522,252) Besvärjelser\n\n![text](42,298,983,531) m.m. Innehåller bl.a. besvärjelse mot råttor och ormar på svenska, bön på latin mot ormar och skorpioner, medel at vinna mz terning, sympatikur mot tandvärk, sympatikur mot ögonvärk .\n\n![list](122,531,962,593)\n- Hs från slutet av 1400-talet.- Liten 8:0."
+}

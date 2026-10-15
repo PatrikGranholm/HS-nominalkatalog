@@ -1,0 +1,16 @@
+{
+ "id": "05-0310",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](61,206,701,287) [B l a n c h e, August Theodor]\n\n![text](79,329,959,401) Se: Jolin, J.C., Vid afskedsfesten... 1863.\n\n![text](716,448,904,514) i: Vt 128"
+}

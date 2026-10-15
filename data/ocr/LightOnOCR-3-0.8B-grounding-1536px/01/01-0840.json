@@ -1,0 +1,16 @@
+{
+ "id": "01-0840",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/840",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](831,61,934,122) M 315\n\n![text](93,106,818,224) Amnéus, Ernst Helmer (1872-1948) grosshandlare, vice konsul\n\n![text](91,274,999,575) En Côte d'Ivoire du sud-ouest a la veille de la souveraineté française. Stockholm 1979. 233 s. Orig. titel: Hos kung Bälle och andra negerhövdingar. Översättning till franskan av Jacques Macau.\n\n![text](90,623,811,687) Xeroxkopia av maskinskrivet manuskript.\n\n![image](465,813,538,940) circular stamp with black center and vertical white stripe"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "38-0439",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](29,242,724,318) R o r e , Cipriano de (1516-1565)\n\n![text](31,366,362,430) 12 kompositioner\n\n![text](94,477,966,541) i: Collectio motettorum ... S. 227."
+}

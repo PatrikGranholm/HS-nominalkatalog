@@ -1,0 +1,16 @@
+{
+ "id": "51-0021",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](48,122,574,181) Wine, Maria (1912-), förf.\n\n![text](46,292,718,354) Manuskript till *Intermezzo*, 2 bl.\n\n![text](110,465,518,521) i: Acc. nr 2002/41:2\n\n![image](451,826,522,944) black circular stamp with vertical white stripe\n\n![text](703,802,874,872) 020 L5"
+}

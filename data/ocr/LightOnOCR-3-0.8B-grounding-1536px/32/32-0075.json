@@ -1,0 +1,16 @@
+{
+ "id": "32-0075",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](840,19,953,103) 0. 6.\n\n![text](27,252,688,320) Murberg, Johan, rektor\n\n![text](27,364,999,488) Om inrättandet af ett läroverk i Stockholm, under namn af Lyceum Gustavo-Adolphianum. Afskrift"
+}
