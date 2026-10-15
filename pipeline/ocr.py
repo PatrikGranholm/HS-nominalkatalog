@@ -41,6 +41,7 @@ class LightOnOCR:
         self.prompt = "grounding" if grounding else ""
         self.max_new_tokens = max_new_tokens
         cuda = torch.cuda.is_available()
+        self.device = torch.cuda.get_device_name(0) if cuda else "cpu"
         if not cuda:
             torch.set_num_threads(int(os.environ.get("OCR_THREADS", os.cpu_count() or 4)))
         self.model = AutoModelForImageTextToText.from_pretrained(
@@ -74,6 +75,7 @@ class LightOnOCR:
 
 class VLLM:
     engine = "vllm"
+    device = "vllm"  # whatever GPU the server runs on
 
     def __init__(self, model_id: str = DEFAULT_MODEL, grounding: bool = False, max_new_tokens: int = 512,
                  base_url: str | None = None):
@@ -102,6 +104,7 @@ class VLLM:
 
 class Tesseract:
     engine = "tesseract"
+    device = "cpu"
 
     def __init__(self, model_id: str = "swe", **_):
         import pytesseract
@@ -198,7 +201,7 @@ def main() -> None:
         secs = time.perf_counter() - t0
         write_json(ocr_path(tag, card), {
             "id": card["id"], "canvas": card["canvas"], "engine": ocr.engine, "model": model_id,
-            "grounding": args.grounding, "seconds": round(secs, 2),
+            "device": ocr.device, "workers": args.workers, "grounding": args.grounding, "seconds": round(secs, 2),
             "image_size": list(image.size), "text": text,
         })
         with lock:
