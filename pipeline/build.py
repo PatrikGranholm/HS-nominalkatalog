@@ -12,10 +12,16 @@ from __future__ import annotations
 
 import argparse
 import os
+import re
 
 from pipeline.kbapi import CACHE, ROOT, load_boxes, load_cards, read_json, write_json
 from pipeline.ocr import load_ocr
 from pipeline.parse import collapse_spaced, parse
+
+# A word split at a line end that the OCR left as "Alm- gren". Not after a digit
+# (open date ranges, "1890- förf."), after an initial ("A- från") or before a
+# conjunction ("Memorial- och").
+SPLIT_RE = re.compile(r"([^\W\d_]{2,})- +(?!(?:och|eller|samt|o\.)(?!\w))([a-zåäöéü]\w*)")
 
 OUT = ROOT / "web" / "public"
 DEFAULT_TAG = "LightOnOCR-3-0.8B-grounding-1536px"
@@ -47,8 +53,17 @@ def search_doc(rec: dict) -> dict:
         "s": rec.get("surname") or "",
         "d": rec.get("dates") or "",
         "m": " ; ".join(rec.get("shelfmarks") or []),
-        "t": collapse_spaced(rec.get("text") or ""),
+        "t": search_text(rec.get("text") or ""),
     }
+
+
+def search_text(text: str) -> str:
+    """Card text for the search index, with the joined form of words split at a
+    line end appended ("Alm- gren" also gives "Almgren"). The card itself keeps
+    the text as read; a wrong join only adds a word nobody searches for."""
+    text = collapse_spaced(text)
+    joined = [a + b for a, b in SPLIT_RE.findall(text)]
+    return text + ("\n" + " ".join(joined) if joined else "")
 
 
 def xywh(block: list, width: int, height: int) -> str | None:
