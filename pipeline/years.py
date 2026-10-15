@@ -9,7 +9,8 @@ written. Recognised:
   spelåret 1979/80        a season
   1700-talet, 1400-t.     a century: 1700-1799
 
-Skipped: accession numbers ("acc. 1972/16", "1949/31" on its own line is
+Skipped: life dates of other persons named in the text ("Wuolijoki, Hella
+(1886-1954)"), accession numbers ("acc. 1972/16", "1949/31" on its own line is
 also an accession), and numbers after "nr", "N:o", "s.", "fol.", "pag."
 or "MfH" or a shelfmark's letters ("* D. 1024."), or before "brev", "bl.", "st.", "sidor" etc., which are counts or
 page numbers ("1635 brev från 347 brevskrivare").
@@ -37,6 +38,11 @@ NOT_YEAR_AFTER = re.compile(r"^\s*(?:brev|bl\b|blad|st\b|sidor|s\.|sid|ex\b|exem
                             r"nummer|nr|fotografier|bilder|handskrifter|pag|"
                             # amounts and anniversaries: "1200 kr", "1000 daler", "1100-årsminnet"
                             r"kr\b|kronor|riksdaler|rdr|rd\b|daler|dal\b|mark\b|skilling|varieteter|-års)", re.I)
+# Life dates of a person named in the text, in the catalogue's form "Surname,
+# Forenames (dates)": "Wuolijoki, Hella (1886-1954)", "Lindblom, Carl Axel (1856- )".
+# A title's dates in parentheses ("Handlingar (1661-63)") are not in that form.
+LIFE_DATES_RE = re.compile(r"([A-ZÅÄÖ][\w'-]{1,30},\s*[A-ZÅÄÖ][^()\n]{0,50}?)\s*"
+                           r"\(\s*(?:f\.|d\.|född|död)?\s*\d{4}\s*(?:[-–]\s*(?:\d{2,4})?)?\s*\)")
 ACCESSION_RE = re.compile(r"(?:\bacc\.?\s*|^\s*)\d{4}\s*/\s*\d+\s*[.,]?\s*$", re.I | re.M)
 
 
@@ -49,7 +55,7 @@ def full_end(start: int, end: str) -> int:
 
 def years(text: str) -> list[list[int]]:
     """Merged [start, end] intervals of the years mentioned in text."""
-    text = ACCESSION_RE.sub(" ", text)
+    text = LIFE_DATES_RE.sub(lambda m: m[1] + " " * (len(m[0]) - len(m[1])), ACCESSION_RE.sub(" ", text))
     spans: list[list[int]] = []
     taken = [False] * len(text)
 

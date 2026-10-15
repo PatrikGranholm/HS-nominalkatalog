@@ -27,3 +27,6 @@ def test_not_years():
     assert years("15 Mars 1808. 4:o.Orig. D. 1034, 1035.") == [[1808, 1808]]
     assert years("= s. 835-1071 i En blå bok, den fullständiga.") == []
     assert years("Dagbok 1718-1726, pp. 1002-1044") == [[1718, 1726]]
+    assert years("&\nWuolijoki, Hella (1886-1954)\nPäshäfte Dramaten spelåret 1996/97") == [[1996, 1997]]
+    assert years("Lindblom, Carl Axel (1856- ) Några minnen 1873-1913") == [[1873, 1913]]
+    assert years("Handlingar (1661-63) rörande Uppsala") == [[1661, 1663]]
