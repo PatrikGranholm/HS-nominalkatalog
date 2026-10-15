@@ -152,3 +152,23 @@ def test_number_stamp_dropped():
     assert parse("Tegnér\n\nSe: Lund.\n\nLbO Lb")["text"] == "Tegnér\nSe: Lund."
     # a short number pair elsewhere on the card is kept
     assert parse("![header](800,20,960,90) 12 345\n\n![text](30,240,500,300) Zeller")["shelfmarks"] == ["12 345"]
+
+
+def test_latex_from_ocr():
+    from pipeline.parse import latex_to_text
+    assert latex_to_text('198: fol. $2^r$-$118^r$ (pos.)') == "198: fol. 2ʳ-118ʳ (pos.)"
+    assert latex_to_text("$^{\\times}$D. 772.") == "*D. 772."
+    assert latex_to_text("$\\times A. 712.$") == "* A. 712."
+    assert latex_to_text("$^xA. 728.$") == "*A. 728."
+    assert latex_to_text("$\\text{D. 570.}$") == "D. 570."
+    assert latex_to_text("$^{\\text{D.}}$ 12") == "D. 12"
+    assert latex_to_text("$\\mathcal{L}$ Aakjaer") == "L Aakjaer"
+    assert latex_to_text("2 $\\frac{1}{2}$ ark") == "2 ½ ark"
+    assert latex_to_text("$\\text{ELb} \\quad \\text{Eb}$") == "ELb   Eb"
+    assert latex_to_text("Brev 1788. Kostar $5") == "Brev 1788. Kostar $5"
+    assert latex_to_text("i: Vs. 31\\. \\[L]\\") == "i: Vs. 31. [L]"
+
+
+def test_stamp_in_latex_dropped():
+    raw = "![title](29,247,340,312) Stenstil\n\n![text](700,800,870,880) $\\text{43 87}$"
+    assert [b["text"] for b in parse(raw)["blocks"]] == ["Stenstil"]

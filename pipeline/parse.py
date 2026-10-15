@@ -45,12 +45,16 @@ NON_TEXT = {"image", "figure", "picture", "chart", "photo", "logo", "stamp"}
 # bottom, right of the punch hole. LightOnOCR reads it as its own block, often
 # with upside-down digits taken for letters ("891 44", "LbO Lb").
 STAMP_RE = re.compile(r"[\dLbOoSsZzlIEƐhq]{2,3} [\dLbOoSsZzlIEƐhq]{2,3}")
+# With a position the test can be looser: in that corner, two or three short
+# groups of any letters, digits or currency signs ("90€ 87", "• 250 εγ",
+# "52 212 25") and no punctuation, which real text there has ("1958/41.").
+STAMP_AT_RE = re.compile(r"[•·]?\s*[\w€£]{1,3}(?: [\w€£]{1,3}){1,2}")
 
 
 def is_stamp(box: list[int] | None, text: str) -> bool:
-    if not STAMP_RE.fullmatch(text):
-        return False
-    return box is None or (box[0] >= 600 and box[1] >= 750)
+    if box is None:
+        return bool(STAMP_RE.fullmatch(text))
+    return box[0] >= 600 and box[1] >= 750 and bool(STAMP_AT_RE.fullmatch(text))
 DASHES = str.maketrans({"–": "-", "—": "-", "’": "'", "´": "'", "‘": "'"})
 
 
@@ -87,8 +91,56 @@ def split_blocks(raw: str) -> list[dict]:
     return blocks
 
 
+# LightOnOCR writes raised or unusual characters as LaTeX maths: folio
+# references "fol. $2^r$-$118^r$", the raised x before shelfmarks
+# "$^{\\times}$D. 772.", or plain text wrapped in "$\\text{D. 570.}$".
+SUPERSCRIPT = dict(zip("abcdefghijklmnoprstuvwxyz0123456789",
+                       "ᵃᵇᶜᵈᵉᶠᵍʰⁱʲᵏˡᵐⁿᵒᵖʳˢᵗᵘᵛʷˣʸᶻ⁰¹²³⁴⁵⁶⁷⁸⁹"))
+LATEX_SYMBOLS = {
+    "quad": " ", "qquad": " ", "bullet": "•", "sim": "~", "prime": "′", "dagger": "†", "checkmark": "✓",
+    "ell": "l", "leq": "≤", "in": "∈", "uparrow": "↑", "vee": "∨", "sum": "∑",
+    "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ", "Delta": "Δ", "varepsilon": "ε", "eta": "η",
+    "iota": "ι", "lambda": "λ", "nu": "ν", "pi": "π", "varphi": "φ", "chi": "χ",
+}
+FRACTIONS = {("1", "2"): "½", ("1", "4"): "¼", ("3", "4"): "¾", ("1", "3"): "⅓", ("2", "3"): "⅔"}
+MATH_RE = re.compile(r"\$([^$\n]{1,80})\$")
+WRAPPER_RE = re.compile(r"\\(?:text|textbf|textit|math[a-z]*|underline|overline|boxed|bar|dot|tilde|check|acute)"
+                        r"\s*\{([^{}]*)\}")
+
+
+def superscript(s: str) -> str:
+    return "".join(SUPERSCRIPT[c] for c in s) if s and all(c in SUPERSCRIPT for c in s) else s
+
+
+def latex_to_text(text: str) -> str:
+    """Plain text for the LaTeX maths LightOnOCR sometimes emits."""
+    if "$" not in text and "\\" not in text:
+        return text
+
+    def convert(m: re.Match) -> str:
+        s = m.group(1)
+        for _ in range(3):  # nested wrappers: "^{\\text{D.}}"
+            s = WRAPPER_RE.sub(r"\1", s)
+        s = re.sub(r"\\frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}",
+                   lambda f: FRACTIONS.get((f[1].strip(), f[2].strip()), f"{f[1]}/{f[2]}"), s)
+        s = re.sub(r"\\sqrt\s*\{([^{}]*)\}", r"√\1", s)
+        # the catalogue's raised x before shelfmarks, written like the OCR's plain "*"
+        s = re.sub(r"\^\{?\s*(?:\\times|x)\s*\}?|\\times", "*", s)
+        s = re.sub(r"\^\{([^{}]*)\}|\^(\w)", lambda u: superscript((u[1] or u[2]).strip()), s)
+        s = re.sub(r"_\{([^{}]*)\}|_(\w)", lambda u: u[1] or u[2], s)
+        s = re.sub(r"\\(begin|end)\s*\{[^{}]*\}", "", s)
+        s = re.sub(r"\\([A-Za-z]+)", lambda c: LATEX_SYMBOLS.get(c[1], ""), s)
+        return s.replace("{", "").replace("}", "")
+
+    text = MATH_RE.sub(convert, text)
+    if "\\" in text:
+        text = re.sub(r"\\(?![A-Za-z])", "", text)  # Markdown escapes "\." "\[" and stray backslashes
+        text = convert(re.match(r"(.*)", text, re.S))
+    return text
+
+
 def clean(text: str) -> str:
-    text = MD_RE.sub("", text)
+    text = MD_RE.sub("", latex_to_text(text))
     return "\n".join(" ".join(ln.split()) for ln in text.splitlines()).strip()
 
 
@@ -113,7 +165,7 @@ def is_corner_shelfmark(b: dict) -> bool:
 def fold(s: str) -> str:
     """Lower-case, diacritic-folded key (keeps å/ä/ö distinct as in Swedish)."""
     s = s.lower().replace("æ", "ä").replace("ø", "ö").replace("œ", "oe")
-    s = unicodedata.normalize("NFD", s)
+    s = unicodedata.normalize("NFKD", s)  # NFKD also turns "2ʳ" into "2r"
     s = "".join(c for c in s if not unicodedata.combining(c) or c in "̊̈")
     return unicodedata.normalize("NFC", s)
 
