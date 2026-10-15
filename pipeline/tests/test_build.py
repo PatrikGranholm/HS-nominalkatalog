@@ -11,3 +11,22 @@ def test_real_hyphens_not_joined():
     assert search_text("Memorial- och skrivböcker (1890- banktjänsteman)") == \
         "Memorial- och skrivböcker (1890- banktjänsteman)"
     assert search_text("Brev från A- från Lund") == "Brev från A- från Lund"
+
+
+def test_manuscript_headings_are_works():
+    from pipeline.names import heading_kind
+    per = [["PER", "Codex Borghese", 0.99]]
+    assert heading_kind({"heading": "Codex Borghese."}, per) == "work"
+    assert heading_kind({"heading": "Nordenskiöld, Codex", "forenames": "Codex"}, per) == "work"
+    assert heading_kind({"heading": "[Birgitta], Vita"}, per) == "work"
+    assert heading_kind({"heading": "Liberg, Carl (1800-1870)", "forenames": "Carl"}, per) == "person"
+    assert heading_kind({"heading": "Historiska föreningen"}, [["ORG", "Historiska föreningen", 0.9]]) == "org"
+
+
+def test_stray_space_joined_when_word_known():
+    from collections import Counter
+    from pipeline.build import split_words
+    vocab = Counter({"lincopense": 5, "anckarsvärd": 3})
+    assert split_words("Missale Lin copense", vocab) == ["Lincopense"]
+    assert split_words("Anckarsvär d, Michael", vocab) == ["Anckarsvärd"]
+    assert split_words("brev och anteckningar", vocab) == []

@@ -12,6 +12,13 @@ from __future__ import annotations
 
 import re
 
+# Headings naming a manuscript or work by its kind: "Codex Borghese",
+# "Missale Lincopense", "Nordenskiöld, Codex". NER takes "Codex Borghese" for a
+# person ("Carl Borghese"), so these words decide the type before NER does.
+WORK_WORDS = ("codex|kodex|missale|breviarium|antiphonarium|psalterium|graduale|evangeliarium|liber|"
+              "chronica|chronicon|annales|historia|bönbok|bibel|bibeln|lagbok|vita")
+WORK_RE = re.compile(rf"^[\[\"'\s]*(?:{WORK_WORDS})\b|^[^,]*,\s*(?:{WORK_WORDS})\b|^\S*-[ck]odex\b", re.I)
+
 # Words that end up glued to a name at a line or field boundary.
 TRAILING = re.compile(r"\s+(?:Se|Jfr|i|och|o\.)$")
 # Capitalised catalogue words NER takes for names.
@@ -27,6 +34,8 @@ def body_text(p: dict) -> str:
 
 def heading_kind(rec: dict, head: list | None) -> str:
     """'person', 'place', 'org', 'work' (a title: "Codex Aureus", "Iliaden") or 'other'."""
+    if WORK_RE.search(rec.get("heading") or ""):
+        return "work"
     labels = [e[0] for e in head or []]
     catalogue_form = bool(rec.get("forenames") or rec.get("dates"))
     if catalogue_form and ("PER" in labels or not labels):

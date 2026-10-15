@@ -19,7 +19,9 @@ from pipeline.kbapi import CACHE, ROOT, load_boxes, load_cards, read_json, write
 from pipeline.names import heading_kind, mentioned_names
 from pipeline.ner import load_ner
 from pipeline.ocr import load_ocr
-from pipeline.parse import collapse_spaced, parse
+from pipeline.parse import collapse_spaced, fold, parse
+
+WORD_RE = re.compile(r"[^\W\d_]+")
 
 # A word split at a line end that the OCR left as "Alm- gren". Not after a digit
 # (open date ranges, "1890- förf."), after an initial ("A- från") or before a
@@ -31,21 +33,26 @@ DEFAULT_TAG = "LightOnOCR-3-0.8B-grounding-1536px"
 DEFAULT_BASE = os.environ.get("SITE_URL", "https://patrikgranholm.github.io/HS-nominalkatalog")
 
 
-def catalogue_forenames(tag: str) -> set[str]:
-    """Words the catalogue's own headings use mostly as forenames, e.g. "Carl",
-    "Nils". "Gustaf, prins af Vasa" makes "Gustaf" a surname once, so this
-    counts uses rather than excluding every word ever seen as a surname. Used
-    to drop lone forenames from the mentioned names."""
-    fore, sur = Counter(), Counter()
+def catalogue_stats(tag: str) -> tuple[set[str], Counter]:
+    """Two things learnt from the whole catalogue:
+
+    - Forenames: words the headings use mostly as forenames, e.g. "Carl",
+      "Nils". "Gustaf, prins af Vasa" makes "Gustaf" a surname once, so this
+      counts uses rather than excluding every word ever seen as a surname.
+      Used to drop lone forenames from the mentioned names.
+    - Vocabulary: how often each (folded) word occurs, used to rejoin words
+      split by a stray space ("Lin copense", see split_words)."""
+    fore, sur, vocab = Counter(), Counter(), Counter()
     for box in load_boxes():
         for card in load_cards(box["box"]):
             ocr = load_ocr(tag, card)
             if ocr:
                 p = parse(ocr["text"])
+                vocab.update(fold(w) for w in WORD_RE.findall(collapse_spaced(p["text"])))
                 fore.update(w for w in re.findall(r"\w+", p["forenames"] or "") if w[:1].isupper())
                 if p["forenames"]:
                     sur[p["surname"] or ""] += 1
-    return {w for w, n in fore.items() if n > sur[w]}
+    return {w for w, n in fore.items() if n > sur[w]}, vocab
 
 
 def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames: set[str] = frozenset()) -> dict:
@@ -68,25 +75,44 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
     return rec
 
 
-def search_doc(rec: dict) -> dict:
+def split_words(text: str, vocab: Counter) -> list[str]:
+    """Words split in two by a stray space, from the typewriter ("Missale Lin
+    copense") or the OCR ("Anckarsvär d"), joined back: two neighbours whose
+    joined form occurs at least twice elsewhere in the catalogue, the second
+    starting in lower case."""
+    words = re.findall(r"\S+", text)
+    out = []
+    for a, b in zip(words, words[1:]):
+        b = b.rstrip(".,;:")
+        if WORD_RE.fullmatch(a) and WORD_RE.fullmatch(b) and b[:1].islower():
+            joined = a + b
+            if len(joined) >= 6 and vocab[fold(joined)] >= 2:
+                out.append(joined)
+    return out
+
+
+def search_doc(rec: dict, vocab: Counter = Counter()) -> dict:
+    heading = collapse_spaced(rec.get("heading") or "")
+    joined = split_words(heading, vocab)
     return {
         "id": rec["id"],
-        "h": rec.get("heading") or "",
+        "h": heading + ("\n" + " ".join(joined) if joined else ""),
         "s": rec.get("surname") or "",
         "d": rec.get("dates") or "",
         "m": " ; ".join(rec.get("shelfmarks") or []),
         "k": rec.get("kind") or "",
         "n": " ; ".join(rec.get("mentions") or []),
-        "t": search_text(rec.get("text") or ""),
+        "t": search_text(rec.get("text") or "", vocab),
     }
 
 
-def search_text(text: str) -> str:
+def search_text(text: str, vocab: Counter = Counter()) -> str:
     """Card text for the search index, with the joined form of words split at a
-    line end appended ("Alm- gren" also gives "Almgren"). The card itself keeps
-    the text as read; a wrong join only adds a word nobody searches for."""
+    line end ("Alm- gren" also gives "Almgren") or by a stray space ("Lin
+    copense") appended. The card itself keeps the text as read; a wrong join
+    only adds a word nobody searches for."""
     text = collapse_spaced(text)
-    joined = [a + b for a, b in SPLIT_RE.findall(text)]
+    joined = [a + b for a, b in SPLIT_RE.findall(text)] + split_words(text, vocab)
     return text + ("\n" + " ".join(joined) if joined else "")
 
 
@@ -139,7 +165,7 @@ def main() -> None:
     base = args.base_url.rstrip("/")
 
     boxes_out, search, collection_items = [], [], []
-    forenames = catalogue_forenames(args.tag)
+    forenames, vocab = catalogue_stats(args.tag)
     for box in load_boxes():
         nn = f"{box['box']:02d}"
         ner = load_ner(args.tag, box["box"])
@@ -148,7 +174,7 @@ def main() -> None:
         boxes_out.append({k: box[k] for k in ("box", "range", "title", "dark_id", "manifest", "digitalt", "libris", "license")}
                          | {"cards": len(records), "ocr": n_ocr})
         write_json(OUT / "data" / "cards" / f"{nn}.json", records, indent=None)
-        search += [search_doc(r) for r in records if r["ocr"] and not r.get("guide")]
+        search += [search_doc(r, vocab) for r in records if r["ocr"] and not r.get("guide")]
 
         if n_ocr:
             kb_manifest = read_json(CACHE / "manifests" / f"{box['dark_id']}.json")
