@@ -17,6 +17,11 @@
         <label class="visually-hidden" for="q">Sök i katalogkorten</label>
         <input id="q" name="q" type="search" autocomplete="off" spellcheck="false"
                placeholder="Sök namn, årtal, signum (t.ex. Abell, 1605, L 147:1)" />
+        <select id="field-filter" aria-label="Sök i">
+          <option value="">Allt</option>
+          <option value="person">Person</option>
+          <option value="signum">Signum</option>
+        </select>
         <select id="box-filter" aria-label="Begränsa till låda">
           <option value="">Alla lådor</option>
         </select>

@@ -19,7 +19,7 @@ const tokenize = (s: string) => s.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
 export function buildIndex(docs: SearchDoc[]): MiniSearch<SearchDoc> {
   const ms = new MiniSearch<SearchDoc>({
     fields: ["h", "s", "d", "m", "t"],
-    storeFields: ["id"],
+    storeFields: ["id", "m"],
     tokenize,
     processTerm: (t) => fold(t) || null,
     searchOptions: {
@@ -33,9 +33,28 @@ export function buildIndex(docs: SearchDoc[]): MiniSearch<SearchDoc> {
   return ms;
 }
 
-export function search(ms: MiniSearch<SearchDoc>, q: string, box?: number): SearchResult[] {
-  const filter = box ? (r: SearchResult) => r.id.startsWith(String(box).padStart(2, "0") + "-") : undefined;
-  return ms.search(q, { filter });
+export type Field = "" | "person" | "signum";
+
+/** Letters and digits only, folded: "L 147:1" -> "l1471". */
+const compact = (s: string) => fold(s).replace(/[^\p{L}\p{N}]+/gu, "");
+
+export function search(ms: MiniSearch<SearchDoc>, q: string, box?: number, field: Field = ""): SearchResult[] {
+  const prefix = box ? String(box).padStart(2, "0") + "-" : null;
+  const inBox = (r: SearchResult) => !prefix || r.id.startsWith(prefix);
+  if (field === "person") {
+    // The heading: name, life dates and title, not names mentioned in the description.
+    return ms.search(q, { fields: ["h", "s", "d"], filter: inBox });
+  }
+  if (field === "signum") {
+    // Shelfmarks must contain the query as typed, ignoring spaces and punctuation,
+    // so "L 147:1" finds "L 147:1" and "L 147:12" but not "L 1:147".
+    const want = compact(q);
+    return ms.search(q, {
+      fields: ["m"], fuzzy: false,
+      filter: (r) => inBox(r) && String(r.m).split(" ; ").some((m) => compact(m).includes(want)),
+    });
+  }
+  return ms.search(q, { filter: inBox });
 }
 
 /** Query terms (folded) for highlighting. */

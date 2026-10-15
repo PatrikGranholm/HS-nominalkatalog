@@ -1,7 +1,7 @@
 import "./style.css";
 import type MiniSearch from "minisearch";
 import { type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
-import { buildIndex, fold, queryTerms, search } from "./search";
+import { buildIndex, fold, queryTerms, search, type Field } from "./search";
 import { CardViewer } from "./viewer";
 
 const PAGE = 60;
@@ -11,6 +11,7 @@ const cardEl = $<HTMLElement>("#card-view");
 const mainEl = $<HTMLElement>("#main");
 const qInput = $<HTMLInputElement>("#q");
 const boxSelect = $<HTMLSelectElement>("#box-filter");
+const fieldSelect = $<HTMLSelectElement>("#field-filter");
 
 let boxes: Box[] = [];
 let index: MiniSearch<SearchDoc> | null = null;
@@ -55,6 +56,7 @@ const cardTitle = (c: Card) => c.heading || (c.ocr ? "(ingen text)" : "(ej trans
 
 interface Route {
   q: string;
+  field: Field;
   box: number | null;
   card: string | null;
   page: number;
@@ -65,6 +67,7 @@ function parseHash(): Route {
   const box = Number(p.get("låda") ?? p.get("lada"));
   return {
     q: p.get("q") ?? "",
+    field: (["person", "signum"].includes(p.get("fält") ?? "") ? p.get("fält") : "") as Field,
     box: Number.isFinite(box) && box > 0 ? box : null,
     card: p.get("kort"),
     page: Math.max(1, Number(p.get("sida")) || 1),
@@ -74,6 +77,7 @@ function parseHash(): Route {
 function hashFor(r: Partial<Route>): string {
   const p = new URLSearchParams();
   if (r.q) p.set("q", r.q);
+  if (r.q && r.field) p.set("fält", r.field);
   if (r.box) p.set("låda", String(r.box));
   if (r.page && r.page > 1) p.set("sida", String(r.page));
   if (r.card) p.set("kort", r.card);
@@ -139,7 +143,7 @@ async function cardsFor(ids: string[]): Promise<Card[]> {
 let renderedList = "";
 
 async function renderList(r: Route): Promise<void> {
-  const key = JSON.stringify([r.q, r.box, r.page]);
+  const key = JSON.stringify([r.q, r.field, r.box, r.page]);
   if (key === renderedList) {
     for (const a of resultsEl.querySelectorAll<HTMLAnchorElement>("a.result")) {
       a.classList.toggle("current", a.dataset.id === r.card);
@@ -155,12 +159,12 @@ async function renderList(r: Route): Promise<void> {
       resultsEl.innerHTML = `<p class="status">Laddar sökindex…</p>`;
       return;
     }
-    const hits = search(index, r.q, r.box ?? undefined);
+    const hits = search(index, r.q, r.box ?? undefined, r.field);
     const slice = hits.slice((r.page - 1) * PAGE, r.page * PAGE).map((h) => h.id as string);
     const cards = await cardsFor(slice);
     if (renderedList !== key) return;
     resultsEl.innerHTML = `
-      <p class="status">${hits.length.toLocaleString("sv")} träffar för <strong>${esc(r.q)}</strong>${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
+      <p class="status">${hits.length.toLocaleString("sv")} träffar för <strong>${esc(r.q)}</strong>${r.field ? ` i ${r.field === "person" ? "person" : "signum"}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
       ${hits.length ? `<ol class="result-list">${cards.map((c) => resultItem(c, r, terms)).join("")}</ol>` : `<p class="empty">Inga träffar. Prova en kortare sökning eller kontrollera stavningen – OCR-texten kan avvika från kortet.</p>`}
       ${pager(r, hits.length)}`;
   } else if (r.box) {
@@ -259,6 +263,7 @@ async function route(): Promise<void> {
   const r = parseHash();
   if (document.activeElement !== qInput) qInput.value = r.q;
   boxSelect.value = r.box ? String(r.box) : "";
+  fieldSelect.value = r.field;
   document.title = r.card
     ? `Kort ${r.card} – Handskriftssamlingens kortkatalog`
     : r.q
@@ -272,7 +277,11 @@ async function route(): Promise<void> {
 let typing: number | undefined;
 function submit(replace: boolean): void {
   const r = parseHash();
-  const h = hashFor({ q: qInput.value.trim(), box: boxSelect.value ? Number(boxSelect.value) : null });
+  const h = hashFor({
+    q: qInput.value.trim(),
+    field: fieldSelect.value as Field,
+    box: boxSelect.value ? Number(boxSelect.value) : null,
+  });
   if (replace && r.q) history.replaceState(null, "", h);
   else history.pushState(null, "", h);
   void route();
@@ -288,6 +297,7 @@ qInput.addEventListener("input", () => {
   typing = window.setTimeout(() => submit(true), 250);
 });
 boxSelect.addEventListener("change", () => submit(false));
+fieldSelect.addEventListener("change", () => submit(false));
 window.addEventListener("hashchange", () => void route());
 document.addEventListener("keydown", (e) => {
   if (!parseHash().card || e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
