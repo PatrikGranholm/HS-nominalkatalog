@@ -132,6 +132,24 @@ mark {
   max-width: 13rem;
 }
 
+.fuzzy-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.search .fuzzy-toggle input {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--accent);
+}
+
 .search input:focus-visible,
 .search select:focus-visible {
   outline: 2px solid var(--accent);

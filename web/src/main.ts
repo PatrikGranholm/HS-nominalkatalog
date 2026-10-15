@@ -12,6 +12,7 @@ const mainEl = $<HTMLElement>("#main");
 const qInput = $<HTMLInputElement>("#q");
 const boxSelect = $<HTMLSelectElement>("#box-filter");
 const fieldSelect = $<HTMLSelectElement>("#field-filter");
+const fuzzyBox = $<HTMLInputElement>("#fuzzy");
 
 let boxes: Box[] = [];
 let index: MiniSearch<SearchDoc> | null = null;
@@ -57,6 +58,7 @@ const cardTitle = (c: Card) => c.heading || (c.ocr ? "(ingen text)" : "(ej trans
 interface Route {
   q: string;
   field: Field;
+  exact: boolean; // no near spellings
   box: number | null;
   card: string | null;
   page: number;
@@ -67,6 +69,7 @@ function parseHash(): Route {
   const box = Number(p.get("låda") ?? p.get("lada"));
   return {
     q: p.get("q") ?? "",
+    exact: p.get("exakt") === "1",
     field: (["person", "plats", "signum"].includes(p.get("fält") ?? "") ? p.get("fält") : "") as Field,
     box: Number.isFinite(box) && box > 0 ? box : null,
     card: p.get("kort"),
@@ -78,6 +81,7 @@ function hashFor(r: Partial<Route>): string {
   const p = new URLSearchParams();
   if (r.q) p.set("q", r.q);
   if (r.field) p.set("fält", r.field);
+  if (r.exact) p.set("exakt", "1");
   if (r.box) p.set("låda", String(r.box));
   if (r.page && r.page > 1) p.set("sida", String(r.page));
   if (r.card) p.set("kort", r.card);
@@ -146,7 +150,7 @@ async function cardsFor(ids: string[]): Promise<Card[]> {
 let renderedList = "";
 
 async function renderList(r: Route): Promise<void> {
-  const key = JSON.stringify([r.q, r.field, r.box, r.page]);
+  const key = JSON.stringify([r.q, r.field, r.exact, r.box, r.page]);
   if (key === renderedList) {
     for (const a of resultsEl.querySelectorAll<HTMLAnchorElement>("a.result")) {
       a.classList.toggle("current", a.dataset.id === r.card);
@@ -162,7 +166,7 @@ async function renderList(r: Route): Promise<void> {
       resultsEl.innerHTML = `<p class="status">Laddar sökindex…</p>`;
       return;
     }
-    const hits = search(index, r.q, r.box ?? undefined, r.field);
+    const hits = search(index, r.q, r.box ?? undefined, r.field, !r.exact);
     const slice = hits.slice((r.page - 1) * PAGE, r.page * PAGE).map((h) => h.id as string);
     const cards = await cardsFor(slice);
     if (renderedList !== key) return;
@@ -273,6 +277,7 @@ async function route(): Promise<void> {
   if (document.activeElement !== qInput) qInput.value = r.q;
   boxSelect.value = r.box ? String(r.box) : "";
   fieldSelect.value = r.field;
+  fuzzyBox.checked = !r.exact;
   document.title = r.card
     ? `Kort ${r.card} – Handskriftssamlingens kortkatalog`
     : r.q
@@ -289,6 +294,7 @@ function submit(replace: boolean): void {
   const h = hashFor({
     q: qInput.value.trim(),
     field: fieldSelect.value as Field,
+    exact: !fuzzyBox.checked,
     box: boxSelect.value ? Number(boxSelect.value) : null,
   });
   if (replace && r.q) history.replaceState(null, "", h);
@@ -307,6 +313,7 @@ qInput.addEventListener("input", () => {
 });
 boxSelect.addEventListener("change", () => submit(false));
 fieldSelect.addEventListener("change", () => submit(false));
+fuzzyBox.addEventListener("change", () => submit(false));
 window.addEventListener("hashchange", () => void route());
 document.addEventListener("keydown", (e) => {
   if (!parseHash().card || e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;

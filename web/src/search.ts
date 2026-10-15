@@ -43,10 +43,11 @@ type Pass = { fields?: string[]; keep?: (r: SearchResult) => boolean };
 /** Run the passes in order, first all with exact spellings (and prefixes), then
  * all again allowing near spellings, so "Moberg" lists Moberg before Boberg.
  * Each card appears once, at its first and best place. */
-function tiered(ms: MiniSearch<SearchDoc>, q: string, passes: Pass[], inBox: (r: SearchResult) => boolean): SearchResult[] {
+function tiered(ms: MiniSearch<SearchDoc>, q: string, passes: Pass[], inBox: (r: SearchResult) => boolean,
+                withFuzzy: boolean): SearchResult[] {
   const seen = new Set<string>();
   const out: SearchResult[] = [];
-  for (const fuzzy of [false, undefined])
+  for (const fuzzy of withFuzzy ? [false, undefined] : [false])
     for (const { fields, keep } of passes)
       for (const r of ms.search(q, {
         ...(fields ? { fields } : {}),
@@ -59,16 +60,17 @@ function tiered(ms: MiniSearch<SearchDoc>, q: string, passes: Pass[], inBox: (r:
   return out;
 }
 
-export function search(ms: MiniSearch<SearchDoc>, q: string, box?: number, field: Field = ""): SearchResult[] {
+/** fuzzy=false: exact spellings and prefixes only. */
+export function search(ms: MiniSearch<SearchDoc>, q: string, box?: number, field: Field = "", fuzzy = true): SearchResult[] {
   const prefix = box ? String(box).padStart(2, "0") + "-" : null;
   const inBox = (r: SearchResult) => !prefix || r.id.startsWith(prefix);
   if (field === "person") {
     // Cards about the person (a person heading), then cards where NER found the
     // name in the description or references.
-    return tiered(ms, q, [{ fields: ["h", "s", "d"], keep: (r) => r.k === "person" }, { fields: ["n"] }], inBox);
+    return tiered(ms, q, [{ fields: ["h", "s", "d"], keep: (r) => r.k === "person" }, { fields: ["n"] }], inBox, fuzzy);
   }
   if (field === "plats") {
-    return tiered(ms, q, [{ fields: ["h"], keep: (r) => r.k === "place" }], inBox);
+    return tiered(ms, q, [{ fields: ["h"], keep: (r) => r.k === "place" }], inBox, fuzzy);
   }
   if (field === "signum") {
     // Shelfmarks must contain the query as typed, ignoring spaces and punctuation,
@@ -79,7 +81,7 @@ export function search(ms: MiniSearch<SearchDoc>, q: string, box?: number, field
       filter: (r) => inBox(r) && String(r.m).split(" ; ").some((m) => compact(m).includes(want)),
     });
   }
-  return tiered(ms, q, [{}], inBox);
+  return tiered(ms, q, [{}], inBox, fuzzy);
 }
 
 /** Query terms (folded) for highlighting. */
