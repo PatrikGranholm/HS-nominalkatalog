@@ -1,0 +1,88 @@
+"""Years the material on a card is from, for filtering by period.
+
+Taken from the description and "Se:" references, not the heading: life
+dates "(1790-1855)" say when a person lived, not when the material was
+written. Recognised:
+
+  1758                    one year
+  1661-63, 1685-1730      a range (short end filled in from the start)
+  spelåret 1979/80        a season
+  1700-talet, 1400-t.     a century: 1700-1799
+
+Skipped: accession numbers ("acc. 1972/16", "1949/31" on its own line is
+also an accession), and numbers after "nr", "N:o", "s.", "fol.", "pag."
+or "MfH" or a shelfmark's letters ("* D. 1024."), or before "brev", "bl.", "st.", "sidor" etc., which are counts or
+page numbers ("1635 brev från 347 brevskrivare").
+"""
+
+from __future__ import annotations
+
+import re
+
+FIRST, LAST = 1000, 2029
+CENTURY_RE = re.compile(r"\b(1[0-9]|20)00\s*-\s*t(?:alet|alets|\.)")
+RANGE_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\s*[-–]\s*(\d{2,4})\b(?!\s*[-–]\s*t)")
+SEASON_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\s*/\s*(\d{2})\b")
+YEAR_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\b")
+# what may stand before a number that is not a year
+NOT_YEAR_BEFORE = re.compile(r"(?:\b(?:nr|n:o|no|s|fol|pag|pp|sid|acc|MfH|vol|bl)\.?\s*|[:/]"
+                             r"|(?<!\d)\d{1,3}\s*[-–]\s*)$", re.I)  # last: end of a page range "s. 835-1071"
+# a shelfmark's letters right before the number: "* D. 1024.", "A. 148", "Vs. 1024",
+# "D 1020 c" (capitals only when there is no full stop).
+# One or two letters only, so "Dat. 1758" and "Dec. 1630" stay years.
+SHELF_BEFORE = re.compile(r"(?:^|[^\w])\*?\s*(?:[A-ZÅÄÖ][a-zåäö]?\.|[A-ZÅÄÖ]{1,2})\s*"
+                          r"(?:\d+\s?[a-z]?\s?,\s?)*$")  # also the later numbers in "D. 1034, 1035"
+# what may follow a number that counts things ("1635 brev", "1200 bl.")
+NOT_YEAR_AFTER = re.compile(r"^\s*(?:brev|bl\b|blad|st\b|sidor|s\.|sid|ex\b|exemplar|vol|volymer|ark|kort|"
+                            r"nummer|nr|fotografier|bilder|handskrifter|pag|"
+                            # amounts and anniversaries: "1200 kr", "1000 daler", "1100-årsminnet"
+                            r"kr\b|kronor|riksdaler|rdr|rd\b|daler|dal\b|mark\b|skilling|varieteter|-års)", re.I)
+ACCESSION_RE = re.compile(r"(?:\bacc\.?\s*|^\s*)\d{4}\s*/\s*\d+\s*[.,]?\s*$", re.I | re.M)
+
+
+def full_end(start: int, end: str) -> int:
+    """'1661-63' -> 1663, '1698-1702' -> 1702."""
+    if len(end) >= 4:
+        return int(end)
+    return int(str(start)[: 4 - len(end)] + end)
+
+
+def years(text: str) -> list[list[int]]:
+    """Merged [start, end] intervals of the years mentioned in text."""
+    text = ACCESSION_RE.sub(" ", text)
+    spans: list[list[int]] = []
+    taken = [False] * len(text)
+
+    def add(m: re.Match, a: int, b: int) -> None:
+        if any(taken[m.start():m.end()]):
+            return
+        # A skipped match still claims its numbers, so the end of a skipped
+        # range ("pp. 1002-1044") is not picked up again as a single year.
+        for i in range(m.start(), m.end()):
+            taken[i] = True
+        before = text[: m.start()]
+        if NOT_YEAR_BEFORE.search(before) or SHELF_BEFORE.search(before) or NOT_YEAR_AFTER.match(text[m.end():]):
+            return
+        if FIRST <= a <= b <= LAST and b - a <= 200:
+            spans.append([a, b])
+
+    for m in CENTURY_RE.finditer(text):
+        c = int(m[1]) * 100
+        add(m, c, c + 99)
+    for m in RANGE_RE.finditer(text):
+        a = int(m[1])
+        add(m, a, full_end(a, m[2]))
+    for m in SEASON_RE.finditer(text):
+        a = int(m[1])
+        add(m, a, full_end(a, m[2]))
+    for m in YEAR_RE.finditer(text):
+        add(m, int(m[1]), int(m[1]))
+
+    spans.sort()
+    merged: list[list[int]] = []
+    for a, b in spans:
+        if merged and a <= merged[-1][1] + 1:
+            merged[-1][1] = max(merged[-1][1], b)
+        else:
+            merged.append([a, b])
+    return merged

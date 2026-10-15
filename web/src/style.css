@@ -109,8 +109,14 @@ mark {
 .search {
   flex: 1 1 420px;
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 8px;
-  max-width: 900px;
+  max-width: 1150px;
+}
+
+.search input[type="search"] {
+  flex: 1 1 16rem;
 }
 
 .search input,
@@ -130,6 +136,19 @@ mark {
 
 .search select {
   max-width: 13rem;
+}
+
+.year-range {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--header-ink);
+}
+
+.search .year-range input {
+  flex: none;
+  width: 5.5rem;
+  padding: 9px 8px;
 }
 
 .fuzzy-toggle {

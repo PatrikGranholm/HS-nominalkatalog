@@ -16,10 +16,11 @@ import re
 from collections import Counter
 
 from pipeline.kbapi import CACHE, ROOT, load_boxes, load_cards, read_json, write_json
-from pipeline.names import heading_kind, mentioned_names
+from pipeline.names import body_text, heading_kind, mentioned_names
 from pipeline.ner import load_ner
 from pipeline.ocr import load_ocr
 from pipeline.parse import collapse_spaced, fold, parse
+from pipeline.years import years
 
 WORD_RE = re.compile(r"[^\W\d_]+")
 
@@ -69,6 +70,8 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
         "guide": p["guide"], "sort": p["sort"], "text": p["text"],
         "kind": None if p["guide"] else heading_kind(p, (ner or {}).get("head")),
         "mentions": mentioned_names(p, (ner or {}).get("body"), forenames),
+        # years the material is from (not life dates), as [start, end] intervals
+        "years": years(body_text(p)),
         # [x0, y0, x1, y1] on a 0–1000 scale, or null when unknown
         "blocks": [[*(b["box"] or [None] * 4), b["text"]] for b in p["blocks"]],
     })
@@ -102,6 +105,7 @@ def search_doc(rec: dict, vocab: Counter = Counter()) -> dict:
         "m": " ; ".join(rec.get("shelfmarks") or []),
         "k": rec.get("kind") or "",
         "n": " ; ".join(rec.get("mentions") or []),
+        "y": " ".join(f"{a}-{b}" for a, b in rec.get("years") or []),
         "t": search_text(rec.get("text") or "", vocab),
     }
 

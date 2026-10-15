@@ -13,9 +13,23 @@ const qInput = $<HTMLInputElement>("#q");
 const boxSelect = $<HTMLSelectElement>("#box-filter");
 const fieldSelect = $<HTMLSelectElement>("#field-filter");
 const fuzzyBox = $<HTMLInputElement>("#fuzzy");
+const yearFrom = $<HTMLInputElement>("#year-from");
+const yearTo = $<HTMLInputElement>("#year-to");
 
 let boxes: Box[] = [];
 let index: MiniSearch<SearchDoc> | null = null;
+let docs: SearchDoc[] = [];
+const yearsById = new Map<string, [number, number][]>();
+
+/** Does the card have material from the route's year range? */
+function inYears(id: string, r: Route): boolean {
+  if (!r.from && !r.to) return true;
+  const from = r.from ?? 0, to = r.to ?? 9999;
+  return (yearsById.get(id) ?? []).some(([a, b]) => a <= to && b >= from);
+}
+
+const yearLabel = (r: Route) =>
+  r.from && r.to ? ` från ${r.from}–${r.to}` : r.from ? ` från ${r.from} och senare` : r.to ? ` till och med ${r.to}` : "";
 let viewer: CardViewer | null = null;
 
 // ---------- utilities ----------
@@ -59,6 +73,8 @@ interface Route {
   q: string;
   field: Field;
   exact: boolean; // no near spellings
+  from: number | null; // years the material is from
+  to: number | null;
   box: number | null;
   card: string | null;
   page: number;
@@ -70,6 +86,8 @@ function parseHash(): Route {
   return {
     q: p.get("q") ?? "",
     exact: p.get("exakt") === "1",
+    from: Number(p.get("från")) || null,
+    to: Number(p.get("till")) || null,
     field: (p.get("fält") ?? "") in FIELDS ? (p.get("fält") as Field) : "",
     box: Number.isFinite(box) && box > 0 ? box : null,
     card: p.get("kort"),
@@ -82,6 +100,8 @@ function hashFor(r: Partial<Route>): string {
   if (r.q) p.set("q", r.q);
   if (r.field) p.set("fält", r.field);
   if (r.exact) p.set("exakt", "1");
+  if (r.from) p.set("från", String(r.from));
+  if (r.to) p.set("till", String(r.to));
   if (r.box) p.set("låda", String(r.box));
   if (r.page && r.page > 1) p.set("sida", String(r.page));
   if (r.card) p.set("kort", r.card);
@@ -150,7 +170,7 @@ async function cardsFor(ids: string[]): Promise<Card[]> {
 let renderedList = "";
 
 async function renderList(r: Route): Promise<void> {
-  const key = JSON.stringify([r.q, r.field, r.exact, r.box, r.page]);
+  const key = JSON.stringify([r.q, r.field, r.exact, r.from, r.to, r.box, r.page]);
   if (key === renderedList) {
     for (const a of resultsEl.querySelectorAll<HTMLAnchorElement>("a.result")) {
       a.classList.toggle("current", a.dataset.id === r.card);
@@ -161,17 +181,21 @@ async function renderList(r: Route): Promise<void> {
   renderedList = key;
   const terms = queryTerms(r.q);
 
-  if (r.q) {
+  if (r.q || r.from || r.to) {
     if (!index) {
       resultsEl.innerHTML = `<p class="status">Laddar sökindex…</p>`;
       return;
     }
-    const hits = search(index, r.q, r.box ?? undefined, r.field, !r.exact);
+    const prefix = r.box ? String(r.box).padStart(2, "0") + "-" : "";
+    const found = r.q
+      ? search(index, r.q, r.box ?? undefined, r.field, !r.exact).map((h) => h.id as string)
+      : docs.filter((d) => d.id.startsWith(prefix)).map((d) => d.id); // catalogue order
+    const hits = found.filter((id) => inYears(id, r)).map((id) => ({ id }));
     const slice = hits.slice((r.page - 1) * PAGE, r.page * PAGE).map((h) => h.id as string);
     const cards = await cardsFor(slice);
     if (renderedList !== key) return;
     resultsEl.innerHTML = `
-      <p class="status">${hits.length.toLocaleString("sv")} träffar för <strong>${esc(r.q)}</strong>${r.field ? ` i ${FIELDS[r.field].label.toLowerCase()}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
+      <p class="status">${hits.length.toLocaleString("sv")} ${r.q ? `träffar för <strong>${esc(r.q)}</strong>` : "kort"}${yearLabel(r)}${r.field && r.q ? ` i ${FIELDS[r.field].label.toLowerCase()}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
       ${hits.length ? `<ol class="result-list">${cards.map((c) => resultItem(c, r, terms)).join("")}</ol>` : `<p class="empty">Inga träffar. Prova en kortare sökning eller kontrollera stavningen – OCR-texten kan avvika från kortet.</p>`}
       ${pager(r, hits.length)}`;
   } else if (r.box) {
@@ -218,6 +242,7 @@ async function renderCard(r: Route): Promise<void> {
     ["Titel/yrke", card.role],
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
+  const yearText = card.years?.map(([a, b]) => (a === b ? String(a) : `${a}–${b}`)).join(", ");
   const kinds = { person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt" };
   const see = card.see?.length
     ? `<dt>Se</dt><dd>${card.see
@@ -252,7 +277,7 @@ async function renderCard(r: Route): Promise<void> {
           ? `<dl class="fields">${fields
               .filter(([, v]) => v)
               .map(([k, v]) => `<dt>${k}</dt><dd>${highlight(v!, terms)}</dd>`)
-              .join("")}${see}${mentions}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
+              .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""
       }
       ${
@@ -288,6 +313,8 @@ async function route(): Promise<void> {
   boxSelect.value = r.box ? String(r.box) : "";
   fieldSelect.value = r.field;
   fuzzyBox.checked = !r.exact;
+  if (document.activeElement !== yearFrom) yearFrom.value = r.from ? String(r.from) : "";
+  if (document.activeElement !== yearTo) yearTo.value = r.to ? String(r.to) : "";
   document.title = r.card
     ? `Kort ${r.card} – Handskriftssamlingens kortkatalog`
     : r.q
@@ -305,6 +332,8 @@ function submit(replace: boolean): void {
     q: qInput.value.trim(),
     field: fieldSelect.value as Field,
     exact: !fuzzyBox.checked,
+    from: Number(yearFrom.value) || null,
+    to: Number(yearTo.value) || null,
     box: boxSelect.value ? Number(boxSelect.value) : null,
   });
   if (replace && r.q) history.replaceState(null, "", h);
@@ -324,6 +353,14 @@ qInput.addEventListener("input", () => {
 boxSelect.addEventListener("change", () => submit(false));
 fieldSelect.addEventListener("change", () => submit(false));
 fuzzyBox.addEventListener("change", () => submit(false));
+for (const el of [yearFrom, yearTo]) {
+  el.addEventListener("change", () => submit(false));
+  el.addEventListener("input", () => {
+    clearTimeout(typing);
+    // wait for a whole year before searching
+    if (!el.value || el.value.length === 4) typing = window.setTimeout(() => submit(true), 400);
+  });
+}
 window.addEventListener("hashchange", () => void route());
 document.addEventListener("keydown", (e) => {
   if (!parseHash().card || e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
@@ -346,8 +383,10 @@ document.addEventListener("keydown", (e) => {
     boxes.map((b) => `<option value="${b.box}">Låda ${b.box} (${esc(b.range)})</option>`).join(""),
   );
   void route();
-  const list = await loadSearchDocs();
-  index = buildIndex(list);
+  docs = await loadSearchDocs();
+  for (const d of docs)
+    if (d.y) yearsById.set(d.id, d.y.split(" ").map((s) => s.split("-").map(Number) as [number, number]));
+  index = buildIndex(docs);
   renderedList = "";
   void route();
 })();

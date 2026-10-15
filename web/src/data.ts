@@ -35,6 +35,7 @@ export interface Card {
   guide?: boolean;
   kind?: "person" | "place" | "org" | "work" | "other" | null; // what the heading names
   mentions?: string[]; // persons named in the description and references
+  years?: [number, number][]; // years the material is from (not life dates)
   text?: string;
   blocks?: Block[];
 }
@@ -47,6 +48,7 @@ export interface SearchDoc {
   m: string; // shelfmarks
   k: string; // heading kind: person, place, org, other
   n: string; // mentioned persons
+  y: string; // years the material is from: "1661-1663 1700-1799"
   t: string; // full text
 }
 

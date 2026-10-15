@@ -26,6 +26,11 @@
           <option value="ovrigt">Ämne/övrigt</option>
           <option value="signum">Signum</option>
         </select>
+        <span class="year-range" role="group" aria-label="Årtal">
+          <input id="year-from" type="number" inputmode="numeric" min="1000" max="2029" placeholder="År från" aria-label="År från" />
+          <span aria-hidden="true">–</span>
+          <input id="year-to" type="number" inputmode="numeric" min="1000" max="2029" placeholder="till" aria-label="År till" />
+        </span>
         <label class="fuzzy-toggle" title="Hitta även stavningar som skiljer sig en eller två bokstäver, t.ex. OCR-fel">
           <input id="fuzzy" type="checkbox" checked /> Liknande stavningar
         </label>
