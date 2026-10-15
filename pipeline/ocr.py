@@ -34,9 +34,21 @@ FALLBACK_SIDES = (1280, 2048)
 LOOP_RE = re.compile(r"(\S.{0,30}?)(?:\s*\1){9,}\s*$", re.S)
 
 
+def spaced_math(text: str) -> bool:
+    """The card typeset as LaTeX maths, one character at a time:
+    "$\\mathbf{A r i t m e t i c a d e c i m a l i s}$" (30-0470). Inside maths
+    spaces mean nothing, so the gaps between words are lost."""
+    for m in re.finditer(r"\$([^$]{20,})\$", text):
+        toks = re.sub(r"\\[a-z]+\{|[{}]", " ", m[1]).split()
+        if len(toks) >= 12 and sum(len(t) == 1 for t in toks) / len(toks) > 0.8 and len(set(toks)) > 3:
+            return True
+    return False
+
+
 def failed(text: str) -> bool:
-    """Empty, or ends with the same short piece repeated ten times or more."""
-    return not text.strip() or bool(LOOP_RE.search(text.strip()))
+    """Empty, ends with the same short piece repeated ten times or more, or
+    typeset character by character as maths."""
+    return not text.strip() or bool(LOOP_RE.search(text.strip())) or spaced_math(text)
 
 
 class LightOnOCR:
