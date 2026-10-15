@@ -10,7 +10,7 @@ IIIF Image API.
 ```
 pipeline/ (Python)                          web/ (Vite + TypeScript, static)
   harvest.py   box list + IIIF manifests      MiniSearch (fuzzy, prefix, diacritic folding)
-  fetch.py     card images via IIIF           OpenSeadragon on KB's IIIF image service
+  fetch.py     card images via IIIF or local  OpenSeadragon on KB's IIIF image service
   ocr.py       LightOnOCR-3 / vLLM / Tesseract   OCR blocks overlaid on the image
   parse.py     OCR text -> fields             browse box by box, previous/next card
   build.py     web data + IIIF manifests with OCR annotations
@@ -121,6 +121,20 @@ SITE_URL=https://<user>.github.io/HS-nominalkatalog .venv/bin/python -m pipeline
 The bottleneck is image downloads from KB, which are throttled to 2 per second to avoid HTTP 429. That makes a
 full run about 5 hours. To fetch images ahead of time, run `pipeline.fetch --box all` (its `--interval` option sets
 the delay between requests; lowering it risks 429 responses).
+
+### Images from a local copy of the scans
+
+If you have the scanned files, import them instead of downloading. The folder needs one subfolder per box named
+`NN_…` (e.g. `01_A-Am`) holding the JPEGs under the names KB published (`Nominal_20151207_070619_000001.jpg`);
+other folders are ignored. Each file is checked against the pixel size in KB's manifest, scaled to 2048 px and
+saved in `cache/img/`. All 35,206 cards take a few minutes:
+
+```bash
+.venv/bin/python -m pipeline.fetch --box all --from-dir /path/to/Nominalkatalogen
+```
+
+Then run step 3 without `--fetch`. Use the production files: in the published images boxes 47–52 are rotated
+180° from the original scans.
 
 If vLLM won't install, the transformers engine also runs on the GPU (bf16). It processes one card at a time,
 so it is several times slower than vLLM:
