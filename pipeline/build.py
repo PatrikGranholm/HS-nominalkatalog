@@ -13,8 +13,11 @@ from __future__ import annotations
 import argparse
 import os
 import re
+from collections import Counter
 
 from pipeline.kbapi import CACHE, ROOT, load_boxes, load_cards, read_json, write_json
+from pipeline.names import heading_kind, mentioned_names
+from pipeline.ner import load_ner
 from pipeline.ocr import load_ocr
 from pipeline.parse import collapse_spaced, parse
 
@@ -28,7 +31,24 @@ DEFAULT_TAG = "LightOnOCR-3-0.8B-grounding-1536px"
 DEFAULT_BASE = os.environ.get("SITE_URL", "https://patrikgranholm.github.io/HS-nominalkatalog")
 
 
-def card_record(card: dict, ocr: dict | None) -> dict:
+def catalogue_forenames(tag: str) -> set[str]:
+    """Words the catalogue's own headings use mostly as forenames, e.g. "Carl",
+    "Nils". "Gustaf, prins af Vasa" makes "Gustaf" a surname once, so this
+    counts uses rather than excluding every word ever seen as a surname. Used
+    to drop lone forenames from the mentioned names."""
+    fore, sur = Counter(), Counter()
+    for box in load_boxes():
+        for card in load_cards(box["box"]):
+            ocr = load_ocr(tag, card)
+            if ocr:
+                p = parse(ocr["text"])
+                fore.update(w for w in re.findall(r"\w+", p["forenames"] or "") if w[:1].isupper())
+                if p["forenames"]:
+                    sur[p["surname"] or ""] += 1
+    return {w for w, n in fore.items() if n > sur[w]}
+
+
+def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames: set[str] = frozenset()) -> dict:
     rec = {k: card[k] for k in ("id", "box", "seq", "canvas", "iiif", "width", "height")}
     if not ocr:
         rec["ocr"] = None
@@ -40,6 +60,8 @@ def card_record(card: dict, ocr: dict | None) -> dict:
         "dates": p["dates"], "role": p["role"], "description": p["description"],
         "shelfmarks": p["shelfmarks"], "see": p["see"], "marker": p["marker"],
         "guide": p["guide"], "sort": p["sort"], "text": p["text"],
+        "kind": None if p["guide"] else heading_kind(p, (ner or {}).get("head")),
+        "mentions": mentioned_names(p, (ner or {}).get("body"), forenames),
         # [x0, y0, x1, y1] on a 0–1000 scale, or null when unknown
         "blocks": [[*(b["box"] or [None] * 4), b["text"]] for b in p["blocks"]],
     })
@@ -53,6 +75,8 @@ def search_doc(rec: dict) -> dict:
         "s": rec.get("surname") or "",
         "d": rec.get("dates") or "",
         "m": " ; ".join(rec.get("shelfmarks") or []),
+        "k": rec.get("kind") or "",
+        "n": " ; ".join(rec.get("mentions") or []),
         "t": search_text(rec.get("text") or ""),
     }
 
@@ -115,9 +139,11 @@ def main() -> None:
     base = args.base_url.rstrip("/")
 
     boxes_out, search, collection_items = [], [], []
+    forenames = catalogue_forenames(args.tag)
     for box in load_boxes():
         nn = f"{box['box']:02d}"
-        records = [card_record(c, load_ocr(args.tag, c)) for c in load_cards(box["box"])]
+        ner = load_ner(args.tag, box["box"])
+        records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames) for c in load_cards(box["box"])]
         n_ocr = sum(1 for r in records if r["ocr"])
         boxes_out.append({k: box[k] for k in ("box", "range", "title", "dark_id", "manifest", "digitalt", "libris", "license")}
                          | {"cards": len(records), "ocr": n_ocr})
