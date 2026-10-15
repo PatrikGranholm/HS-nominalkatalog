@@ -1,7 +1,7 @@
 import "./style.css";
 import type MiniSearch from "minisearch";
 import { type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
-import { FIELDS, buildIndex, fold, queryTerms, search, type Field } from "./search";
+import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
 
 const PAGE = 60;
@@ -217,9 +217,19 @@ async function renderCard(r: Route): Promise<void> {
     ["Levnadsår", card.dates],
     ["Titel/yrke", card.role],
     ["Finns i", card.shelfmarks?.join(" ; ")],
-    ["Se", card.see?.join(" ; ")],
   ];
   const kinds = { person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt" };
+  const see = card.see?.length
+    ? `<dt>Se</dt><dd>${card.see
+        .map((ref) => {
+          if (!index) return highlight(ref, terms);
+          const t = seeTarget(index, ref, card.id);
+          return t.hits
+            ? `<a href="${hashFor({ q: t.q, field: t.field ?? "" })}" title="Sök ”${esc(t.q)}” (${t.hits} kort)">${highlight(ref, terms)}</a>`
+            : highlight(ref, terms);
+        })
+        .join(" ; ")}</dd>`
+    : "";
   const mentions = card.mentions?.length
     ? `<dt>Nämnda personer</dt><dd>${card.mentions
         .map((n) => `<a href="${hashFor({ q: n, field: "person" })}">${highlight(n, terms)}</a>`)
@@ -242,7 +252,7 @@ async function renderCard(r: Route): Promise<void> {
           ? `<dl class="fields">${fields
               .filter(([, v]) => v)
               .map(([k, v]) => `<dt>${k}</dt><dd>${highlight(v!, terms)}</dd>`)
-              .join("")}${mentions}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
+              .join("")}${see}${mentions}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""
       }
       ${

@@ -95,5 +95,26 @@ export function search(ms: MiniSearch<SearchDoc>, q: string, box?: number, field
   return tiered(ms, q, [{}], inBox, fuzzy);
 }
 
+/** Where a "Se:" reference leads: the first of a few searches that finds
+ * another card. "Collijn, I., Anteckningar ..." names a person, so first the
+ * surname among persons; then the reference's lead words, fewer and fewer
+ * ("Missale plenum. Fotogr. ..." -> "Missale plenum" -> "Missale"). */
+export function seeTarget(ms: MiniSearch<SearchDoc>, ref: string, selfId: string): { q: string; field?: Field; hits: number } {
+  const clean = ref.replace(/^[\s\["'+]+/, "");
+  const tries: { q: string; field?: Field }[] = [];
+  // "= Rålamb. Fol., nr.52." / "= Vf. 65. (Cedergren)": a shelfmark
+  const shelf = clean.match(/^=\s*([^()]+?)[.\s-]*(?:\(|$)/);
+  if (shelf) tries.push({ q: shelf[1], field: "signum" });
+  const person = clean.match(/^([\p{Lu}][\p{L}'-]+(?: (?:af|von|de|van) [\p{Lu}][\p{L}'-]+)?),\s*\p{Lu}/u);
+  if (person) tries.push({ q: person[1], field: "person" });
+  const words = clean.split(/[.:;=,\]]\s|\s-\s|[.:;\]]$/)[0].trim().split(/\s+/).filter(Boolean);
+  for (const n of [4, 2, 1]) if (words.length >= n) tries.push({ q: words.slice(0, n).join(" ") });
+  for (const t of tries) {
+    const hits = search(ms, t.q, undefined, t.field ?? "").filter((h) => h.id !== selfId).length;
+    if (hits) return { ...t, hits };
+  }
+  return { ...(tries[0] ?? { q: clean.slice(0, 60) }), hits: 0 };
+}
+
 /** Query terms (folded) for highlighting. */
 export const queryTerms = (q: string) => tokenize(q).map(fold).filter((t) => t.length > 0);
