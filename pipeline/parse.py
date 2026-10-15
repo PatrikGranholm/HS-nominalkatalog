@@ -41,6 +41,16 @@ MARKER_RE = re.compile(r"^\s*(?:([L⌊|+])\s+(?=(?:[^\W\d_]{1,2} ){2,}|\[)|(\+)\
 # Grounding labels that describe non-text regions (e.g. the punch hole,
 # which the model reports as "black circular stamp ...").
 NON_TEXT = {"image", "figure", "picture", "chart", "photo", "logo", "stamp"}
+# Boxes 43-52 have an upside-down "box  card" number stamp ("43 064") at the
+# bottom, right of the punch hole. LightOnOCR reads it as its own block, often
+# with upside-down digits taken for letters ("891 44", "LbO Lb").
+STAMP_RE = re.compile(r"[\dLbOoSsZzlIEƐhq]{2,3} [\dLbOoSsZzlIEƐhq]{2,3}")
+
+
+def is_stamp(box: list[int] | None, text: str) -> bool:
+    if not STAMP_RE.fullmatch(text):
+        return False
+    return box is None or (box[0] >= 600 and box[1] >= 750)
 DASHES = str.maketrans({"–": "-", "—": "-", "’": "'", "´": "'", "‘": "'"})
 
 
@@ -60,7 +70,10 @@ def split_blocks(raw: str) -> list[dict]:
                 continue
             rest = chunk.splitlines()[1:]
             text = "\n".join([first, *rest]).strip()
-            blocks.append({"label": label, "box": [int(x0), int(y0), int(x1), int(y1)], "text": clean(text)})
+            box = [int(x0), int(y0), int(x1), int(y1)]
+            if is_stamp(box, clean(text)):
+                continue
+            blocks.append({"label": label, "box": box, "text": clean(text)})
         else:
             blocks.append({"label": "text", "box": None, "text": clean(chunk)})
     blocks = [b for b in blocks if b["text"]]
@@ -68,6 +81,9 @@ def split_blocks(raw: str) -> list[dict]:
         # Plain text without blank lines: fall back to one block per line.
         blocks = [{"label": "text", "box": None, "text": ln.strip()}
                   for ln in blocks[0]["text"].splitlines() if ln.strip()]
+    # Without boxes the stamp can only be recognised as the last block.
+    if blocks and blocks[-1]["box"] is None and is_stamp(None, blocks[-1]["text"]):
+        blocks.pop()
     return blocks
 
 

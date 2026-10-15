@@ -138,3 +138,17 @@ def test_plain_corner_shelfmark():
 def test_plus_without_space_and_spaced_hyphen():
     assert parse("+[Almlöf, Knut]\n\nBrev")["surname"] == "Almlöf"
     assert parse("Angered - Strandberg, Hilma\n\nBrev")["surname"] == "Angered-Strandberg"
+
+
+def test_number_stamp_dropped():
+    # Boxes 43-52: upside-down "box card" stamp at the bottom, read as its own block.
+    raw = """![title](29,247,340,312) Stenstil
+
+![text](35,371,980,450) Se: Runor.
+
+![page_number](714,798,886,877) 891 44"""
+    r = parse(raw)
+    assert [b["text"] for b in r["blocks"]] == ["Stenstil", "Se: Runor."]
+    assert parse("Tegnér\n\nSe: Lund.\n\nLbO Lb")["text"] == "Tegnér\nSe: Lund."
+    # a short number pair elsewhere on the card is kept
+    assert parse("![header](800,20,960,90) 12 345\n\n![text](30,240,500,300) Zeller")["shelfmarks"] == ["12 345"]
