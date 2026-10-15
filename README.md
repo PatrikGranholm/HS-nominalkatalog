@@ -81,7 +81,7 @@ SITE_URL=https://<user>.github.io/HS-nominalkatalog .venv/bin/python -m pipeline
   | 1536 px | ~14 (~19 with grounding) | chosen setting |
   | 2048 px | ~27 | |
 
-## Full run on a GPU (e.g. RTX 3080 12 GB)
+## Full run on a GPU (e.g. RTX 3060 12 GB)
 
 1. Install vLLM in the environment:
 
