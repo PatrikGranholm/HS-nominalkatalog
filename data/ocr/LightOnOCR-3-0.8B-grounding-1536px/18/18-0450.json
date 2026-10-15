@@ -1,0 +1,16 @@
+{
+ "id": "18-0450",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](733,18,960,96) i: * D.944.\n\n![text](37,188,756,261) Hasenkampff, J Chr.\n\n![text](40,299,835,374) Ödmjukt memorial 27 nov. 1760. - 2 bl."
+}

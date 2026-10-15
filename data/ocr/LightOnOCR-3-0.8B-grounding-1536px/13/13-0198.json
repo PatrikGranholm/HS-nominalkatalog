@@ -1,0 +1,16 @@
+{
+ "id": "13-0198",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,158,783,234) F a h l u Stora Bergslags Societet\n\n![text](44,274,964,350) Se: Wolthersson: Fågne-tahl... = Vt. 130."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0208",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.59,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](122,131,788,250) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](125,306,600,362) \"Att förvara saker i ...\".\n\n![text](121,389,976,506) Se: Geijer, E.G., \"Hvad jag skänker prisas väl ...\""
+}

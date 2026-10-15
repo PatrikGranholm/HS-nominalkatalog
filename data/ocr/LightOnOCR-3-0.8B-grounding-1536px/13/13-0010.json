@@ -1,0 +1,16 @@
+{
+ "id": "13-0010",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](60,239,657,317) [Fabritius, släkten]\n\n![text](60,361,472,424) Se: Törnblom, Anders\n\n![text](284,467,449,542) i: H 36."
+}

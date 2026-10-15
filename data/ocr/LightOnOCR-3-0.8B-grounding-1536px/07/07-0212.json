@@ -1,0 +1,16 @@
+{
+ "id": "07-0212",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.04,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![page_number](912,27,959,92) 1.\n\n![text](83,81,940,255) [Carlheim - Gyllensköld, Henrik Adolf Oscar (1812-1889) byråchef\n\n![text](79,309,977,427) Berg, Carl Johan (1819-1905) justitieråd, statsråd\n\n![text](79,484,957,897) Personer från justitiestats expeditionen, som önskar närvara vid Oscar I:s begravning 1859: Carl Johan Berg, expeditionchef, Henric Carlheim-Gyllensköld, expeditionsekr., Eduard Carleson, t.f. byråchef, Carl Lamberg, arkivarie, Bror Becker, t.f. prot. sekr., Carl Petter Hag- [Forts.]"
+}

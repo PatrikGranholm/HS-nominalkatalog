@@ -1,0 +1,16 @@
+{
+ "id": "22-0172",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.48,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](33,234,390,296) J ö n s s o n, Knut\n\n![text](67,381,442,437) Se: Kanutus Johannis"
+}

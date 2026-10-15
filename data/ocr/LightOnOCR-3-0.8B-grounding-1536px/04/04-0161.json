@@ -1,0 +1,16 @@
+{
+ "id": "04-0161",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/161",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.39,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,224,500,290) Berglund, Anna\n\n![text](46,326,968,567) Se: Lindegren, A & Anderson, A & Erikson, H.: En splitter ny visa om riksdagsmännens minnesrika resa... 1890. Textningar, A.B. S.56."
+}

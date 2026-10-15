@@ -1,0 +1,16 @@
+{
+ "id": "42-0080",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  895
+ ],
+ "text": "![title](90,255,451,318) # Silhuetter\n\n![text](91,375,798,496) Samling av silhuetter och brev rörande silhuetter i Arthur Sjögrens papper.\n\n![text](183,547,614,613) i: U 386: 4, 13, 14, 30\n\n![text](187,618,931,770) Se även A. Sjögrens silhuettsamling på kart. & planschavd."
+}

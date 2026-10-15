@@ -1,0 +1,16 @@
+{
+ "id": "07-0234",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.96,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](44,107,896,174) [Carlsson, Carl von (1734-1799) kapten]\n\n![text](44,224,967,340) Carlsson, Johan Gustaf von (1743-1801) statssekr., pres. i Vasa hovrätt\n\n![text](42,397,990,512) Kvitto på mottagna pengar å brodern fänrik Carl von Carlssons vägnar 1767\n\n![text](100,572,394,625) i: Autografsaml."
+}

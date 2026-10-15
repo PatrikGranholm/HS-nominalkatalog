@@ -1,0 +1,16 @@
+{
+ "id": "38-0185",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,22,948,103) D. 184.\n\n![text](27,251,586,319) Riksdagsbeslut\n\n![text](29,362,945,431) Svenska riksdagars och mötens beslut 1655-66.\n\n![text](29,427,255,490) Afskr. 4:0."
+}

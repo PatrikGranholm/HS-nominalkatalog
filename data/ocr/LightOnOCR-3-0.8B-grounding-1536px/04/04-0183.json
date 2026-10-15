@@ -1,0 +1,16 @@
+{
+ "id": "04-0183",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,133,748,257) [B e r g m a n, Bo Hjalmar (1869-1967)] förf.\n\n![text](27,364,674,439) Boye, Karin, Till Bo Bergman [dikt]\n\n![text](120,543,951,664) i: L 75:1 Bil. till brev från Signe Boye till Bo Bergman"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0010",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](96,114,696,191) [B a c k, Pär Erik (1920- ) ]\n\n![text](111,224,999,300) Se lvar Andersons papper, C A Hessler, utlåtande\n\n![text](207,350,398,409) i: L 91:1a"
+}

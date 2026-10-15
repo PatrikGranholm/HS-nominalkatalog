@@ -1,0 +1,16 @@
+{
+ "id": "45-0860",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/860",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](695,29,850,96) L 69:251\n\n![text](27,116,775,240) S u n d i u s, Johannes (Johan) Nikolaus (1699-1774) präst\n\n![text](27,284,905,354) Loci communes [m. fl. manuskript]. 1726. 1 vol.\n\n![text](700,799,871,877) 45 857"
+}

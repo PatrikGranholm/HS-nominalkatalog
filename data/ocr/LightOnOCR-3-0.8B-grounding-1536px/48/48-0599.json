@@ -1,0 +1,16 @@
+{
+ "id": "48-0599",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/599",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](50,264,326,337) Uppsala\n\n![text](51,379,500,448) Från gamla Uppsalahem.\n\n![text](53,497,931,562) Se: Dahlgren, L., Föredrag och uppsatser...\n\n![text](746,608,931,671) X.204a:7.\n\n![text](712,801,883,875) 865 87"
+}

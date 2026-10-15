@@ -1,0 +1,16 @@
+{
+ "id": "07-0772",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/772",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.12,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](34,137,899,217) Christina Stumbelensis\n\n![text](36,264,550,331) Se: Kristina av Stumbelen"
+}

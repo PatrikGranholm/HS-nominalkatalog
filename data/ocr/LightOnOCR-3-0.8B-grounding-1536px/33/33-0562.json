@@ -1,0 +1,16 @@
+{
+ "id": "33-0562",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header_image](844,27,970,151) stamp \"B.970.\"\n\n![title](35,211,438,271) B.970.\n\nObservations\n\n![text](37,374,940,497) servant de prospectus au Dictionnaire général des finances. - 11 bl., fol. Anon. o. odat. [e. 1727]."
+}

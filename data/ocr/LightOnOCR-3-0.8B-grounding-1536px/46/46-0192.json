@@ -1,0 +1,16 @@
+{
+ "id": "46-0192",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/192",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](22,91,272,160) Sverige\n\n![text](26,203,486,266) och Tyskland i äldre tid.\n\n![text](25,317,486,380) Ahnlund, Nils, excerpter.\n\n![text](79,429,267,493) i: L 69:81\n\n![page_number](705,801,875,881) 061 97"
+}

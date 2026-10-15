@@ -1,0 +1,16 @@
+{
+ "id": "51-0531",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](18,242,624,314) Västerås Recess\n\n![text](22,357,966,485) Se: Petri, L.N., Een förklaringh och uttydelse på Västerås Recess. Engestr. B.X.1.42.\n\n![text](698,801,868,871) OCS LS"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0034",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/34",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](731,31,944,116) R 48:20-25\n\n![text](61,258,735,342) [I b s e n, Henrik] (1828-1906)\n\n![text](61,384,244,454) Lamm, M.,\n\n![text](61,487,916,564) Ibsen. Föreläsningar 1926-1927, 1941-1942."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0194",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/194",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](18,142,390,209) [A n k e r, släkten]\n\n![text](18,294,644,346) Oversiktstavle over slekten Anker.\n\n![text](108,431,887,493) i: L 87:1 (Bil. till brev från Nils Anker)"
+}

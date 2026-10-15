@@ -1,0 +1,16 @@
+{
+ "id": "43-0400",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,249,503,321) Sperling, Johan\n\n![text](26,359,933,547) Dictata ad Physicam J. Sperling a ... Andrea Johannis Hoffmanno. G(ymnasii Wex(ionensis, L(ector) physices.\n\n![text](133,578,988,658) i: Sperling, J., Synopsis physica. X.506.\n\n![text](707,797,878,871) 66C 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0421",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](22,218,961,514) Gunnlaugs saga ormstungu ok Hrafns Hrafns oc Gunlaugs ormstungas saga [i utdrag]. Engestr. B.III.1.19.(nr 18)."
+}

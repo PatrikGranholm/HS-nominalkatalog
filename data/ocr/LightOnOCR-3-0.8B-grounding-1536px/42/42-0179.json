@@ -1,0 +1,16 @@
+{
+ "id": "42-0179",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](157,262,383,324) Simrishamn.\n\n![text](155,370,607,440) F.h.9. avd.[II]:120 c."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "33-0046",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](783,74,951,159) $^{\\times}$ A. 697.\n\n![text](27,250,648,322) Nordberg, Jöran Anders\n\n![text](27,362,954,493) Wårt människliga mått och Guds wedergällnings mått ... 14 juni 1741."
+}

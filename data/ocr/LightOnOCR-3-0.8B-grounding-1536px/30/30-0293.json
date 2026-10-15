@@ -1,0 +1,16 @@
+{
+ "id": "30-0293",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](742,32,927,109) i: U. 77.\n\n![text](25,251,644,319) Mannercrantz, Carl\n\n![text](29,363,822,432) Censurmål om \"En owäldug swensk\", 1755."
+}

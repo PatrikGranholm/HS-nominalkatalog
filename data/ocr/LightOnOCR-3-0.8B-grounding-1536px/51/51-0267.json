@@ -1,0 +1,16 @@
+{
+ "id": "51-0267",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/267",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](744,16,950,103) $^{\\times}$ F. m. 23.\n\n![text](22,247,460,314) Wormius, Olaus\n\n![text](24,361,971,481) Antiquitates Danicae, Litterature runica, Lexicon runicum etc.\n\n![text](692,806,864,880) 997 LS"
+}

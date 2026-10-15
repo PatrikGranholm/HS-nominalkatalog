@@ -1,0 +1,16 @@
+{
+ "id": "26-0415",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](818,23,946,100) B. 13.\n\n![text](24,244,424,313) Landslagen\n\n![text](24,366,924,496) Magnus Eriksons landslag. – Avslutad 1439. 111 bl. perg. 4:o. – Schlyter, M.E.11. XXVI."
+}

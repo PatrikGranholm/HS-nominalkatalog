@@ -1,0 +1,16 @@
+{
+ "id": "42-0539",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](179,251,672,324) Skogs-Tibble. (Uppland)\n\n![text](177,371,464,431) Runstenar m.m.\n\n![text](176,477,587,547) F.b.18. sid.301-310."
+}

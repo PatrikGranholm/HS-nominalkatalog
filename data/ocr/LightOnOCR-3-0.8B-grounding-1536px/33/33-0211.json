@@ -1,0 +1,16 @@
+{
+ "id": "33-0211",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](587,44,890,111) Vp 11d:1984/85:8\n\n![text](50,153,683,222) N o r é n , Lars (1944- ) förf.\n\n![text](51,273,496,330) Nattvarden, Del 1 och 2.\n\n![text](51,438,905,505) Pjäshäfte Dramaten spelåret 1984/85. [Duplic.]"
+}

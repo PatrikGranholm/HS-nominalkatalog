@@ -1,0 +1,16 @@
+{
+ "id": "12-0426",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](803,51,961,120) M. 170°b.\n\n![text](53,95,552,161) Ericson, Reinhold\n\n![text](53,202,879,274) Bref från Paris 1881-1886. 1 portf. Fol."
+}

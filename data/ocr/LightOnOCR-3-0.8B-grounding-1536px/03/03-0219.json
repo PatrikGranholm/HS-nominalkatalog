@@ -1,0 +1,16 @@
+{
+ "id": "03-0219",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.56,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](833,27,941,102) P.81.\n\n![text](36,207,944,340) Barlaeus, Casp. (1584-1648) Professor i Leiden.\n\n![text](35,387,940,631) Logica per quaestiones et responsiones. Anteckn. från B:s föreläsn:r vid gymnasium i Amsterdam. Holländsk hskr. fr.1600-talets mitt.- 8:o.\n\n![text](220,627,980,747) Smnb.m.: Kyper,A., Annotata ad institutiones logicas Burgersdici."
+}

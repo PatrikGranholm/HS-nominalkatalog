@@ -1,0 +1,16 @@
+{
+ "id": "14-0456",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/456",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](712,33,922,98) i: L.16:4c\n\n![text](37,234,716,311) Fröding, Gustaf (1860-1911)\n\n![text](37,352,833,424) Eros' vrede. - U.å. 8:o. 2 bl. - Egenh."
+}

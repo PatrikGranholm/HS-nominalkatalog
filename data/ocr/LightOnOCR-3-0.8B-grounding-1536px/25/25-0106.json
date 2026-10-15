@@ -1,0 +1,16 @@
+{
+ "id": "25-0106",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](822,29,970,102) U. 139.\n\n![text](27,250,711,321) Kungl. biblioteket\n\n![text](29,377,990,551) Dramatica, som finnes i Kongl Bibliothequet. W. Malms afskrift efter J. Rydqvists concepter. Från 1840-talet."
+}

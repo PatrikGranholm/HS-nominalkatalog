@@ -1,0 +1,16 @@
+{
+ "id": "22-0114",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](54,106,877,181) [J ä n d e l, Olof Ragnar (1895–1939) förf.]\n\n![text](53,286,731,401) E k, Emy, Excerpter och anteckningar i: L 147:69"
+}

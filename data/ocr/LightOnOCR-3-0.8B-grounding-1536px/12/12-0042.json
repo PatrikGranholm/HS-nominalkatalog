@@ -1,0 +1,16 @@
+{
+ "id": "12-0042",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](74,183,635,307) E l f v i n g, Per (1677-1726) läkare\n\n![text](77,364,858,486) Obduktionsprotokoll för Elisabeth Funck av provinsialläkare Per Elfving (avskr.).\n\n![text](133,540,287,603) L 70:1:6"
+}

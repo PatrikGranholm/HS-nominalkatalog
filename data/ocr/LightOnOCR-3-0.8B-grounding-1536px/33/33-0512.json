@@ -1,0 +1,16 @@
+{
+ "id": "33-0512",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](803,90,948,159) Vs. 19.\n\n![title](25,251,425,322) Nyårsminne\n\n![text](29,361,992,548) stäldt ij Stockholm, anno 1569 om nyårsafton. 1 konv. Fol. En af handstilarne troligen Rasmus Ludvigssons."
+}

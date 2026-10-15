@@ -1,0 +1,16 @@
+{
+ "id": "01-0369",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](53,137,890,207) [A f z e l i u s, Henrik (1849- ) adjunkt]\n\n![text](52,260,447,318) Biografiska uppgifter\n\n![text](275,374,538,433) i: Ep. L 32:15"
+}

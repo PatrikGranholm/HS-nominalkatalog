@@ -1,0 +1,16 @@
+{
+ "id": "40-0168",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/168",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  982
+ ],
+ "text": "![text](25,231,344,296) Salzburg\n\n![text](25,336,762,397) Missale für Melk i stiftet Salzburg.\n\n![text](111,427,418,481) Se: Missale ...\n\n![text](822,411,968,483) A. 174."
+}

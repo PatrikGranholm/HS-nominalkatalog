@@ -1,0 +1,16 @@
+{
+ "id": "06-0824",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/824",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](64,109,455,181) [B u n g e l, Herman]\n\n![text](61,219,918,297) Bellman, Johan Arent (1707-1765) sekr., lagman\n\n![text](61,338,656,404) Reseintyg för Herman Bungel 1751\n\n![text](118,454,415,512) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "13-0286",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,173,380,240) F e i f , Casten\n\n![text](48,274,946,404) Se: Tessin,N.: Brev från C- F- till N- T- . = Ep.T. 5."
+}

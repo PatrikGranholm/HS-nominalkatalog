@@ -1,0 +1,16 @@
+{
+ "id": "14-0808",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/808",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,164,483,237) Förteckning\n\n![text](46,277,998,352) på tal, hållne af Svenskär 1586-1778.-1Vol.4:o.\n\n![text](190,396,598,464) = Engestr. C.V.1.34."
+}

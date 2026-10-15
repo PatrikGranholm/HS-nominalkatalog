@@ -1,0 +1,16 @@
+{
+ "id": "20-0399",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](709,10,980,82) * D. 510-513.\n\n![text](35,191,533,254) Hund, Daniel Hansson\n\n![text](35,299,994,418) Konung Erik XIV:s krönika. Flera handskrifter. Obs! D.512.= D.48."
+}

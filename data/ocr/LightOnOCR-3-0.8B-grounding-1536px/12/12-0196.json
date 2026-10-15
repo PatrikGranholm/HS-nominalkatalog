@@ -1,0 +1,16 @@
+{
+ "id": "12-0196",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.98,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](50,127,999,242) Engelbrechten, Malte Johan Ulrik (1780-1826) major\n\n![text](54,303,429,362) Anhållan om resepass\n\n![text](111,416,409,474) i: Autografsaml."
+}

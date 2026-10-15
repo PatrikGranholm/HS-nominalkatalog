@@ -1,0 +1,16 @@
+{
+ "id": "21-0483",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](838,84,924,142) Va 2\n\n![text](130,116,968,254) [ Johannes von Wesel, tysk teolog ] (1425-1481)\n\n![text](137,267,883,390) Brev till Johannes von Wesel från skilda korrespondenter.\n\n![text](135,391,955,506) Se: Aristoteles, Aristotelis Ethicorum Libri X etc."
+}

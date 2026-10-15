@@ -1,0 +1,16 @@
+{
+ "id": "19-0400",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](7,209,664,292) [Henrik, prins av Preussen]\n\n![text](27,327,990,454) Handlingar ang. prins Henriks av Preussen besök i Karlskrona 1770.\n\n![text](230,491,779,569) Engestr. B.II.2.32.(nr 38)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0374",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](818,33,949,116) R. 25.\n\n![text](25,247,299,314) Markall\n\n![text](29,364,905,431) Anteckningar till Markalls Sömnlösa nätter."
+}

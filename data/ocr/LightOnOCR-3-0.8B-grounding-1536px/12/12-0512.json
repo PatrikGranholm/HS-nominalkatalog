@@ -1,0 +1,16 @@
+{
+ "id": "12-0512",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](554,24,857,96) Vp 11e:1975/76:7\n\n![text](35,137,744,207) Eriksson, Göran O. (1929–1993)\n\n![text](37,260,242,316) Pariserliv.\n\n![text](36,371,966,438) Pjäshäfte Stadsteatern spelåret 1975/76. [Duplic.]"
+}

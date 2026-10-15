@@ -1,0 +1,16 @@
+{
+ "id": "02-0085",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,113,937,182) [A n d e r s s o n, Jacob (1811-1887) veterinär]\n\n![text](50,227,918,288) Billing, Johan Samuel (1795-1851) läkare, prof.\n\n![text](51,344,904,458) Anhållan om resepass för veterinäreleven Jacob Andersson 1835\n\n![text](107,517,403,572) i: Autografsaml."
+}

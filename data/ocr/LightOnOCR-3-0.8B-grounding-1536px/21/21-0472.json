@@ -1,0 +1,16 @@
+{
+ "id": "21-0472",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](812,23,944,103) X. 89.\n\n![text](44,211,641,391) Johannes Detornamira Clarificatorium Medicinale. -"
+}

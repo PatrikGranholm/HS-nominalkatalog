@@ -1,0 +1,16 @@
+{
+ "id": "15-0004",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](672,51,975,131) Vp 11e:1975/76:9\n\n![text](83,171,403,227) Gabrielle\n\n![text](83,282,714,342) av Ninne Olsson, Inga Sarri m.fl.\n\n![text](85,482,996,547) Pjäshäfte Stadsteatern spelåret 1975/76. [Duplic.]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0160",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](24,251,385,314) Parthenon\n\n![text](27,363,914,487) Om förstöringen av Parthenon finnas notiser i cod. D. 1496."
+}

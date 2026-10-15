@@ -1,0 +1,16 @@
+{
+ "id": "33-0367",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/367",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](29,250,377,314) \"Nunnorna\"\n\n![text](29,358,968,484) Kuplett och aria ur operan \"Nunnorna\" (given i Stockholm 1794)\n\n![text](112,530,964,600) i: Sångstycken ur operor ... S. 179."
+}

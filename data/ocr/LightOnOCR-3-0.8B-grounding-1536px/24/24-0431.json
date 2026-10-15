@@ -1,0 +1,16 @@
+{
+ "id": "24-0431",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/431",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,249,340,314) Kristina\n\n![text](25,354,903,429) Ouvrage de Loisir. Goldenbladh 1692. Afskr.\n\n![text](270,466,699,537) Rålamb. Fol. N:o 138."
+}

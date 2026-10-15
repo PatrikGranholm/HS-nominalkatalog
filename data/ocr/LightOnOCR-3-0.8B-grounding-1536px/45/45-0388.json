@@ -1,0 +1,16 @@
+{
+ "id": "45-0388",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](812,70,989,132) SgKB 95/45\n\n![text](100,149,563,212) S t r i n d b e r g, August\n\n![text](100,281,816,425) Svanehvit. Avskrift med pärm med färglagd titel av Strindberg.\n\n![text](709,799,882,872) 98€ 57"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "34-0207",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/207",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](164,254,857,322) Ornäs, Torsångs socken, Kopparb. län.\n\n![text](162,364,736,437) F.h.13 n:o 194 b. (plansch)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "27-0046",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,244,788,319) [Larsson, Päder, till Halkewi]\n\n![text](28,360,944,490) Se: Gustav I, Bröllops bref till P- L-. 1536. i: Engestr. B.IV. 1.7. (N:o 10)."
+}

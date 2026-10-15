@@ -1,0 +1,16 @@
+{
+ "id": "15-0331",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](77,129,988,247) G e l l e r s t e d t, Albert Theodor (1836-1914) skald, arkitekt, prof.\n\n![text](77,301,988,418) Till John Edvard Ericssons minne. \"Flitigt, lyckligt ...\" Dikt.\n\n![text](191,505,485,558) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0163",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](29,219,301,283) Gazette\n\n![text](27,328,999,512) utg. av P. Momma på franska. Se: [Momma, P.], Utdrag af protocollet ... 1741. i: Engestr. B.II.2.20.(nr 51)."
+}

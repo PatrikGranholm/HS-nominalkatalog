@@ -1,0 +1,16 @@
+{
+ "id": "23-0230",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](59,106,694,176) [K e r r, Alfred (1867-1948) ty. ]\n\n![text](56,281,732,397) E k, Emy, Excerpter och anteckningar i: L 147:74"
+}

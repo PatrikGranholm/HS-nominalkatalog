@@ -1,0 +1,16 @@
+{
+ "id": "12-0334",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](809,22,961,90) M. 170.\n\n![text](34,137,979,232) Engström, Carl Christian, (Kommendör)\n\n![text](36,254,942,390) Minnen från S:t Helena. Text och plancher. - Orig. Fol. 8 sid. + 11 pl."
+}

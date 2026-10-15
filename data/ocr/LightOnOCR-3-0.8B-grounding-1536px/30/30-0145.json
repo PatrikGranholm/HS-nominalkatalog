@@ -1,0 +1,16 @@
+{
+ "id": "30-0145",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](59,187,914,312) [M a l m b e r g, Alexander Teodor (1851-1934) språkman, skolman]\n\n![text](59,366,227,419) Kontrakt.\n\n![text](114,476,285,536) L 74:25:2"
+}

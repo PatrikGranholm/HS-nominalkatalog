@@ -1,0 +1,16 @@
+{
+ "id": "42-0071",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/71",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](151,251,318,324) Sigtuna.\n\n![text](150,361,619,440) F.h.2:162-169, 171-173."
+}

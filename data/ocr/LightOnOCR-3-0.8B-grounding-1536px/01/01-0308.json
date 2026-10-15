@@ -1,0 +1,16 @@
+{
+ "id": "01-0308",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/308",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,203,887,282) Adlerwald, Carl Jacob (antecknare)\n\n![text](27,324,950,454) Se: Wollin, C., Enskilda föreläsn. uti Metal- lurgien. 1772. X. 603"
+}

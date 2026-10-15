@@ -1,0 +1,16 @@
+{
+ "id": "37-0458",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.59,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](25,84,384,145) R e n z e l, Klemet\n\n![text](79,197,454,257) Se: Rentzel, Clemens"
+}

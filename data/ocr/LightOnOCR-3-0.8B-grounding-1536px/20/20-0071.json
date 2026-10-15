@@ -1,0 +1,16 @@
+{
+ "id": "20-0071",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/71",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](144,197,253,269) Holm.\n\n![text](144,309,909,494) Om Agaholms kyrka och kyrkesocken (nu Holm), 1366.\n\n![text](144,538,453,607) F.b.12. sid.39."
+}

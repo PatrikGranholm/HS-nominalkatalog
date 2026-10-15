@@ -1,0 +1,16 @@
+{
+ "id": "41-0021",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](744,31,972,106) i: Vt. 128.\n\n![text](11,247,953,322) [S c h i l l e r , Johan Magnus, perukmakare]\n\n![text](11,362,806,437) Verser vid hans bår 1825 af I[ngelma]n."
+}

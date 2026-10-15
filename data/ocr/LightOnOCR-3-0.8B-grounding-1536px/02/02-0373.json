@@ -1,0 +1,16 @@
+{
+ "id": "02-0373",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/373",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](788,25,916,92) X.118.\n\n![text](37,204,452,270) Arderne, John\n\n![text](37,313,834,383) De arte phisicali et de cirurgia, 1412.\n\n![list](61,383,364,442)\n- rulle in Fol."
+}

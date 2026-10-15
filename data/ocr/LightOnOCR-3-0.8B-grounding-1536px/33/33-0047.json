@@ -1,0 +1,16 @@
+{
+ "id": "33-0047",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](781,74,950,156) A. 696.\n\n![text](29,245,648,314) Nordberg, Anders Jöran\n\n![text](27,349,914,484) Predikan på Carlberg på första bönedagen 18 apr. 1740."
+}

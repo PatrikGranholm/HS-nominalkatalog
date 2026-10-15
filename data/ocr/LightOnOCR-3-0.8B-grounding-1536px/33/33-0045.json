@@ -1,0 +1,16 @@
+{
+ "id": "33-0045",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,18,968,96) *A. 1018.\n\n![text](27,242,548,312) Nordberg, Jöran A\n\n![text](29,357,886,489) S. Clara minne. 1727. Tr. ex. med handskr. tillägg."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0504",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/504",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](748,19,935,86) Vt. 25:2.\n\n![text](42,197,372,272) [ Karl XII.]\n\n![text](42,301,961,503) Swea inbyggiares Fågne-Roop öfwer Printz Carl uppå des hugneliga namnsdag d.28 Januarij 1692. - 1 bl. Pgm. Fol. Pat."
+}

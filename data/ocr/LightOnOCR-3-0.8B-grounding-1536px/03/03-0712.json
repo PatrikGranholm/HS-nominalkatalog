@@ -1,0 +1,16 @@
+{
+ "id": "03-0712",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/712",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](757,35,964,107) * D.365 b.\n\n![text](41,209,741,276) Benzelstierna, Gustaf\n\n![text](42,321,962,487) Historiska anteckningar af G. Benzelstierna, tagna ur ett exemplar af Torfaei Series Dyna- starum 1702 och Trifolium Historicum 1707."
+}

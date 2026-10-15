@@ -1,0 +1,16 @@
+{
+ "id": "01-0721",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](16,106,944,224) A l m q u i s t, Jan-Erik Georg Ludvig (1894- ) jur. dr, prof.\n\n![text](16,271,981,452) Ätten Lilliehöök under sen medeltid och äldre vasa- tid. En källkritisk undersökning. [Särtryck ur Släkt och Hävd, nr 1, 1962.]\n\n![text](70,506,278,565) i: L 81:7:2"
+}

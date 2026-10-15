@@ -1,0 +1,16 @@
+{
+ "id": "11-0142",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](205,197,716,267) Edsbro socken, Sthlms län.\n\n![text](206,309,492,381) F.h.2:158,159."
+}

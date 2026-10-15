@@ -1,0 +1,16 @@
+{
+ "id": "44-0125",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/125",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](740,31,946,106) i: U. 373.\n\n![text](29,247,909,430) S t e n b o c k - De la Gardieska Arkivet =Register öfver Arkivet vid Sjöö ... 3.\n\n![text](704,804,875,875) 44 124"
+}

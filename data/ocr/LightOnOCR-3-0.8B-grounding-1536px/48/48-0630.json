@@ -1,0 +1,16 @@
+{
+ "id": "48-0630",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.12,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](11,244,840,312) Upsala: Universitetet\n\n![text](11,361,300,423) Disputationer.\n\n![text](35,440,961,562) Se: Bibliotheca Litteraria Dissertationum Upsaliensum 1617-1745. Engestr. C.V.1.38.\n\n![text](37,561,942,676) \" : Boding, D., Catal. dissert. in Acad. Upsaliensi. Rålamb. fol. N:o 66.\n\n![page_number](707,806,879,874) 629 8b"
+}

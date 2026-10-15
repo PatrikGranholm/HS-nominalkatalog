@@ -1,0 +1,16 @@
+{
+ "id": "19-0513",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,22,966,92) I.h. 16.\n\n![text](44,182,703,259) [ H e s s e l g r e n , Brynjolf\n\n![text](42,303,885,429) Handlingar rörande Landmäteri-inspektören Brynjolf Hesselgren. Afskr. - 4:0."
+}

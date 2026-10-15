@@ -1,0 +1,16 @@
+{
+ "id": "05-0440",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.51,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](46,212,399,274) Boccaecio\n\n![text](46,324,818,446) La Genealogia de gli Dei de Gentili. - Patentfol.\n\n![text](146,506,575,574) = Engstr. Osign. 71."
+}

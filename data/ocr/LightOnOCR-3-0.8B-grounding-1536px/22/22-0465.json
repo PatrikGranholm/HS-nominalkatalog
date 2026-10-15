@@ -1,0 +1,16 @@
+{
+ "id": "22-0465",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/465",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](27,224,301,303) [K a r l XI]\n\n![text](29,330,951,530) Theatrum meritorum extractum memoriae C[aroli] ... cum adjuncta ara votiva sacrata C[arolo]. U.â.\n\n![text](111,558,661,641) Engestr. B.I.2.33. (nr 24)."
+}

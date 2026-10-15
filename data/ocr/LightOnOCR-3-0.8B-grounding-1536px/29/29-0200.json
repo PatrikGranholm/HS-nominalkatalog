@@ -1,0 +1,16 @@
+{
+ "id": "29-0200",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](31,47,998,183) [Rasmus Ludvigsson (omkr. 1510-1594) sekreterare, genealog, krönikeskrivare]\n\n![text](31,227,495,292) Ahnlund, Nils, excerpter.\n\n![text](85,341,294,407) i: L 69:127"
+}

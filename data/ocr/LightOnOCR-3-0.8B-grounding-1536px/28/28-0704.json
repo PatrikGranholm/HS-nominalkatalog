@@ -1,0 +1,16 @@
+{
+ "id": "28-0704",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/704",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,240,875,311) Le Livre de bonnes mœurs\n\n![text](29,354,907,424) Hs. från början av 1500-talet. Papper; fol.\n\n![text](133,471,988,597) Smb.m. Tignonuille, G., Les diz moraulz ... P. 82."
+}

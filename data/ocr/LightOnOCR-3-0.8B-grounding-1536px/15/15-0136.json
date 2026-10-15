@@ -1,0 +1,16 @@
+{
+ "id": "15-0136",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](794,11,938,72) I.1. 9.\n\n![text](44,159,935,274) G a r t z , Claes , Expeditionsekreterare, (1760-1804).\n\n![text](42,293,997,468) Minne af aflidne borgmästaren [Anders Bengtsson] Lijdberg (1725-99), upläst för P- B- 1801. 4:0."
+}

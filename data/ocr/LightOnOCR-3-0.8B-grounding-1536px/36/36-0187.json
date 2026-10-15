@@ -1,0 +1,16 @@
+{
+ "id": "36-0187",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](779,23,927,99) x. 296.\n\n![text](26,248,464,316) Plommenfelt\n\n![text](29,361,932,488) Charta öfver en del af Lovisa Ulricas grufva vid Stora Kopparberget. 4:0."
+}

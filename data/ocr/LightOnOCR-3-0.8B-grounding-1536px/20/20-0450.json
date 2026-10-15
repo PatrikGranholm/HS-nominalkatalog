@@ -1,0 +1,16 @@
+{
+ "id": "20-0450",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,27,987,101) I.h. 37.\n\n![text](41,235,887,360) Huswedel, Johan Alb (1622- ) Archiater\n\n![text](42,381,885,507) Egenhändig uppsats om hans helsotillstånd ifrån födelsestunden.- Orig. 4:0."
+}

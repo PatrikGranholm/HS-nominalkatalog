@@ -1,0 +1,16 @@
+{
+ "id": "47-0662",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/662",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](157,252,809,324) Torbjörntorps socken, Skarab.län.\n\n![text](157,361,444,434) F.h.9. avd.74.\n\n![text](709,799,879,874) 199 47"
+}

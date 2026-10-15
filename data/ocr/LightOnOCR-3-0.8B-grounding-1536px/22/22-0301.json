@@ -1,0 +1,16 @@
+{
+ "id": "22-0301",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/301",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](40,148,314,212) Kanaler\n\n![text](40,254,985,437) Se: Troilius, S., Båtfarts inrettning, genom Ramsbergs socken från Nya Kopparberget til Lindesbergs stad, o.s.v. 1796. X. 281a: 3"
+}

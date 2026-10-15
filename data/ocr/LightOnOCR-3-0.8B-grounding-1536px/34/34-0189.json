@@ -1,0 +1,16 @@
+{
+ "id": "34-0189",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/189",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](803,28,952,98) Vs. 18.\n\n![title](27,242,346,317) O r d s p r å k\n\n![text](29,356,974,597) Svenska ordspråk, eller ordsaghor. Tryckt i Sthlm aff Ign. Meurer 1636. Interfol. ex. med en mängd anteckn. från 1600-talet innehållande tillägg. (Ex. Bernh. Rosenblad.)"
+}

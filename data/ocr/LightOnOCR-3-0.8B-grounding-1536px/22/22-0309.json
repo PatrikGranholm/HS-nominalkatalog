@@ -1,0 +1,16 @@
+{
+ "id": "22-0309",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](796,19,987,90) B. 823 a.\n\n![text](42,192,599,261) K a n s l i , Kungl. Maj:ts\n\n![text](42,304,987,427) Handlingar rörande Kongl. Maj:s Cantsli. 1647-1766. - 4:o. 90-tal avskrifter."
+}

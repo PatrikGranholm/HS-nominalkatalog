@@ -1,0 +1,16 @@
+{
+ "id": "41-0150",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](753,49,947,112) I s 11:1:9\n\n![text](61,160,962,281) S c h o l a n d e r, Fredrik Wilhelm (1816-1881) arkitekt, professor\n\n![text](63,334,701,449) Upplandsresan 1851. Illustrerad. 1 häfte lit. 4:0"
+}

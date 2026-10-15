@@ -1,0 +1,16 @@
+{
+ "id": "29-0163",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,22,948,99) U. 321.\n\n![text](29,252,259,317) Lüdeke\n\n![text](31,355,999,496) Innehållsblad ur Lüdekes samlingsband af biografier. Anm. Samlingarna söndertagna. 1 h. 8:0."
+}

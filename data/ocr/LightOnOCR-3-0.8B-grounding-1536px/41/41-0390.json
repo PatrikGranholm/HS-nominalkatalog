@@ -1,0 +1,16 @@
+{
+ "id": "41-0390",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](675,22,925,103) $\\times$ D. 271-275.\n\n![text](29,251,562,316) Schönberg, Anders\n\n![text](28,364,944,490) Samling af svenska adliga vapen. Lackaftryck. 1-5. 5 vol. fol."
+}

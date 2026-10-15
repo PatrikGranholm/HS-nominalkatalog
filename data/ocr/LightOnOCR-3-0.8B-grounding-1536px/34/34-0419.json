@@ -1,0 +1,16 @@
+{
+ "id": "34-0419",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](742,18,933,103) Ep. O. 4.\n\n![text](29,247,631,431) Oxenstierna, Johan Lettres Suedoises ... 4:0."
+}

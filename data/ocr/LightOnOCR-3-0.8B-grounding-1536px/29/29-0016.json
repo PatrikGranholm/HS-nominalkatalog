@@ -1,0 +1,16 @@
+{
+ "id": "29-0016",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](24,241,507,320) Ljungby gård\n\n![text](24,356,994,489) Relation om Ljungby gård samt dess horn och pipa. 4:0.\n\n![text](131,531,987,654) i: Hyltén-Cavallius, G.O., Svenska folksägner och folkseder. V.s. 7:1:1."
+}

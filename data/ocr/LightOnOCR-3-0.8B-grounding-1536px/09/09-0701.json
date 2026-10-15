@@ -1,0 +1,16 @@
+{
+ "id": "09-0701",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,224,874,346) [De la Gardieska ornamentsticksamlingen]\n\n![text](42,429,966,597) Se: Collijn, I., Anteckningar till den De la Gardieska ornamentsticksamlingen i Kungl. biblioteket, Stockholm...\n\n![text](519,597,674,657) U 387:14"
+}

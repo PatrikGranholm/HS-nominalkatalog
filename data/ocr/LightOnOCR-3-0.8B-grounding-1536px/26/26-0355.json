@@ -1,0 +1,16 @@
+{
+ "id": "26-0355",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![page_number](766,28,896,88) I 1 38\n\n![text](31,142,937,261) Landberg, Johan (1679–1733) akad.räntmästare i Uppsala\n\n![text](35,316,384,372) Stambok 1720–1722"
+}

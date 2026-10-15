@@ -1,0 +1,16 @@
+{
+ "id": "35-0421",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/421",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,239,656,304) Peterspenningen\n\n![text](54,353,920,474) Se: Karlsson, K.H., Erkebiskopen i Uppsala om Peterspenningen. Servitia minuta.\n\n![text](709,524,914,584) X.210a:23."
+}

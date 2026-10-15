@@ -1,0 +1,16 @@
+{
+ "id": "42-0286",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](64,198,429,262) Sjöberg, Birger\n\n![text](62,366,609,432) Folkvisan. [Dikt.] 2 bl., 4:0.\n\n![text](284,488,540,547) i Autografsaml.\n\n![text](61,822,201,898) 1948/42."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0048",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](69,212,531,274) [ P a l m, Gustaf Wilhelm ]\n\n![text](66,383,799,449) Se: Mellin, G. H., Epigram till G. W. Palm."
+}

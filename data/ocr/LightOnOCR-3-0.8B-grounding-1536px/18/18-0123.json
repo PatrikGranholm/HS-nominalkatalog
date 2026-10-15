@@ -1,0 +1,16 @@
+{
+ "id": "18-0123",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](81,100,877,217) Hamilton, Gustaf Ludvig (1817-1863) ryttmästare\n\n![text](81,298,914,410) Geijer, Carl Emanuel von (1777-1865) överste, ståthållare\n\n![text](81,416,953,531) Fullmakt för Gustaf Hamilton till riksdagen med början 15 nov. 1853, 1853\n\n![text](175,590,468,643) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "41-0183",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](659,27,948,106) i: D. 329:8:6.\n\n![text](29,255,729,320) S c h o u l t z , Nils Fredrik von\n\n![text](29,369,993,490) Utdrag ur f.d. landshöfd. m.m. Nils Fredrik von Schoultz lefnadsteckningar."
+}

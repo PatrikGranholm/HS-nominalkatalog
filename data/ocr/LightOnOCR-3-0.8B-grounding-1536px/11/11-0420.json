@@ -1,0 +1,16 @@
+{
+ "id": "11-0420",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,33,962,107) Vf. 91.\n\n![text](46,140,722,213) Ehrensvärd, Carl August\n\n![text](44,254,944,492) Skrifter. Interfolieradt ex. med tillägg och anmärkningar, sannolikt af Bernhard von Beskow. - 1 Vol. 8:o., brunspräckligt pappb  \nmed röd ryggskylt. -\n\n![image](464,827,537,948) black circle with vertical white line inside"
+}

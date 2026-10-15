@@ -1,0 +1,16 @@
+{
+ "id": "35-0090",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/90",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](30,240,920,331) Palmsköldska samlingen\n\n![text](33,357,972,503) Se: Georgii, C.F., Catalog öfver P-s-i Upsala bibliothek. U. 99."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0003",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![page_number](48,197,74,259) I\n\n![text](48,293,968,431) himmelen och på jorden. Lustspel med sång.- Se: Numers, H.K.F., f. Ehrenstam.- = Vp. 137."
+}

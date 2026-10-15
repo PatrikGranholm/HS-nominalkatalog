@@ -1,0 +1,16 @@
+{
+ "id": "18-0261",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](735,21,922,96) * A. 523.\n\n![text](46,200,318,262) Handbok\n\n![text](46,312,968,438) 1608. Interfol. ex. med egenhändiga ant. och tillägg av ärkebiskop E. Benzelius d.ä."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0249",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](829,31,921,109) U.51\n\n![title](35,192,514,261) Anteckningar\n\n![text](38,299,977,485) till \"Birgitta-Bibliografi\". Meddelande nov. 1758 af C.G.Tessin på Åkerö och af C.G.Warmboltz till canzli-rådet M.von Celse."
+}

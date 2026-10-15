@@ -1,0 +1,16 @@
+{
+ "id": "05-0469",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/469",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![page_number](853,84,958,144) Va 10\n\n![text](114,137,936,254) Boethius, Anicius Manlius [Torquatus] Severinus\n\n![text](116,284,730,343) De differentiis topicorum, bok 4.\n\n![text](116,346,972,458) Se: Cicero, Marcus Tullius, Rhetoricorum Libricum Commentariis ...\n\n![image](467,807,540,931) black circle with vertical white line"
+}

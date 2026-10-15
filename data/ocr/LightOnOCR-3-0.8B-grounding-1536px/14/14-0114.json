@@ -1,0 +1,16 @@
+{
+ "id": "14-0114",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](816,43,961,110) I.m.18.\n\n![text](46,157,742,220) F r e d e n h e i m , Carl Fredrik\n\n![text](44,269,883,390) Anteckningar till ärkebiskop Carl Fredrik Mennanders biografi. - Orig. Fol."
+}

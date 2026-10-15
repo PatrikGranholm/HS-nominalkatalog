@@ -1,0 +1,16 @@
+{
+ "id": "23-0180",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,202,670,271) K e l l g r e n , Johan Henrik\n\n![text](50,319,972,503) Ode öfver Poëmet Dagens Stunder.- i: Samlingar ifrån den Gustavianska skalde- perioden.( s.162).- = Vs. 75."
+}

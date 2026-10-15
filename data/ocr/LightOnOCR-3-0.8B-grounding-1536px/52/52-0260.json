@@ -1,0 +1,16 @@
+{
+ "id": "52-0260",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](835,11,968,95) H. 44.\n\n![text](22,232,642,312) Å k e r s t e i n , Johan Otto\n\n![text](24,355,738,422) Den högborne Wase-ätten. Orig. Fol.\n\n![page_number](694,818,866,894) 09Z 75"
+}

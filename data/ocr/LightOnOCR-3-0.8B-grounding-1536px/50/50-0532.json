@@ -1,0 +1,16 @@
+{
+ "id": "50-0532",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/532",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![title](107,193,233,260) Vidbo.\n\n![text](109,311,992,487) Antiquitates af Widbo häridz Kyrkios Reserv- vuet.Donationsbrev m.m.\n\n![text](109,539,494,607) F.b.6. sid.121-151.\n\n![text](700,801,872,881) LES 05"
+}

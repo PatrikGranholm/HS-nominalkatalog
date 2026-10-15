@@ -1,0 +1,16 @@
+{
+ "id": "14-0259",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.46,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](42,158,500,232) Freytag, Petrus\n\n![text](43,272,435,345) Se: Petrus Freytag."
+}

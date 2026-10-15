@@ -1,0 +1,16 @@
+{
+ "id": "26-0224",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](35,44,370,99) Låt människan leva\n\n![text](24,128,855,245) [ Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](48,362,931,418) Låt människan leva. Tj. övers. av Maren Jakerle.\n\n![text](119,531,971,646) i: L 120:1 Bil. till brev från M. Jakerle till Pär Lagerkvist"
+}

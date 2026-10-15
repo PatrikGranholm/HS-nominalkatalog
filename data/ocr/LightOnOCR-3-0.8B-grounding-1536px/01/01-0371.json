@@ -1,0 +1,16 @@
+{
+ "id": "01-0371",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](720,13,946,96) B.456a:1-2.\n\n![text](66,220,667,281) Afzelius, Johan Fredrik Ivar\n\n![text](66,331,987,454) Anteckningar från prof. I. Afzelii föreläsningar i Svensk processrätt. 1-2. [Av Axel Raphael.] Tv. 8:o.\n\n![list](100,504,594,622)\n1. Bevisningen.\n2. Domstolarnes organisation.\n\n![image](464,813,535,931) black circle with vertical gray line inside"
+}

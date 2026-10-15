@@ -1,0 +1,16 @@
+{
+ "id": "42-0185",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](811,19,983,96) H. s. 6.\n\n![text](24,241,379,319) [S i n c l a i r]\n\n![text](26,357,918,486) Engelska stamtaflan öfver famillen Sinclair. Afskr. af C.Matton. Rulle."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0208",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/208",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](18,230,518,311) [V e r e l i u s , Olof]\n\n![text](20,349,961,479) Se: Rudbeck, Olaus, Tal vid Verelii grav. i: F. e. 16.\n\n![text](709,797,883,877) 202 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0492",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,212,406,281) Christina\n\n![text](48,322,538,397) heroisk drame i 4 acter.\n\n![text](212,443,579,514) Se: Kellgren, J.H.\n\n![text](759,439,894,519) V.p.68"
+}

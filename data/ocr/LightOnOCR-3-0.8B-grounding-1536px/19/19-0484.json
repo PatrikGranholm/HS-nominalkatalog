@@ -1,0 +1,16 @@
+{
+ "id": "19-0484",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/484",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](46,191,581,254) Herrestad, härad\n\n![text](46,303,929,424) Se: Ljunitz: Sockenbeskrifning öfver L- och H- 's härader.-\n\n![text](211,461,677,524) = Engestr. B.VIII.2.44."
+}

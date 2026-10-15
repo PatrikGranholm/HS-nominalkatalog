@@ -1,0 +1,16 @@
+{
+ "id": "50-0411",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/411",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](42,210,537,290) [Westman, släkten]\n\n![text](40,327,999,404) Se: Westman, R., [Släkttavlor över...Westman..]\n\n![text](735,451,881,517) H.31 b.\n\n![text](703,806,875,881) 50 410"
+}

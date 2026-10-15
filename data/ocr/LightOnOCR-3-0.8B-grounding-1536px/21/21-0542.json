@@ -1,0 +1,16 @@
+{
+ "id": "21-0542",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](730,62,917,122) L 151:1-7\n\n![text](64,228,977,352) J o h n s o n, Eyvind Olof Verner (1900-1976) fil. dr, förf.\n\n![text](65,406,894,590) 10.437 brev till och från Eyvind Johnson. Övriga brev 136 [Se förteckning i realkatalogen!]"
+}

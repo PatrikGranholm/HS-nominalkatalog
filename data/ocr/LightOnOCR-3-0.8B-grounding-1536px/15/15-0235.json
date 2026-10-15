@@ -1,0 +1,16 @@
+{
+ "id": "15-0235",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](105,139,772,261) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](105,315,861,372) Namnsdagen. Till de tre Johannorna. Dikt.\n\n![text](199,433,493,487) i: Autografsaml."
+}

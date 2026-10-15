@@ -1,0 +1,16 @@
+{
+ "id": "42-0586",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/586",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](779,19,931,106) B. 582.\n\n![text](27,242,385,312) Skråväsen\n\n![text](27,356,887,431) Bidrag till skråhistoria. Tidningsurklipp."
+}

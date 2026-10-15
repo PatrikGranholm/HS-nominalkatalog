@@ -1,0 +1,16 @@
+{
+ "id": "51-0180",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.26,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](159,199,692,265) Vittinge socken, Västm.län.\n\n![text](159,306,387,377) F.h.4: LIX.\n\n![text](698,798,872,874) 621 15"
+}

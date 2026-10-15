@@ -1,0 +1,16 @@
+{
+ "id": "26-0017",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/17",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](801,27,971,106) Vp. 103.\n\n![text](27,247,300,311) Lafitte\n\n![text](29,366,927,484) Fruntimmersvänskapen. Komedi i 1 akt. Bearb. Fol. 12 bl."
+}

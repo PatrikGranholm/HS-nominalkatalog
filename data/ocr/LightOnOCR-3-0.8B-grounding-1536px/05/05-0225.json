@@ -1,0 +1,16 @@
+{
+ "id": "05-0225",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](811,24,957,94) I.o. 2.\n\n![text](38,187,593,262) Björnk lou, Mathias\n\n![text](40,293,956,427) Collegium oratorium...a [M.]Mylonio... 1639. i: Odhelius,E.: Anteckningsbok 1632-42."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0019",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](551,39,945,101) NS 1974/98:8 Edfelt\n\n![text](22,146,775,264) S a c h s, Nelly (Leonie) (1891-1970) förf.\n\n![text](22,324,760,454) Und niemand weiss weiter. Förarbeten 6 s. [Maskinskr., genomslagskop.]"
+}

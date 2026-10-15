@@ -1,0 +1,16 @@
+{
+ "id": "05-0048",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](729,22,896,91) I.b. 40.\n\n![text](38,182,412,248) B i e l k e , Sten\n\n![text](41,284,859,420) Öfnings- och anteckningsbok vid latinska studier... 1640-42. - Orig. 4:0."
+}

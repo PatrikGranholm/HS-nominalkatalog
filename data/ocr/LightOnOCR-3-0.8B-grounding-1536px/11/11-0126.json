@@ -1,0 +1,16 @@
+{
+ "id": "11-0126",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,114,655,181) [Edlander, Petter, högare]\n\n![text](44,231,840,291) Arnell, Axel (1721-1777) riksråd, kanslråd\n\n![text](42,348,951,633) Skuldförbindelse och borgensförbindelse av 1760 jämte besvärsskrift av 1766. Inblandade: Arnell, Axel, Nilsson, Lars, bonde, Gudö by, Österhaninge socken, Feldt, Samuel, högare i Stockholm, Edlander, Petter, högare i Stockholm\n\n![text](100,694,394,746) i: Autografsaml."
+}

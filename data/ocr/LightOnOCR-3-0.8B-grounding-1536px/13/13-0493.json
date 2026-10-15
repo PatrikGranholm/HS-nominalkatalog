@@ -1,0 +1,16 @@
+{
+ "id": "13-0493",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/493",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,175,577,249) F j e l l s t r ö m , Carl\n\n![text](44,296,959,542) Gellivare lappmarck och kyrcka 1771. - Orig. Fol. 3 s. i: Tilas,D.: Topogr.saml.öfv. Sverige.-Fol. = M. 22."
+}

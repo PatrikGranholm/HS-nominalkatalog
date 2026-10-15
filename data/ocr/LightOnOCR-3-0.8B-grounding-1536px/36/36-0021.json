@@ -1,0 +1,16 @@
+{
+ "id": "36-0021",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.58,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](29,244,996,314) \"Philolaus Parrhesiastes\"\n\n![text](29,366,338,433) Nyckel till ...\n\n![text](112,444,998,570) Se: Rothman, J.G., Nyckel till ... i: Vs. 142:1:45a"
+}

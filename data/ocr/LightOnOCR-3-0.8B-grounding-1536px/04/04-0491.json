@@ -1,0 +1,16 @@
+{
+ "id": "04-0491",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/491",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.72,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](35,31,946,101) 1. V.r.52:1-4.\n\n![text](42,267,883,400) Beskow, Elisabeth Maria (pseud.Runa) (1870-1928) förf:a\n\n![text](42,448,353,521) Romaner. [1-4.]\n\n![list](81,536,618,600)\n1. Bröllopet på Lönnvalla.\n\n![list](81,600,974,709)\n2. Hans moders Gud. D.2-3. [D.1 & början av D.2 saknas.]\n\n![list](83,709,436,771)\n3. Tre människor."
+}

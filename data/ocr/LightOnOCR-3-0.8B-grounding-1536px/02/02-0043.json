@@ -1,0 +1,16 @@
+{
+ "id": "02-0043",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](85,109,940,237) Anderberg, Carl-Olof (1914–1972) tonsättare (Malmö)\n\n![text](87,282,682,339) Librettot till Strändernas svall\n\n![text](179,397,557,462) i: L 151:1 (breven)"
+}

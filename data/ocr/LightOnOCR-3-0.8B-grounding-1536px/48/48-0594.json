@@ -1,0 +1,16 @@
+{
+ "id": "48-0594",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/594",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](177,249,344,317) Uppsala.\n\n![text](174,361,957,548) Brev från rektorn i Uppsala skola till pastorn i Sigtuna.\n\n![text](174,590,481,661) F.b.3. sid.189.\n\n![footer](707,801,877,874) 865 87"
+}

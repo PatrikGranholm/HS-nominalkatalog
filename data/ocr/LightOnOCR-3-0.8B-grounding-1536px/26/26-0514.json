@@ -1,0 +1,16 @@
+{
+ "id": "26-0514",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/514",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](51,79,635,144) Landsmålsarkivet\n\n![text](53,191,516,254) Ahnlund, Nils, excerpter.\n\n![text](109,303,761,379) i: L 69:161:Gustav Adolfs akademien"
+}

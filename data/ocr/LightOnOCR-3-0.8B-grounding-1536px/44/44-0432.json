@@ -1,0 +1,16 @@
+{
+ "id": "44-0432",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](29,251,386,317) Stockholm\n\n![text](30,364,994,545) Se: Ludvigsson, R., Cronika. i: Peringskiöld, J., Monumenta Sveo-Gothor. 10,4. F. h. 10.\n\n![text](718,790,894,875) 44 429"
+}

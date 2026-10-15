@@ -1,0 +1,16 @@
+{
+ "id": "16-0528",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,6,944,75) T. 12.\n\n![text](46,174,925,257) \"Gustaf Adolfs ädelmod\"\n\n![text](46,292,942,482) Inventarium för de kläder, som tillhöra pie- cen Lars Sparre och Märta Banér.- Fol. Blått sidenband."
+}

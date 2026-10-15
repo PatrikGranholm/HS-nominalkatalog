@@ -1,0 +1,16 @@
+{
+ "id": "18-0325",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/325",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,13,962,92) * D. 709.\n\n![text](38,192,438,260) H a n d l i n g a r\n\n![text](40,303,964,421) rörande Sveriges yttre politiska förhållanden 1680-1683.-"
+}

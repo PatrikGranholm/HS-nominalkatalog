@@ -1,0 +1,16 @@
+{
+ "id": "02-0333",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](48,107,944,227) [A r b i n, Axel Gustaf von (1784-1856) generalfälttygmästare]\n\n![text](49,279,942,395) Charpentier, Jean Toussaint (1783-1867) överstelöjtnant\n\n![text](47,454,905,569) Skrivelse till regementschefen Axel Gustaf von Arbin ang. bataljonens fältutredning 1829\n\n![text](104,628,400,681) i: Autografsaml."
+}

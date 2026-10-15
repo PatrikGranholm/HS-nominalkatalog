@@ -1,0 +1,16 @@
+{
+ "id": "09-0468",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](31,122,318,182) Danviken\n\n![text](31,234,496,297) Ahnlund, Nils, excerpter.\n\n![text](88,347,277,411) i: L 69:32"
+}

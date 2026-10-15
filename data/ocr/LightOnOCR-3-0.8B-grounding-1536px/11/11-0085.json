@@ -1,0 +1,16 @@
+{
+ "id": "11-0085",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](43,187,436,262) [ E d e n b e r g ]\n\n![text](41,304,958,372) Edenbergska slägtens handlingar. - Orig. Fol.\n\n![text](162,419,571,484) = Engestr. B.VI.1:8."
+}

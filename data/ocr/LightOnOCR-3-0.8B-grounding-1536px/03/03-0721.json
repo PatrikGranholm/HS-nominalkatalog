@@ -1,0 +1,16 @@
+{
+ "id": "03-0721",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,214,711,287) Benzelsjerna, Gustaf\n\n![text](31,333,988,397) Censurer öfwer Widekindis Hist. Gustavi Adolfi.\n\n![text](110,442,641,518) Engestr. B.I.2.1. (nr 15)."
+}

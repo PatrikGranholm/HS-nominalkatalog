@@ -1,0 +1,16 @@
+{
+ "id": "05-0103",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](772,9,918,74) Vf. 47.\n\n![text](39,170,877,240) Bjursten, Anders Herman (1825-66)\n\n![text](38,288,985,531) Efterlämnade egenhändiga manuskript. Poesi och prosa. Bl.a. Serien: Taflor från främmande land ; tal i S.H.T. öfver skalden W.von Braun; Minnen från Gripsholm. - 1 pf. fol."
+}

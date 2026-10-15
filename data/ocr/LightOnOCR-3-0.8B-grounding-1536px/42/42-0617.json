@@ -1,0 +1,16 @@
+{
+ "id": "42-0617",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/617",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](738,19,970,101) B. 608-609.\n\n![text](25,246,383,312) Skrävasen\n\n![text](26,359,681,427) Skräddarnes skrå och handlingar."
+}

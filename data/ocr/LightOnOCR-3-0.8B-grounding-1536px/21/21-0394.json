@@ -1,0 +1,16 @@
+{
+ "id": "21-0394",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/394",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.14,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,190,725,265) Jesusförskrivning\n\n![text](40,307,881,376) Se: Tharmouth, Carl Eric - = * A. 492."
+}

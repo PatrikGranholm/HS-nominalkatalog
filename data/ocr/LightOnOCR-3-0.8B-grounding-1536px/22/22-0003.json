@@ -1,0 +1,16 @@
+{
+ "id": "22-0003",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/3",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,13,940,80) D. 1505.\n\n![text](42,177,938,311) Juan de Zumárraga et de Mexico (f.1468, d.1548).\n\n![text](40,318,961,560) Ang. förhållanden i Mexico. Handskr. ur Reuterholmska samlingen pag.79-124, uttagen ur ett samlingsbå och särskilt bunden 1892. - 1 Vol. Fol."
+}

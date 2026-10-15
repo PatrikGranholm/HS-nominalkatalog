@@ -1,0 +1,16 @@
+{
+ "id": "13-0210",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](36,122,927,237) F a n t, Erik Michael (1754-1817) prof. i hist., kyrkoherde\n\n![text](38,294,724,364) Intyg för herr Samuel Frigelius, 1807\n\n![text](92,414,388,471) i: Autografsaml."
+}

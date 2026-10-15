@@ -1,13 +1,16 @@
 {
  "id": "01-0038",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/38",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 87.84,
+ "temperature": 0.0,
+ "seconds": 6.08,
  "image_size": [
   1536,
   905
  ],
- "text": "![header](28,55,906,119) 1. Ep.A.2b:1–4.\n\n![text](51,245,968,372) A c k e, Johan Axel Gustaf (1859–1924) & A c k e, Eva,f.Topelius (1855–1929)\n\n![text](53,423,989,656) 50 brev och (huvudsakligen) brevkort till och från J.A.G.Acke och Eva Topelius Acke från 20 brevskrivare, samt en anteckningsbok et skissalbum m.m.\n\n![text](51,656,138,715) 1–4.\n\n![list](72,714,238,770)\n1. Brev.\n\n![list](74,769,440,831)\n2. Anteckningsbok."
+ "text": "![header](27,53,906,119) 1. Ep.A.2b:1-4.\n\n![text](51,244,968,372) A c k e, Johan Axel Gustaf (1859-1924) & A c k e, Eva,f.Topelius (1855-1929)\n\n![text](53,422,990,656) 50 brev och (huvudsakligen) brevkort till och från J.A.G.Acke och Eva Topelius Acke från 20 brevskrivare, samt en anteckningsbok et skiss-album m.m.\n\n![text](51,655,138,714) 1-4.\n\n![list](71,712,237,770)\n1. Brev.\n\n![list](73,767,440,831)\n2. Anteckningsbok."
 }

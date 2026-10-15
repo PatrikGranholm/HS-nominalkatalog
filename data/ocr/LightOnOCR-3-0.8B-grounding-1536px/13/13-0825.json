@@ -1,0 +1,16 @@
+{
+ "id": "13-0825",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/825",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,172,544,244) Fornelius, Lars\n\n![text](48,289,279,347) Hans lefnad\n\n![text](109,347,990,470) i: Celse nr 12.: Lärde och berömmelige mäns minnen, sid.73.- = I. 9."
+}

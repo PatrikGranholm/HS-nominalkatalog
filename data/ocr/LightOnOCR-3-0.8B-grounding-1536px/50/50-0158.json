@@ -1,0 +1,16 @@
+{
+ "id": "50-0158",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/158",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](31,123,450,183) Wennberg, Gösta\n\n![text](33,240,166,297) Dikter.\n\n![text](88,349,746,411) = Erik Lindegrens papper L 105:1028\n\n![text](711,793,885,870) 50 157"
+}

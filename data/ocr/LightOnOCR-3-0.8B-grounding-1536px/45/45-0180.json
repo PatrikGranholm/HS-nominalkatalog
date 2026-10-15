@@ -1,0 +1,16 @@
+{
+ "id": "45-0180",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](592,33,912,102) Vp 11e:1980/81:11\n\n![text](55,144,799,212) S t r i n d b e r g , August (1849–1912)\n\n![text](55,264,871,333) Fadern. Bearb.: Lars Bjurman & Jan Håkanson.\n\n![text](55,383,986,450) Pjäshäfte Stadsteatern spelåret 1980/81. [Duplic.]\n\n![page_number](707,797,881,875) 45 178"
+}

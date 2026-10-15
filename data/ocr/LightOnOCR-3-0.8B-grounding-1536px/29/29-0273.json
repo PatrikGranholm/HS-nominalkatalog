@@ -1,0 +1,16 @@
+{
+ "id": "29-0273",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/273",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.14,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](50,141,662,217) [Lundberg, Johan, betjänt]\n\n![text](50,257,940,327) Cederhielm, Carl Wilhelm (1705-1769) kammarherre\n\n![text](48,372,903,494) Anhållan om resepass för betjänten Johan Lundberg 1747\n\n![text](104,548,400,604) i: Autografsaml."
+}

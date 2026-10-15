@@ -1,0 +1,16 @@
+{
+ "id": "22-0312",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](37,193,718,277) [ Kanslikologium ]\n\n![text](37,306,959,441) Se: Benzelstjerna, G.: Utdrag utur - protocoll 1662-1727.-\n\n![text](261,457,672,533) = Engestr. B.IV.2.5."
+}

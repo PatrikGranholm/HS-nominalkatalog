@@ -1,0 +1,16 @@
+{
+ "id": "38-0620",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](89,84,460,143) Routerstam, Anders\n\n![text](89,197,500,254) Sköldebrev 24/1 1774\n\n![text](88,309,727,374) i: Sköldebrevssamlingen, skåp 2"
+}

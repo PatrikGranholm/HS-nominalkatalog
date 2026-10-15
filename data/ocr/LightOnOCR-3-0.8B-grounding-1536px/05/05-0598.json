@@ -1,0 +1,16 @@
+{
+ "id": "05-0598",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](603,64,933,129) Vp 11e:1994/95:3\n\n![text](70,185,543,240) Boldemann, Karin f. Katz\n\n![text](70,297,356,356) Nurbanu (1991)\n\n![text](70,467,728,584) Pjäshäfte Stockholms Stadsteater spelåret 1994/95. Duplic.\n\n![image](457,827,529,946) black circular stamp with vertical white line"
+}

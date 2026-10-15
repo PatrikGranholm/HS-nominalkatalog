@@ -1,0 +1,16 @@
+{
+ "id": "16-0333",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](766,31,979,103) M. 38, 39.\n\n![text](38,164,568,227) Gröndahl, Peter R.\n\n![text](35,277,997,600) En liten oration om Stockholm, hållen på Stockholms rådhus. 1708. Renskr. - 4:o. 56 s. (Def.). Marmor. pb. ———— Renskr. - 4:o. 79 s. Rödt guldblommigt pappomsl.\n\n![image](464,833,535,952) black circle with vertical gray line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0412",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](809,74,954,144) S.54 a.\n\n![text](34,269,711,338) Linderholm, Frans August\n\n![text](37,383,933,567) [Illustrerad beskrivning av den antika guda-världen. Text med laverade tuschteckningar]. [Föret.undert.] 89 opag. bl.\n\n![footer](35,896,264,967) acc.1960/16"
+}

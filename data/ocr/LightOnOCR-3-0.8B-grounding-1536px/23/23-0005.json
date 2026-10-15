@@ -1,0 +1,16 @@
+{
+ "id": "23-0005",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.4,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](35,181,638,255) Karlbergs slott\n\n![text](38,299,981,480) Se: Rüdling, J.G.: Als ... Königin Ulrica Eleonora ... dero ... Namenstag auf ... Carlberg celebriert hat. 1736.- = Vt. 56."
+}

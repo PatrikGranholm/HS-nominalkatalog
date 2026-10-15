@@ -1,0 +1,16 @@
+{
+ "id": "42-0446",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/446",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,244,544,317) Skara fögderi\n\n![text](29,361,438,428) Jordebok. 1777. Fol.\n\n![text](192,474,558,540) Engestr. C.IX.1.2."
+}

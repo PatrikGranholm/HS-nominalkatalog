@@ -1,0 +1,16 @@
+{
+ "id": "24-0102",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](820,16,948,99) x.988.\n\n![text](24,190,625,261) Kofferdjömän\n\n![text](27,309,924,379) Tabeller över Coopwardie-Sjömän och fartyg."
+}

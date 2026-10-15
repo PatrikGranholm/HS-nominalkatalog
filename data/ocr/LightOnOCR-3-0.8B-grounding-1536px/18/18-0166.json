@@ -1,0 +1,16 @@
+{
+ "id": "18-0166",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](72,41,305,101) Hammarskjöld\n\n![text](74,114,657,172) Hammarskjöldiana\n\n![text](75,223,779,280) Se: Provisorisk förteckning i realkat."
+}

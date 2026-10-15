@@ -1,0 +1,16 @@
+{
+ "id": "32-0272",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](683,19,931,103) i: V.s. 143.\n\n![text](29,244,446,311) M ö r n e r , Hampus\n\n![text](29,355,992,477) Verser på örlogs-skeppet Gustaf den store m.fl. dikter."
+}

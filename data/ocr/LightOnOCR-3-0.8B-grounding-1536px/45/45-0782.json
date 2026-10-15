@@ -1,0 +1,16 @@
+{
+ "id": "45-0782",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/782",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](164,254,633,327) Stånga socken, Gotl.län.\n\n![text](162,369,450,441) F.1.9:3 bl.75.\n\n![text](707,798,879,877) 45 779"
+}

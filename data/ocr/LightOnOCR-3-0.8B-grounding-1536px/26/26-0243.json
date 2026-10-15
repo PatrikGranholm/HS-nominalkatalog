@@ -1,0 +1,16 @@
+{
+ "id": "26-0243",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](818,19,970,102) R. 17.\n\n![text](24,235,764,318) Lagerlöf, Petrus (1648–1699)\n\n![text](29,351,660,412) Grammatica methodica. Avskrift."
+}

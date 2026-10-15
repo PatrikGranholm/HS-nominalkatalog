@@ -1,0 +1,16 @@
+{
+ "id": "35-0368",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/368",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](35,39,68,105) H\n\n![header](783,25,951,100) S. 29 c.\n\n![text](27,252,996,491) P e r s o n n e , Nils Papper. 8. Föreläsningar i mimik, hållna i dramatiska tea- terns elevskola. 1 vol. 4:0.\n\n![footer](57,888,207,974) 1928/27"
+}

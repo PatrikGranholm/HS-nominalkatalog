@@ -1,0 +1,16 @@
+{
+ "id": "03-0516",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](757,51,940,120) i: Vo.49.\n\n![text](40,207,883,290) Bellmanska sällskapet\n\n![text](40,324,877,451) Handlingar från B-s-. 5 bl.Fol., 8 bl. - 4:0. Konv."
+}

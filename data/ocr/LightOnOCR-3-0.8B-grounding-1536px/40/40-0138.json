@@ -1,0 +1,16 @@
+{
+ "id": "40-0138",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/138",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.53,
+ "image_size": [
+  1536,
+  981
+ ],
+ "text": "![text](22,229,622,294) Salpetersjuderi\n\n![text](25,336,985,451) Se: Anckarström, J.J., Chemiske tankar och rön X. 577."
+}

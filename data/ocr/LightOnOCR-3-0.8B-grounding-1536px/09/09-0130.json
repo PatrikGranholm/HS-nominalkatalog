@@ -1,0 +1,16 @@
+{
+ "id": "09-0130",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](701,54,875,120) M 171 a 8\n\n![text](75,190,837,309) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](77,371,966,542) Alfabetisk personförteckning med troligen arkivhämningsingar. Hör till forskningarna i fransk marinhistoria."
+}

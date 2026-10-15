@@ -1,0 +1,16 @@
+{
+ "id": "15-0205",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/205",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](51,143,838,227) [ G e i j e r, Christina Ulrika, f. Geijer\n\n![text](722,261,942,344) (1813-1843)]\n\n![text](92,408,281,469) 1 dödsruna\n\n![text](274,528,446,592) i: L 50:5"
+}

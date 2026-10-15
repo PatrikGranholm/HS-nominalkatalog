@@ -1,0 +1,16 @@
+{
+ "id": "07-0602",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](772,44,922,112) M. 231.\n\n![text](41,173,497,247) C e l s e , Magnus von\n\n![text](38,288,959,479) Dagbok under en resa genom Sverige ,Danmark, Holland, Frankrike och Tyskland åren 1741-42. - Orig, Fol."
+}

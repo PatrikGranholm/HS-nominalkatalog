@@ -1,0 +1,16 @@
+{
+ "id": "42-0054",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](25,240,768,317) Sigismund II August\n\n![text](29,356,968,544) Se: Kossucki, Stanislaus, Index librorum juris prudentiæ in Bibliotheca D. Sigismundi II Augusti. 1553. Folio. U. 380."
+}

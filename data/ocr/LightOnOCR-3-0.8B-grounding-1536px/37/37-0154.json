@@ -1,0 +1,16 @@
+{
+ "id": "37-0154",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/154",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](87,147,399,204) R a d o , James\n\n![text](87,262,562,379) Se: Ragna, Gerome i: Vp 11e:1999/00:14\n\n![text](87,429,974,492) Pjäshäfte (duplic.), Stockholms Stadsteater\n\n![text](84,698,536,786) Se även Realkatalogen!"
+}

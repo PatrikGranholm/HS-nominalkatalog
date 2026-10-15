@@ -1,0 +1,16 @@
+{
+ "id": "16-0460",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/460",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](56,73,944,162) [Gustav I (omkr. 1496-1560) svensk konung]\n\n![text](57,193,278,254) Gustav Vasa.\n\n![text](54,307,516,375) Ahnlund, Nils, excerpter.\n\n![text](111,422,316,484) i: L 69:116"
+}

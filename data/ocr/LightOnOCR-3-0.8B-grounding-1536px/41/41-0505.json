@@ -1,0 +1,16 @@
+{
+ "id": "41-0505",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/505",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](131,127,597,190) S e r g e l (släktpapper)\n\n![text](168,235,824,354) Se provisorisk förteckning i huvudrealkat.\n\n![text](596,374,804,442) [L 1979/24]"
+}

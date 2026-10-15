@@ -1,0 +1,16 @@
+{
+ "id": "41-0248",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](729,21,898,88) I s 12 b\n\n![text](35,214,979,339) Schubert, John Nils Oscar (1876–1946) bankdirektör\n\n![text](33,384,998,515) Mina musik- och musikerminnen. Nedskrivna 1944–1946. (1), 76 s. [Maskinskrift.] 4:0. Kart.bd.\n\n![footer](70,883,224,968) 1957/24"
+}

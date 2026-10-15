@@ -1,0 +1,16 @@
+{
+ "id": "48-0488",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](724,16,975,92) i: Vt. 128.\n\n![text](21,235,445,312) [U n d e n , Petter]\n\n![text](23,351,683,427) Verser vid hans begrafning 1741.\n\n![text](711,801,883,875) 48 487"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0108",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.71,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](772,62,896,127) I.b.3.\n\n![title](36,225,474,294) Banér, Christina\n\n![text](38,332,996,644) Jungfru C- B-s til sin syster gifna berättelse om the wid Stångebro i hertig Carls händer förslagne råd-spersoner, isynnerhet... herr Gustav Banér's fängelse och... ömkelige afgång d. 20 Martii 1600. - Afskrift. 4:0."
+}

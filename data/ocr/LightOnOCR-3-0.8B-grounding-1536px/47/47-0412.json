@@ -1,0 +1,16 @@
+{
+ "id": "47-0412",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.46,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](31,62,868,133) 1. L.16:3a-g.\n\n![text](48,261,999,396) Th y s e l i u s, Pehr Erik Ludvig (1808-1881) prost\n\n![text](48,444,973,574) Brev, tal, theseer m.m. samt div.tryck av P-T- och andra.\n\n![text](50,581,134,641) a-g.\n\n![list](112,627,520,689)\na. Brev. Se brevkat.\n\n![list](111,681,953,809)\nb. Tal öfver...Sten G:son Sture, hållet i sällsk. Manhem...1826.\n\n![text](705,803,872,872) LLb 2b"
+}

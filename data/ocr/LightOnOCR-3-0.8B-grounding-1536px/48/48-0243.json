@@ -1,0 +1,16 @@
+{
+ "id": "48-0243",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/243",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.74,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,244,518,317) Turnhout, Gerard\n\n![text](22,362,309,431) 1 komposition.\n\n![text](86,474,962,542) i: Cellectio motettorum ... S. 227.\n\n![text](703,801,875,879) 242 87"
+}

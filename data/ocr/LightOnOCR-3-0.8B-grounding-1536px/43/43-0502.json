@@ -1,0 +1,16 @@
+{
+ "id": "43-0502",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/502",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](738,25,988,102) B. 565: 1-2.\n\n![text](29,249,668,316) Stadsprivilegier\n\n![text](28,363,931,488) Handlingar, privilegier m.m. rörande svenska städerna och borgerskapet. 4:0.\n\n![text](711,798,879,872) 501 87"
+}

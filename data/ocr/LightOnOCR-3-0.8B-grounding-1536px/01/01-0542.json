@@ -1,0 +1,16 @@
+{
+ "id": "01-0542",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/542",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](642,29,970,212) Autografaml. Sv. Saml. Böcker\n\n![text](24,218,217,281) Album\n\n![text](11,318,885,568) 'Αυτόγραφα continens virorum, qvi diversi status atque ordinis in veteribus jam vel novis memoriis celebrantur. Arosiae d. 7 Sept. 1818. E.G.Hammarström. 8:0. 1 Vol.\n\n![image](464,829,535,948) black circle with vertical white line inside"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0200",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](29,45,181,101) Barabbas\n\n![text](14,138,848,259) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](12,347,944,521) Lamont, William H. F., Brev till Pär Lagerkvist, 3 st., 1951-52 & bil.: div. uppsatser av studenter om Barabbas.\n\n![text](142,607,330,665) i: L 120:1"
+}

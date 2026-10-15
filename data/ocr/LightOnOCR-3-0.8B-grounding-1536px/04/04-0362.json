@@ -1,0 +1,16 @@
+{
+ "id": "04-0362",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/362",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](812,42,940,110) X.333.\n\n![title](37,211,353,279) Bergverk\n\n![text](37,322,999,441) Strödda uppsatser rörande Bergverk och manufaktur er från 1600-1700-talen."
+}

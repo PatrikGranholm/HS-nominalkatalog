@@ -1,0 +1,16 @@
+{
+ "id": "48-0720",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](757,3,966,67) X.210a:30.\n\n![text](39,224,950,294) U t t e r, Per Månsson (1566–1623) arkivarie\n\n![text](40,345,999,467) Utdrag ur Per M:son·Utters Collectanea genealogica [i Riksarkivet]. lit.8:o. 1 vol.\n\n![text](703,804,875,880) 6L2 8b"
+}

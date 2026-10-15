@@ -1,0 +1,16 @@
+{
+ "id": "34-0390",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](51,114,924,224) [Oxenstierna, Carl Gustaf (1655-1686) överste, minister]\n\n![text](51,271,759,335) Cronstedt, Mårten (1638-1709) direktör\n\n![text](51,390,943,504) Transumt av greve Carl Gustaf Oxenstiernas resolutioner givna d 30 maj 1678\n\n![text](107,562,403,616) i: Autografsaml."
+}

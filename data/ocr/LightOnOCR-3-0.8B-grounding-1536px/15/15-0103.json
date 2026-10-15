@@ -1,0 +1,16 @@
+{
+ "id": "15-0103",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](595,53,899,118) Vp 11e:1988/89:3\n\n![text](57,157,801,227) García Lorca, Federico (1898–1936)\n\n![text](56,276,934,393) LORCA, en samling småstycken av Federico García Lorca.\n\n![text](55,448,985,571) Pjäshäfte Stockholms Stadsteater spelåret 1988/89. [Duplic.]"
+}

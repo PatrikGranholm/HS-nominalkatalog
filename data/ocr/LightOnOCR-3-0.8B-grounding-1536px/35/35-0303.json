@@ -1,0 +1,16 @@
+{
+ "id": "35-0303",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](787,31,958,106) F. i. 3.\n\n![text](31,251,837,317) Peringskiöld, Johan Fredrik\n\n![text](31,366,975,540) Pauli Warnefridi Longobardi, Historia Longobardorum eller Om Longobardernas Bedrifter,... öfvers. af J.F.Peringskiöld."
+}

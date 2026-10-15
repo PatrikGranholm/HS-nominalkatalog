@@ -1,0 +1,16 @@
+{
+ "id": "09-0005",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](66,146,427,222) [ D a c k e, Nils ]\n\n![text](68,267,444,327) \"Nils Dackes hwffwd\"\n\n![text](66,324,759,390) Teckning i marginalen fol 85 v i D 31"
+}

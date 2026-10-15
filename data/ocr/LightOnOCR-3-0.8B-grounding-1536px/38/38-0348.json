@@ -1,0 +1,16 @@
+{
+ "id": "38-0348",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](757,25,905,92) Hu 22.\n\n![text](27,239,966,592) Rodriguez de Barreyro, Alonso. Dombrev rörande adelskap jämte avgöranden i en del smärre rättsangelägenheter, utfärdat den 12 maj 1588. Fol., modernt perg.bd. Med tvenne blad ornerade med miniatyrer."
+}

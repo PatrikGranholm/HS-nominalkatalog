@@ -1,0 +1,16 @@
+{
+ "id": "19-0219",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](862,54,967,123) Ih 45\n\n![text](71,137,906,207) [H e i d e n s t a m, Verner von (1859-1940)]\n\n![text](86,309,907,492) Heidenstam, Emilie von, f. Uggl a (1856-1938) Dagbok 20 okt. 1880 - 6 okt. 1893 [äktenskapet med Verner von H.]"
+}

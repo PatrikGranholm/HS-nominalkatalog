@@ -1,0 +1,16 @@
+{
+ "id": "05-0239",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/239",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](48,106,994,220) Björnram, Gustaf (1745-1801) protokollsekr. tolk, mystiker\n\n![text](50,257,742,329) Spådom över änkedrottningens död 1782\n\n![text](105,377,405,437) i: Autografsaml."
+}

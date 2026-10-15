@@ -1,0 +1,16 @@
+{
+ "id": "07-0112",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/112",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](814,15,961,92) Vf. 59.\n\n![text](42,178,578,256) C a r d o n , Oscar Birger\n\n![text](40,294,920,421) Noveller och poemer i författarens egen utskrift. - 1 pf. Fol."
+}

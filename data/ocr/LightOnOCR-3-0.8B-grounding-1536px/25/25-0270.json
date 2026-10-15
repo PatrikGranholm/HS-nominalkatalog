@@ -1,0 +1,16 @@
+{
+ "id": "25-0270",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.21,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](25,244,474,321) Kyrkordning\n\n![text](29,362,944,488) Se: Matthiæ, J., Utkast till en Kyrkoordning. i: Engestr. B.X.1.56."
+}

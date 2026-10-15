@@ -1,0 +1,16 @@
+{
+ "id": "06-0640",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,54,906,129) X.339.\n\n![text](38,259,552,324) Brudin, Carl Etienne\n\n![text](38,367,999,722) Åtskilliga uppskrifningar i bokbindare-konsten af Carl Etienne Brudin 1836 [jämte] Försök till jemförelse emellan Franska, Engelska, Tyska och Svenska bokbindare-konsten även som Franska bokbindarekonstens fullkomliga beskrifning av C-E-B- 18 24/6 38.\n\n![footer](34,880,164,954) 1960/6"
+}

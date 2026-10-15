@@ -1,0 +1,16 @@
+{
+ "id": "22-0513",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](753,29,942,101) D. 756 a.\n\n![text](46,172,375,247) [ Carl XII ]\n\n![text](44,290,905,411) Instruktion för kronprins Carl, sedermera Carl XII. -"
+}

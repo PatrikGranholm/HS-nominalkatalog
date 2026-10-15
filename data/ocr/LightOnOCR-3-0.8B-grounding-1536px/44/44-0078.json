@@ -1,0 +1,16 @@
+{
+ "id": "44-0078",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,25,991,95) i: Vt. 128.\n\n![text](26,241,892,318) [S t e n b e r g , B. Joh. demoiselle]\n\n![text](27,357,578,427) Verser vid hennes död 1827.\n\n![page_number](703,803,875,880) 44 077"
+}

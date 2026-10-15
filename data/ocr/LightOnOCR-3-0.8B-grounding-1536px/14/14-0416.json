@@ -1,0 +1,16 @@
+{
+ "id": "14-0416",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](742,5,931,77) * D. 374.\n\n![text](48,157,970,235) Frondin, Elias (1686-1761), Professor.\n\n![text](48,274,999,401) Föreläsningar i Svenska historien (Hednatiden). Fol."
+}

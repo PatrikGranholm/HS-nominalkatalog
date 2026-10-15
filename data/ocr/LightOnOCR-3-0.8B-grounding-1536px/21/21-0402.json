@@ -1,0 +1,16 @@
+{
+ "id": "21-0402",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](764,10,953,83) * D. 381.\n\n![text](37,199,733,262) Johan I af Pfalz-Zweibrücken\n\n![text](35,312,972,433) Oratio de Christophoro Bauaro rege Suecie, Dacie et Noruegiae ... Afskr. fr.1600-t.- Fol."
+}

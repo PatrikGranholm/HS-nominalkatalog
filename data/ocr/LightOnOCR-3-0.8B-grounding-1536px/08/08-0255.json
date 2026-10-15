@@ -1,0 +1,16 @@
+{
+ "id": "08-0255",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](42,148,961,279) C o l l i n g , Lars Johan, professor, f.1714, d.1786.\n\n![text](40,272,988,396) Se:[Lagfarenhet], Collings m.fl. föreläsningar i L -.\n\n![text](183,445,611,508) = Engestr. B.IX.2.27."
+}

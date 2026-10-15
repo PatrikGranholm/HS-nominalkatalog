@@ -1,0 +1,16 @@
+{
+ "id": "02-0818",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/818",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,154,443,212) A t t l i n g, Lennart\n\n![text](29,260,900,328) Dikter. [Med missiv.] Maskinskrivet manuskript.\n\n![text](65,408,718,470) = Erik Lindegrens papper L 105:970"
+}

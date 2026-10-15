@@ -1,0 +1,16 @@
+{
+ "id": "05-0667",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/667",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](646,34,916,153) * D. 870-874; 876-880.\n\n![text](37,217,412,282) B o n d e , Gustaf\n\n![text](38,316,922,454) Om Sveriges tillstånd under k.Friedrichs af Hessen regering."
+}

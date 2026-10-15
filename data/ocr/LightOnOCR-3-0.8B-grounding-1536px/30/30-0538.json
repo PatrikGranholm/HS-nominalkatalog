@@ -1,0 +1,16 @@
+{
+ "id": "30-0538",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/538",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![title](0,0,862,800) STOP 30 M-MAY"
+}

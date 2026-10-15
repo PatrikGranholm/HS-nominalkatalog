@@ -1,0 +1,16 @@
+{
+ "id": "24-0410",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.43,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,247,666,314) Kristina, sv. drottning\n\n![text](25,362,964,484) Brev till \"Hauts et puissants seigneurs\", ang. de Bremond, dat. 22 jan. 1689.\n\n![text](191,527,761,597) Engestr. B.I:1:1. (N:o 127)."
+}

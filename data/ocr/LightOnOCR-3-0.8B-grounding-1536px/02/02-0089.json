@@ -1,0 +1,16 @@
+{
+ "id": "02-0089",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![page_number](812,13,905,83) Vf.5\n\n![text](40,183,900,303) Andersson, Johan Fredrik, skeppsbyggm.\n\n![text](40,350,899,480) Föredrag i Bildningscirkeln m.fl. 1848-54. - Fol."
+}

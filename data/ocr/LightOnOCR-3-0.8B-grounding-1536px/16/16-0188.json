@@ -1,0 +1,16 @@
+{
+ "id": "16-0188",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](25,214,875,301) Grims saga lodinkinna\n\n![text](27,337,661,413) Grim Lodinkins saga [i utdrag].\n\n![text](148,454,722,530) Engestr. B.III.1.19.(nr 12)."
+}

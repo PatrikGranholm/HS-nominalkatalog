@@ -1,0 +1,16 @@
+{
+ "id": "27-0211",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](62,204,503,288) Legouvé, Ernest\n\n![text](148,379,972,509) Se: Scribe, A.E. & Legouvé, E., När damerna föra krig. 1870-talet.\n\n![text](657,498,888,569) V.p.11 b 17"
+}

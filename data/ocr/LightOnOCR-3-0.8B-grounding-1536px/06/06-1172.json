@@ -1,0 +1,16 @@
+{
+ "id": "06-1172",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](40,167,440,247) Böttiger, G\n\n![text](38,287,998,527) Handlingar rörande Komittén för afgifvande af förslag till stadga för sinnessjukes vård och behandling 1855, med ändringar af C. J. Ekströmer.\n\n![text](183,525,998,652) i: Ekströmer, C.J.: Skrifter och anteckningar i medicin. 4. - X. 8."
+}

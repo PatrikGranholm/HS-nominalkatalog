@@ -1,0 +1,16 @@
+{
+ "id": "50-0108",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/108",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](38,123,872,207) [W e l l e r, Botolph (1664-1736) kyrkoherde]\n\n![text](36,234,875,318) Bosin, Erik (1654-1715) häradshövding, lagman\n\n![text](36,357,835,427) Resepass för kyrkoherde Botolph Weller 1710\n\n![text](91,471,387,529) i: Autografsaml.\n\n![text](701,801,875,880) 20L 05"
+}

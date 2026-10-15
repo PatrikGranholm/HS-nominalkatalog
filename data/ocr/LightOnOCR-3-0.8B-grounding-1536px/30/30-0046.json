@@ -1,0 +1,16 @@
+{
+ "id": "30-0046",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](775,27,948,114) $\\times$ D. 387.\n\n![text](27,252,482,321) Magnus, Johannes\n\n![text](27,358,934,487) Historia om de Göter och Svenske. Öfvers. af Claus Terserus. Orig. Fol.\n\n![text](270,537,948,602) Fragmentarisk öfversättning. Fol.\n\n![text](840,587,988,657) D. 388."
+}

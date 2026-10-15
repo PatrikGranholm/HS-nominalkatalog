@@ -1,0 +1,16 @@
+{
+ "id": "06-0399",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](100,137,805,269) [ B r e n t a n o, Clemens (1778-1842) Ty. förf. ]\n\n![text](98,436,771,562) E k, Emy. Excerpter och anteckningar i: L 147:22"
+}

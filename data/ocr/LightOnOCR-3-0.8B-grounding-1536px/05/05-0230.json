@@ -1,0 +1,16 @@
+{
+ "id": "05-0230",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,171,674,244) [ Björnlou, Matthias]\n\n![text](37,287,979,466) Se: [Björnlou, Margareta, f. Wallerstedt]: Handlingar rörande arfsfördelningen. I.b. 47."
+}

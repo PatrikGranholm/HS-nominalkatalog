@@ -1,0 +1,16 @@
+{
+ "id": "30-0269",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/269",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](805,61,976,138) I. m. 7.\n\n![text](11,257,999,503) [Manderström, Christoffer Rutger Ludvig] Handlingar rör. greve Ludvig Manderström. Fol. 1 pf."
+}

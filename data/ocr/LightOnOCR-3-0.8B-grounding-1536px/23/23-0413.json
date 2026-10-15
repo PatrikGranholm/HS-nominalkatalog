@@ -1,0 +1,16 @@
+{
+ "id": "23-0413",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](718,15,1000,80) Kempes autogr\n\n![text](43,232,1000,311) Kjellberg, Wilhelm (1810–1864) regissör\n\n![text](48,348,1000,469) [Meddelande till balettpersonalen] 11 nov. 1840. Tv.16:o. 1 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "16-0225",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](24,234,357,297) +Gripsholm\n\n![text](62,411,300,464) Slottsteatern.\n\n![text](61,458,962,584) Se: Gustaf III, Fyra teateraffischer ... 1776 och ... 1777 för slottsteatern på Gripsholm. J.28."
+}

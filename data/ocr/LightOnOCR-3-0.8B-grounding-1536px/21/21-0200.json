@@ -1,0 +1,16 @@
+{
+ "id": "21-0200",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.05,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](519,72,912,141) Vp 11d:1999./2000:6\n\n![text](275,251,914,431) I sista minuten-Millennierevy med texter av Sven-Hugo Persson m.fl.\n\n![text](279,536,875,658) Duplic. pjäsmanus, Stockholms Stadsteater\n\n![image](461,836,532,954) black circular stamp with vertical white line"
+}

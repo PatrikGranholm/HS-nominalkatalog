@@ -1,0 +1,16 @@
+{
+ "id": "42-0423",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.29,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](162,199,670,272) Sjösås socken, Kronob.län.\n\n![text](161,309,327,384) F.1.9:4."
+}

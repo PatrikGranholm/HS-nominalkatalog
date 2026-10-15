@@ -1,0 +1,16 @@
+{
+ "id": "03-0733",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/733",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](20,222,701,292) Benzelsjerna, Gustaf\n\n![text](24,341,490,403) Om Holland och Halland.\n\n![text](104,448,634,522) Engestr. B.III.2.3.(nr 5)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0015",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.48,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](783,28,951,99) I. p. 2.\n\n![text](29,245,996,368) [P a i j k u l l , Otto Arnold von ( ) Generallöjtnant]\n\n![text](27,364,996,541) Kongl. Rättens sentence och domb vppå dhet klagemåhl som Thomas Fehman å nyo har anbefalt emot O- A- v.P- afsagd 1706. Fol. Afskr."
+}

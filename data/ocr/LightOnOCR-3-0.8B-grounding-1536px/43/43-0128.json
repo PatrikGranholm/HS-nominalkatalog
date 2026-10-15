@@ -1,0 +1,16 @@
+{
+ "id": "43-0128",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](700,66,855,132) Ep. S 40\n\n![text](25,244,478,310) Snoilsky, Carl\n\n![text](24,356,990,481) Fem st. handteckningar av C- S- från hans första ungdom. 5 bl. lit. 8:o. i konvol.\n\n![text](24,528,950,656) [Ett till gåvan hörande portr. införlivat med portr.saml. Gåva av Gurlí af Schmidt].\n\n![footer](705,806,876,880) 421 87"
+}

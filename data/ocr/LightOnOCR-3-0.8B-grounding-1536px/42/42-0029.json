@@ -1,0 +1,16 @@
+{
+ "id": "42-0029",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](794,24,927,110) M. 58.\n\n![text](25,254,340,322) Siggesta\n\n![text](22,357,992,494) Fyra fastebref från åren 1699, 1703, 1705, 1748 å Siggesta, Bohlwik m.m. Orig. på perg."
+}

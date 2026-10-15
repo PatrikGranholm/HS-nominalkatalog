@@ -1,0 +1,16 @@
+{
+ "id": "30-0288",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](768,57,894,122) Vp 331\n\n![text](35,131,648,191) M a n k e l l , Henning (1948- )\n\n![text](36,244,868,364) BALLADEN OM JOHN GUNDERSEN. 1993. Duplic. pjäshäfte."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0636",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](768,61,870,125) D 348\n\n![text](44,163,644,287) S k y t t e, Bengt ( - 1683) friherre, riksråd\n\n![text](42,338,977,575) Historiska handlingar och utdrag: 1. till Sveriges historia; 2. till Liflands historia; 3. Utdrag; 4. Förslag till upprättande af en generalinspector ... af manufacturer. Orig. Fol."
+}

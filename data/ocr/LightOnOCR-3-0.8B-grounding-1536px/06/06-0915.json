@@ -1,0 +1,16 @@
+{
+ "id": "06-0915",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/915",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](55,137,879,205) Burman, Fale Abraham (1758-1809) rektor\n\n![text](56,245,712,312) Kvitto på utdelad premiemedalj 1792\n\n![text](113,364,411,421) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0154",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/154",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](701,58,896,123) M 171 a 10\n\n![text](94,194,857,315) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](98,374,816,434) Anteckningar med topografiskt innehåll."
+}

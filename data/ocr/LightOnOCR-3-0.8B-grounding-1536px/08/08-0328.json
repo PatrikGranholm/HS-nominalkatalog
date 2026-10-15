@@ -1,0 +1,16 @@
+{
+ "id": "08-0328",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.85,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](604,39,974,109) Trycksaml. Astron.\n\n![header](675,112,875,175) *Mater 27*\n\n![title](37,159,474,229) **Coppernicus**\n\n![text](37,261,955,628) Autograf af C- i ett tryckt exemplar: Sphera mundi, venetiis 1518. - Fol. - Ex. har tillhört K.B. före slottsbranden och hade nr.137. I 1698 års kat.nr.34 bl.mathematici in folio. Ex., skänktes af Coppernicus till Joachim Rethicus."
+}

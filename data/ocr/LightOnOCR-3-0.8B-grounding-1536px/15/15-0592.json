@@ -1,0 +1,16 @@
+{
+ "id": "15-0592",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](688,62,914,129) Acc. 1984/45\n\n![text](79,170,399,234) Gjötterberg, Eddy\n\n![text](78,281,215,344) Samling\n\n![text](116,396,797,454) Se provisorisk förteckning i realkat.\n\n![text](792,504,860,581) [L]\n\n![text](706,625,964,687) Gjötterberg, E."
+}

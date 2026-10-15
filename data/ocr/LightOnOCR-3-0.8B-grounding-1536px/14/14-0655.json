@@ -1,0 +1,16 @@
+{
+ "id": "14-0655",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/655",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](51,135,392,207) [F u r s t, Moses]\n\n![text](51,248,890,313) Adlerfelt, Per (1680-1743) riksråd, kanslråd\n\n![text](51,366,796,426) Resepass utfärdat av Per Adlerfelt, 1723\n\n![text](109,484,404,537) i: Autografsaml."
+}

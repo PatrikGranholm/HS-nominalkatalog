@@ -1,0 +1,16 @@
+{
+ "id": "01-0084",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](46,199,437,271) [ A d e l , Svensk ]\n\n![text](44,311,977,501) Samlingsband innehållande handlingar rörande svenska adeln. Afskrifter utom Peringshiöld, Sv. Ridderskap. Fol.\n\n![text](209,543,636,613) = Engestr. osign. 43."
+}

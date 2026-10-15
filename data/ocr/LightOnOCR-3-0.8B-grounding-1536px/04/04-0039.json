@@ -1,0 +1,16 @@
+{
+ "id": "04-0039",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](779,43,966,109) Vt.128:1.\n\n![text](46,216,401,282) Berg, Wendela\n\n![text](48,327,905,392) Verser vid hennes 58:de födelsedag. - 4:0.\n\n![text](166,388,761,450) — ? Till moster Wendela. - 4:0."
+}

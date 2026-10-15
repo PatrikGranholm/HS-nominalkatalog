@@ -1,0 +1,16 @@
+{
+ "id": "32-0597",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/597",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](154,197,807,265) Njurunda socken, Västernorr l. län.\n\n![text](153,303,442,379) F.h.5. avd.24."
+}

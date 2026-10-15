@@ -1,0 +1,16 @@
+{
+ "id": "03-0366",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](59,135,935,240) Beek, Michel Michelson, liberi inspector i räknekammaren\n\n![text](61,295,970,417) Ämbetsed vid tillträdandet av tjänsten som liberi inspektor 1643\n\n![text](116,474,415,531) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "37-0343",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](779,17,931,102) B. 341.\n\n![text](29,248,607,314) Reftelius, Johannes\n\n![text](29,357,975,544) Collegium Juridicum in Sveciæ regni Leges Provinciales habitum a Professore consultissimo Joanne Reftelio. Upsaliae Aº 1713-1716."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0771",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/771",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](725,22,977,103) i: S. 60 a.\n\n![text](27,242,507,427) Wil t , Dominicus Ver 3 handteckningar.\n\n![text](705,806,877,879) 50 770"
+}

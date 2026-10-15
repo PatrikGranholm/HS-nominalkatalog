@@ -1,0 +1,16 @@
+{
+ "id": "37-0027",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](755,72,854,135) A 781\n\n![text](54,153,839,300) Les P s e a v m e s de David. Escrit par Esther Inglis le XV de Sept: 1612."
+}

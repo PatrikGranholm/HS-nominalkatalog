@@ -1,0 +1,16 @@
+{
+ "id": "19-0089",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/89",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](648,64,820,125) L 95:2:13\n\n![text](51,141,857,262) Hedenvind - Eriksson, Gustav (1880-1967) författare\n\n![text](49,311,814,377) Med rallarkärra mot dikten. Sthlm. 1944.\n\n![text](50,428,557,484) Med ded. till Moa Martinson"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0379",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/379",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](29,254,505,319) N e l a n d e r , Johan\n\n![text](31,367,520,437) Utdrag ur Dissert. Acad.\n\n![text](112,469,994,609) i: Fischerström, J., Åtskilliga anmärkningar och utdrag ... Vs. 54."
+}

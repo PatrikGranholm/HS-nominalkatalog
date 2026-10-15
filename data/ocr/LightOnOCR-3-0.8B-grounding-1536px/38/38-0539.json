@@ -1,0 +1,16 @@
+{
+ "id": "38-0539",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/539",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.29,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](28,244,425,307) Rosenmarin\n\n![text](30,354,992,481) Se: Gandelinus, J.: En lithen trachtat om R- X. 47."
+}

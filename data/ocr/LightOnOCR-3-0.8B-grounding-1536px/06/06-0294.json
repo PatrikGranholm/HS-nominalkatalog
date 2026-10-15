@@ -1,0 +1,16 @@
+{
+ "id": "06-0294",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/294",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](803,27,904,90) L 104\n\n![header](40,90,586,146) Breitholtz, släkten\n\n![text](40,205,959,716) Släktarkiv: släktföreningshandlingar; papper rörande enskilda släktmedlemmar; antavlor; korrespondens; utdrag ur arkivhandlingar; fotografier; genealogisk, biografisk, historisk och geografisk litteratur."
+}

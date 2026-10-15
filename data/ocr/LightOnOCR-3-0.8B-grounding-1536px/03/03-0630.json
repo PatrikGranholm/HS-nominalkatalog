@@ -1,0 +1,16 @@
+{
+ "id": "03-0630",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/630",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](22,215,501,288) Benzelius, Eric\n\n![text](24,333,969,523) Biskopens i Linköping, sedermera ärkebiskopens doctor E-B-i note, ang:de krig med Ryssland, under riksdagen 1741. ...\n\n![text](229,557,759,635) Engestr. B.IV.1.8.(nr 53)."
+}

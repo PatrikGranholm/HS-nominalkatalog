@@ -1,0 +1,16 @@
+{
+ "id": "11-0355",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/355",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](750,42,938,113) * B. 747.\n\n![text](40,168,800,248) Ehrenstråle, David Nehrman\n\n![text](44,277,883,416) Jus publicum regni Sveogothici eller Then Swenska stats lagfarenheten. -"
+}

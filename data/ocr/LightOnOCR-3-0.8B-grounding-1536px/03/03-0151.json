@@ -1,0 +1,16 @@
+{
+ "id": "03-0151",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](790,54,942,127) B. 5 a.\n\n![text](40,231,598,297) Bankkinds härad\n\n![text](40,347,999,414) M.Erikssons landslag. Lagbok använd i B.härad."
+}

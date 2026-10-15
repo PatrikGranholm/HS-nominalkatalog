@@ -1,0 +1,16 @@
+{
+ "id": "51-0430",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,244,625,541) W ä m m e n h ö g h ä r a d Sockenbeskrifning. Fol. Orig. Engestr. B.VIII.2.47.\n\n![text](94,611,449,687) Även MfH 432 (neg.)\n\n![text](703,798,875,872) 62b LS"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0074",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](819,27,968,96) U. 112.\n\n![text](22,244,709,322) Kungl. biblioteket\n\n![text](24,370,930,496) Memorial till K. Canzli-Collegium d. 31 juli 1798 af K. Bibliotekarien Pehr Malmström."
+}

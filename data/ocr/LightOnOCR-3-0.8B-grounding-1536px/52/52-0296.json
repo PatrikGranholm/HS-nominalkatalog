@@ -1,0 +1,16 @@
+{
+ "id": "52-0296",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/296",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](40,109,253,181) # Årdala\n\n![text](40,234,305,290) i Södermanland\n\n![text](38,287,807,364) Teckningar från Årdala av Axel Strindberg\n\n![text](38,404,881,594) står som nr 89 i Wieselgrens förteckning över Nordiska Museets Strindbergsdeposition, men förvaras i kart. 53:1 (Strindbergs hem)\n\n![image](460,805,531,924) black circular stamp with vertical gray stripe\n\n![text](694,812,866,886) 967 75"
+}

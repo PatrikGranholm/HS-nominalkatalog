@@ -1,0 +1,16 @@
+{
+ "id": "34-0226",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/226",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](38,114,283,171) Ortnamn\n\n![text](38,224,497,286) Ahnlund, Nils, excerpter.\n\n![text](90,340,280,404) i: L 69:45"
+}

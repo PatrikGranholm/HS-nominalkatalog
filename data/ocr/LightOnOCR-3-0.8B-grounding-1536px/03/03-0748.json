@@ -1,0 +1,16 @@
+{
+ "id": "03-0748",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/748",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](34,219,738,287) Benzelierna, Gustaf\n\n![text](35,333,938,461) Utdrag ur Cansli Coll. Protocoll 1662-1727. - 4:0.\n\n![text](178,507,588,573) = Engestr. B. IV. 2. 5."
+}

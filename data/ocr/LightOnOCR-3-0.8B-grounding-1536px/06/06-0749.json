@@ -1,0 +1,16 @@
+{
+ "id": "06-0749",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/749",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](33,111,391,170) Brännkyrka\n\n![text](35,227,239,282) andra gods.\n\n![text](34,340,495,399) Ahnlund, Nils, excerpter.\n\n![text](89,454,277,516) i: L 69:32"
+}

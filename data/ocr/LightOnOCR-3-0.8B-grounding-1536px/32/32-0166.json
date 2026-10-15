@@ -1,0 +1,16 @@
+{
+ "id": "32-0166",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/166",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](27,242,429,314) M å n s o n , Peder\n\n![text](29,354,977,484) Räkenskaper 1626 - 36 öfver fru Elisabet Oxenstierna till Steninge (m.fl.) arfvegods ...\n\n![text](255,524,664,595) Rålamb. 4:o N:o 146."
+}

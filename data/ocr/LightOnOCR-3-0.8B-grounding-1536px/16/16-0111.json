@@ -1,0 +1,16 @@
+{
+ "id": "16-0111",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.9,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](574,104,900,157) Vp11e:1996/97:10\n\n![text](70,215,480,275) G r e d e b y , Nils\n\n![text](70,328,988,498) IRINAS NYA LIV. En dramatisering för Unga Klaras ensemble av Nils Gredeby efter \"Irinas bok\" av Irina von Martens\n\n![text](70,559,922,672) Duplic. pjäshäfte, Stockholms Stadsteater. Se realkatalogen!"
+}

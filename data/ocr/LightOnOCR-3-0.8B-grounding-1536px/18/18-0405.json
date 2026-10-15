@@ -1,0 +1,16 @@
+{
+ "id": "18-0405",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,174,405,239) Haparanda\n\n![text](50,287,990,459) Läroverkskatalog 1903.- i: Läroverkskataloger insända af rektorerna. = I. 132."
+}

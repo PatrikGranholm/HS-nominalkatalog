@@ -1,0 +1,16 @@
+{
+ "id": "25-0060",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](53,101,427,160) K um l i e n, Kjell\n\n![text](55,213,442,271) Stockholm och Lybeck.\n\n![text](55,327,516,387) Ahnlund, Nils, excerpter.\n\n![text](112,441,300,501) i: L 69:72"
+}

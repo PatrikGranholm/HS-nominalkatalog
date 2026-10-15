@@ -1,0 +1,16 @@
+{
+ "id": "07-0376",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/376",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](635,27,955,96) Vp 11d:1969/70:12\n\n![text](98,124,657,262) $\\check{C}$ e c h o v, Anton (1860-1904) ry. förf.\n\n![text](98,312,862,429) Tre systrar. Övers.: Astrid Baecklund och Herbert Grevenius.\n\n![text](94,589,914,657) Pjäshäfte Dramaten spelåret 1969/70. [Dupl.]\n\n![image](465,814,537,931) black circle with vertical white line"
+}

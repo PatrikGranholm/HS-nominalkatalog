@@ -1,0 +1,16 @@
+{
+ "id": "17-0302",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](707,80,879,142) L 68:19:1\n\n![text](48,202,733,274) [G ö t i s k a förbundet i Göteborg]\n\n![text](44,326,974,500) Div. handlingar 1884-1935 rör. Götiska förbundet i Göteborg. Matriklar, program mm. Handskrivet och tryckt."
+}

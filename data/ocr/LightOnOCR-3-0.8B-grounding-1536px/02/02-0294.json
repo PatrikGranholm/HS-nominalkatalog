@@ -1,0 +1,16 @@
+{
+ "id": "02-0294",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/294",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](798,46,926,115) A.902.\n\n![text](42,188,677,257) Antwerpen-polyglotten,\n\n![text](44,303,576,369) eller Biblia Regia. (1569)\n\n![text](111,364,989,484) Se: Montanus, B.A.: En del av brevväxlingen rör.. polyglott-bibeln."
+}

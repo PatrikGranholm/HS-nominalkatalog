@@ -1,0 +1,16 @@
+{
+ "id": "21-0683",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/683",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](792,31,959,103) I.d. 19.\n\n![text](39,167,700,244) Josephson, Ludvig Oskar\n\n![text](38,279,754,353) Eleonora Duse. - Fol. 7 bl. 1 Vol."
+}

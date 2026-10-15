@@ -1,0 +1,16 @@
+{
+ "id": "12-0386",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](44,140,481,232) [ E p p e n d o r p ]\n\n![text](42,261,798,350) Se: Beskrivning öfwer malmgården E-p."
+}

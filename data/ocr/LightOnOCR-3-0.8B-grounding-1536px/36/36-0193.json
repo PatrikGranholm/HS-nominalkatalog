@@ -1,0 +1,16 @@
+{
+ "id": "36-0193",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/193",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](29,247,429,312) Plutarchus\n\n![text](33,362,338,422) Vita Ciceronis.\n\n![text](114,436,968,567) Se: Bl.94 ff. i Cicero. Libri de oratore. Hs fr. början av 1500-t. Va. 11."
+}

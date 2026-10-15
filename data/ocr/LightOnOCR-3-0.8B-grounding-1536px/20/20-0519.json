@@ -1,0 +1,16 @@
+{
+ "id": "20-0519",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.9,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](833,33,962,102) A. 83.\n\n![title](37,199,394,264) Hymnarium\n\n![text](37,309,999,488) Sanctae Birgitte, innehållande alla de 35 hymnerna, som förekomma i Birgittinska veckorituellen. Från slutet av 1400-t. - Perg. 1 Vol.8:o."
+}

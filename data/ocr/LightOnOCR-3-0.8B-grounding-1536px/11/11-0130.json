@@ -1,0 +1,16 @@
+{
+ "id": "11-0130",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](56,214,960,336) [ Ed ling, Ernst Mauritz, kh i Hesslunda o. Risekatslösa (1823-1890) ]\n\n![text](57,389,666,447) Schönbeck, H. O., Anteckningar om E.\n\n![text](276,497,666,561) I: I. 68:1, bl. 81-84."
+}

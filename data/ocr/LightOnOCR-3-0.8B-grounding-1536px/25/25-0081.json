@@ -1,0 +1,16 @@
+{
+ "id": "25-0081",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/81",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](761,41,987,101) U.120:1-11.\n\n![text](27,254,709,326) Kungl. biblioteket\n\n![text](29,381,999,561) Förteckning över Kungl. biblioteket från slutet av 1600-talet. Realkatalog. Defekt. 11 vol.(Vol. I, III, IV, VII - XIV)."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0559",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.69,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,16,944,94) S. 33.\n\n![text](44,191,498,262) Hâ r l e m a n , Carl\n\n![text](46,305,618,374) Traité sur l'architecture. -"
+}

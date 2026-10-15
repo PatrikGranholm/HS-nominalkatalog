@@ -1,0 +1,16 @@
+{
+ "id": "08-0415",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,112,912,225) [c r e u t z, Lorentz (1646-1698) vice pres. i bergskoll., landshövding]\n\n![text](53,279,800,344) Fleming, Henrik (1625-1697) generalmajor\n\n![text](53,398,966,511) Kvitto på pengar levererade av vice pres. Lorentz Creutz, 1682\n\n![text](112,571,407,625) i: Autografsaml."
+}

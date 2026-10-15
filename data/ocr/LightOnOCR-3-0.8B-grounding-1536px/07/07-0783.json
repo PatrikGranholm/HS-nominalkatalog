@@ -1,0 +1,16 @@
+{
+ "id": "07-0783",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/783",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.58,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](774,24,903,146) K. 34. K. 11.\n\n![text](44,162,679,230) Chronica Danorum.\n\n![text](42,274,983,461) Foliohs. på plattyska från 1300-t. ...\" för det meste vel er et Udtog af Saxo eller Övers. af Thom.Gheysmer\"...\n\n![text](244,474,997,549) ———— annan version av Gheysmers övers. K. 34\n\n![image](464,827,537,946) black circle with vertical white line inside"
+}

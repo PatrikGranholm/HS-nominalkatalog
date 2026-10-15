@@ -1,0 +1,16 @@
+{
+ "id": "08-0054",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](127,140,876,267) [ C l a u d e l, Paul Lois Charles Marie (1868-1955) Fr. förf. ]\n\n![text](125,434,801,554) E k, Emy. Excerpter och anteckningar i: L 147:25"
+}

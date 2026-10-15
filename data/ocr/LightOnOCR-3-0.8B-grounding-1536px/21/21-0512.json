@@ -1,0 +1,16 @@
+{
+ "id": "21-0512",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](692,54,861,127) L 2:15 a\n\n![text](53,229,957,311) Johanson, Klara Elisabeth (1875–1948)\n\n![text](53,348,953,474) Brev till skilda personer. Maskinavskrifter. Omkr.90 st. 1 pf. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0378",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/378",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.65,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](664,9,890,72) Acc. 1982/89\n\n![text](94,127,355,183) Afzelius, Nils\n\n![text](93,237,230,299) Samling\n\n![text](148,348,831,409) Se provisorisk förteckning i realkat.\n\n![text](751,444,820,531) [L]\n\n![text](664,547,927,606) Afzelius, Nils\n\n![image](470,784,541,924) black circular stamp with vertical white line"
+}

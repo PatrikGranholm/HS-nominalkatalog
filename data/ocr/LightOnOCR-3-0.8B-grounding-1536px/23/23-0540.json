@@ -1,0 +1,16 @@
+{
+ "id": "23-0540",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/540",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.24,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](757,29,936,103) x D. 1050\n\n![text](28,234,672,307) Klingstedt, G F\n\n![text](28,361,998,601) Berättelse om Expeditionen till Westerbotten med Kust-Arméen 1809. \"Författad af f.d. general-intendenten vid Kust-arméen\" [G.F.Klingstedt]."
+}

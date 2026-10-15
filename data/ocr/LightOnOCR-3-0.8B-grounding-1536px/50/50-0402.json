@@ -1,0 +1,16 @@
+{
+ "id": "50-0402",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.59,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](25,242,501,309) Westhovius, W\n\n![text](24,356,988,593) Historicae veritatis expeditio in Scythicam jani Minoris Svemensis retorsionem, quo homo iste iniquam Scriptoris gothici moledicentiam adversus Potrum Parvum Rosefontanum tueri laborat.\n\n![text](24,584,107,653) 4:0.\n\n![text](107,646,655,709) Idem liber que Supra K. 22.\n\n![text](307,705,553,770) K.22, K. 25.\n\n![text](855,588,985,646) K. 22.\n\n![text](855,646,985,705) K. 25.\n\n![text](855,705,985,767) K. 37.\n\n![text](701,806,872,886) LOb 09"
+}

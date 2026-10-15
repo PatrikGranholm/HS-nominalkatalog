@@ -1,0 +1,16 @@
+{
+ "id": "26-0472",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](742,33,927,101) B. 121 b.\n\n![title](27,254,428,324) Landslagen\n\n![text](29,377,999,558) Kristoffers landslag. Skriven 1579 av Jacob Iller. 182 bl. 4:o. Äldre sign. 40. - Schlyter, Söderm.1. XXXII och K.11. XLVI."
+}

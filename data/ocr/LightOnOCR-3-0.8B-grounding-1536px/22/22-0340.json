@@ -1,0 +1,16 @@
+{
+ "id": "22-0340",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](770,10,961,92) * D. 610.\n\n![text](40,157,272,222) Carl IX\n\n![text](38,269,920,338) K. Carl IX:s och K. Christiani 4:des bref.-"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "24-0202",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](731,44,918,111) B. 521 b.\n\n![text](44,199,486,269) Konungabrev\n\n![text](37,324,959,448) Kongl. bref och förordningar om gewärs factorierne. - 4:0."
+}

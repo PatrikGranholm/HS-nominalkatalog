@@ -1,0 +1,16 @@
+{
+ "id": "20-0585",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](70,134,575,251) H ä g g, Arvid (1875-1955) kommendör\n\n![text](72,281,894,398) Biographica: arbetsböcker från kadettiden på Sjökrigsskolan\n\n![text](166,428,372,483) i: L 97:7:1"
+}

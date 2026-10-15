@@ -1,0 +1,16 @@
+{
+ "id": "17-0231",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](51,166,503,231) Göta Hofrätt\n\n![text](50,281,989,479) Apellationsordning 13 maj 1640 för börgmästare och råd i Götarike.- Orig. = Rålamb. Fol., nr.161"
+}

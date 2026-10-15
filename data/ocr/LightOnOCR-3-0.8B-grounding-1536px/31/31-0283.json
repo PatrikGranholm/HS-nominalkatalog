@@ -1,0 +1,16 @@
+{
+ "id": "31-0283",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](92,106,611,180) [Mijlius, doktor]\n\n![text](90,217,887,341) Ankarstierna, Cornelius Thijsen (1655-1714) amiral\n\n![text](90,394,687,457) Fullmakt för doktor Mijlius 1707\n\n![text](149,516,444,571) i: Autografsaml."
+}

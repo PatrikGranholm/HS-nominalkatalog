@@ -1,0 +1,16 @@
+{
+ "id": "11-0731",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/731",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,127,999,248) [Ekmarck, Lars August (1785-1869) expeditionsekr.]\n\n![text](38,301,986,418) Eggertz, Hans Peter (1781-1867) auskultant i Bergskoll., geschworener, kemist\n\n![text](38,477,930,590) Diverse anteckningar om innehållet i breven från Ekmarck till Eggertz. 2 s. fol.\n\n![text](93,649,389,703) i: Autografsaml.\n\n![image](465,811,537,929) circular stamp with vertical black and gray stripes"
+}

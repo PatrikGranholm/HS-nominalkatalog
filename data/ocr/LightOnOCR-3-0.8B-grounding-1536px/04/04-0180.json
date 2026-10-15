@@ -1,0 +1,16 @@
+{
+ "id": "04-0180",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header_image](733,5,931,163) Vf Hoa\n\n![text](53,204,570,272) Bergman, Bo Hjalmar\n\n![text](53,344,898,472) Vinterplog. Dikt publicerad i Julstämning 1954."
+}

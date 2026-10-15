@@ -1,0 +1,16 @@
+{
+ "id": "45-0726",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/726",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](761,12,931,109) *D. 455.\n\n![text](25,244,300,314) S t y c k e n\n\n![text](26,359,931,481) Stycken av gamla prosaiska och av lilla rimkrönikan, avskr. från 1600-talet.\n\n![footer](705,806,877,881) CZL 57"
+}

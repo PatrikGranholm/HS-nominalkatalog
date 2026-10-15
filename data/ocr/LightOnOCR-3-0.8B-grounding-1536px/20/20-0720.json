@@ -1,0 +1,16 @@
+{
+ "id": "20-0720",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](46,184,707,257) Höijentorp, kungsgård\n\n![text](46,301,944,487) Extract af Höijentorps 1686 års Inventarium, som skedde på Höijentorp febr. 1699. - Fol. Orig.\n\n![text](168,481,618,540) = Engestr. C.VII.1.28."
+}

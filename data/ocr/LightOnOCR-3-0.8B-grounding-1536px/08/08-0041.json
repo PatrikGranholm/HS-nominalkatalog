@@ -1,0 +1,16 @@
+{
+ "id": "08-0041",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.89,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](66,212,464,284) Clairville\n\n![text](129,386,495,458) Se: Nicolaie, L.F."
+}

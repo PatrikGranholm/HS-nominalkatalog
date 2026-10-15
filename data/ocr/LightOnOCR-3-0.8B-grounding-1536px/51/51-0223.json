@@ -1,0 +1,16 @@
+{
+ "id": "51-0223",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/223",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](22,229,968,362) [W o l f h a r t , Bernhard Wilhelm, f. 1812, målare]\n\n![text](24,357,250,418) Notis om W.\n\n![text](87,466,962,591) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52.\n\n![text](692,803,864,877) zzz LS"
+}

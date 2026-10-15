@@ -1,0 +1,16 @@
+{
+ "id": "30-0001",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.8,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](287,0,800,324) START\n\n![title](0,340,862,841) 30 M-MAY"
+}

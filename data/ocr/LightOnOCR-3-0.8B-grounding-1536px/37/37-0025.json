@@ -1,0 +1,16 @@
+{
+ "id": "37-0025",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](780,22,927,98) A. 103.\n\n![title](24,244,426,310) Psalterium\n\n![text](26,359,992,537) Fragment. Skrivet i Sverige och använt i en uppländsk kyrka (möjligen Sigtuna). Perg. folio 1 vol."
+}

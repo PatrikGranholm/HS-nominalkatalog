@@ -1,0 +1,16 @@
+{
+ "id": "31-0548",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/548",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](38,160,783,232) Mogata socken (Östergötland)\n\n![text](98,281,325,344) i: L 70:55:5"
+}

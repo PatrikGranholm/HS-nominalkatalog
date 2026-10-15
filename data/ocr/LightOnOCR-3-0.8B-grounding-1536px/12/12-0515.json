@@ -1,0 +1,16 @@
+{
+ "id": "12-0515",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](809,27,959,99) S. 128.\n\n![text](37,159,578,227) Eriksson, J P\n\n![text](40,267,979,394) Choralbok till Nya Swenska Psalmboken av 1819. Avskriven av E- .(1825). -"
+}

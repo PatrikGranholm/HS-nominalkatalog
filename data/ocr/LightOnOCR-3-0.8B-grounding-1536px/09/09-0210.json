@@ -1,0 +1,16 @@
+{
+ "id": "09-0210",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](66,137,998,297) [ Dahlgren, Ulrika Magdalena, f. von Heland (1818-1900)]\n\n![text](105,348,885,404) Kondoleansbrev med anledning av hennes död\n\n![text](383,518,572,577) i: L 50:10"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "52-0130",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/130",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](760,21,927,101) $\\times$ D. 221.\n\n![text](22,249,387,317) Z i e r v o g e l.\n\n![text](22,361,891,483) Föreläsningar öfver k. akademiens i Upsala romerska myntsamling.\n\n![page_number](698,814,872,891) 52 130"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0255",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](803,27,950,102) X. 501.\n\n![text](27,247,548,314) Ped er Mån s s o n\n\n![text](29,364,914,487) Anteckningar i naturvetenskapliga och andra ämnen. Rom 1514–22. Perg.-bd. 12:o.\n\n![text](27,706,398,840) Även MfH 146, 197. (neg) (pos)"
+}

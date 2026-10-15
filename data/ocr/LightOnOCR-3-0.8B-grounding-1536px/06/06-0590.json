@@ -1,0 +1,16 @@
+{
+ "id": "06-0590",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](738,45,946,116) Vt. 128:1.\n\n![text](44,162,403,230) Bromeen, P\n\n![text](46,277,579,344) Verser öfver B-. - Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0534",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/534",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](737,15,983,84) i: Vt.128:2.\n\n![text](43,201,398,267) A rosenius\n\n![text](43,306,759,383) Wid Höjers afresa från Upsala 1800."
+}

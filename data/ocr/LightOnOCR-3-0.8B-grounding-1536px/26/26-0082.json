@@ -1,0 +1,16 @@
+{
+ "id": "26-0082",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,248,564,322) Lagerbring, Sven\n\n![text](27,364,516,434) Utdrag ur Dissert. Acad.\n\n![text](109,469,992,603) i: Fischerström, J., Åtskilliga anmärkningar och utdrag... Vs. 54."
+}

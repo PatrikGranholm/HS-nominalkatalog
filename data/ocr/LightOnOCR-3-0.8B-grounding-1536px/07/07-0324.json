@@ -1,0 +1,16 @@
+{
+ "id": "07-0324",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/324",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](104,104,809,177) [Cassel, Karl Gustav (1866-1945)]\n\n![text](362,194,701,252) professor emeritus\n\n![text](122,311,917,370) Se Ivar Andersons papper, Myrdal, Lundberg.\n\n![text](178,454,348,512) iL L 91:2"
+}

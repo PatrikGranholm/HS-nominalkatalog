@@ -1,0 +1,16 @@
+{
+ "id": "41-0225",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](801,25,968,101) Vp. 127.\n\n![text](27,244,644,307) Schröderheim, Elis\n\n![text](26,361,924,482) Gustava Gök. Lustig tragedia i 3 acter. Fol. 21 bl. Orig.-mskrpt."
+}

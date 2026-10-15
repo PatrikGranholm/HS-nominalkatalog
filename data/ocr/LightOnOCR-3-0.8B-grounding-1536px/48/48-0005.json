@@ -1,0 +1,16 @@
+{
+ "id": "48-0005",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/5",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](811,108,897,176) A 63\n\n![text](70,255,393,311) Tractatus\n\n![text](69,398,985,568) de arte sermocinandi ac etiam collationes faciendi. [Av Thomas de Tuderto.] Skriven i Uppsala 1501 av Ericus Nicolai. Fol. 8 bl.\n\n![text](67,613,427,742) Även Mfh 374 (neg.) Mfh 375 (pos.)\n\n![text](701,804,874,875) b00 8b"
+}

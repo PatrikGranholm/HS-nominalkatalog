@@ -1,0 +1,16 @@
+{
+ "id": "16-0345",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/345",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](57,109,818,177) [G r ö n l u n d, König Alexander, stud.]\n\n![text](55,222,913,341) Bergman, Torbern Olof (1735-1784) prof. i kemi o. farmakologi\n\n![text](56,399,968,514) Testimonium academicum till Kungl. Bergskollegium för studiosus König Alexander Grönlund 1779\n\n![text](112,574,410,629) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0010",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/10",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.16,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](35,103,694,177) Mullbärsplantering\n\n![text](40,216,170,277) 1700-t.\n\n![text](39,334,499,399) Ahnlund, Nils, excerpter.\n\n![text](92,448,283,514) i: L 69:44"
+}

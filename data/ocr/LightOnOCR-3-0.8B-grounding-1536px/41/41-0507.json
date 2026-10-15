@@ -1,0 +1,16 @@
+{
+ "id": "41-0507",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](756,98,911,162) L 93:2:4\n\n![text](88,234,777,359) S e r g e l, Johan Gustaf (1792-1858) godsägare\n\n![text](92,412,853,472) Anteckningsbok med avskrifter. 1 vol. 400"
+}

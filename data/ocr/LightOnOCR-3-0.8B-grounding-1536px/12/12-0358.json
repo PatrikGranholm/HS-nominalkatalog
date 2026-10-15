@@ -1,0 +1,16 @@
+{
+ "id": "12-0358",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](774,29,999,99) i: Vt.128:A\n\n![text](40,184,389,249) Ennes, B. J.\n\n![text](40,294,883,419) Vid Häradshöfdingen... Georg Arsenii graf 1807."
+}

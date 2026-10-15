@@ -1,0 +1,16 @@
+{
+ "id": "01-0297",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/297",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](778,33,925,98) B. 962.\n\n![text](44,175,561,241) Adlersten, Göran\n\n![text](43,290,985,524) Reflectioner öfwer det project som Guardien Michel Pohl och mynteinspectoren Kretz hafva uppsatt om myntets oädeliga nyttigheter.... Dat. Leipsiez 16(26) febr. 1707. Fol. 1 Hfte."
+}

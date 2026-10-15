@@ -1,0 +1,16 @@
+{
+ "id": "14-0680",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/680",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](107,132,741,197) F å h r ae u s, Olivia (1826-1881)\n\n![text](110,277,744,337) Se: Billbergh, Olivia, f. Fåhraeus"
+}

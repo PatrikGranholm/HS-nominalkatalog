@@ -1,13 +1,16 @@
 {
  "id": "01-0072",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/72",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 19.18,
+ "temperature": 0.0,
+ "seconds": 4.4,
  "image_size": [
   1536,
   907
  ],
- "text": "![header](796,44,942,111) Vt.135.\n\n![text](44,218,600,281) Achrenius, Abraham\n\n![text](44,328,924,516) Om then förskräckeliga och ömkliga jordbäfningen i Lisabons stora hufvudstad i Portugal.... 1 Nov. 1755.- 4:0."
+ "text": "![header](796,44,942,110) Vt.135.\n\n![text](44,217,600,281) A c h r e n i u s , Abraham\n\n![text](44,329,924,516) Om then förskräckeliga och ömkliga jordbäf- ningen i Lisabons stora hufvudstad i Portu- gal.... 1 Nov. 1755.- 4:0."
 }

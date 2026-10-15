@@ -1,0 +1,16 @@
+{
+ "id": "02-0560",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](77,104,677,216) Arsenius, John Georg (1818-1903) överstelöjtnant, konstnär\n\n![text](75,270,575,329) Dikt \"Afsked till min pensel\"\n\n![text](248,384,592,443) i: Autografsamlingen"
+}

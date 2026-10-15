@@ -1,0 +1,16 @@
+{
+ "id": "28-0224",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.56,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,249,994,372) L i l l j e n b e r g , Johan Georg (1713–98), Grefve, President\n\n![text](29,367,948,494) Oförgripeliga tanckar om landthushållningens förbättrande i Åbo och Bjorneborgs län. 1755.\n\n![text](29,484,255,542) Afskr. Fol.\n\n![text](89,587,999,662) i: [Lilljenberg] Lillienbergiana. 2. I. $\\mathcal{L}$ .12."
+}

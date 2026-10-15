@@ -1,0 +1,16 @@
+{
+ "id": "16-0596",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/596",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](772,40,940,111) Vp. 274.\n\n![text](46,182,475,251) \" Gustave III\"\n\n![text](44,292,901,483) ou la Révolution de Suède. Drame héroïque [en trois actes]. A Paris 1773,- 4:0. Drottningholms bibl. nr 56."
+}

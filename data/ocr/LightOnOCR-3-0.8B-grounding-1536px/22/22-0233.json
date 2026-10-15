@@ -1,0 +1,16 @@
+{
+ "id": "22-0233",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/233",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](46,187,357,264) [ K a l m a r ]\n\n![text](44,307,985,487) Se: Berg, J.: Berättelse om det arbete, som är gjordt på Gambla Calmars Rasering ...1762. i: = M. 37:2."
+}

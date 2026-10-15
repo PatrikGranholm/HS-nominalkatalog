@@ -1,0 +1,16 @@
+{
+ "id": "52-0025",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](37,151,551,350) Y s t a d Langenfelt, Gösta Ystadsbygden i litteraturen.\n\n![text](112,434,301,492) i: L 72:29\n\n![text](696,809,870,884) 520 25"
+}

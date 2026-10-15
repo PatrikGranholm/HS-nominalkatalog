@@ -1,0 +1,16 @@
+{
+ "id": "03-0404",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.97,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](35,202,512,272) Bellomontius\n\n![text](37,317,509,385) Se: Beaumont, A. Faget de"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0587",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/587",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](212,257,662,324) Ekeby socken, Gotl. län.\n\n![text](212,364,519,438) F.1.9:3. bl.84."
+}

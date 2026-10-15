@@ -1,0 +1,16 @@
+{
+ "id": "33-0544",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/544",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.28,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](164,290,653,353) Näsums socken, Krist.län.\n\n![text](162,394,614,472) F.1.9:4 [II] bl.25,27."
+}

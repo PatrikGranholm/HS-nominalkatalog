@@ -1,0 +1,16 @@
+{
+ "id": "39-0092",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](801,23,949,98) Vt. 56.\n\n![text](27,247,607,317) R ü d l i n g , Johann Georg\n\n![text](29,360,974,540) Als ... Königin Ulrica Eleonora Dero hohen Namens Tag auf dem Schloss Carlberg A° 1736 d. 4 Jul. celebriert hat.\n\n![text](29,534,966,657) ... Kürtze Beschreibung des unweit Stockholm liegenden Königlichen Lust-Schlosses Carlberg."
+}

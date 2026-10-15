@@ -1,0 +1,16 @@
+{
+ "id": "12-0354",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](753,11,955,92) * F.m. 61.\n\n![text](35,172,452,240) Ennes, B A\n\n![text](37,279,953,351) Småländska Runskrifter m.m. samlade af B.A.E."
+}

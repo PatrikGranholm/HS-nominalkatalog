@@ -1,0 +1,16 @@
+{
+ "id": "16-0101",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](738,12,928,94) * Fm. 35.\n\n![title](48,182,444,252) Grafstenar\n\n![text](44,293,942,642) 41 teckningar av gravstenar, huvudsakligen medeltida; från Wadstena klosterkyrka här-röra 16. 17 äro tagna från Peringskiölds Monumenta, 6 ur samme författares Attartal, 1 från Iduna och 1 från Liljegrens och Brunii Fornlämningar. -"
+}

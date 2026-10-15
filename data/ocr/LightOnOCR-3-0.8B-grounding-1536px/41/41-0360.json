@@ -1,0 +1,16 @@
+{
+ "id": "41-0360",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,246,809,313) Schöldström, Birger Fredrik\n\n![text](27,362,579,424) Diverse teateranteckningar.\n\n![text](111,472,600,539) = Schöldströms Saml. 15. I. 67."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0092",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/92",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  949
+ ],
+ "text": "![text](72,110,927,218) A d e l c r a n t z, Carl Fredrik (1716-1796), överintendent\n\n![text](74,274,948,442) Kvitto 1792 angående konstfynd ankomna med kap- ten E. Lindströms \"Elsenor\". - Kvitto på 3000 Daler, dat. 1776\n\n![text](133,501,427,551) i: Autografsaml."
+}

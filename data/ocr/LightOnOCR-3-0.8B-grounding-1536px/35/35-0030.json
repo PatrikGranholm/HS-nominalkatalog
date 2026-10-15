@@ -1,0 +1,16 @@
+{
+ "id": "35-0030",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](753,29,889,111) V.p.57\n\n![text](24,234,337,302) Palin, Lina\n\n![text](24,327,990,531) Bröderna. Skådespel i 5 akter afdelade i tab-lauer. Dramatiserad efter en roman [Herm.Bjur-sten, Egoisten] af L-a P-n. Fol. Orig."
+}

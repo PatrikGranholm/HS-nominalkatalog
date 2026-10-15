@@ -1,0 +1,16 @@
+{
+ "id": "24-0185",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/185",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.83,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,229,625,299) Konstnärsgillet\n\n![text](27,339,942,411) Se: Stockholm: Konstnärsgillet. Album. S.49."
+}

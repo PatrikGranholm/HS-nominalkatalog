@@ -1,0 +1,16 @@
+{
+ "id": "03-0098",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/98",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](39,217,879,354) Banér, Anna Gustafsdotter (1585-1656) g. Oxenstierna.\n\n![text](38,390,754,521) Afskriftssamling. i: Rålamb.s. Fol., nr. 137."
+}

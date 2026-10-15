@@ -1,0 +1,16 @@
+{
+ "id": "13-0404",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](794,27,940,94) A. 235.\n\n![text](40,161,346,224) F i e s o l e .\n\n![text](40,274,960,454) Stadga för ett religiöst brödrasamfund i Fiesole, stiftat i kyrkan Sancta Cecilia därstades den 17 jan. 1410. - Perg. 1 Vol. 8:o."
+}

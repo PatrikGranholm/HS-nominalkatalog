@@ -1,0 +1,16 @@
+{
+ "id": "38-0006",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](29,252,505,319) R h a m p s i n i t u s\n\n![text](32,364,499,427) and his Treasure House.\n\n![text](92,447,519,511) Se: Deyf van brugghe.\n\n![text](781,436,929,509) Vu. 73."
+}

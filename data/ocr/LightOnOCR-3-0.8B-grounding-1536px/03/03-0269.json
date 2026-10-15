@@ -1,0 +1,16 @@
+{
+ "id": "03-0269",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/269",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.85,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](816,25,992,99) M.170 a.\n\n![title](44,239,707,306) Barwander, Carl Leonard\n\n![text](44,354,988,593) Utdrag ur journalen under de två första sjöresorna fr. Stockholm till Paim-boeuf och Pernambucco och åter samt fr. Stockholm till Lisabon och åter. Åren 1837 & 38. C.L.B:r.- 4:0."
+}

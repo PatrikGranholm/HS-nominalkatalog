@@ -1,0 +1,16 @@
+{
+ "id": "50-0058",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/58",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](64,116,348,177) Vegetius\n\n![text](605,116,975,181) (Flavius V. Renatus)\n\n![text](62,227,807,292) Epitoma rei militaris. Liber 4 (extract)\n\n![text](120,342,584,407) i: A 215 (f. 106v - 109r)\n\n![text](711,801,884,879) 250 05"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0028",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](101,195,431,259) Julitta kloster.\n\n![text](99,301,672,371) Brev från communitatet 1491.\n\n![text](99,417,407,484) F.b.12. sid.13."
+}

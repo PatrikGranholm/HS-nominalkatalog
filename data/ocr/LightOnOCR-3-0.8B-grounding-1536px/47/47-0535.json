@@ -1,0 +1,16 @@
+{
+ "id": "47-0535",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/535",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](737,22,962,96) i: Vt. 128.\n\n![text](19,240,540,317) [T i l a s , Samuel Olof]\n\n![text](21,360,612,425) Ode öfver honom vid hans död.\n\n![page_number](704,803,877,878) 47 534"
+}

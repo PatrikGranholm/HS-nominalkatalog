@@ -1,0 +1,16 @@
+{
+ "id": "10-0067",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/67",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](41,152,785,233) Diplomatiska Handlingar\n\n![text](40,260,988,394) Åtskilliga mest Diplomatiska Handlingar mellan 1568 och 1639. - Fol.\n\n![text](183,444,614,509) = Engestr. B.IV.1.20."
+}

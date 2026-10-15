@@ -1,0 +1,16 @@
+{
+ "id": "21-0009",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](646,39,875,94) L 178:24:10\n\n![text](53,151,564,217) Ibsen, Henrik (1828-1906)\n\n![text](52,267,788,387) EN FOLKEFIENDE. Övers. 1940. Regiex. Fenix och Folkan.\n\n![text](55,438,405,507) (Duplic. pjäsex.)"
+}

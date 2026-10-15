@@ -1,0 +1,16 @@
+{
+ "id": "16-0579",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/579",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](818,24,970,106) Vt. 68.\n\n![text](48,154,462,229) [ Gustaf III ]\n\n![text](46,269,999,342) Spridda tal, vers m.m. till och över Gustaf III."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0015",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,39,926,101) LA 5:1-5\n\n![text](51,152,911,274) Liberala föreningen i Jönköping\n\n![text](50,352,909,531) Div. protokoll och handlingar från föreningens verksamhet 1922-1934. [Se innehållsförteckning i realkat.]\n\n![text](51,806,280,879) acc. 1965/26"
+}

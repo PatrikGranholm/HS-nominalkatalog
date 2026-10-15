@@ -1,0 +1,16 @@
+{
+ "id": "32-0404",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/404",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](655,27,927,103) +D. 201: 1-3.\n\n![text](31,248,727,347) Nescher, D G (1753-1827)\n\n![text](31,366,946,605) Beskrifning öfwer Enskilde swenske personers, samt flere till Swerige hörande Utlänningars skåde-penningar och uti Metaller gutne port-raiter ...\n\n![image](462,835,533,954) black circle with vertical white line inside"
+}

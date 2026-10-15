@@ -1,0 +1,16 @@
+{
+ "id": "02-0103",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/103",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](692,45,877,106) L.18:11b.\n\n![text](40,232,558,292) Andersson, Martin\n\n![text](42,344,963,461) Arbetaren och söndagen. Ett föredrag hållet i en enskild krets. – Fol. 6 s. – Egenh."
+}

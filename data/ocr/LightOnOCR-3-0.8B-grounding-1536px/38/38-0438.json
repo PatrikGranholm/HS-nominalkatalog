@@ -1,0 +1,16 @@
+{
+ "id": "38-0438",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/438",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](55,109,918,183) [R o o t z é n, Kajsa Vilhelmina (1904- ) ]\n\n![text](53,341,731,458) E k, Emy, Excerpter och anteckningar i: L 147:125"
+}

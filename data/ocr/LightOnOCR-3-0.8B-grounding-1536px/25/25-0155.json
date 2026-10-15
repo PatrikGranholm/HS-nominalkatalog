@@ -1,0 +1,16 @@
+{
+ "id": "25-0155",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,244,711,321) Kungl. biblioteket\n\n![text](27,354,891,431) 4 blad fol., 2 bl. 4:o. (Palmskölds Saml.)\n\n![text](253,467,662,540) Rålamb. 4:o N:o 108."
+}

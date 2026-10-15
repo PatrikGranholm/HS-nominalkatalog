@@ -1,0 +1,16 @@
+{
+ "id": "39-0225",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,21,991,94) i: Vt. 128.\n\n![text](31,243,567,317) [R y d e l i u s , Magnus]\n\n![text](29,355,972,482) Vid öfverlämnandet af rektoratet 1724 till honom. Verser af Pet. Ol. Tempelman."
+}

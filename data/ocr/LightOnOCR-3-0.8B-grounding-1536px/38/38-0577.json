@@ -1,0 +1,16 @@
+{
+ "id": "38-0577",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/577",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.84,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,242,748,311) Roskilde Stadsrätt\n\n![text](25,350,457,427) Se: Cod. Holm. C. 54."
+}

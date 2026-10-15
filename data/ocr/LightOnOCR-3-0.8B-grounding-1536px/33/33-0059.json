@@ -1,0 +1,16 @@
+{
+ "id": "33-0059",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](38,133,875,247) N o r d b o h m, Anders Andersson (1675-1734) kamrer, adlad Nordenflycht\n\n![text](40,306,675,364) Se: Nordenflycht, Anders Andersson"
+}

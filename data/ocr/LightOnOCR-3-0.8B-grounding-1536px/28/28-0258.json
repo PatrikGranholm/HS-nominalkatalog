@@ -1,0 +1,16 @@
+{
+ "id": "28-0258",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.41,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](59,123,546,183) L i n d, Bengta Olaidotter\n\n![text](61,229,382,286) Se: Blinda Bengta"
+}

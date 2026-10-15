@@ -1,0 +1,16 @@
+{
+ "id": "10-0006",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](720,39,934,121) R 48:18-19\n\n![text](68,206,844,287) [D i c k e n s, Charles] (1811-1870)\n\n![text](67,329,251,397) Lamm, M.,\n\n![text](66,439,740,509) Dickens. Föreläsningar 1925,1939."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0236",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.21,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](735,61,987,127) U. 307a: 1-2\n\n![text](31,193,984,325) [H a m m e r, Christian Monsen (1818-1905), ju- velerare, konstsamlare]\n\n![text](33,325,335,384) Kataloger. 1-2.\n\n![list](30,397,984,467)\n1. Katalog öfver theater-pjeser i Hammers saml.\n\n![list](31,483,988,604)\n2. Fortsättning af katalogen öfver theater-pje- ser i Hammers saml."
+}

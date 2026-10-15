@@ -1,0 +1,16 @@
+{
+ "id": "29-0286",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](30,192,961,324) [L u n d b o h m , Johan Olof Hjalmar (1855-1926)] disponent\n\n![text](40,344,990,466) Verser från Anna & Bob (Anna & Ferd. Boberg) 1915 & 1922 i: L 57:4\n\n![image](466,821,537,941) black circle with vertical white stripe"
+}

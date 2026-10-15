@@ -1,0 +1,16 @@
+{
+ "id": "19-0224",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/224",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](58,139,892,212) [Heidenstam, Verner von (1859-1940)]\n\n![text](58,306,913,537) I Alice Trolles gästbok: I. Per Hallström, Vid Verner von Heidenstams grav. II. Bertil Malmberg, Vid Verner von Heidenstams bår. III. Tor Andrae, Ur tal vid Verner von Heidenstams bår.\n\n![text](116,624,783,681) i: L 92:1, bl. 148r, 148v-149v, 150r"
+}

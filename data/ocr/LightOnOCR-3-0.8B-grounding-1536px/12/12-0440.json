@@ -1,0 +1,16 @@
+{
+ "id": "12-0440",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](31,73,666,142) [ E r i k den Helige, svensk konung]\n\n![text](34,188,935,303) Se: Engström, A., Erik den Helige och hans ättlingar. Bd 1-14. 4:o. H. 10 a. 1-14."
+}

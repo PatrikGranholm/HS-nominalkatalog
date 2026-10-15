@@ -1,0 +1,16 @@
+{
+ "id": "22-0358",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,145,272,212) Carl IX\n\n![text](38,259,901,383) Hertig Carls rimmade epitaphium öfver Carl Sture. Afskr.\n\n![text](203,403,672,471) = Rålamb. 4:0., nr. 141."
+}

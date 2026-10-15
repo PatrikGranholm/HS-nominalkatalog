@@ -1,0 +1,16 @@
+{
+ "id": "11-0408",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/408",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.41,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](790,27,981,107) * D. 179.\n\n![text](40,164,618,233) Ehrensvärd, C A\n\n![text](40,277,996,460) Svenska och utländska acta diplomatica 1750-99. - Afskr. tillställda envoyén i Madrid C- A- E-. Fol."
+}

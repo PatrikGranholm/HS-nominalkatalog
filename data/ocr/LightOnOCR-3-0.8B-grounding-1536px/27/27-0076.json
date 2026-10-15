@@ -1,0 +1,16 @@
+{
+ "id": "27-0076",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](800,18,949,94) B. 626.\n\n![text](27,248,524,314) Laurelius, Olof\n\n![text](29,364,975,548) Then swänska kyrckioordningen öfwersedd oc (!) förbättrat, och i tuenne delar eller böcker skifftat."
+}

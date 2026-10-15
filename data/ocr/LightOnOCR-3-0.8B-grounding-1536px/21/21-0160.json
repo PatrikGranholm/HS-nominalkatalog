@@ -1,0 +1,16 @@
+{
+ "id": "21-0160",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/160",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.69,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](820,11,950,79) A.519 a\n\n![title](38,82,506,139) Introductorium\n\n![text](40,188,994,311) Introductorium theologicum pro scholasticis et concionatoribus... 39 bl., 8:o.\n\n![text](91,357,992,479) Sammanbundet m. ett tryckt ex. av \"Messan på Swensko, förbättrat. Sthlm 1557\"."
+}

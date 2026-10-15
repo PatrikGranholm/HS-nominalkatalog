@@ -1,0 +1,16 @@
+{
+ "id": "09-0220",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/220",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.75,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](577,66,738,125) L 129 a-j\n\n![text](69,176,648,282) Dahlman, Teofron (1895-1973) byråsekr.\n\n![text](67,289,957,514) 1410 brev till och från Teofron Dahlman. Övriga brev 97. Manuskript o. verser, biographicao. tidningsurklipp, diverse sällskap m. m. Se förteckning i realkatalogen!\n\n![image](466,830,538,951) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0621",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/621",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](46,182,518,249) Bonaventura.\n\n![text](48,296,964,419) Utdrag ur betraktelser över Christi lefverne, i: Klosterläsning.\n\n![text](614,409,727,476) A. 3."
+}

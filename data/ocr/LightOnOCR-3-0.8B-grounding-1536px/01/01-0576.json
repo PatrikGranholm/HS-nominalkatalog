@@ -1,0 +1,16 @@
+{
+ "id": "01-0576",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/576",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![text](109,148,867,264) A l f v é n, Hugo Emil (1872-1960) director musices, tonsättare\n\n![text](109,350,920,471) Kompositioner i Alice Trolles gästbok, 1921, bl. 73r, 1926, bl. 95r\n\n![text](172,564,340,642) i: L 92:1"
+}

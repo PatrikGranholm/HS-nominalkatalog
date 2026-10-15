@@ -1,0 +1,16 @@
+{
+ "id": "11-0457",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](33,225,264,282) E i n h a r d\n\n![text](35,390,981,514) Vita Caroli Magni per Eginhartum, ed. latine et suetice et cum animadversionibus instructa a Cl. A. ÖrnhieIm.\n\n![text](257,561,704,627) I: D. 141:1, fol. 339-385."
+}

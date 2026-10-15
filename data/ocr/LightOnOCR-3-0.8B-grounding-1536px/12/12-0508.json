@@ -1,0 +1,16 @@
+{
+ "id": "12-0508",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/508",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](21,146,992,212) Eriksson, Erik U. (1875- ) folkskollärare\n\n![text](22,290,968,404) De frisinnades politik. En kort jämförelse av E. U. Eriksson.\n\n![text](135,489,380,545) i: LA 1: F 12"
+}

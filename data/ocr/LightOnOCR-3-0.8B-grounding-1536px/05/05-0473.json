@@ -1,0 +1,16 @@
+{
+ "id": "05-0473",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](42,43,982,109) 2. P. 16:1-4.\n\n![text](42,168,536,241) Boethius, Daniel\n\n![text](40,284,677,362) Föreläsnings-kollegier (forts.)\n\n![list](141,398,964,541)\n3): Utdrag...enskilda förel. i naturrätten Wår- och Höst-Termin 1796. - 4:0.\n\n![list](138,537,983,724)\n4): Utdrag...allm. föreläsn. uti Philosophiens Historia. Höst-termin 1797. - 4:0."
+}

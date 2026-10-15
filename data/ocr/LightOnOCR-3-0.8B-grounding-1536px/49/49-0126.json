@@ -1,0 +1,16 @@
+{
+ "id": "49-0126",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/126",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](25,227,585,307) Wahlbom, C W J [övers.]\n\n![text](29,348,292,413) Se: Preisler.\n\n![text](707,803,881,881) 49 124"
+}

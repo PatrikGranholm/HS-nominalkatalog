@@ -1,0 +1,16 @@
+{
+ "id": "05-0676",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/676",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,111,903,175) B o n d e, Johan Gustaf (1733-1796) hovmarskalk\n\n![text](27,212,273,271) Autograf 1780\n\n![text](82,327,379,384) i: Autografsaml."
+}

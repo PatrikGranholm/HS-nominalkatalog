@@ -1,0 +1,16 @@
+{
+ "id": "21-0014",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](513,96,840,153) Vp 11d:1997/98:6\n\n![text](107,207,716,266) $\\mathcal{I}$ b s e n , Henrik (1828-1906)\n\n![text](104,318,896,442) Folkets fiende. Övers.: Klas Östergren. Bearb.: Stein Winge och Ulla Åberg.\n\n![text](105,551,940,666) Duplic. pjäshäfte. Dramaten. Se realkatalogen!\n\n![image](474,824,547,944) black circular stamp with vertical gray line"
+}

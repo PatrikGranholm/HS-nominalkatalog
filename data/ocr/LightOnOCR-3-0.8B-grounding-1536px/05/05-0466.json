@@ -1,0 +1,16 @@
+{
+ "id": "05-0466",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/466",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](516,42,846,107) Vp 11e:1993/94:3\n\n![text](107,158,539,217) Boer, Lodewijk de\n\n![text](107,267,965,384) BUDDAN FRÅN CEYLON. (DE BUDDHA VAN CEYLON) Från nederländskan: Per Holmer.\n\n![text](109,440,886,552) Duplic. pjäsexemplar Stockholms Stads- teater spelåret 1993/94"
+}

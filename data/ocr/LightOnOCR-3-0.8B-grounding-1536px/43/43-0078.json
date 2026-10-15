@@ -1,0 +1,16 @@
+{
+ "id": "43-0078",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.55,
+ "image_size": [
+  1536,
+  955
+ ],
+ "text": "![header](753,3,914,69) Vu 69 a\n\n![text](37,192,906,257) Smith, Thomas (1513-1577) eng. lärd & dipl.\n\n![text](40,306,831,365) Certaignes psalmes or songues. 1549. 28 bl.\n\n![text](38,445,961,558) Fotostatkopia av British Museums Ms. 17 A XVII, p. 259-pf.\n\n![text](44,606,398,672) Även MfH 204 (neg.)\n\n![text](40,816,174,884) 1962/10\n\n![text](703,762,872,831) 220 Eb"
+}

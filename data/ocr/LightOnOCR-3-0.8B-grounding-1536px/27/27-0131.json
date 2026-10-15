@@ -1,0 +1,16 @@
+{
+ "id": "27-0131",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/131",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,215,376,288) [Leche, ätten]\n\n![text](40,334,983,450) Ätten Leche 1600-1930 samt från denna utgående grenar av släkten.\n\n![text](153,509,375,566) i: L 54:48:1"
+}

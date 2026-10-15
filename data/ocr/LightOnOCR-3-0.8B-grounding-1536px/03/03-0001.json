@@ -1,0 +1,16 @@
+{
+ "id": "03-0001",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](287,31,842,379) START\n\n![text](0,427,846,761) 3 B-Bere"
+}

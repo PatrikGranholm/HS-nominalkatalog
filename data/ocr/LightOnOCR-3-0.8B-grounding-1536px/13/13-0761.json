@@ -1,0 +1,16 @@
+{
+ "id": "13-0761",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/761",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.07,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](57,81,578,154) [Folke Filbyter]\n\n![text](55,197,927,264) Hjalmar Lindroth: Folke Filbyter. [Korr. avdr.]\n\n![text](55,316,527,379) Ahnlund, Nils, excerpter.\n\n![text](112,431,319,493) i: L 69:115"
+}

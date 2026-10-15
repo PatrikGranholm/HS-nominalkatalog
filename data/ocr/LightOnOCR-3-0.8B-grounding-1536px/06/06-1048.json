@@ -1,0 +1,16 @@
+{
+ "id": "06-1048",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1048",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](772,27,920,106) Vp. 63.\n\n![text](40,169,881,412) De Bägge äktenskapen eller \"Ske dig som du önskar.\" Operett i fyra akter. - 1 Vol. Fol."
+}

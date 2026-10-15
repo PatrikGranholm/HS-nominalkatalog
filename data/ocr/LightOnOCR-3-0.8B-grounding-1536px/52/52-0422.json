@@ -1,0 +1,16 @@
+{
+ "id": "52-0422",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](796,22,944,94) Vu. 90.\n\n![text](22,244,725,312) Oehlenschläger, Adam\n\n![text](22,357,968,487) Dina. Skådespel i fem handlingar. Författarens egen nedskrift. 1 vol. 4:0.\n\n![page_number](694,816,866,891) 52 422"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0730",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/730",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](34,132,622,209) A s p l u n d, Karl (1890- 1978) förf., prof.\n\n![text](36,309,872,371) Prins Eugens konst; - The Art of Prince Eugen\n\n![text](129,484,335,539) i: L 111:20"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0188",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/188",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.66,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,182,548,254) [B r a u n , Wilhelm von]\n\n![text](38,298,914,422) Tal i S.H.T. öfver W.von Braun af A.H.Bjurström.\n\n![text](203,413,977,537) i: Bjurström, A.H., Efterlämnade egenhändiga manuskript.\n\n![text](725,524,875,590) Vf. 47."
+}

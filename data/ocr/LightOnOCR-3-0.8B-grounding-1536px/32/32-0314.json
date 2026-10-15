@@ -1,0 +1,16 @@
+{
+ "id": "32-0314",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](666,38,980,106) Cod. orient. 109\n\n![text](53,237,914,307) Nasr-ed-din (1831-1896)\n\n![text](55,354,959,592) Utdrag ur schahen Nasr-ed-dins resa till Europa. Transkription av den persiska texten i W. St Clair Tisdall, Modern Persian conversation grammar. Heidelberg 1902. 1 hft."
+}

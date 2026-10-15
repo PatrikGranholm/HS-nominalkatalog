@@ -1,0 +1,16 @@
+{
+ "id": "01-0093",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/93",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](79,81,918,198) A d e l c r a n t z, Carl Fredrik (1716-1796) överintendent\n\n![text](81,252,421,310) Memorial dat. 1756\n\n![text](138,371,434,428) i: Autografsaml."
+}

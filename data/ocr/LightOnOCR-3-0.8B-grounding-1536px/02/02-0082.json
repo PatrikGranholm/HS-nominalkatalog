@@ -1,0 +1,16 @@
+{
+ "id": "02-0082",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/82",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](88,118,816,233) Anderson, Axel Ivar (1891- ) fil.dr, chefredaktör\n\n![text](88,288,931,464) Manuskript till: Otto Järte - en man för sig, Från det nära förflutna, (Utskottens centrala plats i det svenska riksdagsarbetet)\n\n![text](183,512,355,576) i: L 91:6"
+}

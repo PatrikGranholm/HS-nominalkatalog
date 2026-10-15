@@ -1,0 +1,16 @@
+{
+ "id": "39-0209",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](29,244,485,314) Rydberg, Viktor\n\n![text](31,354,948,484) Se: Sjustjärnan, vittert samfund. Protokoll 1851-52. V.o. 35 a."
+}

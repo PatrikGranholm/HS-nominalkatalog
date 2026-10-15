@@ -1,0 +1,16 @@
+{
+ "id": "03-0592",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](759,1,1000,79) A.987a (nr 31)\n\n![text](46,226,541,283) Benzelius, Eric d. ä.\n\n![text](47,397,968,516) Admonitiones ad novum catechismum cum ipsis questionibus [1686]."
+}

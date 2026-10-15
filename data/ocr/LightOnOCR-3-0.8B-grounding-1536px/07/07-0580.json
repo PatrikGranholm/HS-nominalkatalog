@@ -1,0 +1,16 @@
+{
+ "id": "07-0580",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](37,84,574,157) [Cederströmarna]\n\n![text](36,203,498,264) Ahnlund, Nils, excerpter.\n\n![text](92,314,483,375) i: L 69:113:Cronstedt"
+}

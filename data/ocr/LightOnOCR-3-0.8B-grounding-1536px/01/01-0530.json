@@ -1,0 +1,16 @@
+{
+ "id": "01-0530",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.67,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](598,33,900,101) Vp 11d:1963/64:1\n\n![text](61,145,512,260) A l b e e, Edward (1928- am. förf.\n\n![text](61,319,840,435) Vem är rädd för Virginia Woolf? Skådespel. I svensk översättning av Östen Sjöstrand.\n\n![text](64,562,884,628) Pjäshäfte Dramaten spelåret 1963/64. [Dupl.]\n\n![image](466,811,537,933) circular black stamp with vertical white line"
+}

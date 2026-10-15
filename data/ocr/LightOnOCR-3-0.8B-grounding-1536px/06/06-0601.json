@@ -1,0 +1,16 @@
+{
+ "id": "06-0601",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/601",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](814,22,964,92) X. 511.\n\n![text](44,155,581,227) B r o m e l l , Magnus von\n\n![text](44,274,964,397) Praelectiones in regnum animale et vegetabile 1714. Afskr. af Jac.Troilius. - 1 bd. 4:o."
+}

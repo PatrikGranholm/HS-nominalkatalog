@@ -1,0 +1,16 @@
+{
+ "id": "09-0500",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](41,185,414,250) Dati, Agostino\n\n![text](42,301,857,474) De laudibus philosophie oratio. - Se: Lactantius, Divinae institutiones... = A.214."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0348",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/348",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,249,564,324) Köpenhamn: Börsen\n\n![text](27,363,968,488) Se: Hoffman, G., Architectonisk Fremstilling af Den K. Börsbygning... S. 43 a."
+}

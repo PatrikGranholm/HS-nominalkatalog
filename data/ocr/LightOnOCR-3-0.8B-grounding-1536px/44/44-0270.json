@@ -1,0 +1,16 @@
+{
+ "id": "44-0270",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](780,17,951,94) F. d. 8.\n\n![text](25,241,629,427) S t j e r n h i e l m , Georg Lexicon Etymologicum.\n\n![text](707,803,880,881) 44 268"
+}

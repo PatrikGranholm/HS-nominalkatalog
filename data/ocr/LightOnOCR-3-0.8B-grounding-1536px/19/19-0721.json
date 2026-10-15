@@ -1,0 +1,16 @@
+{
+ "id": "19-0721",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/721",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.96,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](753,15,961,84) i: Vt.128.\n\n![text](27,177,633,248) H j ä r n e , Urban, med.dr.\n\n![text](37,287,983,359) Verser vid hans bröllop med Maria Swaan 1676.-"
+}

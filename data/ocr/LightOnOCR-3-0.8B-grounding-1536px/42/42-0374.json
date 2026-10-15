@@ -1,0 +1,16 @@
+{
+ "id": "42-0374",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.64,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](601,18,940,133) SgKB: 2002/58\n\n![text](51,82,459,202) ARTHUR SJÖGREN\n\n![text](57,247,537,372) Föslag till omslag från\n\n![text](57,357,987,717) STRINDBERG: Tschandala/lycksalighetens 6. avsetts från Bmiers serie 1-kronas-böcker Medbundet i Gernandts uppl. av Tschandala 1897\n\n![image](462,764,538,998) black silhouette of a keyhole"
+}

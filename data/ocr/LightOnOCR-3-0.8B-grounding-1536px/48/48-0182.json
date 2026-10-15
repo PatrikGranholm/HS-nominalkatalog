@@ -1,0 +1,16 @@
+{
+ "id": "48-0182",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/182",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.5,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,98,999,168) [Tulindberg, Johan (1796-1843) komminister]\n\n![text](38,212,914,333) Ekman, Robert Wilhelm (1808-1873) fi. historiemålare\n\n![text](39,388,950,509) Borgensförbindelse för komministern Johan Tulindberg, 1832\n\n![text](96,568,392,623) i: Autografsaml.\n\n![text](705,801,874,871) L8L 8b"
+}

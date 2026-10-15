@@ -1,0 +1,16 @@
+{
+ "id": "10-0393",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/393",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.19,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,162,490,230) Du Rietz, G. F.\n\n![text](44,279,960,397) Recept till slagwattn och magwattn undertecknadt Z.D.\n\n![text](124,396,980,519) i: Reuterholm, N.E-n.: Samling uti läkekonsten.2., sid.192-198. = X. 64:2."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0341",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](544,25,848,95) Vp 11e:1986/87:3\n\n![text](62,137,477,203) Ar buz o w ,Aleksei\n\n![text](63,246,601,317) LÖFTET. Övers.: Lars Kleberg.\n\n![text](62,365,990,488) Pjäshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]"
+}

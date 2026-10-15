@@ -1,0 +1,16 @@
+{
+ "id": "17-0252",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/252",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](44,154,722,230) [ Göteborg, formminen ]\n\n![text](44,271,816,337) Se: Bücher, L.: Bref till O. Rudbeck ...\n\n![text](246,372,698,440) = Rålamb. 4:0., nr.83."
+}

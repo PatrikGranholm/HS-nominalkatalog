@@ -1,0 +1,16 @@
+{
+ "id": "21-0021",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/21",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](85,203,809,275) I b s e n, Henrik (1828-1906) no. förf.\n\n![text](87,319,368,380) \"Kongs-emnerne\"\n\n![text](83,436,864,557) Se: Molander, Harald: Skisser, 9 st., till \"Kongs-emnerne\" av Henrik Ibsen\n\n![image](461,807,533,928) black circle with vertical white line"
+}

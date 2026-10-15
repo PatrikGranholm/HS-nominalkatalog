@@ -1,0 +1,16 @@
+{
+ "id": "01-0776",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/776",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](87,101,561,161) A l t g å r d , Clemens\n\n![text](88,216,480,274) Se: Celander, Johan\n\n![text](150,328,520,390) i: Vp11e:1997/98:6"
+}

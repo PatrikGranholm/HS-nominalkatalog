@@ -1,0 +1,16 @@
+{
+ "id": "39-0439",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](701,21,948,99) i: V.s. 143.\n\n![text](27,254,443,318) R ö n n o w , Magnus\n\n![text](29,362,974,487) In raptum Zobiesciorum Jacobi Ludovici et Constatini illustrissimorum stirpis regiæ."
+}

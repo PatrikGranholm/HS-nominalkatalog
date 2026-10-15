@@ -1,0 +1,16 @@
+{
+ "id": "42-0333",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](828,116,967,180) L 65:20\n\n![text](46,229,944,297) S j ö d i n, Christina, f. Tegling (1945- ).\n\n![text](46,348,947,570) Das Tucholsky-Material Der Königlichen Bibliothek zu Stockholm. Trebetygsuppsats i tyska språket, höstterminen 1966, vid Stockholms Universitet."
+}

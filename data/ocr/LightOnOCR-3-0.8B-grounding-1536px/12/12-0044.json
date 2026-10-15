@@ -1,0 +1,16 @@
+{
+ "id": "12-0044",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/44",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.6,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](72,140,609,214) [E l f v i n g, betjänt]\n\n![text](70,252,980,382) Armfelt, Carl Magnus Vilhelm (1797-1878) general-major, ordf. i överkrigsdomstolen\n\n![text](71,434,850,554) Anhållan om resepass för sig och betjänten Elfving 1834\n\n![text](130,611,424,666) i: Autografsaml."
+}

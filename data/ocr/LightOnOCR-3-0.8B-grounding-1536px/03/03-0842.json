@@ -1,0 +1,16 @@
+{
+ "id": "03-0842",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/842",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,114,962,287) B e r e n c r e u t z, Fredrik Adolf Georg (1856-1946) f.d.generalkonsul\n\n![text](53,318,792,376) Brev från och till diverse personer m.m.\n\n![text](148,418,430,481) i: Ep. B 24:1-4\n\n![text](54,561,980,628) [ se innehålls- & brevförteckning i realkatalogen]"
+}

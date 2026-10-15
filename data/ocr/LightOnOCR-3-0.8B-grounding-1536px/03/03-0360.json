@@ -1,0 +1,16 @@
+{
+ "id": "03-0360",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/360",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](746,1,881,94) A. 429\n\n![text](48,224,418,289) Bedoire, F.\n\n![text](49,336,828,461) Theologiska skrifter, samlade 1738 af F. Bedoire."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0313",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/313",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.56,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,113,916,222) D ü b e n, Christian von (1639-1685) regements- skrivare\n\n![text](40,281,878,407) Kvitto på pengar utbetalade av riksmarskalken Johan Gabriel Stenboek, 1679\n\n![text](96,460,393,517) i: Autografsaml.\n\n![text](40,792,170,864) 1911/51"
+}

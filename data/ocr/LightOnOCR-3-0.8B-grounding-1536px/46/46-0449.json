@@ -1,0 +1,16 @@
+{
+ "id": "46-0449",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.61,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](25,243,503,311) Södermanland\n\n![text](27,358,985,538) Se: Eneroth, O.: Meddelanden för texten till S- s herregårdar. M. 62. \" : Fant, E.M., Biographia Sudermannica. I. 24.\n\n![page_number](712,804,883,880) 46 447"
+}

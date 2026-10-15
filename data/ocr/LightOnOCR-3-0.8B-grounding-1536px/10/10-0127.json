@@ -1,0 +1,16 @@
+{
+ "id": "10-0127",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](60,122,988,241) D o h n a, Fredrik Christoffer (1664-1727) general löjtnant, pres. i wismarska tribunalet\n\n![text](59,284,931,476) Anhållan om resepass för familjen med 5 barn, 2 jungfrur, 5 flickor, hovmästare, informator, kammartjänare, lakej, kökspojke samt borddukare\n\n![text](114,521,410,579) i: Autografsaml."
+}

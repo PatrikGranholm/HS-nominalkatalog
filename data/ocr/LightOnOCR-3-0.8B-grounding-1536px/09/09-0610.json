@@ -1,0 +1,16 @@
+{
+ "id": "09-0610",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](50,139,926,255) De la Gardie, Axel Gabriel (1772-1838) överste, landshövding\n\n![text](51,316,892,435) Begäran om resepass för landskanslisten Jonas Hjort, 1825\n\n![text](110,494,407,548) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0251",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/251",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](768,56,914,122) M.56 a.\n\n![text](38,234,556,297) D r o t t n i n g h o l m\n\n![text](39,349,934,519) La Fama addormentata e risvegliata... nella Volta della Galleria superiore di Drottningholm. - 8:o. 2 bl.\n\n![text](41,849,326,916) acc. 1960/52:5"
+}

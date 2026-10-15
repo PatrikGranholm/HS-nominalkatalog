@@ -1,0 +1,16 @@
+{
+ "id": "14-0426",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/426",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](629,46,927,102) L 178:24:8 Fol\n\n![text](57,161,831,218) Frisch, Max (1911- ) schweiz. förf.\n\n![text](57,274,914,390) ANDORRA. Ett stycke i elva bilder. Övers.: Olof Molander. Läsex.\n\n![text](61,444,405,505) (Duplic. pjäsex.)"
+}

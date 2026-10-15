@@ -1,0 +1,16 @@
+{
+ "id": "51-0346",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](157,224,690,290) Vrigstads socken, Jönk. län.\n\n![text](157,334,426,404) F.h.8. avd.9.\n\n![text](155,444,427,521) F.1.9:4 s.51.\n\n![page_number](698,798,872,875) 345 15"
+}

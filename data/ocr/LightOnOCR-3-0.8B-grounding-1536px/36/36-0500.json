@@ -1,0 +1,16 @@
+{
+ "id": "36-0500",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,19,974,96) Vp. 281.\n\n![title](25,247,384,311) P r o m e n a d e\n\n![text](27,356,932,541) La promenade de Liljeholm ou le chemin de l’hopital. Dialogue en vers. Fol. 4 bl. Från 1700-talet."
+}

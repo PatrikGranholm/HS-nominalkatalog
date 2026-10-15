@@ -1,0 +1,16 @@
+{
+ "id": "03-0676",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/676",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](55,109,925,217) Benzelstierna, Albrekt (1715-1763) klädesfabrikör, dir.\n\n![text](57,281,300,341) Autograf 1759\n\n![text](56,391,986,455) Se: Benzelstierna, Matthias (1713-1791) Autografer\n\n![image](467,807,538,929) black circular stamp with vertical gray line"
+}

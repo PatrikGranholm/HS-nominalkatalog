@@ -1,0 +1,16 @@
+{
+ "id": "02-0067",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/67",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](607,35,875,109) Ep. A. 9 a 1.\n\n![text](35,172,983,247) Andersson, Dan[iel] (1888-1920) förf:e\n\n![text](36,293,955,479) Brev från Dan Andersson till hovtandläkaren Mauritz (Mätte) Schmidt, 1918-20, m.m. 1 vol. 4:0. - Fotostatkop."
+}

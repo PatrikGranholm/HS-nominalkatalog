@@ -1,0 +1,16 @@
+{
+ "id": "10-0288",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/288",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,152,248,220) Dräng.\n\n![text](41,254,838,384) Två husbönders dräng. Comedie i 1 akt. - Se: Goldoni, C."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "25-0307",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](55,82,466,159) [K ä t i l J ä m t e]\n\n![text](54,202,516,267) Ahnlund, Nils, excerpter.\n\n![text](110,314,317,377) i: L 69:126"
+}

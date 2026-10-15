@@ -1,0 +1,16 @@
+{
+ "id": "06-0866",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/866",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](792,22,942,96) U. 286.\n\n![text](40,174,537,241) Burenstam, Carl\n\n![text](41,287,964,414) Förteckning över Carl Buremstams bibliotek på Tjelfvesta."
+}

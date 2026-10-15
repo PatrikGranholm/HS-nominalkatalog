@@ -1,0 +1,16 @@
+{
+ "id": "45-0361",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](855,34,978,108) SgA:10\n\n![text](42,148,548,216) Strindberg, August\n\n![text](43,262,801,327) Sagan om Herkules. Tryckt som manuskript.\n\n![text](709,801,881,881) 658 5b"
+}

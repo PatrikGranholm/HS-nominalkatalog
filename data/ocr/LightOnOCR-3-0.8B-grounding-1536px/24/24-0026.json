@@ -1,0 +1,16 @@
+{
+ "id": "24-0026",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.04,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](25,254,342,319) Knös, Anders\n\n![header](801,247,972,311) Domprost\n\n![text](26,354,911,550) Stridsskrifter i Stockholmsposten 1784 mellan Knös och kyrkoherden J. Möller i Hanninge. Afskr. 4:0."
+}

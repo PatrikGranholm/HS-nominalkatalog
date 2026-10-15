@@ -1,0 +1,16 @@
+{
+ "id": "23-0474",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/474",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](779,82,875,160) U.55\n\n![text](29,247,527,317) Klemming, Gustaf\n\n![text](31,366,831,437) Anteckningar om Rudbecks Atland. 1 h.44"
+}

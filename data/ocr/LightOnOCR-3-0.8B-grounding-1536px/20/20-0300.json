@@ -1,0 +1,16 @@
+{
+ "id": "20-0300",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.14,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](38,160,764,232) Horndals bruk (By sn, Kpbg)\n\n![text](99,279,324,342) i: L 70:55:5"
+}

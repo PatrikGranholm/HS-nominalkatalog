@@ -1,0 +1,16 @@
+{
+ "id": "49-0416",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](151,259,644,331) Vallsjö socken, Jönk. län.\n\n![text](151,369,420,448) F.1.9:4 s.55.\n\n![page_number](707,801,877,874) 49 441"
+}

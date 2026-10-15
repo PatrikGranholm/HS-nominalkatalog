@@ -1,0 +1,16 @@
+{
+ "id": "16-0608",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/608",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](44,166,585,234) Gustaf IV Adolf\n\n![text](48,282,942,462) Se: Puke, J.C.af.: Anteckningar rörande Kon. Gustaf IV Adolfs afresa från Sverige.- = * D.1041.\n\n![text](66,471,924,590) \": Armfelt, G.M.: Brev till A- från ... = * D.1024.\n\n![text](66,600,924,720) \": Wieselgren, P.: Biografi över Gustaf IV Adolf (överste Gustafsson).i:= D.1044."
+}

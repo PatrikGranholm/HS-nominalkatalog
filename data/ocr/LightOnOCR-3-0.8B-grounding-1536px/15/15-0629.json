@@ -1,0 +1,16 @@
+{
+ "id": "15-0629",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](792,25,940,92) D. 624.\n\n![text](41,174,575,239) Goeters, Anthonis\n\n![text](42,280,944,461) Journal der Legatie ghedaen in de Jaren 1615 ende 1616 ... s Gravenhage 1619.- Tv.-4:0. Interfol. ex.m.anteckn."
+}

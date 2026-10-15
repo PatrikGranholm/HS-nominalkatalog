@@ -1,0 +1,16 @@
+{
+ "id": "02-0903",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/903",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,45,981,111) X.86:1-2.\n\n![title](42,215,357,281) A v i c e n n a\n\n![text](42,331,981,509) Liber Canonis de Medicina quem de arabico transtulit Toleti in Latinum Gerardus Cremonensis. Canon I,III. Hs.från år 1486.- Fol."
+}

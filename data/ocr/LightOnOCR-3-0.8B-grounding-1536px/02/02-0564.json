@@ -1,0 +1,16 @@
+{
+ "id": "02-0564",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/564",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,204,437,267) Artaxerxes\n\n![text](44,314,854,380) eller den segrande oskulden. Skådespel.\n\n![text](120,377,452,441) Se : Holberg, L."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0036",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/36",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.44,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](744,54,895,122) L 135:p\n\n![text](72,170,524,230) [Karlfeldt, Erik Axel]\n\n![text](68,284,971,404) Erik Axel Karlfeldts bibliotek. Katalogkort. 1 brun låda."
+}

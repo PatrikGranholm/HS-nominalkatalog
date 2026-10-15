@@ -1,0 +1,16 @@
+{
+ "id": "52-0513",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.64,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](40,132,899,257) [Örnsköld, Carl Gustaf Reinhold Fredrik (1846-1916)] stadsmäklare\n\n![text](40,338,987,511) Spaak, A., Brev till Magnus Lagerberg, 5 st., 1917-1918 samt div. handlingar rör. bouppteckning efter Carl Örnsköld\n\n![text](172,601,378,660) i: L 106:19\n\n![image](459,804,530,923) black circular stamp with vertical gray stripe\n\n![text](696,811,866,881) $\\mathcal{E} \\mathcal{L} \\mathcal{S} \\quad \\mathcal{Z} \\mathcal{S}$"
+}

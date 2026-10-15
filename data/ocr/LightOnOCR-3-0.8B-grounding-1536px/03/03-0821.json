@@ -1,0 +1,16 @@
+{
+ "id": "03-0821",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/821",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.62,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](768,13,937,86) * D.313.\n\n![text](41,191,555,261) B e r c h , Carl Reinhold\n\n![text](41,298,941,433) Sveriges regenters historia, illustrerad med medailler. Afskr. af Warmholtz. - Fol."
+}

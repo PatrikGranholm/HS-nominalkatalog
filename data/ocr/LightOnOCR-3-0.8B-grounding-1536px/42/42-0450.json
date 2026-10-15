@@ -1,0 +1,16 @@
+{
+ "id": "42-0450",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/450",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](803,25,949,97) I. 168.\n\n![text](27,252,629,317) Skara Gymnasium\n\n![text](27,364,952,491) Förteckningar över studerande vid skolan och gymnasiet i Skara 1798–1814, spridda år. Fol."
+}

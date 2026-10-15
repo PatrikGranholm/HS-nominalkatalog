@@ -1,0 +1,16 @@
+{
+ "id": "49-0449",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/449",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](24,247,647,314) Wannquist, Fredrik av\n\n![text](27,364,271,422) Verser av W.\n\n![text](87,471,990,594) i: Akademiska studier (tillfällighetsversm.m. från Juvenalorden). V. o. 21 a.\n\n![page_number](700,801,872,876) 49 474"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0640",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,72,622,152) [T o m a s ( -1248) biskop]\n\n![text](44,196,507,260) Ahnlund, Nils, excerpter.\n\n![text](100,308,309,373) i: L 69:86a\n\n![page_number](701,801,872,879) 689 47"
+}

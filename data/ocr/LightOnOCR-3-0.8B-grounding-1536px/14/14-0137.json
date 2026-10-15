@@ -1,0 +1,16 @@
+{
+ "id": "14-0137",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](775,19,942,92) I.f. 20.\n\n![text](42,181,703,257) Fredenstjerna, Adam\n\n![text](43,299,918,371) Berättelse om min härkomst. Afskr. - Fol."
+}

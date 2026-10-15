@@ -1,0 +1,16 @@
+{
+ "id": "51-0019",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/19",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](26,251,340,315) Vindicia\n\n![text](25,360,992,488) belli Sveco-Germanici seu defensio armorum S.R. maj:tis Sueciæ.\n\n![text](88,536,518,596) Se: Marinus, Carolus.\n\n![text](698,806,870,877) 810 L5"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0458",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](698,6,911,80) V. f. 38 b\n\n![text](44,122,601,190) Bellman, Carl Michael\n\n![text](44,235,987,587) Musiken till Carl Michael Bellmans sånger, arr. af E. Drake. Ny uppl., tillök. med nya upplysande anmärkningar om melodierna ursprung. Sthlm, Julius Bagge (tr. I.Haeggström) 1881. - Med egenhändiga anteckningar av Adolf Lindgren.\n\n![footer](49,861,198,941) 1959/38"
+}

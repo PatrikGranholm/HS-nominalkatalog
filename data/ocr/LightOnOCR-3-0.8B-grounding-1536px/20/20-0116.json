@@ -1,0 +1,16 @@
+{
+ "id": "20-0116",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/116",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](24,135,474,194) Holmberger, Per\n\n![text](23,250,900,364) Examensbevis för Per Holmberger undertecknat av Lars Hallencreutz 1776.\n\n![text](246,394,677,450) Biographica: Holmberger\n\n![text](57,691,267,756) Acc. 1984/4"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0076",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](597,104,879,162) Cod. orient. 1a\n\n![text](57,210,785,339) Maimonides, Moses (1135-1204) judisk filosof\n\n![text](57,376,916,632) Fragment (ett blad) ur Mišneh Tōrāh hū (eller) Yad ha-Ḥazākah, kap. 6, avsnittet Mišnah 4-9. Perg. fol."
+}

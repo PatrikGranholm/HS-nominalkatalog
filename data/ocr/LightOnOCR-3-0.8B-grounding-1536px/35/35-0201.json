@@ -1,0 +1,16 @@
+{
+ "id": "35-0201",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](558,45,879,114) Vp 11e:1975/76:12\n\n![text](56,165,472,224) Patrick, Robert\n\n![text](55,274,800,340) Kennedys barn. Övers.: Gudrun Kjellberg.\n\n![text](56,387,990,456) Pjäshäfte Stadsteatern spelåret 1975/76. [Duplic.]"
+}

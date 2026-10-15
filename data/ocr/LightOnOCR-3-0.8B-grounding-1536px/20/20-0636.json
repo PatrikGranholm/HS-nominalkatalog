@@ -1,0 +1,16 @@
+{
+ "id": "20-0636",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,172,560,252) Helsingelagen\n\n![text](40,287,231,359) = B. 209. -"
+}

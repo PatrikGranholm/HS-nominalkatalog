@@ -1,0 +1,16 @@
+{
+ "id": "36-0006",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](85,134,457,205) [P f e i f f, Simon]\n\n![text](85,252,882,371) d'Antivari, Christopher Theodor (1690-1763) ty kejserlig minister\n\n![text](85,428,494,483) Intyg för Simon Pfeiff\n\n![text](141,542,437,597) i: Autografsaml."
+}

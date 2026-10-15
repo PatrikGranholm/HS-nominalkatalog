@@ -1,0 +1,16 @@
+{
+ "id": "43-0500",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](41,111,437,169) Stadsmarken\n\n![text](42,224,318,280) Stadens frihet.\n\n![text](42,342,502,401) Ahnlund, Nils, excerpter.\n\n![text](96,456,285,518) i: L 69:47\n\n![text](700,803,872,884) 499 43"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0043",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/43",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](53,91,264,154) Hogdal\n\n![text](54,198,516,266) Ahnlund, Nils, excerpter.\n\n![text](111,312,298,377) i: L 69:60"
+}

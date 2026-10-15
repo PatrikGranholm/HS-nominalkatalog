@@ -1,0 +1,16 @@
+{
+ "id": "04-0398",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/398",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](53,137,816,252) Berndtsson, Bernhard (1729-1804) bergshauptman\n\n![text](56,309,579,364) Släkttavla över släkten Höök\n\n![text](112,427,411,481) i: Autografsaml."
+}

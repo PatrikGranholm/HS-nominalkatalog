@@ -1,0 +1,16 @@
+{
+ "id": "11-0787",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/787",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,130,953,297) Ekströmer, Carl Johan (1793-1860) prof. i teoret. med. o. kir., kirurg, generaldir.\n\n![text](40,352,157,411) Receipt\n\n![text](98,468,393,524) i: Autografsaml."
+}

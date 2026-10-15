@@ -1,0 +1,16 @@
+{
+ "id": "36-0511",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.46,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](779,24,951,106) $\\times$ D. 559.\n\n![title](27,248,468,314) Protokoller\n\n![text](31,361,994,483) och urkunder ang. fördraget i Stettin. Original eller samtida renskrift. Omkr. 1570."
+}

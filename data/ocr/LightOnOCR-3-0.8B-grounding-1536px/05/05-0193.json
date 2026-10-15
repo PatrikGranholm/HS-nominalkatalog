@@ -1,0 +1,16 @@
+{
+ "id": "05-0193",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/193",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](790,46,938,120) Vp. 50.\n\n![text](42,221,592,289) Björn Järnsida.\n\n![text](44,327,941,516) Opera i tre acter. Renskrift fr. förra hälften af 1800-talet. - Fol. 26 bl. (Från Carl XV:s bibliotek.)"
+}

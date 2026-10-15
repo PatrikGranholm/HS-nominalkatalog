@@ -1,0 +1,16 @@
+{
+ "id": "15-0496",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/496",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](28,234,481,299) G i l l e n: medeltida\n\n![text](27,350,436,414) Om medeltida gillen.\n\n![text](67,461,962,588) i: Hyltén-Cavallius, G.O., Studier och ex- cerpter. Fol. V.s. 7:3:1."
+}

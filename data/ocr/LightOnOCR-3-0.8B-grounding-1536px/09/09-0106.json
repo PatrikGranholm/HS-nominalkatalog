@@ -1,0 +1,16 @@
+{
+ "id": "09-0106",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](64,123,827,247) Dahlgren, Carl Fredrik (1791-1844) komminister, förf.\n\n![text](64,289,644,360) Till ordföranden Mästaren. Dikt\n\n![text](62,404,883,524) Se: Dahlgren, C.F., Till H.M. Konungen (Karl XIV Johan)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0117",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.45,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](27,250,385,318) Salisbury\n\n![text](29,363,600,431) Se: Grefvinnan af Salisbury.\n\n![text](846,358,992,433) Vr. 17."
+}

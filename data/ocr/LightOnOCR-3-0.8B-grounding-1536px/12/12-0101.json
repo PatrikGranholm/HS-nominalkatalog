@@ -1,0 +1,16 @@
+{
+ "id": "12-0101",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](690,62,825,125) L 51:22\n\n![text](27,227,825,350) Elmquist, Gustaf Henning (1871-1933) ämbetsman, socialpolitiker\n\n![text](29,409,994,580) Ritningar till legationsbyggnaden i Helsingfors, inventarieförteckningar samt diverse kostnadsförslag och räkningar."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0270",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/270",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](681,42,912,101) L 178:24:32\n\n![text](107,151,704,213) Strindberg, August (1849-1912)\n\n![text](107,265,927,385) KRONBRUDEN. Bearb.: Olof Molander. 1938. Regiex.\n\n![text](111,436,456,499) (Duplic. pjäsex.)\n\n![text](704,802,877,875) 897 57"
+}

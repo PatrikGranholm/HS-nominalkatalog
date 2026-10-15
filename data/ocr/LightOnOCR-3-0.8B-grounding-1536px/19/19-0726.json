@@ -1,0 +1,16 @@
+{
+ "id": "19-0726",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/726",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 0.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](0,0,800,800) STOP 19 He-Hj"
+}

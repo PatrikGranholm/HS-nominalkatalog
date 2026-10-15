@@ -1,0 +1,16 @@
+{
+ "id": "31-0340",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](757,19,946,94) *D. 1008.\n\n![text](27,246,498,307) \"Miscellanea\"\n\n![text](27,357,969,481) Samling af hufvudsakligen politiska ströskrifter från konung Gustaf III:s tid. Afskr. 4:0."
+}

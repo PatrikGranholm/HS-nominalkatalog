@@ -1,0 +1,16 @@
+{
+ "id": "05-0088",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.47,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](97,112,420,175) B j e r r e, Poul\n\n![text](98,222,236,284) Samling\n\n![text](154,339,842,396) Se provisorisk förteckning i realkat.\n\n![text](657,449,863,513) [L] 1975/92"
+}

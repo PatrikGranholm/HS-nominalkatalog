@@ -1,0 +1,16 @@
+{
+ "id": "20-0620",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/620",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](711,25,918,94) D. 1048 a.\n\n![text](38,182,618,254) H ä g g m a n , J ö n s P e r s s o n\n\n![text](40,290,959,411) Anteckningar 1808-1816.- 4:0, pappb d m. perg.-rygg."
+}

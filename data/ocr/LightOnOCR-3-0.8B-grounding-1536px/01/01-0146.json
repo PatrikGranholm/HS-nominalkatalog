@@ -1,0 +1,16 @@
+{
+ "id": "01-0146",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/146",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](775,42,906,112) Vr. 5.\n\n![text](27,242,666,311) Adenors Historia\n\n![text](28,361,988,484) Utkast af Adenors Historia, mycket nöjsam utij lediga stunder att läsa.\n\n![text](150,477,800,540) 4:0. 157 sid. Pbd med skinnrygg."
+}

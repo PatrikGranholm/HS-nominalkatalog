@@ -1,0 +1,16 @@
+{
+ "id": "35-0415",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/415",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.2,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](729,17,936,99) i: *D. 944.\n\n![text](29,247,657,319) Peterson, M Q\n\n![text](33,354,768,428) Till protokollet 30 okt. 1762. 2 bl."
+}

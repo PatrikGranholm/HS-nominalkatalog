@@ -1,0 +1,16 @@
+{
+ "id": "29-0334",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](759,24,950,111) B. 346 e.\n\n![text](27,254,461,327) Lundius, Carl\n\n![text](29,361,933,553) Anmärkningar öfver Landslagen med prof. P. Castovii tillägning vid en dehl flockar. Konungsbalken. – Afskr. fr. 1720-talet."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0183",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](785,27,974,102) I. p. 20.\n\n![text](29,240,999,429) [Plomgren, Thomas (1702-54), Kommerse-råd] Anteckningar rörande T-P-. Afskr. 4:0."
+}

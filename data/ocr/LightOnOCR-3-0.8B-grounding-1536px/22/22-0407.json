@@ -1,0 +1,16 @@
+{
+ "id": "22-0407",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](18,197,568,267) + [Karl X Gustaf]\n\n![text](64,372,951,442) Brev och handlingar rörande ... hovhållning 1655-60.\n\n![text](64,484,959,587) Se: [Leijoncrona, J.], Brev och handlingar... D.692."
+}

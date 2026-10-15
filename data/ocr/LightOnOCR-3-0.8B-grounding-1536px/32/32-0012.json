@@ -1,0 +1,16 @@
+{
+ "id": "32-0012",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/12",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](585,56,890,124) Vp 11e:1961/62:8\n\n![text](62,137,408,200) Müller, Erik\n\n![text](66,250,456,314) TUPPFÄKTNING. Komedi.\n\n![text](63,366,998,434) Pjäshäfte Stadsteatern spelåret 1961/62. [Duplic.]"
+}

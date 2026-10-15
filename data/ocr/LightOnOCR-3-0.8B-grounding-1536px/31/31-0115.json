@@ -1,0 +1,16 @@
+{
+ "id": "31-0115",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](622,60,831,175) Acc. 1987/10 [L]\n\n![text](57,223,809,342) M e l s t e d, Henning Finne von (1875–1953) adv., förf.\n\n![text](57,396,898,633) 87 brev till Henning von Melsted och övriga adressater. 6 autografer, 1 originalmanuskript av Bo Bergman samt 1 särtryck. [Se förteckning i realkatalogen!]"
+}

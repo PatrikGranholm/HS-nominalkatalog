@@ -1,0 +1,16 @@
+{
+ "id": "47-0025",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](38,100,360,160) T e g e l b r u k\n\n![text](40,212,482,269) Stadens. Mest medeltida.\n\n![text](39,330,500,390) Ahnlund, Nils, excerpter.\n\n![text](92,444,283,506) i: L 69:48\n\n![text](699,806,872,884) 47 024"
+}

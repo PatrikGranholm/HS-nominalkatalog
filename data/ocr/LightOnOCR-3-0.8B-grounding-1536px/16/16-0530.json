@@ -1,0 +1,16 @@
+{
+ "id": "16-0530",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](775,17,968,104) * D. 968.\n\n![text](46,167,377,232) Gustaf III\n\n![text](44,283,927,412) Historisk Almanach, Hof-Calender och Stockholms Stads Calender för år 1784.-"
+}

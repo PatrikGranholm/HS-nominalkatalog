@@ -1,0 +1,16 @@
+{
+ "id": "02-0900",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/900",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,217,629,292) $\\mathcal{V}$\n\nA f h u l t a gårdsbibliotek\n\n![text](30,336,870,462) Se: Iverus, I.F., Handskrifna papper ... i: U. 373"
+}

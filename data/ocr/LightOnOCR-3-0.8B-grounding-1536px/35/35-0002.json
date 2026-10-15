@@ -1,0 +1,16 @@
+{
+ "id": "35-0002",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](785,33,975,109) I. s. 15.\n\n![text](31,252,387,314) P a b a n , Louis\n\n![text](31,360,966,543) Cygnius [ 3:Schwan] le riche et le pauvre Gaulois. Sthlm 1815. (Tr.); med anteckningar af L.v.Engeström. 8:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0407",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](150,219,705,299) Vårfrukyrka socken, Ups. län.\n\n![text](150,333,520,407) F.h.4: XVI - XVII.\n\n![page_number](705,800,880,880) 51 406"
+}

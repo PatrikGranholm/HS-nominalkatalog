@@ -1,0 +1,16 @@
+{
+ "id": "12-0379",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/379",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](38,137,351,214) [ En å k e r ]\n\n![text](38,257,957,379) Se: Avenarius: Res sacré quae a me ab 1684... administratae sunt.-\n\n![text](283,377,938,496) i: Avenarius: Anteckningsbok. = I.a. 32."
+}

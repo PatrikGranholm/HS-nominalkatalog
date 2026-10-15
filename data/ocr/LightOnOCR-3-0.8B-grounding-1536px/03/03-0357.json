@@ -1,0 +1,16 @@
+{
+ "id": "03-0357",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/357",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](814,36,981,101) A.149 a.\n\n![title](39,222,660,289) Beda Venerabilis\n\n![text](40,339,998,644) De die iudicii jämte fragment av en annan dikt. Rester av en pergamenthandskrift från början av det tolfte århundradet. Liten 8:0, modernt bd (blå klotrygg och marmorerat papper i samma färg.)"
+}

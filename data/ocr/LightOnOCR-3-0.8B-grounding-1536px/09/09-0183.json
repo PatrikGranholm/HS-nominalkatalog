@@ -1,0 +1,16 @@
+{
+ "id": "09-0183",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,231,962,311) [D a h l g r e n, Fredrik August] (1816–1895)\n\n![text](42,354,918,426) Se: Dahlgren, L., Föredrag och uppsatser...\n\n![text](753,476,937,538) X.204a:8."
+}

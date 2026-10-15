@@ -1,0 +1,16 @@
+{
+ "id": "15-0552",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/552",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](788,22,920,101) Ep. 7.\n\n![text](41,171,741,244) G j ö r w e l l , Carl Christopher\n\n![text](38,284,981,416) Blandade brev, avskrivna av C.C.Gjörwell. Reg. i Ep. 8. - 1 Vol. 4:0."
+}

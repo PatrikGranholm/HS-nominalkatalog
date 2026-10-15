@@ -1,0 +1,16 @@
+{
+ "id": "08-0062",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/62",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](44,188,964,269) C l e m e n s non papa , Jacob (d.c:a 1557)\n\n![text](46,306,354,372) 3 kompositioner\n\n![text](127,364,924,433) i: Collectio motettorum... - S. 227."
+}

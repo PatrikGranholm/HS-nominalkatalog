@@ -1,0 +1,16 @@
+{
+ "id": "20-0405",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](700,29,903,94) A.694a:15.\n\n![text](47,222,766,293) Hunzinger, August Wilhelm (\n\n![text](48,337,999,464) Ögat.[Uppbyggelseskrift, övers. av Axel Mörner] U.å. $\\frac{1}{2}$ fol. 30 bl."
+}

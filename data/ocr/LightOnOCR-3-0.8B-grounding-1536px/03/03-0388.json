@@ -1,0 +1,16 @@
+{
+ "id": "03-0388",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](46,196,741,269) [ B e i j e r , Gabriel Andersson]\n\n![text](44,312,964,496) Se: Deléen, C.E.: Anteckningar i Index initiallis in Opera Swedenborgii theologica af G- A- B-, 1794."
+}

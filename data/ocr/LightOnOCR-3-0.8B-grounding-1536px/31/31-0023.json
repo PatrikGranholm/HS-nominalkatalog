@@ -1,0 +1,16 @@
+{
+ "id": "31-0023",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](805,17,952,194) Sinica 12\n\n![text](37,198,472,262) Medicamenta\n\n![text](40,354,979,433) simplicia Sinica. 1 vol., 8:0, mörkblått klbd."
+}

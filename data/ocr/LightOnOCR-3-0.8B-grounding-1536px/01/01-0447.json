@@ -1,0 +1,16 @@
+{
+ "id": "01-0447",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,45,948,111) I.15:8\n\n![text](42,214,925,284) Ahlgren, Johan Samuel, skådespelare\n\n![text](45,337,269,399) Biografica.\n\n![text](144,389,838,454) i : Eichhorn, konsthist. saml. 8."
+}

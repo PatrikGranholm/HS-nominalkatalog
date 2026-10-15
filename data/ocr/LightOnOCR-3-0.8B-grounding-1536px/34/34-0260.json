@@ -1,0 +1,16 @@
+{
+ "id": "34-0260",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/260",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](807,29,956,102) A. 911.\n\n![text](31,254,508,317) Osiander, Lukas\n\n![text](30,364,977,484) Utdrag ur L. Osianders kyrkohistoria, nedskrivet av Elsa Guthermuth. 1714. 4:0."
+}

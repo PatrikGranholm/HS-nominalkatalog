@@ -1,0 +1,16 @@
+{
+ "id": "36-0424",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](783,31,931,107) S. 203.\n\n![text](28,254,264,321) P r a t t é\n\n![text](29,371,916,491) Kröningsmarsch komponerad för stor orkester och H.M. Kon. Carl XV ... tillegnad."
+}

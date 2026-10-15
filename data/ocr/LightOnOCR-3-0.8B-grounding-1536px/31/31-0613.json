@@ -1,0 +1,16 @@
+{
+ "id": "31-0613",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](585,56,904,128) Vp 11d:1986/87:11\n\n![text](83,164,925,292) Molière, Jean Baptiste Poquelin (1622-1673)\n\n![text](87,341,994,460) De löjliga preciöserna. Övers.: Allan Bergstrand. Bearb.: Per Sjöstrand.\n\n![text](87,617,941,687) Pjäshäfte Dramaten spelåret 1986/87. [Duplic.]\n\n![image](461,833,532,949) circular black mark with vertical white stripe"
+}

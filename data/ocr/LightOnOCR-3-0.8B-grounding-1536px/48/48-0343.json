@@ -1,0 +1,16 @@
+{
+ "id": "48-0343",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](707,45,916,111) i: L.16:4c\n\n![text](33,240,955,368) Törnström, Anna [Gunilla] (1860-1923) förf:a\n\n![text](33,426,971,552) Metamorfoser. Studie af A- T-. U.å. 4:o. 4 bl. Egenh.\n\n![image](462,806,533,929) black circular stamp with vertical gray line\n\n![text](707,801,877,874) 2bC 8b"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0453",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/453",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.18,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](755,33,964,106) V.f. 36 a.\n\n![text](44,192,598,265) Bellman, Carl Mikael\n\n![text](17,307,958,612) × Mantalsskrifningen. Divertissement i l act. Uppförd på Konungens födelsedag, d.l Nov.1794. Fotostatkopia efter ett till Kungl.Biblioteket från Dir.Wirén inlånat ex. 1934. Var. a: 48 bl; Var. b: 40 bl."
+}

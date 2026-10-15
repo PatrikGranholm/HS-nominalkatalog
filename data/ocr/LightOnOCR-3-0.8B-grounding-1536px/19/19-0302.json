@@ -1,0 +1,16 @@
+{
+ "id": "19-0302",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](62,104,452,167) [ Heller, ? ]\n\n![text](61,267,760,339) Ek, Emy, Excerpter och anteckningar\n\n![text](124,384,350,441) i: L 147:60"
+}

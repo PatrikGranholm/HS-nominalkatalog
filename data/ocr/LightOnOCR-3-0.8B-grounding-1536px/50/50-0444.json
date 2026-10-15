@@ -1,0 +1,16 @@
+{
+ "id": "50-0444",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](27,234,725,303) Wetterbergh, Carl Anton\n\n![text](27,348,987,421) Brev till F. A. Cederschiöld 1879-1882 (58 st.)\n\n![text](89,464,981,594) i: Wetterbergh, C.A., Brev från och till. Ep. W. 16.\n\n![text](705,802,877,875) Cbb 05"
+}

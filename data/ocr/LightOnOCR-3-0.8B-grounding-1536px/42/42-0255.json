@@ -1,0 +1,16 @@
+{
+ "id": "42-0255",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/255",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](741,29,877,97) L 96:29\n\n![text](40,139,743,257) S i w e r t z, Per Sigfrid (1882-1970) författare\n\n![text](40,316,595,376) Tankar inför en novellantologi\n\n![text](43,404,451,461) 11 blad, maskinskrivet"
+}

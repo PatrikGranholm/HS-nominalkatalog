@@ -1,0 +1,16 @@
+{
+ "id": "35-0359",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/359",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](688,52,810,125) Vp 300\n\n![text](41,137,787,207) P e r s o n n e, Nils Edvard (1850–1928)\n\n![text](44,254,919,319) Se: Shakespeare, William. Så tuktas en argbigga"
+}

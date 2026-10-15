@@ -1,0 +1,16 @@
+{
+ "id": "29-0598",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/598",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](137,251,429,324) Löt, (Uppland)\n\n![text](138,364,977,432) Lött sochn och Kyrkio 1 Treugden (Trögd).\n\n![text](140,484,548,542) Om namnets härkomst.\n\n![text](138,588,446,657) F.b.12. sid.88."
+}

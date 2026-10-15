@@ -1,0 +1,16 @@
+{
+ "id": "26-0030",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,248,885,325) Lagerberg, Carl (greve, riksråd)\n\n![text](27,364,950,488) Koncept till en \"Relation...ang. hushållsvärkets inrättande vid Amiralitetet.\"\n\n![text](133,541,998,722) i: Amiralitetet; Handl. rör. Amiralitetet i Carlskrona 1713-43. i: Engestr. C.XVI. 1.6."
+}

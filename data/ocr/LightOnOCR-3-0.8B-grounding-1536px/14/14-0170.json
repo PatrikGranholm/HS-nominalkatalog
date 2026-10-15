@@ -1,0 +1,16 @@
+{
+ "id": "14-0170",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](29,221,387,290) Fredrik I\n\n![text](31,334,996,524) Lettre du roi de Suede Fridrich au roi de Danemark Christian VI au sujet du mariage du prince royal.\n\n![text](155,557,705,635) Engestr. B.II.2.21.(nr 34)."
+}

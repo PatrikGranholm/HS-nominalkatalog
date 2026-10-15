@@ -1,0 +1,16 @@
+{
+ "id": "20-0037",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/37",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.3,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](64,131,994,198) [H o f s t e n, Bengt von (1689-1752) kommerserad]\n\n![text](65,247,846,307) Caméen, Erland von (1670-1729) kommerserad\n\n![text](64,362,920,421) Intyg för kommerserådet Bengt von Hofsten 1716\n\n![text](121,479,417,534) i: Autografsaml."
+}

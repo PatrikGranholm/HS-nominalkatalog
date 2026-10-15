@@ -1,0 +1,16 @@
+{
+ "id": "45-0105",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/105",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](781,47,916,122) SgA:6,1\n\n![text](80,135,585,199) S t r i n d b e r g, August\n\n![text](79,244,877,314) Brev till red. av Tiden, Genève 13/10 1884.\n\n![text](712,796,885,877) 45 104"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0391",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](50,124,685,184) B e i j e r, Gustaf, generalkonsul\n\n![text](51,231,870,346) Anhållan om resepass för kokerskan Christina Catarina Österlund 1826\n\n![text](107,408,404,464) i: Autografsaml."
+}

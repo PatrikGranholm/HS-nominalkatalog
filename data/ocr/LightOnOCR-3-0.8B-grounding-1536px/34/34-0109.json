@@ -1,0 +1,16 @@
+{
+ "id": "34-0109",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,254,487,321) Olofsson, Sven\n\n![text](29,364,664,437) \"Någre Fragmenta\". 1599. Afskr.\n\n![text](170,471,581,544) Rålamb. Fol. N:o 64."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0388",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/388",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.74,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](111,138,705,254) D u r e l l, Magnus (1617-1677) ämbetsman\n\n![text](113,308,867,424) Förslag om adelsprivilegier i Skåne 1662. Utan underskrift.\n\n![text](111,466,874,551) i: Engestr. saml. B VIII.2.27, f. 38$^r$-42$^v$"
+}

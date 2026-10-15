@@ -1,0 +1,16 @@
+{
+ "id": "06-0924",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/924",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](40,179,644,251) Burseryds kyrka\n\n![text](44,287,999,527) Se: Gasslander, J. G.: Beskrifning öfver Burse- ryds, Bosebo och Sandwiks kyrckior. i: Tilas, D.: Topogr. saml.öfver Sverige. - Fol. i: M. 22."
+}

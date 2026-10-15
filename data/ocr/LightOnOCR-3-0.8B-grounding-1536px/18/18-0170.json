@@ -1,0 +1,16 @@
+{
+ "id": "18-0170",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![page_number](766,106,860,162) L 175\n\n![text](85,217,911,319) Hammarskjöld, Bo Gustaf Hjalmar (1891-1974) Landshövding\n\n![text](89,411,606,541) Efterlämnade papper. Se förteckning i realkatalogen"
+}

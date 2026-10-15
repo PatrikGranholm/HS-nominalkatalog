@@ -1,0 +1,16 @@
+{
+ "id": "09-0041",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/41",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](794,27,939,95) I.å. 1.\n\n![text](38,147,494,212) Dahlberg, Eric\n\n![text](39,257,942,382) Lefvernesbeskrifning 1625-97, af honom själv författad. Afskrift. - Fol."
+}

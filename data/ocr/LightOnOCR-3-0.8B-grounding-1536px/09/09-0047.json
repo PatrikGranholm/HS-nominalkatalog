@@ -1,0 +1,16 @@
+{
+ "id": "09-0047",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/47",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.5,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](38,147,497,214) Dahlberg, Erik\n\n![text](39,254,962,379) Se: Spole, A.: Bref till E- D- om den då författade svenska chartan. -\n\n![text](244,427,655,494) = Engestr. C.V.1.18."
+}

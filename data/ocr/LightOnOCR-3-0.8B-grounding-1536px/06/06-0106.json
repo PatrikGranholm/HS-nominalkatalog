@@ -1,0 +1,16 @@
+{
+ "id": "06-0106",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](687,23,999,101) i: Ep.S. 8a:10.\n\n![text](51,172,407,240) Brandt, Ebba\n\n![text](53,276,874,342) Personalvers till Marie Sophie Schwartz.\n\n![text](55,342,161,401) 1 bl."
+}

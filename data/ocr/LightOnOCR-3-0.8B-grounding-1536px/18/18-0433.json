@@ -1,0 +1,16 @@
+{
+ "id": "18-0433",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](85,82,560,142) Harnick, Sheldon\n\n![text](87,197,439,257) Se: Stein, Joseph\n\n![text](149,307,540,372) i: Vp11e:1997/98:15"
+}

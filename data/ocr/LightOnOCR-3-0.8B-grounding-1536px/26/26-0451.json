@@ -1,0 +1,16 @@
+{
+ "id": "26-0451",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](840,28,969,102) B. 27.\n\n![title](24,244,425,314) Landslagen\n\n![text](28,348,968,490) Kristoffers landslag. Skriven vid mitten av 1500-t. 105 bl. folio. - Schlyter, Kll XXVI."
+}

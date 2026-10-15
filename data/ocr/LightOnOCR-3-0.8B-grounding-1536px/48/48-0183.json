@@ -1,0 +1,16 @@
+{
+ "id": "48-0183",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,240,172,306) T u l l\n\n![text](25,356,925,484) Tabeller öfver licenter och tullafgifter utskrifne 1743 af T. Wollers. Afskr.\n\n![text](207,525,612,600) Rålamb. Fol. N:o 93.\n\n![footer](696,804,868,881) 781 87"
+}

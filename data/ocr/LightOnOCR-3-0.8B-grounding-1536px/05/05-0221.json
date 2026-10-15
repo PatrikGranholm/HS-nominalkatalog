@@ -1,0 +1,16 @@
+{
+ "id": "05-0221",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/221",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](38,157,560,234) Björnklo, K R\n\n![text](38,274,950,394) Enskildte angelägenheter och kvarlåtenskap. - 2 bd. Fol.\n\n![text](181,448,591,516) = Engestr. B.V.2.1-2"
+}

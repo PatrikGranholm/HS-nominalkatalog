@@ -1,0 +1,16 @@
+{
+ "id": "39-0128",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.84,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](579,27,902,96) Vp 11e:1978/79:9a\n\n![text](59,137,914,258) Runeborg, Björn (1937- ) civ.ekon., förf.\n\n![text](61,256,320,315) Söndagsgästen.\n\n![text](59,367,971,436) Pjäshäfte Stadteatern spelåret 1978/79. [Duplic.]"
+}

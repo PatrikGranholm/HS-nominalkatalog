@@ -1,0 +1,16 @@
+{
+ "id": "33-0319",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/319",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](70,97,357,161) Norrland\n\n![text](70,207,537,277) Ahnlund, Nils, excerpter.\n\n![text](127,321,317,387) i: L 69:55"
+}

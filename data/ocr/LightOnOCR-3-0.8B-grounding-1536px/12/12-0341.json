@@ -1,0 +1,16 @@
+{
+ "id": "12-0341",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](38,161,231,227) Engsö\n\n![text](40,269,901,393) \" Cod. f.d. Engsö\".- = A.108 ( Siälinna tröst).\n\n![text](140,413,983,590) Den cod. av Uplandslagen, som von Friesen 1902 utgivit, är fortfarande kvar på Engsö slott."
+}

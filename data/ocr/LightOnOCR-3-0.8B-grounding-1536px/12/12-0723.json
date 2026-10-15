@@ -1,0 +1,16 @@
+{
+ "id": "12-0723",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/723",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](785,19,979,98) * D. 447.\n\n![title](35,174,307,239) Extract\n\n![text](35,284,940,469) Et kort extract af våre Svenska kröniker och annan gammal rättelse 1383-1520. Från omkr. 1600. - Fol."
+}

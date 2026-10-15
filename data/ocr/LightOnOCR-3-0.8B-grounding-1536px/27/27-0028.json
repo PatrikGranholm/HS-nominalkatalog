@@ -1,0 +1,16 @@
+{
+ "id": "27-0028",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/28",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](568,43,983,114) Ellen Keys saml.25:7\n\n![text](61,248,983,371) Larsen, Maria Lydia (1872- )bibliotekarie\n\n![text](60,421,959,599) Tankar om dig. En gyllene bok. [Om Ellen Key och med randanmärkningar av hennes hand.] 1900-1918."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0311",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,47,938,121) SgA:15\n\n![text](100,140,603,200) S t r i n d b e r g, August\n\n![text](98,253,801,311) Musikms. Lacrimosa ur Mozarts Requiem.\n\n![text](705,801,876,879) 608 57"
+}

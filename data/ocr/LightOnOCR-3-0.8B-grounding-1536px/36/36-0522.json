@@ -1,0 +1,16 @@
+{
+ "id": "36-0522",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/522",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,249,546,314) P r y t z , Clas Johanson\n\n![text](30,362,946,484) Aldur-händing a fornum gautskum runa stavfum. Afskr.\n\n![text](274,511,661,576) Rålamb. Fol. N:o 7."
+}

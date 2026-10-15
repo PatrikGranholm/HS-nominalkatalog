@@ -1,0 +1,16 @@
+{
+ "id": "38-0573",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/573",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](16,247,970,372) [R o s i r , Johan, President i Svea hovrätt, d. 1789]\n\n![text](31,364,966,482) Se: Rosén von Rosenstein, N., Tal öfver ... i: Vt. 128. Johan Rosir."
+}

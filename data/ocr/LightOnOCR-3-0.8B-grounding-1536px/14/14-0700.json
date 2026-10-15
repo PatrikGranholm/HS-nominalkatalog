@@ -1,0 +1,16 @@
+{
+ "id": "14-0700",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/700",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](194,254,683,319) Fägre socken, Skarab.län.\n\n![text](192,361,601,434) F.h.9. avd.18,25,26.\n\n![text](192,474,581,548) F.h.9. \" [II]:17.\n\n![text](192,592,479,661) F.1.9:3.bl.50."
+}

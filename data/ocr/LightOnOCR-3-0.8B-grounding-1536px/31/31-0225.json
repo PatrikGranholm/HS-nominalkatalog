@@ -1,0 +1,16 @@
+{
+ "id": "31-0225",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](11,244,633,321) [Messenius, Johannes]\n\n![text](10,372,256,434) Hans lefnad.\n\n![text](94,481,953,606) i: Bjurbäck, Biographier etc. 1. sid. 13. I. 6: 31."
+}

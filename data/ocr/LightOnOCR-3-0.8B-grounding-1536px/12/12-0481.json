@@ -1,0 +1,16 @@
+{
+ "id": "12-0481",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/481",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](40,174,372,247) [ Erik XIV ]\n\n![text](39,285,979,418) Relation om k.Erik XIV:s död och aflidande[!], 1577 25/2. -\n\n![text](181,458,735,530) = Engestr. B.I.1.2.(Nr.59)."
+}

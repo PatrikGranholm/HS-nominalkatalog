@@ -1,0 +1,16 @@
+{
+ "id": "12-0317",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/317",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](71,81,706,201) E N G S T R Ö M, Albert (1869–1940) förf., konstnär\n\n![text](70,252,587,368) Brev från A.E. till Lars Björk 3 st., 1925\n\n![text](70,482,416,544) i: Autografsamlingen\n\n![image](474,829,546,946) black circular stamp with vertical white line"
+}

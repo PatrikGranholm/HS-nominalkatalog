@@ -1,0 +1,16 @@
+{
+ "id": "40-0452",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/452",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.93,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,244,761,322) S c h e f f e r , Johan (1621-1679)\n\n![text](27,369,520,431) Se: Schefferus, Johannes"
+}

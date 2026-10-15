@@ -1,0 +1,16 @@
+{
+ "id": "11-0177",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/177",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.01,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](38,190,944,261) Egge, Oscar David, protokollssekreterare\n\n![text](40,301,961,431) Se: Skuldsedeln. Comedie i en akt. Öfvers.- = Vp.223."
+}

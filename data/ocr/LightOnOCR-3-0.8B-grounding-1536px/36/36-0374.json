@@ -1,0 +1,16 @@
+{
+ "id": "36-0374",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/374",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](787,27,955,103) Vp. 102.\n\n![text](29,251,431,316) P o r t r ä t t e t\n\n![text](31,366,994,491) Comedia uti en act, öfwersatt ifrån fransyskan. 4:0. 36 s."
+}

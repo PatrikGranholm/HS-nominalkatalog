@@ -1,0 +1,16 @@
+{
+ "id": "38-0560",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.18,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,16,946,101) U. 245.\n\n![text](24,242,868,314) Rosersbergs bibliotek\n\n![text](24,357,927,485) Catalogue uppå Bibliotequet vid Rosersberg.- Nominalkatalog. 1 vol. 4:0."
+}

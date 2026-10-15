@@ -1,0 +1,16 @@
+{
+ "id": "07-0203",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](814,41,964,111) M. 229.\n\n![text](48,172,541,236) Carleson, Edvard\n\n![text](47,287,983,584) Anteckningar under en utländsk resa 1726-27, innehållande dagboksanteckningar under resan genom Sverige, Danmark, Norra Tyskland, Holland, England och Frankrike, iakttagelser under resan och brefkoncept m.m. - Orig. 12:o. 83 bl."
+}

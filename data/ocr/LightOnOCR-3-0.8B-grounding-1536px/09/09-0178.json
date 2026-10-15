@@ -1,0 +1,16 @@
+{
+ "id": "09-0178",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,24,907,92) I.d. 5.\n\n![text](47,162,706,234) Dahlgren, Fredrik August\n\n![text](48,274,885,350) Utdrag ur tryckta arbeten. - Orig. Fol."
+}

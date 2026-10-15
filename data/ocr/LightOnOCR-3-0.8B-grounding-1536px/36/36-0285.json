@@ -1,0 +1,16 @@
+{
+ "id": "36-0285",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/285",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,245,503,312) Polhem, Kristofer\n\n![text](27,348,999,424) Tractat om urmakarekonsten. 1726. 4:o. Afskrift.\n\n![text](190,464,560,538) Engestr. C.X.1.24."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0048",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](770,36,961,112) * D. 706.\n\n![text](38,172,798,240) Brahe, Pehr, grefwe, riks-drotz\n\n![text](35,290,979,465) Copiebok af Kongl. och Furstl.bref till P- B-, tillika med dess swar derpå, samt egna bref åren 1664 och 1665."
+}

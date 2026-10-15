@@ -1,0 +1,16 @@
+{
+ "id": "18-0070",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/70",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.67,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](690,27,937,96) i: V.s. 143.\n\n![text](35,230,555,417) Hallman, J G [Verser av H-.] -"
+}

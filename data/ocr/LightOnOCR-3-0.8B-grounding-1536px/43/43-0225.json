@@ -1,0 +1,16 @@
+{
+ "id": "43-0225",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/225",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](51,121,809,191) v [S o m m e r, Johan Ernest, badaregesäll]\n\n![text](49,234,919,351) Bromell, Magnus von (1679-1731) prof.i anatomi, arkiater\n\n![text](50,413,941,527) Reseintyg för badaregesällen Johan Ernest Sommer 1710\n\n![text](107,585,401,640) i: Autografsaml.\n\n![text](707,802,879,877) bZZ 87"
+}

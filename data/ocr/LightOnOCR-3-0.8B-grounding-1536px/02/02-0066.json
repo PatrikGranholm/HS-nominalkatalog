@@ -1,0 +1,16 @@
+{
+ "id": "02-0066",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/66",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](729,37,881,109) Ep.A.9a\n\n![text](38,212,514,279) Andersson, Dan\n\n![text](39,324,881,510) Brev till flera korrespondenter, 45 st., 1905-1920, samt 6 diktfragm. och ett brev om D.A-n. - 1 pf. fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "12-0546",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/546",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,137,616,215) Ernst, Heinrich (ägare)\n\n![text](44,254,981,392) Se: Valerius Maximus.: Liber de memorabilibus. = Va. 28."
+}

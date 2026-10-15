@@ -1,0 +1,16 @@
+{
+ "id": "33-0204",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/204",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](714,72,833,140) Vp 295\n\n![text](44,209,681,283) N o r é n , Lars (1944- ) förf.\n\n![text](46,328,920,394) DEMONER. Översatt till norska av Pål Løkkeberg.\n\n![text](48,392,221,460) [Duplic.]"
+}

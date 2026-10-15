@@ -1,0 +1,16 @@
+{
+ "id": "30-0042",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.11,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](29,249,999,327) [Magnus II, Hertig av Sachsen-Lauenburg.\n\n![text](30,368,948,492) Se: Strödda handlingar rörande Konung Johan III:s historia. D. 563."
+}

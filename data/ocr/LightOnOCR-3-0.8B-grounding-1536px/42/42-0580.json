@@ -1,0 +1,16 @@
+{
+ "id": "42-0580",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,212,937,274) S k r i f t s t ä l l a r f ö r b u n d e t\n\n![text](134,333,746,392) Se: Författarklubben, Svenska."
+}

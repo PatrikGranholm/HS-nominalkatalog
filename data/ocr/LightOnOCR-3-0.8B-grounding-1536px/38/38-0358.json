@@ -1,0 +1,16 @@
+{
+ "id": "38-0358",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,257,716,329) Rogslösa socken, Österg.län.\n\n![text](162,367,431,441) F.m.30 bl.14.\n\n![text](162,486,470,554) F.h.7. avd.109.\n\n![text](162,597,330,669) F.1.9:3."
+}

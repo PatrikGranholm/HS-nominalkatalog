@@ -1,0 +1,16 @@
+{
+ "id": "11-0099",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.29,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,150,981,476) E d e n b e r g, Mathias, legationssekreterare M- E-s latinska ungdomsannotationer. - 8:0. Orig. = Engestr. B.VI.1.9."
+}

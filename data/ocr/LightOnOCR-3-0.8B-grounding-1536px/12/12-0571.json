@@ -1,0 +1,16 @@
+{
+ "id": "12-0571",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](46,80,787,155) [E s k i l (omkr. 1100-1181) ärkebiskop]\n\n![text](44,194,509,264) Ahnlund, Nils, excerpter.\n\n![text](100,312,309,377) i: L 69:114"
+}

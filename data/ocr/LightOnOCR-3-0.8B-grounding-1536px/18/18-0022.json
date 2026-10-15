@@ -1,0 +1,16 @@
+{
+ "id": "18-0022",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](51,244,849,314) H a l l, Carl Magnus David (1813-1892)\n\n![text](55,362,979,487) Se: Holmbergson, J., Föreläsningar öfver ärfda balken. B 414 j"
+}

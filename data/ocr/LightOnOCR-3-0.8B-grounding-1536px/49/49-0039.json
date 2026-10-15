@@ -1,0 +1,16 @@
+{
+ "id": "49-0039",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](157,201,668,266) Vadsb○ härad, Skarab.län.\n\n![text](157,314,548,381) F.h.9. avd. [II]:7.\n\n![page_number](701,801,872,879) 8E0 67"
+}

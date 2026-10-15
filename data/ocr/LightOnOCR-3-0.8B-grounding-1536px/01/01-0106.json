@@ -1,0 +1,16 @@
+{
+ "id": "01-0106",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](72,143,926,259) Adelhielm, Abraham (1681-1737) kammar-revisionsråd\n\n![text](73,319,941,441) Reseintyg för informatorn Andreas Wiggman, dat. 1737\n\n![text](133,497,426,551) i: Autografsaml."
+}

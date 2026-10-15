@@ -1,0 +1,16 @@
+{
+ "id": "10-0018",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/18",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](751,10,940,88) * D. 913.\n\n![text](40,156,681,232) Diemar, E H von\n\n![text](40,275,920,457) Depeschen von General Baron E.H.von Diemar (Hessisk minister i Stockholm) 1720-1723. - Afskrifter."
+}

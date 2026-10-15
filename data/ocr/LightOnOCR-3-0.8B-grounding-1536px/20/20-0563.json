@@ -1,0 +1,16 @@
+{
+ "id": "20-0563",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/563",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,106,988,227) H å s t a d, Elis Wilhelm (1900-1959) professor, statsvetare, landshövding\n\n![text](51,281,727,341) Brev till Ivar Anderson, 1 st., 1934\n\n![text](144,397,316,460) i: L 91:1"
+}

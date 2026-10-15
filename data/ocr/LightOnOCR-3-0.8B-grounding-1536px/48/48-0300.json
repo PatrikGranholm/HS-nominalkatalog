@@ -1,0 +1,16 @@
+{
+ "id": "48-0300",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](51,242,668,324) [ T ö r n e b l o m, släkten ]\n\n![text](51,362,990,494) Se: Törnblom, A., Släkten Törneblom (Törnblom). 1932. H t 10\n\n![image](461,809,533,931) circular stamp with vertical line\n\n![text](699,801,872,881) 662 87"
+}

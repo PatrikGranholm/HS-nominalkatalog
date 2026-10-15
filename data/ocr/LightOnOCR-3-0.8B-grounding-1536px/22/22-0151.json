@@ -1,0 +1,16 @@
+{
+ "id": "22-0151",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/151",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](98,116,918,276) [Förteckning över Otto och Ester J ä r t e s årkiv]\n\n![text](114,377,862,436) Se Yngve Larsson i Ivar Andersons papper\n\n![text](207,548,382,609) i: L 91:2"
+}

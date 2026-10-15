@@ -1,0 +1,16 @@
+{
+ "id": "04-0520",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,122,872,193) [Beyer, Johan Wilhelm, understallmästare]\n\n![text](37,230,893,341) Ekstedt, Axel Abraham af (1766-1834) hovstallmästare\n\n![text](37,404,987,517) Resepass för understallmästaren Johan Wilhelm Beyer 1830\n\n![text](92,579,388,634) i: Autografsaml."
+}

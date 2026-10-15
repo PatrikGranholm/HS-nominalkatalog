@@ -1,0 +1,16 @@
+{
+ "id": "37-0014",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](824,21,974,102) A. 142.\n\n![title](25,251,385,316) Psaltaren\n\n![text](25,362,996,488) Davids psaltare på latin med kommentar. Hs från omkr. 1100-t. Perg. 1 vol. 4:0."
+}

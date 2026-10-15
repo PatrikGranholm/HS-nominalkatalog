@@ -1,0 +1,16 @@
+{
+ "id": "03-0677",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/677",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.13,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](35,122,970,237) Benzelstierna, Beata Jakobina g. Plaan (1728-1791)\n\n![text](37,281,279,352) Autograf 1761\n\n![text](37,404,964,522) Se: Benzelstierna, Carl (1723-1808) advokatfiskal, autografer"
+}

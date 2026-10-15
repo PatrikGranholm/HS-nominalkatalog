@@ -1,0 +1,16 @@
+{
+ "id": "52-0246",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/246",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](737,22,987,99) i: Vt. 128.\n\n![text](22,234,603,314) [Åkerhielm, Samuel]\n\n![text](25,358,458,427) Verser öfver honom 17\n\n![text](698,814,870,890) 52 246"
+}

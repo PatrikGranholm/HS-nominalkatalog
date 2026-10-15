@@ -1,0 +1,16 @@
+{
+ "id": "38-0473",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](89,77,624,140) Rosenberg, Simon Simonsson\n\n![text](90,189,498,247) Sköldebrev 22/3 1645\n\n![text](89,301,725,367) i: Sköldebrevssamlingen, skåp 2"
+}

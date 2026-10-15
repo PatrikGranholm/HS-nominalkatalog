@@ -1,0 +1,16 @@
+{
+ "id": "03-0004",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/4",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.16,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](57,107,898,218) B a a z, Bengt ( -1726) hovrättsråd, adlad Baas\n\n![text](59,271,323,331) Se: Bengt Baas"
+}

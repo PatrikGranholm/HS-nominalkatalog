@@ -1,0 +1,16 @@
+{
+ "id": "26-0202",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](40,38,192,92) Barabbas\n\n![text](22,133,857,257) [Lagerkvist, Pär Fabian (1891-1974)] förf.\n\n![text](23,346,927,462) Oberholzer, O. C., Barabbas und der Rechtfertige. Febr. 1955. Maskinskr. 19 bl.\n\n![text](134,544,970,662) i: L 120:1 Bil. till brev från O. O. till Pär Lagerkvist"
+}

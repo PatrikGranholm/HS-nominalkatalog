@@ -1,0 +1,16 @@
+{
+ "id": "03-0529",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](27,224,261,290) Bender\n\n![text](31,333,999,403) Brev om Bender och Varnitza-lä Gret 6 febr. 1712.\n\n![text](150,448,679,521) Engestr. B.II.2.3.(nr 21)."
+}

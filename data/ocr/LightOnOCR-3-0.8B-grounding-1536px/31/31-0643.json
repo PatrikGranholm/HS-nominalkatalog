@@ -1,0 +1,16 @@
+{
+ "id": "31-0643",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/643",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](738,27,992,114) i: V.s. 143.\n\n![text](25,247,444,317) Molin, Fridrika\n\n![text](28,356,403,431) [Verser av F. M-.]"
+}

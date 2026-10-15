@@ -1,0 +1,16 @@
+{
+ "id": "06-0372",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/372",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.79,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](750,65,918,130) F.e. 12.\n\n![text](38,211,471,279) Brenner, Elias\n\n![text](40,346,962,597) Thesaurus Nummorum Sveo-Gothicorum. Keders original til den sedermera igenom trycket utgifne uplagan af hans wäns och Collegae arbete.\n\n![text](142,571,963,709) Tyckes vara Brenners Concept med rättelser och tillägg af hans vän Keder."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0472",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](757,11,925,77) P. 25 a.\n\n![text](46,179,640,247) Ahlstrand, Anders G.\n\n![text](48,294,970,540) Logik, utgifven af Philosophiae Lectorn, Högärevördige och Höglärde Magistern Herr Anders G. Ahlstrand. ( Nedskriven av Sven Gustaf Colleen, år 1829.) Lit. 8:o. Hffr bd., nytt."
+}

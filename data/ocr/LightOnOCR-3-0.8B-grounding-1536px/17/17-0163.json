@@ -1,0 +1,16 @@
+{
+ "id": "17-0163",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](25,212,385,282) Gårdrätt\n\n![text](25,324,996,506) Här börias gårdzätter ährliga höffdinga herre Magnussa konungz med Gudz nåde ... occ uptälies i honom flockar fämpton.\n\n![text](170,544,703,621) Engestr. B.I.1.2. (nr 20)."
+}

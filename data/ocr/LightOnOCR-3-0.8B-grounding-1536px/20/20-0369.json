@@ -1,0 +1,16 @@
+{
+ "id": "20-0369",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](648,36,956,154) [L,S] Acc.-nr.2002/17\n\n![text](406,209,874,322) H u l t m a r k, Emil fil.dr, konsthistoriker\n\n![text](198,377,894,442) Emil Hultmarks efterlämnade papper\n\n![image](451,827,523,944) black circular stamp with vertical white line"
+}

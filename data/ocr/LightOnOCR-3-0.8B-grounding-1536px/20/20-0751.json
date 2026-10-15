@@ -1,0 +1,16 @@
+{
+ "id": "20-0751",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/751",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](698,17,924,87) i: U. 50 a.\n\n![text](44,203,929,271) Höpken, Carl Fredric & Carleson, Edvard\n\n![text](46,316,929,547) Beskrifning öfver tryckeriets inrättning i Constantinople 1735.- Catalogus librorum in typographia Ottomanica expressorum. - 15 + 7 s. Fol."
+}

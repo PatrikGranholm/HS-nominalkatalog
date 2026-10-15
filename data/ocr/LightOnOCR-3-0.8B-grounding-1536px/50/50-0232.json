@@ -1,0 +1,16 @@
+{
+ "id": "50-0232",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/232",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](24,242,474,311) Werner, K. F.\n\n![text](26,357,457,421) Brev till Th. Ekelund\n\n![text](107,471,964,598) i: Böttiger, C.W., Sonette, deutsch von Schultz. Vf. 57.\n\n![text](707,801,879,874) LCZ 05"
+}

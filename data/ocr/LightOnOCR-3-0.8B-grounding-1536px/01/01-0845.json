@@ -1,0 +1,16 @@
+{
+ "id": "01-0845",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/845",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,230,446,295) Amphitron\n\n![text](49,342,846,410) Comedie i tre acter med prolog. - Fol.\n\n![text](168,404,581,467) Se : Molière, J.B.P."
+}

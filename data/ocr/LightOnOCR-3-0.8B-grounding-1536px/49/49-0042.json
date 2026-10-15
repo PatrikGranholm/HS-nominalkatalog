@@ -1,0 +1,16 @@
+{
+ "id": "49-0042",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](161,203,692,269) Vadsbro socken, Söderm.län.\n\n![text](161,312,468,379) F.h.6. avd.106.\n\n![text](159,424,448,495) F.1.5:6 bl.16.\n\n![text](711,803,881,877) 49 041"
+}

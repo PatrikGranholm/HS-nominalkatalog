@@ -1,0 +1,16 @@
+{
+ "id": "06-0145",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/145",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](42,181,922,252) Brask, Nils Hansson d.1590.\n\n![text](44,293,637,368) Ägareanteckning i cod. D. 30."
+}

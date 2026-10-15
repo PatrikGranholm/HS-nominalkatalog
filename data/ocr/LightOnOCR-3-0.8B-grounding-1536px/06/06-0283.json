@@ -1,0 +1,16 @@
+{
+ "id": "06-0283",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/283",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,111,932,227) Brehmer, Joel von (1680-1751) stadssekr., byggnings- och ämbtsborgmästare\n\n![text](57,274,916,386) Rättegång i Stockholm mot Herr Johan Plander i tvist med fru Clara Kraner om en skuld 1700\n\n![text](116,450,412,501) i: Autografsaml."
+}

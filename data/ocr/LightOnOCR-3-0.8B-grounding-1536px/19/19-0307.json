@@ -1,0 +1,16 @@
+{
+ "id": "19-0307",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/307",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](31,137,912,259) H e l l m a n, Greta Brita f. Stridsberg (1782-1812)\n\n![text](34,309,544,372) Se: Stridsberg, Greta Brita"
+}

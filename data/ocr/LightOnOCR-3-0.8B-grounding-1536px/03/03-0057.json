@@ -1,0 +1,16 @@
+{
+ "id": "03-0057",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.76,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](35,165,920,237) B a g g e, Lorentz Peter (1775–1840) hovråd\n\n![text](37,281,994,404) Medicorum vero celeberrimo ... Dom. Doct. C.Fr. Sjöbeck, sacrum voluit Poëta ignobilis ...\n\n![text](77,451,979,571) i: Wallin, J.O., Latinska dikter i översättning ... m.m. V. f. 221 a."
+}

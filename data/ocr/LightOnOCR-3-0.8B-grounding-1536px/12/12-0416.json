@@ -1,0 +1,16 @@
+{
+ "id": "12-0416",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/416",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.17,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](46,151,704,230) Ericsson, Hugo (övers.)\n\n![text](48,264,868,394) Se: Hübner, P.: Han talar sanning mot sin vilja. = Vp. 132."
+}

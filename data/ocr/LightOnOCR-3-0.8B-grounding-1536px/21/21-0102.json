@@ -1,0 +1,16 @@
+{
+ "id": "21-0102",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.54,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](14,197,814,272) Ingeborg Jöransdotter Stengafvel\n\n![text](14,364,753,442) Se: Fastebrev ... B. 500 a: 7-8, 12."
+}

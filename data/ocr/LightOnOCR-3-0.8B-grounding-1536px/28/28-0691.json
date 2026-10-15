@@ -1,0 +1,16 @@
+{
+ "id": "28-0691",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/691",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](698,22,948,106) B. 643: 1:2.\n\n![text](27,252,401,317) Liwijn, Clas\n\n![text](27,361,992,484) Real-Register över Kongl. Författningar rörande Svenska Krigswäsendet."
+}

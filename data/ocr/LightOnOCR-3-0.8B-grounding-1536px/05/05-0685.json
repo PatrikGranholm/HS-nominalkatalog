@@ -1,0 +1,16 @@
+{
+ "id": "05-0685",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/685",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](42,136,620,254) Bondesson, Manne (1946- med. kand.\n\n![text](43,341,303,400) En dikt. 1972.\n\n![text](172,474,831,541) i: L 120:1 Brev till Pär Lagerkvist"
+}

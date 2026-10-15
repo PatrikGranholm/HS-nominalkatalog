@@ -1,0 +1,16 @@
+{
+ "id": "01-0248",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/248",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.33,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](100,135,999,251) [Adlersparre, Carl August (1810-1862) löjtnant, skriftställare]\n\n![text](99,304,910,424) Arfvidsson, Nils (1802-1880) protokollsekr., förf., publicist\n\n![text](98,479,983,660) Recension över Carl August Adlersparres \"1809 års revolution och dess män. Tidstaflor\". Del I. Stilm 1849\n\n![text](155,718,449,772) i: Autografsaml.\n\n![image](466,809,537,927) black circular stamp with vertical white line"
+}

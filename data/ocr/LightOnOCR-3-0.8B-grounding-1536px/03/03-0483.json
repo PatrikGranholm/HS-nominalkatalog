@@ -1,0 +1,16 @@
+{
+ "id": "03-0483",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](816,55,957,125) Vf 36 c\n\n![text](75,140,801,254) Bellman, Carl Michael (1740–1795) skald\n\n![text](75,312,949,544) Upbördstämman [Mantalskrifningen] helt egenhändigt manuskript från hösten 1794, 40 s. fol. Utgiven i Bellman Standardupplaga vol. 6 s.197 av Olof Byström."
+}

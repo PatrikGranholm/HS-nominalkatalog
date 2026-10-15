@@ -1,0 +1,16 @@
+{
+ "id": "48-0483",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](157,187,311,267) Umeå. ?\n\n![text](159,307,650,377) Om Ubmo ? kyrka, Bottnia.\n\n![text](158,422,466,494) F.b.12. sid.23.\n\n![page_number](703,800,875,875) 48 482"
+}

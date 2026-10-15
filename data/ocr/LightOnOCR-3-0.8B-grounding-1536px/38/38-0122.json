@@ -1,0 +1,16 @@
+{
+ "id": "38-0122",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/122",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](740,33,964,103) i:H.10c:49.\n\n![text](46,250,578,327) [R i j s w i j k, släkten]\n\n![text](44,369,962,500) Familie- och rättegångshandlingar, c:a 1800-1850."
+}

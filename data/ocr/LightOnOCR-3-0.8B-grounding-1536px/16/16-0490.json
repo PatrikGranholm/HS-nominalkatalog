@@ -1,0 +1,16 @@
+{
+ "id": "16-0490",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](31,196,570,261) Gustav II Adolf\n\n![text](29,306,974,383) Brev till Jacob Skott, 16 & 17 mars 1629. Orig.\n\n![text](192,431,767,496) Engestr. B.IV.2.14. (nr 2-3)."
+}

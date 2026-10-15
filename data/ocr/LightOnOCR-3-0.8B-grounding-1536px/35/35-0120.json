@@ -1,0 +1,16 @@
+{
+ "id": "35-0120",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.62,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,254,381,316) Pandectae\n\n![text](27,366,968,434) Se: Ströskrifter, Samlade.- Vs. 132."
+}

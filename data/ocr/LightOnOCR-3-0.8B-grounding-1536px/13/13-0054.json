@@ -1,0 +1,16 @@
+{
+ "id": "13-0054",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,184,574,254) Fahlström, Ludvic\n\n![text](39,293,944,427) Se: Tessin, N.: Brevväxling mellan L- F- och N- T- . = Ep.T. 4."
+}

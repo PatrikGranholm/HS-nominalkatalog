@@ -1,0 +1,16 @@
+{
+ "id": "24-0057",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/57",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](818,66,940,138) L 64:7\n\n![text](100,177,808,247) Koch, Martin (1882-1940) författare\n\n![text](100,299,638,359) Fotografier, 3 album, 205 st."
+}

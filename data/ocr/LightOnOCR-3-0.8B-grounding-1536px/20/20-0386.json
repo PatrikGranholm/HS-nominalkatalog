@@ -1,0 +1,16 @@
+{
+ "id": "20-0386",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](827,3,976,96) P.53a.\n\n![text](37,241,281,299) H u m e, David\n\n![text](35,394,964,529) I quattro filosofi del sig$^r$ Davide Hume. - Övers. fr. 1700-talet. (2)+108 s."
+}

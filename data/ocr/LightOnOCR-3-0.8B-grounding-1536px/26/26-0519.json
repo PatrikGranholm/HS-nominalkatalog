@@ -1,0 +1,16 @@
+{
+ "id": "26-0519",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/519",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](24,247,751,322) Landsstatstjänster\n\n![text](27,358,999,533) Se: Jungbeck, K., Utdrag av förteckn. över fullmakter å landsstatstjänster ... 1-2. I. 44:1-2."
+}

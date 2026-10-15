@@ -1,0 +1,16 @@
+{
+ "id": "35-0315",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.53,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](768,25,998,90) F. h. 1-10.\n\n![text](25,135,672,202) Peringskiöld, Johan\n\n![text](29,249,931,312) Monumenta Sveo-Gothorum antiqua et recentia.\n\n![text](31,312,442,371) Tom. 1-10 Reg. Fol.\n\n![list](27,364,324,429)\n1. Introductio\n\n![list+](481,357,996,424) 2. Thiundia. 8. Småland, Öland, Gotland.\n\n![list+](27,424,955,903) 3. Attundaland. 9. Westergötland, Skåne, Halland, Blekinge. 4. Fjädrundaland, 10. Stockholm. Vestmanland, Dalarna. 5. Gestrikland, Helsingland, Medelpad, Jämtland, Lapland, Finland. 6. Södermanland, Nerike. Vermland. 7. Östergötland."
+}

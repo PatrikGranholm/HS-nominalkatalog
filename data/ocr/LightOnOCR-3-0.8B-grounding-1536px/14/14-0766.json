@@ -1,0 +1,16 @@
+{
+ "id": "14-0766",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/766",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](38,159,635,239) [ F ö r l a g s b ö c k e r ]\n\n![text](39,281,308,346) 1 folioblad.-\n\n![text](222,390,650,460) = Rålamb. 4:o, nr.108."
+}

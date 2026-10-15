@@ -1,0 +1,16 @@
+{
+ "id": "06-0644",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/644",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.54,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](729,34,883,91) L 42:1-9\n\n![text](79,195,901,314) Brulin, Johan Olof Herman (1875-1960) arkivråd, historiker\n\n![text](79,372,954,716) 427 brev, 53 vykort & 8 telegram till och från Herman Brulin. Dagboksanteckningar, identitetshandlingar, visitkort, fotografier, autografer, räkningar, program, upprop, tidningsartiklar & tidningsurklipp. [Se förteckning i realkatalogen!]"
+}

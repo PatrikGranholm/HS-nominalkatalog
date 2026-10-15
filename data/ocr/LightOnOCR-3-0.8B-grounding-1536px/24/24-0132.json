@@ -1,0 +1,16 @@
+{
+ "id": "24-0132",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.68,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](24,187,544,263) Kolonnordning\n\n![text](26,303,394,372) Se: Pelareordning."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0059",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](28,139,942,260) [Pihlström, Maria Ingeborg (1877- )] kontorist\n\n![text](28,348,472,407) Pihlströmska målet 1911.\n\n![text](122,489,383,549) i: LA 1: F 2:1"
+}

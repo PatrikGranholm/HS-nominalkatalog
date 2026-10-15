@@ -1,0 +1,16 @@
+{
+ "id": "08-0143",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](51,143,927,262) C o i j e t, Christina (1647-1712) f. Schwartzkopf\n\n![text](50,311,555,377) Se: Schwartzkopf, Christina"
+}

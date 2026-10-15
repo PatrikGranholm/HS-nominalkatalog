@@ -1,0 +1,16 @@
+{
+ "id": "39-0181",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/181",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](718,22,925,103) i: U. 373.\n\n![text](26,250,220,314) Ruth\n\n![text](26,357,516,429) R:s papper. Fol. 1 blad."
+}

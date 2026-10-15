@@ -1,0 +1,16 @@
+{
+ "id": "08-0101",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.17,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](635,27,938,92) Vp 11e:1978/79:4\n\n![text](60,141,396,201) Coburn, D.L.\n\n![text](58,250,884,370) Ett parti gin. Övers.: Lena Strömberg & Stig Ossian Ericson.\n\n![text](59,421,988,550) Pjäshäfte Stockholms Stadsteater spelåret 1978/79. [Duplic.]"
+}

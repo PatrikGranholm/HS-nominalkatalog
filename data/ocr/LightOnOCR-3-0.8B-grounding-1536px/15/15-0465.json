@@ -1,0 +1,16 @@
+{
+ "id": "15-0465",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/465",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,234,558,354) [G h o t a n, Bartholomaeus] boktryckare\n\n![text](40,440,981,554) Se: Collijn, I., Samlingar till svensk boktryckeri-historia. [Jfr. realkat.]\n\n![text](609,579,798,639) U 387:18:2"
+}

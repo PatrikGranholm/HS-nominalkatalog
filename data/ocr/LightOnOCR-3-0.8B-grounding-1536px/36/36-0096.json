@@ -1,0 +1,16 @@
+{
+ "id": "36-0096",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/96",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.65,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](807,18,935,91) S. 20.\n\n![text](29,237,851,314) Piranesi, Francesco (1756-1810)\n\n![text](31,358,918,480) Handlingar om F. P:s inköp och kommissioner för Gustaf III och Fredenheim."
+}

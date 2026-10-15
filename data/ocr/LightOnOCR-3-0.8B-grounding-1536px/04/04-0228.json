@@ -1,0 +1,16 @@
+{
+ "id": "04-0228",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/228",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](709,66,864,136) S 78 c 7\n\n![text](81,177,825,293) B e r g m a n, Holger Herman (1909- ) konstnär\n\n![text](82,355,916,471) Musik: Upplevelser kring ett tema. Tuschteckningar. 1977-1978."
+}

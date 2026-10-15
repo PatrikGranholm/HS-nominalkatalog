@@ -1,0 +1,16 @@
+{
+ "id": "18-0314",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![header](782,62,935,125) A. 1017\n\n![title](32,175,430,247) H a n d l i n g a r\n\n![text](33,299,990,534) rörande ecklesiastikverket i Lappmarken. Avskrifter och anteckningar av kungl. brev m. fl. handlingar från Gustav I:s tid till 1829; 22 olika skrifter."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "50-0162",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header_image](687,23,938,241) handwritten red stamp \"Vf 226a\"\n\n![text](51,262,922,335) Vf 226a\n\nVennberg, Karl Gunnar (1910-1995) förf.\n\n![text](55,385,446,446) Vid det röda trädet\n\n![text](94,502,692,567) Se: Vennberg, K.G., Benämningar\n\n![text](700,803,870,883) 50 161"
+}

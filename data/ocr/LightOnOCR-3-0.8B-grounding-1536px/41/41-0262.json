@@ -1,0 +1,16 @@
+{
+ "id": "41-0262",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,237,527,316) [S c h u l t z , J G]\n\n![text](29,361,564,424) Brev rörande J. G. Schultz\n\n![text](112,474,990,598) i: Böttiger, C.W., Sonette, deutsch ... Vf. 57."
+}

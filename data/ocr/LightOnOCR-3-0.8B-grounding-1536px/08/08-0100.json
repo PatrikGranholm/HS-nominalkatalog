@@ -1,0 +1,16 @@
+{
+ "id": "08-0100",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](66,135,981,254) C n a t t i n g i u s, Anders Jacob Danielsson (1792–1864) prost, pedagog\n\n![text](66,304,922,420) Borgensförbindelse för rektor Per Adolf Österblad 1833\n\n![text](124,477,420,533) i: Autografsaml."
+}

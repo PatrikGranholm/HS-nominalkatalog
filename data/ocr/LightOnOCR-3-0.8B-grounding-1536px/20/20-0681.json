@@ -1,0 +1,16 @@
+{
+ "id": "20-0681",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/681",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,181,481,254) Höchstetter\n\n![text](44,294,996,376) Se: Augsburg: Gebrüder Höchstetter.- = X. 959."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0249",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/249",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.07,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](687,66,860,130) L 96:30:4\n\n![text](54,147,762,261) Siwertz, Per Sigfrid (1882-1970) författare\n\n![text](55,319,999,379) Tal hållet vid nobelfesten 1953 för nobelpristagare\n\n![text](56,407,373,459) Winston Churchill\n\n![text](58,521,389,574) 13 blad maskinskr."
+}

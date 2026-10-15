@@ -1,0 +1,16 @@
+{
+ "id": "16-0102",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.14,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,148,518,230) [ Graf stenar ]\n\n![text](41,267,980,396) Se: Aschaneus, M.: Collectio et connectio ... 1629. - 1 Vol. Fol. = Ant.Ark. F.b. 2."
+}

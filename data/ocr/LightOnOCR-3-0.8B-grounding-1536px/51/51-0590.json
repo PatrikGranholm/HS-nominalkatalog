@@ -1,0 +1,16 @@
+{
+ "id": "51-0590",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.55,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](724,6,951,68) I.159a:1-2.\n\n![text](45,230,461,297) Växjöstift\n\n![text](46,334,414,405) [Stiftsmatriklar].\n\n![list](103,422,938,600)\n1. Handskriven matrikel över lärare och prästerskap i Växjö stift från äldsta tid till omkring 1826.\n\n![list](105,594,1000,767)\n2. Wexiö stiftsmatrikel, utg. af M.E. Forssander, 1810, med enstaka marginalanteckningar.\n\n![footer](62,904,214,978) 1962/63"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "11-0026",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](42,111,590,183) [E d b e r g, Anders, betjänt]\n\n![text](39,221,918,336) Bergstedt, Erik (1760-1829) diplomat, kanslråd, statssekr.\n\n![text](39,392,884,518) Anhållan om resepass för sig, betjänten Anders Edberg och kungl. sekr. Claes Gartz 1800\n\n![text](94,571,388,628) i: Autografsaml."
+}

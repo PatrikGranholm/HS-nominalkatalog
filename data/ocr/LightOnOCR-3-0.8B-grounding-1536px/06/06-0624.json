@@ -1,0 +1,16 @@
+{
+ "id": "06-0624",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/624",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](40,158,820,236) Brotorp (Drothems sn, Östergötland)\n\n![text](99,279,325,345) i: L 70:55:5"
+}

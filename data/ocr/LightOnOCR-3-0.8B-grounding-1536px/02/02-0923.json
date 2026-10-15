@@ -1,0 +1,16 @@
+{
+ "id": "02-0923",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/923",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.56,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,202,740,272) A x e h i ä l m , Johan Henriksson\n\n![text](38,321,837,446) Se: Vilkina saga. Svensk övers. Cod. Isl. Papp. 4:o., Nr 53."
+}

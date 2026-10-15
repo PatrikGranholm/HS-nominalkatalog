@@ -1,0 +1,16 @@
+{
+ "id": "36-0558",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![list](11,192,488,266)\n+ Prästerskapet\n\n![text](55,366,583,434) Se: Declaratio cleri ... 1647.\n\n![text](53,480,381,550) I : D. 151, s. 99."
+}

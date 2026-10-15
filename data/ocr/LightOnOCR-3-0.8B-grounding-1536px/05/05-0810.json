@@ -1,0 +1,16 @@
+{
+ "id": "05-0810",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/810",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.47,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,31,958,92) P.33:1-3.\n\n![text](39,204,720,267) B o s t r ö m , Christopher Jacob\n\n![text](39,312,939,666) Anteckningar efter prof.B[oströ]ms föreläsningar [i Ethiken]. Läseåret[1853-]54. [Af] C[arl] J[onas] Dahlbäck. - Vol.[1-]3. 4:o. [1-2. Filosofisk propedevtik]. 3. Ethiken. Vårterminen 1854.\n\n![text](764,646,918,718) 1916/3."
+}

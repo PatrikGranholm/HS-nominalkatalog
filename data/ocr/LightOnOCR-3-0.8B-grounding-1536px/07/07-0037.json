@@ -1,0 +1,16 @@
+{
+ "id": "07-0037",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/37",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](716,15,922,82) B.317:1-3.\n\n![text](46,158,559,227) Calonius, Mattias\n\n![text](44,272,924,455) Föreläsningar öfver civil- och kriminallag-farenhet och d:o d:o process. Afskr. från 1810-talet."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0525",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/525",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.88,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,12,961,99) * A. 408.\n\n![text](42,148,511,222) Giustiniani.\n\n![text](42,256,514,336) [Övers av psaltaren.] -"
+}

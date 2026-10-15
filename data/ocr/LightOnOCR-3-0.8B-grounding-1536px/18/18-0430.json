@@ -1,0 +1,16 @@
+{
+ "id": "18-0430",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/430",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](746,27,938,102) * A. 428.\n\n![text](35,177,350,242) Harmonia\n\n![text](36,284,896,360) evangelistarum ...1700-t. - 8:0. 12 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "22-0330",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.26,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,211,583,287) [Karl Knutsson]\n\n![text](29,337,987,457) Then stormectigste furstes och herres her Karls [Knutsson] graffskrift.\n\n![text](129,497,737,570) Engestr. B.III.2.19.(nr 24 c).\n\n![text](29,580,339,648) [Senare avskr.]\n\n![text](129,699,637,769) Engestr. B.IV.1.1.(nr 2)."
+}

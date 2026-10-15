@@ -1,0 +1,16 @@
+{
+ "id": "23-0530",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/530",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](42,224,603,292) Klingenstrerna\n\n![text](44,341,904,461) Föreläsningar öfver Experimental Physiquen hållne i Upsala 1752.\n\n![text](125,456,980,583) i: Föreläsningsanteckningar...från 1700-t. X. 582."
+}

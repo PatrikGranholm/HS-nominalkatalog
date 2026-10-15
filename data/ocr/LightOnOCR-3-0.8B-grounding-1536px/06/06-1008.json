@@ -1,0 +1,16 @@
+{
+ "id": "06-1008",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1008",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](17,128,212,196) B ä c k [?]\n\n![text](20,237,214,306) Bäcks kyrka\n\n![text](72,348,333,412) i: F h 9 s. 25\n\n![footer](724,934,964,997) KE 99 0426"
+}

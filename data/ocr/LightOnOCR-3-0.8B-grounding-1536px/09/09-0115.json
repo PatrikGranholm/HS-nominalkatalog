@@ -1,0 +1,16 @@
+{
+ "id": "09-0115",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](53,142,701,209) Dahlgren, Edvard (1844-1912)\n\n![text](55,312,244,368) Testamente\n\n![text](424,431,612,488) i: L 50:10"
+}

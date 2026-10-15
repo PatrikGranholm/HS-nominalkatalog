@@ -1,0 +1,16 @@
+{
+ "id": "05-0853",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/853",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](10,220,527,300) [B o t v i d i, Johannes]\n\n![text](28,336,948,411) J-B- utnämnd biskop i Linköping 21 jan. 1631.\n\n![text](151,448,683,524) Engestr. B.I.1.1. (nr 70)."
+}

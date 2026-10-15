@@ -1,0 +1,16 @@
+{
+ "id": "42-0269",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/269",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,109,288,170) S j u k h u s\n\n![text](41,219,300,280) 1600-talet ff.\n\n![text](40,339,502,400) Ahnlund, Nils, excerpter.\n\n![text](94,451,268,515) i: L 69:6"
+}

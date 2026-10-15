@@ -1,0 +1,16 @@
+{
+ "id": "22-0541",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/541",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](798,109,936,169) U 253 a\n\n![text](77,212,731,284) [ C a r l, hertig af Södermanland ]\n\n![text](72,331,930,516) Catalogue de la Musique de Son Altesse Royalle Monseigne [ur] le Prince Charle par alfabet. 1 vol. 8:0."
+}

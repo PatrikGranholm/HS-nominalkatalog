@@ -1,0 +1,16 @@
+{
+ "id": "02-0056",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](681,31,874,96) L 95:2:6-7\n\n![text](47,138,888,207) Anders en Nexö, Martin (1869-1954)\n\n![text](47,255,867,320) Ditte Menneskebarn del 1-2. Köpenhamn 1923.\n\n![text](46,377,555,434) Med ded. till Moa Martinson"
+}

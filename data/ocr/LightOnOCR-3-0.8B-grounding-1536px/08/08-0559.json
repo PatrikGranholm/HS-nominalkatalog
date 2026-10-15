@@ -1,0 +1,16 @@
+{
+ "id": "08-0559",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/559",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.86,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](40,114,990,251) [Cronstierna, Henrik (1602-1678) generalkrigskommissarie, överste]\n\n![text](38,294,970,417) De la Gardie, Magnus Gabriel (1622-1686) rikskansler, riksdrots, pres. i Svea hovrätt\n\n![text](37,470,968,700) Penningtransaktioner mellan inspektor Petter Helt-scher Rosenbom och generalkrigskommissarie Henrik Cronstierna, underskrivna av M.G. De la Gardie och Statius Stein, 1650\n\n![text](92,756,408,812) i: Autografisaml.\n\n![image](465,816,537,931) black circle with vertical gray line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "44-0419",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.94,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](25,246,383,311) Stockholm\n\n![text](27,354,744,429) Stockholms stads styrelse ... 1673.\n\n![text](168,471,579,540) Rålamb. 4:o N:o 160.\n\n![text](703,801,876,877) 44 416"
+}

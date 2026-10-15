@@ -1,0 +1,16 @@
+{
+ "id": "45-0163",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](829,84,931,152) SgA:8\n\n![text](89,164,594,232) S t r i n d b e r g, August\n\n![text](88,280,646,344) Epigram Till En känd kritiker.\n\n![text](90,361,370,431) (SS XIII s. 65)\n\n![text](709,804,879,884) 45 161"
+}

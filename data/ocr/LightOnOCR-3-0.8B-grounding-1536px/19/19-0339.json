@@ -1,0 +1,16 @@
+{
+ "id": "19-0339",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/339",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.94,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](90,121,885,200) [H e l m c k e, Christian Wilhelm, betjänt]\n\n![text](87,236,923,349) Anckarsvärd, Michael Gustaf (1792-1878) överintendent\n\n![text](86,410,921,525) Intyg för betjänten Christian Wilhelm Helmcke 1831\n\n![text](142,584,437,641) i: Autografsaml.\n\n![image](459,812,530,933) black circular stamp with vertical white line"
+}

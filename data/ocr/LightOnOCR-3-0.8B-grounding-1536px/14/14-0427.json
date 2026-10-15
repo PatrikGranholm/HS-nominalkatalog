@@ -1,0 +1,16 @@
+{
+ "id": "14-0427",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/427",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.1,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](596,48,902,121) Vp 11e:1992/93:6\n\n![text](42,162,840,230) F r i s c h , Max(1911- ) schweiz. förf.\n\n![text](44,277,618,339) ANDORRA. Övers.: Olof Molander.\n\n![text](43,388,840,456) Pjäshäfte Stockholms Stadsteater. [Duplic.]"
+}

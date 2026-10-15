@@ -1,0 +1,16 @@
+{
+ "id": "45-0139",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](168,117,725,181) S t r i n d b e r g, August\n\n![text](170,241,841,469) Dikt. \"Till f.d. Studenten H.K.H. Hertigen af Dalarne. Supplik af en student.\"\n\n![text](640,497,885,560) Ej Sgs hand.\n\n![text](174,667,481,727) I: SgKB doss: 1\n\n![text](42,754,424,948) fragment av Sgshand i Vf 96d\n\n![text](701,806,872,884) 8EL 5b"
+}

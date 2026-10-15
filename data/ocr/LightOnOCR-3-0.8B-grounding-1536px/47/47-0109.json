@@ -1,0 +1,16 @@
+{
+ "id": "47-0109",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/109",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](548,33,870,103) Vp 11e:1966/67:12\n\n![text](65,121,388,184) Terry, Megan\n\n![text](65,238,252,293) VIET ROCK.\n\n![text](64,347,999,414) Pjäshäfte Stadsteatern spelåret 1966/67. [Duplic.]\n\n![page_number](709,798,883,874) 801 47"
+}

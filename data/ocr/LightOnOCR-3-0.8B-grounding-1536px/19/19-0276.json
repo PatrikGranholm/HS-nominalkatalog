@@ -1,0 +1,16 @@
+{
+ "id": "19-0276",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/276",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](28,118,535,182) Helgonlegender\n\n![text](29,232,306,289) Se: De sanctis.\n\n![text](303,346,472,406) Huseby 21"
+}

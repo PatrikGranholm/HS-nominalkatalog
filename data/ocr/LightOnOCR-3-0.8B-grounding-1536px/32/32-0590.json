@@ -1,0 +1,16 @@
+{
+ "id": "32-0590",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](701,22,970,103) i: V. s. 143.\n\n![text](29,239,844,313) N i s s e r , Samuel Conrad, 1760-1814.\n\n![text](29,357,954,598) [Verser av N-.] Inpromtu till prostinnan Sara N- den 19:de julii 1805.- En glädje-tår vid grafven d. 7 martii 1805.- Vers på Finspång 1805 till N.Gyldenstolpe och Emilia de Geer.-"
+}

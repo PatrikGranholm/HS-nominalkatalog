@@ -1,0 +1,16 @@
+{
+ "id": "04-0211",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.84,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](62,162,999,287) Bergman, Hjalmar Fredrik Elgérus (1883- 1931) författare\n\n![text](64,344,884,409) Hans nåds testamente, radioversion, [duplic.]\n\n![text](159,464,387,522) i L 107:24:2"
+}

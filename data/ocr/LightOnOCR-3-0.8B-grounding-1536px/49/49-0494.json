@@ -1,0 +1,16 @@
+{
+ "id": "49-0494",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](772,12,944,106) $\\times$ D. 357.\n\n![text](20,243,575,317) Warmholtz C. G.\n\n![text](24,362,675,431) Adversaria historica. Orig. Fol.\n\n![text](696,804,866,888) 815 67"
+}

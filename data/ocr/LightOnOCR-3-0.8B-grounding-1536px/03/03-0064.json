@@ -1,0 +1,16 @@
+{
+ "id": "03-0064",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/64",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](737,68,909,132) Vp 11h:12\n\n![text](50,152,518,215) B a g h d a d y , Nagi El\n\n![text](50,261,929,384) PÅ ÅTERSEENDE. En pjäs i två akter. Den svenska versionen utformad av Peder Lönn gren.\n\n![text](50,406,224,478) [Duplic.]"
+}

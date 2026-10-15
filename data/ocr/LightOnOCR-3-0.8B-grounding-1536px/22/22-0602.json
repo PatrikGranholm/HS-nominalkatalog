@@ -1,0 +1,16 @@
+{
+ "id": "22-0602",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.98,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](796,19,944,94) Vf. 61.\n\n![text](48,192,277,257) Carl XV\n\n![text](46,306,904,547) Charles XV, La fée des eaux. Traduit par L.U.Ténint, professeur. Öfversättarens hdskr. (Fins tryckt liksom sv.orig. \"Hafsfrun\"). - 4:o. 10 bl."
+}

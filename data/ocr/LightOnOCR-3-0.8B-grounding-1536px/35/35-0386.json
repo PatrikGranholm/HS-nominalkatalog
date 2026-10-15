@@ -1,0 +1,16 @@
+{
+ "id": "35-0386",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](14,244,492,324) [P e r s s o n , Göran]\n\n![text](14,372,260,431) Hans lefnad.\n\n![text](75,482,959,609) i: Celse nr 12, Lärde och berömmelige mäns minnen, sid. 59. I. 9."
+}

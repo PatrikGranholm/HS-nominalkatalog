@@ -1,0 +1,16 @@
+{
+ "id": "33-0075",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](681,90,883,157) i: B. 937.\n\n![text](29,252,911,313) Nordencrantz, Anders Backmanson\n\n![text](27,366,998,657) Ett kort sammandrag af det arbete, som ... Nordencrantz upgifwit, angående finance wärk, så vida det rörer den hos Riksens Högl. Ständer upkomna frågan om de rätta orsakerna til den höga wäxel Coursen och medlen til dess fällande."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "46-0419",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.68,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](155,262,406,336) Söderköping.\n\n![text](154,374,501,446) F.h.7. avd.21,22.\n\n![page_number](707,801,879,883) 46 417"
+}

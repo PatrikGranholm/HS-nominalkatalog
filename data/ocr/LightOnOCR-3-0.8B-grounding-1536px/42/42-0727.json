@@ -1,0 +1,16 @@
+{
+ "id": "42-0727",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/727",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.57,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](25,244,807,317) S k ö n b e r g a , Hammarkinds härad\n\n![text](27,364,314,428) Se: Skinberga."
+}

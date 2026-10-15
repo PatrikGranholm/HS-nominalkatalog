@@ -1,0 +1,16 @@
+{
+ "id": "02-0779",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/779",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![page_number](818,34,929,109) P.26.\n\n![text](46,202,787,270) A t t e r b o m , Per Daniel Amadeus\n\n![text](46,318,948,494) Filosofiska föreläsningar vid Upsala universitet under någon eller några terminer av 1830-talet."
+}

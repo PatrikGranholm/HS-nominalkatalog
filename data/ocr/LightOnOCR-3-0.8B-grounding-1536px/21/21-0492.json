@@ -1,0 +1,16 @@
+{
+ "id": "21-0492",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/492",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](42,196,596,261) Johansen, Christian\n\n![text](40,311,942,431) Se: Swedenborg, Em.: Om Guds dyrkan och kärleken. Öfvers. 1771.- = A. 616."
+}

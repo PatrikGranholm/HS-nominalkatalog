@@ -1,0 +1,16 @@
+{
+ "id": "26-0305",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](24,244,383,322) Lagfrågor\n\n![text](27,357,864,434) Gamla lagfrågor uplöste. 4:o. 1700-talet.\n\n![text](231,471,618,543) Engestr. B. X.1.16."
+}

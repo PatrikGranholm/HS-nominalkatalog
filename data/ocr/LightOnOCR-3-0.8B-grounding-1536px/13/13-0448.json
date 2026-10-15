@@ -1,0 +1,16 @@
+{
+ "id": "13-0448",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/448",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.32,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](742,22,883,94) U 372 g\n\n![text](57,110,345,175) Finspong\n\n![text](55,224,844,457) Förteckning över handskrifter i AB Svenska Metallverkens bruksmuseum i Finspong. Maskinskr. 1 vol 40, lösa blad i pärm\n\n![image](460,830,531,948) black circle with vertical white line"
+}

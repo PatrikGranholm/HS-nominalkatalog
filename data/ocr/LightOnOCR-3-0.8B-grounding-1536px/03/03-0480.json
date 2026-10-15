@@ -1,0 +1,16 @@
+{
+ "id": "03-0480",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](831,48,970,111) Vf 18 a\n\n![text](55,131,557,188) Bellman, Carl Michael\n\n![text](54,237,966,414) \"Tjälvestabreven\". 18 versbrev (1787-1794) från Bellman till Daniel och Gustaviana Kempensköld på Tjälvesta.\n\n![text](54,412,965,525) Illustrationer av Pehr Hilleström, J.T.Sergel och J.G.Bruselle.\n\n![text](51,524,831,587) Ytterligare Tjälvestabrev (9 st.) i Vf 18."
+}

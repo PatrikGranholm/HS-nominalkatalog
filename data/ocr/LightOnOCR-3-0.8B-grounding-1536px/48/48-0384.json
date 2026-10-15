@@ -1,0 +1,16 @@
+{
+ "id": "48-0384",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](764,31,944,101) D 1020 a\n\n![title](33,166,183,231) Ukaz\n\n![text](34,232,999,548) o porjadožnem [= porjadočnom] povedenie [= povedenii] zdez nachodjaščich rossijskich polonich. [Förhållningsorder för härstädes förvarade ryska fångar.] Stockholm 1 sept. 1788. [Undertecknat:] A.F.Munck. Fol.\n\n![text](703,801,872,872) C8E 87"
+}

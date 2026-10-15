@@ -1,0 +1,16 @@
+{
+ "id": "09-0022",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/22",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](739,43,888,101) L 194:6\n\n![text](20,124,362,182) [D a h l, Mikael]\n\n![text](13,232,954,524) Nisser, Wilhelm, [Mikael Dahl] 1 vol. fol. Maskinskr. med handskr. tillägg, 233 s. (Jfr Nissers akad. avh. 1927: Michael Dahl and the contemporary Swedish school of painting in England)."
+}

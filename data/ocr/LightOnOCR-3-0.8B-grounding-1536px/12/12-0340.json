@@ -1,0 +1,16 @@
+{
+ "id": "12-0340",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/340",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](46,147,962,221) [ Engström , Wilhelm målare.]\n\n![text](44,265,985,448) Biografiska uppgifter om E-i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

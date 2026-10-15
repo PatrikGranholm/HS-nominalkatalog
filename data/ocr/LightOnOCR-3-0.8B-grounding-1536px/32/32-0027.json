@@ -1,0 +1,16 @@
+{
+ "id": "32-0027",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/27",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](792,57,896,122) X 940\n\n![text](68,159,558,274) Mun, Thomas (1571-1641) eng. nationalekonom\n\n![text](68,331,946,619) Engelands Skatt Cammar Bestående wthi den Uthländske Kiöphandelen eller vår uthländske Kiöphandels balance. 405 s. 8:o. - Sv. övers. av Th. Mun, Englajd's Treasure by Forraign Trade. Lond. 1664."
+}

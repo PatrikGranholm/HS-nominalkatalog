@@ -1,0 +1,16 @@
+{
+ "id": "35-0461",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/461",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](25,33,948,113) 5. *D. 406.\n\n![title](25,251,483,317) Petri, Laurentius\n\n![text](29,367,988,603) Then Svenska chrönikan. Fol. 133 bl. Därmed smnb.: Girs, Aegidius, K. Johan III:s historia. Fol. 161 s. Pg.rygg. (L.Petri krönika ex. 17 = Meinander Lindströms ex. b.)"
+}

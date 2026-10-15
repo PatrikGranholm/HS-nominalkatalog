@@ -1,0 +1,16 @@
+{
+ "id": "07-0014",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/14",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](42,121,577,194) [Cairéen, Jakob, dräng]\n\n![text](40,224,800,299) Franc, Johan (1685-1754) assessor, lagman\n\n![text](40,339,966,471) Anhållan om resepass för lagmannen J. Franc, sonen Erik Johan Franc och drängen Jakob Cairéen, 1739\n\n![text](95,515,390,572) i: Autografsaml."
+}

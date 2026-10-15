@@ -1,0 +1,16 @@
+{
+ "id": "06-0002",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/2",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,67,916,135) I.b. 59.\n\n![text](38,179,636,244) B r a a d, Christopher Henric\n\n![text](40,294,984,536) Curriculum vitae C.H.Bd, eller kort sammandrag utaf de förnämste händelser som tillstött mig under mina resor och lefnad (-1762). Författat 1781. - Orig. 4:0."
+}

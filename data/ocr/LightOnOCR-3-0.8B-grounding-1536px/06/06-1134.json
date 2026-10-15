@@ -1,0 +1,16 @@
+{
+ "id": "06-1134",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](670,38,961,107) Kempes autogr.\n\n![text](40,261,776,334) Börjesson, Johan (1790–1866)\n\n![text](40,376,983,554) Till den utvalda. (Efter Goethe). – Den resan- de. – Den 20 maj. – Till ett ungt par. – 8:0. 3 bl."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0236",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/236",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.85,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](840,18,972,99) N. 14.\n\n![text](25,234,972,497) Lagerlöff, Petrus professor Notata ad Collegium Celeberrimi D. Professoris Lagerlöff."
+}

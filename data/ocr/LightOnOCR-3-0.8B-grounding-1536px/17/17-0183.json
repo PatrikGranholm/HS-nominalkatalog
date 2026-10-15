@@ -1,0 +1,16 @@
+{
+ "id": "17-0183",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/183",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.63,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,206,623,269) Gä s e n e härad, Älvsborgs län\n\n![text](52,379,755,448) Jordeboksutdrag från förra h. av 1600-t.,\n\n![text](272,496,941,625) I: Isl. papp. 4:o nr 72, bl. 144-147, 152-154."
+}

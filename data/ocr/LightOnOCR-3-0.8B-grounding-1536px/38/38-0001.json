@@ -1,0 +1,16 @@
+{
+ "id": "38-0001",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/1",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.88,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![title](0,0,909,637) START 38 RH-Ro"
+}

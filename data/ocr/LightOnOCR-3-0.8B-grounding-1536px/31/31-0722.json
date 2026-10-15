@@ -1,0 +1,16 @@
+{
+ "id": "31-0722",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/722",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,33,950,112) Vt. 27.\n\n![text](27,247,648,314) M o r i a n , Johann Christoph\n\n![text](28,359,952,483) Hyllningsdikt (på tyska) vid Ulrika Eleonoras kröning. 1 hft. 4:0."
+}

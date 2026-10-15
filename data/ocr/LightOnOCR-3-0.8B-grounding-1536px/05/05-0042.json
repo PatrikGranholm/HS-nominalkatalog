@@ -1,0 +1,16 @@
+{
+ "id": "05-0042",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/42",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](57,112,998,222) B i e l k e, Nils Adam (1724-1792) riksråd, överste marskalk, pres. i bergskoll.\n\n![text](57,277,982,454) Order till kungl. hovkontoret ang. bröllopshjälpen för högaren Johan Granbom och lakejen Carl Gustaf Gråberg 1769\n\n![text](113,511,407,565) i: Autografsaml."
+}

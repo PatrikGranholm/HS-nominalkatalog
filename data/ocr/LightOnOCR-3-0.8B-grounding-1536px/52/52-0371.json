@@ -1,0 +1,16 @@
+{
+ "id": "52-0371",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/371",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.27,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](161,274,631,351) Ärla socken, Söderm.län.\n\n![text](159,389,529,464) F.h.6. avd.95,106.\n\n![text](159,505,327,574) F.1.9:2.\n\n![text](159,619,447,688) F.1.5:5 bl.11.\n\n![text](159,727,446,801) F.1.5:6 bl.40.\n\n![page_number](698,814,870,893) 52 371"
+}

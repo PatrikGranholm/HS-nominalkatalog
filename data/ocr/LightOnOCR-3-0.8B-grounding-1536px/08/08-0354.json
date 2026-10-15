@@ -1,0 +1,16 @@
+{
+ "id": "08-0354",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](809,24,940,99) S. 83.\n\n![text](38,152,353,224) Costymes\n\n![text](39,269,755,339) Costymes Kamtschadales. 5 teckn. -"
+}

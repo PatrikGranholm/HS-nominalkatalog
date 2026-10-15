@@ -1,0 +1,16 @@
+{
+ "id": "50-0008",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![text](46,220,362,284) Weckholm\n\n![text](48,332,972,462) Se: Gödecke, P.A., En bilderstrid. [Jfr.real-kat.]\n\n![text](719,444,888,517) L.18:5g.\n\n![text](705,796,880,874) 200 05"
+}

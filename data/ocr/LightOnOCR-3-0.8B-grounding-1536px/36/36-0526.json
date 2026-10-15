@@ -1,0 +1,16 @@
+{
+ "id": "36-0526",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/526",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.52,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](679,17,946,99) $^{\\text{B. 256: 1-5.}}$\n\n![text](22,246,444,319) P r y t z , C J\n\n![text](25,354,909,483) Kungl. brev, förordningar och plakater från 1164–1699. Avskr. saml. av C.J.Prytz."
+}

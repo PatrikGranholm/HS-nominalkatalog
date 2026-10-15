@@ -1,0 +1,16 @@
+{
+ "id": "33-0210",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](635,83,936,147) Vp 11d:1982/83:8\n\n![text](100,158,747,229) N o r é n , Lars (1944- ), förf.\n\n![text](100,250,487,312) Natten är dagens mor.\n\n![text](100,336,948,402) Pjäshäfte Dramaten spelåret 1982/83. (Duplic.)"
+}

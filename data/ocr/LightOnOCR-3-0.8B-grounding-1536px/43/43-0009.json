@@ -1,0 +1,16 @@
+{
+ "id": "43-0009",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](25,244,502,309) Slaktarebank\n\n![text](25,357,596,424) Hertig Carls slacktarebenck.\n\n![text](148,464,577,537) Rålamb. 4:0, N:o 129.\n\n![page_number](709,797,881,877) 43 008"
+}

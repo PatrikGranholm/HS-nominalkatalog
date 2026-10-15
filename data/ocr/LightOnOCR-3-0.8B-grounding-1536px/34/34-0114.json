@@ -1,0 +1,16 @@
+{
+ "id": "34-0114",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](63,129,750,199) [O l s s o n, Anders, befallningsman]\n\n![text](63,246,305,301) Empting, A.J.\n\n![text](62,359,999,474) Kvitto för insänd ved av befallningsman Anders Ols son och bonden Måns Andersson, 1709\n\n![text](120,536,416,590) i: Autografsaml."
+}

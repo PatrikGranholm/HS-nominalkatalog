@@ -1,0 +1,16 @@
+{
+ "id": "22-0477",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/477",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.86,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](12,202,270,312) [Karl XI]\n\n![text](28,337,994,529) Se: Relation om H:s kongl. maij:tz ... lyckeliga ... progresser ... 20 sept. 1661. i: Engestr. B.II.1.4.(nr 10)."
+}

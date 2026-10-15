@@ -1,0 +1,16 @@
+{
+ "id": "07-0129",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.19,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](818,50,951,110) L 33:9\n\n![text](28,112,782,166) Carlander, Anders (1783-1836)\n\n![text](20,212,988,397) Poetisk samling. Inneh. dikter av Choraeus, J.O.Wallin, Atterbom, Geijer, v. Zeipel, Tegnér m.fl. i avskrift. 62 bl. 1 vol.\n\n![footer](41,877,184,940) 1963/19"
+}

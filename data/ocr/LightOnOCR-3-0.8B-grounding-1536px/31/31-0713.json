@@ -1,0 +1,16 @@
+{
+ "id": "31-0713",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/713",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.21,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](801,27,974,106) $\\times$ D. 211.\n\n![text](25,247,500,318) Morell, J. G.\n\n![text](27,364,928,433) Numophylacium Augustanum med ritade figurer."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "09-0459",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/459",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.92,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](835,36,964,109) S. 90.\n\n![text](43,164,498,227) D a n s k a uniformer\n\n![text](42,274,962,400) Dänische Uniformen. 48 färglagda planscher.- 1 Vol. 4:0."
+}

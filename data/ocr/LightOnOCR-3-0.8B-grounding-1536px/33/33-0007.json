@@ -1,0 +1,16 @@
+{
+ "id": "33-0007",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](50,192,190,252) Nora\n\n![text](51,362,981,541) Handlingar rörande bruk och gruvor i Avesta, Järp-hyttan, Ljusnarsberg, Mörtfors, Nora, Sala, Tunaberg, Åtvidaberg.\n\n![text](107,593,257,654) L 70:3:1"
+}

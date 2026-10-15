@@ -1,0 +1,16 @@
+{
+ "id": "41-0046",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/46",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](794,19,966,101) D. 1382.\n\n![text](26,246,646,316) Schlesinger, Ludwig\n\n![text](26,357,911,487) Framställning af Österrike-Ungerns historia under år 1848. 1 vol. fol. 128 pag. blad."
+}

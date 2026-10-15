@@ -1,0 +1,16 @@
+{
+ "id": "06-0604",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](770,49,919,118) X. 627.\n\n![text](39,164,920,404) Bromell, Magnus von Sciagraphia Regni Animalis et Regni Vegeta- bilis. - 4:0."
+}

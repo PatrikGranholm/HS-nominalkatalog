@@ -1,0 +1,16 @@
+{
+ "id": "31-0331",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/331",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.36,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](648,64,909,142) Huseby 14 [A]\n\n![text](118,186,368,240) Minoritorden\n\n![text](118,302,943,360) Regula et constitutiones fratrum minorum\n\n![image](454,832,525,948) black circular hole with vertical dark stripe"
+}

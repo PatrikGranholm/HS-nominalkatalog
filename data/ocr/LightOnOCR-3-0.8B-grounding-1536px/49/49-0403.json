@@ -1,0 +1,16 @@
+{
+ "id": "49-0403",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](700,27,950,103) i: Vt. 128.\n\n![text](22,242,545,321) [W a l l m a r k , Sofia]\n\n![text](25,367,394,430) Verser till henne.\n\n![page_number](698,804,872,884) 49 428"
+}

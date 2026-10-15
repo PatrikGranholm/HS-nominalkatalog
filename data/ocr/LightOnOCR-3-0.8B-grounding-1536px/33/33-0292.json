@@ -1,0 +1,16 @@
+{
+ "id": "33-0292",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/292",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](161,267,757,344) Norra Åsums socken, Krist.län.\n\n![text](162,384,554,457) F.1.9:4 [II] bl.21."
+}

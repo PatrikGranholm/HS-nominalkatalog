@@ -1,0 +1,16 @@
+{
+ "id": "08-0571",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.5,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](18,112,890,177) [Cronström, Isac (1620-1680) kammarråd]\n\n![text](15,217,927,284) Fleming, Axel (1655-1714) vice pres. i bergskoll.\n\n![text](16,340,964,568) Inlaga till kgl. hovrätten med anhållan om kommunicerande med framlidne kammarrådet Isac Cronströms stärbhus och kommissarien avlidne Jaques Olivets stärbhus intressenter, 1710\n\n![text](72,628,367,680) i: Autografsaml."
+}

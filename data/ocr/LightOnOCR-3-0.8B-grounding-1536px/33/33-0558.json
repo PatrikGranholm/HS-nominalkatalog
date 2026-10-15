@@ -1,0 +1,16 @@
+{
+ "id": "33-0558",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/558",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.94,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](12,242,490,320) [O b r e c h t , Elias]\n\n![text](12,371,259,434) Hans lefnad.\n\n![text](74,480,972,610) i: Celse nr 14, Berömmelige och lärde mäns minnen, sid. 221. I. 10."
+}

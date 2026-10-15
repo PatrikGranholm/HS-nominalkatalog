@@ -1,0 +1,16 @@
+{
+ "id": "02-0439",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.69,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](80,134,933,251) Arkenholtz, Johan (1695-1777) hovråd, politiker\n\n![text](80,306,840,422) Donationsbrev av stipendium vid Strängnäs gymnasium 1768\n\n![text](138,482,432,537) i: Autografsaml."
+}

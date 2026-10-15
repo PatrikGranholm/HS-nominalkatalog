@@ -1,0 +1,16 @@
+{
+ "id": "12-0261",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.1,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](801,42,948,111) I.v. 8.\n\n![text](48,157,627,222) E n g e s t r ö m , Lars von\n\n![text](46,270,931,394) Anteckningar rörande riksrådet grefve Johan von Wallwijk (1710-76).- Orig. 4;0."
+}

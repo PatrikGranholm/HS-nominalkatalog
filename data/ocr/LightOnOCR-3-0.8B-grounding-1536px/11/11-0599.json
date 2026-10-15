@@ -1,0 +1,16 @@
+{
+ "id": "11-0599",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/599",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](62,166,388,229) Ekebyholm\n\n![text](68,277,826,341) \"Cathalogus Bibliothecae Ekebyholmensis.\"\n\n![text](122,394,862,511) Se: Horn, Arvid, \"Catalogus Bibliothecae Ekebyholmensis\"."
+}

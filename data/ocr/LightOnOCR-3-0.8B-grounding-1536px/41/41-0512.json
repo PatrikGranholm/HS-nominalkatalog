@@ -1,0 +1,16 @@
+{
+ "id": "41-0512",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](651,98,804,161) L 93:3:2\n\n![text](98,264,999,444) [ S e r g e l, Johanna Carolina Elisabeth (1793-) g.m. generalauditören Daniel Forelius ]\n\n![text](98,493,916,611) Arvsdokument m.fl. handlingar rörande Daniel Forelius och hans familj"
+}

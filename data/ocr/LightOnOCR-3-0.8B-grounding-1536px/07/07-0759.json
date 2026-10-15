@@ -1,0 +1,16 @@
+{
+ "id": "07-0759",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/759",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](46,172,765,257) Christiern, Johan D:n\n\n![text](46,289,983,494) Om allmänningarne i gemen i riket, 1758.- Orig. i:[Lilljenberg]: Lillienbergiana 3. = I.1. 12."
+}

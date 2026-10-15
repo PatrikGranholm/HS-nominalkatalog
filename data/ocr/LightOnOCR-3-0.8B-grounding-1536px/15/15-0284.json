@@ -1,0 +1,16 @@
+{
+ "id": "15-0284",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/284",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](71,160,670,224) Geijer, Sophie, f. Lagerlöf\n\n![text](74,357,462,422) 1 vaggvisa (avskrift)\n\n![text](276,536,448,596) i: L 50:5"
+}

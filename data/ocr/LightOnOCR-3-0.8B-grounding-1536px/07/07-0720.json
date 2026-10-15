@@ -1,0 +1,16 @@
+{
+ "id": "07-0720",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/720",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,10,966,80) * D.603.\n\n![text](42,160,740,224) Chesnecopherus, Nils\n\n![text](40,271,999,567) Fullkommelige skiäl och rättmätige orsaker... (till K.Sigismunds afsättning.) - Conceptexemplar med utg:s rättelser. (Tryckt 1607 på svenska).- Med titel etc. för en 1604 afsedd tryckning."
+}

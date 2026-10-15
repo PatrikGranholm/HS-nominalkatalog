@@ -1,0 +1,16 @@
+{
+ "id": "05-0159",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/159",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](733,25,937,87) i: L.26:7.\n\n![text](37,249,896,321) [B j ö r k m a n, släkten] (från Värmland)\n\n![text](33,366,957,487) Genealogiska tabeller över ... Björkman från Värmland."
+}

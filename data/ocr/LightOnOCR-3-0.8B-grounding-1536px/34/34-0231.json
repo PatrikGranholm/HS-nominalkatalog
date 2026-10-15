@@ -1,0 +1,16 @@
+{
+ "id": "34-0231",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](25,247,544,316) O s a n d e r , släkten\n\n![text](27,350,579,431) Se: Krok, släkten. Tv. 4:0.\n\n![text](816,348,988,431) H. k. 4."
+}

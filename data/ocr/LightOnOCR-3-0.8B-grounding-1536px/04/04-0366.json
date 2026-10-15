@@ -1,0 +1,16 @@
+{
+ "id": "04-0366",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,218,424,287) Bergverken\n\n![text](25,324,999,451) Extract af ett öpet bref till åtskillige hära- der om then hjelp de till bergwärken göra skola.\n\n![text](25,444,903,516) Dat. 5 Martii 1561. Registratur fol. r. 53.\n\n![text](148,548,677,627) Engestr. B.I.1.2. (nr 33)."
+}

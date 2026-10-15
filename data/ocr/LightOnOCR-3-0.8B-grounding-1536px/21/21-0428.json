@@ -1,0 +1,16 @@
+{
+ "id": "21-0428",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,207,362,289) [J o h a n III]\n\n![text](27,337,950,464) Collectio actorum ad epocham imperii Johannis III regis Sv. pertinentium. 4:o.\n\n![text](87,509,516,576) Se: Benzelstjerna, G.\n\n![text](111,622,537,690) i: Engestr. B.I.1.11."
+}

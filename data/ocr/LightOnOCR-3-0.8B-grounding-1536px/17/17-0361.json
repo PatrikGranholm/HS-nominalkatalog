@@ -1,0 +1,16 @@
+{
+ "id": "17-0361",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](44,155,479,222) H a d o r p h , Johan\n\n![text](44,261,966,509) H:s egenhändiga reseanteckningar från Sverige och Seland finnas ej i K.Biblioteket men väl i Upsala Universitetsbibliotek under signaturen S.30 (en vol. 8:0.) -"
+}

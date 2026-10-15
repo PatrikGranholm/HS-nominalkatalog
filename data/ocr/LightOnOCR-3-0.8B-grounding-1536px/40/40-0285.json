@@ -1,0 +1,16 @@
+{
+ "id": "40-0285",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/285",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.27,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](679,17,927,109) i: V.s. 143.\n\n![text](24,241,850,431) Sandberg, Martha Catrina, piga Wis. 1832."
+}

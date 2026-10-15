@@ -1,0 +1,16 @@
+{
+ "id": "52-0468",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/468",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.18,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![title](25,232,261,311) Örebro\n\n![text](27,348,964,487) Se: [Engelbrektsfesten]. Handl. rörande. 1865. D. 461 a.\n\n![page_number](696,817,868,891) 89b 75"
+}

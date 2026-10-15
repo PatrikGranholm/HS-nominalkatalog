@@ -1,0 +1,16 @@
+{
+ "id": "29-0054",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](25,245,518,314) Loccenius, Joh.\n\n![text](24,364,618,431) Orationes, epistola, poemata.\n\n![text](190,470,579,540) Rålamb. Fol. N:o 6."
+}

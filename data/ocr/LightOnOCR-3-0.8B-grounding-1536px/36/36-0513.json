@@ -1,0 +1,16 @@
+{
+ "id": "36-0513",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/513",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.74,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](775,27,929,110) Vo. 34.\n\n![title](22,254,627,321) Pro vino adusto\n\n![text](25,361,992,662) Tal hållit uti orden P- d. 1 Maji 1794 af sällskapets storcanceller, skattmästare, archivarius [!] och orator primarius samt riddare af ordens trenne grader. På vers. Med en pennteckning (ordens vapen). Bred 4:o. 56 bl."
+}

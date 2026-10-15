@@ -1,0 +1,16 @@
+{
+ "id": "10-0367",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/367",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](51,217,534,284) D ü n a, övergången av, 1701\n\n![text](53,394,990,571) Kort relation huruledes hans Kongl. Maij:tt konung Carl d. 12te ... gik öfwer Dune strömmen wid Riga ... den 9. julij a:o 1701.\n\n![text](272,617,598,686) I: D. 151, s. 449."
+}

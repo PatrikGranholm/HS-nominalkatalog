@@ -1,0 +1,16 @@
+{
+ "id": "06-0107",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.18,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,190,473,257) Brandt, Enevold\n\n![text](38,303,938,484) Se: Process, Grefvarne Struensee och Brandts, 1772. - K. 73."
+}

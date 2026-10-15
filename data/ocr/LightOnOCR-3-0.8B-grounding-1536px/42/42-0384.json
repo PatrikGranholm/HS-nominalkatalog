@@ -1,0 +1,16 @@
+{
+ "id": "42-0384",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/384",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.0,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](744,39,916,99) L 126:1-8\n\n![text](40,141,877,259) S j ö g r e n, Johan Gustaf Emil (1853-1918) tonsättare\n\n![text](40,372,954,547) Brev till och från Emil Sjögren, konsertprogram, biografika samt tidn.-urklipp. [Se innehålls- och brevförteckning i realkat.]\n\n![text](40,796,268,866) Acc. 1976/14"
+}

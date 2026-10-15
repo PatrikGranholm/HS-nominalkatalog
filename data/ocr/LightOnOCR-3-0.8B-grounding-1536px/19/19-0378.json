@@ -1,0 +1,16 @@
+{
+ "id": "19-0378",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/378",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](40,195,314,262) Henault\n\n![text](40,308,940,501) Brev till Lovisa Ulrika. Paris 1764.- i: Brev till Lovisa Ulrika. = D. 934. D. 934 a."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0797",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/797",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](46,209,881,280) B o r r i , Giovanni Francesco (1625-95).\n\n![text](46,322,700,390) Se: Libro di segreti speciali...\n\n![text](753,379,883,448) X.111."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0738",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/738",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.38,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,106,334,172) F ö r e d r a g\n\n![text](46,219,566,276) föreläsningar, diskussioner.\n\n![text](100,334,918,449) Se: Ahnlund, N., Excerpter och anteckningar. förteckn. i realkat. 6 portf.\n\n![text](620,503,846,564) L 69:180-185"
+}

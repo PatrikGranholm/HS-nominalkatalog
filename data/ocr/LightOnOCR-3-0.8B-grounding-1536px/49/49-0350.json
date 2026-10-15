@@ -1,0 +1,16 @@
+{
+ "id": "49-0350",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/350",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](805,16,968,103) A. 732.\n\n![text](20,247,518,318) Wallin, Johan Olof\n\n![text](20,358,944,487) Femtiofyra religiösa uppsatser. Predikningar, visitationstal m.m. 1 pf. 4:0.\n\n![page_number](700,803,874,878) 375 67"
+}

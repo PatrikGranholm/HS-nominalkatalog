@@ -1,0 +1,16 @@
+{
+ "id": "13-0479",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/479",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,106,745,169) F i t i n g h o f f, Laura (1848-1908)\n\n![text](41,219,950,279) Hushållsböcker 15 st., testamenten, samt manuskript\n\n![text](150,335,287,397) L 53:19"
+}

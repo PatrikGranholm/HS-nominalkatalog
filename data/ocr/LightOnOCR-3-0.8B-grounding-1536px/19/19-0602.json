@@ -1,0 +1,16 @@
+{
+ "id": "19-0602",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](746,18,956,87) H.u. 12 a.\n\n![text](37,157,964,240) Hinojosa, Asencio Riquel[Camacho] de\n\n![text](38,274,978,452) Adelsbrev utfärdat den 9 sept. 1588 av domstolen i Granada. - i Vol. Fol., perg. 76 bl. sv.skinnbd."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "47-0342",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/342",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](801,12,972,116) $^x$A. 725.\n\n![text](27,251,462,320) Thorell, Johan\n\n![text](24,354,988,440) Högmässo-predikan ... 3 maji 1771. 1 häfte 4:o.\n\n![text](700,801,870,881) 47 341"
+}

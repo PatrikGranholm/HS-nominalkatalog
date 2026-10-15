@@ -1,0 +1,16 @@
+{
+ "id": "32-0567",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/567",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.82,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](722,19,950,95) i: Vt. 128.\n\n![text](26,244,505,325) [Nilsson, Jonas]\n\n![text](28,366,458,433) Verser vid hans graf."
+}

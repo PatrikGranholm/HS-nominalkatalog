@@ -1,0 +1,16 @@
+{
+ "id": "23-0263",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](735,33,870,95) J 10:15\n\n![text](103,193,979,322) K e y, Ellen Karolina Sofia (1849-1926) förf:a, pedagog\n\n![text](106,377,940,436) Fotografier samlade av samkvämet \"Tolfterna\"."
+}

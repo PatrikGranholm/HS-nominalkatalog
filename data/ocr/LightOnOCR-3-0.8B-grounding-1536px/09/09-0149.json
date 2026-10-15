@@ -1,0 +1,16 @@
+{
+ "id": "09-0149",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](696,60,888,123) M 171 a 13\n\n![text](87,193,848,314) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](90,375,940,492) Spanska manuskript i British Museum. Fotostat- kopior samt en pärm med anteckningar.\n\n![image](466,796,537,921) black circular stamp with vertical white line"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0144",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/144",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](31,109,317,172) Hammarby\n\n![text](32,227,220,288) Barnängen.\n\n![text](32,344,494,406) Ahnlund, Nils, excerpter.\n\n![text](88,457,277,521) i: L 69:33"
+}

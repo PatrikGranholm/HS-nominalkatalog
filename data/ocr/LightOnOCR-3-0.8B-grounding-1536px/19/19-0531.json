@@ -1,0 +1,16 @@
+{
+ "id": "19-0531",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](777,10,942,77) I.h. 17.\n\n![text](44,201,903,334) [ Hessen-Homburg , Margareta, f. Brahe\n\n![text](42,361,980,541) Die vntreue Margaretha Brahe, Grävin zu Wissingsburg. Gedruckt...1661. Afskr. af Stechau. 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0413",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](733,15,944,94) * D. 1001.\n\n![text](42,193,196,259) B r e f\n\n![text](44,304,962,371) från Finland af slutet i Julii Månad år 1788."
+}

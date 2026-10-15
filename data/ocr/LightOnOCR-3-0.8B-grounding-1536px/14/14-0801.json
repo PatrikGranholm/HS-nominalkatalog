@@ -1,0 +1,16 @@
+{
+ "id": "14-0801",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/801",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](814,31,944,103) N. 37.\n\n![title](41,165,482,240) Förteckning\n\n![text](42,277,985,470) på Bohusländska provinceord. Samling af Gottlänksa ord och talesätt.- Uppteckningar från 1700-talet. -"
+}

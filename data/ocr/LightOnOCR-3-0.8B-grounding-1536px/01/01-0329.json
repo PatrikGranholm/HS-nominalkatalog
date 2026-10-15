@@ -1,0 +1,16 @@
+{
+ "id": "01-0329",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](25,207,750,287) [Adolf Johan, sv. hertig]\n\n![text](27,324,972,572) Responsio omnium ordinum [till hert. Adolf Johans anspråk på delaktighet i förmyndarstyrelsen, maj 1664, samt:] Hertig Adolf Johans revers [med anl. av föreg.]\n\n![text](150,607,761,685) Engestr. B.I.2.24. (nr 36-37)."
+}

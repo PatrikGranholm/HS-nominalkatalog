@@ -1,0 +1,16 @@
+{
+ "id": "38-0056",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,31,953,109) I. r. 7.\n\n![text](31,246,999,322) [R i b b i n g , Ulrica Eleonora, f.Oxenstjerna]\n\n![text](29,366,997,547) Uppteckning af den lösa egendom, som grefvinnan U- E- O- enka efter Generallöjtn. Frih. Gabriel R- efterlemnat. Orig. dat. 1756. Fol."
+}

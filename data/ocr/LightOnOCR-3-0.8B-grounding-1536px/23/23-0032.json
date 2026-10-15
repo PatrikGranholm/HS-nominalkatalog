@@ -1,0 +1,16 @@
+{
+ "id": "23-0032",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/32",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](55,106,953,177) [Karlfeldt, Erik Axel (1864-1931) förf.]\n\n![text](53,341,731,457) Ek, Emy, Excerpter och anteckningar i: L 147:71-73"
+}

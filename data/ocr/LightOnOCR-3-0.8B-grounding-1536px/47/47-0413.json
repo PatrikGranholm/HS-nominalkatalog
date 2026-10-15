@@ -1,0 +1,16 @@
+{
+ "id": "47-0413",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.36,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](15,27,887,101) 2. L.16:3a-g\n\n![text](40,262,762,330) Thyselius, Pehr Erik Ludvig\n\n![text](40,387,183,446) Brev...\n\n![list](98,424,881,503)\nc. Theseer [s.k. nationsdisputationer].\n\n![list](100,487,999,617)\nd. Reuterdahl, H., [Rec.af] P.Thyselius: Reformationens införande...1842.\n\n![list](100,598,999,737)\ne. Ruda, E.W.,[Fyra dikter]. Xerxes vid Hellasporten...\n\n![text](694,806,868,890) 216 47"
+}

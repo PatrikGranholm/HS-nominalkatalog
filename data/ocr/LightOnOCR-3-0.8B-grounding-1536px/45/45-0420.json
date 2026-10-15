@@ -1,0 +1,16 @@
+{
+ "id": "45-0420",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.68,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](51,133,513,193) S t r i n d b e r g, August\n\n![text](52,256,294,317) Två teckningar\n\n![list](54,343,939,463)\n1. Självporträtt av Sg som bonde. Har utgjort bilaga till brev till Frölander [15/3-86]\n\n![list](51,484,850,550)\n2. Teckn. av bonstuga i Chexbres. Påskr. av Sg:\n\n![text](105,571,580,628) \"I detta hus skrevs Giftas.\"\n\n![text](755,81,999,207) SgKB 93/292 (iglas och ram\n\n![text](703,807,873,882) 8Lb Sb"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0322",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/322",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](801,27,951,107) x. 736.\n\n![text](29,250,624,314) Törnfl y c h t , Michael\n\n![text](29,366,999,602) Operum mathematicorum tomus secundus Geometriam cum Geodesia, Stereometria et Trigonometria continens auctore M. T., constructus Halæ Magdeburgiæ et Lipsiæ ... 1699. Fol.\n\n![text](703,804,874,879) LZE 87"
+}

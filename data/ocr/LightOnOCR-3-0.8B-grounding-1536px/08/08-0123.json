@@ -1,0 +1,16 @@
+{
+ "id": "08-0123",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.52,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](809,48,910,117) A 799\n\n![header](56,140,231,196) C o d e x\n\n![text](55,252,981,424) Palatinus graecus 405: Theodoros Balsamon, Commentarii in Canones ecclesiasticos. [Graece. Ex officina Andreae Darmarii 1582.]\n\n![text](56,475,683,536) Sedan 1600-talet (före 1695) i KB."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0302",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/302",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.79,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,169,276,234) Brelin\n\n![text](43,279,946,401) Sur les moyens de produire le Salpetre. Bref om riksens ständers författningar.\n\n![text](144,396,927,516) Se: Arckenholtz: Considerations sur la France...\n\n![list](533,506,720,571)\n* D. 855."
+}

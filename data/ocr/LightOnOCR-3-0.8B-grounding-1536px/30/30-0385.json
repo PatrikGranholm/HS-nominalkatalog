@@ -1,0 +1,16 @@
+{
+ "id": "30-0385",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/385",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](46,77,370,135) Marknader\n\n![text](50,193,271,249) i Stockholm.\n\n![text](50,303,511,365) Ahnlund, Nils, excerpter.\n\n![text](104,416,275,480) i: L 69:5"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0230",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/230",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](712,10,959,76) i: V.s. 143.\n\n![text](37,192,674,264) Iwar Benlös [Pseud.]\n\n![text](35,314,957,435) Huru som herr Hörberg börjar ett jagtnöje ... 1849. -"
+}

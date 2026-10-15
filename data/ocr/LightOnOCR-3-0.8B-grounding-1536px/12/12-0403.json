@@ -1,0 +1,16 @@
+{
+ "id": "12-0403",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/403",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.34,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](42,167,439,232) Erici, Carolus\n\n![text](46,279,944,519) Se: Tott, Claes: 1. Unge herr Claes Totts studentbibliotek... 2. Förteckning på de böcker... Uppt. i Aug. 1674 af Haquinus och Carolus Erici. = U. 365."
+}

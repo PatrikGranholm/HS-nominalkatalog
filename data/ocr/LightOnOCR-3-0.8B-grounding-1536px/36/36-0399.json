@@ -1,0 +1,16 @@
+{
+ "id": "36-0399",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/399",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](803,29,950,98) A. 192.\n\n![title](25,252,344,320) Postilla\n\n![text](29,352,975,490) Tysk evangelie postilla. Handskrift från 1400-talet. Papper, folio 1 vol."
+}

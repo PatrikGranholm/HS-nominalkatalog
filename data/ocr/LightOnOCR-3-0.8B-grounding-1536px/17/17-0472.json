@@ -1,0 +1,16 @@
+{
+ "id": "17-0472",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/472",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](679,31,829,90) L 218:7\n\n![text](22,96,929,219) Hagerman, Klasje, f. Runnquist (1873-1957)\n\n![text](22,264,190,317) Memoarer"
+}

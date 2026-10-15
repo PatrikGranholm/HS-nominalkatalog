@@ -1,0 +1,16 @@
+{
+ "id": "47-0210",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,251,500,316) Tessin, Nicodemus\n\n![text](27,364,331,431) Biograf. handl.\n\n![text](87,474,987,547) i: Eichhorn, Konsthist. saml. 2. I. 15.\n\n![text](705,806,875,884) 602 47"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "20-0661",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/661",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](33,87,809,158) [H ä r j u l f (9:de århundr.) norsk man]\n\n![text](32,206,494,267) Ahnlund, Nils, excerpter.\n\n![text](87,318,294,381) i: L 69:119"
+}

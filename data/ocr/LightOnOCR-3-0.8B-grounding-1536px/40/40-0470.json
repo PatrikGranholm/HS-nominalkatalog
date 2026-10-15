@@ -1,0 +1,16 @@
+{
+ "id": "40-0470",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/470",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](27,246,585,311) Schefferus, Johan\n\n![text](27,361,748,542) Se: Freinshem, J., Litteræ d J- S-. \" : Boeclerus, J., Litteræ ad J- S- Engestr. C.IV.1.37."
+}

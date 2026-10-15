@@ -1,0 +1,16 @@
+{
+ "id": "06-0419",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,178,561,245) Brefformalär.\n\n![text](48,293,905,358) Formulär för bref och tal från 1620-talet.\n\n![text](192,407,701,472) = Rålamb. s. 4:0, nr.103."
+}

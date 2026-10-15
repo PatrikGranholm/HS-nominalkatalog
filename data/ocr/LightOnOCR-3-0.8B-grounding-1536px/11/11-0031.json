@@ -1,0 +1,16 @@
+{
+ "id": "11-0031",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](42,224,559,287) Edda Sæmundar\n\n![text](42,337,946,466) Se: Gödecke, P.A., Edda-översättning...[Jfr. realkat.]\n\n![text](731,451,940,523) L.18:8a-g."
+}

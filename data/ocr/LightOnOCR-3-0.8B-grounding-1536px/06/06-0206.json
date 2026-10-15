@@ -1,0 +1,16 @@
+{
+ "id": "06-0206",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,130,685,200) [B r a u n s, Johan Petter, lakej]\n\n![text](52,240,887,364) Dücker, Carl Gustaf (1663-1732) fältmarskalk, riksråd, pres. i krigskoll.\n\n![text](52,419,908,482) Resepass för lakejen Johan Petter Brauns, 1719\n\n![text](110,536,405,590) i: Autografsaml."
+}

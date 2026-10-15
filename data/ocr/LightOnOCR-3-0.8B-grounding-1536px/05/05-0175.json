@@ -1,0 +1,16 @@
+{
+ "id": "05-0175",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/175",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](716,25,939,92) i:H.10c:49.\n\n![text](21,244,800,331) [B j ö r k v a l l, Ulrik](-1874)\n\n![text](20,396,984,575) Handlingar rörande Björkvallska arfvet. [Boupp-teckning m.m. efter drängen U- B- i Kvislan, Gustaf Adolfs socken, Karlstads stift.]"
+}

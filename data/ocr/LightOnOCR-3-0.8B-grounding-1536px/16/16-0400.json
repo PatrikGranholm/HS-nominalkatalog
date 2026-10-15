@@ -1,0 +1,16 @@
+{
+ "id": "16-0400",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.25,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,10,946,82) $\\mathfrak{G}$ ullberg, Hjalmar Robert (1898–1961) förf.\n\n![text](33,133,926,194) Manuskript. Specifikation se realkatalogen, sign.\n\n![text](34,217,675,277) L 128:5 A – Olle Holmbergs papper\n\n![text](33,377,949,501) Förvarade i en kapsel tills. m. sign. L 128:5 B o. sign. L 128:6"
+}

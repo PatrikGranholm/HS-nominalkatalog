@@ -1,0 +1,16 @@
+{
+ "id": "34-0444",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.41,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![title](25,251,261,314) Oxford\n\n![text](27,368,537,424) \" Bodleiska biblioteket\".\n\n![text](27,448,972,683) Se: Macray, W.D., Förteckning öfwer Svenskar, hvilka antecknat sina namn i Bodleiska bibliotekets Admission book, Oxford mellan åren 1650-1720. i: I. 88."
+}

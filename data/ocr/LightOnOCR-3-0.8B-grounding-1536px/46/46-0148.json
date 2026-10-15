@@ -1,0 +1,16 @@
+{
+ "id": "46-0148",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/148",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](22,90,509,154) Svenska folket\n\n![text](25,207,283,272) genom tiderna.\n\n![text](24,321,485,383) Ahnlund, Nils, excerpter.\n\n![text](79,435,266,497) i: L 69:81\n\n![page_number](704,801,874,878) 46 147"
+}

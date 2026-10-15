@@ -1,0 +1,16 @@
+{
+ "id": "03-0235",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/235",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.44,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](572,91,877,147) Vp11e:1996/97:1\n\n![text](69,199,619,261) Baarnett, Christopher\n\n![text](69,309,824,426) ULRIKE MEINHOFS SÅNG. Övers.: Kerstin Gezelius\n\n![text](68,646,903,759) Duplic. pjäshäfte, Stockholms Stadsteater Se realkatalogen!\n\n![image](472,826,544,944) black circular stamp with vertical white stripe"
+}

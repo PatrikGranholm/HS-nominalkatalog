@@ -1,0 +1,16 @@
+{
+ "id": "40-0039",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](766,29,994,95) i: Vt. 128.\n\n![text](29,246,855,321) [S a c k , Margareta Magdalena Barnekow]\n\n![text](29,361,601,433) Verser vid hennes graf 1805."
+}

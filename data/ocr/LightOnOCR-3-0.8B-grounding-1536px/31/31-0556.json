@@ -1,0 +1,16 @@
+{
+ "id": "31-0556",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/556",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](718,41,909,103) L 113:3:19\n\n![text](55,137,964,258) Molander, Gustaf Harald August (1888- ) regissör, skådespelare\n\n![text](53,311,946,488) Moberg, Vilhelm, Rid i natt. Synopsis av Vilhelm Moberg. Manuskript av Gustaf Molander. [omsl.: ] Film och skådespel. 174 bl. [Inspelad 1942,]"
+}

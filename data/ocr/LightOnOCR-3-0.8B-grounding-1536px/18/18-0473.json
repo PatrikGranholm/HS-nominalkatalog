@@ -1,0 +1,16 @@
+{
+ "id": "18-0473",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/473",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](170,284,929,361) Hassle-Berga-Enåsa socken, Skarab.län.\n\n![text](172,406,461,474) F.h.9. avd.13.\n\n![text](172,509,544,587) F.h.9. \" [II]:8."
+}

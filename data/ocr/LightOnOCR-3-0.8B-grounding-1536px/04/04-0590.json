@@ -1,0 +1,16 @@
+{
+ "id": "04-0590",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/590",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.33,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](59,110,938,227) B i l d s t e i n, Eva Elisabet f. Uggl a (1698-1758)\n\n![text](62,282,494,346) Se: Uggl a, Eva Elisabet"
+}

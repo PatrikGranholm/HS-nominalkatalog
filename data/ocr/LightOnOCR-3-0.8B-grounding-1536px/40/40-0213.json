@@ -1,0 +1,16 @@
+{
+ "id": "40-0213",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](824,24,974,101) Vp. 11.\n\n![title](27,247,303,318) Samling\n\n![text](27,357,994,537) av teaterpjäser i översättning. 19 st., av vilka 18 från franskan, 1 från tyskan. 1 pf. 4:0. Ur den Manderströmska saml. biographica m.m."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "35-0142",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/142",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.4,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](25,244,464,311) Par Bricole\n\n![text](29,354,661,427) Tal hållet i P.B. 15 Maji 1791.\n\n![text](90,443,560,509) Se: Lannerstierna, J.M.\n\n![text](783,440,990,517) i: Vo. 49."
+}

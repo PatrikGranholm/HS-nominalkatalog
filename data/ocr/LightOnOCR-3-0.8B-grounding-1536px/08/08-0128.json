@@ -1,0 +1,16 @@
+{
+ "id": "08-0128",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.46,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](41,157,370,224) \"Coelina\"\n\n![text](41,254,875,334) ou l'enfant du mystère.\" Av Pixérécourt.\n\n![text](43,328,550,393) Övers. av L. Manderström.\n\n![text](122,381,979,494) i: Samling av teaterpjäser i översättning. = Vp. 11."
+}

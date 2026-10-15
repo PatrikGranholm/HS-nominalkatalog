@@ -1,0 +1,16 @@
+{
+ "id": "06-1065",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1065",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](50,175,562,262) [B ö c k e r , Förbjudna]\n\n![text](48,296,951,433) Se: Alnander, S.J.: Historia librorum prohibitorum. - U. 1.\n\n![text](66,440,953,577) \": Handlingar rörande tryckfriheten, censur och f- b- . - 1 pf. Fol. U. 77."
+}

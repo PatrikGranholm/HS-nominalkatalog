@@ -1,0 +1,16 @@
+{
+ "id": "41-0282",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/282",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.6,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,239,957,313) [S c h ü t t e , Hans målare]\n\n![text](27,362,255,424) Notis om S.\n\n![text](70,471,970,596) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52."
+}

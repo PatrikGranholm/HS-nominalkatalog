@@ -1,0 +1,16 @@
+{
+ "id": "07-0447",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/447",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](40,155,438,224) Cederhielm\n\n![text](40,269,185,337) Dikter.\n\n![text](225,329,959,454) i: Visbok från början av 1700-talet, (s.219). - Vs. 36."
+}

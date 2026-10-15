@@ -1,0 +1,16 @@
+{
+ "id": "52-0304",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/304",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.7,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](159,187,611,269) Åryds socken, Blek. län.\n\n![text](159,303,550,379) F.1.9:4 [II] bl.18.\n\n![text](698,812,871,888) 52 304"
+}

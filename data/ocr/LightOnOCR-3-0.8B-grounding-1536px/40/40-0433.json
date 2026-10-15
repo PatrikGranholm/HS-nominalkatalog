@@ -1,0 +1,16 @@
+{
+ "id": "40-0433",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/433",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.03,
+ "image_size": [
+  1536,
+  890
+ ],
+ "text": "![text](25,144,434,205) S c h a r t a u, Franz\n\n![text](25,251,323,321) Dikter. [Avskr.]\n\n![text](172,372,361,434) i: L 41:86"
+}

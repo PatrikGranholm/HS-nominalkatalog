@@ -1,0 +1,16 @@
+{
+ "id": "43-0520",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.33,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](72,67,468,130) Stafford, Ann\n\n![text](71,174,798,242) Sju dagars anstånd. (Seven Days Grace.)\n\n![text](68,232,988,294) Maskinskrift. Pag. 2-187 + 2 opag. sid. iL 159:48a\n\n![text](72,294,765,360) Jfr. Grevenius, Herbert. L 159:48b\n\n![footer](714,790,887,871) 615 Eb"
+}

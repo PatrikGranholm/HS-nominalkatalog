@@ -1,0 +1,16 @@
+{
+ "id": "48-0123",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.38,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](794,16,964,101) Vp. 247.\n\n![title](22,243,501,314) Trolflöjten\n\n![text](22,351,988,542) operette i 4 acter. Förbättrad af F.L.Schröder. (År ett förslag till förändring af Schikaneders operett i 2 akter.) 4:0. 76 s.\n\n![footer](703,801,875,874) ZZL 87"
+}

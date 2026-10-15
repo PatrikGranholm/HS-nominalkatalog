@@ -1,0 +1,16 @@
+{
+ "id": "21-0698",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/698",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](785,18,916,92) M. 88.\n\n![text](39,196,698,271) Josephson, Ludvig Oskar\n\n![text](38,306,896,429) Ett namn med klang. [Motala]. - 4:0. 5 bl. 1 Vol."
+}

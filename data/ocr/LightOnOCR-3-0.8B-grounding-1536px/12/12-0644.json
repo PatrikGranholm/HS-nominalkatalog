@@ -1,0 +1,16 @@
+{
+ "id": "12-0644",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/644",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.37,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](39,166,620,233) E s t l a n d , estsvenskar\n\n![text](40,283,997,350) Se: Aschaneus, M.: Liber collectane... = F.b.9."
+}

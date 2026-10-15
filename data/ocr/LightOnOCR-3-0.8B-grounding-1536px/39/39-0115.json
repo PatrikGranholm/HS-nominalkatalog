@@ -1,0 +1,16 @@
+{
+ "id": "39-0115",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/115",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](548,41,881,160) Beskow-Dahlgrens autografsamling\n\n![text](33,234,878,422) Runeberg, Johan Ludvig (1804–1877) Björneborgarenes marsch. [Egenh.]"
+}

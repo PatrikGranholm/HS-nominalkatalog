@@ -1,0 +1,16 @@
+{
+ "id": "48-0569",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/569",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](119,188,287,262) Uppland.\n\n![text](118,304,387,376) Lagmanslängd.\n\n![text](117,415,466,487) F.b.12. sid.9–10.\n\n![page_number](712,801,885,877) 895 87"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0310",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/310",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![title](22,225,464,297) Laghistoria\n\n![text](24,340,966,465) Se: Boethius, D., Föreläsningar uti swenska laghistorien. Afskr. 1839. 4:o. B. 315."
+}

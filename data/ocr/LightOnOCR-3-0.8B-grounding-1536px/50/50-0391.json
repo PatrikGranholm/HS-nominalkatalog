@@ -1,0 +1,16 @@
+{
+ "id": "50-0391",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/391",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.41,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](25,235,426,316) [W e s t e r m a n]\n\n![text](25,356,437,427) Se: Liljencrantz, J.\n\n![text](696,804,868,890) 50 390"
+}

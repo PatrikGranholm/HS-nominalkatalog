@@ -1,0 +1,16 @@
+{
+ "id": "34-0202",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.01,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,247,694,322) Orlunda socken, Österg.län.\n\n![text](164,367,431,435) F.m.30 bl.33.\n\n![text](164,481,470,545) F.h.7. avd.102."
+}

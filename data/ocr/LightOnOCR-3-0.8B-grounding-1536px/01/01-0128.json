@@ -1,0 +1,16 @@
+{
+ "id": "01-0128",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/128",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![title](22,222,668,299) Adelsprivilegier\n\n![text](22,331,999,467) Konung Johans [III] senaste utgifne och förbättrade privilegier ... 2 maj 1590.\n\n![text](166,502,781,579) Engestr. B.I.1.11. (nr 38-39)."
+}

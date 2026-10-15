@@ -1,0 +1,16 @@
+{
+ "id": "05-0106",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/106",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](638,19,925,87) Kempes autogr.\n\n![text](46,240,905,361) B j u r s t e n, Anders Herman (1825–1866) förf.\n\n![text](46,414,928,537) Till Uppsalas studenter. I dess borgerskaps namn. [1860]. Fol. 2 bl."
+}

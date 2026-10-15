@@ -1,0 +1,16 @@
+{
+ "id": "09-0383",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/383",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,47,924,119) K. 62.\n\n![text](46,154,460,237) D a n ç a y, Charles\n\n![text](45,262,944,615) Literae ab Anno 1575 ad Annum 1586 ad Regem, Reginam, proceresque Galliae, datae ,durante legatione in Dania. Quibus adjunctae sunt variae Principum, et illustrium Virorum, ad Dantzaeum literae. - \"En meget vel skreven Copiebog\" [Molbech]."
+}

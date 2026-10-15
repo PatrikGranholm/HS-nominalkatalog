@@ -1,0 +1,16 @@
+{
+ "id": "41-0582",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/582",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.86,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](462,70,851,138) Vp 11d:1999/2000:14\n\n![text](261,246,671,304) Shakespeare, William\n\n![text](258,351,975,598) Det blodiga parlamentet. Övers.: Ulf Peter Hallberg. Bearb.: Stein Winge, Ulla Åberg & Ulf Peter Hallberg\n\n![text](261,639,996,763) Duplic. pjäsmanus, Stockholms Stads- teater"
+}

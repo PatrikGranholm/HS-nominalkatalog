@@ -1,0 +1,16 @@
+{
+ "id": "38-0143",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/143",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](1,197,522,277) + Riksdagen 1655\n\n![text](53,374,955,500) Se: Gezelius, J., Berättelse om prästerskapets deputerades uppvaktning ... 1655 4/5.\n\n![text](51,541,394,611) I : D. 151, s. 163."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "15-0020",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/20",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](66,127,680,248) G a d o l i n, Gustaf (1769-1843) prof., domprost\n\n![text](68,302,809,364) Intyg för Anna Margareta Ahrenberg, 1823\n\n![text](177,418,472,474) i: Autografsaml."
+}

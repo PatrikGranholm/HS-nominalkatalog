@@ -1,0 +1,16 @@
+{
+ "id": "36-0113",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.84,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](687,51,809,128) Vp 302\n\n![header](60,176,288,239) PJÄSFRAGMENT"
+}

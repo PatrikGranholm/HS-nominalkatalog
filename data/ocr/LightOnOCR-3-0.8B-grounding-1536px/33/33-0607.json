@@ -1,0 +1,16 @@
+{
+ "id": "33-0607",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/607",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  919
+ ],
+ "text": "![header](727,87,933,155) I. n. 9 a.\n\n![text](27,247,670,312) O d h e l i u s , Thore Larsson\n\n![text](27,357,977,481) Namnteckning och bibelspråk i stamboken (tillhörig familjen Nordencreutz)."
+}

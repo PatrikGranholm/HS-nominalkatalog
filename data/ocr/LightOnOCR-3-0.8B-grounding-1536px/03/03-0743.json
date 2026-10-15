@@ -1,0 +1,16 @@
+{
+ "id": "03-0743",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/743",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![title](38,198,737,269) Benzeltierna, Gustaf\n\n![text](40,312,977,492) Specimen annalium literariorum quibus indicantur libri partim rariores bibliothecae Regiae Stockholmensis. - 4:0. Orig.\n\n![text](203,540,589,608) = Engestr. C.V.1,6."
+}

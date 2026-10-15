@@ -1,0 +1,16 @@
+{
+ "id": "47-0568",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/568",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](25,244,256,309) T i o n d e\n\n![text](25,357,514,476) Se även: Kyrkotionde. \" \" : Västerås stift.\n\n![page_number](701,799,874,875) 47 567"
+}

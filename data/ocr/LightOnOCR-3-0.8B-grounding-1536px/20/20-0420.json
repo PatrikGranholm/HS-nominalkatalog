@@ -1,0 +1,16 @@
+{
+ "id": "20-0420",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/420",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.4,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](55,207,653,269) Husby socken, Kopparbergs län\n\n![text](53,374,969,556) Häradsrättsutslag 1698 16-17/5, 1700 3-4/5, 1703 28/4, 1705 3/6, 1706 31/5, huvudsakligen i sedlighetsmål. [Originalutdrag.]\n\n![text](274,604,935,672) I: D. 151, s. 335, 409, 413, 417, 421."
+}

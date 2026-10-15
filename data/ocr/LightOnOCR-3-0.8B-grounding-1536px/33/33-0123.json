@@ -1,0 +1,16 @@
+{
+ "id": "33-0123",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/123",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![text](53,129,871,246) Nordström, Karl Fredrik (1855-1923), målare\n\n![text](55,304,688,362) Tidningsurklipp om Karl Nordström.\n\n![text](148,416,357,475) i: L 100:26"
+}

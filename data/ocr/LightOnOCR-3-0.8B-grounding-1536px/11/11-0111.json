@@ -1,0 +1,16 @@
+{
+ "id": "11-0111",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/111",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.42,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](50,187,733,307) E d f e l t, Bo Johannes (1904-1997) förf.\n\n![text](52,360,983,483) Några grunddrag i Bertil Malmbergs diktning. Manuskript.\n\n![text](109,534,926,657) Se: Edfelt, Johannes, Brev till Bertil Malmberg...\n\n![text](183,708,354,769) i: L 74:2"
+}

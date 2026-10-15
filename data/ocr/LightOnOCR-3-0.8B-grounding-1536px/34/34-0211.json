@@ -1,0 +1,16 @@
+{
+ "id": "34-0211",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](27,244,342,314) Orphelin\n\n![text](27,357,701,424) L'Orphelin de la Chine. Tragedie.\n\n![text](109,442,627,506) Se: Voltaire, M.F.A., dit\n\n![text](820,442,988,515) Vp. 190."
+}

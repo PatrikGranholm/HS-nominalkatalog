@@ -1,0 +1,16 @@
+{
+ "id": "25-0172",
+ "canvas": "https://digitalt.kb.se/dark-17799647/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](701,27,927,99) i: M. 37:3.\n\n![text](25,247,300,317) Kungsby\n\n![text](26,366,966,492) Byordning för Kungsby by i Kungsåra sochn. ... Dat. 1771. Orig. 4:0. 8 sid."
+}

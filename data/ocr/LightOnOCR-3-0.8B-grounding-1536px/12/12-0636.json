@@ -1,0 +1,16 @@
+{
+ "id": "12-0636",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](44,161,319,227) Esterna\n\n![text](46,274,903,475) Kyrkiones saaker och dess inventarium. - i: Esterna. Matriculum templi Esthar- nensis.D.5. = D. 346."
+}

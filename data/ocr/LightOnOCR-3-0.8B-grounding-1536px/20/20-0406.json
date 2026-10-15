@@ -1,0 +1,16 @@
+{
+ "id": "20-0406",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/406",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](43,113,559,177) [H u p e, Anders, skräddare]\n\n![text](40,227,949,343) Brunell, Christoffer Johan Stefan general-adjutant\n\n![text](40,394,950,629) Kungörelse av K. Rättens dom av 17.12.1703 över Stockholms rådhusrätts dom av 27.5.1699 i tvisten mellan skräddaren Anders Hupe och änkan Magdalena Smerts, ang. 1080 riksdaler kopparmynt\n\n![text](98,686,393,740) i: Autografsaml.\n\n![image](464,809,536,928) black circle with vertical white line inside"
+}

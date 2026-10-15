@@ -1,0 +1,16 @@
+{
+ "id": "33-0300",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.36,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](788,84,964,145) L 59:1-20\n\n![text](50,187,645,255) N o r r e l , Anders (1875-1949)\n\n![text](51,290,981,481) Anders Norrels papper. Brev till och från Anders Norrel, 331 dagböcker & 111 kopieböcker med affärs och privatbrev, tidningsartiklar m. m.\n\n![footer](50,851,182,922) 1965/58"
+}

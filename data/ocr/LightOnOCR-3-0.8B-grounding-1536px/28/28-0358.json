@@ -1,0 +1,16 @@
+{
+ "id": "28-0358",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/358",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](722,24,946,96) i: Vt. 128.\n\n![text](18,227,583,327) [L i n d b o m , Carl Johan]\n\n![text+](824,244,953,309) rektor\n\n![text](30,357,618,431) Gratulationsverser till, 1873."
+}

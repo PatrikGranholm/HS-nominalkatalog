@@ -1,0 +1,16 @@
+{
+ "id": "28-0009",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/9",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.15,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](77,118,661,174) Liber de scientia venandi per aves\n\n![text](77,282,474,341) se: Moamin [Til. It. 3]"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "21-0644",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/644",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](58,232,372,294) Jordabok\n\n![text](59,347,918,411) Jöns Ulfssons till Ervala jordabok 1498.-\n\n![text](159,462,751,524) Överl. till Riksarkivet 1889."
+}

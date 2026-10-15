@@ -1,0 +1,16 @@
+{
+ "id": "17-0200",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.46,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,152,544,237) Gävle järnväg\n\n![text](47,274,985,350) Se: Export: Utskeppning av järn ... = S. 986."
+}

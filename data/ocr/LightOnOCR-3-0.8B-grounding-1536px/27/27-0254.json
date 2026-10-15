@@ -1,0 +1,16 @@
+{
+ "id": "27-0254",
+ "canvas": "https://digitalt.kb.se/dark-17799967/canvas/254",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](777,22,944,103) $\\times$ D. 598.\n\n![text](24,188,641,255) Leijonhufvud, Axel\n\n![text](25,309,999,666) Extract uthur Gref A.S:son Leijonhufvuds utgångne book om Hertig Carls förnämste handlingar och procedurer emot Kong Sigismundum, några af Riksens råd, ridderskap och riket etc. etc. Tillegnad Danska rådet, dat. 1 Maj 1608. Har tillhört Carl F. Dohna. (d.y.)."
+}

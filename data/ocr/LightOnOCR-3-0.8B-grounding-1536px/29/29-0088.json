@@ -1,0 +1,16 @@
+{
+ "id": "29-0088",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.82,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](59,87,269,145) London\n\n![text](59,197,156,264) 1955.\n\n![text](60,312,520,374) Ahnlund, Nils, excerpter.\n\n![text](116,424,303,488) i: L 69:67"
+}

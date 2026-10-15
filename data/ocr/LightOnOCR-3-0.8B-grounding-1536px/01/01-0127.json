@@ -1,0 +1,16 @@
+{
+ "id": "01-0127",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/127",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,33,942,101) B. 798.\n\n![text](46,230,685,297) Adelsprivilegier\n\n![text](46,343,999,464) Tryckta privilegier och andra handlingar rörande ridderskapet och adeln. 4:0."
+}

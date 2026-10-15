@@ -1,0 +1,16 @@
+{
+ "id": "05-0222",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](39,175,592,240) Biörnk lou, Mattias\n\n![text](40,292,919,466) Handlingar rörande B-. B:s brevväxling i Osnabrück och Münster m.m., 1632-50.\n\n![text](385,513,831,573) Avl. till Riksarkivet."
+}

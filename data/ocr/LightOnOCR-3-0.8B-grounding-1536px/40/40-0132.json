@@ -1,0 +1,16 @@
+{
+ "id": "40-0132",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/132",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.02,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](24,248,624,316) Salomonis, Clavicula\n\n![text](27,362,944,427) Se: Clavicula Salomonis. X. 1013 a."
+}

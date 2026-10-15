@@ -1,0 +1,16 @@
+{
+ "id": "16-0314",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.43,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![title](50,84,224,143) Gräns\n\n![text](51,190,955,261) Vika, sjömil. Vattendrag som gräns. Väg som gräns.\n\n![text](51,311,512,374) Ahnlund, Nils, excerpter.\n\n![text](105,424,294,490) i: L 69:49"
+}

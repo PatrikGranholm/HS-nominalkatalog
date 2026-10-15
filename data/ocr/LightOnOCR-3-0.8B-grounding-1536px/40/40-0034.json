@@ -1,0 +1,16 @@
+{
+ "id": "40-0034",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/34",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.97,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](762,22,931,109) ^B. 716.\n\n![text](27,250,627,321) Sachsen-Spiegel\n\n![text](28,362,999,548) Sachsen-Spiegel. Lehnrecht. Fragment.- Landt- recht. 3. Fragment. 4 bl.+ 4 bl. Fol. Perg.omsl. från räenskaper i Kammarkollegium."
+}

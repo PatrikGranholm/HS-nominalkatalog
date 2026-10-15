@@ -1,0 +1,16 @@
+{
+ "id": "52-0412",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](805,11,968,106) $^x$A. 422.\n\n![text](22,242,398,317) Ödman, Samuel\n\n![text](22,362,999,486) Paraphras över epistl. i Nya testamentet. Avskr. 1809 av O. Winter. fol. 231 s.\n\n![text](698,814,869,887) 52 412"
+}

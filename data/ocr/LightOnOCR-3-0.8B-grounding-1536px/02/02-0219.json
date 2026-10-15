@@ -1,0 +1,16 @@
+{
+ "id": "02-0219",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/219",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.48,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](770,37,939,103) D.142 a.\n\n![text](35,210,595,274) Annerstedt, Claes\n\n![text](38,320,899,447) Föreläsningar över Gustaf Adolfs och Christinas historia ;\n\n![text](244,492,877,611) i: Nyström, J.F.. Anteckningar efter förel:r vid Upps.univ."
+}

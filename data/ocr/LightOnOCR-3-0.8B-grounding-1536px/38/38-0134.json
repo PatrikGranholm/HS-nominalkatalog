@@ -1,0 +1,16 @@
+{
+ "id": "38-0134",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.01,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](703,87,857,152) L 68:3-5\n\n![text](62,233,285,304) [Riksbanken]\n\n![text](60,416,988,536) Div. handlingar rör. Riksbanken. Tjänstekorrespondens undert. Rudolf Norberg."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0613",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/613",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.64,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,157,555,224) Cruus, Gustaf Jesper\n\n![text](39,264,937,334) Votum pro aeternitate Christinae.- Afskrift.\n\n![text](181,382,611,446) = Rålamb. 4:0, nr.34."
+}

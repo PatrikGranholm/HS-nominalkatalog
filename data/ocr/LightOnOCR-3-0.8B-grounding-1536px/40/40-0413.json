@@ -1,0 +1,16 @@
+{
+ "id": "40-0413",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/413",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](68,109,609,179) [S c h a l k, kand.]\n\n![text](66,219,979,284) Ahlstrand, Johan August (1822-1896) biblioteksman\n\n![text](66,339,920,399) Kvitto på prenumeration för kand. Schalk, 1851\n\n![text](124,458,420,513) i: Autografsaml."
+}

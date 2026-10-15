@@ -1,0 +1,16 @@
+{
+ "id": "05-0059",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/59",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.34,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](44,184,599,252) B i e l k e , Thure Gabriel\n\n![text](46,302,655,425) Verser till B-. i: Rålamb.s. Fol.158."
+}

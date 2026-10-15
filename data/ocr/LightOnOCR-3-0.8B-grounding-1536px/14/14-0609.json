@@ -1,0 +1,16 @@
+{
+ "id": "14-0609",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/609",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.49,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](100,148,885,266) F u n c k, Gustaf (1709-1774) dir. vid Garpenbergs kopparverk\n\n![text](103,318,367,382) Autograf, 1766\n\n![text](197,438,491,492) i: Autografsaml."
+}

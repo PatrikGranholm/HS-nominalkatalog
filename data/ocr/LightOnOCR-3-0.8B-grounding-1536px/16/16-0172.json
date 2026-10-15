@@ -1,0 +1,16 @@
+{
+ "id": "16-0172",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](814,25,963,94) B. 404.\n\n![text](48,162,642,224) G r i b n e r, Michael Henrik\n\n![text](47,272,944,451) Principiorum jurisprudentiae naturalis libri IV ... tr.1748. Interfol.ex.med ant. av N.R. Broocman. -"
+}

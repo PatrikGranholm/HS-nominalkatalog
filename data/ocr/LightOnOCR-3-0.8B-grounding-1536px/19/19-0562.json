@@ -1,0 +1,16 @@
+{
+ "id": "19-0562",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/562",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.31,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](705,29,837,109) I h 42\n\n![text](29,212,712,284) Hildebrand, [Bror] Albin\n\n![text](31,322,890,448) Dagbok, förd i Kiel 10/4 1876 – 25/3 1878. 1 bd. 8:o."
+}

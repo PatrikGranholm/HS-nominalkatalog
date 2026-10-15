@@ -1,0 +1,16 @@
+{
+ "id": "35-0458",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 8.12,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](25,31,999,103) 2. *D. 393,394 = D.16,395,396.\n\n![text](27,194,483,257) Petri, Laurentius\n\n![text](30,306,949,434) Sveriges rikes krönika. Skr. omkr. 1600. Fol. (Ex.5, Balbes ex).\n\n![text](30,427,992,606) Svea och Götha Crönika. Skr. omkr. 1600 af Petrus Petri Isopedius. 8:o. (D.16 = ex.6, Isopedii ex.)\n\n![text](30,590,999,718) Chronicon. Skr. 1606 af Laurentius Petri Gothus. 4:o (Ex. 7 Paulini Gothi ex.)\n\n![text](30,707,996,831) Extract aff then Suenska chronikön. Från början af 1600 t. Fol. (Ex.8 = ex. Lindegren)"
+}

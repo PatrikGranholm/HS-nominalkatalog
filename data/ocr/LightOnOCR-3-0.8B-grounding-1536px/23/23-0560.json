@@ -1,0 +1,16 @@
+{
+ "id": "23-0560",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/560",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.3,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](759,13,953,86) i: Vt.128\n\n![text](24,182,625,254) Klockhoff, Margareta\n\n![text](26,303,457,374) Vid hennes graf 1733."
+}

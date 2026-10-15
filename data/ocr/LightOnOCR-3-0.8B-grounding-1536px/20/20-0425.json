@@ -1,0 +1,16 @@
+{
+ "id": "20-0425",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/425",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](162,197,999,269) Husby-Opunda (Huseby) socken, Södermålän.\n\n![text](162,310,533,379) F.h.6. avd.36,106.\n\n![text](162,426,451,494) F.1.5:5 bl.13."
+}

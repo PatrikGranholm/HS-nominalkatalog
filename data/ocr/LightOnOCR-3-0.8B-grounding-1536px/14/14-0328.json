@@ -1,0 +1,16 @@
+{
+ "id": "14-0328",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](779,27,987,98) i: Vt.128.\n\n![text](44,187,562,261) F r i e t z c k y , Claes\n\n![text](45,303,946,374) Se: Fersen, Ulla, Verser till henne. Egenh."
+}

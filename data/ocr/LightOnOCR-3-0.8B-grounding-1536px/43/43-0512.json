@@ -1,0 +1,16 @@
+{
+ "id": "43-0512",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](25,242,524,321) [S t a e l , Madame de]\n\n![text](26,362,968,484) Ett brev från drottning Hedvig Elisabeth Charlotta till Madame de Stael.\n\n![text](231,534,984,600) i: Autogr.Kungl. Hedv.Elis.Charlotta.\n\n![text](714,794,887,876) LLG Eb"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0401",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](44,229,318,294) Belials\n\n![text](47,340,598,405) träta med Christo, på rijm.\n\n![text](166,394,909,522) i: Holofernis och Juditz historia på rijm. - 4:0. F.b.7."
+}

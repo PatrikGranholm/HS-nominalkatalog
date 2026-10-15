@@ -1,0 +1,16 @@
+{
+ "id": "22-0117",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/117",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](166,212,716,274) Järfälla socken, Sthlms län.\n\n![text](164,322,534,392) F.h.3. bl.286-291."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0423",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/423",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.83,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](818,24,951,102) X. 29.\n\n![text](26,252,464,322) Martini, Olaus\n\n![text](28,359,479,437) Läkarebok. 1 vol. 8:o."
+}

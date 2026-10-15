@@ -1,0 +1,16 @@
+{
+ "id": "18-0179",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/179",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.57,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](114,118,644,181) Hammarskjöld, Dag\n\n![text](116,234,235,292) Papper\n\n![text](172,348,916,402) Se provisorisk förteckn. i huvudrealkat.\n\n![text](600,451,879,684) [L] Stockholmskäll. & Göteborgskäll.\n\n![image](468,792,539,946) stamp with black circle and vertical white line"
+}

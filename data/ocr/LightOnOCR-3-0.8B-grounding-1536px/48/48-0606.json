@@ -1,0 +1,16 @@
+{
+ "id": "48-0606",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.25,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](694,23,944,106) i: V.o. 49.\n\n![title](20,242,298,314) Upsala\n\n![text](24,362,471,422) Vetenskaps-societeten.\n\n![text](20,418,999,717) Schröder, Johan Henrik, Kongl. Vetenskaps-societeten i Upsala, dess stiftelse, utbildning och verksamhet. Berättelse uppläst i allmän sammankomst den 16 nov. 1844. 1 vol., 4:o. Rödt pappbd., Kungl. namnchiffer C.\n\n![text](709,797,883,876) 509 87"
+}

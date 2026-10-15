@@ -1,0 +1,16 @@
+{
+ "id": "14-0198",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/198",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](53,48,833,127) [F r e d r i k II (1857-1928) storhertig]\n\n![text](55,174,517,237) Ahnlund, Nils, excerpter.\n\n![text](111,287,318,351) i: L 69:115"
+}

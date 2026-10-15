@@ -1,0 +1,16 @@
+{
+ "id": "18-0503",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/503",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.8,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](37,196,898,321) Hazelius, Johan August (1797–1871) general.\n\n![text](38,356,859,536) Bref till C.A.Ipson ang. Natt och Dag .- = Engestr. Osign.18."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0419",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/419",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](42,111,855,181) [L i n d e s t r ö m, Nils Peter, med.stud.]\n\n![text](40,227,927,340) Boethius, Jacob Edvard (1789-1849) prof. i jur., universitetsrektor\n\n![text](40,401,875,515) Anhållan om resepass för med.stud. Nils Peter Lindeström 1833\n\n![text](97,576,392,630) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "31-0610",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/610",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](798,29,948,111) Vp. 33.\n\n![text](25,246,806,314) Molière, Jean Baptiste Poquelin\n\n![text](27,362,903,482) Amphitryon. Comedie i tre acter med prolog. Afskr. från c. 1800. Fol. 104 s."
+}

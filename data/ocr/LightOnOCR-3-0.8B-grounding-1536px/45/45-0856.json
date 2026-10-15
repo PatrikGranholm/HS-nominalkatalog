@@ -1,0 +1,16 @@
+{
+ "id": "45-0856",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/856",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,242,481,312) Sundholm, Olof\n\n![text](26,354,999,543) Se: Tidgren, G.: Westergothlands historia. 1787. Interfol. ex. med anteckn. af O- S-. 1 vol. 8:o. M. 97.\n\n![text](705,800,875,875) 858 57"
+}

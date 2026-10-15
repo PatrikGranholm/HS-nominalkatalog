@@ -1,0 +1,16 @@
+{
+ "id": "06-1031",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/1031",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](744,27,931,96) Vf. 56 a.\n\n![text](46,180,585,251) Bäckström, Edvard\n\n![text](46,294,966,486) Arbeten i egenh. hs (Dagvard Frey, De förtryckta, Fången på Kallö, tre lyriska dikter, Bönhörelse, Syrener, Till C.Snoilsky')."
+}

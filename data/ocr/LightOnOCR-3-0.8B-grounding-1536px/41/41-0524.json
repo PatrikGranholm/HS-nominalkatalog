@@ -1,0 +1,16 @@
+{
+ "id": "41-0524",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/524",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.91,
+ "image_size": [
+  1536,
+  917
+ ],
+ "text": "![header](752,77,903,145) L 93:1:1\n\n![text](87,187,811,314) [ S e r g e l, Johan Tobias (1740-1814) bildhuggare]\n\n![text](88,364,926,486) Skrivelse från hertig Carl till statskontoret ang. Gustaf Adolfs staty, 1792. Avskrift."
+}

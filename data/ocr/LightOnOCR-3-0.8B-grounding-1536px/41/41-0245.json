@@ -1,0 +1,16 @@
+{
+ "id": "41-0245",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/245",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![title](25,251,427,318) Schubart, G\n\n![text](27,367,999,546) Collegium de notitia librorum.- Isagoge in rem litterariam ad optimarum scientiarum subsidia, virosque de illis optime meritos perducens. 4:0.\n\n![text](211,587,598,661) Engestr. C.IV.1.28."
+}

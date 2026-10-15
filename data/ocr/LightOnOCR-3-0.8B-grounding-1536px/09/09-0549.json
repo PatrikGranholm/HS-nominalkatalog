@@ -1,0 +1,16 @@
+{
+ "id": "09-0549",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/549",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](555,25,888,103) i: V.s. 142:2:51\n\n![text](24,218,662,297) De Frietzsky, Claes\n\n![text](22,335,946,475) \"Dock alt mitt hopp ej uteblifver, En rättvis himmel gynnar än ...\" [Inc.] 1789."
+}

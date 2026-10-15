@@ -1,0 +1,16 @@
+{
+ "id": "42-0007",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](27,77,877,157) [S i c r e, André ( -1733) överstelöjtnant]\n\n![text](27,197,488,262) Ahnlund, Nils, excerpter.\n\n![text](80,309,288,374) i: L 69:149"
+}

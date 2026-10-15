@@ -1,0 +1,16 @@
+{
+ "id": "15-0120",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](592,50,896,119) Vp 11d:1991/92:5\n\n![text](38,133,762,200) Garpe, Margareta (1944- ) förf.\n\n![text](38,248,481,309) ALLA DAGAR, ALLA NÄTTER.\n\n![text](36,417,892,484) Päshäfte Dramaten spelåret 1991/92. [Duplic.]"
+}

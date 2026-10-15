@@ -1,0 +1,16 @@
+{
+ "id": "20-0392",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/392",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.56,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](42,244,694,319) [Hummerhjel m, släkten]\n\n![text](40,364,919,486) Se: Hummerhjel m, K., Utdrag ur anteckningar om släkten Hummerhjel m.\n\n![text](831,509,975,576) R.47:7."
+}

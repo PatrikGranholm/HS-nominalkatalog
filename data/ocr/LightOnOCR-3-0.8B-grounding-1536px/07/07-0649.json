@@ -1,0 +1,16 @@
+{
+ "id": "07-0649",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/649",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](675,16,907,90) i: Vt.128:1\n\n![text](48,176,603,252) [C e l s i u s , Olof d.y.]\n\n![text](46,292,675,365) Verser öfver C- . - Fol. 4:o."
+}

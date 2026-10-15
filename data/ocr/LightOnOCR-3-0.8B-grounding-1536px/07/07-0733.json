@@ -1,0 +1,16 @@
+{
+ "id": "07-0733",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/733",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](830,39,961,111) X. 74.\n\n![text](38,166,394,239) Chirurgia\n\n![text](37,281,981,467) Collegium in Chirurgia et Materia Medica. Föreläsn.-anteckningar från slutet af 1700-talet.- 4:0."
+}

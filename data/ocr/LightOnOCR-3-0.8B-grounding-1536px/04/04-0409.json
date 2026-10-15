@@ -1,0 +1,16 @@
+{
+ "id": "04-0409",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/409",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.89,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](38,195,818,261) Bernhard av Clairvaux\n\n![text](40,311,811,372) Om ödmukhet, lydnad, bön och vaka m.m.\n\n![text](181,369,770,431) i: Klosterläsning, 3, bl. 21-37.\n\n![text](483,427,590,486) A. 27."
+}

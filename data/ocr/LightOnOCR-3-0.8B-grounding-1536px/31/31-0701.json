@@ -1,0 +1,16 @@
+{
+ "id": "31-0701",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](746,27,884,101) 1988/13\n\n![text](27,121,963,357) Morales, Olallo Juan Magnus (1874–1957) tonsättare, sekr. i Mus. Akad., prof. Samling. Musikalier, handskrivet material, tryck, brev (katalogiserade) m.m.\n\n![text](268,404,631,475) Se förteckning [L] [s]\n\n![text](509,500,644,555) Morales"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "06-0258",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/258",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.09,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,114,857,175) B r e d a, Lucas von (1726-1799) dispaschör\n\n![text](56,226,857,284) Kontrakt med boktryckaren Lars Salvius 1760\n\n![text](114,346,411,399) i: Autografaml."
+}

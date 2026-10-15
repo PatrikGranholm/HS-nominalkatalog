@@ -1,0 +1,16 @@
+{
+ "id": "10-0263",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/263",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](31,84,502,147) D r o t t n i n g m a r k\n\n![text](34,198,496,260) Ahnlund, Nils, excerpter.\n\n![text](88,309,278,375) i: L 69:39"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0196",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.6,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](40,167,616,247) [ Björnberg , Carl ]\n\n![text](38,281,938,357) Se: [Biörnberg]: Förbättr. af sköldebrefvet."
+}

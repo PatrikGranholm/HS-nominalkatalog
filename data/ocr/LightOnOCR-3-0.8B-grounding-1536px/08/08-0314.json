@@ -1,0 +1,16 @@
+{
+ "id": "08-0314",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/314",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](875,18,986,94) 0. 2.\n\n![text](40,135,599,199) C o n s t i t u t i o n e s\n\n![text](40,247,966,368) Academiae Upsaliensis. Afskr. från slutet af 1600-talet."
+}

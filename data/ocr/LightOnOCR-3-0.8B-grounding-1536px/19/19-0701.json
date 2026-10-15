@@ -1,0 +1,16 @@
+{
+ "id": "19-0701",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/701",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](40,170,375,237) H j ä r n e , U\n\n![text](40,279,922,403) Bergslyckta eller kort beskrifning om bergwerk.-\n\n![text](122,394,962,524) Smnb.m.:Celsius,0.: Historia foederum inter Svecos,... = * D. 322."
+}

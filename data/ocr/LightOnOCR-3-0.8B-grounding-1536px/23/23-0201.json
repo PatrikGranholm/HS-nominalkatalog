@@ -1,0 +1,16 @@
+{
+ "id": "23-0201",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](38,120,633,196) [K e l l m a n, Samuel, musiker]\n\n![text](37,235,871,357) Crusell, Bernhard (Berndt) Henric (1775-1838) klarinettist, tonsättare\n\n![text](37,411,850,474) Boendeintyg för musikern Samuel Kellman 1831\n\n![text](91,527,388,583) i: Autografaml."
+}

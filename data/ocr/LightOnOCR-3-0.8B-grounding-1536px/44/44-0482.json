@@ -1,0 +1,16 @@
+{
+ "id": "44-0482",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/482",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.53,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](822,31,953,103) M. 51.\n\n![text](29,253,385,314) Stockholm\n\n![text](28,364,975,544) Kungsholmen: Glasfabriken. Handlingar rörande glasfabriken å Kungsholmen i Stockholm 1676 - 1798. Fol.\n\n![text](701,800,874,874) 64b bb"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "10-0187",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.28,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](39,142,952,210) Drachmann, Holger (1846-1908) da. diktare\n\n![text](41,284,654,351) Stockholm 22 oktober 1906. [Dikt]\n\n![text](150,431,929,553) i: Ep. H 23 (Bil. till brev från Holger D. till Verner v. Heidenstam)"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "42-0439",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/439",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.19,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](164,258,292,324) Skara.\n\n![text](162,369,612,447) F.h.9. avd.[II]:77-83."
+}

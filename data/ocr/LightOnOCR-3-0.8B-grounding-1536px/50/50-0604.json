@@ -1,0 +1,16 @@
+{
+ "id": "50-0604",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](22,242,175,311) Wien\n\n![text](24,348,990,484) Se: Engeström, L.v., Åminnelse av Österrike... 1787. S. 91.\n\n![text](698,803,872,883) 709 05"
+}

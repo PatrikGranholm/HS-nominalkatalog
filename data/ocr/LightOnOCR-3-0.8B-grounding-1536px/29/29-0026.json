@@ -1,0 +1,16 @@
+{
+ "id": "29-0026",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.28,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](714,22,940,96) i: Vt. 128.\n\n![text](14,227,812,424) [L i u n g g r e n , Jonas, ] Kamrer Vid hans graf 1768."
+}

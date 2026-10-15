@@ -1,0 +1,16 @@
+{
+ "id": "03-0180",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/180",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](48,114,940,220) B a r c k, Nils Anton (1789–1856) major, hovmar-skalk\n\n![text](49,312,808,370) Lokal beskrivning över byn Pattensen 1805\n\n![text](107,431,401,482) i: Autografsaml."
+}

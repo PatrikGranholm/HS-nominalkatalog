@@ -1,0 +1,16 @@
+{
+ "id": "45-0173",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](661,50,953,107) L 178:24:28-29\n\n![text](109,159,725,221) Strindberg, August (1849-1912)\n\n![text](108,272,925,388) EIT DRAUMSPEL. Omsett av Halldis Moren Vesaas. scenbearb.: Olof Molander. 1964.\n\n![text](112,501,456,563) (Duplic. pjäsex.)\n\n![text](707,808,877,883) 45 171"
+}

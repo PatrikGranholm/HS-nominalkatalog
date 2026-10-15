@@ -1,0 +1,16 @@
+{
+ "id": "24-0407",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.91,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](24,251,664,316) Kristina, sv. drottning\n\n![text](25,364,999,428) Lettera della Regina di Suedia al Re di Polonia.\n\n![text](188,475,759,544) Engestr. B.I.1.1. (N:o 122)."
+}

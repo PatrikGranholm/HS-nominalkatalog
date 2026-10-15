@@ -1,0 +1,16 @@
+{
+ "id": "20-0441",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.95,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,172,353,239) Huskurer\n\n![text](39,280,938,409) Se: Bergström, J.E., Hus-medicin ... 1858. X. 120."
+}

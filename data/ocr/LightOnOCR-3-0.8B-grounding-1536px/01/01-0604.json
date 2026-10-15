@@ -1,0 +1,16 @@
+{
+ "id": "01-0604",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/604",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.73,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](39,113,484,181) [A l l e x i s, musiker]\n\n![text](37,224,925,340) Borgensierna, Carl (1755-1816) generaladjutant, ståthållare\n\n![text](38,396,962,574) Anhållan om resepass för musikanterna vid K. Livgrenadier regementet Spetts, Ahlstedt, Sätterberg, Sjöholm och Allexis 1793\n\n![text](96,633,391,687) i: Autografsaml.\n\n![image](464,811,537,933) black circular stamp with vertical white line"
+}

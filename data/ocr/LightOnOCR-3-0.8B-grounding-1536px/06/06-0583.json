@@ -1,0 +1,16 @@
+{
+ "id": "06-0583",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/583",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.63,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](751,46,940,119) * B. 745.\n\n![text](40,169,618,234) B r o m a n , Fredrik Conrad\n\n![text](42,281,945,407) Om de fordna adeliga värdigheter. Saml. och kone. Fol."
+}

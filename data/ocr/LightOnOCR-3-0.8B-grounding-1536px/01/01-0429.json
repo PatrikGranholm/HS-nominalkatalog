@@ -1,0 +1,16 @@
+{
+ "id": "01-0429",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/429",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](781,69,948,140) i: I.19.\n\n![text](50,242,504,309) Ahlbom, kamrer\n\n![text](50,354,539,421) Tal öfver A-. 10/9 1851.\n\n![text](214,414,968,482) i: Ekström, K.P.: Minnesord.... 4:0."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "26-0100",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.92,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](719,35,906,106) Ep. L. 7.\n\n![text](25,193,687,263) Lagergren, Johan Edvard\n\n![text](25,324,994,744) Antikvarisk brevsamling eller brev till min far och mig ang. Smålands historia och antikviter ter jämte mina egna brev i samma ämnen saml. och förf. s. 317-333: Utkast till rättelser ... vid de uti Bautil upptagne småländske runstenars lokal m.m. s. 338-368: Collegium ... om göther- nas bokstäver ... 1814. 1 vol. 4:0."
+}

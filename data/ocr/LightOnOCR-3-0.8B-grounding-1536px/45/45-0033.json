@@ -1,0 +1,16 @@
+{
+ "id": "45-0033",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/33",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](818,18,968,102) Vt. 65.\n\n![text](25,247,527,316) S t r a n g h , C R\n\n![text](27,361,999,484) Sorgetanckar öfwer den stormägtigste Konung Adolph Friedrichs död ... den 12 Februari [1771]\n\n![text](707,801,877,875) 280 Sb"
+}

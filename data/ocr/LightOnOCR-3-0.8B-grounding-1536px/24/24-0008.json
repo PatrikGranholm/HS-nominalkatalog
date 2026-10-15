@@ -1,0 +1,16 @@
+{
+ "id": "24-0008",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/8",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.68,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![header](780,15,894,101) B. 568\n\n![text](25,187,584,267) Knoop, Abraham Månsson\n\n![text](27,309,992,489) Eskellztuna handtwarkerijns och stadzens privilegier...ifrån anno 1654(-1663,1688). Colligerat af A-M-K- Orig. 59 sid."
+}

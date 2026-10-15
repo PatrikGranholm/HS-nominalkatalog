@@ -1,0 +1,16 @@
+{
+ "id": "21-0459",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/459",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](37,199,653,267) Johannes Chrysostomus\n\n![text](37,313,407,381) Vita.- = A. 224.\n\n![text](42,399,548,466) (Sparfwenfeldt nr.22.) -"
+}

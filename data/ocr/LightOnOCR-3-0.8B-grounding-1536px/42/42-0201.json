@@ -1,0 +1,16 @@
+{
+ "id": "42-0201",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/201",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](794,33,946,116) B. 578.\n\n![text](26,255,514,318) S i v e r s , Henr. Jac.\n\n![text](26,370,999,667) Stockholms privilegier och documenter, på hög- wälborne herr grefwens och general- adjoutanten Adam Horns ... befalning ... samlade och i ord- ning satte af Henr. Jac. Sivers, Kongl. hovpred. och P. i Tryserum och H? 1746.\n\n![text](412,690,616,783) H Hannäs"
+}

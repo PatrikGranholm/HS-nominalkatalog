@@ -1,0 +1,16 @@
+{
+ "id": "42-0171",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/171",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.97,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![header](772,23,944,99) $\\times$ D. 532.\n\n![text](31,249,562,311) Simonsson, Anders\n\n![text](29,362,988,541) Berättelse om Grefwarne Swante, Nils och Erik Stures, Abraham Stenbocks, Ifwar Ifvarssons och Dionysii Beurei mord i Upsala."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "51-0410",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](158,229,711,301) Vårkumla socken, Skarab.län.\n\n![text](158,344,568,411) F.h.9. avd. [II]:60.\n\n![text](700,804,872,877) 51 409"
+}

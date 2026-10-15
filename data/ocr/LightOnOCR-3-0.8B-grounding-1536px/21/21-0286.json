@@ -1,0 +1,16 @@
+{
+ "id": "21-0286",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](696,37,869,102) I j 12:33\n\n![text](86,177,864,297) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](89,354,908,471) \"Lavaters bref - egen våda\", dat. Skokloster 13 dec. 1832. 4 s."
+}

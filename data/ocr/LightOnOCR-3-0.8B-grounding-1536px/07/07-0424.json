@@ -1,0 +1,16 @@
+{
+ "id": "07-0424",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/424",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![title](35,156,472,224) Cedercreutz\n\n![text](35,252,996,392) Berättelse om sista fredskongressen i Åbo 1743. - Afskrift.\n\n![text](220,425,690,493) = Rålamb. Fol., nr.153."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "28-0100",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](779,19,948,99) Vp. 225.\n\n![text](27,244,668,316) L i e d e n b e r g , I P\n\n![text](30,369,992,556) Slottet Nya Montenero eller Den vidt beryktade kappsäcken. Svenskt original. Comedie i tre ac- ter. 4:0. 52 s."
+}

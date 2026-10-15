@@ -1,0 +1,16 @@
+{
+ "id": "05-0256",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/256",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](770,14,880,90) U. 6.\n\n![text](42,176,679,248) Björnstierna, Johan\n\n![text](41,292,918,474) Förteckning på en samling chartor i kopparstick, som föreställa grundritningar av Stockholms stad. - 1 Vol. Fol."
+}

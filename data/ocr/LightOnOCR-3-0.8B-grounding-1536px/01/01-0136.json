@@ -1,0 +1,16 @@
+{
+ "id": "01-0136",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/136",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.27,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](744,22,900,98) I a l a\n\n![text](34,127,935,209) A d e l s w ä r d, Erik Reinhold (1778–1840)\n\n![text](35,239,910,317) Almanacksanteekningar 1796–1800, 1803–1808."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0272",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/272",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](833,39,944,111) N. 3.\n\n![text](44,150,537,214) Columbus, Samuel\n\n![text](42,265,918,384) En svensk Orde-Skötsel angående Bokstäfwer, Ord, ok Ordesätt."
+}

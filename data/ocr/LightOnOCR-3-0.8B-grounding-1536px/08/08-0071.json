@@ -1,0 +1,16 @@
+{
+ "id": "08-0071",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/71",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](59,112,951,270) C l e r c k, Hans H:son (1639-1711) amiralitetsråd, landshövding, pres. i Göta hovrätt\n\n![text](57,333,616,394) Resepass för Pähr Hansson 1709\n\n![text](114,450,411,506) i: Autografaml."
+}

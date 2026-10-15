@@ -1,0 +1,16 @@
+{
+ "id": "26-0025",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/25",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](722,122,951,185) Ep. L 43:1-3\n\n![text](111,206,971,272) Lagbergska brevsamlingen\n\n![text](113,324,988,503) 296 st. brev, 1817-27, till och från Johan Olof Lagberg och Sofia Lagberg, f. Thyselius, samt övriga familjemedl. [Se förteckn. i realkat.]"
+}

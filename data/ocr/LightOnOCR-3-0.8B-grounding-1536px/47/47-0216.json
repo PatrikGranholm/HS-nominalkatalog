@@ -1,0 +1,16 @@
+{
+ "id": "47-0216",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/216",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,247,498,311) Tessin, Nicodemus\n\n![text](25,357,964,483) Se: Rydelius, M., Exequiale Monumentum ... Vö. 29.\n\n![text](700,804,872,881) 47 215"
+}

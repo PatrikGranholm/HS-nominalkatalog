@@ -1,0 +1,16 @@
+{
+ "id": "36-0305",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/305",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](703,25,951,96) x. 705: 1-2.\n\n![text](27,245,546,310) Polhem, Christopher\n\n![text](28,362,948,481) Matematiska uppsatser, fragmenter och utkast. I-II. Egenhändigt."
+}

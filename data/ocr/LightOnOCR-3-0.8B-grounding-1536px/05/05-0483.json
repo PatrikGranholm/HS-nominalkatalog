@@ -1,0 +1,16 @@
+{
+ "id": "05-0483",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/483",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.26,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](0,106,470,272) +[Boëthius, J]\n\n![text](40,270,964,404) Se: Troilius, O.: Brev till O. och S. Troilius ... 1681-1714.- = Ep.T. 17."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "14-0591",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/591",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](60,142,838,277) Funck, Fredrik Alexander (1816-1874) kabinettskammarherre, politiker\n\n![text](59,304,998,545) Handlingar rörande Östgöta hypoteksförening m.m. Promemorior och utlåtanden av F.A. Funck (koncept). Betänkande rörande pastoraliernas utgörande i Drothems socken.\n\n![text](112,596,248,661) L 70:44"
+}

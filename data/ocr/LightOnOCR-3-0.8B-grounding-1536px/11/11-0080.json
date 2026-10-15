@@ -1,0 +1,16 @@
+{
+ "id": "11-0080",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](36,135,796,209) [E d é n, Nils (1871-1945) statsminister]\n\n![text](35,316,554,379) Hagen, Ellen, Tal till N. E.\n\n![text](164,491,337,552) i: L 87:8"
+}

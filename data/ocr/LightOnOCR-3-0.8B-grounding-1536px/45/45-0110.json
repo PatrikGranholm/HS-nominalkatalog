@@ -1,0 +1,16 @@
+{
+ "id": "45-0110",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](29,170,770,247) Strindberg, [Johan] August\n\n![text](29,317,988,393) Brända Tomten. Kammarspel, Opus 2. 1 vol., fol.\n\n![text](109,434,964,510) Se Strindberg och Intima Teatern. T. 36:10\n\n![text](696,804,868,891) 601 57"
+}

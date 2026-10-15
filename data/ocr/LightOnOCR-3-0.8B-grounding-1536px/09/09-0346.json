@@ -1,0 +1,16 @@
+{
+ "id": "09-0346",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/346",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](46,163,422,232) Dalius, Sven\n\n![text](48,281,277,340) Hans lefnad\n\n![text](129,337,942,461) i: Bjurbäck.: Biographier etc.1, sid.43. = I. 6."
+}

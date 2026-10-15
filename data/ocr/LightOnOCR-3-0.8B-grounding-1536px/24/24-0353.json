@@ -1,0 +1,16 @@
+{
+ "id": "24-0353",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/353",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.09,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](32,107,389,169) Kriegsbefall\n\n![text](33,222,494,286) Ahnlund, Nils, excerpter.\n\n![text](88,336,275,399) i: L 69:41"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "03-0190",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/190",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.42,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](46,207,844,289) [ B a c k h u s e n , Oluf Didriksson ]\n\n![text](44,327,922,407) Se:Kotošichin,J.A., Några ryska ceremonier.\n\n![text](209,444,699,512) = Rålamb. s. Fol. nr.68."
+}

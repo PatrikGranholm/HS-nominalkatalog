@@ -1,0 +1,16 @@
+{
+ "id": "01-0129",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](27,232,670,306) Adelsprivilegier\n\n![text](28,347,977,469) Adelens i Swerige priuilegier gifne aff konung Johan then tridie, anno 1569 ... Fol.\n\n![text](151,517,703,584) Engestr. B.III.1.5. (nr 2)."
+}

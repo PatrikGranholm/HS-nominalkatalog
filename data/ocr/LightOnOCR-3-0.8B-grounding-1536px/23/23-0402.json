@@ -1,0 +1,16 @@
+{
+ "id": "23-0402",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/402",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,139,612,207) [Kiär, Jonas, da. betjänt]\n\n![text](36,248,930,316) Faxell, Bengt (1711-1787) regeringsråd, minister\n\n![text](37,366,910,483) Anhållan om resepass för danske betjänten Jonas Kiär, 1764\n\n![text](92,542,392,601) i: Autografsaml.\n\n![image](466,809,538,936) black circular stamp with vertical white line"
+}

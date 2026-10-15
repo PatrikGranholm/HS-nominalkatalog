@@ -1,0 +1,16 @@
+{
+ "id": "04-0354",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/354",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](53,111,949,222) Bergström, Richard (1828-1893) bibliotekarie, folklorist\n\n![text](53,281,893,399) Kvitto på pengar emottagna av pastor Bernhard Wadström 1874\n\n![text](113,458,409,512) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "07-0631",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/631",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.95,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](52,112,931,176) C e l s i n g, Ulrik (1731-1805) envoyé, konsul\n\n![text](51,227,966,400) Anhållan om resepass för sekr. Tomas Leopold Schindler, legationspred. Adolph Fredric Sturzenbecker och livdrabanten Lars Gustaf Celsing 1780\n\n![text](109,457,407,511) i: Autografsaml."
+}

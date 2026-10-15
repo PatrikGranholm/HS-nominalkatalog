@@ -1,0 +1,16 @@
+{
+ "id": "42-0015",
+ "canvas": "https://digitalt.kb.se/dark-17826644/canvas/15",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.75,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](94,133,833,202) [S i d o w e n, Anna Lovisa, informator]\n\n![text](91,249,943,362) Alstrin, Carl (1686-1750) med.dr., livmedikus, assessor\n\n![text](92,424,946,484) Intyg för informator Anna Lovisa Sidowen, 1733\n\n![text](148,541,443,594) i: Autografsaml."
+}

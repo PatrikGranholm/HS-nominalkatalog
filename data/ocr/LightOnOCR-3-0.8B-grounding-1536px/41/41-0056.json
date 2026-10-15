@@ -1,0 +1,16 @@
+{
+ "id": "41-0056",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/56",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](27,250,583,313) Schmedeman, Johan\n\n![text](27,362,968,481) Drottning Ulrica Eleonora konungsliga härkomst ... Renskrift.\n\n![text](251,527,638,596) Rålamb. 4:o. N:o 1."
+}

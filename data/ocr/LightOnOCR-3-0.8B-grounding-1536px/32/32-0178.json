@@ -1,0 +1,16 @@
+{
+ "id": "32-0178",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](724,31,950,103) i: M. 37:1.\n\n![title](25,248,301,312) Mälaren\n\n![text](27,360,988,483) Kårt beskrifning öfwer Mälarn, ingivven uti Landtmätericontoret anno 1708. Afskr. 4:0.3 bl."
+}

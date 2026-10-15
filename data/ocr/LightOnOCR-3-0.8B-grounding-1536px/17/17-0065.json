@@ -1,0 +1,16 @@
+{
+ "id": "17-0065",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/65",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.52,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](781,31,987,101) i: Vt.128.\n\n![text](48,148,684,218) G y l l e n h a a l , Henriette\n\n![text](50,266,724,329) Verser till henne af Carlström. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "30-0121",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](45,154,937,263) M a l m b e r g, Bertil Frans Harald (1889-1958) förf.\n\n![text](46,318,919,501) Porträttet. (Parafras av Gogols novell.) Radio-teatern. Sändningsversion januari 1956. 58 s. [Duplic.]\n\n![text](98,552,271,616) L 74:15:6"
+}

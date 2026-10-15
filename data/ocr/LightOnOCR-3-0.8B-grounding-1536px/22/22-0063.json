@@ -1,0 +1,16 @@
+{
+ "id": "22-0063",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/63",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](731,29,919,103) * D. 674.\n\n![text](44,177,439,240) Juncker Pär\n\n![text](42,290,944,585) eller Samtaal emellan juncker Pär, mäster Hans, Nils Andersson, Borgare, och Jon i Berga Danneman hållen i Thomasmesso marknadh i Linköping anno 1650. - Afskrift från slutet af 1600-talet."
+}

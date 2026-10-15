@@ -1,0 +1,16 @@
+{
+ "id": "52-0410",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/410",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](781,12,946,99) $\\mathcal{A}. 752.$\n\n![text](24,236,601,309) Ödmann, Samuel Lorentz\n\n![text](25,354,927,479) Det goda modershjärtat, i naturens känsla, i religionens kall. 4:o. 8 bl. kart.\n\n![text](701,811,872,884) 52 470"
+}

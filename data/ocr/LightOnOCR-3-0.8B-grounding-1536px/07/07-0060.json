@@ -1,0 +1,16 @@
+{
+ "id": "07-0060",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.3,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](42,171,398,239) Cameralia\n\n![text](40,282,959,587) Köpegods-Uträkning å 3 pr, å 4 1/2 pr, å 9 proc. - Huru contributioner af Förpantingar äro utgågne ifrån 1653-1729. - Huru contributioner af Löner hafva utgågit 1700-1730. - 4:0.\n\n![text](161,594,633,657) = Engestr. C.XVII.1.14."
+}

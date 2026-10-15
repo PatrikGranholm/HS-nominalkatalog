@@ -1,0 +1,16 @@
+{
+ "id": "03-0286",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/286",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](42,112,561,181) [B a t t r a m, Greta Elis.]\n\n![text](40,221,894,342) Brenner, Sophia Elisabeth f. Weber (1659-1730) förf:a\n\n![text](40,396,916,570) Reseintyg för fru B. Barckman, hennes dotter Susanna Detloffsdotter samt fosterdottern Greta Elis. Battram 1722\n\n![text](98,630,394,686) i: Autografsaml.\n\n![image](463,809,535,933) circular hole with vertical black stripe"
+}

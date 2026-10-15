@@ -1,0 +1,16 @@
+{
+ "id": "40-0400",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](796,17,944,96) A. 779.\n\n![text](26,244,519,307) S c h a c h t , Valentin\n\n![text](24,350,948,481) Val. Schachtii Explicatio apocalyps. divi Johannis. 1 vol. 4:0."
+}

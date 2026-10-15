@@ -1,0 +1,16 @@
+{
+ "id": "37-0389",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/389",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](627,51,907,130) Huseby 14 [A]\n\n![text](118,177,777,284) Regula et constitutiones fratrum minorum\n\n![text](118,346,715,406) Limbourg, Belgien, 1300-talet\n\n![image](452,835,524,950) black circular stamp with vertical white stripe"
+}

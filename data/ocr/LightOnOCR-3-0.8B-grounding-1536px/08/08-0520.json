@@ -1,0 +1,16 @@
+{
+ "id": "08-0520",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/520",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](688,10,937,79) i: V.s. 143.\n\n![text](35,204,529,270) Cronstedt, Carl\n\n![text](37,317,917,447) [Verser av C-.] Erotisk sång. Dedic. till G. H. Mellin. -"
+}

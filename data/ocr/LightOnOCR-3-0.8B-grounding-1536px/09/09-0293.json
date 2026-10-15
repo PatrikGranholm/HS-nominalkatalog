@@ -1,0 +1,16 @@
+{
+ "id": "09-0293",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/293",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.16,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](792,41,893,105) I 104\n\n![text](51,125,692,192) D a l i n, Olof von (1708-1763) (?)\n\n![text](51,242,947,537) Förteckningh på så många af Sweriges Rikes och Konungars Rådh, Som man i anledning af Gambla Chrönickor, Kong:le och Furstelige förlikningar, Föreningar, Försäkringar, Dagtingan, etc: Kunnat igenfinna ... [829-1734].1 vol. 4:o."
+}

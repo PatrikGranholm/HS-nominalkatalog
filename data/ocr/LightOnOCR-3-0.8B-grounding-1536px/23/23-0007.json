@@ -1,0 +1,16 @@
+{
+ "id": "23-0007",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](44,181,580,260) [ Karleby socken ]\n\n![text](44,298,948,427) Se: Ljunggren,Th.: Beskr. över Höta och Karleby socknar ... - = i: M. 98."
+}

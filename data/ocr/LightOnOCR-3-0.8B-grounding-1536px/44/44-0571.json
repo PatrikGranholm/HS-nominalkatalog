@@ -1,0 +1,16 @@
+{
+ "id": "44-0571",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/571",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](96,143,745,264) S t o l p e, Sven Johan (1905-1996) fil. dr, förf.\n\n![text](99,322,638,379) 1 manus: Diktaren Nils Bohman\n\n![text](208,434,376,493) i: R 58:1\n\n![page_number](698,804,868,884) 44 567"
+}

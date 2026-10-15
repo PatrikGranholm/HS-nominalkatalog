@@ -1,0 +1,16 @@
+{
+ "id": "14-0528",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/528",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.45,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](41,148,872,282) [F u n c k, Adelheid Elisabeth, f. von Bomin] (1718-1778)\n\n![text](38,323,981,402) Begravningsverser vid hennes jordfästning 1/6 1778.\n\n![text](92,438,301,502) L 70:52:2:5"
+}

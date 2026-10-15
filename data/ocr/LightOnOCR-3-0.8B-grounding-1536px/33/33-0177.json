@@ -1,0 +1,16 @@
+{
+ "id": "33-0177",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/177",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.7,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,27,930,101) A. 14 f.\n\n![text](31,248,670,312) Nordenskiöld, Codex\n\n![text](30,357,968,547) Fotostatkopia av Fol. 73$^r$ - 90$^v$, innehållande Summarium processus canonisationis B.Brigitta. 8:o, 1 vol., mod. ppbd, vit perg.-rygg."
+}

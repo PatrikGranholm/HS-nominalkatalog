@@ -1,0 +1,16 @@
+{
+ "id": "45-0040",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](570,19,894,87) Vp 11e:1986/87:15\n\n![text](70,136,466,197) S t r a u s s , Botho\n\n![text](70,248,647,309) PARKEN. Övers.: Monica Ohlsson.\n\n![text](70,362,999,488) Pjäshäfte Stockholms Stadsteater spelåret 1986/87. [Duplic.]\n\n![page_number](707,801,879,875) 680 57"
+}

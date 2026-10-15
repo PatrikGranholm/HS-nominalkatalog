@@ -1,0 +1,16 @@
+{
+ "id": "47-0666",
+ "canvas": "https://digitalt.kb.se/dark-17825461/canvas/666",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](153,254,726,322) Toresunds socken, Söderm.län.\n\n![text](151,362,522,440) F.h.6. avd.49,106.\n\n![text](151,481,318,551) F.1.9:2.\n\n![text](151,593,318,665) F.1.5:2.\n\n![page_number](707,801,879,877) 699 47"
+}

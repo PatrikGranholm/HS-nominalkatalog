@@ -1,0 +1,16 @@
+{
+ "id": "51-0100",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/100",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](16,33,256,103) 1700-1800-t.\n\n![header](796,27,942,98) Vs. 91.\n\n![text](25,253,290,314) \"Visbok\"\n\n![text](25,362,969,601) tillhörig Johan André. 1800. Afskrifter af poemer af olika författare från sl. af 1700- och börj. af 1800-talet. (Gjorda af en okunnig skrifvare.) 4:o. 58 s. Häftad.\n\n![footer](703,792,877,869) 660 LS"
+}

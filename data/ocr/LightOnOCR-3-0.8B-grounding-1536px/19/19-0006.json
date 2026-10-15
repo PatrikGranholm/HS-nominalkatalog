@@ -1,0 +1,16 @@
+{
+ "id": "19-0006",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/6",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,176,801,250) [ H e b b e , Signe Amanda Georgina ]\n\n![text](44,296,981,417) Se: Josephson, L.: Biografier öfver teaterfolk. = I. 43."
+}

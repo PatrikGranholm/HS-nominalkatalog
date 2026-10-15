@@ -1,0 +1,16 @@
+{
+ "id": "17-0366",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/366",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.12,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](775,24,966,102) * B. 443.\n\n![text](48,184,483,251) H a d o r p h , Johan\n\n![text](48,296,948,425) Utthog av riksens recesser ... Ett kort re- gister uppå stadgar ..."
+}

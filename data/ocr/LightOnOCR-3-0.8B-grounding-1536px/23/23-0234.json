@@ -1,0 +1,16 @@
+{
+ "id": "23-0234",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.05,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](25,224,705,292) Ketils saga hängs\n\n![text](27,339,800,466) Ketil Häng`s och Grim Luditkindz saga, ...  \nöfvers. af Nils Hufvedson Dal 1716.\n\n![text](148,512,477,583) Rålamb. Fol. 97."
+}

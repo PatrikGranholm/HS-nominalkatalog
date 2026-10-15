@@ -1,0 +1,16 @@
+{
+ "id": "06-0885",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/885",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](757,33,907,107) F.a. 8.\n\n![text](44,151,622,230) B ureus , Johannes Thome\n\n![text](44,264,886,464) Discursus Meta-logicus ex schola Danielis 1629-1640. Af kabbalistiskt innehåll. - Orig. 8:o. (Ant.Ark.)"
+}

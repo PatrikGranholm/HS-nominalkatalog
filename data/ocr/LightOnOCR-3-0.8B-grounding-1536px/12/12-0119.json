@@ -1,0 +1,16 @@
+{
+ "id": "12-0119",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/119",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.63,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](772,51,920,122) U. 307.\n\n![text](40,163,390,227) Elzevier.\n\n![text](40,279,981,403) Les Elzevier de la bibliotheque Ch.Hammer, suivant l'ordre chez Willems. - Fol. 1 Vol."
+}

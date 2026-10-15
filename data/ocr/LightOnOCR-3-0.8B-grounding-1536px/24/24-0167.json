@@ -1,0 +1,16 @@
+{
+ "id": "24-0167",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/167",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.77,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](750,53,869,118) Va 4 a\n\n![text](48,138,553,201) Konstantinopel\n\n![text](48,255,918,547) Libro di varie figure alla greca con lettere greche. [Bysantinsk handskrift från mitten av 1500-talet innehållande profetior som enligt traditionen tillskrivits Leo den vise (866-912) om Konstantinopels erövring 1453.]\n\n![text](59,590,414,662) Även MfH 285 (neg.)\n\n![footer_image](465,824,537,944) black circular stamp with vertical gray line\n\n![footer](43,850,176,924) 1957/30"
+}

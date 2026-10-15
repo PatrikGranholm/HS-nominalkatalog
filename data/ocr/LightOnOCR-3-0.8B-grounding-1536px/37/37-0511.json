@@ -1,0 +1,16 @@
+{
+ "id": "37-0511",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.99,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](825,27,950,94) X. 21.\n\n![text](29,245,648,309) Reuterholm, Nils E-n\n\n![text](27,357,974,656) Kongl. Förordningar om farsoot och andre smittosamma sjukdomar, sjukhus, Sundhetscommissionen, Collegium medicum, Doctorer, Apotekare, Fältskärer, Jordegummor, Döde och födde 1710-1752. 1 vol. 4:0."
+}

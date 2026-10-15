@@ -1,0 +1,16 @@
+{
+ "id": "34-0234",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/234",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](22,237,727,312) O s b e c k , Pehr (avskrivare)\n\n![text](25,357,953,481) Se: Rosén, N., Casus eller besynnerliga sjukdomar. i: X. 626."
+}

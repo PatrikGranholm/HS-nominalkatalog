@@ -1,0 +1,16 @@
+{
+ "id": "38-0178",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/178",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](785,25,968,101) $^*D. 1011.$\n\n![text](25,240,525,322) Riksdagen 1789\n\n![text](25,357,999,435) Handlingar rörande 1789 års riksdag. Afskrifter."
+}

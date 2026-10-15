@@ -1,0 +1,16 @@
+{
+ "id": "35-0457",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/457",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.72,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](24,34,999,127) 1. *D. 389, 390, 391, 392.\n\n![text](27,250,481,311) Petri, Laurentius\n\n![text](30,364,988,483) Then Svenska chrönikan, sammandragen. Def. Fol. (Ex. 1. fr. 1500-t.)\n\n![text](29,474,992,652) Extract aff then Suenska Chrönekon. Afskr. från 1500-t. Fol. (Ex. 2. fr. 1500-t. Messenii ex.) Skrifven 1587. Fol. (Ex. 3.)\n\n![text](29,640,987,770) Then Svenska chrönikan. Skr. 1597. Fol. (Ex. 4, Ericus Erici ex.)"
+}

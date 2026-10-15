@@ -1,0 +1,16 @@
+{
+ "id": "50-0649",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/649",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.54,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](762,15,953,112) \\$J.v. 26a\\$\n\n![text](22,229,670,301) W i g i u s, Samuel Jacob (1763-1847)\n\n![text](22,346,837,415) Almanacksanteckningar för åren 1798, 1799, 1806.\n\n![footer](50,911,181,998) 1950/25\n\n![text](705,803,877,879) 647 05"
+}

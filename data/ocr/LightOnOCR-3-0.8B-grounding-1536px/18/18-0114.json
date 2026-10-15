@@ -1,0 +1,16 @@
+{
+ "id": "18-0114",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/114",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](781,25,929,95) I.h. 6.\n\n![text](42,181,946,300) Hamilton, Adolf Ludvig (1747-1810) Grefve Kammarh.\n\n![text](44,328,948,450) Anteckningar rörande Sverige. Afskr. af J. De la Gardie. Afskr. af G.H.Stråle. - 4:0."
+}

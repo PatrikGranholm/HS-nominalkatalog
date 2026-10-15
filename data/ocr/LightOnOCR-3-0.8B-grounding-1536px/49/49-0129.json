@@ -1,0 +1,16 @@
+{
+ "id": "49-0129",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/129",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](718,18,964,90) i: Vt. 128.\n\n![text](22,244,500,313) Wahlgren, Ernst\n\n![text](24,354,990,484) Verser på Gästrikemål (?) med anledning af hans bröllop med Anna Christina Uhr. 1743.\n\n![text](709,801,879,872) 221 67"
+}

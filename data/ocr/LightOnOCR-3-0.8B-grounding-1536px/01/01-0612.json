@@ -1,0 +1,16 @@
+{
+ "id": "01-0612",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/612",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.43,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![title](18,66,680,145) Allmänna svenska prästföreningen\n\n![text](20,180,798,251) Se: Prästföreningen, Allmänna svenska"
+}

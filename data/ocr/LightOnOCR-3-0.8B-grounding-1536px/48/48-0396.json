@@ -1,0 +1,16 @@
+{
+ "id": "48-0396",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/396",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](742,18,994,92) i: Vt. 128.\n\n![text](23,244,299,310) U l f k l o u\n\n![text](25,357,620,424) Verser vid hans bröllop 1791.\n\n![text](825,241,957,307) kapten\n\n![text](705,801,879,877) 568 87"
+}

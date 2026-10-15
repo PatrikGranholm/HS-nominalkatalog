@@ -1,0 +1,16 @@
+{
+ "id": "50-0196",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/196",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](753,17,922,94) F. e. 2.\n\n![text](20,241,477,424) Verelius, Olof Lexicon Scandicum.\n\n![text](701,801,874,883) 561 05"
+}

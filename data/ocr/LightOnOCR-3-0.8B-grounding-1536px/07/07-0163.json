@@ -1,0 +1,16 @@
+{
+ "id": "07-0163",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.76,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](48,125,905,224) Carlberg, Johan ( -1865) byggmästare\n\n![text](46,236,922,360) Anhållan om resepass för drängen Sven Johansson 1834\n\n![text](100,415,396,478) i: Autografsaml."
+}

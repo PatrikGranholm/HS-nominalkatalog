@@ -1,0 +1,16 @@
+{
+ "id": "05-0781",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/781",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.77,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](38,176,355,245) Borgholm\n\n![text](41,284,774,352) Läroverkskataloger 1876-82, spr. term.\n\n![text](144,341,800,461) i: Läroverkskataloger insända af rektorerna.\n\n![text](672,448,818,512) I. 132."
+}

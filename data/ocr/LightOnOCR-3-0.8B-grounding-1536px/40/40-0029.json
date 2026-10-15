@@ -1,0 +1,16 @@
+{
+ "id": "40-0029",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](37,81,320,140) S a c h s a r e\n\n![text](39,189,724,254) tysk m.m. (Det nordiska namnskicket.)\n\n![text](37,307,499,369) Ahnlund, Nils, excerpter.\n\n![text](91,421,281,482) i: L 69:46"
+}

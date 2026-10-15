@@ -1,0 +1,16 @@
+{
+ "id": "45-0506",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/506",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](762,60,942,127) SgKB 93/64\n\n![text](22,140,518,220) [S t r i n d b e r g, August]\n\n![text](35,269,599,330) Zola, Emile: Therese Raquin. 1886\n\n![text](252,354,582,419) Ex. som tillhört Sg\n\n![text](714,801,885,874) 45 504"
+}

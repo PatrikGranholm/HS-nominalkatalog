@@ -1,0 +1,16 @@
+{
+ "id": "01-0333",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/333",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  916
+ ],
+ "text": "![text](27,232,748,300) Adolf Johan, pfaltzgrefve\n\n![text](29,344,975,471) Se: Heyderich, A.F., Heldenmüthiger Töpferkeit ohnvergänglicher Töpferkeit. Fol. D. 707"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "08-0500",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.35,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](50,234,587,306) Cronquist, Släkten\n\n![text](133,351,524,417) Se: Cronquist, Axel\n\n![text](738,407,894,476) H c 2 a"
+}

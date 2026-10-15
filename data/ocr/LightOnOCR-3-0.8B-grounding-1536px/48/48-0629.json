@@ -1,0 +1,16 @@
+{
+ "id": "48-0629",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/629",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.77,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](24,244,788,314) Uppsala Universitet\n\n![text](25,357,970,480) Afskrifna dokumenter rör. Uppsala Academie och Domkyrka. 4:0.\n\n![text](231,527,616,597) Engestr. B.IX.1.36.\n\n![footer](707,801,877,876) 829 87"
+}

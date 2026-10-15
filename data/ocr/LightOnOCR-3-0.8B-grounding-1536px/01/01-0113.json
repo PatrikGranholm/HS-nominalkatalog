@@ -1,0 +1,16 @@
+{
+ "id": "01-0113",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.96,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](816,33,961,102) I. 171.\n\n![text](46,209,640,281) [Adelsmatrikel]\n\n![text](43,330,901,457) Matricula der Schwedischen Reichs Ritter- schaft und Adel 1672. Orig. 4:0."
+}

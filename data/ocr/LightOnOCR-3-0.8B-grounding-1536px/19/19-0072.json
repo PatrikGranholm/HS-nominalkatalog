@@ -1,0 +1,16 @@
+{
+ "id": "19-0072",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/72",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](759,26,879,92) I h 43\n\n![text](47,250,581,321) [H e d é n, Erik] (1875-1925)\n\n![text](46,376,377,435) Nordström, Ludvig,\n\n![text](45,484,971,661) Erik Hedéns ingång i Sverges historia. (Biografisk studie vid Hedéns bortgång, tillägnad fru Eva Hedén.) Kopia."
+}

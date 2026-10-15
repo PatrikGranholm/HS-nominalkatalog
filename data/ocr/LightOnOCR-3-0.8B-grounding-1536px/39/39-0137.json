@@ -1,0 +1,16 @@
+{
+ "id": "39-0137",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/137",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](794,16,944,98) B. 410.\n\n![text](25,251,499,314) Runge, Wilhelm von\n\n![text](24,362,987,541) Idées sur le gouvernement. A son altesse royale monseigneur le duc de Sudermannie, regent du royaume de Suède. 1793."
+}

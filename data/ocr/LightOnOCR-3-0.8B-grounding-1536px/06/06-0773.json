@@ -1,0 +1,16 @@
+{
+ "id": "06-0773",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/773",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.8,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](733,41,899,112) * D.636.\n\n![text](46,187,578,251) Buchholtz, Samuel\n\n![text](46,302,944,424) Gustav Adolph der Schweden Gothen und Wenden König nach seinem Character geschildert."
+}

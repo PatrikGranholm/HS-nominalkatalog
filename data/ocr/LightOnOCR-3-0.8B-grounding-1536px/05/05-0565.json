@@ -1,0 +1,16 @@
+{
+ "id": "05-0565",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/565",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  926
+ ],
+ "text": "![text](77,79,842,149) Bokbindareetiketter\n\n![text](79,191,452,257) Se: Aspner, Ludvig\n\n![text](79,304,329,361) Acc. 2001/74"
+}

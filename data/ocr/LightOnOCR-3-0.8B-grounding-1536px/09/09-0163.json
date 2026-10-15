@@ -1,0 +1,16 @@
+{
+ "id": "09-0163",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/163",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](816,13,944,84) T. 27.\n\n![text](42,159,701,224) Dahlgren, Fredrik August\n\n![text](42,273,985,509) Strödda anteckningar och excerpter till \"Anteckningar om Stockholms teatrar\" Egenh. - Till allra största delen använd i den tryckta upplagan. - 1 Pf. Fol."
+}

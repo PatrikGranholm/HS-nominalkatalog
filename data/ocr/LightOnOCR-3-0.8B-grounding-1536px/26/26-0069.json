@@ -1,0 +1,16 @@
+{
+ "id": "26-0069",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/69",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.95,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](798,15,970,103) *D. 383.\n\n![text](22,241,564,314) Lagerbring, Sven\n\n![text](25,362,951,485) Collegium i Svenska historien intill Calmare-unionen. 4:0."
+}

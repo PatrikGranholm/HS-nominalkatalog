@@ -1,0 +1,16 @@
+{
+ "id": "11-0149",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/149",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.06,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](740,11,968,86) i: Vt.128.\n\n![text](44,164,748,247) E d s t r ö m , Mattias , kantor\n\n![text](46,280,970,409) Verser vid hans bröllop 1742 med Anna Gustava Östberg, -"
+}

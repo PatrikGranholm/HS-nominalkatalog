@@ -1,0 +1,16 @@
+{
+ "id": "05-0861",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/861",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.07,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](48,135,677,202) [Bouillon, Ludvig, betjänt]\n\n![text](48,249,917,311) Celsing, Gustaf (1723-1789) pres. i kammarkoll.\n\n![text](46,366,976,487) Anhållan om resepass för betjänten Ludvig Bouillon 1787\n\n![text](103,542,399,597) i: Autografsaml."
+}

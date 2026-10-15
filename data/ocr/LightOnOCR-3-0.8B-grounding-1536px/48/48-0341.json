@@ -1,0 +1,16 @@
+{
+ "id": "48-0341",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/341",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.75,
+ "image_size": [
+  1536,
+  897
+ ],
+ "text": "![text](157,253,746,319) Törnsfalls socken, Kalmar län.\n\n![text](155,361,442,436) F.h.8. avd.33.\n\n![page_number](714,796,885,875) 340 87"
+}

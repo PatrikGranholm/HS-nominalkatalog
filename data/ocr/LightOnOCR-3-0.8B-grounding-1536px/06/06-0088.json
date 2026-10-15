@@ -1,0 +1,16 @@
+{
+ "id": "06-0088",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/88",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](40,101,892,222) [B r a n d e r, Daniel (1738-1787) lantmätare, lantbokhållare]\n\n![text](38,262,931,329) Ehrenström, Anders (dp 1716-1778) överjägmästare\n\n![text](40,380,837,438) Intyg för auskultanten Daniel Brander, 1765\n\n![text](95,496,391,549) i: Autografsaml."
+}

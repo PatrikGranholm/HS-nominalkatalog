@@ -1,0 +1,16 @@
+{
+ "id": "17-0206",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header_image](740,13,962,165) handwritten annotation \"J. g. 17a.\"\n\n![text](42,215,804,295) Gödel, Vilhelm, Överbibliotekarie\n\n![text](44,384,999,466) Från min bibliotekstid. D. 1-2. Tv. 8:0. 2 vol.\n\n![footer](46,889,200,981) 1948/45"
+}

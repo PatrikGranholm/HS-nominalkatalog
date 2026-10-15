@@ -1,0 +1,16 @@
+{
+ "id": "21-0162",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.44,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](807,22,935,92) T. 12.\n\n![title](38,174,472,240) Inventarium\n\n![text](38,277,937,466) på de kläder, som tillhöra piecerna \"Lars Sparre och Martha Banér\" samt \"Birger Jarl\".- Drottningholms Bibl. Kat. Nr.91."
+}

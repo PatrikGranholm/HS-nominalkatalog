@@ -1,0 +1,16 @@
+{
+ "id": "04-0300",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/300",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![text](16,182,555,259) [Bergskollegium]\n\n![text](16,361,627,423) Utdrag ur Bergskollegii matrikel.\n\n![text](72,479,277,539) i: L 70:2:1"
+}

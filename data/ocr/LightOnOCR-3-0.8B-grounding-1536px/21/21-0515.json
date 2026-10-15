@@ -1,0 +1,16 @@
+{
+ "id": "21-0515",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/515",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.31,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](768,66,900,134) L 2:23\n\n![text](51,234,955,304) Johanson, Klara Elisabeth (1875–1948)\n\n![text](51,348,900,531) Dagboksanteckningar och citat från K.J. i 2 almanackor, för 1895 och 1898, samt i 2 anteckningsböcker. 4 vol.i pf."
+}

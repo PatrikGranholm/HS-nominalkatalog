@@ -1,0 +1,16 @@
+{
+ "id": "29-0259",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.42,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](818,19,948,102) S. 93.\n\n![text](27,242,383,312) Lund, F C\n\n![text](29,355,909,484) Trettionio avbildningar av danska nationaldrägter. 1861."
+}

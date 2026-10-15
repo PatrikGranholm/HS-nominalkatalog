@@ -1,0 +1,16 @@
+{
+ "id": "23-0326",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/326",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.55,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](55,194,853,267) Khunradt, Conradus, Leipsensis.\n\n![text](58,309,900,494) Consilium de Vulcani magica fabrefactione armorum Archillis. Tillägnad hertig Carl 1597.-\n\n![text](244,484,694,547) = Rålamb. 4:0., nr.138."
+}

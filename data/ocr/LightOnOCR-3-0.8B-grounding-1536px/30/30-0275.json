@@ -1,0 +1,16 @@
+{
+ "id": "30-0275",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/275",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.87,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](783,31,953,109) I. m. 5.\n\n![text](27,242,751,317) Manderström, Erik Ludvig\n\n![text](29,354,935,487) Journal 1796 (januari), 1797 (januari), 1798 (juni), 1799 (oktober). 8:o. 1 vol."
+}

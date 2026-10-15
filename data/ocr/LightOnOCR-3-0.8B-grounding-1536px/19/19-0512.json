@@ -1,0 +1,16 @@
+{
+ "id": "19-0512",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/512",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.68,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](755,13,941,87) i: U. 77.\n\n![text](38,193,597,264) Hesselberg, Peter\n\n![text](39,307,942,434) Censurmål om privilegium att trycka Sveriges rikes lag, 1776. -"
+}

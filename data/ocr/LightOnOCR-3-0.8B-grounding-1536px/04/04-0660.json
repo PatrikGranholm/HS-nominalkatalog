@@ -1,0 +1,16 @@
+{
+ "id": "04-0660",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/660",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.73,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](37,193,675,264) Birgerus Gregorii\n\n![text](37,366,587,433) Legenda de Sancta Birgitta.\n\n![text](405,477,609,548) i A. 75 a."
+}

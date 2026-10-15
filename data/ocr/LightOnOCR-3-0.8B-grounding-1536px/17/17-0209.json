@@ -1,0 +1,16 @@
+{
+ "id": "17-0209",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](29,224,709,297) G ö n g u - H r ó l f s s a g a\n\n![text](29,340,970,467) Sagann af Hrólfi Sturlaugssyni, er kalladr var Gaungu Hrólfr.\n\n![text](131,503,679,577) Engestr. B.III.1.20.(nr 2)."
+}

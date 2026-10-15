@@ -1,0 +1,16 @@
+{
+ "id": "21-0458",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.61,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](135,120,546,177) Johannes Baptista Laurus\n\n![text](132,232,767,291) Notitia Episcopatum Orbis Christiani\n\n![text](780,120,975,257) Til. Lat. 6 [A]"
+}

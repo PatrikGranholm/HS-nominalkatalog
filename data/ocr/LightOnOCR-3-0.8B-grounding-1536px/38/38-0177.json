@@ -1,0 +1,16 @@
+{
+ "id": "38-0177",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/177",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](764,33,949,111) $\\mathcal{D}. 1013.$\n\n![text](25,247,525,325) Riksdagen 1789\n\n![text](27,364,722,437) Handlingar rörande riksdagen 1789."
+}

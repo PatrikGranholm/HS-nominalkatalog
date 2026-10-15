@@ -1,0 +1,16 @@
+{
+ "id": "36-0134",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](779,25,951,102) F. a. 9.\n\n![text](25,247,464,318) Plantinus, L\n\n![text](28,364,295,431) Lapsk ordbok."
+}

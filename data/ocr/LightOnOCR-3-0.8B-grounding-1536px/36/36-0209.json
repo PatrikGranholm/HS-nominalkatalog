@@ -1,0 +1,16 @@
+{
+ "id": "36-0209",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/209",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.58,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](24,254,261,314) Poemer\n\n![text](25,352,844,431) \"Skämtsamma poemer m.m. (1750 o. följ.)\"\n\n![text](129,448,987,571) Se: Samling av poemer och uppsatser ... Vs. 61."
+}

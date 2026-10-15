@@ -1,0 +1,16 @@
+{
+ "id": "49-0085",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/85",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.29,
+ "image_size": [
+  1536,
+  893
+ ],
+ "text": "![text](35,132,814,257) [W a d s t r ö m, Carl Bernhard Filonegros (1831-1918) komminister]\n\n![text](32,339,742,404) Hagen, Ellen, /Företal/ Till min fader\n\n![text](162,487,335,547) i: L 87:8\n\n![image](460,806,531,925) black circle with vertical gray stripe\n\n![text](703,798,874,872) b80 6b"
+}

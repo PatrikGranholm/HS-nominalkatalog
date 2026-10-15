@@ -1,0 +1,16 @@
+{
+ "id": "18-0222",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/222",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](774,63,883,122) L 175\n\n![text](81,144,903,286) Hammarsköld, Nils (1856-1939) Stationsinspektor\n\n![text](83,384,489,443) Efterlämnade papper.\n\n![text](83,468,719,612) Se förteckning i realkatalogen \"Övriga arkivbildare\" Pärm 13"
+}

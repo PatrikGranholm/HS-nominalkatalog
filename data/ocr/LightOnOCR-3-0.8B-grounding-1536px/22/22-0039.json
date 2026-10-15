@@ -1,0 +1,16 @@
+{
+ "id": "22-0039",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](751,24,957,90) I. 44:1-2.\n\n![text](42,177,492,244) Jungbeck, Karl\n\n![text](40,293,961,471) Utdrag ur fört. över Kammarkollegii fullmakter å landstatstjänster m.m. I-II. - 2 häften i svart vaxduksomsl."
+}

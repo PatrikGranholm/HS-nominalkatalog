@@ -1,0 +1,16 @@
+{
+ "id": "23-0203",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/203",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.84,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](37,209,534,274) K e l l s t r ö m , Nils\n\n![text](37,324,796,387) Se: Predikoutkast ... - = * A. 645."
+}

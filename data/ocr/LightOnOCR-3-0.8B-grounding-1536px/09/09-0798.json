@@ -1,0 +1,16 @@
+{
+ "id": "09-0798",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/798",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.89,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](38,207,312,274) Desprez\n\n![text](38,307,814,384) Handteckning i Konstnärs gillets album.\n\n![text](100,364,920,439) Se: Stockholm: Konstnärs gillet. = S.49."
+}

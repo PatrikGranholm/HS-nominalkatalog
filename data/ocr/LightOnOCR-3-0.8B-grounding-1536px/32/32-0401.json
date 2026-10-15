@@ -1,0 +1,16 @@
+{
+ "id": "32-0401",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/401",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.17,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,27,944,103) M. 197.\n\n![text](29,247,611,321) Nescher, Daniel Georg\n\n![text](30,354,975,492) Anteckningar under mina sommarresor åren 1799-1803. Orig. 4:0.\n\n![footer](51,814,205,896) 1904/97"
+}

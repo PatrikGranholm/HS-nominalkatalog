@@ -1,0 +1,16 @@
+{
+ "id": "17-0330",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/330",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.2,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](44,157,479,227) H a d o r p h , Johan\n\n![text](46,262,983,500) Anteckningar om grafvårdarna i Linköpings domkyrka.- Orig. 4 + 6 bl. 4:0. i: Peringskiöld, J.: Monum.Sveo-Goth.7,8,44. = F.h. 7."
+}

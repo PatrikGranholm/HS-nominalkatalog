@@ -1,0 +1,16 @@
+{
+ "id": "33-0619",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/619",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.73,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](59,83,454,147) Offerkällor\n\n![text](59,196,521,259) Ahnlund, Nils, excerpter.\n\n![text](114,306,304,371) i: L 69:74"
+}

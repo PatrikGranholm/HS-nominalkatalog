@@ -1,0 +1,16 @@
+{
+ "id": "02-0592",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/592",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.85,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](50,108,981,274) Arwidsson, Adolph Ivar (1791-1858) bibliotekarie, doc. i historia, skriftställare\n\n![text](50,331,904,448) Kvitto på pengar emottagna av bokhandlare Abr. Bohlin 1857\n\n![text](108,506,403,560) i: Autografsaml."
+}

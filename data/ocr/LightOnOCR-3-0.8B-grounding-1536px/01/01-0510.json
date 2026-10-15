@@ -1,0 +1,16 @@
+{
+ "id": "01-0510",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/510",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.8,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](766,43,920,115) U 373:1\n\n![text](55,240,994,364) A l a n d e r, Andreas Joannis (c:a 1610–1671) kyrkoherde i Torshälla\n\n![text](53,414,950,539) Förteckning över Andreas Alanders bibliotek, 1672. [Fotostatkopia.] 1 h. 4:0."
+}

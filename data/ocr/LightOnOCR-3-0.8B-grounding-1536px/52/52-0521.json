@@ -1,0 +1,16 @@
+{
+ "id": "52-0521",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/521",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](814,25,940,95) A. 12.\n\n![title](20,239,337,316) Örtagård\n\n![text](21,357,987,711) Jungfru Maria örtagård. Jomfru Maria Yrtegardher. Vadstenanunnornas veckoritual, förf. på latin av Birgittas biktfader magister Petrus Olavi och övers. till svenska av klosterbrodern Nicolaus Ragwaldi (d.1514). Perg. 1 vol. 4:0. Vadstenahandskr. från början av 1500-t.\n\n![text](692,814,862,890) 129 79"
+}

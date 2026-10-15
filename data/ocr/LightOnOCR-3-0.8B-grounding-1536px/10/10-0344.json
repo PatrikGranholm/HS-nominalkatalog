@@ -1,0 +1,16 @@
+{
+ "id": "10-0344",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  922
+ ],
+ "text": "![header](726,23,951,87) i:H.10c:49.\n\n![text](51,242,585,320) [D u e, Alethe,f. Sibbern]\n\n![text](49,362,992,483) Avsked såsom stormästarinna i Amarantherorden. 1859."
+}

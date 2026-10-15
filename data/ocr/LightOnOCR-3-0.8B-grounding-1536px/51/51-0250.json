@@ -1,0 +1,16 @@
+{
+ "id": "51-0250",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/250",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.59,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](672,3,938,64) V.u.36 b:1-2.\n\n![text](35,226,881,346) Voltaire, François Marie Arouet de (1694-1778) fr.förf.\n\n![text](33,397,999,683) Le siècle de Louis XIV. Publié par M.de Francheville conseiller aulique de sa Majesté & membre de l'académie roiale des sciences & belles lettres de prusse. T.1-2. A Berlin, chez C.F. Henning...1751.\n\n![text](34,698,999,769) Förf:s egenh.ändr. i D.1: s.12,25,64,91,99,182& 339.\n\n![text](31,781,351,960) Egenh. ändr. även MfH 298 (neg.), 299 (pos.)\n\n![text](694,806,866,875) 6bZ LS"
+}

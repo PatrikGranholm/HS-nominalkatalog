@@ -1,0 +1,16 @@
+{
+ "id": "18-0490",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/490",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.5,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](772,6,962,84) * A. 666.\n\n![text](44,175,844,249) Hauswolf, Justus Christoffer\n\n![text](46,294,964,421) Glückseligkeit eines gewissenhaften Christen ... 3 april 1741. -"
+}

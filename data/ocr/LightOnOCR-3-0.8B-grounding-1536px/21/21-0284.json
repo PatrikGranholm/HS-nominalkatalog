@@ -1,0 +1,16 @@
+{
+ "id": "21-0284",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/284",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.66,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](694,36,866,100) I j 12:31\n\n![text](87,174,861,292) Jacobsson, Niclas von (1758-1837), lanthushållare\n\n![text](87,353,861,524) Anteckningar om \"Påvar, strid med dem, Historien, Mysticisme, Scholacismen.\" dat. 10 okt. 1832. 4 s."
+}

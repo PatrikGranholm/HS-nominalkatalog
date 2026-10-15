@@ -1,0 +1,16 @@
+{
+ "id": "02-0752",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/752",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.2,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](807,14,936,82) X.769.\n\n![text](37,190,472,251) Astrolabium\n\n![text](37,301,955,484) Beschreibung und Gründtliche Erclerung der Vornembsten Himmelschenn Circkell und Ihrer Linien... Handskrift från 1600-talet.- 4:o.\n\n![text](222,537,592,653) Schürer v. Waldheim Kat, Nr.94."
+}

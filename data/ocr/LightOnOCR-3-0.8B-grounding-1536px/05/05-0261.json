@@ -1,0 +1,16 @@
+{
+ "id": "05-0261",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/261",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](42,168,694,239) Björnstjerna, Johan,\n\n![text](44,280,957,461) Se: Beronius, M.O.: Poemata quaedam inedita... 1767. - 8:0. Vf. 41."
+}

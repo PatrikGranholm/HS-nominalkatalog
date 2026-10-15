@@ -1,0 +1,16 @@
+{
+ "id": "06-0039",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/39",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](792,27,944,102) X. 388.\n\n![text](42,166,357,234) Brahe, Per\n\n![text](40,280,985,405) Øeconomia heller Hvsholdz Book för ungtt Adels folck. Anno 1584. - 1 bd. 4:0."
+}

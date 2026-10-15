@@ -1,0 +1,16 @@
+{
+ "id": "06-0553",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/553",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](48,215,498,291) [B r o d i n, släkten]\n\n![text](46,337,994,461) Se: Klercker, Adolf Göran af, Genealogiska anteckningar...2a-b.\n\n![text](556,457,783,518) H.18a:2a-b."
+}

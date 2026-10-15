@@ -1,0 +1,16 @@
+{
+ "id": "03-0278",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/278",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.09,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](35,140,836,214) [B a s s e w i t z, Wilhelm, sekundofficer]\n\n![text](33,256,946,379) De la Gardie, Magnus Julius (1668-1741) krigsråd, pres. i kommerskoll., överstemarskalk\n\n![text](34,431,927,552) Reseintyg för sekundofficeren Wiohelm Bassewitz, 1714\n\n![text](92,604,390,659) i: Autografaml."
+}

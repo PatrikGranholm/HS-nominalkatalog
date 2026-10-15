@@ -1,0 +1,16 @@
+{
+ "id": "10-0321",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/321",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](780,45,970,120) * D. 911.\n\n![text](48,157,524,224) D ü b e n , Joachim von\n\n![text](48,269,988,452) Bref från kanslrådet J.von Düben till kansli- presidenten greve Arvid Horn från åren 1725- 1729. - Afskrifter."
+}

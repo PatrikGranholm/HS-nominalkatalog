@@ -1,0 +1,16 @@
+{
+ "id": "22-0422",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/422",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](748,33,957,111) i: X. 852.\n\n![text](50,172,284,243) Carl XI\n\n![text](50,287,970,429) Concept och planer till hans bataljer.- Orig. Samlade av Greve Dahlberg.-"
+}

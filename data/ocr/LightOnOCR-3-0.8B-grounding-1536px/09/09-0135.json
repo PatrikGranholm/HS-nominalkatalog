@@ -1,0 +1,16 @@
+{
+ "id": "09-0135",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/135",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.76,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](700,55,875,122) M 171 a 4\n\n![text](72,138,834,252) Dahlgren, Erik Wilhelm (1848-1934) riksbibl:ie\n\n![text](75,314,983,775) 1: svenska manuskriptet till \"Were the Hawaiian Islands visited by the Spaniards before their discovery by Captain Cook in 1778?\" 2: ett parti av det svenska manuskriptet till \"Les relations commerciales et maritimes entre la France et les côtes de l'Océan Pacifique.\" - 3: inledning till \"Voyages français à destination de la mer du Sud avant Bougainville (1695-1749).\" Diverse excerpt."
+}

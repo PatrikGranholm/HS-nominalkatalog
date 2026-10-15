@@ -1,0 +1,16 @@
+{
+ "id": "20-0659",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/659",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![text](40,85,733,148) Härjedalen-Jämtland\n\n![text](43,201,229,255) Gränsbrev.\n\n![text](41,313,503,374) Ahnlund, Nils, excerpter.\n\n![text](96,426,285,488) i: L 69:53"
+}

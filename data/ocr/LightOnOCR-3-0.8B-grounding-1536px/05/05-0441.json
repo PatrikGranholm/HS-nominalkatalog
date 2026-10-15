@@ -1,0 +1,16 @@
+{
+ "id": "05-0441",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/441",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](796,12,924,86) Vu. 6.\n\n![text](48,181,621,247) Boccaccio, Giovanni\n\n![text](48,301,922,485) Il Decamerone. Defekt i början och slutet. Hs från början av 15:e århundradet. - Fol. Pappband med skinnrygg.\n\n![text](46,668,268,732) Även MfH 145"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "49-0405",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/405",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](803,25,951,99) X. 108.\n\n![text](24,248,440,314) Wallner, Carl\n\n![text](24,362,974,544) Original-Ansicht der Zeugung des Menschen. (Med förf:s brev till överbibliotekarien Klemming.) 1879. Orig.\n\n![page_number](703,807,875,881) 49 087 67"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0615",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](25,242,457,321) [S t r ä n g , Johan, målare]\n\n![text](27,366,253,427) Notis om S.\n\n![text](92,472,966,598) i: Mandelgren, N.M., Samlingar om Svenska konstnärer. Målare. I. 52.\n\n![text](703,801,875,879) $\\text{E19 Sb}$"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "18-0074",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/74",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.61,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](733,34,944,111) * F.m. 45.\n\n![text](46,182,460,248) Hallman, Lars\n\n![text](46,294,925,421) Kort Beskrifning på then Kongl. Grafwen uti Strengnäs Domkyrka."
+}

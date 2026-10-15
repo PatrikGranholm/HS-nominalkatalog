@@ -1,0 +1,16 @@
+{
+ "id": "15-0677",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/677",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.12,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](53,108,668,170) Gothus, Laurentius Paulinus\n\n![text](53,219,909,281) Se: Paulinus Gothus, Laurentius"
+}

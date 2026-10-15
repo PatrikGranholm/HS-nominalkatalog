@@ -1,0 +1,16 @@
+{
+ "id": "03-0031",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/31",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.54,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](33,175,414,254) Bagare skrå\n\n![text](37,289,614,364) Se: Skråväsen. - * B.590"
+}

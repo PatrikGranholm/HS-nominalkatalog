@@ -1,0 +1,16 @@
+{
+ "id": "02-0328",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/328",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](50,91,409,146) Ar b e t s f o l k\n\n![text](50,198,827,263) Tjänstefolk, (strejk). Dalkarlar fr. 1610.\n\n![text](50,316,512,374) Ahnlund, Nils, excerpter.\n\n![text](105,426,275,487) i: L 69:4"
+}

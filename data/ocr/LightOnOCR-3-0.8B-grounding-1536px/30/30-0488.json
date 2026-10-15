@@ -1,0 +1,16 @@
+{
+ "id": "30-0488",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.67,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](25,245,483,311) Matsson, Gregor\n\n![text](27,355,990,480) Gregers Matssons dombok öfwer lagmansting, håldne i Upland. A° 1490. 4:o. Original.\n\n![text](576,527,965,593) G 20 (Riksarkivet)."
+}

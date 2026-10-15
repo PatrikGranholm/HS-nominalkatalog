@@ -1,0 +1,16 @@
+{
+ "id": "02-0068",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/68",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](133,136,914,267) [ A n d e r s o n, Daniel (Dan)(1888-1920) förf. ]\n\n![text](131,433,806,557) E k, Emy. Excerpter och anteckningar i: L 147:5"
+}

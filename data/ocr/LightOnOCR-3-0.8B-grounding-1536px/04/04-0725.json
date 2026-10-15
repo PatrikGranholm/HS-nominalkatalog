@@ -1,0 +1,16 @@
+{
+ "id": "04-0725",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/725",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.34,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](37,190,651,264) Birgitta - Bibliografi.\n\n![text](40,302,898,379) Se: Anteckningar till B- B-. - U. 51."
+}

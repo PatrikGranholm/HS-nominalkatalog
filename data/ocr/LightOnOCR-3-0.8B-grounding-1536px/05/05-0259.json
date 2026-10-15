@@ -1,0 +1,16 @@
+{
+ "id": "05-0259",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/259",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.42,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](694,34,964,120) * D. 244:1-2.\n\n![text](47,164,920,281) Björnstjerna, Johan (1729-97), Bibliotekarie.\n\n![text](46,334,981,517) Matrikel öfver Svea rikes ridderskap och adel. 1: Grefvar och friherrar; 2: Ridders- och adelsmän. - Orig. 2 Vol. Tv.-4:0."
+}

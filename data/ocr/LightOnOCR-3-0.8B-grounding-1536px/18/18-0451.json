@@ -1,0 +1,16 @@
+{
+ "id": "18-0451",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/451",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.49,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](59,109,420,164) Haslidalen\n\n![header](690,102,880,159) D 1391:1-2\n\n![text](60,213,860,387) Handlingar rörande Sveriges och Haslidalens forntida folkgemenskap. Avskrifter efter handlingar förvarade i Oberhasli."
+}

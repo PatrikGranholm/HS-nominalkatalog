@@ -1,0 +1,16 @@
+{
+ "id": "16-0206",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/206",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](91,69,319,132) Gripenmarck\n\n![text](90,179,907,240) se Realkatalogen: Heraldik (efter D 299)"
+}

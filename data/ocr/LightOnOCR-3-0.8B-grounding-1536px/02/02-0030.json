@@ -1,0 +1,16 @@
+{
+ "id": "02-0030",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/30",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](719,46,887,113) i: X.830\n\n![text](40,187,574,252) Anekarsvär d, M.\n\n![text](40,299,861,424) Underd. P.M. rörande af honom författade Signalbref, 1790. - Orig."
+}

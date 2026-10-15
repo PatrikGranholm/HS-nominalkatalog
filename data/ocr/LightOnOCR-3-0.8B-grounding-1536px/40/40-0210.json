@@ -1,0 +1,16 @@
+{
+ "id": "40-0210",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/210",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.57,
+ "image_size": [
+  1536,
+  901
+ ],
+ "text": "![header](779,24,946,90) Vs. 120.\n\n![title](29,250,302,319) S a m l i n g\n\n![text](30,361,999,547) av strödda charader, delvis hämtade ur Stockholms-posten. Avskr. 1 häfte 4:0. Grått pappersomslag.\n\n![text](31,527,927,603) (Inköpt på Celsingska auktionen, febr. 1916)"
+}

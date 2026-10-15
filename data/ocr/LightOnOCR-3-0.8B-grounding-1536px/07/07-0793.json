@@ -1,0 +1,16 @@
+{
+ "id": "07-0793",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/793",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](687,27,933,96) i: V.s. 143.\n\n![text](31,207,569,277) Chydenius, Anders\n\n![text](34,321,629,390) [Verser av C-.] Herda-qväde.-"
+}

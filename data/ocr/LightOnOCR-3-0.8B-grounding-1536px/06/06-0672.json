@@ -1,0 +1,16 @@
+{
+ "id": "06-0672",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/672",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.33,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](40,183,312,252) Bruni, C\n\n![text](42,287,794,367) Se: Tobern, der schwedische Fischer."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0595",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/595",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.66,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](57,106,594,177) [N j u r e n i u s, bröderna]\n\n![text](54,222,688,295) Ahnlund, Nils, excerpter. [Tryck.]\n\n![text](111,337,318,399) i: L 69:166"
+}

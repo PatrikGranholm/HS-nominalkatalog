@@ -1,0 +1,16 @@
+{
+ "id": "09-0395",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/395",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.78,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](37,167,938,284) Danmarkart - Lilljeström, Jacob\n\n![text](38,309,981,441) Se: Lagerberg, C.: Brev till RR frih. C- L- från hans svärfar J- D-L- . = Ep.L. 1:1-3."
+}

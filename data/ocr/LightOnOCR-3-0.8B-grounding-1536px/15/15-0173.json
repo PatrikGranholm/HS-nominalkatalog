@@ -1,0 +1,16 @@
+{
+ "id": "15-0173",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/173",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](790,31,960,106) V.f. 12.\n\n![text](40,170,410,239) Gedner, Sam.\n\n![text](40,279,938,404) [ Ågare av \"Samling af Bellmans poesier\", I. Fol."
+}

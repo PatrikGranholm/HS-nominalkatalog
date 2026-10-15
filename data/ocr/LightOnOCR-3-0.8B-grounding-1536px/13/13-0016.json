@@ -1,0 +1,16 @@
+{
+ "id": "13-0016",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/16",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.02,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](757,22,964,98) i: Vo. 49.\n\n![text](44,169,577,247) \"Fackelorden.\"\n\n![text](41,286,981,480) Ceremoniell, frågor och svar, allegoriska förklaringar vid utdelandet av Fackeltändaregraden i Fackelorden eller Eon (?).- Ett ark Fol."
+}

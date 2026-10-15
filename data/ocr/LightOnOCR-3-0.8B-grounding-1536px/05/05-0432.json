@@ -1,0 +1,16 @@
+{
+ "id": "05-0432",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/432",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](59,133,950,251) B o b e r g, Andreas (1678-1756) prof. i österl. språk\n\n![text](60,304,985,477) Resepass för stud. Daniel Thunberg, Olaus Solberg, Jonas Netrelius, Olaus Lundström och Mauritz Lundström 1740\n\n![text](117,536,412,591) i: Autografaml."
+}

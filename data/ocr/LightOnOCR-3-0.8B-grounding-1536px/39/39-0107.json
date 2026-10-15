@@ -1,0 +1,16 @@
+{
+ "id": "39-0107",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/107",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.69,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](768,46,902,127) A 1044\n\n![text](37,251,553,319) Rumjancev, Petr P\n\n![text](35,359,896,600) Iz prošlago Russkoj Provoslavnoj cerkvi v Stokgol me. Berlin 1910. Med talrika egenh.ändringar och tillägg av förf. 1 bd. 8:0."
+}

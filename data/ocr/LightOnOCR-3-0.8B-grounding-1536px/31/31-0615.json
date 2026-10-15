@@ -1,0 +1,16 @@
+{
+ "id": "31-0615",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/615",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.87,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](601,52,951,117) Vp 11e:1999/00:11\n\n![text](85,217,724,282) Molière, J-B (1622-1673)\n\n![text](87,334,842,398) DEN GIRIGE. Övers.: Christer Kihlman.\n\n![text](87,452,970,515) Pjäshäfte (duplic.), Stockholms Stadsteater\n\n![text](86,596,518,662) Se även Realkatalogen"
+}

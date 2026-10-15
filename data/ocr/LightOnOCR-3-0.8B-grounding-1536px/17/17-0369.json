@@ -1,0 +1,16 @@
+{
+ "id": "17-0369",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/369",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![header](792,31,944,106) F.f. 2.\n\n![text](46,184,318,251) H a d o r p h\n\n![text](48,280,946,418) Versio Latina, atqve notae in Chronicon Sve- thicum a Messenio editum.-"
+}

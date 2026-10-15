@@ -1,0 +1,16 @@
+{
+ "id": "12-0390",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/390",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.37,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](755,36,961,106) i: Vt.128.\n\n![text](40,164,617,227) Erbrik, Heinrich Martin\n\n![text](42,274,999,342) Verser öfver honom undert. Sven Fogelberg 1751."
+}

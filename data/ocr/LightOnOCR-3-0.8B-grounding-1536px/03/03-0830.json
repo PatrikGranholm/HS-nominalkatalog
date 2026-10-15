@@ -1,0 +1,16 @@
+{
+ "id": "03-0830",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/830",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](83,133,832,206) B e r c h, Fredric (1738-1802) kansliråd\n\n![text](82,246,957,427) Kvitto på erlagda pengar för ett exemplar av det latinska och svenska lexikon, som Consistorium Academicum utgiver 1786\n\n![text](138,481,436,540) i: Autografsaml."
+}

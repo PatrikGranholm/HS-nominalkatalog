@@ -1,0 +1,16 @@
+{
+ "id": "03-0816",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/816",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](72,124,987,288) B e r c h, Carl Reinhold (1706-1777) kommissions- sekr., chef för antikvitetsarkivet, numismatiker\n\n![text](72,354,875,407) Föremål katalogiserade i antikvitetsarkivet\n\n![text](131,471,427,524) i: Autografsaml."
+}

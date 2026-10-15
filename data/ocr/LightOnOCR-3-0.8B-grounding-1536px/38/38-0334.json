@@ -1,0 +1,16 @@
+{
+ "id": "38-0334",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/334",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](785,52,951,122) Vt. 122.\n\n![text](12,237,889,317) [Robson, Carl Magnus af (1776-1849)]\n\n![text](11,367,949,498) Geijer, E.G., Till Hr Bergsrådet Robsahm [nob. af Robson] 1817 12/2- 2 s. 8:o.\n\n![text](93,541,974,668) i: S. Loenbohm, Hofjägm. Hr And. Schönbergs lefverne. Sth. 1762."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "05-0531",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](35,184,368,254) Boije, Carl\n\n![text](37,300,855,369) Se: Hernberg, Anders, - * B. 375 c."
+}

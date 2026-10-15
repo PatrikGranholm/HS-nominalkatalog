@@ -1,0 +1,16 @@
+{
+ "id": "31-0309",
+ "canvas": "https://digitalt.kb.se/dark-17786734/canvas/309",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.25,
+ "image_size": [
+  1536,
+  894
+ ],
+ "text": "![title](37,106,516,176) Millesgården\n\n![text](40,271,512,337) Se Carl och Olga Milles"
+}

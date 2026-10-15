@@ -1,0 +1,16 @@
+{
+ "id": "04-0312",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.89,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](451,0,952,102) Lagerlöfsaml. : Divise\n\n![text](87,133,871,261) Bergson, Anna Augusta Margareta (Greta), f. Smedberg\n\n![text](86,294,988,426) Scetch [!] vid Karlstads Utställningen 1928. Maskinskr. 4:0. (3) bl.\n\n![text](85,467,998,822) Monolog av Selma Lagerlöf, som gör reklam för skrädmjölet. På sista bladet följ. anteckning av förf. med bläck : \" 'Selma' blef arg, påverkade ...Landshöfding Unger att förbjuda scetchen som ingick i Karlstadsutställningen 1928.\""
+}

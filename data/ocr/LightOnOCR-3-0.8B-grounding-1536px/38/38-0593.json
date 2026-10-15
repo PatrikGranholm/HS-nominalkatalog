@@ -1,0 +1,16 @@
+{
+ "id": "38-0593",
+ "canvas": "https://digitalt.kb.se/dark-17810512/canvas/593",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.43,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![text](24,244,912,431) Ross-Arzneij Büchlein (med register) ... geschrieben ... 1704.\n\n![text](210,469,618,541) Rålamb. 4:o N:o 181."
+}

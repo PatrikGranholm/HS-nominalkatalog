@@ -1,0 +1,16 @@
+{
+ "id": "03-0580",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/580",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](33,114,883,219) B e n z e l, Mattias (1713-1791) överpostdir., statssekr., adlad Benzelstierna\n\n![text](36,287,517,340) Se: Benzelstierna, Mattias"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "48-0603",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/603",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.17,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![header](612,19,983,91) G 5 (Riksarkivet).\n\n![title](18,241,296,309) Uppsala\n\n![text](18,349,999,650) Upsala jordebok. Annorum 1497, 1498, 1499. Fol. Wid slutet: Computus Dni Olavi Johannis de Tor- stunom super omnibus levatis et erogatis ex par- te Ecclesiæ Upsal. Anno dni MCDXVII. Upsala Domkyrkos räkenkap pro A° 1535.\n\n![text](709,802,881,872) 209 8b"
+}

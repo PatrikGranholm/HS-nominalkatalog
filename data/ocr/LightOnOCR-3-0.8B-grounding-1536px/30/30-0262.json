@@ -1,0 +1,16 @@
+{
+ "id": "30-0262",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/262",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.4,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](803,27,933,109) U. 33.\n\n![text](27,244,996,431) Manderström, Christoffer Rutger Ludvig Lappkatalog över svensk dramatik. 8:0. 1 pf."
+}

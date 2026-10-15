@@ -1,0 +1,16 @@
+{
+ "id": "23-0554",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/554",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.24,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](27,251,301,318) Klister\n\n![text](29,364,301,432) Se: Lackering"
+}

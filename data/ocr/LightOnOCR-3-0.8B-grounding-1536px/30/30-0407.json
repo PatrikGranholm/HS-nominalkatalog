@@ -1,0 +1,16 @@
+{
+ "id": "30-0407",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/407",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](106,148,701,261) M a r t e a u, Henri (1875-1934) violinist\n\n![text](107,321,888,441) Komposition till Tor Aulins minne, i Alice Trolles gästbok, 1922, bl. 78r\n\n![text](163,496,333,556) i: L 92:1"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "36-0364",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](781,22,969,96) I. p. 29.\n\n![text](27,234,999,424) [P o p p i u s , Gabriel (1795-1854), Statsråd] Fullmakter, m.m. Orig. Fol."
+}

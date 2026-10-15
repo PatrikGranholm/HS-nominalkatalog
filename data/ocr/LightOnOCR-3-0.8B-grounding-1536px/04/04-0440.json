@@ -1,0 +1,16 @@
+{
+ "id": "04-0440",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](794,31,966,106) Ep.B. 5.\n\n![text](42,197,661,266) Berzelius, Jöns Jacob\n\n![text](42,309,988,436) Brev till J.B- och hans maka Johanna Elisabeth Poppius.- 1 Konvol. 4:0."
+}

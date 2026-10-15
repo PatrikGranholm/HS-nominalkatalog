@@ -1,0 +1,16 @@
+{
+ "id": "39-0029",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/29",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.27,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](785,27,931,98) S. 252.\n\n![text](31,247,448,312) Rudbeck, Olof\n\n![text](31,357,996,654) Sorg- och Klagesång öfwer ... Axel Oxenstierna ...1654, uthi underdålig ödmiukheet componerat och stält aff Olao Rudbeck. Fotostatisk reproduktion. Originalet enl. Norlinds musiklexikon i Edsbergs bibliotek. 1 h. folio."
+}

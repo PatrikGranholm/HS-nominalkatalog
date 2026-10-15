@@ -1,0 +1,16 @@
+{
+ "id": "06-0531",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/531",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.53,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](755,48,925,167) F.m. 7. F.m. 62.\n\n![text](47,175,644,241) Broeman, Nils Reinhold\n\n![text](49,289,987,469) Om inga runstenar i Sverige för christendomen blifvit ristade: och hvad orsaken därtill mände vara...1760. - Fol. Orig.\n\n![text](251,506,457,567) ——— Orig. Fol.\n\n![text](170,556,907,681) i: Nescher, D.: Samling af åtskillige gamle minnesmärken... Fol."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "45-0434",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/434",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.41,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](51,53,379,182) STRINDBERG\n\n![text](659,53,990,261) Sg Kopiesamel. (okänd ägare)\n\n![text](61,240,998,357) Uppsala mätte 1912 (Soc. Dem. $^{21/2}-12$)\n\n![text](72,357,255,474) Kopia\n\n![text](72,470,903,699) orig. salt Stelms auktimsvurk 4/12 2000 (SS 53 s. 334; SV≤285)\n\n![text](705,802,877,880) 45 432"
+}

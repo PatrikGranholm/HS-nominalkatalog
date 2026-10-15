@@ -1,0 +1,16 @@
+{
+ "id": "06-0819",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/819",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.98,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](722,15,987,84) i: Vt. 128:1.\n\n![text](48,181,909,251) B u n g e , Johanna Constantia, född Creutz\n\n![text](50,296,964,364) Julklappsverser till henne 1824 af R.v.Rosen.\n\n![list](679,359,801,421)\n- Fol."
+}

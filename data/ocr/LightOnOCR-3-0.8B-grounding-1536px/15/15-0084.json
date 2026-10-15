@@ -1,0 +1,16 @@
+{
+ "id": "15-0084",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/84",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.03,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](209,254,377,324) Gamleby.\n\n![text](209,366,375,438) F.1.9:3."
+}

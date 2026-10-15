@@ -1,0 +1,16 @@
+{
+ "id": "04-0400",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/400",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](633,34,924,101) 1: X. 281a: 11\n\n![text](42,142,960,272) Berndtson, Bernhard Brunnelius (1729-1804) bergshauptman\n\n![text](42,287,960,526) Utdrag af Berghaupman Bernhard Berndtsons relation om Nasa fjälls grufvor och Adolps ströms silfvervärk år 1781. Ingifven till K. BergsCollegium. Fol. bl. 39-54.\n\n![text](83,537,872,611) [Orig. alltjämt i Bergskollegii arkiv]."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "01-0808",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/808",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.25,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](53,239,571,319) A m i e l, Henri Frédéric\n\n![text](96,359,750,428) Se: Bremer, Fredrika, Brev. 1864.\n\n![text](788,423,1000,493) Ep. B 13 b"
+}

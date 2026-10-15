@@ -1,0 +1,16 @@
+{
+ "id": "34-0195",
+ "canvas": "https://digitalt.kb.se/dark-17818208/canvas/195",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.95,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](37,148,322,207) Orenburg\n\n![text](35,283,870,348) Rapporter från Orenburg m. fl. orter 1917-18.\n\n![text](148,433,338,490) i: L 72:22"
+}

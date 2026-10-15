@@ -1,0 +1,16 @@
+{
+ "id": "50-0213",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.08,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![page_number](864,122,965,185) Va 31\n\n![text](85,179,741,236) Vergilius Maro, Publius\n\n![text](85,258,928,552) Opera. [Handskrift, utförd omkr. 1460-70 i Leipzig. Innehåller Vergilius, Aeniden, Georgica, Eclogae och Moretum, samt Horatius, Ars poetica och Petrarcas Bucolicon.] 312 blad papper. 1 vol. 31,5x20,5 cm\n\n![text](705,803,879,876) 212 05"
+}

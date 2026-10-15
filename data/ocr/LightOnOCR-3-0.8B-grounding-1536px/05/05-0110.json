@@ -1,0 +1,16 @@
+{
+ "id": "05-0110",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/110",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](555,0,935,77) efter A.247: Bjuråker.\n\n![text](62,203,394,271) [ Bjuråker ]\n\n![text](61,381,969,557) Anteckningar på insidan av pärmarna till mässbok från Bjuråkers kyrka av terminanter från 1500- 1600-talen. Fotostatkopia, 2 bl."
+}

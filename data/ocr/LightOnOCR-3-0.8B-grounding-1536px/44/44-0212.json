@@ -1,0 +1,16 @@
+{
+ "id": "44-0212",
+ "canvas": "https://digitalt.kb.se/dark-17810659/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.85,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](27,244,563,311) Stigzelius, Lars\n\n![text](27,351,989,481) Analysis logica [Ciceronis] epistola 5: tæ libri 4 ad familiares explicata ... 1637.\n\n![text](90,522,964,651) i: Odhelius, E.: Anteckningsbok 1636-42. I. o. 2.\n\n![text](703,804,872,877) 012 44"
+}

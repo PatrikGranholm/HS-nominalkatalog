@@ -1,0 +1,16 @@
+{
+ "id": "14-0806",
+ "canvas": "https://digitalt.kb.se/dark-17827551/canvas/806",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.81,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![title](42,146,481,221) F ö r t e c k n i n g\n\n![text](42,262,944,446) på Svenska acta publica ifrån Gustaf I:s tid till 1714; på relationer öfver Sv.Krigsför- rättningar m.m.... till 1760.- 4:0.\n\n![text](207,496,634,561) = Engestr. B.IV.1.15."
+}

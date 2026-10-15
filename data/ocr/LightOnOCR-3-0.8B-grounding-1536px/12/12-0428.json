@@ -1,0 +1,16 @@
+{
+ "id": "12-0428",
+ "canvas": "https://digitalt.kb.se/dark-17810977/canvas/428",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.71,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![title](35,151,618,222) Ericus Aboensis\n\n![text](37,261,921,444) Epitaphia. Förslag till inskrifter.- i: Aschaneus, M.: Collectio et connectio 1629. - Fol. = F.b.2."
+}

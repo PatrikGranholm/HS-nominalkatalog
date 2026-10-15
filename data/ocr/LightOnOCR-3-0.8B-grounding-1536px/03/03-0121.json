@@ -1,0 +1,16 @@
+{
+ "id": "03-0121",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/121",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.65,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![text](38,205,416,274) Banér, Gustav\n\n![text](39,313,938,387) Sermo panegyricus de virtute Gustavi Magni. - Afskrift.\n\n![text](264,426,939,503) i: Rålamb. s. 4:0, nr. 34, pag.1."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0139",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/139",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.67,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](781,11,931,87) B. 411.\n\n![text](29,245,505,310) Runge, Wilhelm von\n\n![text](29,354,934,534) Vues politiques sur les intérêts des gouvernemens. Dediées à sa majesté le roy de Suède Gustave Adolphe IV. Vienne 1797."
+}

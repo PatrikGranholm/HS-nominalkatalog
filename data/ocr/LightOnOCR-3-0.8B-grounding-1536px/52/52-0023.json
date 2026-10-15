@@ -1,0 +1,16 @@
+{
+ "id": "52-0023",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/23",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.76,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](162,197,291,264) Ystad.\n\n![text](162,307,592,379) F.h.9. avd. [II]:118.\n\n![text](696,816,868,893) 52 029"
+}

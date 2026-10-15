@@ -1,13 +1,16 @@
 {
  "id": "01-0055",
  "canvas": "https://digitalt.kb.se/dark-17834884/canvas/55",
- "engine": "lightonocr",
+ "engine": "vllm",
  "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
  "grounding": true,
- "seconds": 63.72,
+ "temperature": 0.0,
+ "seconds": 3.93,
  "image_size": [
   1536,
   910
  ],
- "text": "![title](46,193,198,256) Acta\n\n![text](44,294,923,545) ecclesiastica et politica apud Suecos 1594 (ett slags dagbok fr. Riksdagen i Upsala 1-21 febr. 1594). Avskrift fr. 1700-talet. 4:0.\n\n![text](188,584,619,654) = Engestr. B.X.1.39."
+ "text": "![title](44,192,198,257) Acta\n\n![text](44,294,922,545) ecclesiastica et politica apud Suecos 1594 (ett slags dagbok fr. Riksdagen i Upsala 1-21 febr. 1594). Avskrift fr. 1700-talet. 4:0.\n\n![text](188,582,618,654) = Engestr. B.X.1.39."
 }

@@ -1,0 +1,16 @@
+{
+ "id": "13-0511",
+ "canvas": "https://digitalt.kb.se/dark-17795920/canvas/511",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.11,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](116,96,418,222) [F l a c k sekr.]\n\n![text](114,269,969,618) Funck, Gustaf (1670-1736) bergmästare, lands- hövding, pres. i Åbo hovrätt Inlaga till Svea hovrätt med översändande av sekr. Flacks till hovrätten ingivna skrift och av Kungl. hovrättens därpå meddelade beslut, 1725\n\n![text](226,673,519,726) i: Autografsaml.\n\n![image](462,807,533,927) black circle with vertical white stripe"
+}

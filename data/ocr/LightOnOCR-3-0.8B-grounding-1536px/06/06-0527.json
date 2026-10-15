@@ -1,0 +1,16 @@
+{
+ "id": "06-0527",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/527",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![header](829,46,959,115) K. 59.\n\n![text](38,217,636,280) Brocman, Nils Reinhold\n\n![text](37,330,962,450) Excerpter ur handskrifter och tryckta arbeten till Danmarks historia. - 1 pf. 4:0."
+}

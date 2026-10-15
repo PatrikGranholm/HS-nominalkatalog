@@ -1,0 +1,16 @@
+{
+ "id": "28-0048",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/48",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.09,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](799,25,950,101) U. 316.\n\n![text](17,227,416,319) [Lidé n, Henric]\n\n![text](28,371,999,795) \"Utdrag utur ... J.H.Lidéns Catalog på des Bibliothek, innehållande: Förteckning på de uti densamma varande Svenska skaldearbeten. Afskriften är tagen i Stockholm och efter självva originalet, samt slutad den 1 junii 1799. Samtliga Poemerna finnas uti Upsala Bibliothek\". Af Stechaus hand. (ant. af Klemming). 4:0."
+}

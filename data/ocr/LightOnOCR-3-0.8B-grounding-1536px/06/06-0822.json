@@ -1,0 +1,16 @@
+{
+ "id": "06-0822",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/822",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](57,117,972,226) B u n g e, Mårten (1693-1749) kungl. sekr., adlad Bungencrona\n\n![text](57,283,488,342) Se: Bungencrona, Mårten"
+}

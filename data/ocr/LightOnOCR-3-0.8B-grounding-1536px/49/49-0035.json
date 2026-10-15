@@ -1,0 +1,16 @@
+{
+ "id": "49-0035",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/35",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](777,10,946,102) $\\times A. 743.$\n\n![text](22,240,725,424) W a d m a r c k , Peter Samuelsson Predikan 18 maj 1741 1 h. 4:0.\n\n![text](698,803,871,884) $\\text{bE0 6b}$"
+}

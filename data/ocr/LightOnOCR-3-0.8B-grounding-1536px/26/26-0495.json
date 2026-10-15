@@ -1,0 +1,16 @@
+{
+ "id": "26-0495",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/495",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](801,22,949,100) B. 164.\n\n![title](27,254,427,321) Landslagen\n\n![text](29,374,992,554) Kristoffers landslag. Skriven i slutet av 1500-t. 558 bl. papp. 4:o. Äldre sign. K.B. 210. - Schlyter, Uppl. XLII, Stadsl. XLV, K.11. LVI."
+}

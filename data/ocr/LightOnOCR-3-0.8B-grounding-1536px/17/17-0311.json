@@ -1,0 +1,16 @@
+{
+ "id": "17-0311",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.35,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](512,98,885,171) Vp 11d:1999/2000:5\n\n![text](204,252,434,324) Haag, Benny\n\n![text](203,369,574,443) Working Class Hero\n\n![text](198,601,935,721) Duplic. pjäsmanus, Stockholms Stads- teater"
+}

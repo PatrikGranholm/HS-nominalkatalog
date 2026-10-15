@@ -1,0 +1,16 @@
+{
+ "id": "15-0211",
+ "canvas": "https://digitalt.kb.se/dark-17833001/canvas/211",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.46,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](88,164,757,284) Geijer, Erik Gustaf (1783-1847) skald, prof.\n\n![text](90,340,707,401) \"De stilla mödors väg du går ...\"\n\n![text](88,424,964,548) Se: Geijer, E.G., \"Ringa gåfvan tag med vänskap opp ...\""
+}

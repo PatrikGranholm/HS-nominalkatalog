@@ -1,0 +1,16 @@
+{
+ "id": "16-0045",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/45",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.65,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](751,34,938,106) A. 902 a.\n\n![text](44,168,514,234) Granada. Yglesia\n\n![text](43,277,974,458) Costumbres y ceremonias que se guardan en la sancta yglesia de Granada y en el chorodella. 1 Vol. Fol. Skinnband.\n\n![text](40,667,203,739) 1936/18."
+}

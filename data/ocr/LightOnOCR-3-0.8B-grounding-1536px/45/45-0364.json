@@ -1,0 +1,16 @@
+{
+ "id": "45-0364",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/364",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](741,48,918,113) SgKB 95/65\n\n![text](62,129,527,194) S t r i n d b e r g, August\n\n![text](63,245,324,306) Sagor. Orig.-ms\n\n![text](704,806,875,881) 45 362"
+}

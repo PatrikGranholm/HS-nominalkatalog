@@ -1,0 +1,16 @@
+{
+ "id": "37-0280",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/280",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](768,32,956,104) i: B. 91.\n\n![text](29,251,756,320) Receptanteckningar\n\n![text](31,364,938,490) från senare hälften av 1500-talet. \"För håld och stingh\" och \"För then nye siuchdomen."
+}

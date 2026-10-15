@@ -1,0 +1,16 @@
+{
+ "id": "20-0202",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/202",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 6.09,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](784,43,933,115) D. 804.\n\n![text](44,192,761,267) [ Horn, Arvid Bernard, Greve ]\n\n![text](42,309,962,677) Instruction hwilken ... Högwählborne Herr Arwid Horn, Grefve och friherre, såsom hans Durchlauchtighets Hertig Carl Fredrichs gouverneur vid des påtagna embete ... Sthlm den 19 aprilis ... 1707.- Fol., ex. på pergament. Undert. Hedvig Sophia.-"
+}

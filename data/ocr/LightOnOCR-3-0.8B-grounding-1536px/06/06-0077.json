@@ -1,0 +1,16 @@
+{
+ "id": "06-0077",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/77",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.81,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](61,114,975,175) B r a n d e l, Henrik Gottfrid (1739-1828) konsul\n\n![text](62,227,217,284) Autograf\n\n![text](120,342,416,397) i: Autografsaml."
+}

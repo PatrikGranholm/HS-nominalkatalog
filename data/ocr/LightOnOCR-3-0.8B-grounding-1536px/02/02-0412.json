@@ -1,0 +1,16 @@
+{
+ "id": "02-0412",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/412",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![page_number](796,7,909,72) Vu 45\n\n![text](42,221,662,309) d'Argens, Marquis\n\n![text](41,327,878,414) Les caractères et les embarras de la cour. Comédie en 3-actes.\n\n![text](161,454,814,522) Drottningholms Bibl. Kat. nr 93."
+}

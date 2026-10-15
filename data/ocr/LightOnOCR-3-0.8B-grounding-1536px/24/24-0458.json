@@ -1,0 +1,16 @@
+{
+ "id": "24-0458",
+ "canvas": "https://digitalt.kb.se/dark-17791126/canvas/458",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![header](629,11,953,71) efter A.247: Paris.\n\n![text](66,199,648,261) [ K r i s t i n a, sv. drottning ]\n\n![text](64,376,938,549) Catalogus librorum manuscriptorum reginae Sueciae [1655]. (Paris, Bibl. nationale ms. lat. 9372). - Fotostatkopia."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "02-0231",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/231",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](84,154,867,227) A n r e p, Aleph Herman (1707-1764) lagman\n\n![text](85,264,922,338) Anhållan om resepass för Daniel Kaijanus 1728\n\n![text](137,382,437,441) i: Autografsaml."
+}

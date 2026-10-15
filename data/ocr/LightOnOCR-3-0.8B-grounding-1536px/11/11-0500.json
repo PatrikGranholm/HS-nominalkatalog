@@ -1,0 +1,16 @@
+{
+ "id": "11-0500",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/500",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.39,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](579,33,924,92) Engestr. B.IX.1.68\n\n![text](19,117,885,233) Ekeblad, Christopher Johansson, överste (1592-1664)\n\n![list](18,257,999,837)\n1. Gust. Adolfs den Stores rättegångs ordinanzia af d. 10 febr. 1614. Avskr. - 2. Dö Krigsartiklar d. 16 martii 1627. Avskr. - 3. [Pierre du Moulin], Heraclitus. Eller Betrachtelse om menniskiones lefuernes fåfängelighet och Eländhijghet. [Övers. av C.J.E., dat. 19 april 1653.] - [4.] Om alla meniskiors Barns Dårhett och syndh, Intill Döden. [C.J.E:s övers. av Die Thorheit und Sünde aller Menschen Kinder in Verrichtung ihres Lebens, Leipzig 1638; övers. dat. 26 april 1653.] 1 vol. 4:o."
+}

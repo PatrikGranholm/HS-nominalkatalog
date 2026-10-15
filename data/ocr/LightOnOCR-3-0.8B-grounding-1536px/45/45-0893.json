@@ -1,0 +1,16 @@
+{
+ "id": "45-0893",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/893",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.04,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![text](18,117,658,177) Sutherland, Carl Arvid\n\n![text](20,229,269,286) Se Söderlund\n\n![page_number](705,801,877,877) 068 57"
+}

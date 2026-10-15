@@ -1,0 +1,16 @@
+{
+ "id": "33-0076",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/76",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.16,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](725,84,931,152) I. n. 9 a.\n\n![title](28,250,507,312) Nordencreutz\n\n![text](30,360,928,538) Stambok tillhörig någon medlem av familjen Nordencreutz i slutet av 1700-talet. En vol. tvär 8:o, helt brunt skinnband."
+}

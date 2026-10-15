@@ -1,0 +1,16 @@
+{
+ "id": "11-0435",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/435",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.9,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](714,27,942,102) i: U. 373.\n\n![text](41,164,740,232) Ehrensvärd, Gustaf Johan\n\n![text](41,277,820,401) Catalogue des Livres de Feu M.le Baron d'Ehrensverd. - 4:o. 14 bl. -"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "19-0134",
+ "canvas": "https://digitalt.kb.se/dark-17799086/canvas/134",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.29,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](42,167,918,244) [ H e d m a n , Johan, målare.]\n\n![text](42,287,961,472) Notis om H- i: Mandelgren, N.M.: Samlingar om Svenska konstnärer. Målare. = I. 52."
+}

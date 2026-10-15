@@ -1,0 +1,16 @@
+{
+ "id": "33-0445",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/445",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.84,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](748,90,914,160) I. 55 a.\n\n![text](31,251,408,317) N y l é n , Herman\n\n![text](31,357,953,544) Elever vid Hermanstorps skola 1851-1860, enl. tillgängliga uppgifter antecknade. Ett häfte fol., blått omslag."
+}

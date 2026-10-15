@@ -1,0 +1,16 @@
+{
+ "id": "06-0871",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/871",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.3,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![text](40,201,637,269) Bureus, Johan Thomesson\n\n![text](40,312,880,494) Adulruna Rediviva. Ex.Tillägnad drottning Kristina. = Rålamb. s. 8:0, nr.9.\n\n![text](40,531,899,655) ——— Ex. tillägnad drottning Kristinas förmyndare. = Rålamb. s. 12:0, nr. 6."
+}

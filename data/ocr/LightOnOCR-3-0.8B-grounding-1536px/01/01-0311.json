@@ -1,0 +1,16 @@
+{
+ "id": "01-0311",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/311",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](772,36,942,109) * D.932.\n\n![text](42,177,561,249) Adolf Fredrik\n\n![text](44,287,946,421) Originalbref och handlingar med konung Adolf Frädriks underskrift, 1749-59."
+}

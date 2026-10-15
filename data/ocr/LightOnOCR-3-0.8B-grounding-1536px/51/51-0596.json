@@ -1,0 +1,16 @@
+{
+ "id": "51-0596",
+ "canvas": "https://digitalt.kb.se/dark-17806604/canvas/596",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 7.6,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![page_number](24,31,68,100) 2.\n\n![text](24,131,864,200) Wexjö stifts matrikel\n\n![text](25,247,999,770) Se: Lagergren, J.J.: Ordinerade prester sedan 1792. i: Lagergren, J.E.: Saml.t.W-s-s herdam. 8. i: I.50:7. \" : Rydstedt, M.: Förteckning ... från 1810. i: Lagergren, J.E.: Saml. 8. i: I.50:7. \" : Hjelmerus, J.Z.: Matrikel 1799 med tillägg af J.E.Lagergren. i: Lagergren Saml.l.I.50:1 \" : Hjelmerus, J.Z.: Matrikel 1799. Med tillägg af Magn.L. Ståhl. I. 159."
+}

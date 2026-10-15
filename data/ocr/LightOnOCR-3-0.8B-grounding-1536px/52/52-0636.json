@@ -1,0 +1,16 @@
+{
+ "id": "52-0636",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/636",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](151,241,664,322) Östuna socken, Sthlms län.\n\n![text](150,357,460,434) F.h.3 bl.14,15.\n\n![text](698,807,872,884) 989 75"
+}

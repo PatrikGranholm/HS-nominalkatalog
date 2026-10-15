@@ -1,0 +1,16 @@
+{
+ "id": "09-0327",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/327",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](42,12,966,90) 2. i: V.s. 143.\n\n![text](42,174,456,244) D a l i n , Olof von\n\n![text](40,286,985,534) [Verser av D-.] Kalottpredikningar.- Förteckning på calottiske församlingens pastorer. - Ragvald Pykes bref till herr Silfverspasserklinga. -\n\n![text](751,588,858,654) m.fl."
+}

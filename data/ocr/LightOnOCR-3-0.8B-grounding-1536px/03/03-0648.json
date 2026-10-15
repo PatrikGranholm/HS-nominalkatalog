@@ -1,0 +1,16 @@
+{
+ "id": "03-0648",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/648",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.47,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![text](44,199,580,271) Benzelius, Gustaf\n\n![text](44,314,559,383) Se: Benzelstierna, Gustaf"
+}

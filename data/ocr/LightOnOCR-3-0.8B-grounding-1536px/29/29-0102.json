@@ -1,0 +1,16 @@
+{
+ "id": "29-0102",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.01,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](785,46,957,109) A. 471 a\n\n![text](30,206,998,269) Lorich, Hans Petter, kh., f. 1712, d. 1798\n\n![text](31,321,994,666) Dissertatio epistolaris qua reverendissimum ... Henricum Benzelium de argumentis, quibus ... Jacobus Carpow satisfactionem Christi pro incredulitate finali negat, devota ... consulit Johannes Petrus Lorich. 4:o. 1 häfte, 34 bl., omsl. av guldpressat papper."
+}

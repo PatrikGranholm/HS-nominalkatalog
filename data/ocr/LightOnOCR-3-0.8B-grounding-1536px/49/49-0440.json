@@ -1,0 +1,16 @@
+{
+ "id": "49-0440",
+ "canvas": "https://digitalt.kb.se/dark-17819123/canvas/440",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.69,
+ "image_size": [
+  1536,
+  898
+ ],
+ "text": "![header](605,33,929,103) Vp 11e:1979/80:10\n\n![text](48,149,555,211) Vampilov, Alexander\n\n![text](48,262,864,379) Andjakten. Övers.: Bengt & Jelena Jangfeldt. Bearb.: G. Elander.\n\n![text](46,432,981,500) Pjäshäfte Stadsteatern spelåret 1979/80. [Duplic.]\n\n![page_number](703,800,877,874) 59b 6b"
+}

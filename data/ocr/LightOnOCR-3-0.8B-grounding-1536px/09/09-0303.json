@@ -1,0 +1,16 @@
+{
+ "id": "09-0303",
+ "canvas": "https://digitalt.kb.se/dark-17816259/canvas/303",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.72,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](792,27,962,104) * D.373.\n\n![text](40,179,456,247) D a l i n , Olof von\n\n![text](38,292,942,418) Svea rikes historia. Del 1.(Sthlm 1747). Med marginalanteckn. af förf. - 4:0."
+}

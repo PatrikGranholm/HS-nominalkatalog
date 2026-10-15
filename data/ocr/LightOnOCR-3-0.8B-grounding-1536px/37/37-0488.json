@@ -1,0 +1,16 @@
+{
+ "id": "37-0488",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/488",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](698,0,883,67) I.r. 2 b.\n\n![text](23,159,559,226) Reuter, Anton Mauritz\n\n![text](24,287,969,447) Dagbok under vistelsen i Sverige 1855 på utresa till Brasilien. 8:o. 1 vol.\n\n![footer](28,861,174,935) 1945/38"
+}

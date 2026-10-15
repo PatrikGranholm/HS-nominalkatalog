@@ -1,0 +1,16 @@
+{
+ "id": "04-0102",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/102",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.48,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](809,27,979,101) B.502 b.\n\n![text](40,203,510,275) Bergfalk, P. E.\n\n![text](42,322,509,385) Svenska Politie Rätten."
+}

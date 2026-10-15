@@ -1,0 +1,16 @@
+{
+ "id": "02-0060",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.71,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](31,222,772,287) Andersson, Anders Kjellsträm\n\n![text](31,333,977,405) Se: Krut-tillverkning, Handlingar rör. x.316"
+}

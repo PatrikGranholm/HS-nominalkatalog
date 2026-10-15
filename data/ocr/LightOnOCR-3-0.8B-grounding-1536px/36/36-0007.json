@@ -1,0 +1,16 @@
+{
+ "id": "36-0007",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/7",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  896
+ ],
+ "text": "![text](68,111,461,180) [ P f e i f f, Sophia\n\n![text](696,106,938,175) (Stockholm) ]\n\n![text](105,254,496,316) biografiska uppgifter\n\n![text](326,370,587,431) i: Ep. L 32:15"
+}

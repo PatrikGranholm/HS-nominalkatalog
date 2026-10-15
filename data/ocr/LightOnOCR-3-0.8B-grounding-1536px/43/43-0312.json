@@ -1,0 +1,16 @@
+{
+ "id": "43-0312",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.93,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](703,27,992,101) i: D. 329:1:2.\n\n![text](27,247,405,317) Sparre, Erik\n\n![text](27,362,702,428) Utdrag ur Erik Sparres minnesbok.\n\n![text](705,801,874,874) 43 311"
+}

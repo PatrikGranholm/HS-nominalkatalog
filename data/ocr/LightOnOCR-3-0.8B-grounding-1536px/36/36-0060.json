@@ -1,0 +1,16 @@
+{
+ "id": "36-0060",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/60",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.88,
+ "image_size": [
+  1536,
+  899
+ ],
+ "text": "![header](718,29,924,106) i: X. 710.\n\n![text](24,252,499,324) P i j l , Anders Samuel\n\n![text](25,364,929,493) Förord till Agner, E., Fundamenta et gymnas- mata geometriæ."
+}

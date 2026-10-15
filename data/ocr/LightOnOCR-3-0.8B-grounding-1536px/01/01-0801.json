@@ -1,0 +1,16 @@
+{
+ "id": "01-0801",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/801",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](590,52,894,124) Vp 11d:1987/88:2\n\n![text](72,161,375,227) A m b l e , Lolo\n\n![text](70,276,264,338) Mot ljuset\n\n![text](68,732,906,808) Pjäshäfte Dramaten spelåret 1987/88 [Duplic.]"
+}

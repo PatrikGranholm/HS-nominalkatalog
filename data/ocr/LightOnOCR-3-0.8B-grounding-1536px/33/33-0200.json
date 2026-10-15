@@ -1,0 +1,16 @@
+{
+ "id": "33-0200",
+ "canvas": "https://digitalt.kb.se/dark-17820291/canvas/200",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.51,
+ "image_size": [
+  1536,
+  921
+ ],
+ "text": "![header](750,6,938,72) L.36:14d.\n\n![text](31,222,943,407) [N o r e l i u s, Vilhelm] bankkamrer, Falun Dikter; 12 tr. & 1 handskr."
+}

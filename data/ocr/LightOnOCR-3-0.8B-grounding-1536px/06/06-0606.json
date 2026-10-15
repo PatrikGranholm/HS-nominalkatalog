@@ -1,0 +1,16 @@
+{
+ "id": "06-0606",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/606",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.38,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](209,261,701,324) Bromma förs., Sthlms län.\n\n![text](208,369,579,441) F.h.3. bl.282-285."
+}

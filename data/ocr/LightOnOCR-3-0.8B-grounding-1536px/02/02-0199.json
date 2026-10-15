@@ -1,0 +1,16 @@
+{
+ "id": "02-0199",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/199",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.04,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![title](27,214,505,279) Anmärkningar\n\n![text](28,321,912,442) En landmans anmärkningar wid swaret ifrån Stockholm öfwer ... hannoverska tractaten.\n\n![text](133,498,661,554) Se: Hannoverska alliansen."
+}

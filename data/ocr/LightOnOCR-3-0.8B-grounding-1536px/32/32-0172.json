@@ -1,0 +1,16 @@
+{
+ "id": "32-0172",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/172",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.45,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](33,116,996,224) Mårtensson, Olof (1604-1679) häradshövding, adlad Berling\n\n![text](37,282,338,342) Se: Berling Olof"
+}

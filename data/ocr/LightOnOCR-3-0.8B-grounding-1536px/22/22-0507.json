@@ -1,0 +1,16 @@
+{
+ "id": "22-0507",
+ "canvas": "https://digitalt.kb.se/dark-17834065/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.05,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![title](42,184,374,260) [ Carl XII ]\n\n![text](40,304,942,481) Handlingar rör. k.C.XII, ifrån d:r Nordbergs bibliotek samlade af Gust.Benzelstjerna. - 4:0.\n\n![text](205,481,592,546) = Engstr. B.II.2.4."
+}

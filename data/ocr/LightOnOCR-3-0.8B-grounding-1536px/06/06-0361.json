@@ -1,0 +1,16 @@
+{
+ "id": "06-0361",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/361",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.22,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](646,12,872,80) i: B. 964.\n\n![text](35,187,470,254) Brenner, Elias\n\n![text](34,295,937,432) Berättelse om våra forna Swerieges konungars mynt."
+}

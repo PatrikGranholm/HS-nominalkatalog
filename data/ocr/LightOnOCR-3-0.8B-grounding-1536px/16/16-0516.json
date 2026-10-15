@@ -1,0 +1,16 @@
+{
+ "id": "16-0516",
+ "canvas": "https://digitalt.kb.se/dark-17812220/canvas/516",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![text](48,174,664,252) [ Gustaf II Adolf ]\n\n![text](46,290,999,367) La vie de Gustave Adolphe.- 2 Vol. Fol. & 4:o.\n\n![text](227,413,657,487) = Engestr. B.I.2,7-8."
+}

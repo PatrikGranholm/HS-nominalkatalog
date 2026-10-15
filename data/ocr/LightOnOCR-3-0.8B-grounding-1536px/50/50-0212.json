@@ -1,0 +1,16 @@
+{
+ "id": "50-0212",
+ "canvas": "https://digitalt.kb.se/dark-17791467/canvas/212",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.33,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](792,19,944,90) P. 1 a.\n\n![text](23,244,703,311) Vergenius, Petrus Paulus\n\n![text](22,357,967,480) De ingenuis moribus et liberalibus studiis liber. Avskrift 1500-talet. St. fol.\n\n![text](712,803,883,875) LLZ 05"
+}

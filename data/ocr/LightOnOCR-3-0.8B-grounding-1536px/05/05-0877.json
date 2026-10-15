@@ -1,0 +1,16 @@
+{
+ "id": "05-0877",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/877",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.78,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](790,11,930,79) D 684:7\n\n![text](72,72,646,239) Boutauld, Michel Les conseils de la sagesse..... Paris 1681\n\n![text](71,328,942,384) Med marginalanteckningar av drottning Kristina.\n\n![image](462,824,533,942) black circular stamp with vertical white line"
+}

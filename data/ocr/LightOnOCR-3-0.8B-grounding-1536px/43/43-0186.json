@@ -1,0 +1,16 @@
+{
+ "id": "43-0186",
+ "canvas": "https://digitalt.kb.se/dark-17799785/canvas/186",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](730,33,904,97) L 10:1-13\n\n![text](64,137,937,261) S o h l m a n, Per August Ferdinand (1824-1874) publicist\n\n![text](65,311,918,379) August Sohlmans samling. [Se fört. i realkat.]\n\n![text](711,804,883,879) S8L Eb"
+}

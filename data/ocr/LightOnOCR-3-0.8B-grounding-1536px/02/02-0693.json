@@ -1,0 +1,16 @@
+{
+ "id": "02-0693",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/693",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.97,
+ "image_size": [
+  1536,
+  915
+ ],
+ "text": "![text](174,307,750,381) Askers socken, Örebro socken.\n\n![text](174,421,483,488) F.h.6. avd.110."
+}

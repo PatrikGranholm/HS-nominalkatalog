@@ -1,0 +1,16 @@
+{
+ "id": "04-0162",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/162",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.64,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](772,22,940,90) M.135 a.\n\n![text](42,247,556,318) Berglund, Tryggve\n\n![text](42,364,983,487) Anteckningar om Rogsta socken i norra Hälsingland. - 4:0, helt grått klotband\n\n![image](462,829,535,951) black circle with vertical white line inside"
+}

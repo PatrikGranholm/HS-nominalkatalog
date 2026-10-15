@@ -1,0 +1,16 @@
+{
+ "id": "35-0040",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/40",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.5,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](46,125,661,198) [P a l m, Cornelius, hantlangare]\n\n![text](46,240,755,312) Cuninghame, Thomas (1691-1759) överste\n\n![text](44,357,978,429) Avskedsintyg för hantlangaren Cornelius Palm, 1733\n\n![text](100,473,398,530) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "39-0101",
+ "canvas": "https://digitalt.kb.se/dark-17811817/canvas/101",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](27,237,985,431) R ü g e n: (Slag mellan sv. och da. d. 8 jan. 1678). Uppställningsplan i: X. 852 a N:o 59-60."
+}

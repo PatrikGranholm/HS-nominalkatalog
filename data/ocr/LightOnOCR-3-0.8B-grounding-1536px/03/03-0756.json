@@ -1,0 +1,16 @@
+{
+ "id": "03-0756",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/756",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](48,176,749,247) Benzelstierna, Gustaf\n\n![text](49,293,985,413) Se: Benzelius, E. Exerpta ex collegiis 1712-13, m.m. G. Benzelstiernas hand.\n\n![text](252,462,661,528) = Engestr. C.V.1.27."
+}

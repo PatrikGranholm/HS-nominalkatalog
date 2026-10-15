@@ -1,0 +1,16 @@
+{
+ "id": "04-0150",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/150",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.08,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](768,22,996,92) i: Vt.128:1.\n\n![text](38,201,574,272) Bergklint, Anders\n\n![text](40,310,961,442) Verser vid hans bröllop med Catharina Rebecka Arrhenie 1732."
+}

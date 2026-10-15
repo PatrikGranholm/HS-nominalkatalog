@@ -1,0 +1,16 @@
+{
+ "id": "41-0480",
+ "canvas": "https://digitalt.kb.se/dark-17818379/canvas/480",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.83,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](796,25,962,96) x. 1007.\n\n![text](25,248,499,314) Sendivogus, M\n\n![text](24,352,967,602) Tripus Chimicus, Strassburg 1628. Lumen chymicum novum, Erfurt 1624. [Avskr.]. Epilogus et Recapitulatio, 1624. Interfolierat ex. med handskrivna tillägg."
+}

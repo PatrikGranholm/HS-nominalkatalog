@@ -1,0 +1,16 @@
+{
+ "id": "11-0170",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/170",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.57,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](794,42,920,110) N. 36.\n\n![text](44,147,459,212) Eenbergh, Joh\n\n![text](43,260,944,562) Kort proof af Dahlske Språkets, uti sine tre dialecter för tiden uti Ellfvedahl, Mohre och Orssa brukelige, med Ulphilae Götska och Isländskan öfverensstämmande under bifogande af svänska uttolkningen. -"
+}

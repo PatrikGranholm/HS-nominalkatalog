@@ -1,0 +1,16 @@
+{
+ "id": "32-0187",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/187",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.37,
+ "image_size": [
+  1536,
+  903
+ ],
+ "text": "![header](805,26,950,94) S. 112.\n\n![text](30,249,487,314) M ä s s a n , Svenska\n\n![text](31,361,988,488) Från 1500-talets senare hälft. 1 tunt konvolut, pappersomslag med påskriven titel."
+}

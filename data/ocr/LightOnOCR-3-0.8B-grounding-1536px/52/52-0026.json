@@ -1,0 +1,16 @@
+{
+ "id": "52-0026",
+ "canvas": "https://digitalt.kb.se/dark-17811961/canvas/26",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.29,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![title](27,249,220,312) Ystad\n\n![text](27,359,946,543) Se: Bæjer, G.H., Beskrifning öfver staden Ystad ... år 1793 M. 118. \" : _______ år 1795. M. 119.\n\n![footer_image](464,831,533,948) circular black stamp with vertical white line\n\n![page_number](698,817,868,891) 920 ZS"
+}

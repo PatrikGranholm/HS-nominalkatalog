@@ -1,0 +1,16 @@
+{
+ "id": "02-0839",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/839",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.74,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](837,29,962,94) A.146.\n\n![text](44,227,440,292) Augustinus\n\n![text](42,334,901,464) De verbis apostoli, [ Sermones ad populum]. Hs från 1200-talet. - Perg. 1 Vol. Fol."
+}

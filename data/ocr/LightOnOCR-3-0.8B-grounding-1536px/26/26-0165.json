@@ -1,0 +1,16 @@
+{
+ "id": "26-0165",
+ "canvas": "https://digitalt.kb.se/dark-17839632/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.75,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](709,31,964,86) L 178:24:12 a\n\n![text](51,142,606,210) Lagerkvist, Pär (1891-1974)\n\n![text](51,257,959,387) HAN SOM FICK LEVA OM SITT LIV. Skådespel i 3 akter. Regiex.\n\n![text](57,439,403,503) (Duplic. pjäsex.)"
+}

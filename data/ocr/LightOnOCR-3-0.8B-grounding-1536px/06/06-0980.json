@@ -1,0 +1,16 @@
+{
+ "id": "06-0980",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/980",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](724,13,970,90) A.987a (nr 34)\n\n![text](44,251,307,317) Bång, Petrus\n\n![text](775,241,964,316) (1633-1696)\n\n![text](46,427,934,605) Observatorum ad novum catechismum holmensem apologia brevis, docens brevem eorum discussionem ab anonymo quodam scriptam et levem."
+}

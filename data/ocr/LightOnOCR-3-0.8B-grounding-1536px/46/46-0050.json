@@ -1,0 +1,16 @@
+{
+ "id": "46-0050",
+ "canvas": "https://digitalt.kb.se/dark-17810386/canvas/50",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header_image](842,3,948,96) handwritten annotation \"J.N.2.\" in red ink\n\n![text](36,191,798,257) $\\mathcal{Y}.\\pi.2.$\n\nSvedelius, Carl Frithiof (1828-1916)\n\n![text](35,370,953,488) Utkast och materialier till lefnadsteckning öfver Olof Ingelsson Rabenius (1730-1772). 29 s. Fol. Pappbd.\n\n![text](707,800,875,872) 670 97"
+}

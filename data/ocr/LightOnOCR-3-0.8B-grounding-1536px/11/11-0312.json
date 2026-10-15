@@ -1,0 +1,16 @@
+{
+ "id": "11-0312",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/312",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.99,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![title](42,162,598,242) [ Ehrenstierna ]\n\n![text](42,281,938,406) Sköldebref för assessorn Theophilus Mellijn, adl. Ehrenstjerna 1683. Afskr.\n\n![text](144,404,920,581) i: Gahm Persson, S.L.: Egenhänd. afskr. af handl. rör. Svenska private perner l. Nr.32. - = I. 30."
+}

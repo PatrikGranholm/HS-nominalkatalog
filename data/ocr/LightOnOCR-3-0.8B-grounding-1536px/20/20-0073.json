@@ -1,0 +1,16 @@
+{
+ "id": "20-0073",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.08,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](630,42,933,111) Vp 11e:1970/71:8\n\n![text](51,127,819,309) Holm & Annika & Westerb erg, Staffan (1934- )\n\n![text](53,358,729,417) Se: Westerberg, Staffan. Gula Tassen"
+}

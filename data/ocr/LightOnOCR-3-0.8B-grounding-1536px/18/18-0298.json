@@ -1,0 +1,16 @@
+{
+ "id": "18-0298",
+ "canvas": "https://digitalt.kb.se/dark-17803734/canvas/298",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.56,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](585,81,887,145) Vp 11d:1990/91:7\n\n![text](66,191,427,249) H a n d k e , Peter\n\n![text](64,299,924,414) Kaspar. Övers.: Karin Johannisson. Bearb.: Pia Forsgren\n\n![text](64,522,920,588) Pjäshäfte Dramaten spelåret 1990/91. [Duplic.]"
+}

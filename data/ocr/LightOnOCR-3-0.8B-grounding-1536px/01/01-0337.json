@@ -1,0 +1,16 @@
+{
+ "id": "01-0337",
+ "canvas": "https://digitalt.kb.se/dark-17834884/canvas/337",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.32,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](759,43,864,111) R. 1.\n\n![text](42,178,533,242) Advielle, Victor,\n\n![text](42,284,985,698) Brev, uppsatser och anteckningar, innehållande litteratur-och konsthistoriska samt bibliografiska notiser rörande Sverige.... Breven äro ställda dels till kungl. Bibliotekarien Klemming, dels till svenska militärattachén i Paris överstlöjtnant Staaff och datera från 1870-72."
+}

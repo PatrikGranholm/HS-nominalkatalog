@@ -1,0 +1,16 @@
+{
+ "id": "20-0640",
+ "canvas": "https://digitalt.kb.se/dark-17800561/canvas/640",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.47,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](38,172,476,242) Hälsingland\n\n![text](38,288,916,419) Se: Brocman, N.R.: Resa till Hälsingland ... = F.e. 23."
+}

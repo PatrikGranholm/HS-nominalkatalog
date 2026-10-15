@@ -1,0 +1,16 @@
+{
+ "id": "28-0118",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/118",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.92,
+ "image_size": [
+  1536,
+  918
+ ],
+ "text": "![header](561,68,866,140) Vo. 24 a: 1-11.\n\n![text](48,158,244,224) L i g a n\n\n![text](48,324,994,476) Sällskapet Ligans stadgar, arkiv och handlingar för åren 1877-1886. 11 häften, 8:0 & 4:0."
+}

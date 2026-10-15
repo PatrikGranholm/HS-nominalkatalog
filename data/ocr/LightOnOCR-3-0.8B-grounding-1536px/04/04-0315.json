@@ -1,0 +1,16 @@
+{
+ "id": "04-0315",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/315",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.02,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](657,46,928,112) M 171 a 17:1-6\n\n![text](90,217,637,279) Bergsregementet\n\n![text](90,333,907,450) Dahlgren, Erik W., Excerpter angående Bergsregementet 1644-1688."
+}

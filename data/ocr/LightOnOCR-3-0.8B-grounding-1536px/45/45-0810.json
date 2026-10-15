@@ -1,0 +1,16 @@
+{
+ "id": "45-0810",
+ "canvas": "https://digitalt.kb.se/dark-17809662/canvas/810",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.23,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](783,18,950,103) *D. 836.\n\n![text](25,244,971,487) Successions-rättigheten Skrifter om successions-rättigheten til Sweriges krona. ... Stockholm 1719.\n\n![text](700,803,872,884) 45 807"
+}

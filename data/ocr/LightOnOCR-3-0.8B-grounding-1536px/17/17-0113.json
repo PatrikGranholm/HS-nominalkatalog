@@ -1,0 +1,16 @@
+{
+ "id": "17-0113",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/113",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.36,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![text](31,224,731,297) [G y l l e n s t i e r n a, Jöran]\n\n![text](29,342,990,464) Fullmakt för J- G- att vara riksamiral, 10 jan. 1612.\n\n![text](87,503,662,578) i: Engestr. B.I.1.1. (nr 46)."
+}

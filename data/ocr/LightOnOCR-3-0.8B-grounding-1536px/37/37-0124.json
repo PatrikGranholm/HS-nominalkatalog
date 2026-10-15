@@ -1,0 +1,16 @@
+{
+ "id": "37-0124",
+ "canvas": "https://digitalt.kb.se/dark-17811426/canvas/124",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![text](55,203,555,274) [ R a a b, Axel (1808-1885) ]\n\n![text](56,381,668,444) Schönbeck, H. O., Anteckningar om R.\n\n![text](274,492,703,564) I: I. 68:2, bl. 317-319."
+}

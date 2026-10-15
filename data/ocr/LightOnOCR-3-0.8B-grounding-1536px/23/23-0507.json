@@ -1,0 +1,16 @@
+{
+ "id": "23-0507",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/507",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](800,25,925,96) I. k. 7.\n\n![text](27,244,953,484) Klercker, Carl Nathanael af Sammandrag öfver kåstnaden för sköldebref och introduction 1780, 1781. Orig. Fol."
+}

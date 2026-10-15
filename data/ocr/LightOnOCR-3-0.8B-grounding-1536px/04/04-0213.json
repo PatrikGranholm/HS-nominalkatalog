@@ -1,0 +1,16 @@
+{
+ "id": "04-0213",
+ "canvas": "https://digitalt.kb.se/dark-17798210/canvas/213",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.37,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](581,61,882,127) Vp 11d:1986/87:4\n\n![text](81,167,733,236) Bergman, Hjalmar (1883–1931)\n\n![text](80,287,919,399) Markurells i Wadköping. Komedi. Bearb.: Bernt Callenbo.\n\n![text](81,680,934,747) Pjäshäfte Dramaten spelåret 1986/87. [Duplic.]\n\n![image](458,830,530,953) black circular hole with vertical line through center"
+}

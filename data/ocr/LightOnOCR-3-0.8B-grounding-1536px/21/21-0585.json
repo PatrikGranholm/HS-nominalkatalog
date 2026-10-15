@@ -1,0 +1,16 @@
+{
+ "id": "21-0585",
+ "canvas": "https://digitalt.kb.se/dark-17804159/canvas/585",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.03,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](55,109,764,181) [Johnsson, Harald, (1886-1936)]\n\n![text](56,230,742,349) Johnsson, Pehr Harald Johnsson. In memoriam. [Dikt].\n\n![text](149,398,318,465) i: L 73:1"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "40-0156",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/156",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.38,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](722,15,933,178) Autograf - Samlingen\n\n![text](27,247,975,505) S a l t z a , Evert Fredric von Dikter i egenhändig utskrift. 2 ark 4:0, 28:v. 2 ark 8:0"
+}

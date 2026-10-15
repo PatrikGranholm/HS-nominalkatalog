@@ -1,0 +1,16 @@
+{
+ "id": "36-0099",
+ "canvas": "https://digitalt.kb.se/dark-17787592/canvas/99",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.53,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![header](801,32,953,109) M. 157.\n\n![text](27,254,587,317) Piranesi, Francesco\n\n![text](29,364,992,493) Voyage de Naples jusqu'à Portici et Herculanum. (En slags resehandbok). Orig. 4:0."
+}

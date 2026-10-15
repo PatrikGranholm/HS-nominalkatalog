@@ -1,0 +1,16 @@
+{
+ "id": "08-0444",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/444",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![header](712,15,940,86) i: Vu. 66.\n\n![text](42,129,454,199) [Cronhjelm]\n\n![text](38,241,904,372) Strödda skrifter på franska och latin från Cronhjelmska fideikommisset Flosta. -"
+}

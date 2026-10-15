@@ -1,0 +1,16 @@
+{
+ "id": "28-0386",
+ "canvas": "https://digitalt.kb.se/dark-17815297/canvas/386",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.35,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](716,46,962,128) i: V.s. 143.\n\n![text](25,244,644,311) Lindegren, Carl Johan\n\n![text](25,356,988,769) [Verser m.m. av L-.] Herr Lindegrens wisa och sidsta afsked med sin fru år 1807.- Bref från Carl Lindegren på gäldstugan till brukspatron B.M.Björkman.- Tyska probsten.- Tacksägelse för erhållen pension som opera secter 26/5 1835.- Ord efter Schiller.- Visa, november 1799.- Till min rika släkting."
+}

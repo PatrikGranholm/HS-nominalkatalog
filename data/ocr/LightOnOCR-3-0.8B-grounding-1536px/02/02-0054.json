@@ -1,0 +1,16 @@
+{
+ "id": "02-0054",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/54",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.19,
+ "image_size": [
+  1536,
+  907
+ ],
+ "text": "![header](612,53,765,113) L 95:2:4\n\n![text](39,132,872,248) Anders en Nex ö, Martin (1869-1954) da. författare\n\n![text](39,279,871,340) De tomma platsernas passagerare. Sthlm 1944.\n\n![text](40,372,557,425) Med ded. till Moa Martinson."
+}

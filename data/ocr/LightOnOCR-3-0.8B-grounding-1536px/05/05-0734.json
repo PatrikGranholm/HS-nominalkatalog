@@ -1,0 +1,16 @@
+{
+ "id": "05-0734",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/734",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.69,
+ "image_size": [
+  1536,
+  991
+ ],
+ "text": "![text](40,167,670,237) [Borelius, Johan Jacob]\n\n![text](37,272,996,389) Se: Boström, Chr. J.: Om den speculativa Philosophen Hr. J. J. Borelius i Calmar.\n\n![list](542,396,672,457)\nP. 29."
+}

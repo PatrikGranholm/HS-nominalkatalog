@@ -1,0 +1,16 @@
+{
+ "id": "35-0306",
+ "canvas": "https://digitalt.kb.se/dark-17805325/canvas/306",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.62,
+ "image_size": [
+  1536,
+  912
+ ],
+ "text": "![header](783,29,974,106) F. h. 13.\n\n![text](29,246,670,314) Peringskiöld, Johan\n\n![text](29,355,997,484) Konunga-Tal eller Förteckning på Swea och Götha Rikes Konungar och Drotningar ..."
+}

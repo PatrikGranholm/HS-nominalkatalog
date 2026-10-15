@@ -1,0 +1,16 @@
+{
+ "id": "10-0135",
+ "canvas": "https://digitalt.kb.se/dark-17811736/canvas/135",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.87,
+ "image_size": [
+  1536,
+  909
+ ],
+ "text": "![header](816,11,988,92) * D.166.\n\n![text](38,166,472,247) $h$\n\nDocumenter.\n\n![text](38,287,999,421) Historiska documenter från 1500-och 1600-talen. -Samlingsband. 1 Vol. 4:o."
+}

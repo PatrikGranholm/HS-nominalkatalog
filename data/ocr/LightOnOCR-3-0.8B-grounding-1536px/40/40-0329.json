@@ -1,0 +1,16 @@
+{
+ "id": "40-0329",
+ "canvas": "https://digitalt.kb.se/dark-17828239/canvas/329",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.34,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![text](164,204,650,267) Sandsjö socken, Jönk. län.\n\n![text](164,317,529,379) Se: Norra Sandsjö.\n\n![text](164,432,690,493) Sandsjö socken, Kronob. län.\n\n![text](164,544,528,606) Se: Södra Sandsjö."
+}

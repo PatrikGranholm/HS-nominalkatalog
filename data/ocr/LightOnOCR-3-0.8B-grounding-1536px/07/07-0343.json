@@ -1,0 +1,16 @@
+{
+ "id": "07-0343",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/343",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.59,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](40,167,924,240) [Catechismus Holmensis]\n\n![text](38,284,962,410) Se: Bång, P.: Observationes ad novum catechismum Holmensem."
+}

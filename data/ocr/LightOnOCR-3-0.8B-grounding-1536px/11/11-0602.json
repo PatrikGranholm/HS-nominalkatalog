@@ -1,0 +1,16 @@
+{
+ "id": "11-0602",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/602",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.13,
+ "image_size": [
+  1536,
+  902
+ ],
+ "text": "![page_number](761,84,881,148) I e 30\n\n![text](59,194,875,367) E k e c r a n t z , Thor Emanuel (1856-1939) farmaceut, prof., föreståndare för Farmaceutiska inst.\n\n![text](60,429,854,485) Minnen från ett långt och växlingsrikt liv."
+}

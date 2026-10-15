@@ -1,0 +1,16 @@
+{
+ "id": "17-0120",
+ "canvas": "https://digitalt.kb.se/dark-17811365/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.0,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](69,127,939,319) [Gyllenstierna, Nils (1648-1720) fältmarskalk, pres. i krigskollegium]\n\n![text](66,416,702,483) Baas, Bengt ( -1726) hovrättsråd\n\n![text](64,527,830,651) Inlaga till Åbo hovrätt ang. tvist om det Gyllenstiernska stärbhuset 1712\n\n![text](122,703,417,761) i: Autografsaml."
+}

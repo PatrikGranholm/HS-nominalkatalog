@@ -1,0 +1,16 @@
+{
+ "id": "03-0494",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/494",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.0,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![header](855,31,959,101) Vf 35\n\n![text](62,117,785,181) Bellman, Carl Michael (1740-1795)\n\n![text](62,226,955,342) Zions högtid. Sthlm 1787. Med egenhändig dedikation till fru Kempensköld."
+}

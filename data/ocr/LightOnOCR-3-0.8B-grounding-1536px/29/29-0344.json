@@ -1,0 +1,16 @@
+{
+ "id": "29-0344",
+ "canvas": "https://digitalt.kb.se/dark-17810200/canvas/344",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.23,
+ "image_size": [
+  1536,
+  904
+ ],
+ "text": "![header](800,1,951,91) B. 343.\n\n![text](29,281,441,346) Lundius, Carl\n\n![text](29,394,988,573) En kort förklarning öfwer Svenska laghboken af den ädle och vittförfarne Herrens Caroli Lundii Privat. Lect. i Uppsala hållen i Octob. 1698."
+}

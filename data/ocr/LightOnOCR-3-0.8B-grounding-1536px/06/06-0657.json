@@ -1,0 +1,16 @@
+{
+ "id": "06-0657",
+ "canvas": "https://digitalt.kb.se/dark-17790063/canvas/657",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.55,
+ "image_size": [
+  1536,
+  920
+ ],
+ "text": "![text](70,122,351,190) [B r u n, Mats]\n\n![text](68,234,870,296) Båld, Anders Andreae (1679–1751) kyrkoherde\n\n![text](68,344,961,471) Äktenskapsbevis för Mats Brun och Augusta Åberg, 1749\n\n![text](127,524,423,578) i: Autografsaml."
+}

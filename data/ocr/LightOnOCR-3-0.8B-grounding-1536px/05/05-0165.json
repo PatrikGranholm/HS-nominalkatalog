@@ -1,0 +1,16 @@
+{
+ "id": "05-0165",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/165",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.14,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](594,53,898,127) Vp 11d:1972/73:3\n\n![text](80,168,657,287) Björkman, Lars E. (1930- ) förf.\n\n![text](81,351,214,407) Pampen.\n\n![text](82,508,900,576) Pjäshäfte Dramaten spelåret 1972/73. [Dupl.]"
+}

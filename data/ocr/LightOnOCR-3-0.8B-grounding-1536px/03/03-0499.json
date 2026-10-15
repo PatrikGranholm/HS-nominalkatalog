@@ -1,0 +1,16 @@
+{
+ "id": "03-0499",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/499",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.79,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](81,106,860,177) [ Bellman, Carl Michael (1740-1795)]\n\n![text](82,226,549,284) Se: Bellman, Johan Arendt\n\n![text](81,398,512,458) i : Autografaml.böcker"
+}

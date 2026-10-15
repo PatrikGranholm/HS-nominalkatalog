@@ -1,0 +1,16 @@
+{
+ "id": "48-0075",
+ "canvas": "https://digitalt.kb.se/dark-17828485/canvas/75",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.02,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](88,135,594,212) [ Troili, Gustav Uno ]\n\n![text](127,307,464,375) Bouppteckning 1875\n\n![text](459,454,646,517) i: L 50:11\n\n![image](465,826,537,944) circular stamp with vertical black and gray stripes\n\n![text](706,806,877,877) b20 8b"
+}

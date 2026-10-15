@@ -1,0 +1,16 @@
+{
+ "id": "03-0078",
+ "canvas": "https://digitalt.kb.se/dark-17817342/canvas/78",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 2.99,
+ "image_size": [
+  1536,
+  914
+ ],
+ "text": "![text](159,257,671,327) Balingsta socken, Ups. län.\n\n![text](157,367,448,438) F.h.2:263-267."
+}

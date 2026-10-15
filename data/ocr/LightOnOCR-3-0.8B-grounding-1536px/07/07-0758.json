@@ -1,0 +1,16 @@
+{
+ "id": "07-0758",
+ "canvas": "https://digitalt.kb.se/dark-17807105/canvas/758",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.26,
+ "image_size": [
+  1536,
+  900
+ ],
+ "text": "![header](801,42,966,109) I.h. 19.\n\n![text](49,177,964,304) Christiern, Harald af (1751-99) Kontre-amiral.\n\n![text](49,359,947,540) Tal vid Contre-amiralen Johan Hisingskölds (1725-97) graf uti Carlskrona 1797, då banéret sönderslogs. Afskrift. - 4:0."
+}

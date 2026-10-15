@@ -1,0 +1,16 @@
+{
+ "id": "05-0073",
+ "canvas": "https://digitalt.kb.se/dark-17851766/canvas/73",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 5.06,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](794,51,957,112) I.b. 41.\n\n![text](44,192,938,311) [Bjelkenstjerna, Karin Axelsdotter, f.Tott]\n\n![text](40,324,962,622) Arfskifte emellan salige frw Karines barn på Edeby 1559: Måens Iuarsons[Liljeörn] och Iuar Iuarsons part(1/3) sampt then part Hans Claeson [Bjelkenstjerna] them skencte... Orig. - 4:0."
+}

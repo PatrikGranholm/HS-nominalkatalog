@@ -1,0 +1,16 @@
+{
+ "id": "02-0080",
+ "canvas": "https://digitalt.kb.se/dark-17804839/canvas/80",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.6,
+ "image_size": [
+  1536,
+  911
+ ],
+ "text": "![text](64,134,773,253) Anderson, Axel Ivar (1891- fil.dr., chefredaktör\n\n![text](66,311,903,487) Anteckningar av Ivar Anderson: Rudolf Kjellén till Ernst Trygger 6/7 1911, 16/9 1912, 29/9 1912.\n\n![text](196,538,330,599) i: L 91"
+}

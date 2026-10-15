@@ -1,0 +1,16 @@
+{
+ "id": "32-0155",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/155",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.15,
+ "image_size": [
+  1536,
+  910
+ ],
+ "text": "![text](27,240,750,317) [M å n e s k ö l d , Johan Karlson]\n\n![text](27,354,886,431) Vapen, måladt som exlibris med årtal 1595.\n\n![text](231,466,642,540) Rålamb. 4:o. N:o 14."
+}

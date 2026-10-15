@@ -1,0 +1,16 @@
+{
+ "id": "11-0529",
+ "canvas": "https://digitalt.kb.se/dark-17805852/canvas/529",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 4.24,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![text](31,130,883,236) E k e b l a d, Claes (1708-1771) kanslerpres., kansler\n\n![text](34,301,606,361) Autografer, 3 st., 1755 & odat.\n\n![text](88,418,385,474) i: Autografsaml."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "23-0518",
+ "canvas": "https://digitalt.kb.se/dark-17797296/canvas/518",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.25,
+ "image_size": [
+  1536,
+  913
+ ],
+ "text": "![header](822,16,972,96) x. 806.\n\n![text](27,247,668,311) Klercker, Carl Ulrik af\n\n![text](26,367,974,551) Journaler under Fregatten Thetis expedition åt Medelhafvet 1797-99. och under Cutterbriggen Alexanders kryssning i Finska viken. 1796 m.m."
+}

@@ -1,0 +1,16 @@
+{
+ "id": "32-0140",
+ "canvas": "https://digitalt.kb.se/dark-17803768/canvas/140",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.82,
+ "image_size": [
+  1536,
+  908
+ ],
+ "text": "![header](824,39,950,116) X. 71.\n\n![text](27,245,344,317) Myologia\n\n![text](28,358,953,484) Collegium de myologia. 1 vol. 4:o. fr. slutet af 1700-talet."
+}

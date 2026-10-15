@@ -1,0 +1,16 @@
+{
+ "id": "08-0120",
+ "canvas": "https://digitalt.kb.se/dark-17819380/canvas/120",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 1.35,
+ "image_size": [
+  1536,
+  906
+ ],
+ "text": "![text](38,172,518,250) Codex Livijn\n\n![text](38,292,233,367) = B. 162."
+}

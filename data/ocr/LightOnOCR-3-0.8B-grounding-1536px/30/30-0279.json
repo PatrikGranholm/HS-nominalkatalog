@@ -1,0 +1,16 @@
+{
+ "id": "30-0279",
+ "canvas": "https://digitalt.kb.se/dark-17810177/canvas/279",
+ "engine": "vllm",
+ "model": "lightonai/LightOnOCR-3-0.8B",
+ "device": "vllm",
+ "workers": 16,
+ "grounding": true,
+ "temperature": 0.0,
+ "seconds": 3.44,
+ "image_size": [
+  1536,
+  905
+ ],
+ "text": "![header](807,44,976,118) I. m. 6.\n\n![text](14,192,958,270) [Manderström, Fredrik Ulrik, frih.]\n\n![text](11,312,992,437) Handlingar rör. frih. Fredrik Ulrik Manderström. Fol. 1 pf."
+}
