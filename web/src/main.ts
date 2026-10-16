@@ -3,7 +3,7 @@ import type MiniSearch from "minisearch";
 import { type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
-import { CLASS_LABELS, FACETS, NAMED_SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, valueLabel, valuesOf } from "./facets";
+import { CLASS_LABELS, FACETS, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -315,8 +315,12 @@ function renderFacets(r: Route, counts: Counts | null): void {
   };
   const withVolumes = (v: string, label: string, n: number, more = "") =>
     row("signum", v, label, n).replace("</li>", `${volumes(v.slice(2))}${more}</li>`);
-  // letters A-Ö, then the named series in their own order
-  const rank = (k: string) => NAMED_SIGNUM_ORDER.indexOf(k.slice(2));
+  // Autografsamlingen, the letters A-Ö, then the named classes in their order
+  const rank = (k: string) => {
+    const first = SIGNUM_ORDER.first.indexOf(k.slice(2));
+    const last = SIGNUM_ORDER.last.indexOf(k.slice(2));
+    return first >= 0 ? first - SIGNUM_ORDER.first.length : last + 1;
+  };
   const letters = [...sig].filter(([v]) => v.startsWith("k:")).sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0], "sv"));
   const letterRows = letters
     .map(([k, n]) => {

@@ -30,10 +30,14 @@ export const CLASS_LABELS: Record<string, string> = {
 // The lettered series, in normalized form ("D 944", "Fl 9", "Vp 11d", "Vö 27"),
 // and Ep, the letters, by the writer's initial ("Ep S 53"):
 const SERIES_RE = /^(?:[A-DFH-Y]|[FHIJ][a-x]|V[a-xö]|Ep [A-ZÅÄÖ]) \d{1,4}[a-z]?$/;
-// and the named ones, as typed, each with the name it is listed under. These
-// are listed under Signum after the letters, in this order:
+// and the named ones, as typed, each with the name it is listed under and how
+// its volume is named (null: no volumes). Autografsamlingen is listed under
+// Signum before the letters, the others after them in this order:
 const fmt = (f: string) => (/^fol$/i.test(f) ? "Fol." : f.replace(/:0$/, ":o")); // "4:0" is the OCR's 4:o
-const NAMED_SIGNA: [RegExp, string, (m: RegExpMatchArray) => string][] = [
+const SIGNUM_FIRST: [RegExp, string, null][] = [
+  [/^(?:Autogr|Autogf|Autogäf|Aytogr|Autrogr)/i, "Autografsamlingen", null],
+];
+const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] = [
   [/^(?:Cod\.\s?)?Isl\.\s?(Perg|Papp)\.?\s?-?\s?(Fol|4:[o0]|8:[o0]|12:[o0])\.?\s?nr\.?\s?(\d{1,4})/i, "Isl.",
     (m) => `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()}. ${fmt(m[2])} ${m[3]}`],
   [/^Engestr\s?\.\s?([BC])\.\s?([IVXLC]+)\.\s?(\d+)(?:\s?\.\s?(\d+))?/, "Engestr.",
@@ -44,20 +48,20 @@ const NAMED_SIGNA: [RegExp, string, (m: RegExpMatchArray) => string][] = [
   // "Rål. 4:o 174", also written out: "Rålamb. saml. Fol. nr 22", "Rålamb.s. 4:0, nr.100"
   [/^R[åa]l(?:amb|ams)?\.?\s?(?:s(?:aml)?\.\s?)?(Fol|4:[o0]|8:[o0]|12:[o0])\.?,?\s?(?:nr[.,]?\s?)?(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/iu, "Rål.",
     (m) => `${fmt(m[1])} ${m[2]}${m[3] ?? ""}`],
+  [/^SgKB Smirnoff/, "SgKB Smirnoff", null],
+  [/^Sg\s?K\s?B/, "SgKB", null], // "SgKB: doss. 2", "Sg KB doss. 1", "SgK Bdoss.: 1"
+  [/^Acc\.\s?(\d{4}\/\d{1,3})/i, "Acc.", (m) => m[1]], // "Acc. 1982/73", "acc. 1987/10 [L]"
 ];
-export const NAMED_SIGNUM_ORDER = [...new Set(NAMED_SIGNA.map(([, name]) => name))];
-// and these under Samlingar:
+/** Signum's named classes: those before the letters, and those after. */
+export const SIGNUM_ORDER = {
+  first: SIGNUM_FIRST.map(([, name]) => name),
+  last: [...new Set(NAMED_SIGNA.map(([, name]) => name))],
+};
+// and these under Samlingar (none on the cards so far):
 const NAMED: [RegExp, string][] = [
   [/^Til\.\s?(?:Esp|Fr|It|Lat|Ty)\.\s?\d{1,4}/, "Til."],
   [/^Cod\.\s?Orient\.\s?\d{1,4}/, "Cod. Orient."],
-  [/^Acc\.\s?\d{4}\/\d{1,3}/i, "Acc."],
   [/^Osign\./, "Osign."],
-  [/^SgKB Smirnoff/, "SgKB Smirnoff"],
-  [/^Sg\s?K\s?B/, "SgKB"], // "SgKB: doss. 2", "Sg KB doss. 1", "SgK Bdoss.: 1"
-];
-// Collections named in words rather than by shelfmark.
-const COLLECTIONS: [RegExp, string][] = [
-  [/^(?:Autogr|Autogf|Autogäf|Aytogr|Autrogr)/i, "Autografsamlingen"],
 ];
 
 // Series letters, a volume number and an optional letter after it, however
@@ -67,16 +71,17 @@ const VOLUME_RE = /^([A-ZÅÄÖ])(?:\s?\.?\s?([a-zåäöA-ZÅÄÖ])(?!\p{L}))?\s
 
 /** Shelfmark values of a card: "k:L" for the letter (subject class), "s:Fl"
  * for a lettered series, "v:Fl 9" for a volume in it, "k:Rål." for a named
- * series listed with the letters ("v:Rål. 4:o 174"), "c:Acc." for one listed under Samlingar. Ep is a class of its own, its series the writers'
+ * class listed with the letters ("v:Rål. 4:o 174"), "c:Til." for one listed
+ * under Samlingar. Ep is a class of its own, its series the writers'
  * initials: "k:Ep", "s:Ep S", "v:Ep S 53". */
 export function shelfValues(shelfmark: string): string[] {
   // continuation number ("1. L.35"), "i:", "efter", raised x or asterisk
   const s = shelfmark.replace(/^(?:\d{1,2}[.:]\s)?(?:i\s*[:;]\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×]*(?:x(?=[A-ZÅÄÖ]))?/, "");
-  for (const [re, name, volume] of NAMED_SIGNA) {
+  for (const [re, name, volume] of [...SIGNUM_FIRST, ...NAMED_SIGNA]) {
     const m = s.match(re);
-    if (m) return [`k:${name}`, `v:${name} ${volume(m)}`];
+    if (m) return volume ? [`k:${name}`, `v:${name} ${volume(m)}`] : [`k:${name}`];
   }
-  for (const [re, name] of [...NAMED, ...COLLECTIONS]) if (re.test(s)) return [`c:${name}`];
+  for (const [re, name] of NAMED) if (re.test(s)) return [`c:${name}`];
   const ep = s.match(/^Ep\s?\.?\s?([A-ZÅÄÖ])\s?\.?\s?(\d+)(?:\s?([a-z])(?!\p{L}))?/u);
   if (ep) {
     const volume = `Ep ${ep[1]} ${ep[2].replace(/^0+(?=\d)/, "")}${ep[3] ?? ""}`;

@@ -1,7 +1,7 @@
 # Shelfmarks and the filter panel
 
-How shelfmarks (signa) get from the OCR text to the Signum and Samlingar filters in the web app,
-and where to change the rules. Figures are from the full catalogue as of commit `4b0b7dc3`.
+How shelfmarks (signa) get from the OCR text to the Signum filter in the web app,
+and where to change the rules. Figures are from the full catalogue as of 2026-10-16.
 
 ```
 OCR text ──► pipeline/parse.py ──────────────► web/src/facets.ts ──────────────► web/src/main.ts
@@ -53,10 +53,10 @@ Each parsed shelfmark gets zero or more facet values:
 
 | value | meaning | example |
 |---|---|---|
-| `k:` | class: a letter, Ep, or a named series | `k:D`, `k:Ep`, `k:Engestr.` |
+| `k:` | class: a letter, Ep, or a named class | `k:D`, `k:Ep`, `k:Engestr.`, `k:Autografsamlingen` |
 | `s:` | series within the class | `s:D`, `s:Fl`, `s:Ep S` |
-| `v:` | volume | `v:D 944`, `v:Ep S 53`, `v:Rål. 4:o 174a` |
-| `c:` | entry under Samlingar | `c:Autografsamlingen` |
+| `v:` | volume | `v:D 944`, `v:Ep S 53`, `v:Rål. 4:o 174a`, `v:Acc. 1982/73` |
+| `c:` | entry under Samlingar (none on the cards so far) | `c:Til.` |
 
 Before matching, these are removed from the start: a continuation number (`1. L.35`), `i:` or `i` with no colon,
 `efter`, an asterisk, a raised `x`/`×`, and the OCR artefact `annotation "`.
@@ -88,31 +88,32 @@ pattern:
 |Engestr.\s([BC]\.(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})\.\d*\.\d*)|Osign.|SgKB Smirnoff
 ```
 
-It was then extended with Ep, Vö, the H and J sub-series, Y and SgKB, and E and G were removed. The current rules:
+It was then extended with Ep, Vö, the H and J sub-series, Y, SgKB and Autografsamlingen, and E and G were removed.
+The current rules:
 
 | listed under | what counts | where in `facets.ts` |
 |---|---|---|
 | Signum, letters | `A`–`Y` except E and G | `SERIES_RE` |
 | Signum, sub-series | `F`, `H`, `I`, `J` + `a`–`x`; `V` + `a`–`x` or `ö` | `SERIES_RE` |
 | Signum, Ep | `Ep` + the writer's initial + number | `SERIES_RE` |
-| Signum, after Y | Isl., Engestr., Huseby, Rål. (in this order) | `NAMED_SIGNA` |
-| Samlingar | Til., Cod. Orient., Acc., Osign., SgKB Smirnoff, SgKB | `NAMED` |
-| Samlingar | Autografsamlingen (and its OCR misspellings) | `COLLECTIONS` |
+| Signum, before A | Autografsamlingen (and its OCR misspellings) | `SIGNUM_FIRST` |
+| Signum, after Y | Isl., Engestr., Huseby, Rål., SgKB Smirnoff, SgKB, Acc. (in this order) | `NAMED_SIGNA` |
+| Samlingar | Til., Cod. Orient., Osign. (no cards so far, so the section is hidden) | `NAMED` |
 
 The volume number is 1–4 digits with an optional letter (`D 944`, `Vp 11d`).
 
 To change the whitelist:
 - **Add a letter or sub-series:** edit the character classes in `SERIES_RE`.
-- **Add a named series to Signum:** add an entry to `NAMED_SIGNA`. Its position in the list is its position after
-  Y, and its function builds the volume name.
-- **Add an entry to Samlingar:** add it to `NAMED` (a shelfmark form) or `COLLECTIONS` (a collection named in
-  words).
+- **Add a named class to Signum:** add an entry to `NAMED_SIGNA` (after Y) or `SIGNUM_FIRST` (before A). Its
+  position in the list is its position in the panel. Its function builds the volume name, and `null` means the
+  class has no volumes (Autografsamlingen, SgKB).
+- **Add an entry to Samlingar:** add it to `NAMED`.
 
 No rebuild is needed; the dev server reloads.
 
-**Coverage:** 27,233 of the 31,267 parsed shelfmarks get a value, on 26,691 of the 35,114 searchable cards. There
-are 28 classes, 123 series and 8,610 volumes. The largest classes are V (4,363 cards), L (3,937), Engestr. (2,396),
-I (1,518) and D (1,351). Under Samlingar, Autografsamlingen has 4,919 cards.
+**Coverage:** 27,233 of the 31,264 parsed shelfmarks get a value, on 26,691 of the 35,114 searchable cards. There
+are 31 classes, 123 series and 8,649 volumes. The largest classes are Autografsamlingen (4,919 cards), V (4,363),
+L (3,937), Engestr. (2,397), I (1,518) and D (1,351). Acc. has 47 cards in 38 volumes.
 
 ## 4. The filter panel (`web/src/main.ts`)
 
