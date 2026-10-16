@@ -1,4 +1,4 @@
-from pipeline.parse import collapse_spaced, fold, parse, split_blocks
+from pipeline.parse import clean, collapse_spaced, fold, parse, split_blocks
 
 AAKJAER = """\
 A a k j ae r, Jeppe (1866-1930)
@@ -224,3 +224,37 @@ def test_latex_thin_spaces():
     assert latex_to_text("$\\mathcal{A} \\, n \\, s \\, s \\, a$") == "A   n   s   s   a"
     assert parse("![text](31,217,770,292) $\\mathcal{A} \\, n \\, s \\, s \\, a \\, g \\, a$")["heading"] == "Anssaga"
     assert latex_to_text("$\\mathcal{A} n s \\ s a g a \\ b o g s v e i g i s$") == "Ans saga bogsveigis"
+
+
+def test_letter_spaced_l_name_keeps_its_l():
+    assert parse("L i n d e r, Estrid Gurli Maria (1890- ) lärarinna")["surname"] == "Linder"
+    r = parse("L A b e l l , Johannes")
+    assert r["surname"] == "Abell" and r["marker"] == "⌊"
+
+
+def test_series_l_read_as_one():
+    assert clean("Burs socken, Gotl. län.\nF.1.9:3. bl.75.") == "Burs socken, Gotl. län.\nF.l.9:3. bl.75."
+    assert clean("F. 1. 9: 4 s. 56.") == "F. l. 9: 4 s. 56."
+    assert clean("I. L. 24 a.") == "I. l. 24 a."
+    assert clean("H.1. 4") == "H.l. 4"
+    # not other letters, Roman numerals inside a shelfmark, or a plain number
+    assert clean("D.1.5") == "D.1.5"
+    assert clean("Engestr. C.XII.1.6.") == "Engestr. C.XII.1.6."
+    assert clean("F. 1 vol.") == "F. 1 vol."
+    raw = "![title](1,200,500,260) Burs\n\n![text](1,300,900,360) Burs socken, Gotl. län.\n\n![text](1,400,300,450) F.1.9:3."
+    assert parse(raw)["shelfmarks"] == ["F.l.9:3"]
+    raw = "![title](1,200,500,260) Hejde\n\n![text](1,300,900,360) Hejde socken, Gotl. län. F.1.9:3."
+    assert parse(raw)["shelfmarks"] == ["F.l.9:3"]
+    assert parse("![title](1,200,500,260) X\n\n![text](1,300,900,360) Brev. F.m. 30.")["shelfmarks"] == ["F.m. 30"]
+    assert parse("![title](1,200,500,260) X\n\n![text](1,300,900,360) Tryck. U.å. 4:o")["shelfmarks"] == []
+
+
+def test_shelfmark_with_item_number():
+    raw = ("![title](1,200,500,260) Jacobi, Martinus\n\n"
+           "![text](1,300,900,360) Gåvobrev 1502. Avskr. ur Peringskiölds utdrag av gamla akter och brev i Ant.-ark., bok E. 52.\n\n"
+           "![text](1,400,900,450) Engestr. B.III.2.19.(nr 13).")
+    assert parse(raw)["shelfmarks"] == ["Engestr. B.III.2.19.(nr 13)"]
+    raw = "![title](1,200,500,260) X\n\n![text](1,300,900,360) Brev 1700. Engestr. B.I.1.25. (N:o 11 & 16)."
+    assert parse(raw)["shelfmarks"] == ["Engestr. B.I.1.25. (N:o 11 & 16)"]
+    raw = "![title](1,200,500,260) Konow\n\n![text](1,300,900,360) Namnteckning och sentens i Dahlcronas stambok I. d. 2 a."
+    assert parse(raw)["shelfmarks"] == ["I. d. 2 a"]

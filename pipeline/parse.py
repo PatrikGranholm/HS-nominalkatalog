@@ -40,19 +40,21 @@ DATES_RE = re.compile(r"\(\s*([^()]*?\d{3,4}[^()]*?)\s*\)")
 SHELF_RE = re.compile(r"(?:^|(?<=\s))i\s*[:;]\s*(\S.*?)\s*$", re.M)
 SEE_RE = re.compile(r"(?:^|(?<=\s))Se(?: även| också)?\s*(?::\s*|\s+)(\S.*?)\s*$", re.M)
 # A block that is nothing but a shelfmark, typed on its own line below the
-# description instead of after "i:": "D 1020 c", "L 70:57", "F.1.9:2.", "A. 177."
-SHELF_ONLY_RE = re.compile(r"\*?\s*[A-ZÅÄÖ][A-Za-zåäö]{0,2}\.?\s?\d+(?:\s?[a-z])?(?:[:.,]\s?\d+[a-z]?)*(?:\s?[a-z])?\.?")
+# description instead of after "i:": "D 1020 c", "L 70:57", "F.l.9:2.", "A. 177."
+SHELF_ONLY_RE = re.compile(r"\*?\s*(?!U\.\s?å\b)[A-ZÅÄÖ](?:\.\s?[a-zåäö]|[A-Za-zåäö]{0,2})\.?\s?\d+(?:\s?[a-z])?(?:[:.,]\s?\d+[a-z]?)*(?:\s?[a-z])?\.?")
 # A shelfmark at the end of a block, after the work it belongs to: "... riksd.
 # 1812. D.1059:3", "... Ep. L. 18: 1-8.", "= Engestr. C.XII.1.6." Not formats
-# or dates ("1 Vol. 4:o", "Jan. 1758") or a year after initials ("P.E. 1823").
+# or dates ("1 Vol. 4:o", "Jan. 1758", "U.å." for no year) or a year after
+# initials ("P.E. 1823"), or a book in another archive ("Ant.-ark., bok E. 52").
+# The item in the volume may follow: "Engestr. B.III.2.19.(nr 13)", "(N:o 5)".
 _NUM = r"\d+[a-z]?(?:\s?[:.,]\s?\d+[a-z]?(?:\s?[-–]\s?\d+)?)*(?:\s?[a-z]\b)?"
 END_SHELF_RE = re.compile(
-    r"(?:^|[\s.(=])("
+    r"(?:^|[\s.(=])((?:"
     r"Engestr\s?\.\s?[A-Z]\.\s?[IVXL]+\.\s?" + _NUM +
-    r"|(?:Ep\.\s?)?\*?\s?(?<![A-ZÅÄÖ]\.)"
-    r"(?!(?:Vol|Fol|Lit|Orig|Pag|Perg|Papp|Nr|No|Bl|Dat|Tr|Uppl|Jan|Febr?|Mar|Apr|Jun|Jul|Aug|Sept?|Okt|Oct|Nov|Dec)\b)"
-    r"[A-ZÅÄÖ][A-Za-zåäö]{0,2}\.\s?" + _NUM +
-    r")\.?\s*$")
+    r"|(?:Ep\.\s?)?\*?\s?(?<![A-ZÅÄÖ]\.)(?<!\bbok )"
+    r"(?!(?:Vol|Fol|Lit|Orig|Pag|Perg|Papp|Nr|No|Bl|Dat|Tr|Uppl|Jan|Febr?|Mar|Apr|Jun|Jul|Aug|Sept?|Okt|Oct|Nov|Dec)\b|U\.\s?å\b)"
+    r"[A-ZÅÄÖ](?:\.\s?[a-zåäö]|[A-Za-zåäö]{0,2})\.\s?" + _NUM +
+    r")(?:\.?\s?\((?:[Nn]r\.?|N:o)?\s?\d[^()]*\))?)\.?\s*$")
 # "D. 1034, 1035" is two shelfmarks, D. 1034 and D. 1035. Only simple series
 # (a few letters and a full stop), not "Engestr. B.VI.2,35", whose comma is
 # part of one shelfmark.
@@ -69,7 +71,9 @@ def split_shelf_list(s: str) -> list[str]:
 GUIDE_RE = re.compile(r"^\s*(START|SLUT|STOP)\b", re.I)
 # Corner mark (⌊ read as L/|/[) or "+" before a heading, followed by a spaced
 # surname or a bracketed name.
-MARKER_RE = re.compile(r"^\s*(?:([L⌊|+])\s+(?=(?:[^\W\d_]{1,2} ){2,}|\[)|(\+)\s*(?=\[))")
+# The mark is followed by the capitalised surname ("L A b e l l"); a name's own
+# L is followed by lower case ("L i n d e r") and must stay.
+MARKER_RE = re.compile(r"^\s*(?:([L⌊|+])\s+(?=[A-ZÅÄÖ]\s(?:[^\W\d_]{1,2} ){1,}|\[)|(\+)\s*(?=\[))")
 # Grounding labels that describe non-text regions (e.g. the punch hole,
 # which the model reports as "black circular stamp ...").
 NON_TEXT = {"image", "footer_image", "figure", "picture", "chart", "photo", "logo", "stamp"}
@@ -185,10 +189,14 @@ def latex_to_text(text: str) -> str:
 # "D .1017", "X . 817": a space before a shelfmark's full stop, mostly where
 # the OCR went through LaTeX ("$^{\\text{D}}$ .1017").
 SPACED_DOT_RE = re.compile(r"\b([A-ZÅÄÖ][a-zåäö]{0,2}) \.(?=\s?\d)")
+# The l of the series F.l., H.l., I.l. and J.l. ("F.l.9:2", "I. l. 32"), read
+# as 1 or L: "F.1.9:2", "I. L. 24".
+SERIES_L_RE = re.compile(r"(?<![\w.])([FHIJ]\s?\.\s?)[1L](?=\s?\.\s?\d)")
 
 
 def clean(text: str) -> str:
     text = SPACED_DOT_RE.sub(r"\1.", MD_RE.sub("", latex_to_text(text)))
+    text = SERIES_L_RE.sub(r"\1l", text)
     return "\n".join(" ".join(ln.split()) for ln in text.splitlines()).strip()
 
 
