@@ -38,12 +38,14 @@ const NAMED_SIGNA: [RegExp, string, (m: RegExpMatchArray) => string][] = [
     (m) => `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()}. ${fmt(m[2])} ${m[3]}`],
   [/^Engestr\s?\.\s?([BC])\.\s?([IVXLC]+)\.\s?(\d+)(?:\s?\.\s?(\d+))?/, "Engestr.",
     (m) => [m[1], m[2], m[3], m[4]].filter(Boolean).join(".")],
+  // E.S. is Engestr.; its unsigned volumes: "E.S. Osign. 20:3"
+  [/^E\.\s?S\.\s?Osign\.\s?(\d{1,4})/, "Engestr.", (m) => `Osign. ${m[1]}`],
   [/^Huseby\s(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/u, "Huseby", (m) => `${m[1]}${m[2] ?? ""}`],
   // "Rål. 4:o 174", also written out: "Rålamb. saml. Fol. nr 22", "Rålamb.s. 4:0, nr.100"
   [/^R[åa]l(?:amb|ams)?\.?\s?(?:s(?:aml)?\.\s?)?(Fol|4:[o0]|8:[o0]|12:[o0])\.?,?\s?(?:nr[.,]?\s?)?(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/iu, "Rål.",
     (m) => `${fmt(m[1])} ${m[2]}${m[3] ?? ""}`],
 ];
-export const NAMED_SIGNUM_ORDER = NAMED_SIGNA.map(([, name]) => name);
+export const NAMED_SIGNUM_ORDER = [...new Set(NAMED_SIGNA.map(([, name]) => name))];
 // and these under Samlingar:
 const NAMED: [RegExp, string][] = [
   [/^Til\.\s?(?:Esp|Fr|It|Lat|Ty)\.\s?\d{1,4}/, "Til."],

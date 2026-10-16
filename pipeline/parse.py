@@ -228,6 +228,18 @@ def is_corner_shelfmark(b: dict) -> bool:
     return b["label"] == "text" and y0 <= 130 and short
 
 
+def continues_corner(prev: dict, b: dict) -> bool:
+    """A corner shelfmark typed on two lines and read as two blocks, "E.S." above
+    "Osign. 20:3": the first line has no number, and the second is right below
+    it. Two marks side by side, or a continuation number or year before a
+    shelfmark ("1." and "I.a.7d:1-7", "1687." and "Vs. 30."), stay apart."""
+    if any(c.isdigit() for c in prev["text"]) or not prev["box"] or not b["box"]:
+        return False
+    px0, _, px1, py1 = prev["box"]
+    x0, y0, x1, _ = b["box"]
+    return py1 - 20 <= y0 <= py1 + 40 and x0 < px1 and px0 < x1
+
+
 def fold(s: str) -> str:
     """Lower-case, diacritic-folded key (keeps å/ä/ö distinct as in Swedish)."""
     s = s.lower().replace("æ", "ä").replace("ø", "ö").replace("œ", "oe")
@@ -252,10 +264,15 @@ def parse(raw: str) -> dict:
         return rec
 
     texts = []
+    corner = None  # the last corner block taken as a shelfmark
     for b in blocks:
         t = b["text"]
         if not texts and len(blocks) > 1 and is_corner_shelfmark(b):
-            rec["shelfmarks"].append(t.rstrip(".,"))
+            if corner and continues_corner(corner, b):
+                rec["shelfmarks"][-1] = f"{corner['text']} {t}".rstrip(".,")
+            else:
+                rec["shelfmarks"].append(t.rstrip(".,"))
+            corner = b
             continue
         if texts and SHELF_ONLY_RE.fullmatch(t):
             rec["shelfmarks"].append(t.rstrip(".,"))

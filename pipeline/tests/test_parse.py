@@ -258,3 +258,16 @@ def test_shelfmark_with_item_number():
     assert parse(raw)["shelfmarks"] == ["Engestr. B.I.1.25. (N:o 11 & 16)"]
     raw = "![title](1,200,500,260) Konow\n\n![text](1,300,900,360) Namnteckning och sentens i Dahlcronas stambok I. d. 2 a."
     assert parse(raw)["shelfmarks"] == ["I. d. 2 a"]
+
+
+def test_corner_shelfmark_on_two_lines():
+    raw = ("![header](664,112,741,164) E.S.\n\n![header](592,167,799,225) Osign. 20:3\n\n"
+           "![text](39,257,505,312) Carl XIV Johan\n\n![text](37,370,983,486) Lars von Engeströms Rapporter 1815.")
+    r = parse(raw)
+    assert r["shelfmarks"] == ["E.S. Osign. 20:3"] and r["heading"] == "Carl XIV Johan"
+    # a continuation number, or a mark beside another, is not a first line
+    raw = "![header](18,38,62,103) 1.\n\n![header](651,65,875,127) I.a.7d:1-7.\n\n![text](30,240,500,300) Zeller"
+    assert parse(raw)["shelfmarks"] == ["1", "I.a.7d:1-7"]
+    raw = ('![header_image](879,33,941,114) stamp "[A]"\n\n![header](704,33,944,112) Huseby 1 [A]\n\n'
+           "![text](30,240,500,300) Zeller")
+    assert parse(raw)["shelfmarks"] == ["[A]", "Huseby 1 [A]"]

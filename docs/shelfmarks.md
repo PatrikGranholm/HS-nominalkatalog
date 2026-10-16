@@ -30,6 +30,10 @@ Cleanup and exclusions:
 
 - **The l of F.l., H.l., I.l. and J.l.** is often read as `1` or `L` (`F.1.9:2`, `I. L. 24`). `clean()` writes it
   as `l` (`SERIES_L_RE`). This affects about 600 places in the card texts.
+- **A corner mark on two lines** that the OCR read as two blocks is joined back into one: `E.S.` above
+  `Osign. 20:3` becomes `E.S. Osign. 20:3` (`continues_corner`). This only applies when the first line has no
+  number and the second is directly below it. A continuation number or year next to a shelfmark (`1.` and
+  `I.a.7d:1-7`) stays apart.
 - **Dotted sub-series** (`F.m. 30`, `I.b. 12`) are accepted in a block of their own and at the end of a block.
 - **An item number in parentheses** may follow the shelfmark and is kept with it: `Engestr. B.III.2.19.(nr 13)`,
   `(N:o 11 & 16)`. Without this, about 1,130 Engestr. shelfmarks were missed.
@@ -69,6 +73,7 @@ Spelling variants then become one canonical form:
 | `L 69:190`, `L 97:4:2a` | `L 69`, `L 97` (the part after `:` is dropped) |
 | `Ep. S. 12`, `Ep.S 12` | `Ep S 12` |
 | `Engestr. B.III.2.19.(nr 13)` | `Engestr. B.III.2.19` |
+| `E.S. Osign. 20:3` (E.S. is Engestr.) | `Engestr. Osign. 20` |
 | `Rålamb. saml. 4:0, nr 152`, `Rål. 4:o 152` | `Rål. 4:o 152` |
 | `Cod.Isl. papp. - Fol. nr.118` | `Isl. Papp. Fol. 118` |
 
