@@ -3,10 +3,12 @@ import type MiniSearch from "minisearch";
 import { type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
+import { CLASS_LABELS, FACETS, NAMED_SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
 const resultsEl = $<HTMLElement>("#results");
+const facetsEl = $<HTMLElement>("#facets");
 const cardEl = $<HTMLElement>("#card-view");
 const mainEl = $<HTMLElement>("#main");
 const qInput = $<HTMLInputElement>("#q");
@@ -20,6 +22,8 @@ let boxes: Box[] = [];
 let index: MiniSearch<SearchDoc> | null = null;
 let docs: SearchDoc[] = [];
 const yearsById = new Map<string, [number, number][]>();
+const facetValues = new Map<string, Record<FacetKey, string[]>>();
+const anyFacet = (r: Route) => FACETS.some(({ key }) => r.facets[key].length);
 
 /** Does the card have material from the route's year range? */
 function inYears(id: string, r: Route): boolean {
@@ -76,6 +80,7 @@ interface Route {
   from: number | null; // years the material is from
   to: number | null;
   box: number | null;
+  facets: Selected; // chosen facet values
   card: string | null;
   page: number;
 }
@@ -90,6 +95,7 @@ function parseHash(): Route {
     to: Number(p.get("till")) || null,
     field: (p.get("fält") ?? "") in FIELDS ? (p.get("fält") as Field) : "",
     box: Number.isFinite(box) && box > 0 ? box : null,
+    facets: Object.fromEntries(FACETS.map(({ key }) => [key, (p.get(key) ?? "").split(",").filter(Boolean)])) as Selected,
     card: p.get("kort"),
     page: Math.max(1, Number(p.get("sida")) || 1),
   };
@@ -103,6 +109,7 @@ function hashFor(r: Partial<Route>): string {
   if (r.from) p.set("från", String(r.from));
   if (r.to) p.set("till", String(r.to));
   if (r.box) p.set("låda", String(r.box));
+  for (const { key } of FACETS) if (r.facets?.[key].length) p.set(key, r.facets[key].join(","));
   if (r.page && r.page > 1) p.set("sida", String(r.page));
   if (r.card) p.set("kort", r.card);
   const s = p.toString();
@@ -153,6 +160,196 @@ function resultItem(c: Card, r: Route, terms: string[]): string {
     </span></a></li>`;
 }
 
+// Which <details> in the facet panel are open, kept across re-renders.
+const openFacets = new Set<string>(["panel", "typ", "sekel", "signum", "c"]);
+try {
+  const saved = localStorage.getItem("facets-open");
+  if (saved) for (const x of JSON.parse(saved) as string[]) openFacets.add(x);
+  if (localStorage.getItem("facets-closed") === "1" || matchMedia("(max-width: 860px)").matches) openFacets.delete("panel");
+} catch {
+  /* storage unavailable: defaults */
+}
+// Volume lists are long, so a closed one is left empty and built when opened;
+// its search box only redraws the rows under it.
+const lazyBodies = new Map<string, () => string>();
+const volumeRows = new Map<string, (q: string) => string>();
+const volumeQuery = new Map<string, string>();
+// Volumes by number of cards, or in their own order; one choice for all lists.
+let volumeOrder: "count" | "number" = "count";
+try {
+  if (localStorage.getItem("facets-volume-order") === "number") volumeOrder = "number";
+} catch {
+  /* storage unavailable: default */
+}
+const ROMAN: Record<string, number> = { I: 1, V: 5, X: 10, L: 50, C: 100 };
+const roman = (s: string) =>
+  [...s].reduce((n, c, i) => n + (ROMAN[c] < (ROMAN[s[i + 1]] ?? 0) ? -ROMAN[c] : ROMAN[c]), 0);
+/** Shelfmark order: numbers by value, and the Roman numerals inside a name
+ * too ("Engestr. B.IV.1" before "B.IX.1"), not a series letter ("C.XII"). */
+const volumeKey = (v: string) => v.replace(/(?<=\.)(?=[IVXLC])(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})(?=\.|$)/g, (m) => String(roman(m)));
+const naturalOrder = (a: [string, number], b: [string, number]) =>
+  volumeKey(a[0]).localeCompare(volumeKey(b[0]), "sv", { numeric: true });
+facetsEl.addEventListener(
+  "toggle",
+  (e) => {
+    const d = e.target as HTMLDetailsElement;
+    if (!d.dataset.id) return;
+    if (d.open && d.dataset.lazy) {
+      d.insertAdjacentHTML("beforeend", lazyBodies.get(d.dataset.id)?.() ?? "");
+      delete d.dataset.lazy;
+    }
+    if (d.open) openFacets.add(d.dataset.id);
+    else openFacets.delete(d.dataset.id);
+    try {
+      localStorage.setItem("facets-closed", openFacets.has("panel") ? "0" : "1");
+    } catch {
+      /* ignore */
+    }
+  },
+  true,
+);
+const redrawVolumes = (d: HTMLElement) => {
+  const id = d.dataset.id!;
+  const rows = d.querySelector(".vol-rows");
+  if (rows) rows.innerHTML = volumeRows.get(id)?.(volumeQuery.get(id) ?? "") ?? "";
+  for (const b of d.querySelectorAll<HTMLElement>("[data-order]")) b.setAttribute("aria-pressed", String(b.dataset.order === volumeOrder));
+};
+facetsEl.addEventListener("input", (e) => {
+  const el = e.target as HTMLInputElement;
+  const d = el.closest<HTMLElement>("details");
+  if (!el.dataset.for || !d) return;
+  volumeQuery.set(el.dataset.for, el.value);
+  redrawVolumes(d);
+});
+facetsEl.addEventListener("click", (e) => {
+  const b = (e.target as HTMLElement).closest<HTMLElement>("[data-order]");
+  if (!b) return;
+  volumeOrder = b.dataset.order === "number" ? "number" : "count";
+  try {
+    localStorage.setItem("facets-volume-order", volumeOrder);
+  } catch {
+    /* ignore */
+  }
+  for (const d of facetsEl.querySelectorAll<HTMLElement>("details[data-id^='v']:not([data-lazy])")) redrawVolumes(d);
+});
+
+const VOLUMES_SHOWN = 20;
+
+/** The filter panel in the left margin: one collapsible section per facet,
+ * shelfmarks grouped by letter with their series, and named collections. */
+function renderFacets(r: Route, counts: Counts | null): void {
+  const details = (id: string, summary: string, body: string, cls = "", lazy = false) =>
+    `<details class="${cls}" data-id="${id}"${openFacets.has(id) ? " open" : ""}${lazy ? ` data-lazy="1"` : ""}><summary>${summary}</summary>${body}</details>`;
+  if (!counts) {
+    facetsEl.innerHTML = details("panel", "Filtrera", `<p class="facet-note">Laddar…</p>`, "facet-panel");
+    return;
+  }
+  const toggle = (key: FacetKey, v: string) => {
+    const chosen = r.facets[key];
+    const next = chosen.includes(v) ? chosen.filter((x) => x !== v) : [...chosen, v];
+    return hashFor({ ...r, card: null, page: 1, facets: { ...r.facets, [key]: next } });
+  };
+  const row = (key: FacetKey, v: string, label: string, n: number) => {
+    const on = r.facets[key].includes(v);
+    return `<li><a class="facet-row${on ? " on" : ""}" href="${toggle(key, v)}" aria-pressed="${on}"><span class="box" aria-hidden="true"></span><span class="lbl">${label}</span><span class="n">${n.toLocaleString("sv")}</span></a></li>`;
+  };
+  const list = (key: FacetKey, entries: [string, number][]) =>
+    `<ul>${entries.map(([v, n]) => row(key, v, esc(valueLabel(key, v)), n)).join("")}</ul>`;
+  const byCount = (m: Map<string, number>, keep: (v: string) => boolean = () => true) =>
+    [...m].filter(([v]) => keep(v)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "sv"));
+
+  const typ = byCount(counts.typ);
+  const sekel = [...counts.sekel].sort((a, b) => Number(a[0]) - Number(b[0]));
+
+  // shelfmarks: letters A-Ö, each with its series and their volumes; then
+  // named collections
+  const sig = counts.signum;
+  const volumesBySeries = new Map<string, [string, number][]>();
+  // a volume's series is the longest class or series its name starts with
+  // ("v:Ep S 53" is in Ep S, "v:Rål. 4:o 174" in Rål.)
+  const names = [...sig.keys()].filter((v) => /^[ks]:/.test(v)).map((v) => v.slice(2)).sort((a, b) => b.length - a.length);
+  for (const e of byCount(sig, (v) => v.startsWith("v:"))) {
+    const series = names.find((n) => e[0].startsWith(`v:${n} `));
+    if (!series) continue;
+    volumesBySeries.set(series, [...(volumesBySeries.get(series) ?? []), e]);
+  }
+  lazyBodies.clear();
+  volumeRows.clear();
+  const volumes = (series: string) => {
+    const entries = volumesBySeries.get(series);
+    if (!entries) return "";
+    const id = `v${series}`;
+    // the volume's name after the series, whole and from each part: "Papp. Fol. 118"
+    // is found by "papp", "fol" and "118"
+    const parts = (v: string) => {
+      const rest = v.slice(series.length + 3).toLowerCase();
+      return [rest.replace(/[\s.]/g, ""), ...rest.split(/[\s.]+/)];
+    };
+    volumeRows.set(id, (q) => {
+      const query = q.replace(/[\s.]/g, "").toLowerCase();
+      // matches of a search always in order
+      const found = query
+        ? entries.filter(([v]) => parts(v).some((p) => p.startsWith(query))).sort(naturalOrder)
+        : volumeOrder === "number" ? [...entries].sort(naturalOrder) : entries;
+      const shown = found.slice(0, VOLUMES_SHOWN);
+      shown.push(...found.slice(VOLUMES_SHOWN).filter(([v]) => r.facets.signum.includes(v)));
+      const more = found.length - shown.length;
+      if (!found.length) return `<p class="facet-note">Ingen volym ${esc(series)} ${esc(q)}</p>`;
+      return list("signum", shown) + (more ? `<p class="facet-note">${more.toLocaleString("sv")} till – sök på nummer</p>` : "");
+    });
+    lazyBodies.set(id, () => {
+      const q = volumeQuery.get(id) ?? "";
+      const search = entries.length > VOLUMES_SHOWN
+        ? `<input type="search" class="facet-filter" data-for="${id}" value="${esc(q)}" placeholder="Volym, t.ex. 12" aria-label="Sök volym i ${esc(series)}">`
+        : "";
+      const order = entries.length > 1
+        ? `<span class="vol-order" role="group" aria-label="Ordning">${(["count", "number"] as const)
+            .map((o) => `<button type="button" data-order="${o}" aria-pressed="${volumeOrder === o}">${o === "count" ? "Antal" : "Nummer"}</button>`)
+            .join("")}</span>`
+        : "";
+      return `<div class="vol-tools">${order}${search}</div><div class="vol-rows">${volumeRows.get(id)!(q)}</div>`;
+    });
+    const open = openFacets.has(id);
+    const label = `${entries.length.toLocaleString("sv")} ${entries.length === 1 ? "volym" : "volymer"}`;
+    return details(id, label, open ? lazyBodies.get(id)!() : "", "facet-sub", !open);
+  };
+  const withVolumes = (v: string, label: string, n: number, more = "") =>
+    row("signum", v, label, n).replace("</li>", `${volumes(v.slice(2))}${more}</li>`);
+  // letters A-Ö, then the named series in their own order
+  const rank = (k: string) => NAMED_SIGNUM_ORDER.indexOf(k.slice(2));
+  const letters = [...sig].filter(([v]) => v.startsWith("k:")).sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0], "sv"));
+  const letterRows = letters
+    .map(([k, n]) => {
+      const letter = k.slice(2);
+      const series = byCount(sig, (v) => v.startsWith(`s:${letter}`) && v !== `s:${letter}`);
+      const label = `<b>${esc(letter)}</b>${CLASS_LABELS[letter] ? ` ${esc(CLASS_LABELS[letter])}` : ""}`;
+      const sub = series.length
+        ? details(`k${letter}`, `${series.length} ${series.length === 1 ? "serie" : "serier"}`, `<ul>${series.map(([v, m]) => withVolumes(v, esc(valueLabel("signum", v)), m)).join("")}</ul>`, "facet-sub")
+        : "";
+      // volumes of the series that is just the letter ("D 944") sit on the letter
+      return withVolumes(k, label, n, sub);
+    })
+    .join("");
+  const collections = byCount(sig, (v) => v.startsWith("c:"));
+  const chosenOutside = collections.slice(15).filter(([v]) => r.facets.signum.includes(v));
+  const collectionList =
+    list("signum", [...collections.slice(0, 15), ...chosenOutside]) +
+    (collections.length > 15
+      ? details("c-more", `${collections.length - 15} till`, list("signum", collections.slice(15).filter(([v]) => !chosenOutside.some(([c]) => c === v))), "facet-sub")
+      : "");
+
+  const sections = [
+    typ.length ? details("typ", "Rubriktyp", list("typ", typ), "facet") : "",
+    sekel.length ? details("sekel", "Århundrade", list("sekel", sekel), "facet") : "",
+    letters.length ? details("signum", "Signum", `<ul class="letters">${letterRows}</ul>`, "facet") : "",
+    collections.length ? details("c", "Samlingar", collectionList, "facet") : "",
+  ].join("");
+  const clear = anyFacet(r)
+    ? `<a class="facet-clear" href="${hashFor({ ...r, card: null, page: 1, facets: { typ: [], sekel: [], signum: [] } })}">Rensa filter</a>`
+    : "";
+  facetsEl.innerHTML = details("panel", `Filtrera${anyFacet(r) ? ` <span class="facet-count">${FACETS.reduce((n, { key }) => n + r.facets[key].length, 0)}</span>` : ""}`, clear + sections, "facet-panel");
+}
+
 function pager(r: Route, total: number): string {
   const pages = Math.ceil(total / PAGE);
   if (pages <= 1) return "";
@@ -170,7 +367,7 @@ async function cardsFor(ids: string[]): Promise<Card[]> {
 let renderedList = "";
 
 async function renderList(r: Route): Promise<void> {
-  const key = JSON.stringify([r.q, r.field, r.exact, r.from, r.to, r.box, r.page]);
+  const key = JSON.stringify([r.q, r.field, r.exact, r.from, r.to, r.facets, r.box, r.page]);
   if (key === renderedList) {
     for (const a of resultsEl.querySelectorAll<HTMLAnchorElement>("a.result")) {
       a.classList.toggle("current", a.dataset.id === r.card);
@@ -181,16 +378,23 @@ async function renderList(r: Route): Promise<void> {
   renderedList = key;
   const terms = queryTerms(r.q);
 
-  if (r.q || r.from || r.to) {
-    if (!index) {
-      resultsEl.innerHTML = `<p class="status">Laddar sökindex…</p>`;
-      return;
-    }
+  // facets over the hits, or over all cards when nothing is searched
+  let faceted: { ids: string[]; counts: Counts } | null = null;
+  if (index) {
     const prefix = r.box ? String(r.box).padStart(2, "0") + "-" : "";
     const found = r.q
       ? search(index, r.q, r.box ?? undefined, r.field, !r.exact).map((h) => h.id as string)
       : docs.filter((d) => d.id.startsWith(prefix)).map((d) => d.id); // catalogue order
-    const hits = found.filter((id) => inYears(id, r)).map((id) => ({ id }));
+    faceted = applyFacets(found.filter((id) => inYears(id, r)), (id) => facetValues.get(id)!, r.facets);
+  }
+  renderFacets(r, faceted?.counts ?? null);
+
+  if (r.q || r.from || r.to || anyFacet(r)) {
+    if (!faceted) {
+      resultsEl.innerHTML = `<p class="status">Laddar sökindex…</p>`;
+      return;
+    }
+    const hits = faceted.ids.map((id) => ({ id }));
     const slice = hits.slice((r.page - 1) * PAGE, r.page * PAGE).map((h) => h.id as string);
     const cards = await cardsFor(slice);
     if (renderedList !== key) return;
@@ -334,6 +538,7 @@ function submit(replace: boolean): void {
     exact: !fuzzyBox.checked,
     from: Number(yearFrom.value) || null,
     to: Number(yearTo.value) || null,
+    facets: r.facets, // keep filters when the query changes
     box: boxSelect.value ? Number(boxSelect.value) : null,
   });
   if (replace && r.q) history.replaceState(null, "", h);
@@ -386,6 +591,7 @@ document.addEventListener("keydown", (e) => {
   docs = await loadSearchDocs();
   for (const d of docs)
     if (d.y) yearsById.set(d.id, d.y.split(" ").map((s) => s.split("-").map(Number) as [number, number]));
+  for (const d of docs) facetValues.set(d.id, valuesOf(d, yearsById.get(d.id)));
   index = buildIndex(docs);
   renderedList = "";
   void route();

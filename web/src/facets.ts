@@ -1,0 +1,125 @@
+import type { SearchDoc } from "./data";
+
+/** Facets over a result list, or the whole catalogue. Values within a facet
+ * combine with OR, facets with AND. Each facet's counts are taken over the
+ * hits that pass the other facets, so a count says how many cards choosing
+ * that value would give. */
+
+export type FacetKey = "typ" | "sekel" | "signum";
+export type Selected = Record<FacetKey, string[]>;
+export type Counts = Record<FacetKey, Map<string, number>>;
+
+export const FACETS: { key: FacetKey; label: string }[] = [
+  { key: "typ", label: "Rubriktyp" },
+  { key: "sekel", label: "Århundrade" },
+  { key: "signum", label: "Signum" },
+];
+
+export const KINDS: Record<string, string> = {
+  person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt",
+};
+
+/** Subject of each shelfmark letter. Only A is confirmed so far; add the
+ * others as they are known and they show next to the letter. */
+export const CLASS_LABELS: Record<string, string> = {
+  A: "Teologi",
+};
+
+// Only shelfmarks of the forms KB uses count; anything else the OCR or the
+// parser took for a shelfmark (formats, years, titles) gives no facet value.
+// The lettered series, in normalized form ("D 944", "Fl 9", "Vp 11d", "Vö 27"),
+// and Ep, the letters, by the writer's initial ("Ep S 53"):
+const SERIES_RE = /^(?:[A-DFH-Y]|[FHIJ][a-x]|V[a-xö]|Ep [A-ZÅÄÖ]) \d{1,4}[a-z]?$/;
+// and the named ones, as typed, each with the name it is listed under. These
+// are listed under Signum after the letters, in this order:
+const fmt = (f: string) => (/^fol$/i.test(f) ? "Fol." : f.replace(/:0$/, ":o")); // "4:0" is the OCR's 4:o
+const NAMED_SIGNA: [RegExp, string, (m: RegExpMatchArray) => string][] = [
+  [/^(?:Cod\.\s?)?Isl\.\s?(Perg|Papp)\.?\s?-?\s?(Fol|4:[o0]|8:[o0]|12:[o0])\.?\s?nr\.?\s?(\d{1,4})/i, "Isl.",
+    (m) => `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()}. ${fmt(m[2])} ${m[3]}`],
+  [/^Engestr\s?\.\s?([BC])\.\s?([IVXLC]+)\.\s?(\d+)(?:\s?\.\s?(\d+))?/, "Engestr.",
+    (m) => [m[1], m[2], m[3], m[4]].filter(Boolean).join(".")],
+  [/^Huseby\s(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/u, "Huseby", (m) => `${m[1]}${m[2] ?? ""}`],
+  // "Rål. 4:o 174", also written out: "Rålamb. saml. Fol. nr 22", "Rålamb.s. 4:0, nr.100"
+  [/^R[åa]l(?:amb|ams)?\.?\s?(?:s(?:aml)?\.\s?)?(Fol|4:[o0]|8:[o0]|12:[o0])\.?,?\s?(?:nr[.,]?\s?)?(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/iu, "Rål.",
+    (m) => `${fmt(m[1])} ${m[2]}${m[3] ?? ""}`],
+];
+export const NAMED_SIGNUM_ORDER = NAMED_SIGNA.map(([, name]) => name);
+// and these under Samlingar:
+const NAMED: [RegExp, string][] = [
+  [/^Til\.\s?(?:Esp|Fr|It|Lat|Ty)\.\s?\d{1,4}/, "Til."],
+  [/^Cod\.\s?Orient\.\s?\d{1,4}/, "Cod. Orient."],
+  [/^Acc\.\s?\d{4}\/\d{1,3}/i, "Acc."],
+  [/^Osign\./, "Osign."],
+  [/^SgKB Smirnoff/, "SgKB Smirnoff"],
+  [/^Sg\s?K\s?B/, "SgKB"], // "SgKB: doss. 2", "Sg KB doss. 1", "SgK Bdoss.: 1"
+];
+// Collections named in words rather than by shelfmark.
+const COLLECTIONS: [RegExp, string][] = [
+  [/^(?:Autogr|Autogf|Autogäf|Aytogr|Autrogr)/i, "Autografsamlingen"],
+];
+
+// Series letters, a volume number and an optional letter after it, however
+// spaced and dotted: "D. 944", "A.77 a", "I. t. 23", "V.p.20". Parts after
+// the volume ("L 69:190") are left out.
+const VOLUME_RE = /^([A-ZÅÄÖ])(?:\s?\.?\s?([a-zåäöA-ZÅÄÖ])(?!\p{L}))?\s?\.?\s?(\d+)(?:\s?([a-z])(?!\p{L}))?/u;
+
+/** Shelfmark values of a card: "k:L" for the letter (subject class), "s:Fl"
+ * for a lettered series, "v:Fl 9" for a volume in it, "k:Rål." for a named
+ * series listed with the letters ("v:Rål. 4:o 174"), "c:Acc." for one listed under Samlingar. Ep is a class of its own, its series the writers'
+ * initials: "k:Ep", "s:Ep S", "v:Ep S 53". */
+export function shelfValues(shelfmark: string): string[] {
+  // continuation number ("1. L.35"), "i:", "efter", raised x or asterisk
+  const s = shelfmark.replace(/^(?:\d{1,2}[.:]\s)?(?:i\s*[:;]\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×]*(?:x(?=[A-ZÅÄÖ]))?/, "");
+  for (const [re, name, volume] of NAMED_SIGNA) {
+    const m = s.match(re);
+    if (m) return [`k:${name}`, `v:${name} ${volume(m)}`];
+  }
+  for (const [re, name] of [...NAMED, ...COLLECTIONS]) if (re.test(s)) return [`c:${name}`];
+  const ep = s.match(/^Ep\s?\.?\s?([A-ZÅÄÖ])\s?\.?\s?(\d+)(?:\s?([a-z])(?!\p{L}))?/u);
+  if (ep) {
+    const volume = `Ep ${ep[1]} ${ep[2].replace(/^0+(?=\d)/, "")}${ep[3] ?? ""}`;
+    return SERIES_RE.test(volume) ? ["k:Ep", `s:Ep ${ep[1]}`, `v:${volume}`] : [];
+  }
+  const vol = s.match(VOLUME_RE);
+  if (!vol) return [];
+  const [, letter, sub = "", num, suffix = ""] = vol;
+  // "I.S. 51", "VÖ 16": the OCR's capital for the series' small letter
+  const series = letter + (/[FHIJV]/.test(letter) ? sub.toLowerCase() : sub);
+  const volume = `${series} ${num.replace(/^0+(?=\d)/, "")}${suffix}`;
+  return SERIES_RE.test(volume) ? [`k:${letter}`, `s:${series}`, `v:${volume}`] : [];
+}
+
+export function valueLabel(key: FacetKey, v: string): string {
+  if (key === "typ") return KINDS[v] ?? v;
+  if (key === "sekel") return `${v}-talet`;
+  return v.slice(2);
+}
+
+/** Facet values of one card. */
+export function valuesOf(doc: SearchDoc, years: [number, number][] | undefined): Record<FacetKey, string[]> {
+  const centuries = new Set<string>();
+  for (const [a, b] of years ?? []) for (let c = Math.floor(a / 100); c <= Math.floor(b / 100); c++) centuries.add(`${c}00`);
+  const shelf = new Set<string>();
+  for (const s of doc.m ? doc.m.split(" ; ") : []) for (const v of shelfValues(s)) shelf.add(v);
+  return { typ: doc.k ? [doc.k] : [], sekel: [...centuries], signum: [...shelf] };
+}
+
+const passes = (v: Record<FacetKey, string[]>, sel: Selected, skip?: FacetKey) =>
+  (Object.keys(sel) as FacetKey[]).every((k) => k === skip || !sel[k].length || sel[k].some((x) => v[k].includes(x)));
+
+/** Filter ids by the selected values and count each facet's values. */
+export function applyFacets(
+  ids: string[],
+  values: (id: string) => Record<FacetKey, string[]>,
+  sel: Selected,
+): { ids: string[]; counts: Counts } {
+  const counts: Counts = { typ: new Map(), sekel: new Map(), signum: new Map() };
+  const kept: string[] = [];
+  for (const id of ids) {
+    const v = values(id);
+    if (passes(v, sel)) kept.push(id);
+    for (const { key } of FACETS)
+      if (passes(v, sel, key)) for (const x of v[key]) counts[key].set(x, (counts[key].get(x) ?? 0) + 1);
+  }
+  return { ids: kept, counts };
+}
