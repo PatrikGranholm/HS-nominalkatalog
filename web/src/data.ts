@@ -48,6 +48,7 @@ export interface SearchDoc {
   m: string; // shelfmarks
   k: string; // heading kind: person, place, org, other
   n: string; // mentioned persons
+  p: string; // persons for the Person facet: the heading person and the mentioned ones, one form each
   y: string; // years the material is from: "1661-1663 1700-1799"
   t: string; // full text
 }

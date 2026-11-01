@@ -5,7 +5,7 @@ import type { SearchDoc } from "./data";
  * hits that pass the other facets, so a count says how many cards choosing
  * that value would give. */
 
-export type FacetKey = "typ" | "sekel" | "signum";
+export type FacetKey = "typ" | "sekel" | "signum" | "person";
 export type Selected = Record<FacetKey, string[]>;
 export type Counts = Record<FacetKey, Map<string, number>>;
 
@@ -13,7 +13,12 @@ export const FACETS: { key: FacetKey; label: string }[] = [
   { key: "typ", label: "Rubriktyp" },
   { key: "sekel", label: "Århundrade" },
   { key: "signum", label: "Signum" },
+  { key: "person", label: "Person" },
 ];
+
+/** Separator of chosen values in the URL. Person values have a comma of their
+ * own ("Ahnlund, Nils"). */
+export const facetSep = (key: FacetKey) => (key === "person" ? ";" : ",");
 
 export const KINDS: Record<string, string> = {
   person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt",
@@ -99,6 +104,7 @@ export function shelfValues(shelfmark: string): string[] {
 export function valueLabel(key: FacetKey, v: string): string {
   if (key === "typ") return KINDS[v] ?? v;
   if (key === "sekel") return `${v}-talet`;
+  if (key === "person") return v;
   return v.slice(2);
 }
 
@@ -108,7 +114,7 @@ export function valuesOf(doc: SearchDoc, years: [number, number][] | undefined):
   for (const [a, b] of years ?? []) for (let c = Math.floor(a / 100); c <= Math.floor(b / 100); c++) centuries.add(`${c}00`);
   const shelf = new Set<string>();
   for (const s of doc.m ? doc.m.split(" ; ") : []) for (const v of shelfValues(s)) shelf.add(v);
-  return { typ: doc.k ? [doc.k] : [], sekel: [...centuries], signum: [...shelf] };
+  return { typ: doc.k ? [doc.k] : [], sekel: [...centuries], signum: [...shelf], person: doc.p ? doc.p.split(" ; ") : [] };
 }
 
 const passes = (v: Record<FacetKey, string[]>, sel: Selected, skip?: FacetKey) =>
@@ -120,7 +126,7 @@ export function applyFacets(
   values: (id: string) => Record<FacetKey, string[]>,
   sel: Selected,
 ): { ids: string[]; counts: Counts } {
-  const counts: Counts = { typ: new Map(), sekel: new Map(), signum: new Map() };
+  const counts = Object.fromEntries(FACETS.map(({ key }) => [key, new Map()])) as Counts;
   const kept: string[] = [];
   for (const id of ids) {
     const v = values(id);
