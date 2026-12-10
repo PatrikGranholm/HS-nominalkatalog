@@ -1,0 +1,78 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install pipeline
+        run: pip install -e .
+
+      # build.py reads KB's raw manifests from cache/, which is not committed.
+      # Fetch only those: pipeline.harvest would also rewrite the committed
+      # data/cards from KB's live API.
+      - uses: actions/cache@v4
+        with:
+          path: cache/manifests
+          key: manifests-${{ hashFiles('data/boxes.json') }}
+
+      - name: Fetch KB manifests
+        run: |
+          python - <<'EOF'
+          from pipeline.kbapi import CACHE, KBClient, load_boxes, write_json
+          kb = KBClient()
+          for box in load_boxes():
+              raw = CACHE / "manifests" / f"{box['dark_id']}.json"
+              if not raw.exists():
+                  write_json(raw, kb.get_json(box["manifest"], headers={"Accept": "application/ld+json"}), indent=None)
+                  print(f"låda {box['box']:2d}: hämtad")
+          EOF
+
+      # IIIF ids use build.py's default SITE_URL, https://patrikgranholm.github.io/HS-nominalkatalog
+      - name: Build data and IIIF manifests
+        run: python -m pipeline.build
+
+      - name: Build web app
+        working-directory: web
+        run: npm ci && npm run build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
