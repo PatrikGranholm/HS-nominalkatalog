@@ -63,7 +63,8 @@ SITE_URL=https://<user>.github.io/HS-nominalkatalog .venv/bin/python -m pipeline
 `SITE_URL` is used as the base for the IIIF ids in the generated manifests.
 
 How shelfmarks are found, normalized and turned into the Signum and Samlingar filters is described in
-[docs/shelfmarks.md](docs/shelfmarks.md).
+[docs/shelfmarks.md](docs/shelfmarks.md). How person names are normalized for the Person filter is described in
+[docs/persons.md](docs/persons.md).
 
 ## OCR
 

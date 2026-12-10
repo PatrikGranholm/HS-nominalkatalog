@@ -3,7 +3,7 @@ import type MiniSearch from "minisearch";
 import { type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
-import { CLASS_LABELS, FACETS, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, valueLabel, valuesOf } from "./facets";
+import { CLASS_LABELS, FACETS, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -95,7 +95,7 @@ function parseHash(): Route {
     to: Number(p.get("till")) || null,
     field: (p.get("fält") ?? "") in FIELDS ? (p.get("fält") as Field) : "",
     box: Number.isFinite(box) && box > 0 ? box : null,
-    facets: Object.fromEntries(FACETS.map(({ key }) => [key, (p.get(key) ?? "").split(",").filter(Boolean)])) as Selected,
+    facets: Object.fromEntries(FACETS.map(({ key }) => [key, (p.get(key) ?? "").split(facetSep(key)).filter(Boolean)])) as Selected,
     card: p.get("kort"),
     page: Math.max(1, Number(p.get("sida")) || 1),
   };
@@ -109,7 +109,7 @@ function hashFor(r: Partial<Route>): string {
   if (r.from) p.set("från", String(r.from));
   if (r.to) p.set("till", String(r.to));
   if (r.box) p.set("låda", String(r.box));
-  for (const { key } of FACETS) if (r.facets?.[key].length) p.set(key, r.facets[key].join(","));
+  for (const { key } of FACETS) if (r.facets?.[key].length) p.set(key, r.facets[key].join(facetSep(key)));
   if (r.page && r.page > 1) p.set("sida", String(r.page));
   if (r.card) p.set("kort", r.card);
   const s = p.toString();
@@ -234,6 +234,7 @@ facetsEl.addEventListener("click", (e) => {
 });
 
 const VOLUMES_SHOWN = 20;
+const PERSONS_SHOWN = 15;
 
 /** The filter panel in the left margin: one collapsible section per facet,
  * shelfmarks grouped by letter with their series, and named collections. */
@@ -342,14 +343,43 @@ function renderFacets(r: Route, counts: Counts | null): void {
       ? details("c-more", `${collections.length - 15} till`, list("signum", collections.slice(15).filter(([v]) => !chosenOutside.some(([c]) => c === v))), "facet-sub")
       : "");
 
+  // persons: the most frequent, and the rest by searching; built when opened
+  const persons = byCount(counts.person);
+  volumeRows.set("person", (q) => {
+    const terms = fold(q).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    const found = terms.length
+      ? persons.filter(([v]) => {
+          const words = fold(v).split(/[^\p{L}\p{N}]+/u);
+          return terms.every((t) => words.some((w) => w.startsWith(t)));
+        })
+      : persons;
+    const shown = found.slice(0, PERSONS_SHOWN);
+    shown.push(...found.slice(PERSONS_SHOWN).filter(([v]) => r.facets.person.includes(v)));
+    const more = found.length - shown.length;
+    if (!found.length) return `<p class="facet-note">Ingen person ${esc(q)}</p>`;
+    return list("person", shown) + (more ? `<p class="facet-note">${more.toLocaleString("sv")} till – sök på namn</p>` : "");
+  });
+  lazyBodies.set("person", () => {
+    const q = volumeQuery.get("person") ?? "";
+    const search = persons.length > PERSONS_SHOWN
+      ? `<div class="vol-tools"><input type="search" class="facet-filter" data-for="person" value="${esc(q)}" placeholder="Namn, t.ex. Strindberg" aria-label="Sök person"></div>`
+      : "";
+    return `${search}<div class="vol-rows">${volumeRows.get("person")!(q)}</div>`;
+  });
+  // open when a person is chosen, so the choice shows
+  if (r.facets.person.length) openFacets.add("person");
+  const personOpen = openFacets.has("person");
+
   const sections = [
     typ.length ? details("typ", "Rubriktyp", list("typ", typ), "facet") : "",
     sekel.length ? details("sekel", "Århundrade", list("sekel", sekel), "facet") : "",
     letters.length ? details("signum", "Signum", `<ul class="letters">${letterRows}</ul>`, "facet") : "",
     collections.length ? details("c", "Samlingar", collectionList, "facet") : "",
+    persons.length ? details("person", "Person", personOpen ? lazyBodies.get("person")!() : "", "facet", !personOpen) : "",
   ].join("");
+  const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
   const clear = anyFacet(r)
-    ? `<a class="facet-clear" href="${hashFor({ ...r, card: null, page: 1, facets: { typ: [], sekel: [], signum: [] } })}">Rensa filter</a>`
+    ? `<a class="facet-clear" href="${hashFor({ ...r, card: null, page: 1, facets: none })}">Rensa filter</a>`
     : "";
   facetsEl.innerHTML = details("panel", `Filtrera${anyFacet(r) ? ` <span class="facet-count">${FACETS.reduce((n, { key }) => n + r.facets[key].length, 0)}</span>` : ""}`, clear + sections, "facet-panel");
 }

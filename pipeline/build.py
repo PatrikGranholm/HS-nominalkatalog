@@ -16,7 +16,7 @@ import re
 from collections import Counter
 
 from pipeline.kbapi import CACHE, ROOT, load_boxes, load_cards, read_json, write_json
-from pipeline.names import body_text, heading_kind, mentioned_names
+from pipeline.names import Persons, body_text, card_persons, heading_kind, mentioned_names
 from pipeline.ner import load_ner
 from pipeline.ocr import load_ocr
 from pipeline.parse import collapse_spaced, fold, parse
@@ -34,17 +34,21 @@ DEFAULT_TAG = "LightOnOCR-3-0.8B-grounding-1536px"
 DEFAULT_BASE = os.environ.get("SITE_URL", "https://patrikgranholm.github.io/HS-nominalkatalog")
 
 
-def catalogue_stats(tag: str) -> tuple[set[str], Counter]:
-    """Two things learnt from the whole catalogue:
+def catalogue_stats(tag: str) -> tuple[set[str], Counter, Persons]:
+    """Three things learnt from the whole catalogue:
 
     - Forenames: words the headings use mostly as forenames, e.g. "Carl",
       "Nils". "Gustaf, prins af Vasa" makes "Gustaf" a surname once, so this
       counts uses rather than excluding every word ever seen as a surname.
       Used to drop lone forenames from the mentioned names.
     - Vocabulary: how often each (folded) word occurs, used to rejoin words
-      split by a stray space ("Lin copense", see split_words)."""
+      split by a stray space ("Lin copense", see split_words).
+    - Persons: the person headings, which mentioned names are matched against
+      for the Person facet (see names.person_key)."""
     fore, sur, vocab = Counter(), Counter(), Counter()
+    persons = Persons()
     for box in load_boxes():
+        ner = load_ner(tag, box["box"])
         for card in load_cards(box["box"]):
             ocr = load_ocr(tag, card)
             if ocr:
@@ -53,10 +57,13 @@ def catalogue_stats(tag: str) -> tuple[set[str], Counter]:
                 fore.update(w for w in re.findall(r"\w+", p["forenames"] or "") if w[:1].isupper())
                 if p["forenames"]:
                     sur[p["surname"] or ""] += 1
-    return {w for w, n in fore.items() if n > sur[w]}, vocab
+                if not p["guide"] and heading_kind(p, ner.get(card["id"], {}).get("head")) == "person":
+                    persons.add(p["surname"], p["forenames"])
+    return {w for w, n in fore.items() if n > sur[w]}, vocab, persons
 
 
-def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames: set[str] = frozenset()) -> dict:
+def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames: set[str] = frozenset(),
+                persons: Persons | None = None) -> dict:
     rec = {k: card[k] for k in ("id", "box", "seq", "canvas", "iiif", "width", "height")}
     if not ocr:
         rec["ocr"] = None
@@ -75,6 +82,8 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
         # [x0, y0, x1, y1] on a 0–1000 scale, or null when unknown
         "blocks": [[*(b["box"] or [None] * 4), b["text"]] for b in p["blocks"]],
     })
+    # the heading person and the mentioned ones, one form per person
+    rec["persons"] = card_persons(rec, rec["mentions"], persons or Persons())
     return rec
 
 
@@ -105,6 +114,7 @@ def search_doc(rec: dict, vocab: Counter = Counter()) -> dict:
         "m": " ; ".join(rec.get("shelfmarks") or []),
         "k": rec.get("kind") or "",
         "n": " ; ".join(rec.get("mentions") or []),
+        "p": " ; ".join(rec.get("persons") or []),
         "y": " ".join(f"{a}-{b}" for a, b in rec.get("years") or []),
         "t": search_text(rec.get("text") or "", vocab),
     }
@@ -169,11 +179,11 @@ def main() -> None:
     base = args.base_url.rstrip("/")
 
     boxes_out, search, collection_items = [], [], []
-    forenames, vocab = catalogue_stats(args.tag)
+    forenames, vocab, persons = catalogue_stats(args.tag)
     for box in load_boxes():
         nn = f"{box['box']:02d}"
         ner = load_ner(args.tag, box["box"])
-        records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames) for c in load_cards(box["box"])]
+        records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames, persons) for c in load_cards(box["box"])]
         n_ocr = sum(1 for r in records if r["ocr"])
         boxes_out.append({k: box[k] for k in ("box", "range", "title", "dark_id", "manifest", "digitalt", "libris", "license")}
                          | {"cards": len(records), "ocr": n_ocr})
