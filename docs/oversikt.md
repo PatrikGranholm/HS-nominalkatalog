@@ -136,7 +136,8 @@ Fredrik”, ”Adam av Bremen”) och platser som råkar ha kommatecken (”Almu
 testades på 200 kort och var oeniga om 14.
 
 **Årtal** (`pipeline/years.py`) tas i första hand från beskrivningen och hänvisningarna. Enskilda år, intervall
-(”1661-63”), spelår (”1979/80”) och sekel (”700-talet”, ”1500- och 1600-talen”) känns igen. Accessionsnummer,
+(”1661-63”), spelår (”1979/80”), sekel (”700-talet”, ”1500- och 1600-talen”) och decennier (”1690-talet”,
+”1780- och 90-talen”) känns igen. Accessionsnummer,
 sidnummer och antal (”1635 brev från 347 brevskrivare”) hoppas över, liksom levnadsår för andra personer som nämns i
 texten. Har texten inga årtal används rubrikens levnadsår i stället (`life_years`), eftersom personens livstid då är
 den bästa uppskattningen av när materialet är från. Står bara födelse- eller dödsår antas en livstid på 100 år.
