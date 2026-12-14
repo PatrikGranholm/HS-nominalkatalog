@@ -533,7 +533,7 @@ async function renderCard(r: Route): Promise<void> {
       }
       <p class="links">
         ${box ? `<a href="${box.digitalt}">Visa lådan i KB Digitalt</a>` : ""}
-        <a href="${OFFICIAL}">KB:s officiella söktjänst</a>
+        ${card.kb ? `<a href="${OFFICIAL}${card.kb}/">Kortet i KB:s officiella söktjänst</a>` : `<a href="${OFFICIAL}">KB:s officiella söktjänst</a>`}
         <a href="${card.iiif}/full/max/0/default.jpg">Bild i full storlek</a>
         ${box ? `<a href="${box.manifest}">KB:s IIIF-manifest</a>` : ""}
         ${card.ocr ? `<a href="${base}iiif/${nn}/manifest.json">IIIF-manifest med transkription</a>` : ""}
