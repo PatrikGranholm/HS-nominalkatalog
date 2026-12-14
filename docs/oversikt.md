@@ -135,10 +135,13 @@ H.l., I.l. och J.l. som läses som 1 eller L (ungefär 600 ställen).
 Fredrik”, ”Adam av Bremen”) och platser som råkar ha kommatecken (”Almunge socken, Sthlms län.”). Regeln och NER
 testades på 200 kort och var oeniga om 14.
 
-**Årtal** (`pipeline/years.py`) tas från beskrivningen och hänvisningarna, inte från rubriken, eftersom levnadsår
-säger när personen levde och inte när materialet skrevs. Enskilda år, intervall (”1661-63”), spelår (”1979/80”) och
-sekel (”1700-talet”) känns igen. Accessionsnummer, sidnummer och antal (”1635 brev från 347 brevskrivare”) hoppas
-över.
+**Årtal** (`pipeline/years.py`) tas i första hand från beskrivningen och hänvisningarna. Enskilda år, intervall
+(”1661-63”), spelår (”1979/80”) och sekel (”700-talet”, ”1500- och 1600-talen”) känns igen. Accessionsnummer,
+sidnummer och antal (”1635 brev från 347 brevskrivare”) hoppas över, liksom levnadsår för andra personer som nämns i
+texten. Har texten inga årtal används rubrikens levnadsår i stället (`life_years`), eftersom personens livstid då är
+den bästa uppskattningen av när materialet är från. Står bara födelse- eller dödsår antas en livstid på 100 år.
+Kortvyn visar när årtalen kommer från levnadsåren. Totalt har 21 925 av 35 114 kort årtal, varav 4 783 från
+levnadsår.
 
 ## Personer: KB-BERT hittar namnen, katalogens rubriker avgör vem det är
 
@@ -208,9 +211,8 @@ fullständiga korten hämtas låda för låda (`data/cards/NN.json`) när de beh
 
 ### Filter
 
-Rubriktyp, århundrade, signum (klass → serie → volym) och person, plus ett årsintervall för när materialet skrevs.
-Värden inom ett filter kombineras med ELLER, filter med OCH. Varje rad visar hur många kort valet skulle ge.
-Volymlistor byggs först när de öppnas, så panelen håller sig på några hundra rader.
+Fyra facetter och ett årsintervall, se [Facettfiltrering](#facettfiltrering-fyra-filter-som-räknas-om-för-varje-sökning)
+nedan.
 
 ### Kortvyn
 
@@ -223,6 +225,50 @@ kort. Man bläddrar föregående och nästa inom lådan som i den fysiska katalo
 
 Hela läget ligger i URL:ens hash (`#q=…&fält=person&signum=v:D+944&kort=01-0193`), så varje sökning och varje kort
 går att länka till. Inställningar som sorteringsordning sparas i `localStorage`.
+
+## Facettfiltrering: fyra filter som räknas om för varje sökning
+
+Filterpanelen bredvid träfflistan går att använda både för att snäva in en sökning och för att bläddra i katalogen
+utan att skriva något. Utan sökord gäller filtren hela katalogen, eller den låda som är vald.
+
+| filter | värden | varifrån |
+|---|---|---|
+| **Rubriktyp** | Person, Plats, Organisation, Verk, Ämne/övrigt | rubrikens form och NER (`names.py`) |
+| **Århundrade** | ett värde per århundrade, t.ex. 1600-talet | årtalen i beskrivning och hänvisningar (`years.py`); ett kort med 1690–1720 hamnar i både 1600- och 1700-talet |
+| **Signum** | klass → serie → volym | normaliserade signum (`shelfValues` i `facets.ts`) |
+| **Person** | 21 722 personer, en form per person | rubrikpersonen och nämnda personer (`names.py`) |
+
+Dessutom finns årsintervallet i sökraden (”År från – till”). Det filtrerar på samma årtal som Århundrade men på
+enskilda år, och tillämpas före facetterna.
+
+**Logiken.** Värden inom ett filter kombineras med ELLER, olika filter med OCH: Signum D *eller* L, *och* 1600-talet.
+Siffran på varje rad är antalet kort man får om man klickar på den. Varje filters siffror räknas över de träffar som
+klarar de *andra* filtren, så att man ser vad alternativen inom samma filter skulle ge, inte bara de redan valda.
+
+**Signumträdet.** Autografsamlingen står först, sedan bokstavsklasserna A–Y och sist de namngivna klasserna (Isl.,
+Engestr., Huseby, Rål., SgKB Smirnoff, SgKB, Acc.). Under en bokstav ligger serierna (`F` → `Fl`, `Fm` …) och under
+dem volymerna. Volymerna i den serie som bara är bokstaven (`D 944`) ligger direkt på bokstaven. Väljer man både en
+klass och en av dess volymer får man hela klassen, eftersom valen kombineras med ELLER. Det finns också en sektion
+Samlingar (Til., Cod. Orient., Osign.), men den är dold eftersom inga kort har sådana värden än.
+
+**Långa listor.** Med 8 649 volymer och 21 722 personer går det inte att visa allt:
+
+- Volymlistor byggs först när de öppnas och visar 20 rader. Har listan fler finns en sökruta som matchar början av
+  varje del av namnet: `118` hittar `Isl. Papp. Fol. 118` och `B.III.2` hittar Engestr. B.III.2.1–19.
+- Volymerna kan sorteras efter *Antal* (flest kort först) eller *Nummer* (`D 3`, `D 3a`, `D 4`, och romerska siffror
+  efter värde, så att B.IV kommer före B.IX). Valet gäller alla listor och sparas i `localStorage`.
+- Person är stängd från början och visar de 15 personerna med flest träffar, plus en sökruta (prefix på varje ord i
+  namnet).
+- Ett valt värde visas alltid, även om det hamnar utanför de rader som visas.
+
+**I webbläsaren.** Allt räknas på klienten. Vid start tas varje korts facettvärden fram en gång ur `search.json`:
+rubriktyp ur `k`, sekel ur årtalen i `y`, signumvärden genom att köra `shelfValues` på `m` och personer ur `p`.
+Vid varje ändring går `applyFacets` igenom träfflistan en gång, filtrerar och räknar alla fyra filter samtidigt.
+För hela katalogen är det 35 114 kort, och det går utan märkbar fördröjning.
+
+**Länkbart.** Valen ligger i URL:ens hash tillsammans med sökningen, till exempel `#signum=v:D+944,k:L&sekel=1600`.
+Personer skiljs med `;` eftersom namnen innehåller kommatecken: `person=Ahnlund, Nils;Strindberg, August`. Panelen
+visar hur många filter som är valda och har en länk för att rensa dem. På smala skärmar är den hopfälld från början.
 
 ## IIIF-utdata: KB:s manifest med transkriptionen som annoteringar
 

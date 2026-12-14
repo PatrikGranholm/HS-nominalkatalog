@@ -7,7 +7,8 @@ written. Recognised:
   1758                    one year
   1661-63, 1685-1730      a range (short end filled in from the start)
   spelåret 1979/80        a season
-  1700-talet, 1400-t.     a century: 1700-1799
+  1700-talet, 1400-t.     a century: 1700-1799, also before 1000: 900-talet
+  1500- och 1600-talen    centuries joined by och, el., &: 1500-1699
 
 Skipped: life dates of other persons named in the text ("Wuolijoki, Hella
 (1886-1954)"), accession numbers ("acc. 1972/16", "1949/31" on its own line is
@@ -20,8 +21,13 @@ from __future__ import annotations
 
 import re
 
-FIRST, LAST = 1000, 2029
-CENTURY_RE = re.compile(r"\b(1[0-9]|20)00\s*-\s*t(?:alet|alets|\.)")
+FIRST, LAST = 100, 2029
+# A century, 100-talet to 2000-talet, or two joined, the first without "-talet":
+# "1500- och 1600-talen", "1400- el.1500-talet", "800- l. 900-t." ("l." is the
+# OCR's "el.", sometimes read as "1.").
+CENTURY = r"([1-9]|1[0-9]|20)00\s*-\s*"
+CENTURY_RE = re.compile(r"\b" + CENTURY + r"(?:(?:och|o\.|&|el\.|eller|[l1]\.|,)\s*" + CENTURY + r")?"
+                        r"t(?:alet|alets|alen|alens|\.)")
 RANGE_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\s*[-–]\s*(\d{2,4})\b(?!\s*[-–]\s*t)")
 SEASON_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\s*/\s*(\d{2})\b")
 YEAR_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\b")
@@ -74,7 +80,7 @@ def years(text: str) -> list[list[int]]:
 
     for m in CENTURY_RE.finditer(text):
         c = int(m[1]) * 100
-        add(m, c, c + 99)
+        add(m, c, int(m[2] or m[1]) * 100 + 99)
     for m in RANGE_RE.finditer(text):
         a = int(m[1])
         add(m, a, full_end(a, m[2]))
@@ -92,3 +98,40 @@ def years(text: str) -> list[list[int]]:
         else:
             merged.append([a, b])
     return merged
+
+
+# Life dates of the heading, as parse.py gives them (spaces removed): "1866-1930",
+# "1642-98", "omkr.1550-1624", "f.1743,d.1820", "1849-", "-1609", "d.1868",
+# "+1706", "1200-talet", "1660-talet-1724". Years before Christ ("445-385f.Kr.")
+# are left out.
+APPROX = r"(?:omkr\.|c:a|ca\.?|c\.|o\.|dpt|tidigare)?"
+LIFE_RANGE_RE = re.compile(rf"^{APPROX}(\d{{3,4}})(?:-talet)?(?:el\.\d{{2,4}})?-{APPROX}(\d{{2,4}})(?:-?talet)?(?!\d)")
+LIFE_BIRTH_RE = re.compile(rf"^(?:f\.)?{APPROX}(\d{{4}})(?:-(?:\.+|förf\.?)?)?$|^f\.(\d{{4}})")
+LIFE_DEATH_RE = re.compile(rf"(?:^-|^\+|(?:^|,)d\.){APPROX}(\d{{4}})")
+LIFE_CENTURY_RE = re.compile(rf"^{APPROX}(\d{{1,2}})00-talet$")
+LIFESPAN = 100  # assumed for a person with only a birth or a death year
+
+
+def life_years(dates: str | None) -> list[list[int]]:
+    """The heading's life dates as one [start, end] interval, for a card whose
+    text gives no years of its own: the person's lifetime is then the best guess
+    at when the material is from. A birth or death year alone is taken to span
+    LIFESPAN years after or before it."""
+    if not dates or "Kr" in dates:
+        return []
+    if m := LIFE_CENTURY_RE.match(dates):
+        a = int(m[1]) * 100
+        return [[a, a + 99]]
+    if (m := re.search(r"f\.(\d{4}),d\.(\d{4})", dates)) or (m := LIFE_RANGE_RE.match(dates)):
+        a, b = int(m[1]), full_end(int(m[1]), m[2])
+        if "talet" in dates[: m.end(1) + 6]:  # "1660-talet-1724": born in the 1660s
+            a = a // 10 * 10
+        return [[a, b]] if FIRST <= a <= b <= LAST and b - a <= 120 else []
+    if m := LIFE_DEATH_RE.search(dates):
+        b = int(m[1])
+        return [[max(FIRST, b - LIFESPAN), b]] if FIRST <= b <= LAST else []
+    if m := LIFE_BIRTH_RE.match(dates):
+        a = int(m[1] or m[2])
+        if "-" in dates or dates.startswith("f."):
+            return [[a, min(LAST, a + LIFESPAN)]] if FIRST <= a <= LAST else []
+    return []

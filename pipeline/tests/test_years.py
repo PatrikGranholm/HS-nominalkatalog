@@ -10,6 +10,20 @@ def test_years_ranges_centuries():
     assert years("från 1700 - talet") == [[1700, 1799]]
 
 
+def test_early_and_joined_centuries():
+    assert years("Handskrift från 700-talet.") == [[700, 799]]
+    assert years("Fragment från 900-t. Perg. 2 bl. 4:o.") == [[900, 999]]
+    assert years("Handskr. fr. 900-t. 1000-talet") == [[900, 1099]]
+    assert years("Hs från 800- 1. 900-t. antagl.") == [[800, 999]]
+    assert years("Handlingar från 1600- och 1700-talen.") == [[1600, 1799]]
+    assert years("Handskrift från 1400- el.1500-talet.") == [[1400, 1599]]
+    assert years("1500-och 1600-talen") == [[1500, 1699]]
+    # three-digit numbers other than centuries are still not years
+    assert years("Krönika för åren 760 till och med 911.") == []
+    # decades are single years, as before
+    assert years("på 1780- och 1790-talen") == [[1780, 1780], [1790, 1790]]
+
+
 def test_not_years():
     assert years("acc. 1972/16, 53") == []
     assert years("Brev.\n1949/31") == []
@@ -30,3 +44,33 @@ def test_not_years():
     assert years("&\nWuolijoki, Hella (1886-1954)\nPäshäfte Dramaten spelåret 1996/97") == [[1996, 1997]]
     assert years("Lindblom, Carl Axel (1856- ) Några minnen 1873-1913") == [[1873, 1913]]
     assert years("Handlingar (1661-63) rörande Uppsala") == [[1661, 1663]]
+
+
+def test_life_years():
+    from pipeline.years import life_years
+    assert life_years("1866-1930") == [[1866, 1930]]
+    assert life_years("1642-98") == [[1642, 1698]]
+    assert life_years("omkr.1550-1624") == [[1550, 1624]]
+    assert life_years("c:a1647-1697") == [[1647, 1697]]
+    assert life_years("1751-omkr.1818") == [[1751, 1818]]
+    assert life_years("f.1743,d.1820") == [[1743, 1820]]
+    assert life_years("1408el.1409-1470") == [[1408, 1470]]
+    assert life_years("1200-talet") == [[1200, 1299]]
+    assert life_years("tidigare1600-talet") == [[1600, 1699]]
+    assert life_years("1660-talet-1724") == [[1660, 1724]]
+    # only a birth or a death year: LIFESPAN years after or before it
+    assert life_years("1849-") == [[1849, 1949]]
+    assert life_years("1915-....") == [[1915, 2015]]
+    assert life_years("1915-förf.") == [[1915, 2015]]
+    assert life_years("f.1855") == [[1855, 1955]]
+    assert life_years("-1609") == [[1509, 1609]]
+    assert life_years("d.1868") == [[1768, 1868]]
+    assert life_years("+1706") == [[1606, 1706]]
+    assert life_years("Tullinspektör,d.1856") == [[1756, 1856]]
+    # not life dates, or not usable
+    assert life_years("445-385f.Kr.") == []
+    assert life_years("N:o108") == []
+    assert life_years("1974") == []
+    assert life_years("670-1733") == []
+    assert life_years("1690-it.tonsättare1675") == []
+    assert life_years(None) == []
