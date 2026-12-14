@@ -20,8 +20,35 @@ def test_early_and_joined_centuries():
     assert years("1500-och 1600-talen") == [[1500, 1699]]
     # three-digit numbers other than centuries are still not years
     assert years("Krönika för åren 760 till och med 911.") == []
-    # decades are single years, as before
-    assert years("på 1780- och 1790-talen") == [[1780, 1780], [1790, 1790]]
+
+
+def test_decades():
+    assert years("på tyska från 1690-talet. Fol") == [[1690, 1699]]
+    assert years("till början af 1790-talet") == [[1790, 1799]]
+    assert years("på 1780- och 1790-talen") == [[1780, 1799]]
+    assert years("från 1780- och 90-talen.") == [[1780, 1799]]
+    assert years("Tyskland under 1920 och 30-talen.") == [[1920, 1939]]
+    assert years("Samlingar i Upsala 1650 och 1660-talen.") == [[1650, 1669]]
+    assert years("[1740-50-talet] På") == [[1740, 1759]]
+    assert years("Geijer, 1740-60-talet.") == [[1740, 1769]]
+    assert years("Holland på 1680-90 talen") == [[1680, 1699]]
+    assert years("från 1860- och -70-talets Paris") == [[1860, 1879]]
+    assert years("senare hälften af 1750- eller 1760-talet.") == [[1750, 1769]]
+    assert years("1790- och 1800-talen") == [[1790, 1809]]
+    # centuries, joined by a hyphen or with the first shortened
+    assert years("episcopo. 1300-1400-talet. 9 f") == [[1300, 1499]]
+    assert years("uppsatser från 1600-1700-t. X.33") == [[1600, 1799]]
+    assert years("Handskrift från 1300-1.1400-talet.") == [[1300, 1499]]
+    assert years("Hs från 1200 l. 1300-t. Perg") == [[1200, 1399]]
+    assert years("Handskrift från 16- och 1700-talen].") == [[1600, 1799]]
+    assert years("1400- & 1500-talen") == [[1400, 1599]]
+    # no century given, or not a decade
+    assert years("i Örebro på 80- och 90-talen.") == []
+    assert years("gamla visan om 40-talet.") == []
+    assert years("adel från år 1569 t.o.m. 1600") == [[1569, 1569], [1600, 1600]]
+    # the two don't make one interval: the second alone, and the first as a year
+    assert years("Upsaliae på 1650 och 1600-talen") == [[1600, 1699]]
+    assert years("Brev 12, 1760-talet") == [[1760, 1769]]
 
 
 def test_not_years():

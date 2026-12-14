@@ -8,7 +8,16 @@ written. Recognised:
   1661-63, 1685-1730      a range (short end filled in from the start)
   spelåret 1979/80        a season
   1700-talet, 1400-t.     a century: 1700-1799, also before 1000: 900-talet
-  1500- och 1600-talen    centuries joined by och, el., &: 1500-1699
+  1690-talet              a decade: 1690-1699
+  1500- och 1600-talen    two joined by och, el., &, a hyphen: 1500-1699;
+  1740-60-talet,          1740-1769; 1780-1799; 1600-1799
+  1780- och 90-talen,
+  16- och 1700-talen
+
+A "-talet" counts in centuries when all its numbers are whole hundreds, and
+in decades otherwise: "1800-talet" is 1800-1899, "1790- och 1800-talen"
+1790-1809. With no century given ("80- och 90-talen", "40-talet") it gives
+no years.
 
 Skipped: life dates of other persons named in the text ("Wuolijoki, Hella
 (1886-1954)"), accession numbers ("acc. 1972/16", "1949/31" on its own line is
@@ -22,12 +31,13 @@ from __future__ import annotations
 import re
 
 FIRST, LAST = 100, 2029
-# A century, 100-talet to 2000-talet, or two joined, the first without "-talet":
-# "1500- och 1600-talen", "1400- el.1500-talet", "800- l. 900-t." ("l." is the
-# OCR's "el.", sometimes read as "1.").
-CENTURY = r"([1-9]|1[0-9]|20)00\s*-\s*"
-CENTURY_RE = re.compile(r"\b" + CENTURY + r"(?:(?:och|o\.|&|el\.|eller|[l1]\.|,)\s*" + CENTURY + r")?"
-                        r"t(?:alet|alets|alen|alens|\.)")
+# A century or decade, "-talet", alone or two joined, the first without
+# "-talet": "1500- och 1600-talen", "1400- el.1500-talet", "800- l. 900-t." ("l."
+# is the OCR's "el.", sometimes read as "1."), "1740-60-talet", "1680-90 talen",
+# "1860- och -70-talets". The first may be any two digits ("16- och 1700-talen"),
+# otherwise numbers end in 0. "t." needs a hyphen, so "1569 t.o.m." is no decade.
+TAL_RE = re.compile(r"\b(\d{2}|\d{2,3}0)(?:\s*[-–]?\s*(?:och|o\.|&|el\.|eller|[l1]\.|,|[-–])\s*[-–]?\s*(\d{1,3}0))?"
+                    r"\s*(?:[-–]\s*t\.(?!\s?o\.?\s?m)|[-–]?\s*tal(?:et|ets|en|ens)\b)")
 RANGE_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\s*[-–]\s*(\d{2,4})\b(?!\s*[-–]\s*t)")
 SEASON_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\s*/\s*(\d{2})\b")
 YEAR_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\b")
@@ -59,28 +69,52 @@ def full_end(start: int, end: str) -> int:
     return int(str(start)[: 4 - len(end)] + end)
 
 
+def tal_span(first: str, second: str | None) -> tuple[int, int] | None:
+    """The years of a "-talet": "1690" -> 1690-1699, "1700" -> 1700-1799,
+    "1780", "90" -> 1780-1799, "16", "1700" -> 1600-1799."""
+    if second is None:
+        if len(first) < 3:  # "40-talet": which century?
+            return None
+        a = int(first)
+        return a, a + (99 if a % 100 == 0 else 9)
+    if len(first) < 3:
+        if len(second) < 3 or int(second) % 100:  # "80- och 90-talen", "12, 1760-talet"
+            return None
+        a = int(first) * 100
+    else:
+        a = int(first)
+    b = full_end(a, second) if len(second) < 3 else int(second)
+    if b < a:
+        return None
+    return a, b + (99 if a % 100 == 0 and b % 100 == 0 else 9)
+
+
 def years(text: str) -> list[list[int]]:
     """Merged [start, end] intervals of the years mentioned in text."""
     text = LIFE_DATES_RE.sub(lambda m: m[1] + " " * (len(m[0]) - len(m[1])), ACCESSION_RE.sub(" ", text))
     spans: list[list[int]] = []
     taken = [False] * len(text)
 
-    def add(m: re.Match, a: int, b: int) -> None:
-        if any(taken[m.start():m.end()]):
+    def add(m: re.Match, a: int, b: int, start: int | None = None) -> None:
+        start = m.start() if start is None else start
+        if any(taken[start:m.end()]):
             return
         # A skipped match still claims its numbers, so the end of a skipped
         # range ("pp. 1002-1044") is not picked up again as a single year.
-        for i in range(m.start(), m.end()):
+        for i in range(start, m.end()):
             taken[i] = True
-        before = text[: m.start()]
+        before = text[:start]
         if NOT_YEAR_BEFORE.search(before) or SHELF_BEFORE.search(before) or NOT_YEAR_AFTER.match(text[m.end():]):
             return
         if FIRST <= a <= b <= LAST and b - a <= 200:
             spans.append([a, b])
 
-    for m in CENTURY_RE.finditer(text):
-        c = int(m[1]) * 100
-        add(m, c, int(m[2] or m[1]) * 100 + 99)
+    for m in TAL_RE.finditer(text):
+        if span := tal_span(m[1], m[2]):
+            add(m, *span)
+        # the two don't make one ("1650 och 1600-talen"): the second alone
+        elif m[2] and (span := tal_span(m[2], None)):
+            add(m, *span, start=m.start(2))
     for m in RANGE_RE.finditer(text):
         a = int(m[1])
         add(m, a, full_end(a, m[2]))
