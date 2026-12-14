@@ -36,6 +36,9 @@ const yearLabel = (r: Route) =>
   r.from && r.to ? ` från ${r.from}–${r.to}` : r.from ? ` från ${r.from} och senare` : r.to ? ` till och med ${r.to}` : "";
 let viewer: CardViewer | null = null;
 
+/** KB's official search service for the catalogue; this app complements it. */
+const OFFICIAL = "https://kortkataloger.kb.se/hsnominal/";
+
 // ---------- utilities ----------
 
 /** Same rule as the search: prefix match only for terms of 3+ characters. */
@@ -127,6 +130,8 @@ function renderHome(): void {
       <p>Katalogen består av ${total.toLocaleString("sv")} kort i ${boxes.length} lådor, digitaliserade av Kungliga biblioteket
       och tillgängliga via IIIF. Texten på korten har tolkats automatiskt med
       <a href="https://huggingface.co/lightonai/LightOnOCR-3-0.8B">LightOnOCR-3</a> och kan innehålla fel – kontrollera alltid mot bilden.</p>
+      <p>Den här tjänsten är ett komplement till KB:s officiella söktjänst för katalogen,
+      <a href="${OFFICIAL}">HS nominalkatalog på kortkataloger.kb.se</a>.</p>
       <p class="progress-note">Transkriberat hittills: <strong>${done.toLocaleString("sv")}</strong> av ${total.toLocaleString("sv")} kort.</p>
     </div>
     <h2 class="section-title">Bläddra låda för låda</h2>
@@ -528,6 +533,7 @@ async function renderCard(r: Route): Promise<void> {
       }
       <p class="links">
         ${box ? `<a href="${box.digitalt}">Visa lådan i KB Digitalt</a>` : ""}
+        <a href="${OFFICIAL}">KB:s officiella söktjänst</a>
         <a href="${card.iiif}/full/max/0/default.jpg">Bild i full storlek</a>
         ${box ? `<a href="${box.manifest}">KB:s IIIF-manifest</a>` : ""}
         ${card.ocr ? `<a href="${base}iiif/${nn}/manifest.json">IIIF-manifest med transkription</a>` : ""}

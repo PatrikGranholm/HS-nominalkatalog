@@ -1,0 +1,278 @@
+# Handskriftssamlingens kortkatalog – så fungerar sökappen
+
+35 206 katalogkort över KB:s handskriftssamling, nu sökbara på fritext, person och signum.
+
+Kortkatalogen över KB:s handskriftssamling finns digitaliserad som bilder via IIIF, men har hittills inte gått att
+söka i. Vi har transkriberat alla kort med en liten OCR-modell (LightOnOCR-3, 0,8 miljarder parametrar), tolkat
+texten till fält, kört KB-BERT för personnamn och lagt allt i en statisk webbapp utan server.
+
+Hela katalogen OCR-läses på 2–5 timmar på ett RTX 3060. På 40 handgranskade kort blir 0,6 % av tecknen fel och
+efternamnet rätt på 98 %.
+
+| lådor | kort | teckenfel (CER) | personer i filtret |
+|---:|---:|---:|---:|
+| 52 | 35 206 | 0,60 % | 21 722 |
+
+Appen är tänkt som ett komplement till KB:s officiella söktjänst för HS nominalkatalog,
+<https://kortkataloger.kb.se/hsnominal/>, inte som en ersättning för den.
+
+- Appen: <https://patrikgranholm.github.io/HS-nominalkatalog/>
+- Koden: <https://github.com/PatrikGranholm/HS-nominalkatalog>
+
+Ett typiskt kort:
+
+```
+A b e l l , Johannes [Johan Abel von Minden],          ← rubrik
+            "tilförordnadh Ryttemestarr ..."
+Kvitto över pengar mottagna vid 1605 års uppbörd ...    ← beskrivning
+    i: Autografsaml.                                    ← signum
+```
+
+Modellen ger ett block per stycke med koordinater. Blocken styr både fälttolkningen och markeringarna i bildvisaren.
+
+## Sex Python-steg bygger datan, en statisk app visar den
+
+| steg | fil | vad det gör |
+|---|---|---|
+| Skörda | `pipeline/harvest.py` | Lådlista och IIIF-manifest; en post per kort. |
+| Hämta bilder | `pipeline/fetch.py` | Via IIIF eller lokal kopia, skalade till 2048 px. |
+| OCR | `pipeline/ocr.py` | LightOnOCR-3 via vLLM; text och blockkoordinater. |
+| Tolka fält | `pipeline/parse.py` | Namn, levnadsår, titel, beskrivning, signum, Se:, årtal. |
+| Personer | `pipeline/ner.py`, `pipeline/names.py` | KB-BERT NER; namnen normaliseras mot katalogens rubriker. |
+| Bygga | `pipeline/build.py` | Sökdata, kortfiler och IIIF-manifest med annoteringar. |
+| Webbapp | `web/` | MiniSearch och OpenSeadragon på KB:s bildserver. |
+
+Varje steg skriver filer som nästa läser, och alla kan avbrytas och återupptas. OCR- och NER-resultaten ligger
+incheckade i repot, så att tolkningsreglerna kan ändras och webbdatan byggas om utan GPU.
+
+## Källdata: KB:s öppna API:er, med några egenheter
+
+Katalogen ligger som ett dataset på data.kb.se med en post per låda. Varje låda har ett IIIF Presentation 3-manifest
+på digitalt.kb.se med en canvas per kort, och bilderna serveras via IIIF Image API 3. Materialet är märkt Public
+Domain Mark 1.0.
+
+- **Lådlistan:** `data.kb.se/search?q=*&inDataset=…&limit=100`. Parametern `_limit` stannar på 20 träffar och
+  paginering fungerar inte, så `limit` måste användas.
+- **Manifest:** `digitalt.kb.se/{dark-id}/manifest.jsonld`
+- **Bilder:** `data.kb.se/iiif/3/{dark-id}%2F{fil}.jp2`
+
+Det som ställde till det:
+
+- **Storleksparametern:** bildservern avvisar `!w,h` men accepterar `^!w,h`.
+- **HTTP 429:** KB stryper vid ungefär 8 parallella anrop. Alla anrop går därför genom en gemensam klient
+  (`pipeline/kbapi.py`) som håller ett minsta intervall och backar vid 429 och 5xx. En full bildhämtning tar
+  ungefär 5 timmar i 2 anrop per sekund.
+- **Lokal kopia går fortare:** `fetch.py --from-dir` läser produktionsfilerna direkt. Varje fil kontrolleras mot
+  pixelstorleken i manifestet och skalas till 2048 px. I de publicerade bilderna är lådorna 47–52 roterade 180°
+  jämfört med originalskanningarna.
+
+## OCR: LightOnOCR-3 i grounding-läge, 1536 px, temperatur 0
+
+Modellen är `lightonai/LightOnOCR-3-0.8B`, en vision–språkmodell för OCR. I **grounding-läge** returnerar den ett
+block per stycke med koordinater på skalan 0–1000:
+
+```
+![text](55,109,673,227) L A a k j a e r, Jeppe (1866–1930) da. förf.
+```
+
+Koordinaterna används till tre saker: för att tolka fälten (rubriken är det översta blocket, signum sitter ofta i
+övre högra hörnet), för markeringarna i bildvisaren och som `xywh`-mål i IIIF-annoteringarna. I vanligt läge läser
+modellen texten nästan lika bra, men varje kort blir en enda rad, och då gick fälten inte att tolka.
+
+Inställningar och fallgropar:
+
+- **Temperatur 0** (greedy) ger samma text varje körning och bäst resultat mot facit. Greedy kan i sällsynta fall
+  fastna i en loop till tokengränsen; då görs ett nytt försök med 0,2 och det loggas.
+- **KV-cachen:** modellens `generation_config.json` har `use_cache: false`, vilket gjorde generering ungefär tio
+  gånger långsammare. `ocr.py` tvingar `use_cache=True`.
+- **Nummerstämpeln:** korten i lådorna 43–52 har en upp-och-nedvänd stämpel längst ner. Modellen läser den som ett
+  eget block, som tolkningen sedan kastar.
+- **1024 px** gick fortare på CPU men tappade detaljer (”J16:2” i stället för ”J. 16 : 2”).
+- Resultatet sparas per kort i `data/ocr/{tag}/{låda}/{id}.json` med motor, modell, enhet, temperatur och tid.
+
+Hastighet för hela katalogen:
+
+| uppsättning | s/kort | hela katalogen |
+|---|---:|---:|
+| CPU, 8 kärnor, transformers | ~19 | ~8 dygn |
+| RTX 3060, transformers, ett kort i taget | ~2,7 | ~26 h |
+| RTX 3060, vLLM, 16 kort parallellt | ~0,2–0,5 | 2–5 h |
+
+Med vLLM skickas 16 kort åt gången till en lokal `vllm serve` (OpenAI-kompatibelt API). Modellen tar ungefär 2 GB;
+resten av grafikminnet blir KV-cache för batchning. `VLLM_USE_FLASHINFER_SAMPLER=0` behövs om CUDA-kompilatorn inte
+är installerad. Tesseract (`swe`) finns kvar som baslinje.
+
+## Utvärdering: 0,6 % teckenfel på 40 handgranskade kort
+
+Facit i `eval/gt/` är 40 kort ur lådorna 1–2, först utkast från bilderna och sedan rättade för hand.
+Transkriptionsreglerna står i `pipeline/evaluate.py`: spärrade namn skrivs ihop, ord som avstavats vid radslut fogas
+samman och handskrift tas med bara när den tillför något. `evaluate report` jämför alla resultat under `data/ocr/`
+som täcker facit och skriver `eval/report.md`.
+
+| körning | CER | WER | efternamn rätt | signum rätt |
+|---|---:|---:|---:|---:|
+| **Grounding, 1536 px, temperatur 0 (används)** | **0,60 %** | **5,72 %** | **98 %** | **100 %** |
+| Grounding, 1536 px, temperatur 0,2 | 0,67 % | 6,25 % | 92 % | 100 % |
+| Vanligt läge, 1536 px | 0,71 % | 6,91 % | 57 % | 60 % |
+
+Skillnaden i ren läsning är liten. Det som avgör är fälten: utan blocken från grounding-läget hamnar efternamn och
+signum fel i nästan hälften av fallen. LightOnOCR-3-1B gav tom utdata med transformers 5.19 i piloten och har inte
+gått att jämföra än.
+
+## Fälttolkning: från block till namn, levnadsår, titel och signum
+
+`pipeline/parse.py` gör om OCR-blocken till en post per kort. Rubriken är det första blocket: efternamnet är ofta
+spärrat (”A b e l l”) och följs av förnamn, levnadsår och titel. Följande block beskriver handskriften; `i: …` anger
+volym eller samling och `Se: …` är en hänvisning. Ett inledande ”+” eller en hörnmarkering (läst som ”L”) före
+rubriken tas bort.
+
+Signum hittas på fyra ställen: efter `i:`, uppe i hörnet över rubriken, som eget block under beskrivningen och sist
+i ett block efter verket. Listor som `D. 1034, 1035` delas upp. Vanliga OCR-fel rättas, till exempel l:et i F.l.,
+H.l., I.l. och J.l. som läses som 1 eller L (ungefär 600 ställen).
+
+**Rubriktyp** (person, plats, organisation, verk, övrigt) avgörs i `pipeline/names.py`. Katalogens egen form
+`Efternamn, Förnamn (år) titel` är det starkaste tecknet på en person; NER fångar personer utan den formen (”Adolf
+Fredrik”, ”Adam av Bremen”) och platser som råkar ha kommatecken (”Almunge socken, Sthlms län.”). Regeln och NER
+testades på 200 kort och var oeniga om 14.
+
+**Årtal** (`pipeline/years.py`) tas från beskrivningen och hänvisningarna, inte från rubriken, eftersom levnadsår
+säger när personen levde och inte när materialet skrevs. Enskilda år, intervall (”1661-63”), spelår (”1979/80”) och
+sekel (”1700-talet”) känns igen. Accessionsnummer, sidnummer och antal (”1635 brev från 347 brevskrivare”) hoppas
+över.
+
+## Personer: KB-BERT hittar namnen, katalogens rubriker avgör vem det är
+
+`pipeline/ner.py` kör `KB/bert-base-swedish-cased-ner` på rubrik och brödtext och sparar råa entiteter i
+`data/ner/`. Varje kort har en hash av sin tolkade text, så bara kort vars OCR eller tolkning ändrats körs om.
+Reglerna för hur entiteterna används ligger separat i `names.py` och kan ändras utan att modellen körs igen.
+
+**Nämnda personer** är PER-entiteter med poäng minst 0,8, utom kortets egen rubrikperson. Katalogord, ensamma förnamn
+och initialer filtreras bort, liksom namn följda av signum eller lag (annars blev ”Rålamb” den näst vanligaste
+”personen”).
+
+**En form per person:** katalogens personrubriker är auktoriteten. Ett namn skrivs om till `Efternamn, Förnamn` och
+matchas mot dem:
+
+| skrivet | blir |
+|---|---|
+| Ellen Hagen | Hagen, Ellen Helga Lovisa |
+| Ahnlund, N | Ahnlund, Nils |
+| Erik Lindegrens | Lindegren, Johan Erik |
+| Axel von Fersen | Fersen, Axel von |
+| Carl XII, Karl XII:s | Karl XII |
+| Strindberg | Strindberg, August |
+
+Resultat: 53 580 personvärden på 29 814 kort, 21 722 unika personer. 57 % av de nämnda namnen knyts till en
+rubrikperson. Resten är personer utan eget kort, efternamn som delas av flera (Dahlgren, Josephson) och lite
+NER-brus i den långa svansen. Detaljer i [persons.md](persons.md).
+
+## Signum: normaliserade och filtrerade mot KB:s egna former
+
+Det tolkade signumet visas alltid som det står på kortet. För filtret normaliseras det i `web/src/facets.ts`
+(`shelfValues`) till klass, serie och volym, och tas med bara om formen finns på en vitlista som utgår från KB:s
+mönster för handskriftssignum.
+
+| skrivet eller läst som | normaliserat |
+|---|---|
+| `*A. 572`, `A.572`, `A 572` | `A 572` |
+| `I. t. 23`, `I.t.23`, `It 23` | `It 23` |
+| `L 69:190` | `L 69` |
+| `Ep. S. 12`, `Ep.S 12` | `Ep S 12` |
+| `E.S. Osign. 20:3` | `Engestr. Osign. 20` |
+| `Rålamb. saml. 4:0, nr 152` | `Rål. 4:o 152` |
+| `Cod.Isl. papp. - Fol. nr.118` | `Isl. Papp. Fol. 118` |
+
+27 233 av 31 264 tolkade signum får ett filtervärde, på 26 691 av 35 114 sökbara kort. Det blir 31 klasser, 123
+serier och 8 649 volymer. Största klasserna: Autografsamlingen (4 919 kort), V (4 363), L (3 937), Engestr. (2 397),
+I (1 518) och D (1 351). Detaljerna, inklusive hur vitlistan ändras, finns i [shelfmarks.md](shelfmarks.md).
+
+## Webbappen: allt körs i webbläsaren, utan server
+
+Appen är Vite och TypeScript utan ramverk, med två beroenden: **MiniSearch** för sökindexet och **OpenSeadragon**
+för bildvisaren. Vid start hämtas `search.json` (en kompakt post per kort) och indexet byggs i webbläsaren. De
+fullständiga korten hämtas låda för låda (`data/cards/NN.json`) när de behövs.
+
+### Sökningen
+
+- **Fält och vikter:** efternamn ×4, rubrik ×3, signum ×2, levnadsår ×1,5, nämnda personer ×1,2, fulltext ×1. Alla
+  ord måste finnas (AND).
+- **Folding:** skiftläge och diakritiska tecken tas bort, æ→ae, ø→o, så ”Akerhielm” hittar ”Åkerhielm” och
+  ”Aakjær”.
+- **Prefix** från 3 tecken, **stavningsvarianter** (fuzzy 0,2) från 5. Sökningen görs i omgångar, först exakt och
+  sedan med varianter, så att ”Moberg” listar Moberg före Boberg.
+- **Sökläge:** Person, Plats, Organisation, Verk, Ämne/övrigt begränsar till rubriktypen. Person tar först kort
+  *om* personen och sedan kort där namnet nämns. Signum kräver att söksträngen finns i signumet utan hänsyn till
+  mellanslag och skiljetecken: ”L 147:1” hittar L 147:12 men inte L 1:147.
+- **Avstavade ord** fogas ihop i indexet (”Alm- gren” ger även ”Almgren”), och ord som skrivmaskinen delat med ett
+  mellanslag slås ihop med hjälp av katalogens ordförråd.
+
+### Filter
+
+Rubriktyp, århundrade, signum (klass → serie → volym) och person, plus ett årsintervall för när materialet skrevs.
+Värden inom ett filter kombineras med ELLER, filter med OCH. Varje rad visar hur många kort valet skulle ge.
+Volymlistor byggs först när de öppnas, så panelen håller sig på några hundra rader.
+
+### Kortvyn
+
+Kortet visas med djupzoom direkt från KB:s bildserver. OCR-blocken ritas som ramar över bilden, block med sökträffar
+markeras och ramen lyser upp när man håller över motsvarande stycke i transkriptionen. Under bilden finns de tolkade
+fälten, nämnda personer som länkar och ”Se:”-hänvisningar som länkar till den första sökning som hittar ett annat
+kort. Man bläddrar föregående och nästa inom lådan som i den fysiska katalogen.
+
+### Länkbart läge
+
+Hela läget ligger i URL:ens hash (`#q=…&fält=person&signum=v:D+944&kort=01-0193`), så varje sökning och varje kort
+går att länka till. Inställningar som sorteringsordning sparas i `localStorage`.
+
+## IIIF-utdata: KB:s manifest med transkriptionen som annoteringar
+
+`pipeline/build.py` skriver, förutom appens data, ett berikat manifest per låda och en IIIF-collection över alla.
+Varje OCR-block blir en annotering med `motivation: supplementing`, en `TextualBody` på svenska och ett mål
+`#xywh=…` på kortets canvas. Manifesten pekar tillbaka på KB:s original via `seeAlso`. De går att öppna i vilken
+IIIF-visare som helst, till exempel Mirador, och länkas från varje kort i appen.
+
+## Drift: GitHub Pages, byggt av en Action vid varje push
+
+Workflowet `.github/workflows/pages.yml` installerar pipelinen, hämtar KB:s råa manifest (cachade mellan körningar),
+kör `pipeline.build` på de incheckade OCR- och NER-resultaten, bygger appen med `BASE_PATH` satt till repots namn och
+publicerar `web/dist`. Ingen GPU och ingen KB-skördning behövs i CI. `pipeline.harvest` körs medvetet inte där,
+eftersom den skulle skriva om de incheckade kortlistorna från KB:s live-API.
+
+Tester finns för tolkning, namn, årtal och bygget: `.venv/bin/python -m pytest`.
+
+## Kända luckor
+
+- **Signum mitt i ett block** följt av mer text (`F.l.9:3. bl.75.`) hittas inte.
+- **Inte på vitlistan:** LA (139 signum) och NS (24). Ep utan initial (25 st.) får inget värde. Enstaka serier som
+  Ho, Ja och Jt kan vara OCR-fel.
+- **Platta volymlistor:** Engestr. har 849 volymer i en lista och kunde grupperas efter B/C och romersk siffra.
+- **Personer:** 43 % av nämnda namn knyts inte till en rubrikperson, ofta för att efternamnet delas av flera.
+- **OCR:** facit täcker bara lådorna 1–2. Korten i senare lådor (handskrivna tillägg, stämplar, roterade bilder) är
+  inte utvärderade på samma sätt.
+- Appen visar ”Automatisk tolkning … Kontrollera mot bilden” på varje kort; texten är inte manuellt granskad.
+
+## Köra själv
+
+Skrivet för Ubuntu med NVIDIA-GPU. För att bara bygga om webbdatan från de incheckade resultaten räcker de två sista
+stegen.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -e '.[ocr,vllm,dev,eval]'
+
+.venv/bin/python -m pipeline.harvest            # lådor och kort
+.venv/bin/python -m pipeline.fetch --box all    # bilder till cache/img/
+# i en egen miljö: vllm serve lightonai/LightOnOCR-3-0.8B ... (se README)
+.venv/bin/python -m pipeline.ocr --engine vllm --workers 16 --box all \
+  --grounding --max-side 1536 --max-new-tokens 1024 --temperature 0 \
+  --tag LightOnOCR-3-0.8B-grounding-1536px
+.venv/bin/python -m pipeline.ner
+.venv/bin/python -m pipeline.build              # web/public/data, web/public/iiif
+
+cd web && npm install && npm run dev
+```
+
+Fullständiga instruktioner, inklusive vLLM-flaggor och import från en lokal kopia av skanningarna, finns i
+[README](../README.md).
+
+Siffrorna gäller den fullständiga katalogen enligt projektets dokumentation (oktober–november 2026).
