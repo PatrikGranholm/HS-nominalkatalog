@@ -123,7 +123,6 @@ function hashFor(r: Partial<Route>): string {
 
 function renderHome(): void {
   const total = boxes.reduce((n, b) => n + b.cards, 0);
-  const done = boxes.reduce((n, b) => n + b.ocr, 0);
   resultsEl.innerHTML = `
     <div class="intro">
       <h1>Sök i kortkatalogen över KB:s handskriftssamling</h1>
@@ -132,7 +131,6 @@ function renderHome(): void {
       <a href="https://huggingface.co/lightonai/LightOnOCR-3-0.8B">LightOnOCR-3</a> och kan innehålla fel – kontrollera alltid mot bilden.</p>
       <p>Den här tjänsten är ett komplement till KB:s officiella söktjänst för katalogen,
       <a href="${OFFICIAL}">HS nominalkatalog på kortkataloger.kb.se</a>.</p>
-      <p class="progress-note">Transkriberat hittills: <strong>${done.toLocaleString("sv")}</strong> av ${total.toLocaleString("sv")} kort.</p>
     </div>
     <h2 class="section-title">Bläddra låda för låda</h2>
     <ol class="box-grid">
@@ -141,7 +139,7 @@ function renderHome(): void {
           (b) => `<li><a href="${hashFor({ box: b.box })}" class="box-tile${b.ocr ? " has-ocr" : ""}">
             <span class="box-no">${b.box}</span>
             <span class="box-range">${esc(b.range)}</span>
-            <span class="box-meta">${b.cards} kort${b.ocr ? ` · ${Math.round((100 * b.ocr) / b.cards)} % sökbart` : ""}</span>
+            <span class="box-meta">${b.cards} kort</span>
           </a></li>`,
         )
         .join("")}
