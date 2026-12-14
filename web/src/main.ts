@@ -520,7 +520,7 @@ async function renderCard(r: Route): Promise<void> {
           ? `<dl class="fields">${fields
               .filter(([, v]) => v)
               .map(([k, v]) => `<dt>${k}</dt><dd>${highlight(v!, terms)}</dd>`)
-              .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
+              .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="years-note">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""
       }
       ${

@@ -135,10 +135,13 @@ H.l., I.l. och J.l. som läses som 1 eller L (ungefär 600 ställen).
 Fredrik”, ”Adam av Bremen”) och platser som råkar ha kommatecken (”Almunge socken, Sthlms län.”). Regeln och NER
 testades på 200 kort och var oeniga om 14.
 
-**Årtal** (`pipeline/years.py`) tas från beskrivningen och hänvisningarna, inte från rubriken, eftersom levnadsår
-säger när personen levde och inte när materialet skrevs. Enskilda år, intervall (”1661-63”), spelår (”1979/80”) och
-sekel (”1700-talet”) känns igen. Accessionsnummer, sidnummer och antal (”1635 brev från 347 brevskrivare”) hoppas
-över.
+**Årtal** (`pipeline/years.py`) tas i första hand från beskrivningen och hänvisningarna. Enskilda år, intervall
+(”1661-63”), spelår (”1979/80”) och sekel (”700-talet”, ”1500- och 1600-talen”) känns igen. Accessionsnummer,
+sidnummer och antal (”1635 brev från 347 brevskrivare”) hoppas över, liksom levnadsår för andra personer som nämns i
+texten. Har texten inga årtal används rubrikens levnadsår i stället (`life_years`), eftersom personens livstid då är
+den bästa uppskattningen av när materialet är från. Står bara födelse- eller dödsår antas en livstid på 100 år.
+Kortvyn visar när årtalen kommer från levnadsåren. Totalt har 21 925 av 35 114 kort årtal, varav 4 783 från
+levnadsår.
 
 ## Personer: KB-BERT hittar namnen, katalogens rubriker avgör vem det är
 

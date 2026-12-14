@@ -20,7 +20,7 @@ from pipeline.names import Persons, body_text, card_persons, heading_kind, menti
 from pipeline.ner import load_ner
 from pipeline.ocr import load_ocr
 from pipeline.parse import collapse_spaced, fold, parse
-from pipeline.years import years
+from pipeline.years import life_years, years
 
 WORD_RE = re.compile(r"[^\W\d_]+")
 
@@ -77,11 +77,14 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
         "guide": p["guide"], "sort": p["sort"], "text": p["text"],
         "kind": None if p["guide"] else heading_kind(p, (ner or {}).get("head")),
         "mentions": mentioned_names(p, (ner or {}).get("body"), forenames),
-        # years the material is from (not life dates), as [start, end] intervals
+        # years the material is from, as [start, end] intervals: from the text,
+        # or else the heading's life dates (see life_years)
         "years": years(body_text(p)),
         # [x0, y0, x1, y1] on a 0–1000 scale, or null when unknown
         "blocks": [[*(b["box"] or [None] * 4), b["text"]] for b in p["blocks"]],
     })
+    if not rec["years"] and not p["guide"] and (life := life_years(p["dates"])):
+        rec["years"], rec["years_from"] = life, "life"
     # the heading person and the mentioned ones, one form per person
     rec["persons"] = card_persons(rec, rec["mentions"], persons or Persons())
     return rec

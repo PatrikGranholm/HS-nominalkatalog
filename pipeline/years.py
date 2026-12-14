@@ -99,3 +99,39 @@ def years(text: str) -> list[list[int]]:
             merged.append([a, b])
     return merged
 
+
+# Life dates of the heading, as parse.py gives them (spaces removed): "1866-1930",
+# "1642-98", "omkr.1550-1624", "f.1743,d.1820", "1849-", "-1609", "d.1868",
+# "+1706", "1200-talet", "1660-talet-1724". Years before Christ ("445-385f.Kr.")
+# are left out.
+APPROX = r"(?:omkr\.|c:a|ca\.?|c\.|o\.|dpt|tidigare)?"
+LIFE_RANGE_RE = re.compile(rf"^{APPROX}(\d{{3,4}})(?:-talet)?(?:el\.\d{{2,4}})?-{APPROX}(\d{{2,4}})(?:-?talet)?(?!\d)")
+LIFE_BIRTH_RE = re.compile(rf"^(?:f\.)?{APPROX}(\d{{4}})(?:-(?:\.+|förf\.?)?)?$|^f\.(\d{{4}})")
+LIFE_DEATH_RE = re.compile(rf"(?:^-|^\+|(?:^|,)d\.){APPROX}(\d{{4}})")
+LIFE_CENTURY_RE = re.compile(rf"^{APPROX}(\d{{1,2}})00-talet$")
+LIFESPAN = 100  # assumed for a person with only a birth or a death year
+
+
+def life_years(dates: str | None) -> list[list[int]]:
+    """The heading's life dates as one [start, end] interval, for a card whose
+    text gives no years of its own: the person's lifetime is then the best guess
+    at when the material is from. A birth or death year alone is taken to span
+    LIFESPAN years after or before it."""
+    if not dates or "Kr" in dates:
+        return []
+    if m := LIFE_CENTURY_RE.match(dates):
+        a = int(m[1]) * 100
+        return [[a, a + 99]]
+    if (m := re.search(r"f\.(\d{4}),d\.(\d{4})", dates)) or (m := LIFE_RANGE_RE.match(dates)):
+        a, b = int(m[1]), full_end(int(m[1]), m[2])
+        if "talet" in dates[: m.end(1) + 6]:  # "1660-talet-1724": born in the 1660s
+            a = a // 10 * 10
+        return [[a, b]] if FIRST <= a <= b <= LAST and b - a <= 120 else []
+    if m := LIFE_DEATH_RE.search(dates):
+        b = int(m[1])
+        return [[max(FIRST, b - LIFESPAN), b]] if FIRST <= b <= LAST else []
+    if m := LIFE_BIRTH_RE.match(dates):
+        a = int(m[1] or m[2])
+        if "-" in dates or dates.startswith("f."):
+            return [[a, min(LAST, a + LIFESPAN)]] if FIRST <= a <= LAST else []
+    return []
