@@ -110,28 +110,38 @@ LIFE_BIRTH_RE = re.compile(rf"^(?:f\.)?{APPROX}(\d{{4}})(?:-(?:\.+|förf\.?)?)?$
 LIFE_DEATH_RE = re.compile(rf"(?:^-|^\+|(?:^|,)d\.){APPROX}(\d{{4}})")
 LIFE_CENTURY_RE = re.compile(rf"^{APPROX}(\d{{1,2}})00-talet$")
 LIFESPAN = 100  # assumed for a person with only a birth or a death year
+SCANNED = 2015  # the cards were scanned in 2015 (a few cards in 2016-17)
 
 
-def life_years(dates: str | None) -> list[list[int]]:
+def life_years(dates: str | None, until: int = SCANNED) -> list[list[int]]:
     """The heading's life dates as one [start, end] interval, for a card whose
     text gives no years of its own: the person's lifetime is then the best guess
     at when the material is from. A birth or death year alone is taken to span
-    LIFESPAN years after or before it."""
-    if not dates or "Kr" in dates:
+    LIFESPAN years after or before it. The interval ends at the latest in
+    `until`, the year the cards were scanned: "Ahlin, Lars (1937- )" gives
+    1937-2015, since the material can't be from later than the card."""
+    span = _life_span(dates)
+    if not span or span[0] > until:
         return []
+    return [[span[0], min(span[1], until)]]
+
+
+def _life_span(dates: str | None) -> list[int] | None:
+    if not dates or "Kr" in dates:
+        return None
     if m := LIFE_CENTURY_RE.match(dates):
         a = int(m[1]) * 100
-        return [[a, a + 99]]
+        return [a, a + 99]
     if (m := re.search(r"f\.(\d{4}),d\.(\d{4})", dates)) or (m := LIFE_RANGE_RE.match(dates)):
         a, b = int(m[1]), full_end(int(m[1]), m[2])
         if "talet" in dates[: m.end(1) + 6]:  # "1660-talet-1724": born in the 1660s
             a = a // 10 * 10
-        return [[a, b]] if FIRST <= a <= b <= LAST and b - a <= 120 else []
+        return [a, b] if FIRST <= a <= b <= LAST and b - a <= 120 else None
     if m := LIFE_DEATH_RE.search(dates):
         b = int(m[1])
-        return [[max(FIRST, b - LIFESPAN), b]] if FIRST <= b <= LAST else []
+        return [max(FIRST, b - LIFESPAN), b] if FIRST <= b <= LAST else None
     if m := LIFE_BIRTH_RE.match(dates):
         a = int(m[1] or m[2])
         if "-" in dates or dates.startswith("f."):
-            return [[a, min(LAST, a + LIFESPAN)]] if FIRST <= a <= LAST else []
-    return []
+            return [a, min(LAST, a + LIFESPAN)] if FIRST <= a <= LAST else None
+    return None

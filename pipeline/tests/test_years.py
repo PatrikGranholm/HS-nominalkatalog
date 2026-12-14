@@ -74,3 +74,7 @@ def test_life_years():
     assert life_years("670-1733") == []
     assert life_years("1690-it.tonsättare1675") == []
     assert life_years(None) == []
+    # capped at 2015, when the cards were scanned
+    assert life_years("1937-") == [[1937, 2015]]
+    assert life_years("1866-1930") == [[1866, 1930]]
+    assert life_years("2016-") == []
