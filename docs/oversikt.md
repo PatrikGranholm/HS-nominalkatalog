@@ -222,6 +222,12 @@ markeras och ramen lyser upp när man håller över motsvarande stycke i transkr
 fälten, nämnda personer som länkar och ”Se:”-hänvisningar som länkar till den första sökning som hittar ett annat
 kort. Man bläddrar föregående och nästa inom lådan som i den fysiska katalogen.
 
+Varje kort länkar till sin egen sida i KB:s officiella söktjänst, `kortkataloger.kb.se/hsnominal/{nr}/`. Söktjänsten
+numrerar korten 1–35 205 i samma ordning som IIIF-manifesten, men visar en tidigare skanning av låda 14 (2017-02-20)
+där ett kort saknas: 14-0521 (Fugard, *Master Harold*), som bara finns i skanningen från 2017-02-27. Det kortet
+länkar till söktjänstens startsida, och från 14-0522 är söktjänstens nummer ett lägre än vårt löpnummer. Numren sätts
+i `pipeline/build.py` (`number_kb`, `NOT_IN_KB`).
+
 ### Länkbart läge
 
 Hela läget ligger i URL:ens hash (`#q=…&fält=person&signum=v:D+944&kort=01-0193`), så varje sökning och varje kort

@@ -182,6 +182,13 @@ def enrich_manifest(box: dict, manifest: dict, records: dict[str, dict], base: s
 NOT_IN_KB = {"14-0521"}
 
 
+def range_label(r: str) -> str:
+    """A box's range as shown in the app. KB's titles write ö as oe at the end of
+    a range ("Fr-Foe") and box 52 as "X-OE_Siffror"."""
+    r = re.sub(r"oe(?![A-Za-z])", "ö", r)
+    return re.sub(r"OE(?![A-Za-z])", "Ö", r).replace("_Siffror", ", siffror")
+
+
 def number_kb(records: list[dict], last: int) -> int:
     """Give each record its number in KB's search service ("kb"), counting on from
     last; returns the last number given."""
@@ -211,7 +218,7 @@ def main() -> None:
         kb = number_kb(records, kb)
         n_ocr = sum(1 for r in records if r["ocr"])
         boxes_out.append({k: box[k] for k in ("box", "range", "title", "dark_id", "manifest", "digitalt", "libris", "license")}
-                         | {"cards": len(records), "ocr": n_ocr})
+                         | {"range": range_label(box["range"]), "cards": len(records), "ocr": n_ocr})
         write_json(OUT / "data" / "cards" / f"{nn}.json", records, indent=None)
         search += [search_doc(r, vocab) for r in records if r["ocr"] and not r.get("guide")]
 

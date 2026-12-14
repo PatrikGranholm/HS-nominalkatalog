@@ -228,10 +228,6 @@ mark {
   margin: 8px 0 12px;
 }
 
-.progress-note {
-  color: var(--muted);
-}
-
 .section-title {
   font-size: 1.1rem;
   margin: 28px 0 12px;
@@ -242,7 +238,7 @@ mark {
   padding: 0;
   margin: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(185px, 1fr));
   gap: 10px;
 }
 
@@ -265,6 +261,8 @@ mark {
 
 .box-no {
   grid-row: span 2;
+  min-width: 2ch; /* room for two digits, so the headings line up */
+  text-align: right;
   font: 700 1.4rem/1 var(--mono);
   color: var(--muted);
 }

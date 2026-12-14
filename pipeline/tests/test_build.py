@@ -44,3 +44,12 @@ def test_kb_numbers_skip_the_card_kb_lacks():
     records = [{"id": "14-0520"}, {"id": "14-0521"}, {"id": "14-0522"}]
     assert number_kb(records, 11215) == 11217
     assert [r["kb"] for r in records] == [11216, None, 11217]
+
+
+def test_range_labels():
+    from pipeline.build import range_label
+    assert range_label("Fr-Foe") == "Fr-Fö"
+    assert range_label("Vim-Voe") == "Vim-Vö"
+    assert range_label("X-OE_Siffror") == "X-Ö, siffror"
+    assert range_label("Me-Moy") == "Me-Moy"
+    assert range_label("A-Am") == "A-Am"
