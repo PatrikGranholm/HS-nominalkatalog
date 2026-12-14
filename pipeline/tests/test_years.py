@@ -10,6 +10,20 @@ def test_years_ranges_centuries():
     assert years("från 1700 - talet") == [[1700, 1799]]
 
 
+def test_early_and_joined_centuries():
+    assert years("Handskrift från 700-talet.") == [[700, 799]]
+    assert years("Fragment från 900-t. Perg. 2 bl. 4:o.") == [[900, 999]]
+    assert years("Handskr. fr. 900-t. 1000-talet") == [[900, 1099]]
+    assert years("Hs från 800- 1. 900-t. antagl.") == [[800, 999]]
+    assert years("Handlingar från 1600- och 1700-talen.") == [[1600, 1799]]
+    assert years("Handskrift från 1400- el.1500-talet.") == [[1400, 1599]]
+    assert years("1500-och 1600-talen") == [[1500, 1699]]
+    # three-digit numbers other than centuries are still not years
+    assert years("Krönika för åren 760 till och med 911.") == []
+    # decades are single years, as before
+    assert years("på 1780- och 1790-talen") == [[1780, 1780], [1790, 1790]]
+
+
 def test_not_years():
     assert years("acc. 1972/16, 53") == []
     assert years("Brev.\n1949/31") == []
@@ -30,3 +44,4 @@ def test_not_years():
     assert years("&\nWuolijoki, Hella (1886-1954)\nPäshäfte Dramaten spelåret 1996/97") == [[1996, 1997]]
     assert years("Lindblom, Carl Axel (1856- ) Några minnen 1873-1913") == [[1873, 1913]]
     assert years("Handlingar (1661-63) rörande Uppsala") == [[1661, 1663]]
+

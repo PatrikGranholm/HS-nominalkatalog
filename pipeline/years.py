@@ -7,7 +7,8 @@ written. Recognised:
   1758                    one year
   1661-63, 1685-1730      a range (short end filled in from the start)
   spelåret 1979/80        a season
-  1700-talet, 1400-t.     a century: 1700-1799
+  1700-talet, 1400-t.     a century: 1700-1799, also before 1000: 900-talet
+  1500- och 1600-talen    centuries joined by och, el., &: 1500-1699
 
 Skipped: life dates of other persons named in the text ("Wuolijoki, Hella
 (1886-1954)"), accession numbers ("acc. 1972/16", "1949/31" on its own line is
@@ -20,8 +21,13 @@ from __future__ import annotations
 
 import re
 
-FIRST, LAST = 1000, 2029
-CENTURY_RE = re.compile(r"\b(1[0-9]|20)00\s*-\s*t(?:alet|alets|\.)")
+FIRST, LAST = 100, 2029
+# A century, 100-talet to 2000-talet, or two joined, the first without "-talet":
+# "1500- och 1600-talen", "1400- el.1500-talet", "800- l. 900-t." ("l." is the
+# OCR's "el.", sometimes read as "1.").
+CENTURY = r"([1-9]|1[0-9]|20)00\s*-\s*"
+CENTURY_RE = re.compile(r"\b" + CENTURY + r"(?:(?:och|o\.|&|el\.|eller|[l1]\.|,)\s*" + CENTURY + r")?"
+                        r"t(?:alet|alets|alen|alens|\.)")
 RANGE_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\s*[-–]\s*(\d{2,4})\b(?!\s*[-–]\s*t)")
 SEASON_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\s*/\s*(\d{2})\b")
 YEAR_RE = re.compile(r"\b(1[0-9]{3}|20[0-2][0-9])\b")
@@ -74,7 +80,7 @@ def years(text: str) -> list[list[int]]:
 
     for m in CENTURY_RE.finditer(text):
         c = int(m[1]) * 100
-        add(m, c, c + 99)
+        add(m, c, int(m[2] or m[1]) * 100 + 99)
     for m in RANGE_RE.finditer(text):
         a = int(m[1])
         add(m, a, full_end(a, m[2]))
@@ -92,3 +98,4 @@ def years(text: str) -> list[list[int]]:
         else:
             merged.append([a, b])
     return merged
+
