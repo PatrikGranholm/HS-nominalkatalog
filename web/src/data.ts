@@ -37,6 +37,7 @@ export interface Card {
   mentions?: string[]; // persons named in the description and references
   years?: [number, number][]; // years the material is from
   years_from?: "life"; // the years are the heading's life dates, as the text gives none
+  kb?: number | null; // number in KB's search service, kortkataloger.kb.se/hsnominal/{kb}/
   text?: string;
   blocks?: Block[];
 }

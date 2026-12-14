@@ -37,3 +37,10 @@ def test_works_are_not_mentioned_persons():
     rec = {"heading": "Skinberga kyrka", "description": None, "see": ["Missale Lincopense. Einhard, Vita Caroli Magni"]}
     body = [["PER", "Missale Lincopense", 0.99, 4, 22], ["PER", "Einhard, Vita Caroli Magni", 0.95, 24, 50]]
     assert mentioned_names(rec, body) == ["Einhard"]
+
+
+def test_kb_numbers_skip_the_card_kb_lacks():
+    from pipeline.build import number_kb
+    records = [{"id": "14-0520"}, {"id": "14-0521"}, {"id": "14-0522"}]
+    assert number_kb(records, 11215) == 11217
+    assert [r["kb"] for r in records] == [11216, None, 11217]

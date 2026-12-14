@@ -174,6 +174,26 @@ def enrich_manifest(box: dict, manifest: dict, records: dict[str, dict], base: s
     return manifest
 
 
+# Cards in KB's official search service, kortkataloger.kb.se/hsnominal/{n}/, are
+# numbered from 1 in catalogue order, the same order as ours. Its box 14 is an
+# earlier scan (2017-02-20) than the one in KB's IIIF manifest (2017-02-27), and
+# lacks one card the later scan has, so that card has no number and the later
+# ones are one lower: 35,205 numbers for 35,206 cards.
+NOT_IN_KB = {"14-0521"}
+
+
+def number_kb(records: list[dict], last: int) -> int:
+    """Give each record its number in KB's search service ("kb"), counting on from
+    last; returns the last number given."""
+    for r in records:
+        if r["id"] in NOT_IN_KB:
+            r["kb"] = None
+        else:
+            last += 1
+            r["kb"] = last
+    return last
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--tag", default=DEFAULT_TAG, help="OCR result set (folder under data/ocr/)")
@@ -182,11 +202,13 @@ def main() -> None:
     base = args.base_url.rstrip("/")
 
     boxes_out, search, collection_items = [], [], []
+    kb = 0
     forenames, vocab, persons = catalogue_stats(args.tag)
     for box in load_boxes():
         nn = f"{box['box']:02d}"
         ner = load_ner(args.tag, box["box"])
         records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames, persons) for c in load_cards(box["box"])]
+        kb = number_kb(records, kb)
         n_ocr = sum(1 for r in records if r["ocr"])
         boxes_out.append({k: box[k] for k in ("box", "range", "title", "dark_id", "manifest", "digitalt", "libris", "license")}
                          | {"cards": len(records), "ocr": n_ocr})
