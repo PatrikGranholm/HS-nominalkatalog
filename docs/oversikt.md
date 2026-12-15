@@ -30,7 +30,7 @@ Kvitto över pengar mottagna vid 1605 års uppbörd ...    ← beskrivning
 
 Modellen ger ett block per stycke med koordinater. Blocken styr både fälttolkningen och markeringarna i bildvisaren.
 
-## Sex Python-steg bygger datan, en statisk app visar den
+## Sju Python-steg bygger datan, en statisk app visar den
 
 | steg | fil | vad det gör |
 |---|---|---|
@@ -39,11 +39,12 @@ Modellen ger ett block per stycke med koordinater. Blocken styr både fälttolkn
 | OCR | `pipeline/ocr.py` | LightOnOCR-3 via vLLM; text och blockkoordinater. |
 | Tolka fält | `pipeline/parse.py` | Namn, levnadsår, titel, beskrivning, signum, Se:, årtal. |
 | Personer | `pipeline/ner.py`, `pipeline/names.py` | KB-BERT NER; namnen normaliseras mot katalogens rubriker. |
+| Auktoriteter | `pipeline/authority.py` | Rubrikpersoner med levnadsår länkas till Libris och Wikidata. |
 | Bygga | `pipeline/build.py` | Sökdata, kortfiler och IIIF-manifest med annoteringar. |
 | Webbapp | `web/` | MiniSearch och OpenSeadragon på KB:s bildserver. |
 
-Varje steg skriver filer som nästa läser, och alla kan avbrytas och återupptas. OCR- och NER-resultaten ligger
-incheckade i repot, så att tolkningsreglerna kan ändras och webbdatan byggas om utan GPU.
+Varje steg skriver filer som nästa läser, och alla kan avbrytas och återupptas. OCR- och NER-resultaten och
+auktoritetslänkarna ligger incheckade i repot, så att tolkningsreglerna kan ändras och webbdatan byggas om utan GPU.
 
 ## Källdata: KB:s öppna API:er, med några egenheter
 
@@ -170,6 +171,15 @@ Resultat: 53 580 personvärden på 29 814 kort, 21 722 unika personer. 57 % av d
 rubrikperson. Resten är personer utan eget kort, efternamn som delas av flera (Dahlgren, Josephson) och lite
 NER-brus i den långa svansen. Detaljer i [persons.md](persons.md).
 
+**Auktoritetslänkar:** `pipeline/authority.py` söker varje rubrikperson med fullständiga födelse- och dödsår i
+Libris auktoriteter och, om Libris saknar personen, i Wikidata. En länk sätts bara när efternamn, förnamn och båda
+åren stämmer med exakt en post; ungefärliga år (”omkr.”, ”c:a”) ger ingen länk. Via Wikidata kompletteras länkarna
+med SBL, VIAF och ISNI. Av 4 709 daterade personer länkas 2 471 (1 853 via Libris, 618 via Wikidata); i en
+handgranskning av 30 slumpade länkar var alla rätt. Odaterade rubriker och nämnda namn får samma länk när alla
+daterade former av personen pekar på samma post, så ”Strindberg, August” utan år länkas men ”Kristina” (flera
+drottningar) gör det inte. Sammanlagt har 9 298 kort en länkad rubrikperson och 4 194 kort minst ett länkat nämnt
+namn. Felaktiga länkar kan spärras eller läggas till för hand i `data/authority/overrides.json`.
+
 ## Signum: normaliserade och filtrerade mot KB:s egna former
 
 Det tolkade signumet visas alltid som det står på kortet. För filtret normaliseras det i `web/src/facets.ts`
@@ -219,7 +229,8 @@ nedan.
 
 Kortet visas med djupzoom direkt från KB:s bildserver. OCR-blocken ritas som ramar över bilden, block med sökträffar
 markeras och ramen lyser upp när man håller över motsvarande stycke i transkriptionen. Under bilden finns de tolkade
-fälten, nämnda personer som länkar och ”Se:”-hänvisningar som länkar till den första sökning som hittar ett annat
+fälten, länkar till rubrikpersonens auktoritetsposter (Libris, Wikidata, SBL, VIAF), nämnda personer som
+länkar och ”Se:”-hänvisningar som länkar till den första sökning som hittar ett annat
 kort. Man bläddrar föregående och nästa inom lådan som i den fysiska katalogen.
 
 Varje kort länkar till sin egen sida i KB:s officiella söktjänst, `kortkataloger.kb.se/hsnominal/{nr}/`. Söktjänsten
@@ -320,6 +331,7 @@ python3 -m venv .venv
   --grounding --max-side 1536 --max-new-tokens 1024 --temperature 0 \
   --tag LightOnOCR-3-0.8B-grounding-1536px
 .venv/bin/python -m pipeline.ner
+.venv/bin/python -m pipeline.authority --workers 4   # Libris och Wikidata, ca 1 h första gången
 .venv/bin/python -m pipeline.build              # web/public/data, web/public/iiif
 
 cd web && npm install && npm run dev

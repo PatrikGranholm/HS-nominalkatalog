@@ -71,3 +71,43 @@ led by `Ahnlund, Nils`. When opened it shows the 15 persons with the most hits a
 
 In the URL, chosen persons are separated by `;` (`person=Ahnlund, Nils;Strindberg, August`), since the values
 contain commas.
+
+## 4. Authority links (`pipeline/authority.py`)
+
+Heading persons with exact life years are linked to Libris authority records and Wikidata. The card shows the links
+in an "Auktoritet" row (Libris, Wikidata, SBL, VIAF), and in brackets after linked names under "Nämnda personer".
+
+**Identities.** A heading person counts when `birth_death()` in `pipeline/years.py` gives both years: `1740-1795`,
+`1642-98` or `f.1743,d.1820`. Approximate or partial dates (`omkr.`, `c:a`, `1849-`, `-1609`, `1678-1755/1771`) give
+none. The identity is `"{person key}|{birth}|{death}"`. That is 4,709 identities on 9,297 cards.
+
+**Matching.** A record is accepted only when exactly one candidate has the same surname (or `name`, for royals), all
+the heading's forenames, and the same birth and death years.
+
+1. Libris: `find.jsonld?q=…&@type=Person`, first with the years in the query, then on the names alone. Variant
+   forms in `hasVariant` with the same life span count, so `Ahlberg, Daniel` finds `Edelcreutz, Daniel`.
+2. Wikidata, for what Libris didn't match: `wbsearchentities` on the full name and on the surname, then birth
+   (P569) and death (P570) years of the humans (P31 Q5) whose label fits.
+3. Enrichment: Libris ids are turned into QIDs with `haswbstatement:P5587=…`, and the Wikidata records give SBL
+   (P3217), VIAF (P214) and ISNI (P213).
+
+The Wikidata Query Service is not used: it was rate-limited to one request a minute during the run. Wikidata also
+throttles requests without contact details in the User-Agent, so `WIKIDATA_AGENT` carries the repo URL.
+
+**Result** (2026-12-15): 2,471 of 4,709 identities linked, 1,853 via Libris and 618 via Wikidata. 2,277 have a QID,
+1,211 an SBL id, 1,917 a VIAF id. In a hand check of 30 random links from boxes 1–2, all 30 were right. Most
+unmatched persons are simply in neither source.
+
+**From identities to cards** (`Authorities` in `pipeline/authority.py`, used by `pipeline/build.py`). A person key
+gets key-level links when all its linked identities are the same record, and any unlinked identity is within two
+years of it (an OCR variant such as `1849-1913` for `1849-1912`). Key-level links go to the key's undated headings
+and to mentioned names that resolve to it through `person_key`. Keys with two different persons, such as `Kristina`,
+get none. Altogether 9,298 cards have a linked heading person and 4,194 cards at least one linked mentioned name.
+
+**Overrides.** `data/authority/overrides.json` maps an identity to `null` to drop its link, or to an object
+(`{"libris": "…", "wikidata": "Q…"}`) to set it. Overrides are applied last, at build time.
+
+**Rerun.** `.venv/bin/python -m pipeline.authority [--box 1-2] [--force] [--workers 4]`, then
+`.venv/bin/python -m pipeline.build`. Raw responses are cached in `cache/authority/` (not committed), so a rerun only
+asks for identities it hasn't seen; `--force` asks again. A full run from an empty cache takes about an hour. Results
+go to `data/authority/persons.json`, which is committed. Tests: `pipeline/tests/test_authority.py`.
