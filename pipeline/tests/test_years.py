@@ -105,3 +105,17 @@ def test_life_years():
     assert life_years("1937-") == [[1937, 2015]]
     assert life_years("1866-1930") == [[1866, 1930]]
     assert life_years("2016-") == []
+
+
+def test_birth_death():
+    from pipeline.years import birth_death
+    assert birth_death("1740-1795") == (1740, 1795)
+    assert birth_death("1642-98") == (1642, 1698)
+    assert birth_death("f.1743,d.1820") == (1743, 1820)
+    assert birth_death("Lagerlöf,Selma,1858-1940,förf.") == (1858, 1940)
+    assert birth_death("1788-1870.Musiker") == (1788, 1870)
+    # approximate, partial or garbled: no exact years
+    for d in ["omkr.1550-1624", "c:a1647-1697", "1751-omkr.1818", "dpt1667-1732", "1660-talet-1724",
+              "1408el.1409-1470", "1849-", "-1609", "d.1868", "1200-talet", "445-385f.Kr.", "-164?",
+              "1949-1912", "670-1733", "1444-5-1510", "1678-1755/1771", None]:
+        assert birth_death(d) is None, d

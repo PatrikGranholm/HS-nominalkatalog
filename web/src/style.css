@@ -680,6 +680,23 @@ mark {
   color: var(--muted);
 }
 
+.auth-links {
+  font-size: 0.85rem;
+}
+
+.auth-link {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+/* inline-block keeps the separator out of the link's underline */
+.auth-link + .auth-link::before {
+  content: "·";
+  display: inline-block;
+  margin: 0 0.45em;
+  color: var(--muted);
+}
+
 .years-note {
   font-size: 0.85rem;
   color: var(--muted);

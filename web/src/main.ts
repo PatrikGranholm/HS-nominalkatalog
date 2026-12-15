@@ -1,6 +1,6 @@
 import "./style.css";
 import type MiniSearch from "minisearch";
-import { type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
+import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
 import { CLASS_LABELS, FACETS, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
@@ -44,6 +44,21 @@ const OFFICIAL = "https://kortkataloger.kb.se/hsnominal/";
 /** Same rule as the search: prefix match only for terms of 3+ characters. */
 const matches = (word: string, terms: string[]) =>
   terms.some((t) => word === t || (t.length >= 3 && word.startsWith(t)));
+
+/** Links to a person's records in authority files, the ones that exist. */
+function authorityLinks(a: Authority | undefined): string {
+  if (!a) return "";
+  const links: [string | undefined, string, string][] = [
+    [a.libris, "Libris", `https://libris.kb.se/${a.libris}`],
+    [a.wikidata, "Wikidata", `https://www.wikidata.org/wiki/${a.wikidata}`],
+    [a.sbl, "SBL", `https://sok.riksarkivet.se/sbl/Presentation.aspx?id=${a.sbl}`],
+    [a.viaf, "VIAF", `https://viaf.org/viaf/${a.viaf}`],
+  ];
+  return links
+    .filter(([id]) => id)
+    .map(([, label, url]) => `<a class="auth-link" href="${esc(url)}">${label}</a>`)
+    .join("");
+}
 
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
@@ -483,6 +498,7 @@ async function renderCard(r: Route): Promise<void> {
     ["Titel/yrke", card.role],
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
+  const auth = card.authority ? `<dt>Auktoritet</dt><dd class="auth-links">${authorityLinks(card.authority)}</dd>` : "";
   const yearText = card.years?.map(([a, b]) => (a === b ? String(a) : `${a}–${b}`)).join(", ");
   const kinds = { person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt" };
   const see = card.see?.length
@@ -498,7 +514,8 @@ async function renderCard(r: Route): Promise<void> {
     : "";
   const mentions = card.mentions?.length
     ? `<dt>Nämnda personer</dt><dd>${card.mentions
-        .map((n) => `<a href="${hashFor({ q: n, field: "person" })}">${highlight(n, terms)}</a>`)
+        .map((n) => `<a href="${hashFor({ q: n, field: "person" })}">${highlight(n, terms)}</a>`
+          + (card.mention_links?.[n] ? ` <span class="auth-links">(${authorityLinks(card.mention_links[n])})</span>` : ""))
         .join(" ; ")}</dd>`
     : "";
 
@@ -517,7 +534,8 @@ async function renderCard(r: Route): Promise<void> {
         card.ocr && !card.guide
           ? `<dl class="fields">${fields
               .filter(([, v]) => v)
-              .map(([k, v]) => `<dt>${k}</dt><dd>${highlight(v!, terms)}</dd>`)
+              .map(([k, v]) => `<dt>${k}</dt><dd>${highlight(v!, terms)}</dd>`
+                + (k === "Levnadsår" || (k === "Namn" && !card.dates) ? auth : ""))
               .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="years-note">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""
       }
