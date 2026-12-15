@@ -14,6 +14,15 @@ export interface Box {
 /** [x0, y0, x1, y1, text]; coordinates on a 0–1000 scale, null when unknown. */
 export type Block = [number | null, number | null, number | null, number | null, string];
 
+/** A person's ids in authority files (see pipeline/authority.py). */
+export interface Authority {
+  libris?: string;
+  wikidata?: string;
+  sbl?: string;
+  viaf?: string;
+  isni?: string;
+}
+
 export interface Card {
   id: string;
   box: number;
@@ -38,6 +47,8 @@ export interface Card {
   years?: [number, number][]; // years the material is from
   years_from?: "life"; // the years are the heading's life dates, as the text gives none
   kb?: number | null; // number in KB's search service, kortkataloger.kb.se/hsnominal/{kb}/
+  authority?: Authority; // the heading person's
+  mention_links?: Record<string, Authority>; // mentioned name -> the person's
   text?: string;
   blocks?: Block[];
 }

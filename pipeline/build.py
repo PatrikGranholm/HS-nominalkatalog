@@ -15,6 +15,7 @@ import os
 import re
 from collections import Counter
 
+from pipeline.authority import Authorities
 from pipeline.kbapi import CACHE, ROOT, load_boxes, load_cards, read_json, write_json
 from pipeline.names import Persons, body_text, card_persons, heading_kind, mentioned_names
 from pipeline.ner import load_ner
@@ -63,7 +64,7 @@ def catalogue_stats(tag: str) -> tuple[set[str], Counter, Persons]:
 
 
 def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames: set[str] = frozenset(),
-                persons: Persons | None = None) -> dict:
+                persons: Persons | None = None, authorities: Authorities | None = None) -> dict:
     rec = {k: card[k] for k in ("id", "box", "seq", "canvas", "iiif", "width", "height")}
     if not ocr:
         rec["ocr"] = None
@@ -87,6 +88,12 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
         rec["years"], rec["years_from"] = life, "life"
     # the heading person and the mentioned ones, one form per person
     rec["persons"] = card_persons(rec, rec["mentions"], persons or Persons())
+    # links to Libris, Wikidata, SBL, VIAF (see pipeline/authority.py)
+    if authorities:
+        if link := authorities.heading(rec):
+            rec["authority"] = link
+        if links := authorities.mentions(rec, persons or Persons()):
+            rec["mention_links"] = links
     return rec
 
 
@@ -211,10 +218,12 @@ def main() -> None:
     boxes_out, search, collection_items = [], [], []
     kb = 0
     forenames, vocab, persons = catalogue_stats(args.tag)
+    authorities = Authorities.load()
     for box in load_boxes():
         nn = f"{box['box']:02d}"
         ner = load_ner(args.tag, box["box"])
-        records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames, persons) for c in load_cards(box["box"])]
+        records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames, persons, authorities)
+                   for c in load_cards(box["box"])]
         kb = number_kb(records, kb)
         n_ocr = sum(1 for r in records if r["ocr"])
         boxes_out.append({k: box[k] for k in ("box", "range", "title", "dark_id", "manifest", "digitalt", "libris", "license")}
