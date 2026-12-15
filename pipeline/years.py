@@ -179,3 +179,25 @@ def _life_span(dates: str | None) -> list[int] | None:
         if "-" in dates or dates.startswith("f."):
             return [a, min(LAST, a + LIFESPAN)] if FIRST <= a <= LAST else None
     return None
+
+
+# Birth and death years written out in full, for matching against authority
+# records: "1740-1795", "1642-98", "f.1743,d.1820", "Lagerlöf,Selma,1858-1940,förf.".
+# Approximate or partial dates ("omkr.1550-1624", "dpt1667-1732", "1660-talet-1724",
+# "1408el.1409-1470", "1849-", "-1609") give none.
+NOT_EXACT_RE = re.compile(r"omkr|c:a|\bca\b|\bc\.|\bo\.\d|dpt|tidigare|talet|el\.|\?|Kr")
+BIRTH_DEATH_RE = re.compile(r"(?<![\d.])(\d{4})-(\d{2}|\d{4})(?![\d/-])")
+
+
+def birth_death(dates: str | None) -> tuple[int, int] | None:
+    """The heading's birth and death year, when both are given exactly."""
+    if not dates or NOT_EXACT_RE.search(dates):
+        return None
+    if m := re.search(r"f\.(\d{4}),d\.(\d{4})", dates):
+        a, b = int(m[1]), int(m[2])
+    elif len(found := BIRTH_DEATH_RE.findall(dates)) == 1:
+        a = int(found[0][0])
+        b = full_end(a, found[0][1])
+    else:
+        return None
+    return (a, b) if FIRST <= a < b <= LAST and b - a <= 110 else None
