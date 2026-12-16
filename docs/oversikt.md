@@ -238,6 +238,9 @@ Klickar man i fältet öppnas en panel under det, också den efter Libris:
   ett nummer eller ett namn: ”strindberg” ger Låda 45 (Str-Sva), den låda namnet står i. Årtal tar ett år eller ett
   intervall (”1700-1750”). Man kan också skriva sorten följd av kolon: ”person:”, ”låda:”, ”år:”.
 
+- **Sökhjälp** längst ner fäller ut en kort hjälptext om ord, stavning, ”Sök i”, filter och tangenter. Texten står
+  i `web/index.html`.
+
 Pil upp och ner väljer rad och Enter tar den. Backsteg i tomt fält eller Esc avbryter en påbörjad sorts filter, Esc
 igen stänger panelen. Ett förslag är alltid ett exakt filter; fritext begränsad till ett fält görs som förut med
 ”Sök i”. Koden finns i `web/src/qualifiers.ts`.

@@ -291,6 +291,8 @@ export function initPanel(
   const hint = panel.querySelector<HTMLElement>("#search-hint")!;
   const kinds = panel.querySelector<HTMLElement>("#filter-kinds")!;
   const editing = form.querySelector<HTMLElement>("#editing")!;
+  const helpToggle = panel.querySelector<HTMLElement>("#help-toggle")!;
+  const help = panel.querySelector<HTMLElement>("#search-help")!;
   let items: Suggestion[] = [];
   let active = -1;
   let scope: Scope | null = null;
@@ -311,6 +313,8 @@ export function initPanel(
 
   const close = () => {
     panel.hidden = true;
+    help.hidden = true; // folded again next time
+    helpToggle.setAttribute("aria-expanded", "false");
     input.setAttribute("aria-expanded", "false");
     mark(-1);
   };
@@ -410,6 +414,11 @@ export function initPanel(
   // mousedown, so the input keeps focus and the panel stays open
   panel.addEventListener("mousedown", (e) => {
     if ((e.target as HTMLElement).closest("[role=option], [data-scope]")) e.preventDefault();
+  });
+  // the help text, folded out under the panel's last row
+  helpToggle.addEventListener("click", () => {
+    help.hidden = !help.hidden;
+    helpToggle.setAttribute("aria-expanded", String(!help.hidden));
   });
   panel.addEventListener("click", (e) => {
     const t = e.target as HTMLElement;
