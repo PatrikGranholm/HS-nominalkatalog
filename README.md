@@ -62,6 +62,11 @@ SITE_URL=https://<user>.github.io/HS-nominalkatalog .venv/bin/python -m pipeline
 
 `SITE_URL` is used as the base for the IIIF ids in the generated manifests.
 
+The app is styled with [Tailwind CSS v4](https://tailwindcss.com/) through its Vite plugin. The classes are
+in `web/index.html` and in the HTML templates in `web/src/main.ts` and `web/src/viewer.ts`. The palette with
+its dark-mode values, the font sizes and the single breakpoint (`wide:`, 861 px and up) are theme variables
+in `web/src/style.css`. Tailwind finds classes by reading the source, so write each class name out in full.
+
 How shelfmarks are found, normalized and turned into the Signum and Samlingar filters is described in
 [docs/shelfmarks.md](docs/shelfmarks.md). How person names are normalized for the Person filter is described in
 [docs/persons.md](docs/persons.md). An overview of the whole project in Swedish is in [docs/oversikt.md](docs/oversikt.md).
