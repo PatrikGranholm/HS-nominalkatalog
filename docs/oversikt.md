@@ -296,6 +296,10 @@ träffar som klarar de andra filtren. Utan sökord bläddrar en vald låda i kat
 Siffran på varje rad är antalet kort man får om man klickar på den. Varje filters siffror räknas över de träffar som
 klarar de *andra* filtren, så att man ser vad alternativen inom samma filter skulle ge, inte bara de redan valda.
 
+**Ordning.** Som i Libris har varje filter utom Signum en sorteringsknapp med Flest träffar, Minst träffar, A–Ö
+och Ö–A. Rubriktyp, Samlingar och Person börjar med flest träffar, Tid och Låda med A–Ö (i tidsordning och lådordning).
+Valet sparas i `localStorage`. Signum behåller katalogens ordning.
+
 **Signumträdet.** Autografsamlingen står först, sedan bokstavsklasserna A–Y och sist de namngivna klasserna (Isl.,
 Engestr., Huseby, Rål., SgKB Smirnoff, SgKB, Acc.). Under en bokstav ligger serierna (`F` → `Fl`, `Fm` …) och under
 dem volymerna. Volymerna i den serie som bara är bokstaven (`D 944`) ligger direkt på bokstaven. Väljer man både en

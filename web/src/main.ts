@@ -347,6 +347,81 @@ facetsEl.addEventListener("click", (e) => {
   for (const d of facetsEl.querySelectorAll<HTMLElement>("details[data-id^='v']:not([data-lazy])")) redrawVolumes(d);
 });
 
+// The order of each section's rows, chosen with its sort button as in Libris.
+// Each starts in the order it always had; the shelfmark tree keeps its own.
+type SortOrder = "most" | "least" | "az" | "za";
+const SORTS: [SortOrder, string][] = [["most", "Flest träffar"], ["least", "Minst träffar"], ["az", "A–Ö"], ["za", "Ö–A"]];
+const SORT_DEFAULTS: Record<string, SortOrder> = { typ: "most", sekel: "az", lada: "az", c: "most", person: "most" };
+const facetSort: Record<string, SortOrder> = { ...SORT_DEFAULTS };
+try {
+  const saved = JSON.parse(localStorage.getItem("facets-sort") ?? "{}") as Record<string, string>;
+  for (const [id, o] of Object.entries(saved))
+    if (id in SORT_DEFAULTS && SORTS.some(([x]) => x === o)) facetSort[id] = o as SortOrder;
+} catch {
+  /* storage unavailable or spoiled: defaults */
+}
+let redrawFacets = () => {};
+
+const sortMenus = () => facetsEl.querySelectorAll<HTMLElement>("[data-sort-menu]:not([hidden])");
+function closeSortMenus(): void {
+  for (const m of sortMenus()) {
+    m.hidden = true;
+    m.previousElementSibling?.setAttribute("aria-expanded", "false");
+  }
+}
+// the sort button and its menu sit in a section's summary: keep clicks on
+// them from folding the section
+facetsEl.addEventListener("click", (e) => {
+  const t = e.target as HTMLElement;
+  if (!t.closest("[data-sort-wrap]")) return;
+  e.preventDefault();
+  const toggle = t.closest<HTMLElement>("[data-sort-toggle]");
+  if (toggle) {
+    const menu = toggle.nextElementSibling as HTMLElement;
+    const opening = menu.hidden;
+    closeSortMenus();
+    if (opening) {
+      menu.hidden = false;
+      toggle.setAttribute("aria-expanded", "true");
+      menu.querySelector<HTMLElement>("[aria-checked=true]")?.focus();
+    }
+    return;
+  }
+  const item = t.closest<HTMLElement>("[data-sort]");
+  if (!item) return;
+  const [id, order] = item.dataset.sort!.split(":") as [string, SortOrder];
+  facetSort[id] = order;
+  try {
+    localStorage.setItem("facets-sort", JSON.stringify(facetSort));
+  } catch {
+    /* ignore */
+  }
+  redrawFacets();
+  facetsEl.querySelector<HTMLElement>(`[data-sort-toggle="${id}"]`)?.focus();
+});
+// the menu's keys: arrows move, Esc closes back to the button, Tab leaves
+facetsEl.addEventListener("keydown", (e) => {
+  const menu = (e.target as HTMLElement).closest<HTMLElement>("[data-sort-menu]");
+  if (!menu) return;
+  const items = [...menu.querySelectorAll<HTMLElement>("[data-sort]")];
+  const i = items.indexOf(e.target as HTMLElement);
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+    e.preventDefault();
+    items[(i + (e.key === "ArrowDown" ? 1 : items.length - 1)) % items.length].focus();
+  } else if (e.key === "Home" || e.key === "End") {
+    e.preventDefault();
+    items[e.key === "Home" ? 0 : items.length - 1].focus();
+  } else if (e.key === "Escape") {
+    e.preventDefault();
+    e.stopPropagation(); // not the card's "close"
+    closeSortMenus();
+    (menu.previousElementSibling as HTMLElement).focus();
+  } else if (e.key === "Tab") closeSortMenus();
+});
+document.addEventListener("click", (e) => {
+  if (!(e.target as HTMLElement).closest("[data-sort-wrap]")) closeSortMenus();
+});
+
 const VOLUMES_SHOWN = 20;
 const PERSONS_SHOWN = 15;
 
@@ -371,17 +446,38 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
     ],
     facet: [
       "border-b border-line py-1 last:border-b-0",
-      "flex cursor-pointer items-center justify-between gap-2 px-4 py-2 text-sm font-medium",
-      (t: string) => `${t}${CHEVRON}`,
+      "flex min-h-10 cursor-pointer items-center gap-1 px-4 py-1.5 text-sm font-medium",
+      (t: string, id: string) => `<span class="flex-1">${t}</span>${id in SORT_DEFAULTS ? sortControl(id, t) : ""}${CHEVRON}`,
     ],
     sub: ["", "ml-8 flex cursor-pointer items-center gap-1 py-0.5 text-2xs text-subtle hover:text-body", (t: string) => `${CHEVRON_SIDE}${t}`],
   } as const;
   const details = (id: string, summary: string, body: string, kind: keyof typeof look, lazy = false) =>
-    `<details class="${look[kind][0]}" data-id="${id}"${openFacets.has(id) ? " open" : ""}${lazy ? ` data-lazy="1"` : ""}><summary class="${look[kind][1]}">${look[kind][2](summary)}</summary>${body}</details>`;
+    `<details class="${look[kind][0]}" data-id="${id}"${openFacets.has(id) ? " open" : ""}${lazy ? ` data-lazy="1"` : ""}><summary class="${look[kind][1]}">${look[kind][2](summary, id)}</summary>${body}</details>`;
+  // a section's sort button and its menu of orders
+  const sortControl = (id: string, name: string) => `<span class="relative flex" data-sort-wrap>
+      <button type="button" data-sort-toggle="${id}" aria-haspopup="menu" aria-expanded="false" aria-label="Sortera ${name}" title="Sortera"
+        class="flex size-7 items-center justify-center rounded text-subtle transition-colors hover:bg-hover hover:text-body aria-expanded:bg-hover aria-expanded:text-body">
+        <svg class="size-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 2.5v11M1.5 11 4 13.5 6.5 11M8.5 3.5h6M8.5 7h4.5M8.5 10.5h3"/></svg>
+      </button>
+      <span role="menu" hidden data-sort-menu aria-label="Sortera ${name}"
+        class="absolute top-full right-0 z-20 mt-1 flex w-36 flex-col rounded-md border border-line bg-page py-1 font-normal shadow-lg">
+        ${SORTS.map(([o, label]) => `<button type="button" role="menuitemradio" data-sort="${id}:${o}" aria-checked="${facetSort[id] === o}" tabindex="-1"
+          class="mx-1 rounded px-2.5 py-1.5 text-left text-sm text-body hover:bg-hover focus-visible:bg-hover focus-visible:outline-none aria-checked:bg-chip aria-checked:font-medium">${label}</button>`).join("")}
+      </span>
+    </span>`;
+  // rows in the section's chosen order; ties, and A-Ö, by the shown name
+  const sorted = (id: string, entries: [string, number][], name: (v: string) => string = (v) => v) => {
+    const az = (a: [string, number], b: [string, number]) => name(a[0]).localeCompare(name(b[0]), "sv", { numeric: true, sensitivity: "base" });
+    const o = facetSort[id];
+    return [...entries].sort(
+      o === "most" ? (a, b) => b[1] - a[1] || az(a, b) : o === "least" ? (a, b) => a[1] - b[1] || az(a, b) : o === "az" ? az : (a, b) => az(b, a),
+    );
+  };
   if (!counts) {
     facetsEl.innerHTML = details("panel", "Filter", `<p class="${FACET_NOTE}">Laddar…</p>`, "panel");
     return;
   }
+  redrawFacets = () => renderFacets(r, counts, boxCounts);
   const toggle = (key: FacetKey, v: string) => {
     const chosen = r.facets[key];
     const next = chosen.includes(v) ? chosen.filter((x) => x !== v) : [...chosen, v];
@@ -396,8 +492,8 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
   const byCount = (m: Map<string, number>, keep: (v: string) => boolean = () => true) =>
     [...m].filter(([v]) => keep(v)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "sv"));
 
-  const typ = byCount(counts.typ);
-  const sekel = [...counts.sekel].sort((a, b) => Number(a[0]) - Number(b[0]));
+  const typ = sorted("typ", [...counts.typ], (v) => valueLabel("typ", v));
+  const sekel = sorted("sekel", [...counts.sekel]);
 
   // shelfmarks: letters A-Ö, each with its series and their volumes; then
   // named collections
@@ -472,7 +568,7 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
       return withVolumes(k, label, n, sub);
     })
     .join("");
-  const collections = byCount(sig, (v) => v.startsWith("c:"));
+  const collections = sorted("c", byCount(sig, (v) => v.startsWith("c:")), (v) => valueLabel("signum", v));
   const chosenOutside = collections.slice(15).filter(([v]) => r.facets.signum.includes(v));
   const collectionList =
     list("signum", [...collections.slice(0, 15), ...chosenOutside]) +
@@ -481,7 +577,7 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
       : "");
 
   // persons: the most frequent, and the rest by searching; built when opened
-  const persons = byCount(counts.person);
+  const persons = sorted("person", [...counts.person]);
   volumeRows.set("person", (q) => {
     const terms = fold(q).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
     const found = terms.length
@@ -509,10 +605,14 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
 
   // boxes: one at a time, in their order; choosing the chosen one again lets go
   if (r.box) openFacets.add("lada");
-  const boxRows = boxes
+  const boxRows = sorted("lada", boxes
     .filter((b) => boxCounts?.get(b.box) || b.box === r.box)
-    .map((b) => rowLink(hashFor({ ...r, card: null, page: 1, box: b.box === r.box ? null : b.box }), b.box === r.box,
-      `${b.box} <span class="text-subtle">${esc(b.range)}</span>`, boxCounts?.get(b.box) ?? 0))
+    .map((b) => [String(b.box), boxCounts?.get(b.box) ?? 0]))
+    .map(([v, n]) => {
+      const b = boxes.find((x) => String(x.box) === v)!;
+      return rowLink(hashFor({ ...r, card: null, page: 1, box: b.box === r.box ? null : b.box }), b.box === r.box,
+        `${b.box} <span class="text-subtle">${esc(b.range)}</span>`, n);
+    })
     .join("");
 
   // time: a range of years, typed (taken on Enter or when leaving the field), and the centuries
