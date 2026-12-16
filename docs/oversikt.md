@@ -272,7 +272,8 @@ i `pipeline/build.py` (`number_kb`, `NOT_IN_KB`).
 ### Länkbart läge
 
 Hela läget ligger i URL:ens hash (`#q=…&fält=person&signum=v:D+944&kort=01-0193`), så varje sökning och varje kort
-går att länka till. Inställningar som sorteringsordning sparas i `localStorage`.
+går att länka till. Knappen *Länk till posten* i kortvyn kopierar kortets egen adress (`#kort=45-0278`), utan
+sökningen. Inställningar som sorteringsordning sparas i `localStorage`.
 
 ## Facettfiltrering: fyra filter som räknas om för varje sökning
 
@@ -294,6 +295,10 @@ träffar som klarar de andra filtren. Utan sökord bläddrar en vald låda i kat
 **Logiken.** Värden inom ett filter kombineras med ELLER, olika filter med OCH: Signum D *eller* L, *och* 1600-talet.
 Siffran på varje rad är antalet kort man får om man klickar på den. Varje filters siffror räknas över de träffar som
 klarar de *andra* filtren, så att man ser vad alternativen inom samma filter skulle ge, inte bara de redan valda.
+
+**Ordning.** Som i Libris har varje filter utom Signum en sorteringsknapp med Flest träffar, Minst träffar, A–Ö
+och Ö–A. Rubriktyp, Samlingar och Person börjar med flest träffar, Tid och Låda med A–Ö (i tidsordning och lådordning).
+Valet sparas i `localStorage`. Signum behåller katalogens ordning.
 
 **Signumträdet.** Autografsamlingen står först, sedan bokstavsklasserna A–Y och sist de namngivna klasserna (Isl.,
 Engestr., Huseby, Rål., SgKB Smirnoff, SgKB, Acc.). Under en bokstav ligger serierna (`F` → `Fl`, `Fm` …) och under
