@@ -220,18 +220,27 @@ fullständiga korten hämtas låda för låda (`data/cards/NN.json`) när de beh
 - **Avstavade ord** fogas ihop i indexet (”Alm- gren” ger även ”Almgren”), och ord som skrivmaskinen delat med ett
   mellanslag slås ihop med hjälp av katalogens ordförråd.
 
-### Sökfältet: valda filter som etiketter, och förslag
+### Sökfältet: valda filter som etiketter, och en panel med förslag
 
 Som i Libris visas varje valt filter som en etikett i sökfältet, t.ex. *Person Strindberg, August ×* eller
 *Låda 45 (Str-Sva) ×*. Krysset tar bort filtret, och backsteg i ett tomt fält tar bort den sista etiketten.
 Etiketterna och filterpanelen visar samma sak, eftersom båda läser adressen.
 
-Medan man skriver föreslår fältet filter vars värden matchar texten: en låda (”45”), ett århundrade (”1750”), en
-rubriktyp (”plats”), personer (alla ord måste börja ett ord i namnet, så ”aug strind” hittar Strindberg, August) och
-signum (”l 147”, utan hänsyn till mellanslag och punkter). Text som är ett signum som det skrivs, t.ex. ”Ep S”, ger
-signumen före personerna. Siffrorna är antal kort i hela katalogen. Pil upp och ner väljer, Enter tar förslaget och
-Enter utan valt förslag söker på texten som förut. Ett förslag är alltid ett exakt filter; fritext begränsad till ett
-fält görs som förut med ”Sök i”. Koden finns i `web/src/qualifiers.ts`.
+Klickar man i fältet öppnas en panel under det, också den efter Libris:
+
+- **”Sök efter ’…’”** överst när det finns text. Raden är markerad från början, så Enter söker på texten som förut.
+- **Förslag** på filter vars värden matchar texten: en låda (”45”), ett århundrade (”1750”), en rubriktyp (”plats”),
+  personer (alla ord måste börja ett ord i namnet, så ”aug strind” hittar Strindberg, August) och signum (”l 147”,
+  utan hänsyn till mellanslag och punkter). Text som är ett signum som det skrivs, t.ex. ”Ep S”, ger signumen före
+  personerna. Siffrorna är antal kort i hela katalogen.
+- **Lägg till filter:** Person, Signum, Låda, Årtal, Århundrade och Rubriktyp. Väljer man en sorts filter står den
+  som en streckad etikett i fältet, och panelen föreslår bara den sortens värden, utan text de vanligaste. Låda tar
+  ett nummer eller ett namn: ”strindberg” ger Låda 45 (Str-Sva), den låda namnet står i. Årtal tar ett år eller ett
+  intervall (”1700-1750”). Man kan också skriva sorten följd av kolon: ”person:”, ”låda:”, ”år:”.
+
+Pil upp och ner väljer rad och Enter tar den. Backsteg i tomt fält eller Esc avbryter en påbörjad sorts filter, Esc
+igen stänger panelen. Ett förslag är alltid ett exakt filter; fritext begränsad till ett fält görs som förut med
+”Sök i”. Koden finns i `web/src/qualifiers.ts`.
 
 ### Filter
 

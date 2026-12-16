@@ -3,7 +3,7 @@ import type MiniSearch from "minisearch";
 import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
-import { type Suggestion, type Without, initSuggest, pillsFor, renderPills, suggest } from "./qualifiers";
+import { type Suggestion, type Without, initPanel, pillsFor, renderPills, suggest } from "./qualifiers";
 import { CLASS_LABELS, FACETS, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
@@ -649,23 +649,26 @@ function showPills(r: Route): void {
   qInput.placeholder = pills.length ? "Lägg till sökord…" : PLACEHOLDER;
 }
 
-/** Take a suggestion: its filter replaces the text that found it. */
+/** Take a row of the panel: the search row searches the text; a filter
+ * replaces the text that found it. */
 function choose(s: Suggestion): void {
   clearTimeout(typing);
+  const c = s.choice;
+  if (c.key === "text") return submit(false);
   const r = parseHash();
   qInput.value = "";
-  const c = s.choice;
-  const h = c.key === "box"
-    ? hashFor({ ...r, q: "", box: c.value, card: null, page: 1 })
-    : hashFor({ ...r, q: "", card: null, page: 1, facets: { ...r.facets, [c.key]: [...r.facets[c.key], c.value] } });
+  const base = { ...r, q: "", card: null, page: 1 };
+  const h = c.key === "box" ? hashFor({ ...base, box: c.value })
+    : c.key === "years" ? hashFor({ ...base, from: c.from, to: c.to })
+    : hashFor({ ...base, facets: { ...r.facets, [c.key]: [...r.facets[c.key], c.value] } });
   history.pushState(null, "", h);
   void route();
 }
 
-const suggestions = initSuggest(
+const panel = initPanel(
   qInput,
-  $<HTMLElement>("#suggestions"),
-  (q) => (catalogue ? suggest(q, catalogue, boxes, parseHash()) : []),
+  $<HTMLElement>("#search-form"),
+  (q, scope) => (catalogue ? suggest(q, catalogue, boxes, parseHash(), scope) : []),
   choose,
 );
 
@@ -705,7 +708,8 @@ $<HTMLFormElement>("#search-form").addEventListener("submit", (e) => {
 });
 qInput.addEventListener("input", () => {
   clearTimeout(typing);
-  typing = window.setTimeout(() => submit(true), 250);
+  // while a filter waits for its value, the text is that value, not a search
+  if (!panel.scoped()) typing = window.setTimeout(() => submit(true), 250);
 });
 boxSelect.addEventListener("change", () => submit(false));
 fieldSelect.addEventListener("change", () => submit(false));
@@ -746,7 +750,7 @@ document.addEventListener("keydown", (e) => {
   for (const d of docs) facetValues.set(d.id, valuesOf(d, yearsById.get(d.id)));
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
   catalogue = applyFacets(docs.map((d) => d.id), (id) => facetValues.get(id)!, none).counts;
-  suggestions.refresh();
+  panel.refresh();
   index = buildIndex(docs);
   renderedList = "";
   void route();
