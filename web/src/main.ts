@@ -13,11 +13,7 @@ const facetsEl = $<HTMLElement>("#facets");
 const cardEl = $<HTMLElement>("#card-view");
 const mainEl = $<HTMLElement>("#main");
 const qInput = $<HTMLInputElement>("#q");
-const boxSelect = $<HTMLSelectElement>("#box-filter");
-const fieldSelect = $<HTMLSelectElement>("#field-filter");
-const fuzzyBox = $<HTMLInputElement>("#fuzzy");
-const yearFrom = $<HTMLInputElement>("#year-from");
-const yearTo = $<HTMLInputElement>("#year-to");
+const fuzzySwitch = $<HTMLButtonElement>("#fuzzy");
 const pillsEl = $<HTMLElement>("#pills");
 
 let boxes: Box[] = [];
@@ -265,6 +261,22 @@ const redrawVolumes = (d: HTMLElement) => {
   if (rows) rows.innerHTML = volumeRows.get(id)?.(volumeQuery.get(id) ?? "") ?? "";
   for (const b of d.querySelectorAll<HTMLElement>("[data-order]")) b.setAttribute("aria-pressed", String(b.dataset.order === volumeOrder));
 };
+// the years in the Tid section, taken on Enter or when the field is left
+const takeYears = () => {
+  const val = (w: string) => Number(facetsEl.querySelector<HTMLInputElement>(`[data-year=${w}]`)?.value) || null;
+  const r = parseHash();
+  let [from, to] = [val("from"), val("to")];
+  if (from && to && from > to) [from, to] = [to, from];
+  if (from === r.from && to === r.to) return;
+  history.pushState(null, "", hashFor({ ...r, from, to, card: null, page: 1 }));
+  void route();
+};
+facetsEl.addEventListener("change", (e) => {
+  if ((e.target as HTMLElement).dataset.year) takeYears();
+});
+facetsEl.addEventListener("keydown", (e) => {
+  if (e.key === "Enter" && (e.target as HTMLElement).dataset.year) takeYears();
+});
 facetsEl.addEventListener("input", (e) => {
   const el = e.target as HTMLInputElement;
   const d = el.closest<HTMLElement>("details");
@@ -289,7 +301,7 @@ const PERSONS_SHOWN = 15;
 
 /** The filter panel in the left margin: one collapsible section per facet,
  * shelfmarks grouped by letter with their series, and named collections. */
-function renderFacets(r: Route, counts: Counts | null): void {
+function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, number> | null): void {
   // the whole panel, one facet in it, or a folded list under a row; each
   // summary gets its decoration: the panel a "Filter" button, a facet a chevron
   // on the right, a folded list a small chevron before its label
@@ -318,9 +330,9 @@ function renderFacets(r: Route, counts: Counts | null): void {
     const next = chosen.includes(v) ? chosen.filter((x) => x !== v) : [...chosen, v];
     return hashFor({ ...r, card: null, page: 1, facets: { ...r.facets, [key]: next } });
   };
-  const row = (key: FacetKey, v: string, label: string, n: number) => {
-    const on = r.facets[key].includes(v);
-    return `<li><a class="group/row flex items-start gap-2.5 rounded px-2 py-1 text-sm text-body no-underline transition-colors hover:bg-hover hover:no-underline" href="${toggle(key, v)}" aria-pressed="${on}"><span class="mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-sm border border-line-strong bg-page text-transparent group-aria-pressed/row:border-accent group-aria-pressed/row:bg-accent group-aria-pressed/row:text-on-accent" aria-hidden="true"><svg class="size-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2.5 6.5 2.5 2.5 4.5-6"/></svg></span><span class="min-w-0 group-aria-pressed/row:font-medium">${label}<span class="ml-1.5 text-2xs text-subtle tabular-nums">${n.toLocaleString("sv")}</span></span></a></li>`;
+  const row = (key: FacetKey, v: string, label: string, n: number) => rowLink(toggle(key, v), r.facets[key].includes(v), label, n);
+  const rowLink = (href: string, on: boolean, label: string, n: number) => {
+    return `<li><a class="group/row flex items-start gap-2.5 rounded px-2 py-1 text-sm text-body no-underline transition-colors hover:bg-hover hover:no-underline" href="${href}" aria-pressed="${on}"><span class="mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-sm border border-line-strong bg-page text-transparent group-aria-pressed/row:border-accent group-aria-pressed/row:bg-accent group-aria-pressed/row:text-on-accent" aria-hidden="true"><svg class="size-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2.5 6.5 2.5 2.5 4.5-6"/></svg></span><span class="min-w-0 group-aria-pressed/row:font-medium">${label}<span class="ml-1.5 text-2xs text-subtle tabular-nums">${n.toLocaleString("sv")}</span></span></a></li>`;
   };
   const list = (key: FacetKey, entries: [string, number][], sub = false) =>
     `<ul class="${sub ? SUB_LIST : FACET_LIST}">${entries.map(([v, n]) => row(key, v, esc(valueLabel(key, v)), n)).join("")}</ul>`;
@@ -438,18 +450,36 @@ function renderFacets(r: Route, counts: Counts | null): void {
   if (r.facets.person.length) openFacets.add("person");
   const personOpen = openFacets.has("person");
 
+  // boxes: one at a time, in their order; choosing the chosen one again lets go
+  if (r.box) openFacets.add("lada");
+  const boxRows = boxes
+    .filter((b) => boxCounts?.get(b.box) || b.box === r.box)
+    .map((b) => rowLink(hashFor({ ...r, card: null, page: 1, box: b.box === r.box ? null : b.box }), b.box === r.box,
+      `${b.box} <span class="text-subtle">${esc(b.range)}</span>`, boxCounts?.get(b.box) ?? 0))
+    .join("");
+
+  // time: a range of years, typed (taken on Enter or when leaving the field), and the centuries
+  const yearInput = (which: "from" | "to", v: number | null, label: string) =>
+    `<input type="number" inputmode="numeric" min="100" max="2029" data-year="${which}" value="${v ?? ""}" placeholder="${label}" aria-label="År ${label}"
+       class="form-input h-8 w-20 rounded border-line-strong bg-page px-2 text-xs text-body focus:border-accent focus:ring-accent">`;
+  const years = `<div class="flex items-center gap-2 px-4 pt-1 pb-2" role="group" aria-label="Årtal">
+      ${yearInput("from", r.from, "från")}<span class="text-subtle" aria-hidden="true">–</span>${yearInput("to", r.to, "till")}
+    </div>`;
+
   const sections = [
     typ.length ? details("typ", "Rubriktyp", list("typ", typ), "facet") : "",
-    sekel.length ? details("sekel", "Århundrade", list("sekel", sekel), "facet") : "",
+    details("sekel", "Tid", years + (sekel.length ? list("sekel", sekel) : ""), "facet"),
+    boxRows ? details("lada", "Låda", `<ul class="${FACET_LIST}">${boxRows}</ul>`, "facet") : "",
     letters.length ? details("signum", "Signum", `<ul class="${FACET_LIST}">${letterRows}</ul>`, "facet") : "",
     collections.length ? details("c", "Samlingar", collectionList, "facet") : "",
     persons.length ? details("person", "Person", personOpen ? lazyBodies.get("person")!() : "", "facet", !personOpen) : "",
   ].join("");
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
-  const clear = anyFacet(r)
-    ? `<a class="block px-4 pt-3 pb-1 text-sm" href="${hashFor({ ...r, card: null, page: 1, facets: none })}">Rensa filter</a>`
+  const chosen = FACETS.reduce((n, { key }) => n + r.facets[key].length, 0) + (r.box ? 1 : 0) + (r.from || r.to ? 1 : 0);
+  const clear = chosen
+    ? `<a class="block px-4 pt-3 pb-1 text-sm" href="${hashFor({ ...r, card: null, page: 1, facets: none, box: null, from: null, to: null })}">Rensa filter</a>`
     : "";
-  facetsEl.innerHTML = details("panel", `Filter${anyFacet(r) ? ` <span class="min-w-4.5 rounded-full bg-accent px-1.5 text-center text-2xs text-on-accent">${FACETS.reduce((n, { key }) => n + r.facets[key].length, 0)}</span>` : ""}`, clear + sections, "panel");
+  facetsEl.innerHTML = details("panel", `Filter${chosen ? ` <span class="min-w-4.5 rounded-full bg-accent px-1.5 text-center text-2xs text-on-accent">${chosen}</span>` : ""}`, clear + sections, "panel");
 }
 
 function pager(r: Route, total: number): string {
@@ -480,16 +510,20 @@ async function renderList(r: Route): Promise<void> {
   renderedList = key;
   const terms = queryTerms(r.q);
 
-  // facets over the hits, or over all cards when nothing is searched
+  // facets over the hits, or over all cards when nothing is searched; the box
+  // is a filter like them, its counts over the hits that pass the others
   let faceted: { ids: string[]; counts: Counts } | null = null;
+  let boxCounts: Map<number, number> | null = null;
   if (index) {
-    const prefix = r.box ? String(r.box).padStart(2, "0") + "-" : "";
-    const found = r.q
-      ? search(index, r.q, r.box ?? undefined, r.field, !r.exact).map((h) => h.id as string)
-      : docs.filter((d) => d.id.startsWith(prefix)).map((d) => d.id); // catalogue order
-    faceted = applyFacets(found.filter((id) => inYears(id, r)), (id) => facetValues.get(id)!, r.facets);
+    const found = (r.q ? search(index, r.q, undefined, r.field, !r.exact).map((h) => h.id as string) : docs.map((d) => d.id)) // catalogue order
+      .filter((id) => inYears(id, r));
+    const values = (id: string) => facetValues.get(id)!;
+    const everyBox = applyFacets(found, values, r.facets);
+    boxCounts = new Map();
+    for (const id of everyBox.ids) boxCounts.set(boxOf(id), (boxCounts.get(boxOf(id)) ?? 0) + 1);
+    faceted = r.box ? applyFacets(found.filter((id) => boxOf(id) === r.box), values, r.facets) : everyBox;
   }
-  renderFacets(r, faceted?.counts ?? null);
+  renderFacets(r, faceted?.counts ?? null, boxCounts);
 
   if (r.q || r.from || r.to || anyFacet(r)) {
     if (!faceted) {
@@ -621,11 +655,7 @@ async function renderCard(r: Route): Promise<void> {
 async function route(): Promise<void> {
   const r = parseHash();
   if (document.activeElement !== qInput) qInput.value = r.q;
-  boxSelect.value = r.box ? String(r.box) : "";
-  fieldSelect.value = r.field;
-  fuzzyBox.checked = !r.exact;
-  if (document.activeElement !== yearFrom) yearFrom.value = r.from ? String(r.from) : "";
-  if (document.activeElement !== yearTo) yearTo.value = r.to ? String(r.to) : "";
+  fuzzySwitch.setAttribute("aria-checked", String(!r.exact));
   document.title = r.card
     ? `Kort ${r.card} – Handskriftssamlingens kortkatalog`
     : r.q
@@ -649,13 +679,17 @@ function showPills(r: Route): void {
   qInput.placeholder = pills.length ? "Lägg till sökord…" : PLACEHOLDER;
 }
 
-/** Take a row of the panel: the search row searches the text; a filter
- * replaces the text that found it. */
+/** Take a row of the panel: the search rows search the text (the signum row
+ * in shelfmarks only); a filter replaces the text that found it. */
 function choose(s: Suggestion): void {
   clearTimeout(typing);
   const c = s.choice;
   if (c.key === "text") return submit(false);
   const r = parseHash();
+  if (c.key === "field") {
+    history.pushState(null, "", hashFor({ ...r, q: s.label, field: c.value, card: null, page: 1 }));
+    return void route();
+  }
   qInput.value = "";
   const base = { ...r, q: "", card: null, page: 1 };
   const h = c.key === "box" ? hashFor({ ...base, box: c.value })
@@ -687,15 +721,8 @@ qInput.addEventListener("keydown", (e) => {
 let typing: number | undefined;
 function submit(replace: boolean): void {
   const r = parseHash();
-  const h = hashFor({
-    q: qInput.value.trim(),
-    field: fieldSelect.value as Field,
-    exact: !fuzzyBox.checked,
-    from: Number(yearFrom.value) || null,
-    to: Number(yearTo.value) || null,
-    facets: r.facets, // keep filters when the query changes
-    box: boxSelect.value ? Number(boxSelect.value) : null,
-  });
+  // the field, spelling, years, box and filters stay when the text changes
+  const h = hashFor({ ...r, q: qInput.value.trim(), card: null, page: 1 });
   if (replace && r.q) history.replaceState(null, "", h);
   else history.pushState(null, "", h);
   void route();
@@ -711,17 +738,11 @@ qInput.addEventListener("input", () => {
   // while a filter waits for its value, the text is that value, not a search
   if (!panel.scoped()) typing = window.setTimeout(() => submit(true), 250);
 });
-boxSelect.addEventListener("change", () => submit(false));
-fieldSelect.addEventListener("change", () => submit(false));
-fuzzyBox.addEventListener("change", () => submit(false));
-for (const el of [yearFrom, yearTo]) {
-  el.addEventListener("change", () => submit(false));
-  el.addEventListener("input", () => {
-    clearTimeout(typing);
-    // wait for a whole year before searching
-    if (!el.value || el.value.length === 4) typing = window.setTimeout(() => submit(true), 400);
-  });
-}
+fuzzySwitch.addEventListener("click", () => {
+  const r = parseHash();
+  history.pushState(null, "", hashFor({ ...r, exact: !r.exact, card: null, page: 1 }));
+  void route();
+});
 window.addEventListener("hashchange", () => void route());
 document.addEventListener("keydown", (e) => {
   if (!parseHash().card || e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
@@ -739,10 +760,6 @@ document.addEventListener("keydown", (e) => {
     resultsEl.innerHTML = `<p class="${EMPTY}">Kunde inte ladda katalogdata (${esc(String(e))}).</p>`;
     return;
   }
-  boxSelect.insertAdjacentHTML(
-    "beforeend",
-    boxes.map((b) => `<option value="${b.box}">Låda ${b.box} (${esc(b.range)})</option>`).join(""),
-  );
   void route();
   docs = await loadSearchDocs();
   for (const d of docs)

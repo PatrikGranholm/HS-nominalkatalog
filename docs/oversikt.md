@@ -214,9 +214,12 @@ fullständiga korten hämtas låda för låda (`data/cards/NN.json`) när de beh
   ”Aakjær”.
 - **Prefix** från 3 tecken, **stavningsvarianter** (fuzzy 0,2) från 5. Sökningen görs i omgångar, först exakt och
   sedan med varianter, så att ”Moberg” listar Moberg före Boberg.
-- **Sökläge:** Person, Plats, Organisation, Verk, Ämne/övrigt begränsar till rubriktypen. Person tar först kort
-  *om* personen och sedan kort där namnet nämns. Signum kräver att söksträngen finns i signumet utan hänsyn till
-  mellanslag och skiljetecken: ”L 147:1” hittar L 147:12 men inte L 1:147.
+- **Sökläge** (`fält=` i adressen): Person, Plats, Organisation, Verk, Ämne/övrigt begränsar till rubriktypen.
+  Person tar först kort *om* personen och sedan kort där namnet nämns. Signum kräver att söksträngen finns i
+  signumet utan hänsyn till mellanslag och skiljetecken: ”L 147:1” hittar L 147:12 men inte L 1:147. Det finns
+  ingen egen kontroll för läget. Kortvyns länkar till nämnda personer och ”Se:” sätter det, panelens signumrad
+  (nedan) sätter Signum, och läget visas som en etikett, *Sökt i Person ×*.
+- **Liknande stavningar** är en omkopplare längst ner i sökpanelen. Avslagen söker den bara exakt (`exakt=1`).
 - **Avstavade ord** fogas ihop i indexet (”Alm- gren” ger även ”Almgren”), och ord som skrivmaskinen delat med ett
   mellanslag slås ihop med hjälp av katalogens ordförråd.
 
@@ -233,21 +236,23 @@ Klickar man i fältet öppnas en panel under det, också den efter Libris:
   personer (alla ord måste börja ett ord i namnet, så ”aug strind” hittar Strindberg, August) och signum (”l 147”,
   utan hänsyn till mellanslag och punkter). Text som är ett signum som det skrivs, t.ex. ”Ep S”, ger signumen före
   personerna. Siffrorna är antal kort i hela katalogen.
+- **”Sök ’…’ som signum”** när texten ser ut som ett signum (känns igen av `shelfValues`, med stor första bokstav):
+  söker texten bara i signum.
 - **Lägg till filter:** Person, Signum, Låda, Årtal, Århundrade och Rubriktyp. Väljer man en sorts filter står den
   som en streckad etikett i fältet, och panelen föreslår bara den sortens värden, utan text de vanligaste. Låda tar
   ett nummer eller ett namn: ”strindberg” ger Låda 45 (Str-Sva), den låda namnet står i. Årtal tar ett år eller ett
   intervall (”1700-1750”). Man kan också skriva sorten följd av kolon: ”person:”, ”låda:”, ”år:”.
 
-- **Sökhjälp** längst ner fäller ut en kort hjälptext om ord, stavning, ”Sök i”, filter och tangenter. Texten står
-  i `web/index.html`.
+- **Liknande stavningar** och **Sökhjälp** längst ner. Sökhjälp fäller ut en kort hjälptext om ord, stavning,
+  signum, filter och tangenter. Texten står i `web/index.html`.
 
 Pil upp och ner väljer rad och Enter tar den. Backsteg i tomt fält eller Esc avbryter en påbörjad sorts filter, Esc
-igen stänger panelen. Ett förslag är alltid ett exakt filter; fritext begränsad till ett fält görs som förut med
-”Sök i”. Koden finns i `web/src/qualifiers.ts`.
+igen stänger panelen. Ett förslag är alltid ett exakt filter, utom signumraden som söker texten i signum. Koden
+finns i `web/src/qualifiers.ts`.
 
 ### Filter
 
-Fyra facetter och ett årsintervall, se [Facettfiltrering](#facettfiltrering-fyra-filter-som-räknas-om-för-varje-sökning)
+Fyra facetter, lådan och ett årsintervall, alla i filterpanelen till vänster. Se [Facettfiltrering](#facettfiltrering-fyra-filter-som-räknas-om-för-varje-sökning)
 nedan.
 
 ### Kortvyn
@@ -277,12 +282,14 @@ utan att skriva något. Utan sökord gäller filtren hela katalogen, eller den l
 | filter | värden | varifrån |
 |---|---|---|
 | **Rubriktyp** | Person, Plats, Organisation, Verk, Ämne/övrigt | rubrikens form och NER (`names.py`) |
-| **Århundrade** | ett värde per århundrade, t.ex. 1600-talet | årtalen i beskrivning och hänvisningar (`years.py`); ett kort med 1690–1720 hamnar i både 1600- och 1700-talet |
+| **Tid** | årsintervall och ett värde per århundrade, t.ex. 1600-talet | årtalen i beskrivning och hänvisningar (`years.py`); ett kort med 1690–1720 hamnar i både 1600- och 1700-talet |
 | **Signum** | klass → serie → volym | normaliserade signum (`shelfValues` i `facets.ts`) |
+| **Låda** | de 52 lådorna, en i taget | kortets plats i katalogen |
 | **Person** | 21 722 personer, en form per person | rubrikpersonen och nämnda personer (`names.py`) |
 
-Dessutom finns årsintervallet i sökraden (”År från – till”). Det filtrerar på samma årtal som Århundrade men på
-enskilda år, och tillämpas före facetterna.
+Under Tid står årsintervallet (”från – till”) ovanför århundradena. Det filtrerar på samma årtal men på enskilda år,
+tillämpas före facetterna och tas när man trycker Enter eller lämnar fältet. Låda räknas som facetterna över de
+träffar som klarar de andra filtren. Utan sökord bläddrar en vald låda i katalogens ordning.
 
 **Logiken.** Värden inom ett filter kombineras med ELLER, olika filter med OCH: Signum D *eller* L, *och* 1600-talet.
 Siffran på varje rad är antalet kort man får om man klickar på den. Varje filters siffror räknas över de träffar som

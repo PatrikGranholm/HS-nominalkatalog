@@ -1,6 +1,6 @@
 import type { Box } from "./data";
-import { CLASS_LABELS, FACETS, KINDS, type Counts, type FacetKey, type Selected, valueLabel } from "./facets";
-import { fold } from "./search";
+import { CLASS_LABELS, FACETS, KINDS, type Counts, type FacetKey, type Selected, shelfValues, valueLabel } from "./facets";
+import { FIELDS, fold, type Field } from "./search";
 
 /** The search field's pills and panel, after Libris's qualifiers: each
  * chosen filter shows in the field as a pill with a remove link. Clicking in
@@ -8,12 +8,13 @@ import { fold } from "./search";
  * match the text, and the kinds of filter to add. Choosing a kind puts it in
  * the field as a pill being edited, and the list then offers its values only.
  * A pill is always an exact filter (a facet value, a box or a year range),
- * never free text. */
+ * never free text; or, with text, the field it is searched in. */
 
 export type Choice =
   | { key: FacetKey; value: string }
   | { key: "box"; value: number }
   | { key: "years"; from: number | null; to: number | null }
+  | { key: "field"; value: Exclude<Field, ""> } // search the typed text in one field only
   | { key: "text" }; // search the typed text, as Enter always did
 
 /** The kinds of filter that can be added from the panel, and what to type
@@ -36,7 +37,7 @@ export interface Suggestion {
 }
 
 /** What a pill takes away from the route when removed. */
-export type Without = { box?: null; from?: null; to?: null; facets?: Selected };
+export type Without = { field?: ""; box?: null; from?: null; to?: null; facets?: Selected };
 
 export interface Pill {
   kind: string;
@@ -45,6 +46,8 @@ export interface Pill {
 }
 
 interface Filters {
+  q: string;
+  field: Field;
   box: number | null;
   from: number | null;
   to: number | null;
@@ -65,6 +68,8 @@ const label = (key: FacetKey, v: string) => (key === "signum" ? signumLabel(v) :
 /** The pills for a route's filters, in the order the sidebar lists them. */
 export function pillsFor(r: Filters, boxLabel: (n: number) => string): Pill[] {
   const pills: Pill[] = [];
+  // set by the card page's links ("Nämnda personer") and the signum row below
+  if (r.field && r.q) pills.push({ kind: "Sökt i", label: FIELDS[r.field].label, without: { field: "" } });
   if (r.box) pills.push({ kind: "Låda", label: boxLabel(r.box).replace(/^Låda /, ""), without: { box: null } });
   if (r.from || r.to)
     pills.push({
@@ -207,6 +212,10 @@ export function suggest(q: string, all: Counts, boxes: Box[], chosen: Filters, s
   if (!terms.length || compact(text).length < 2) return [];
   const out: Suggestion[] = [];
 
+  // "l 147:1", "Ep S 12": search the text as a shelfmark only
+  if (chosen.field !== "signum" && shelfValues(text.charAt(0).toUpperCase() + text.slice(1)).length)
+    out.push({ choice: { key: "field", value: "signum" }, kind: "Signum", label: text, count: 0 });
+
   // "45", "låda 45"
   const boxNo = text.match(/^(?:l[åa]da\s*)?(\d{1,2})$/i);
   if (boxNo) {
@@ -327,10 +336,10 @@ export function initPanel(
     const terms = wordsOf(text);
     list.innerHTML = items
       .map((s, i) =>
-        s.choice.key === "text"
+        s.choice.key === "text" || s.choice.key === "field"
           ? `<li role="option" id="suggestion-${i}" data-i="${i}" aria-selected="false"
                 class="mx-1 my-0.5 flex cursor-pointer items-center gap-3 rounded px-2.5 py-2 text-sm font-medium text-link aria-selected:bg-chip">
-               ${ICON_SEARCH}<span class="min-w-0 flex-1 truncate">Sök efter ”${esc(s.label)}”</span>${ICON_ENTER}
+               ${ICON_SEARCH}<span class="min-w-0 flex-1 truncate">${s.choice.key === "field" ? `Sök ”${esc(s.label)}” som ${FIELDS[s.choice.value].label.toLowerCase()}` : `Sök efter ”${esc(s.label)}”`}</span>${i === 0 ? ICON_ENTER : ""}
              </li>`
           : `<li role="option" id="suggestion-${i}" data-i="${i}" aria-selected="false"
                 class="mx-1 flex cursor-pointer items-baseline gap-3 rounded px-2.5 py-2 text-sm aria-selected:bg-hover">
