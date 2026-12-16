@@ -1,74 +1,132 @@
 @import "tailwindcss";
+@import "@fontsource-variable/inter";
+@plugin "@tailwindcss/forms" {
+  strategy: "class";
+}
 
-/* Only the site's own palette, breakpoint and sizes; the markup uses these
-   through Tailwind's utilities (bg-paper, text-muted, wide:…). */
-@theme {
-  --color-*: initial;
-  --color-bg: #f6f4ef;
-  --color-surface: #ffffff;
-  --color-paper: #f3eee2;
-  --color-ink: #1f1d1a;
-  --color-muted: #625d55;
-  --color-line: #ddd7cb;
-  --color-accent: #8a2f1d;
-  --color-accent-ink: #ffffff;
-  --color-mark: #ffe08a;
-  --color-hit: rgba(214, 140, 0, 0.28);
-  --color-hit-line: #c27c00;
-  --color-focus: rgba(138, 47, 29, 0.18);
-  --color-header: #1f1d1a;
-  --color-header-ink: #f6f4ef;
+/* The look follows Libris (github.com/libris/lxlviewer, lxl-web/src/app.css):
+   a pale green bar, blue links, neutral greys, Inter, thin dividers.
+   Markup uses only the names below (bg-page, text-subtle, border-line …),
+   so dark mode is one block of values here. */
+:root {
+  /* light: the oklch values are Libris's primary (green), accent (blue),
+     neutral and warning scales */
+  --page: #fff;
+  --aside: oklch(0.994 0 0);
+  --paper: oklch(0.97 0 0); /* neutral-100: behind images */
+  --body: oklch(0.269 0 0); /* neutral-800 */
+  --subtle: oklch(0.439 0 0); /* neutral-600 */
+  --placeholder: oklch(0.556 0 0);
+  --line: oklch(0.922 0 0); /* neutral-200 */
+  --line-strong: oklch(0.87 0 0); /* neutral-300 */
+  --link: oklch(48% 0.139 250.8); /* accent-600 */
+  --accent: oklch(52.25% 0.152 251.05); /* accent-500: checks, focus */
+  --on-accent: #fff;
+  --chip: oklch(96.75% 0.017 242.42); /* accent-50 */
+  --chip-line: oklch(78.37% 0.119 243.24); /* accent-300 */
+  --appbar: oklch(95.92% 0.029 121.98); /* primary-100 */
+  --appbar-line: oklch(72.74% 0.156 126.68); /* primary-500 */
+  --hover: oklch(95.92% 0.029 121.98); /* primary-100 */
+  --brand: oklch(54% 0.113 126.21); /* primary-800 */
+  --mark: oklch(91.99% 0.061 80.61); /* warning-200 */
+  --hit: oklch(81.33% 0.138 76.51 / 0.3); /* warning-500 */
+  --hit-line: oklch(61.67% 0.131 70.3); /* warning-700 */
+  --glow: oklch(52.25% 0.152 251.05 / 0.16);
 
-  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-mono: "Courier Prime", "Courier New", ui-monospace, "SFMono-Regular", Menlo, monospace;
-
-  /* font size only: the line height stays the page's 1.5 */
-  --text-meta: 0.8rem;
-  --text-note: 0.85rem;
-  --text-small: 0.9rem;
-
-  /* the one layout switch: one column below, margins and side panes from here */
-  --breakpoint-*: initial;
-  --breakpoint-wide: 861px;
+  /* height of the sticky header on large screens: bar + toolbar */
+  --bar: 124px;
+  color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-bg: #151412;
-    --color-surface: #1e1c19;
-    --color-paper: #2a2621;
-    --color-ink: #ece7dd;
-    --color-muted: #a59e92;
-    --color-line: #36322c;
-    --color-accent: #e08a6f;
-    --color-accent-ink: #151412;
-    --color-mark: #6b5310;
-    --color-hit: rgba(255, 190, 60, 0.25);
-    --color-hit-line: #f0b542;
-    --color-focus: rgba(224, 138, 111, 0.25);
-    --color-header: #0d0c0b;
-    --color-header-ink: #ece7dd;
+    --page: oklch(0.16 0 0);
+    --aside: oklch(0.19 0 0);
+    --paper: oklch(0.23 0 0);
+    --body: oklch(0.922 0 0);
+    --subtle: oklch(0.708 0 0);
+    --placeholder: oklch(0.6 0 0);
+    --line: oklch(0.28 0 0);
+    --line-strong: oklch(0.371 0 0);
+    --link: oklch(78.37% 0.119 243.24);
+    --accent: oklch(67.77% 0.178 248.77);
+    --on-accent: oklch(0.16 0 0);
+    --chip: oklch(24% 0.05 244);
+    --chip-line: oklch(39.6% 0.113 250.2);
+    --appbar: oklch(25% 0.035 125);
+    --appbar-line: oklch(54% 0.113 126.21);
+    --hover: oklch(28% 0.04 125);
+    --brand: oklch(85.59% 0.097 124.19);
+    --mark: oklch(45.81% 0.095 71.23);
+    --hit: oklch(81.33% 0.138 76.51 / 0.25);
+    --hit-line: oklch(84.82% 0.114 78.04);
+    --glow: oklch(67.77% 0.178 248.77 / 0.22);
+    color-scheme: dark;
   }
 }
 
+@theme inline {
+  --color-page: var(--page);
+  --color-aside: var(--aside);
+  --color-paper: var(--paper);
+  --color-body: var(--body);
+  --color-subtle: var(--subtle);
+  --color-placeholder: var(--placeholder);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-link: var(--link);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-chip: var(--chip);
+  --color-chip-line: var(--chip-line);
+  --color-appbar: var(--appbar);
+  --color-appbar-line: var(--appbar-line);
+  --color-hover: var(--hover);
+  --color-brand: var(--brand);
+  --color-mark: var(--mark);
+  --color-hit: var(--hit);
+  --color-hit-line: var(--hit-line);
+  --color-glow: var(--glow);
+}
+
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  /* Libris's small sizes */
+  --text-2xs: 0.75rem;
+  --text-2xs--line-height: 1rem;
+  --text-xs: 0.8125rem;
+}
+
 @layer base {
-  :root {
-    color-scheme: light dark;
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
   }
 
   body {
-    background: var(--color-bg);
-    color: var(--color-ink);
+    background: var(--color-page);
+    color: var(--color-body);
   }
 
   a {
-    color: var(--color-accent);
+    color: var(--color-link);
+  }
+
+  a:hover {
     text-decoration: underline;
   }
 
-  /* the browser's own placeholder grey, not preflight's paler one */
   ::placeholder {
-    color: revert-layer;
+    color: var(--color-placeholder);
+  }
+
+  summary {
+    list-style: none;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
   }
 
   /* wraps query matches; made by highlight() in main.ts */

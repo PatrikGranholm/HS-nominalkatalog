@@ -8,59 +8,91 @@
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='7' width='26' height='18' rx='2' fill='%23f3eee2' stroke='%23333' stroke-width='2'/%3E%3Ccircle cx='16' cy='21' r='2' fill='%23333'/%3E%3Cpath d='M7 12h12M7 16h16' stroke='%23333' stroke-width='2'/%3E%3C/svg%3E" />
   </head>
   <body>
-    <header class="sticky top-0 z-10 flex flex-wrap items-center gap-x-6 gap-y-3 bg-header px-4 py-2.5 text-header-ink wide:px-6 wide:py-3">
-      <a class="flex flex-col leading-[1.2] text-inherit no-underline" href="#">
-        <span class="text-[1.05rem] font-[650]">Handskriftssamlingens kortkatalog</span>
-        <span class="text-meta opacity-70">Kungliga biblioteket · nominalkatalog</span>
-      </a>
-      <form class="flex max-w-[1150px] flex-[1_1_420px] flex-wrap items-center gap-2 max-wide:basis-full" id="search-form" role="search">
-        <label class="sr-only" for="q">Sök i katalogkorten</label>
-        <input id="q" name="q" type="search" autocomplete="off" spellcheck="false"
-               class="min-w-0 flex-[1_1_16rem] rounded-md border border-transparent bg-surface px-3 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent"
-               placeholder="Sök namn, årtal, signum (t.ex. Abell, 1605, L 147:1)" />
-        <select id="field-filter" aria-label="Sök i"
-                class="max-w-[13rem] rounded-md border border-transparent bg-surface px-3 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent max-wide:max-w-none max-wide:flex-[1_1_100%]">
-          <option value="">Allt</option>
-          <option value="person">Person</option>
-          <option value="plats">Plats</option>
-          <option value="organisation">Organisation</option>
-          <option value="verk">Verk</option>
-          <option value="ovrigt">Ämne/övrigt</option>
-          <option value="signum">Signum</option>
-        </select>
-        <span class="flex items-center gap-1 text-header-ink" role="group" aria-label="Årtal">
-          <input id="year-from" type="number" inputmode="numeric" min="100" max="2029" placeholder="År från" aria-label="År från"
-                 class="w-[5.5rem] min-w-0 flex-none rounded-md border border-transparent bg-surface px-2 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent" />
-          <span aria-hidden="true">–</span>
-          <input id="year-to" type="number" inputmode="numeric" min="100" max="2029" placeholder="till" aria-label="År till"
-                 class="w-[5.5rem] min-w-0 flex-none rounded-md border border-transparent bg-surface px-2 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent" />
-        </span>
-        <label class="flex cursor-pointer items-center gap-1.5 text-note whitespace-nowrap" title="Hitta även stavningar som skiljer sig en eller två bokstäver, t.ex. OCR-fel">
-          <input id="fuzzy" type="checkbox" checked
-                 class="m-0 size-4 flex-none p-0 accent-accent focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent" /> Liknande stavningar
+    <!-- Sticky on large screens: the green bar with the search field, and the
+         toolbar under it; --bar in style.css is their height. -->
+    <header class="z-20 lg:sticky lg:top-0">
+      <div class="flex flex-wrap items-center gap-x-8 gap-y-3 bg-appbar px-4 py-3 lg:h-19 lg:flex-nowrap lg:px-6 lg:py-0">
+        <a class="flex shrink-0 items-center gap-3 text-body no-underline hover:no-underline" href="#">
+          <svg class="size-8 shrink-0 text-brand" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="3" y="7" width="26" height="18" rx="2" fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="2" />
+            <circle cx="16" cy="21" r="2" fill="currentColor" />
+            <path d="M7 12h12M7 16h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <span class="flex flex-col">
+            <span class="font-serif text-lg leading-tight font-medium">Handskriftssamlingens kortkatalog</span>
+            <span class="text-2xs text-subtle">Kungliga biblioteket · nominalkatalog</span>
+          </span>
+        </a>
+        <form id="search-form" role="search" class="flex min-w-0 flex-1 basis-full lg:max-w-4xl lg:basis-auto">
+          <label class="sr-only" for="q">Sök i katalogkorten</label>
+          <div class="flex w-full overflow-hidden rounded-md border border-appbar-line bg-page focus-within:outline-2 focus-within:outline-offset-1 focus-within:outline-accent">
+            <input id="q" name="q" type="search" autocomplete="off" spellcheck="false"
+                   class="form-input min-w-0 flex-1 border-0 bg-transparent px-4 py-2.5 text-body focus:ring-0"
+                   placeholder="Sök namn, årtal, signum (t.ex. Abell, 1605, L 147:1)" />
+            <button type="submit" aria-label="Sök" class="flex w-12 items-center justify-center border-l border-line text-subtle hover:bg-hover">
+              <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" />
+              </svg>
+            </button>
+          </div>
+        </form>
+      </div>
+      <!-- The search options belong to the form above through form="search-form". -->
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-2 border-b border-line bg-page px-4 py-2 text-xs lg:h-12 lg:px-6 lg:py-0">
+        <label class="flex items-center gap-2">
+          <span class="text-subtle">Sök i</span>
+          <select id="field-filter" form="search-form"
+                  class="form-select h-8 rounded border-line-strong bg-page py-0 pr-8 pl-2.5 text-xs font-medium text-body focus:border-accent focus:ring-accent">
+            <option value="">Allt</option>
+            <option value="person">Person</option>
+            <option value="plats">Plats</option>
+            <option value="organisation">Organisation</option>
+            <option value="verk">Verk</option>
+            <option value="ovrigt">Ämne/övrigt</option>
+            <option value="signum">Signum</option>
+          </select>
         </label>
-        <select id="box-filter" aria-label="Begränsa till låda"
-                class="max-w-[13rem] rounded-md border border-transparent bg-surface px-3 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent max-wide:max-w-none max-wide:flex-[1_1_100%]">
+        <span class="flex items-center gap-2" role="group" aria-label="Årtal">
+          <span class="text-subtle" aria-hidden="true">Årtal</span>
+          <input id="year-from" form="search-form" type="number" inputmode="numeric" min="100" max="2029" placeholder="från" aria-label="År från"
+                 class="form-input h-8 w-20 rounded border-line-strong bg-page px-2 text-xs text-body focus:border-accent focus:ring-accent" />
+          <span class="text-subtle" aria-hidden="true">–</span>
+          <input id="year-to" form="search-form" type="number" inputmode="numeric" min="100" max="2029" placeholder="till" aria-label="År till"
+                 class="form-input h-8 w-20 rounded border-line-strong bg-page px-2 text-xs text-body focus:border-accent focus:ring-accent" />
+        </span>
+        <select id="box-filter" form="search-form" aria-label="Begränsa till låda"
+                class="form-select h-8 max-w-56 rounded border-line-strong bg-page py-0 pr-8 pl-2.5 text-xs font-medium text-body focus:border-accent focus:ring-accent">
           <option value="">Alla lådor</option>
         </select>
-      </form>
+        <!-- a switch: the checkbox is hidden, the track after it shows its state -->
+        <label class="flex cursor-pointer items-center gap-2 font-medium lg:ml-auto" title="Hitta även stavningar som skiljer sig en eller två bokstäver, t.ex. OCR-fel">
+          Liknande stavningar
+          <input id="fuzzy" form="search-form" type="checkbox" checked class="peer sr-only" />
+          <span aria-hidden="true"
+                class="relative h-4.5 w-8 rounded-full border border-subtle transition-colors
+                       after:absolute after:top-0.5 after:left-0.5 after:size-3 after:rounded-full after:bg-subtle after:transition-transform
+                       peer-checked:border-accent peer-checked:bg-accent peer-checked:after:translate-x-3.5 peer-checked:after:bg-on-accent
+                       peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-accent"></span>
+        </label>
+      </div>
     </header>
     <!-- data-card is set while a card is open: the list narrows to a side pane.
-         The filter column shrinks to its summary when the panel is folded. -->
+         The filter column shrinks to its button when the panel is folded. -->
     <main id="main"
-          class="group/layout mx-auto grid max-w-[1600px] grid-cols-1
-                 wide:grid-cols-[240px_minmax(0,1fr)]
-                 wide:has-[details[data-id=panel]:not([open])]:grid-cols-[auto_minmax(0,1fr)]
-                 wide:data-card:grid-cols-[240px_minmax(300px,420px)_minmax(0,1fr)]
-                 wide:data-card:has-[details[data-id=panel]:not([open])]:grid-cols-[auto_minmax(300px,420px)_minmax(0,1fr)]">
+          class="group/layout grid grid-cols-1
+                 lg:grid-cols-[300px_minmax(0,1fr)]
+                 lg:has-[details[data-id=panel]:not([open])]:grid-cols-[auto_minmax(0,1fr)]
+                 lg:data-card:grid-cols-[300px_minmax(320px,440px)_minmax(0,1fr)]
+                 lg:data-card:has-[details[data-id=panel]:not([open])]:grid-cols-[auto_minmax(320px,440px)_minmax(0,1fr)]">
       <aside id="facets" aria-label="Filter"
-             class="min-w-0 px-4 pt-3 wide:pt-4 wide:pr-0 wide:pb-12 max-wide:group-data-card/layout:hidden"></aside>
+             class="min-w-0 border-b border-line bg-aside lg:sticky lg:top-(--bar) lg:h-[calc(100dvh-var(--bar))] lg:overflow-y-auto lg:border-r lg:border-b-0
+                    max-lg:group-data-card/layout:hidden"></aside>
       <section id="results" aria-live="polite"
-               class="min-w-0 px-4 pt-3 pb-10 wide:px-6 wide:pt-4 wide:pb-12
-                      group-data-card/layout:sticky group-data-card/layout:top-16 group-data-card/layout:h-[calc(100dvh-64px)]
+               class="min-w-0 pb-10
+                      group-data-card/layout:sticky group-data-card/layout:top-(--bar) group-data-card/layout:h-[calc(100dvh-var(--bar))]
                       group-data-card/layout:overflow-y-auto group-data-card/layout:border-r group-data-card/layout:border-line
-                      group-data-card/layout:p-4 max-wide:group-data-card/layout:hidden"></section>
-      <section id="card-view" hidden class="min-w-0 px-4 pt-3 pb-10 wide:px-6 wide:pt-4 wide:pb-12"></section>
+                      max-lg:group-data-card/layout:hidden"></section>
+      <section id="card-view" hidden class="min-w-0 px-4 py-4 pb-12 lg:px-8 lg:py-6"></section>
     </main>
     <script type="module" src="/src/main.ts"></script>
   </body>

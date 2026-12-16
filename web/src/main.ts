@@ -56,7 +56,7 @@ function authorityLinks(a: Authority | undefined): string {
   ];
   return links
     .filter(([id]) => id)
-    .map(([, label, url]) => `<a class="decoration-1 underline-offset-[0.2em] not-first:before:mx-[0.45em] not-first:before:inline-block not-first:before:text-muted not-first:before:content-['·']" href="${esc(url)}">${label}</a>`)
+    .map(([, label, url]) => `<a class="decoration-1 underline-offset-[0.2em] not-first:before:mx-[0.45em] not-first:before:inline-block not-first:before:text-subtle not-first:before:content-['·']" href="${esc(url)}">${label}</a>`)
     .join("");
 }
 
@@ -139,61 +139,72 @@ function hashFor(r: Partial<Route>): string {
 // Tailwind classes used in more than one place. Tailwind finds classes by
 // reading the source, so they are always whole strings, never pieced together.
 // group-data-card/layout: <main> has data-card while a card is open.
-const RESULTS = "grid grid-cols-[repeat(auto-fill,minmax(min(100%,460px),1fr))] gap-2 group-data-card/layout:grid-cols-none";
-const STATUS = "mt-1 mb-3 text-muted";
-const EMPTY = "my-4 py-6 text-muted";
-const NOTE = "text-note text-muted"; // small print under the card's text
-const BTN = "inline-block rounded-md border border-line bg-surface px-3 py-1.5 text-small text-ink no-underline hover:border-accent";
-const BTN_OFF = "inline-block rounded-md border border-line bg-surface px-3 py-1.5 text-small text-ink opacity-40";
+const RESULTS = "max-w-5xl divide-y divide-line border-b border-line";
+const STATUS = "m-0 border-b border-line px-4 py-3 text-sm lg:px-6"; // "33 träffar för …"
+const EMPTY = "m-0 px-4 py-8 text-subtle lg:px-6";
+const NOTE = "text-2xs text-subtle"; // small print under the card's text
+const BTN = "inline-flex min-h-8 items-center justify-center gap-1 rounded border border-line-strong bg-page px-2.5 py-1.5 text-xs font-medium text-body no-underline transition-colors hover:bg-hover hover:no-underline";
+const BTN_OFF = "inline-flex min-h-8 items-center justify-center gap-1 rounded border border-line bg-paper px-2.5 py-1.5 text-xs font-medium text-subtle";
+// links out, as rounded pills with an arrow
+const PILL = "inline-flex items-center gap-1.5 rounded-full border border-line-strong px-3 py-1 text-xs font-medium text-body no-underline transition-colors hover:bg-hover hover:no-underline";
+const EXT = `<svg class="size-3 text-subtle" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M7 1.5h3.5V5M10.5 1.5 5.5 6.5M9 7.5V10a.5.5 0 0 1-.5.5h-6.5a.5.5 0 0 1-.5-.5V3.5a.5.5 0 0 1 .5-.5H4.5"/></svg>`;
 // facet panel: the top sections, and the volume and series lists inside them
-const FACET_LIST = "px-1.5 pb-2";
-const SUB_LIST = "pt-0.5 pb-1 pl-5";
-const FACET_NOTE = "m-0 px-3 py-2.5 text-muted";
-const SUB_NOTE = "m-0 pt-0.5 pr-3 pb-1.5 pl-12 text-meta text-muted";
-const VOL_TOOLS = "mt-1 mb-0.5 ml-12 flex flex-wrap items-center gap-x-2 gap-y-1";
-const FACET_FILTER = "min-w-0 flex-[1_1_8em] rounded-xs border border-muted bg-surface px-1.5 py-1 text-meta";
+const FACET_LIST = "px-2 pb-1";
+const SUB_LIST = "pb-1 pl-6";
+const FACET_NOTE = "m-0 px-4 py-2 text-xs text-subtle";
+const SUB_NOTE = "m-0 py-1 pr-4 pl-12 text-2xs text-subtle";
+const VOL_TOOLS = "mt-1 mr-3 mb-1.5 ml-10 flex flex-wrap items-center gap-2";
+const FACET_FILTER = "form-input h-8 min-w-0 flex-[1_1_8em] rounded border-line-strong bg-page px-2 text-xs text-body focus:border-accent focus:ring-accent";
+// a chevron that turns when its <details> opens: it sits in that details' <summary>
+const CHEVRON = `<svg class="size-4 shrink-0 text-subtle transition-transform [[open]>summary>&]:rotate-180" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>`;
+const CHEVRON_SIDE = `<svg class="size-3.5 shrink-0 transition-transform [[open]>summary>&]:rotate-90" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 4 4 4-4 4"/></svg>`;
 
 function renderHome(): void {
   const total = boxes.reduce((n, b) => n + b.cards, 0);
   resultsEl.innerHTML = `
-    <div class="max-w-[760px]">
-      <h1 class="mt-2 mb-3 text-[1.6rem] leading-[1.25] font-bold">Sök i kortkatalogen över KB:s handskriftssamling</h1>
-      <p class="my-4">Katalogen består av ${total.toLocaleString("sv")} kort i ${boxes.length} lådor, digitaliserade av Kungliga biblioteket
-      och tillgängliga via IIIF. Texten på korten har tolkats automatiskt med
-      <a href="https://huggingface.co/lightonai/LightOnOCR-3-0.8B">LightOnOCR-3</a> och kan innehålla fel – kontrollera alltid mot bilden.</p>
-      <p class="my-4">Den här tjänsten är ett komplement till KB:s officiella söktjänst för katalogen,
-      <a href="${OFFICIAL}">HS nominalkatalog på kortkataloger.kb.se</a>.</p>
-    </div>
-    <h2 class="mt-7 mb-3 text-[1.1rem] font-bold">Bläddra låda för låda</h2>
-    <ol class="grid grid-cols-[repeat(auto-fill,minmax(185px,1fr))] gap-2.5">
-      ${boxes
-        .map(
-          (b) => `<li><a href="${hashFor({ box: b.box })}" class="grid grid-cols-[auto_1fr] items-baseline gap-x-2.5 gap-y-0.5 rounded-md border border-line bg-paper px-3 py-2.5 text-ink no-underline hover:border-accent">
-            <span class="row-span-2 min-w-[2ch] text-right font-mono text-[1.4rem] leading-none font-bold text-muted">${b.box}</span>
-            <span class="font-mono font-bold">${esc(b.range)}</span>
-            <span class="text-meta ${b.ocr ? "text-accent" : "text-muted"}">${b.cards} kort</span>
-          </a></li>`,
-        )
-        .join("")}
-    </ol>`;
+    <div class="px-4 py-6 lg:px-8 lg:py-8">
+      <div class="max-w-2xl">
+        <h1 class="mt-2 mb-4 font-serif text-3xl font-medium tracking-tight text-balance">Sök i kortkatalogen över KB:s handskriftssamling</h1>
+        <p class="my-3 leading-relaxed">Katalogen består av ${total.toLocaleString("sv")} kort i ${boxes.length} lådor, digitaliserade av Kungliga biblioteket
+        och tillgängliga via IIIF. Texten på korten har tolkats automatiskt med
+        <a href="https://huggingface.co/lightonai/LightOnOCR-3-0.8B">LightOnOCR-3</a> och kan innehålla fel – kontrollera alltid mot bilden.</p>
+        <p class="my-3 leading-relaxed">Den här tjänsten är ett komplement till KB:s officiella söktjänst för katalogen,
+        <a href="${OFFICIAL}">HS nominalkatalog på kortkataloger.kb.se</a>.</p>
+      </div>
+      <h2 class="mt-10 mb-4 font-serif text-xl font-medium">Bläddra låda för låda</h2>
+      <ol class="grid grid-cols-[repeat(auto-fill,minmax(200px,1fr))] gap-3">
+        ${boxes
+          .map(
+            (b) => `<li><a href="${hashFor({ box: b.box })}" class="grid grid-cols-[auto_1fr] items-baseline gap-x-3 gap-y-0.5 rounded-md border border-line bg-page px-3.5 py-3 text-body no-underline transition-colors hover:border-appbar-line hover:bg-hover hover:no-underline">
+              <span class="row-span-2 min-w-[2ch] text-right font-serif text-2xl leading-none font-medium text-brand">${b.box}</span>
+              <span class="text-sm font-medium">${esc(b.range)}</span>
+              <span class="text-2xs ${b.ocr ? "text-brand" : "text-subtle"}">${b.cards} kort</span>
+            </a></li>`,
+          )
+          .join("")}
+      </ol>
+    </div>`;
 }
 
 const setCurrent = (a: HTMLElement, on: boolean) => (on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
 
+/** One row in the list, as in Libris: where it is, the heading, then details. */
 function resultItem(c: Card, r: Route, terms: string[]): string {
   const href = hashFor({ ...r, card: c.id });
   const meta = [c.dates, ...(c.shelfmarks ?? []).map((s) => `i: ${s}`)].filter(Boolean).join(" · ");
   const desc = c.description ?? c.text ?? "";
   // Mentioned names that match the query; the description preview may cut them off.
   const named = (c.mentions ?? []).filter((n) => n.split(/[^\p{L}\p{N}]+/u).some((w) => matches(fold(w), terms)));
-  return `<li><a class="flex gap-3 rounded-md border border-line bg-surface p-2.5 text-ink no-underline hover:border-accent aria-[current=true]:border-accent aria-[current=true]:shadow-[inset_3px_0_0_var(--color-accent)]" href="${href}" data-id="${c.id}"${r.card === c.id ? ` aria-current="true"` : ""}>
-    <img class="h-auto w-[150px] flex-none self-start rounded-[3px] bg-paper max-wide:w-24 group-data-card/layout:w-24" loading="lazy" src="${thumb(c, 300)}" alt="" width="150" height="${Math.round((150 * c.height) / c.width)}" />
-    <span class="flex min-w-0 flex-col gap-0.5">
-      <span class="font-mono leading-[1.3] font-bold">${highlight(cardTitle(c), terms)}</span>
-      ${meta ? `<span class="font-mono text-small">${highlight(meta, terms)}</span>` : ""}
-      ${desc ? `<span class="line-clamp-2 text-small text-muted group-data-card/layout:hidden">${highlight(desc.slice(0, 220), terms)}</span>` : ""}
-      ${named.length ? `<span class="text-small">Nämnd: ${named.map((n) => highlight(n, terms)).join(" ; ")}</span>` : ""}
-      <span class="text-meta text-muted">${esc(boxLabel(c.box))}, kort ${c.seq}</span>
+  return `<li><a class="group/result flex gap-4 px-4 py-4 text-body no-underline transition-colors hover:bg-aside hover:no-underline lg:px-6 aria-[current=true]:bg-hover aria-[current=true]:shadow-[inset_3px_0_0_var(--color-appbar-line)]" href="${href}" data-id="${c.id}"${r.card === c.id ? ` aria-current="true"` : ""}>
+    <span class="w-32 flex-none self-start rounded-sm bg-paper p-1.5 max-lg:w-20 group-data-card/layout:w-20">
+      <img class="h-auto w-full rounded-xs" loading="lazy" src="${thumb(c, 300)}" alt="" width="150" height="${Math.round((150 * c.height) / c.width)}" />
+    </span>
+    <span class="flex min-w-0 flex-col gap-1">
+      <span class="text-2xs text-subtle">${esc(boxLabel(c.box))} · kort ${c.seq}</span>
+      <span class="leading-snug font-medium group-hover/result:underline">${highlight(cardTitle(c), terms)}</span>
+      ${meta ? `<span class="text-xs font-medium">${highlight(meta, terms)}</span>` : ""}
+      ${desc ? `<span class="line-clamp-2 text-sm text-subtle group-data-card/layout:hidden">${highlight(desc.slice(0, 220), terms)}</span>` : ""}
+      ${named.length ? `<span class="text-xs">Nämnd: ${named.map((n) => highlight(n, terms)).join(" ; ")}</span>` : ""}
     </span></a></li>`;
 }
 
@@ -202,7 +213,7 @@ const openFacets = new Set<string>(["panel", "typ", "sekel", "signum", "c"]);
 try {
   const saved = localStorage.getItem("facets-open");
   if (saved) for (const x of JSON.parse(saved) as string[]) openFacets.add(x);
-  if (localStorage.getItem("facets-closed") === "1" || matchMedia("(max-width: 860px)").matches) openFacets.delete("panel");
+  if (localStorage.getItem("facets-closed") === "1" || matchMedia("(width < 64rem)").matches) openFacets.delete("panel");
 } catch {
   /* storage unavailable: defaults */
 }
@@ -276,19 +287,27 @@ const PERSONS_SHOWN = 15;
 /** The filter panel in the left margin: one collapsible section per facet,
  * shelfmarks grouped by letter with their series, and named collections. */
 function renderFacets(r: Route, counts: Counts | null): void {
-  // the whole panel, one facet in it, or a folded list under a row
+  // the whole panel, one facet in it, or a folded list under a row; each
+  // summary gets its decoration: the panel a "Filter" button, a facet a chevron
+  // on the right, a folded list a small chevron before its label
   const look = {
     panel: [
-      "group/panel overflow-y-auto rounded-md border border-line bg-surface text-small wide:sticky wide:top-20 wide:max-h-[calc(100dvh-96px)]",
-      "cursor-pointer px-3 py-2.5 font-[650] group-open/panel:border-b group-open/panel:border-line",
+      "group/panel",
+      "flex cursor-pointer items-center gap-2 px-3 py-3 group-open/panel:border-b group-open/panel:border-line",
+      (t: string) => `<span class="inline-flex items-center gap-1.5 rounded border border-chip-line bg-chip px-2 py-1 text-xs font-medium">
+        <svg class="size-3.5" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h7M12 4.5h2M2 11.5h2M7 11.5h7"/><circle cx="10.5" cy="4.5" r="1.5"/><circle cx="5.5" cy="11.5" r="1.5"/></svg>${t}</span>`,
     ],
-    facet: ["", "cursor-pointer px-3 pt-2 pb-1 text-meta tracking-[0.05em] text-muted uppercase"],
-    sub: ["", "ml-7 cursor-pointer text-meta text-muted"],
-  };
+    facet: [
+      "border-b border-line py-1 last:border-b-0",
+      "flex cursor-pointer items-center justify-between gap-2 px-4 py-2 text-sm font-medium",
+      (t: string) => `${t}${CHEVRON}`,
+    ],
+    sub: ["", "ml-8 flex cursor-pointer items-center gap-1 py-0.5 text-2xs text-subtle hover:text-body", (t: string) => `${CHEVRON_SIDE}${t}`],
+  } as const;
   const details = (id: string, summary: string, body: string, kind: keyof typeof look, lazy = false) =>
-    `<details class="${look[kind][0]}" data-id="${id}"${openFacets.has(id) ? " open" : ""}${lazy ? ` data-lazy="1"` : ""}><summary class="${look[kind][1]}">${summary}</summary>${body}</details>`;
+    `<details class="${look[kind][0]}" data-id="${id}"${openFacets.has(id) ? " open" : ""}${lazy ? ` data-lazy="1"` : ""}><summary class="${look[kind][1]}">${look[kind][2](summary)}</summary>${body}</details>`;
   if (!counts) {
-    facetsEl.innerHTML = details("panel", "Filtrera", `<p class="${FACET_NOTE}">Laddar…</p>`, "panel");
+    facetsEl.innerHTML = details("panel", "Filter", `<p class="${FACET_NOTE}">Laddar…</p>`, "panel");
     return;
   }
   const toggle = (key: FacetKey, v: string) => {
@@ -298,7 +317,7 @@ function renderFacets(r: Route, counts: Counts | null): void {
   };
   const row = (key: FacetKey, v: string, label: string, n: number) => {
     const on = r.facets[key].includes(v);
-    return `<li><a class="group/row grid grid-cols-[14px_1fr_auto] items-center gap-2 rounded px-1.5 py-0.75 text-ink no-underline hover:bg-paper" href="${toggle(key, v)}" aria-pressed="${on}"><span class="size-3 rounded-[3px] border-[1.5px] border-muted group-aria-pressed/row:border-accent group-aria-pressed/row:bg-accent group-aria-pressed/row:shadow-[inset_0_0_0_2px_var(--color-surface)]" aria-hidden="true"></span><span class="group-aria-pressed/row:font-[650]">${label}</span><span class="text-meta text-muted tabular-nums">${n.toLocaleString("sv")}</span></a></li>`;
+    return `<li><a class="group/row flex items-start gap-2.5 rounded px-2 py-1 text-sm text-body no-underline transition-colors hover:bg-hover hover:no-underline" href="${toggle(key, v)}" aria-pressed="${on}"><span class="mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-sm border border-line-strong bg-page text-transparent group-aria-pressed/row:border-accent group-aria-pressed/row:bg-accent group-aria-pressed/row:text-on-accent" aria-hidden="true"><svg class="size-3" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2.5 6.5 2.5 2.5 4.5-6"/></svg></span><span class="min-w-0 group-aria-pressed/row:font-medium">${label}<span class="ml-1.5 text-2xs text-subtle tabular-nums">${n.toLocaleString("sv")}</span></span></a></li>`;
   };
   const list = (key: FacetKey, entries: [string, number][], sub = false) =>
     `<ul class="${sub ? SUB_LIST : FACET_LIST}">${entries.map(([v, n]) => row(key, v, esc(valueLabel(key, v)), n)).join("")}</ul>`;
@@ -350,8 +369,8 @@ function renderFacets(r: Route, counts: Counts | null): void {
         ? `<input type="search" class="${FACET_FILTER}" data-for="${id}" value="${esc(q)}" placeholder="Volym, t.ex. 12" aria-label="Sök volym i ${esc(series)}">`
         : "";
       const order = entries.length > 1
-        ? `<span class="inline-flex text-[0.75rem]" role="group" aria-label="Ordning">${(["count", "number"] as const)
-            .map((o) => `<button type="button" class="cursor-pointer border border-line px-1.5 py-px text-muted not-first:border-l-0 aria-pressed:bg-line aria-pressed:text-inherit" data-order="${o}" aria-pressed="${volumeOrder === o}">${o === "count" ? "Antal" : "Nummer"}</button>`)
+        ? `<span class="inline-flex" role="group" aria-label="Ordning">${(["count", "number"] as const)
+            .map((o) => `<button type="button" class="h-8 cursor-pointer border border-line-strong bg-page px-2 text-2xs font-medium text-subtle first:rounded-l last:rounded-r not-first:border-l-0 hover:bg-hover aria-pressed:bg-chip aria-pressed:text-body" data-order="${o}" aria-pressed="${volumeOrder === o}">${o === "count" ? "Antal" : "Nummer"}</button>`)
             .join("")}</span>`
         : "";
       return `<div class="${VOL_TOOLS}">${order}${search}</div><div data-rows>${volumeRows.get(id)!(q)}</div>`;
@@ -425,17 +444,17 @@ function renderFacets(r: Route, counts: Counts | null): void {
   ].join("");
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
   const clear = anyFacet(r)
-    ? `<a class="block px-3 pt-2" href="${hashFor({ ...r, card: null, page: 1, facets: none })}">Rensa filter</a>`
+    ? `<a class="block px-4 pt-3 pb-1 text-sm" href="${hashFor({ ...r, card: null, page: 1, facets: none })}">Rensa filter</a>`
     : "";
-  facetsEl.innerHTML = details("panel", `Filtrera${anyFacet(r) ? ` <span class="inline-block min-w-[1.4em] rounded-full bg-accent px-1.5 text-center text-meta text-accent-ink">${FACETS.reduce((n, { key }) => n + r.facets[key].length, 0)}</span>` : ""}`, clear + sections, "panel");
+  facetsEl.innerHTML = details("panel", `Filter${anyFacet(r) ? ` <span class="min-w-4.5 rounded-full bg-accent px-1.5 text-center text-2xs text-on-accent">${FACETS.reduce((n, { key }) => n + r.facets[key].length, 0)}</span>` : ""}`, clear + sections, "panel");
 }
 
 function pager(r: Route, total: number): string {
   const pages = Math.ceil(total / PAGE);
   if (pages <= 1) return "";
   const link = (p: number, label: string) =>
-    p < 1 || p > pages || p === r.page ? `<span class="text-muted opacity-50">${label}</span>` : `<a href="${hashFor({ ...r, card: null, page: p })}">${label}</a>`;
-  return `<nav class="my-5 flex items-center justify-center gap-4" aria-label="Sidor">${link(r.page - 1, "← Föregående")}<span>Sida ${r.page} av ${pages}</span>${link(r.page + 1, "Nästa →")}</nav>`;
+    p < 1 || p > pages || p === r.page ? `<span class="${BTN_OFF}">${label}</span>` : `<a class="${BTN}" href="${hashFor({ ...r, card: null, page: p })}">${label}</a>`;
+  return `<nav class="my-6 flex max-w-5xl items-center justify-center gap-3 text-xs" aria-label="Sidor">${link(r.page - 1, "← Föregående")}<span class="text-subtle">Sida ${r.page} av ${pages}</span>${link(r.page + 1, "Nästa →")}</nav>`;
 }
 
 async function cardsFor(ids: string[]): Promise<Card[]> {
@@ -526,7 +545,7 @@ async function renderCard(r: Route): Promise<void> {
     ["Titel/yrke", card.role],
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
-  const auth = card.authority ? `<dt>Auktoritet</dt><dd class="text-note">${authorityLinks(card.authority)}</dd>` : "";
+  const auth = card.authority ? `<dt>Auktoritet</dt><dd class="text-xs">${authorityLinks(card.authority)}</dd>` : "";
   const yearText = card.years?.map(([a, b]) => (a === b ? String(a) : `${a}–${b}`)).join(", ");
   const kinds = { person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt" };
   const see = card.see?.length
@@ -543,7 +562,7 @@ async function renderCard(r: Route): Promise<void> {
   const mentions = card.mentions?.length
     ? `<dt>Nämnda personer</dt><dd>${card.mentions
         .map((n) => `<a href="${hashFor({ q: n, field: "person" })}">${highlight(n, terms)}</a>`
-          + (card.mention_links?.[n] ? ` <span class="text-note">(${authorityLinks(card.mention_links[n])})</span>` : ""))
+          + (card.mention_links?.[n] ? ` <span class="text-2xs">(${authorityLinks(card.mention_links[n])})</span>` : ""))
         .join(" ; ")}</dd>`
     : "";
 
@@ -551,16 +570,16 @@ async function renderCard(r: Route): Promise<void> {
   mainEl.dataset.card = "";
   cardEl.innerHTML = `
     <div class="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2">
-      <a class="${BTN} wide:hidden" data-back href="${hashFor({ ...r, card: null })}">← Tillbaka</a>
-      <span class="text-small text-muted">${esc(boxLabel(card.box))}, kort ${card.seq} av ${cards.length}</span>
-      <span class="flex gap-2 wide:ml-auto">${nav(prev, "‹ Föregående", "prev")}${nav(next, "Nästa ›", "next")}</span>
+      <a class="${BTN} lg:hidden" data-back href="${hashFor({ ...r, card: null })}">← Tillbaka</a>
+      <span class="text-xs text-subtle">${esc(boxLabel(card.box))} · kort ${card.seq} av ${cards.length}</span>
+      <span class="flex gap-2 lg:ml-auto">${nav(prev, "‹ Föregående", "prev")}${nav(next, "Nästa ›", "next")}</span>
     </div>
-    <div class="aspect-[5/3.2] max-h-[62dvh] w-full overflow-hidden rounded-md border border-line bg-paper wide:aspect-[5/3]" id="viewer" role="img" aria-label="Bild av katalogkortet"></div>
-    <div class="max-w-[820px]">
-      <h2 class="mt-4.5 mb-2.5 font-mono text-[1.3rem] leading-[1.3] font-bold">${highlight(cardTitle(card), terms)}</h2>
+    <div class="aspect-[5/3.2] max-h-[62dvh] w-full overflow-hidden rounded-md bg-paper lg:aspect-[5/3]" id="viewer" role="img" aria-label="Bild av katalogkortet"></div>
+    <div class="max-w-3xl">
+      <h2 class="mt-6 mb-5 font-serif text-2xl leading-snug font-medium text-balance">${highlight(cardTitle(card), terms)}</h2>
       ${
         card.ocr && !card.guide
-          ? `<dl class="grid grid-cols-[max-content_1fr] gap-x-4 gap-y-1 [&>dd]:font-mono [&>dt]:text-muted">${fields
+          ? `<dl class="grid grid-cols-[max-content_1fr] gap-x-6 gap-y-2 text-sm [&>dt]:text-subtle">${fields
               .filter(([, v]) => v)
               .map(([k, v]) => `<dt>${k}</dt><dd>${highlight(v!, terms)}</dd>`
                 + (k === "Levnadsår" || (k === "Namn" && !card.dates) ? auth : ""))
@@ -569,19 +588,20 @@ async function renderCard(r: Route): Promise<void> {
       }
       ${
         card.blocks?.length
-          ? `<h3 class="mt-5 mb-1.5 text-note tracking-[0.06em] text-muted uppercase font-bold">Transkription</h3><div class="rounded-md border border-line bg-paper px-4 py-3 font-mono whitespace-pre-wrap">${card.blocks
-              .map((b, j) => `<p class="mb-2.5 rounded-[3px] px-1 py-0.5 last:mb-0 hover:bg-focus" data-i="${j}">${highlight(b[4], terms)}</p>`)
+          ? `<h3 class="mt-8 mb-2 text-sm font-medium">Transkription</h3><div class="rounded-md border border-line bg-aside px-3 py-3 font-mono text-sm whitespace-pre-wrap">${card.blocks
+              .map((b, j) => `<p class="mb-2 rounded-sm px-1.5 py-0.5 last:mb-0 hover:bg-glow" data-i="${j}">${highlight(b[4], terms)}</p>`)
               .join("")}</div>
-             <p class="my-[1em] ${NOTE}">Automatisk tolkning med ${esc(card.ocr!.model)}. Kontrollera mot bilden.</p>`
-          : `<p class="my-[1em] ${NOTE}">Kortet har inte transkriberats än.</p>`
+             <p class="my-2 ${NOTE}">Automatisk tolkning med ${esc(card.ocr!.model)}. Kontrollera mot bilden.</p>`
+          : `<p class="my-2 ${NOTE}">Kortet har inte transkriberats än.</p>`
       }
-      <p class="my-[1em] flex flex-wrap gap-x-4 gap-y-1.5 text-small">
-        ${box ? `<a href="${box.digitalt}">Visa lådan i KB Digitalt</a>` : ""}
-        ${card.kb ? `<a href="${OFFICIAL}${card.kb}/">Kortet i KB:s officiella söktjänst</a>` : `<a href="${OFFICIAL}">KB:s officiella söktjänst</a>`}
-        <a href="${card.iiif}/full/max/0/default.jpg">Bild i full storlek</a>
-        ${box ? `<a href="${box.manifest}">KB:s IIIF-manifest</a>` : ""}
-        ${card.ocr ? `<a href="${base}iiif/${nn}/manifest.json">IIIF-manifest med transkription</a>` : ""}
-        <a href="https://creativecommons.org/publicdomain/mark/1.0/deed.sv">Public Domain Mark</a>
+      <h3 class="mt-8 mb-2 text-sm font-medium">Länkar</h3>
+      <p class="m-0 flex flex-wrap gap-2">
+        ${box ? `<a class="${PILL}" href="${box.digitalt}">Visa lådan i KB Digitalt${EXT}</a>` : ""}
+        ${card.kb ? `<a class="${PILL}" href="${OFFICIAL}${card.kb}/">Kortet i KB:s officiella söktjänst${EXT}</a>` : `<a class="${PILL}" href="${OFFICIAL}">KB:s officiella söktjänst${EXT}</a>`}
+        <a class="${PILL}" href="${card.iiif}/full/max/0/default.jpg">Bild i full storlek${EXT}</a>
+        ${box ? `<a class="${PILL}" href="${box.manifest}">KB:s IIIF-manifest${EXT}</a>` : ""}
+        ${card.ocr ? `<a class="${PILL}" href="${base}iiif/${nn}/manifest.json">IIIF-manifest med transkription${EXT}</a>` : ""}
+        <a class="${PILL}" href="https://creativecommons.org/publicdomain/mark/1.0/deed.sv">Public Domain Mark${EXT}</a>
       </p>
     </div>`;
 

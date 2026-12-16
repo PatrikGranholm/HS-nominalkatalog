@@ -5,7 +5,7 @@ import type { Block, Card } from "./data";
 // while its text is hovered (data-focus). Focus wins over hit.
 const OCR_BOX =
   "rounded-xs border border-transparent transition-[background] duration-150 " +
-  "data-hit:not-data-focus:border-hit-line data-hit:not-data-focus:bg-hit data-focus:border-accent data-focus:bg-focus";
+  "data-hit:not-data-focus:border-hit-line data-hit:not-data-focus:bg-hit data-focus:border-accent data-focus:bg-glow";
 
 /** Deep-zoom viewer on KB's IIIF Image API, with OCR blocks as overlays. */
 export class CardViewer {
