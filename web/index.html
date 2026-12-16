@@ -8,16 +8,18 @@
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='7' width='26' height='18' rx='2' fill='%23f3eee2' stroke='%23333' stroke-width='2'/%3E%3Ccircle cx='16' cy='21' r='2' fill='%23333'/%3E%3Cpath d='M7 12h12M7 16h16' stroke='%23333' stroke-width='2'/%3E%3C/svg%3E" />
   </head>
   <body>
-    <header class="top">
-      <a class="brand" href="#">
-        <span class="brand-title">Handskriftssamlingens kortkatalog</span>
-        <span class="brand-sub">Kungliga biblioteket · nominalkatalog</span>
+    <header class="sticky top-0 z-10 flex flex-wrap items-center gap-x-6 gap-y-3 bg-header px-4 py-2.5 text-header-ink wide:px-6 wide:py-3">
+      <a class="flex flex-col leading-[1.2] text-inherit no-underline" href="#">
+        <span class="text-[1.05rem] font-[650]">Handskriftssamlingens kortkatalog</span>
+        <span class="text-meta opacity-70">Kungliga biblioteket · nominalkatalog</span>
       </a>
-      <form class="search" id="search-form" role="search">
-        <label class="visually-hidden" for="q">Sök i katalogkorten</label>
+      <form class="flex max-w-[1150px] flex-[1_1_420px] flex-wrap items-center gap-2 max-wide:basis-full" id="search-form" role="search">
+        <label class="sr-only" for="q">Sök i katalogkorten</label>
         <input id="q" name="q" type="search" autocomplete="off" spellcheck="false"
+               class="min-w-0 flex-[1_1_16rem] rounded-md border border-transparent bg-surface px-3 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent"
                placeholder="Sök namn, årtal, signum (t.ex. Abell, 1605, L 147:1)" />
-        <select id="field-filter" aria-label="Sök i">
+        <select id="field-filter" aria-label="Sök i"
+                class="max-w-[13rem] rounded-md border border-transparent bg-surface px-3 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent max-wide:max-w-none max-wide:flex-[1_1_100%]">
           <option value="">Allt</option>
           <option value="person">Person</option>
           <option value="plats">Plats</option>
@@ -26,23 +28,39 @@
           <option value="ovrigt">Ämne/övrigt</option>
           <option value="signum">Signum</option>
         </select>
-        <span class="year-range" role="group" aria-label="Årtal">
-          <input id="year-from" type="number" inputmode="numeric" min="100" max="2029" placeholder="År från" aria-label="År från" />
+        <span class="flex items-center gap-1 text-header-ink" role="group" aria-label="Årtal">
+          <input id="year-from" type="number" inputmode="numeric" min="100" max="2029" placeholder="År från" aria-label="År från"
+                 class="w-[5.5rem] min-w-0 flex-none rounded-md border border-transparent bg-surface px-2 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent" />
           <span aria-hidden="true">–</span>
-          <input id="year-to" type="number" inputmode="numeric" min="100" max="2029" placeholder="till" aria-label="År till" />
+          <input id="year-to" type="number" inputmode="numeric" min="100" max="2029" placeholder="till" aria-label="År till"
+                 class="w-[5.5rem] min-w-0 flex-none rounded-md border border-transparent bg-surface px-2 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent" />
         </span>
-        <label class="fuzzy-toggle" title="Hitta även stavningar som skiljer sig en eller två bokstäver, t.ex. OCR-fel">
-          <input id="fuzzy" type="checkbox" checked /> Liknande stavningar
+        <label class="flex cursor-pointer items-center gap-1.5 text-note whitespace-nowrap" title="Hitta även stavningar som skiljer sig en eller två bokstäver, t.ex. OCR-fel">
+          <input id="fuzzy" type="checkbox" checked
+                 class="m-0 size-4 flex-none p-0 accent-accent focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent" /> Liknande stavningar
         </label>
-        <select id="box-filter" aria-label="Begränsa till låda">
+        <select id="box-filter" aria-label="Begränsa till låda"
+                class="max-w-[13rem] rounded-md border border-transparent bg-surface px-3 py-2.25 text-ink focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-accent max-wide:max-w-none max-wide:flex-[1_1_100%]">
           <option value="">Alla lådor</option>
         </select>
       </form>
     </header>
-    <main class="layout" id="main">
-      <aside class="facets-aside" id="facets" aria-label="Filter"></aside>
-      <section class="results" id="results" aria-live="polite"></section>
-      <section class="card-view" id="card-view" hidden></section>
+    <!-- data-card is set while a card is open: the list narrows to a side pane.
+         The filter column shrinks to its summary when the panel is folded. -->
+    <main id="main"
+          class="group/layout mx-auto grid max-w-[1600px] grid-cols-1
+                 wide:grid-cols-[240px_minmax(0,1fr)]
+                 wide:has-[details[data-id=panel]:not([open])]:grid-cols-[auto_minmax(0,1fr)]
+                 wide:data-card:grid-cols-[240px_minmax(300px,420px)_minmax(0,1fr)]
+                 wide:data-card:has-[details[data-id=panel]:not([open])]:grid-cols-[auto_minmax(300px,420px)_minmax(0,1fr)]">
+      <aside id="facets" aria-label="Filter"
+             class="min-w-0 px-4 pt-3 wide:pt-4 wide:pr-0 wide:pb-12 max-wide:group-data-card/layout:hidden"></aside>
+      <section id="results" aria-live="polite"
+               class="min-w-0 px-4 pt-3 pb-10 wide:px-6 wide:pt-4 wide:pb-12
+                      group-data-card/layout:sticky group-data-card/layout:top-16 group-data-card/layout:h-[calc(100dvh-64px)]
+                      group-data-card/layout:overflow-y-auto group-data-card/layout:border-r group-data-card/layout:border-line
+                      group-data-card/layout:p-4 max-wide:group-data-card/layout:hidden"></section>
+      <section id="card-view" hidden class="min-w-0 px-4 pt-3 pb-10 wide:px-6 wide:pt-4 wide:pb-12"></section>
     </main>
     <script type="module" src="/src/main.ts"></script>
   </body>

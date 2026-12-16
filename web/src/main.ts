@@ -56,7 +56,7 @@ function authorityLinks(a: Authority | undefined): string {
   ];
   return links
     .filter(([id]) => id)
-    .map(([, label, url]) => `<a class="auth-link" href="${esc(url)}">${label}</a>`)
+    .map(([, label, url]) => `<a class="decoration-1 underline-offset-[0.2em] not-first:before:mx-[0.45em] not-first:before:inline-block not-first:before:text-muted not-first:before:content-['·']" href="${esc(url)}">${label}</a>`)
     .join("");
 }
 
@@ -136,30 +136,49 @@ function hashFor(r: Partial<Route>): string {
 
 // ---------- views ----------
 
+// Tailwind classes used in more than one place. Tailwind finds classes by
+// reading the source, so they are always whole strings, never pieced together.
+// group-data-card/layout: <main> has data-card while a card is open.
+const RESULTS = "grid grid-cols-[repeat(auto-fill,minmax(min(100%,460px),1fr))] gap-2 group-data-card/layout:grid-cols-none";
+const STATUS = "mt-1 mb-3 text-muted";
+const EMPTY = "my-4 py-6 text-muted";
+const NOTE = "text-note text-muted"; // small print under the card's text
+const BTN = "inline-block rounded-md border border-line bg-surface px-3 py-1.5 text-small text-ink no-underline hover:border-accent";
+const BTN_OFF = "inline-block rounded-md border border-line bg-surface px-3 py-1.5 text-small text-ink opacity-40";
+// facet panel: the top sections, and the volume and series lists inside them
+const FACET_LIST = "px-1.5 pb-2";
+const SUB_LIST = "pt-0.5 pb-1 pl-5";
+const FACET_NOTE = "m-0 px-3 py-2.5 text-muted";
+const SUB_NOTE = "m-0 pt-0.5 pr-3 pb-1.5 pl-12 text-meta text-muted";
+const VOL_TOOLS = "mt-1 mb-0.5 ml-12 flex flex-wrap items-center gap-x-2 gap-y-1";
+const FACET_FILTER = "min-w-0 flex-[1_1_8em] rounded-xs border border-muted bg-surface px-1.5 py-1 text-meta";
+
 function renderHome(): void {
   const total = boxes.reduce((n, b) => n + b.cards, 0);
   resultsEl.innerHTML = `
-    <div class="intro">
-      <h1>Sök i kortkatalogen över KB:s handskriftssamling</h1>
-      <p>Katalogen består av ${total.toLocaleString("sv")} kort i ${boxes.length} lådor, digitaliserade av Kungliga biblioteket
+    <div class="max-w-[760px]">
+      <h1 class="mt-2 mb-3 text-[1.6rem] leading-[1.25] font-bold">Sök i kortkatalogen över KB:s handskriftssamling</h1>
+      <p class="my-4">Katalogen består av ${total.toLocaleString("sv")} kort i ${boxes.length} lådor, digitaliserade av Kungliga biblioteket
       och tillgängliga via IIIF. Texten på korten har tolkats automatiskt med
       <a href="https://huggingface.co/lightonai/LightOnOCR-3-0.8B">LightOnOCR-3</a> och kan innehålla fel – kontrollera alltid mot bilden.</p>
-      <p>Den här tjänsten är ett komplement till KB:s officiella söktjänst för katalogen,
+      <p class="my-4">Den här tjänsten är ett komplement till KB:s officiella söktjänst för katalogen,
       <a href="${OFFICIAL}">HS nominalkatalog på kortkataloger.kb.se</a>.</p>
     </div>
-    <h2 class="section-title">Bläddra låda för låda</h2>
-    <ol class="box-grid">
+    <h2 class="mt-7 mb-3 text-[1.1rem] font-bold">Bläddra låda för låda</h2>
+    <ol class="grid grid-cols-[repeat(auto-fill,minmax(185px,1fr))] gap-2.5">
       ${boxes
         .map(
-          (b) => `<li><a href="${hashFor({ box: b.box })}" class="box-tile${b.ocr ? " has-ocr" : ""}">
-            <span class="box-no">${b.box}</span>
-            <span class="box-range">${esc(b.range)}</span>
-            <span class="box-meta">${b.cards} kort</span>
+          (b) => `<li><a href="${hashFor({ box: b.box })}" class="grid grid-cols-[auto_1fr] items-baseline gap-x-2.5 gap-y-0.5 rounded-md border border-line bg-paper px-3 py-2.5 text-ink no-underline hover:border-accent">
+            <span class="row-span-2 min-w-[2ch] text-right font-mono text-[1.4rem] leading-none font-bold text-muted">${b.box}</span>
+            <span class="font-mono font-bold">${esc(b.range)}</span>
+            <span class="text-meta ${b.ocr ? "text-accent" : "text-muted"}">${b.cards} kort</span>
           </a></li>`,
         )
         .join("")}
     </ol>`;
 }
+
+const setCurrent = (a: HTMLElement, on: boolean) => (on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
 
 function resultItem(c: Card, r: Route, terms: string[]): string {
   const href = hashFor({ ...r, card: c.id });
@@ -167,14 +186,14 @@ function resultItem(c: Card, r: Route, terms: string[]): string {
   const desc = c.description ?? c.text ?? "";
   // Mentioned names that match the query; the description preview may cut them off.
   const named = (c.mentions ?? []).filter((n) => n.split(/[^\p{L}\p{N}]+/u).some((w) => matches(fold(w), terms)));
-  return `<li><a class="result${r.card === c.id ? " current" : ""}" href="${href}" data-id="${c.id}">
-    <img loading="lazy" src="${thumb(c, 300)}" alt="" width="150" height="${Math.round((150 * c.height) / c.width)}" />
-    <span class="result-body">
-      <span class="result-heading">${highlight(cardTitle(c), terms)}</span>
-      ${meta ? `<span class="result-meta">${highlight(meta, terms)}</span>` : ""}
-      ${desc ? `<span class="result-desc">${highlight(desc.slice(0, 220), terms)}</span>` : ""}
-      ${named.length ? `<span class="result-named">Nämnd: ${named.map((n) => highlight(n, terms)).join(" ; ")}</span>` : ""}
-      <span class="result-loc">${esc(boxLabel(c.box))}, kort ${c.seq}</span>
+  return `<li><a class="flex gap-3 rounded-md border border-line bg-surface p-2.5 text-ink no-underline hover:border-accent aria-[current=true]:border-accent aria-[current=true]:shadow-[inset_3px_0_0_var(--color-accent)]" href="${href}" data-id="${c.id}"${r.card === c.id ? ` aria-current="true"` : ""}>
+    <img class="h-auto w-[150px] flex-none self-start rounded-[3px] bg-paper max-wide:w-24 group-data-card/layout:w-24" loading="lazy" src="${thumb(c, 300)}" alt="" width="150" height="${Math.round((150 * c.height) / c.width)}" />
+    <span class="flex min-w-0 flex-col gap-0.5">
+      <span class="font-mono leading-[1.3] font-bold">${highlight(cardTitle(c), terms)}</span>
+      ${meta ? `<span class="font-mono text-small">${highlight(meta, terms)}</span>` : ""}
+      ${desc ? `<span class="line-clamp-2 text-small text-muted group-data-card/layout:hidden">${highlight(desc.slice(0, 220), terms)}</span>` : ""}
+      ${named.length ? `<span class="text-small">Nämnd: ${named.map((n) => highlight(n, terms)).join(" ; ")}</span>` : ""}
+      <span class="text-meta text-muted">${esc(boxLabel(c.box))}, kort ${c.seq}</span>
     </span></a></li>`;
 }
 
@@ -228,7 +247,7 @@ facetsEl.addEventListener(
 );
 const redrawVolumes = (d: HTMLElement) => {
   const id = d.dataset.id!;
-  const rows = d.querySelector(".vol-rows");
+  const rows = d.querySelector("[data-rows]");
   if (rows) rows.innerHTML = volumeRows.get(id)?.(volumeQuery.get(id) ?? "") ?? "";
   for (const b of d.querySelectorAll<HTMLElement>("[data-order]")) b.setAttribute("aria-pressed", String(b.dataset.order === volumeOrder));
 };
@@ -257,10 +276,19 @@ const PERSONS_SHOWN = 15;
 /** The filter panel in the left margin: one collapsible section per facet,
  * shelfmarks grouped by letter with their series, and named collections. */
 function renderFacets(r: Route, counts: Counts | null): void {
-  const details = (id: string, summary: string, body: string, cls = "", lazy = false) =>
-    `<details class="${cls}" data-id="${id}"${openFacets.has(id) ? " open" : ""}${lazy ? ` data-lazy="1"` : ""}><summary>${summary}</summary>${body}</details>`;
+  // the whole panel, one facet in it, or a folded list under a row
+  const look = {
+    panel: [
+      "group/panel overflow-y-auto rounded-md border border-line bg-surface text-small wide:sticky wide:top-20 wide:max-h-[calc(100dvh-96px)]",
+      "cursor-pointer px-3 py-2.5 font-[650] group-open/panel:border-b group-open/panel:border-line",
+    ],
+    facet: ["", "cursor-pointer px-3 pt-2 pb-1 text-meta tracking-[0.05em] text-muted uppercase"],
+    sub: ["", "ml-7 cursor-pointer text-meta text-muted"],
+  };
+  const details = (id: string, summary: string, body: string, kind: keyof typeof look, lazy = false) =>
+    `<details class="${look[kind][0]}" data-id="${id}"${openFacets.has(id) ? " open" : ""}${lazy ? ` data-lazy="1"` : ""}><summary class="${look[kind][1]}">${summary}</summary>${body}</details>`;
   if (!counts) {
-    facetsEl.innerHTML = details("panel", "Filtrera", `<p class="facet-note">Laddar…</p>`, "facet-panel");
+    facetsEl.innerHTML = details("panel", "Filtrera", `<p class="${FACET_NOTE}">Laddar…</p>`, "panel");
     return;
   }
   const toggle = (key: FacetKey, v: string) => {
@@ -270,10 +298,10 @@ function renderFacets(r: Route, counts: Counts | null): void {
   };
   const row = (key: FacetKey, v: string, label: string, n: number) => {
     const on = r.facets[key].includes(v);
-    return `<li><a class="facet-row${on ? " on" : ""}" href="${toggle(key, v)}" aria-pressed="${on}"><span class="box" aria-hidden="true"></span><span class="lbl">${label}</span><span class="n">${n.toLocaleString("sv")}</span></a></li>`;
+    return `<li><a class="group/row grid grid-cols-[14px_1fr_auto] items-center gap-2 rounded px-1.5 py-0.75 text-ink no-underline hover:bg-paper" href="${toggle(key, v)}" aria-pressed="${on}"><span class="size-3 rounded-[3px] border-[1.5px] border-muted group-aria-pressed/row:border-accent group-aria-pressed/row:bg-accent group-aria-pressed/row:shadow-[inset_0_0_0_2px_var(--color-surface)]" aria-hidden="true"></span><span class="group-aria-pressed/row:font-[650]">${label}</span><span class="text-meta text-muted tabular-nums">${n.toLocaleString("sv")}</span></a></li>`;
   };
-  const list = (key: FacetKey, entries: [string, number][]) =>
-    `<ul>${entries.map(([v, n]) => row(key, v, esc(valueLabel(key, v)), n)).join("")}</ul>`;
+  const list = (key: FacetKey, entries: [string, number][], sub = false) =>
+    `<ul class="${sub ? SUB_LIST : FACET_LIST}">${entries.map(([v, n]) => row(key, v, esc(valueLabel(key, v)), n)).join("")}</ul>`;
   const byCount = (m: Map<string, number>, keep: (v: string) => boolean = () => true) =>
     [...m].filter(([v]) => keep(v)).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "sv"));
 
@@ -313,24 +341,24 @@ function renderFacets(r: Route, counts: Counts | null): void {
       const shown = found.slice(0, VOLUMES_SHOWN);
       shown.push(...found.slice(VOLUMES_SHOWN).filter(([v]) => r.facets.signum.includes(v)));
       const more = found.length - shown.length;
-      if (!found.length) return `<p class="facet-note">Ingen volym ${esc(series)} ${esc(q)}</p>`;
-      return list("signum", shown) + (more ? `<p class="facet-note">${more.toLocaleString("sv")} till – sök på nummer</p>` : "");
+      if (!found.length) return `<p class="${SUB_NOTE}">Ingen volym ${esc(series)} ${esc(q)}</p>`;
+      return list("signum", shown, true) + (more ? `<p class="${SUB_NOTE}">${more.toLocaleString("sv")} till – sök på nummer</p>` : "");
     });
     lazyBodies.set(id, () => {
       const q = volumeQuery.get(id) ?? "";
       const search = entries.length > VOLUMES_SHOWN
-        ? `<input type="search" class="facet-filter" data-for="${id}" value="${esc(q)}" placeholder="Volym, t.ex. 12" aria-label="Sök volym i ${esc(series)}">`
+        ? `<input type="search" class="${FACET_FILTER}" data-for="${id}" value="${esc(q)}" placeholder="Volym, t.ex. 12" aria-label="Sök volym i ${esc(series)}">`
         : "";
       const order = entries.length > 1
-        ? `<span class="vol-order" role="group" aria-label="Ordning">${(["count", "number"] as const)
-            .map((o) => `<button type="button" data-order="${o}" aria-pressed="${volumeOrder === o}">${o === "count" ? "Antal" : "Nummer"}</button>`)
+        ? `<span class="inline-flex text-[0.75rem]" role="group" aria-label="Ordning">${(["count", "number"] as const)
+            .map((o) => `<button type="button" class="cursor-pointer border border-line px-1.5 py-px text-muted not-first:border-l-0 aria-pressed:bg-line aria-pressed:text-inherit" data-order="${o}" aria-pressed="${volumeOrder === o}">${o === "count" ? "Antal" : "Nummer"}</button>`)
             .join("")}</span>`
         : "";
-      return `<div class="vol-tools">${order}${search}</div><div class="vol-rows">${volumeRows.get(id)!(q)}</div>`;
+      return `<div class="${VOL_TOOLS}">${order}${search}</div><div data-rows>${volumeRows.get(id)!(q)}</div>`;
     });
     const open = openFacets.has(id);
     const label = `${entries.length.toLocaleString("sv")} ${entries.length === 1 ? "volym" : "volymer"}`;
-    return details(id, label, open ? lazyBodies.get(id)!() : "", "facet-sub", !open);
+    return details(id, label, open ? lazyBodies.get(id)!() : "", "sub", !open);
   };
   const withVolumes = (v: string, label: string, n: number, more = "") =>
     row("signum", v, label, n).replace("</li>", `${volumes(v.slice(2))}${more}</li>`);
@@ -347,7 +375,7 @@ function renderFacets(r: Route, counts: Counts | null): void {
       const series = byCount(sig, (v) => v.startsWith(`s:${letter}`) && v !== `s:${letter}`);
       const label = `<b>${esc(letter)}</b>${CLASS_LABELS[letter] ? ` ${esc(CLASS_LABELS[letter])}` : ""}`;
       const sub = series.length
-        ? details(`k${letter}`, `${series.length} ${series.length === 1 ? "serie" : "serier"}`, `<ul>${series.map(([v, m]) => withVolumes(v, esc(valueLabel("signum", v)), m)).join("")}</ul>`, "facet-sub")
+        ? details(`k${letter}`, `${series.length} ${series.length === 1 ? "serie" : "serier"}`, `<ul class="${SUB_LIST}">${series.map(([v, m]) => withVolumes(v, esc(valueLabel("signum", v)), m)).join("")}</ul>`, "sub")
         : "";
       // volumes of the series that is just the letter ("D 944") sit on the letter
       return withVolumes(k, label, n, sub);
@@ -358,7 +386,7 @@ function renderFacets(r: Route, counts: Counts | null): void {
   const collectionList =
     list("signum", [...collections.slice(0, 15), ...chosenOutside]) +
     (collections.length > 15
-      ? details("c-more", `${collections.length - 15} till`, list("signum", collections.slice(15).filter(([v]) => !chosenOutside.some(([c]) => c === v))), "facet-sub")
+      ? details("c-more", `${collections.length - 15} till`, list("signum", collections.slice(15).filter(([v]) => !chosenOutside.some(([c]) => c === v)), true), "sub")
       : "");
 
   // persons: the most frequent, and the rest by searching; built when opened
@@ -374,15 +402,15 @@ function renderFacets(r: Route, counts: Counts | null): void {
     const shown = found.slice(0, PERSONS_SHOWN);
     shown.push(...found.slice(PERSONS_SHOWN).filter(([v]) => r.facets.person.includes(v)));
     const more = found.length - shown.length;
-    if (!found.length) return `<p class="facet-note">Ingen person ${esc(q)}</p>`;
-    return list("person", shown) + (more ? `<p class="facet-note">${more.toLocaleString("sv")} till – sök på namn</p>` : "");
+    if (!found.length) return `<p class="${FACET_NOTE}">Ingen person ${esc(q)}</p>`;
+    return list("person", shown) + (more ? `<p class="${FACET_NOTE}">${more.toLocaleString("sv")} till – sök på namn</p>` : "");
   });
   lazyBodies.set("person", () => {
     const q = volumeQuery.get("person") ?? "";
     const search = persons.length > PERSONS_SHOWN
-      ? `<div class="vol-tools"><input type="search" class="facet-filter" data-for="person" value="${esc(q)}" placeholder="Namn, t.ex. Strindberg" aria-label="Sök person"></div>`
+      ? `<div class="${VOL_TOOLS}"><input type="search" class="${FACET_FILTER}" data-for="person" value="${esc(q)}" placeholder="Namn, t.ex. Strindberg" aria-label="Sök person"></div>`
       : "";
-    return `${search}<div class="vol-rows">${volumeRows.get("person")!(q)}</div>`;
+    return `${search}<div data-rows>${volumeRows.get("person")!(q)}</div>`;
   });
   // open when a person is chosen, so the choice shows
   if (r.facets.person.length) openFacets.add("person");
@@ -391,23 +419,23 @@ function renderFacets(r: Route, counts: Counts | null): void {
   const sections = [
     typ.length ? details("typ", "Rubriktyp", list("typ", typ), "facet") : "",
     sekel.length ? details("sekel", "Århundrade", list("sekel", sekel), "facet") : "",
-    letters.length ? details("signum", "Signum", `<ul class="letters">${letterRows}</ul>`, "facet") : "",
+    letters.length ? details("signum", "Signum", `<ul class="${FACET_LIST}">${letterRows}</ul>`, "facet") : "",
     collections.length ? details("c", "Samlingar", collectionList, "facet") : "",
     persons.length ? details("person", "Person", personOpen ? lazyBodies.get("person")!() : "", "facet", !personOpen) : "",
   ].join("");
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
   const clear = anyFacet(r)
-    ? `<a class="facet-clear" href="${hashFor({ ...r, card: null, page: 1, facets: none })}">Rensa filter</a>`
+    ? `<a class="block px-3 pt-2" href="${hashFor({ ...r, card: null, page: 1, facets: none })}">Rensa filter</a>`
     : "";
-  facetsEl.innerHTML = details("panel", `Filtrera${anyFacet(r) ? ` <span class="facet-count">${FACETS.reduce((n, { key }) => n + r.facets[key].length, 0)}</span>` : ""}`, clear + sections, "facet-panel");
+  facetsEl.innerHTML = details("panel", `Filtrera${anyFacet(r) ? ` <span class="inline-block min-w-[1.4em] rounded-full bg-accent px-1.5 text-center text-meta text-accent-ink">${FACETS.reduce((n, { key }) => n + r.facets[key].length, 0)}</span>` : ""}`, clear + sections, "panel");
 }
 
 function pager(r: Route, total: number): string {
   const pages = Math.ceil(total / PAGE);
   if (pages <= 1) return "";
   const link = (p: number, label: string) =>
-    p < 1 || p > pages || p === r.page ? `<span class="disabled">${label}</span>` : `<a href="${hashFor({ ...r, card: null, page: p })}">${label}</a>`;
-  return `<nav class="pager" aria-label="Sidor">${link(r.page - 1, "← Föregående")}<span>Sida ${r.page} av ${pages}</span>${link(r.page + 1, "Nästa →")}</nav>`;
+    p < 1 || p > pages || p === r.page ? `<span class="text-muted opacity-50">${label}</span>` : `<a href="${hashFor({ ...r, card: null, page: p })}">${label}</a>`;
+  return `<nav class="my-5 flex items-center justify-center gap-4" aria-label="Sidor">${link(r.page - 1, "← Föregående")}<span>Sida ${r.page} av ${pages}</span>${link(r.page + 1, "Nästa →")}</nav>`;
 }
 
 async function cardsFor(ids: string[]): Promise<Card[]> {
@@ -421,8 +449,8 @@ let renderedList = "";
 async function renderList(r: Route): Promise<void> {
   const key = JSON.stringify([r.q, r.field, r.exact, r.from, r.to, r.facets, r.box, r.page]);
   if (key === renderedList) {
-    for (const a of resultsEl.querySelectorAll<HTMLAnchorElement>("a.result")) {
-      a.classList.toggle("current", a.dataset.id === r.card);
+    for (const a of resultsEl.querySelectorAll<HTMLAnchorElement>("a[data-id]")) {
+      setCurrent(a, a.dataset.id === r.card);
       a.href = hashFor({ ...r, card: a.dataset.id! });
     }
     return;
@@ -443,7 +471,7 @@ async function renderList(r: Route): Promise<void> {
 
   if (r.q || r.from || r.to || anyFacet(r)) {
     if (!faceted) {
-      resultsEl.innerHTML = `<p class="status">Laddar sökindex…</p>`;
+      resultsEl.innerHTML = `<p class="${STATUS}">Laddar sökindex…</p>`;
       return;
     }
     const hits = faceted.ids.map((id) => ({ id }));
@@ -451,8 +479,8 @@ async function renderList(r: Route): Promise<void> {
     const cards = await cardsFor(slice);
     if (renderedList !== key) return;
     resultsEl.innerHTML = `
-      <p class="status">${hits.length.toLocaleString("sv")} ${r.q ? `träffar för <strong>${esc(r.q)}</strong>` : "kort"}${yearLabel(r)}${r.field && r.q ? ` i ${FIELDS[r.field].label.toLowerCase()}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
-      ${hits.length ? `<ol class="result-list">${cards.map((c) => resultItem(c, r, terms)).join("")}</ol>` : `<p class="empty">Inga träffar. Prova en kortare sökning eller kontrollera stavningen – OCR-texten kan avvika från kortet.</p>`}
+      <p class="${STATUS}">${hits.length.toLocaleString("sv")} ${r.q ? `träffar för <strong>${esc(r.q)}</strong>` : "kort"}${yearLabel(r)}${r.field && r.q ? ` i ${FIELDS[r.field].label.toLowerCase()}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
+      ${hits.length ? `<ol class="${RESULTS}">${cards.map((c) => resultItem(c, r, terms)).join("")}</ol>` : `<p class="${EMPTY}">Inga träffar. Prova en kortare sökning eller kontrollera stavningen – OCR-texten kan avvika från kortet.</p>`}
       ${pager(r, hits.length)}`;
   } else if (r.box) {
     const all = await loadBox(r.box);
@@ -460,9 +488,9 @@ async function renderList(r: Route): Promise<void> {
     const b = boxes.find((x) => x.box === r.box);
     const slice = all.slice((r.page - 1) * PAGE, r.page * PAGE);
     resultsEl.innerHTML = `
-      <p class="status"><a href="#">Alla lådor</a> › <strong>${esc(boxLabel(r.box))}</strong> · ${all.length} kort
+      <p class="${STATUS}"><a href="#">Alla lådor</a> › <strong>${esc(boxLabel(r.box))}</strong> · ${all.length} kort
       ${b ? ` · <a href="${b.digitalt}">KB Digitalt</a> · <a href="${b.manifest}">IIIF-manifest</a>` : ""}</p>
-      <ol class="result-list">${slice.map((c) => resultItem(c, r, terms)).join("")}</ol>
+      <ol class="${RESULTS}">${slice.map((c) => resultItem(c, r, terms)).join("")}</ol>
       ${pager(r, all.length)}`;
   } else {
     renderHome();
@@ -472,13 +500,13 @@ async function renderList(r: Route): Promise<void> {
 async function renderCard(r: Route): Promise<void> {
   if (!r.card) {
     cardEl.hidden = true;
-    mainEl.classList.remove("has-card");
+    delete mainEl.dataset.card;
     return;
   }
   const found = await loadCard(r.card);
   if (!found) {
     cardEl.hidden = false;
-    cardEl.innerHTML = `<p class="empty">Kortet ${esc(r.card)} finns inte.</p>`;
+    cardEl.innerHTML = `<p class="${EMPTY}">Kortet ${esc(r.card)} finns inte.</p>`;
     return;
   }
   const { card, cards } = found;
@@ -490,7 +518,7 @@ async function renderCard(r: Route): Promise<void> {
   const nn = String(card.box).padStart(2, "0");
   const base = import.meta.env.BASE_URL;
   const nav = (c: Card | undefined, label: string, rel: string) =>
-    c ? `<a class="btn" rel="${rel}" href="${hashFor({ ...r, card: c.id })}">${label}</a>` : `<span class="btn disabled">${label}</span>`;
+    c ? `<a class="${BTN}" rel="${rel}" href="${hashFor({ ...r, card: c.id })}">${label}</a>` : `<span class="${BTN_OFF}">${label}</span>`;
 
   const fields: [string, string | null | undefined][] = [
     ["Namn", [card.surname, card.forenames].filter(Boolean).join(", ") || null],
@@ -498,7 +526,7 @@ async function renderCard(r: Route): Promise<void> {
     ["Titel/yrke", card.role],
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
-  const auth = card.authority ? `<dt>Auktoritet</dt><dd class="auth-links">${authorityLinks(card.authority)}</dd>` : "";
+  const auth = card.authority ? `<dt>Auktoritet</dt><dd class="text-note">${authorityLinks(card.authority)}</dd>` : "";
   const yearText = card.years?.map(([a, b]) => (a === b ? String(a) : `${a}–${b}`)).join(", ");
   const kinds = { person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt" };
   const see = card.see?.length
@@ -515,39 +543,39 @@ async function renderCard(r: Route): Promise<void> {
   const mentions = card.mentions?.length
     ? `<dt>Nämnda personer</dt><dd>${card.mentions
         .map((n) => `<a href="${hashFor({ q: n, field: "person" })}">${highlight(n, terms)}</a>`
-          + (card.mention_links?.[n] ? ` <span class="auth-links">(${authorityLinks(card.mention_links[n])})</span>` : ""))
+          + (card.mention_links?.[n] ? ` <span class="text-note">(${authorityLinks(card.mention_links[n])})</span>` : ""))
         .join(" ; ")}</dd>`
     : "";
 
   cardEl.hidden = false;
-  mainEl.classList.add("has-card");
+  mainEl.dataset.card = "";
   cardEl.innerHTML = `
-    <div class="card-toolbar">
-      <a class="btn back" href="${hashFor({ ...r, card: null })}">← Tillbaka</a>
-      <span class="card-loc">${esc(boxLabel(card.box))}, kort ${card.seq} av ${cards.length}</span>
-      <span class="card-nav">${nav(prev, "‹ Föregående", "prev")}${nav(next, "Nästa ›", "next")}</span>
+    <div class="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+      <a class="${BTN} wide:hidden" data-back href="${hashFor({ ...r, card: null })}">← Tillbaka</a>
+      <span class="text-small text-muted">${esc(boxLabel(card.box))}, kort ${card.seq} av ${cards.length}</span>
+      <span class="flex gap-2 wide:ml-auto">${nav(prev, "‹ Föregående", "prev")}${nav(next, "Nästa ›", "next")}</span>
     </div>
-    <div class="viewer" id="viewer" role="img" aria-label="Bild av katalogkortet"></div>
-    <div class="card-text">
-      <h2>${highlight(cardTitle(card), terms)}</h2>
+    <div class="aspect-[5/3.2] max-h-[62dvh] w-full overflow-hidden rounded-md border border-line bg-paper wide:aspect-[5/3]" id="viewer" role="img" aria-label="Bild av katalogkortet"></div>
+    <div class="max-w-[820px]">
+      <h2 class="mt-4.5 mb-2.5 font-mono text-[1.3rem] leading-[1.3] font-bold">${highlight(cardTitle(card), terms)}</h2>
       ${
         card.ocr && !card.guide
-          ? `<dl class="fields">${fields
+          ? `<dl class="grid grid-cols-[max-content_1fr] gap-x-4 gap-y-1 [&>dd]:font-mono [&>dt]:text-muted">${fields
               .filter(([, v]) => v)
               .map(([k, v]) => `<dt>${k}</dt><dd>${highlight(v!, terms)}</dd>`
                 + (k === "Levnadsår" || (k === "Namn" && !card.dates) ? auth : ""))
-              .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="years-note">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
+              .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="${NOTE}">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""
       }
       ${
         card.blocks?.length
-          ? `<h3>Transkription</h3><div class="transcript">${card.blocks
-              .map((b, j) => `<p data-i="${j}">${highlight(b[4], terms)}</p>`)
+          ? `<h3 class="mt-5 mb-1.5 text-note tracking-[0.06em] text-muted uppercase font-bold">Transkription</h3><div class="rounded-md border border-line bg-paper px-4 py-3 font-mono whitespace-pre-wrap">${card.blocks
+              .map((b, j) => `<p class="mb-2.5 rounded-[3px] px-1 py-0.5 last:mb-0 hover:bg-focus" data-i="${j}">${highlight(b[4], terms)}</p>`)
               .join("")}</div>
-             <p class="ocr-note">Automatisk tolkning med ${esc(card.ocr!.model)}. Kontrollera mot bilden.</p>`
-          : `<p class="ocr-note">Kortet har inte transkriberats än.</p>`
+             <p class="my-[1em] ${NOTE}">Automatisk tolkning med ${esc(card.ocr!.model)}. Kontrollera mot bilden.</p>`
+          : `<p class="my-[1em] ${NOTE}">Kortet har inte transkriberats än.</p>`
       }
-      <p class="links">
+      <p class="my-[1em] flex flex-wrap gap-x-4 gap-y-1.5 text-small">
         ${box ? `<a href="${box.digitalt}">Visa lådan i KB Digitalt</a>` : ""}
         ${card.kb ? `<a href="${OFFICIAL}${card.kb}/">Kortet i KB:s officiella söktjänst</a>` : `<a href="${OFFICIAL}">KB:s officiella söktjänst</a>`}
         <a href="${card.iiif}/full/max/0/default.jpg">Bild i full storlek</a>
@@ -560,11 +588,11 @@ async function renderCard(r: Route): Promise<void> {
   viewer?.destroy();
   viewer = new CardViewer(cardEl.querySelector<HTMLElement>("#viewer")!);
   viewer.show(card, blockHits(card, terms));
-  for (const p of cardEl.querySelectorAll<HTMLElement>(".transcript p")) {
+  for (const p of cardEl.querySelectorAll<HTMLElement>("p[data-i]")) {
     p.addEventListener("mouseenter", () => viewer?.focus(Number(p.dataset.i)));
     p.addEventListener("mouseleave", () => viewer?.focus(null));
   }
-  resultsEl.querySelector(".current")?.scrollIntoView({ block: "nearest" });
+  resultsEl.querySelector("[aria-current]")?.scrollIntoView({ block: "nearest" });
 }
 
 async function route(): Promise<void> {
@@ -627,7 +655,7 @@ document.addEventListener("keydown", (e) => {
   if (!parseHash().card || e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement) return;
   const rel = e.key === "ArrowLeft" ? "prev" : e.key === "ArrowRight" ? "next" : null;
   if (rel) cardEl.querySelector<HTMLAnchorElement>(`a[rel=${rel}]`)?.click();
-  if (e.key === "Escape") cardEl.querySelector<HTMLAnchorElement>("a.back")?.click();
+  if (e.key === "Escape") cardEl.querySelector<HTMLAnchorElement>("a[data-back]")?.click();
 });
 
 // ---------- start ----------
@@ -636,7 +664,7 @@ document.addEventListener("keydown", (e) => {
   try {
     boxes = await loadBoxes();
   } catch (e) {
-    resultsEl.innerHTML = `<p class="empty">Kunde inte ladda katalogdata (${esc(String(e))}).</p>`;
+    resultsEl.innerHTML = `<p class="${EMPTY}">Kunde inte ladda katalogdata (${esc(String(e))}).</p>`;
     return;
   }
   boxSelect.insertAdjacentHTML(
