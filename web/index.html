@@ -23,18 +23,25 @@
             <span class="text-2xs text-subtle">Kungliga biblioteket · nominalkatalog</span>
           </span>
         </a>
-        <form id="search-form" role="search" class="flex min-w-0 flex-1 basis-full lg:max-w-4xl lg:basis-auto">
+        <form id="search-form" role="search" class="relative flex min-w-0 flex-1 basis-full lg:max-w-4xl lg:basis-auto">
           <label class="sr-only" for="q">Sök i katalogkorten</label>
           <div class="flex w-full overflow-hidden rounded-md border border-appbar-line bg-page focus-within:outline-2 focus-within:outline-offset-1 focus-within:outline-accent">
-            <input id="q" name="q" type="search" autocomplete="off" spellcheck="false"
-                   class="form-input min-w-0 flex-1 border-0 bg-transparent px-4 py-2.5 text-body focus:ring-0"
-                   placeholder="Sök namn, årtal, signum (t.ex. Abell, 1605, L 147:1)" />
+            <!-- the chosen filters as pills, then the text; see qualifiers.ts -->
+            <div class="flex min-w-0 flex-1 flex-wrap items-center gap-1.5 py-1 pl-1.5 has-[[data-pill]]:pl-2">
+              <span id="pills" class="contents"></span>
+              <input id="q" name="q" type="search" autocomplete="off" spellcheck="false"
+                     role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="suggestions"
+                     class="form-input min-w-40 flex-1 border-0 bg-transparent px-2.5 py-1.5 text-body focus:ring-0"
+                     placeholder="Sök namn, årtal, signum (t.ex. Abell, 1605, L 147:1)" />
+            </div>
             <button type="submit" aria-label="Sök" class="flex w-12 items-center justify-center border-l border-line text-subtle hover:bg-hover">
               <svg class="size-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true">
                 <circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" />
               </svg>
             </button>
           </div>
+          <ul id="suggestions" role="listbox" aria-label="Förslag" hidden
+              class="absolute inset-x-0 top-full z-30 mt-1 max-h-96 overflow-y-auto rounded-md border border-line bg-page py-1 shadow-lg"></ul>
         </form>
       </div>
       <!-- The search options belong to the form above through form="search-form". -->

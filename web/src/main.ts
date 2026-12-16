@@ -3,6 +3,7 @@ import type MiniSearch from "minisearch";
 import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
+import { type Suggestion, type Without, initSuggest, pillsFor, renderPills, suggest } from "./qualifiers";
 import { CLASS_LABELS, FACETS, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
@@ -17,12 +18,14 @@ const fieldSelect = $<HTMLSelectElement>("#field-filter");
 const fuzzyBox = $<HTMLInputElement>("#fuzzy");
 const yearFrom = $<HTMLInputElement>("#year-from");
 const yearTo = $<HTMLInputElement>("#year-to");
+const pillsEl = $<HTMLElement>("#pills");
 
 let boxes: Box[] = [];
 let index: MiniSearch<SearchDoc> | null = null;
 let docs: SearchDoc[] = [];
 const yearsById = new Map<string, [number, number][]>();
 const facetValues = new Map<string, Record<FacetKey, string[]>>();
+let catalogue: Counts | null = null; // facet counts over all cards, for suggestions
 const anyFacet = (r: Route) => FACETS.some(({ key }) => r.facets[key].length);
 
 /** Does the card have material from the route's year range? */
@@ -628,8 +631,53 @@ async function route(): Promise<void> {
     : r.q
       ? `”${r.q}” – Handskriftssamlingens kortkatalog`
       : "Handskriftssamlingens kortkatalog";
+  showPills(r);
   await Promise.all([renderList(r), renderCard(r)]);
 }
+
+// ---------- pills and suggestions in the search field ----------
+
+/** The route without a pill's filter: from the first page, with no card open. */
+const pillHref = (r: Route) => (w: Without) => hashFor({ ...r, ...w, card: null, page: 1 });
+
+const PLACEHOLDER = qInput.placeholder;
+
+function showPills(r: Route): void {
+  const pills = pillsFor(r, boxLabel);
+  pillsEl.innerHTML = renderPills(pills, pillHref(r));
+  // with filters in the field, the examples would only crowd it
+  qInput.placeholder = pills.length ? "Lägg till sökord…" : PLACEHOLDER;
+}
+
+/** Take a suggestion: its filter replaces the text that found it. */
+function choose(s: Suggestion): void {
+  clearTimeout(typing);
+  const r = parseHash();
+  qInput.value = "";
+  const c = s.choice;
+  const h = c.key === "box"
+    ? hashFor({ ...r, q: "", box: c.value, card: null, page: 1 })
+    : hashFor({ ...r, q: "", card: null, page: 1, facets: { ...r.facets, [c.key]: [...r.facets[c.key], c.value] } });
+  history.pushState(null, "", h);
+  void route();
+}
+
+const suggestions = initSuggest(
+  qInput,
+  $<HTMLElement>("#suggestions"),
+  (q) => (catalogue ? suggest(q, catalogue, boxes, parseHash()) : []),
+  choose,
+);
+
+// Backspace in an empty field takes away the last pill.
+qInput.addEventListener("keydown", (e) => {
+  if (e.key !== "Backspace" || qInput.value || qInput.selectionStart !== 0) return;
+  const last = pillsEl.querySelector<HTMLAnchorElement>("[data-pill]:last-child a");
+  if (!last) return;
+  e.preventDefault();
+  history.pushState(null, "", last.getAttribute("href")!);
+  void route();
+});
 
 // ---------- events ----------
 
@@ -696,6 +744,9 @@ document.addEventListener("keydown", (e) => {
   for (const d of docs)
     if (d.y) yearsById.set(d.id, d.y.split(" ").map((s) => s.split("-").map(Number) as [number, number]));
   for (const d of docs) facetValues.set(d.id, valuesOf(d, yearsById.get(d.id)));
+  const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
+  catalogue = applyFacets(docs.map((d) => d.id), (id) => facetValues.get(id)!, none).counts;
+  suggestions.refresh();
   index = buildIndex(docs);
   renderedList = "";
   void route();
