@@ -73,3 +73,11 @@ def test_card_persons():
     p = persons()
     rec = {"kind": "person", "surname": "Ahnlund", "forenames": "Nils"}
     assert card_persons(rec, ["Ahnlund, N", "Ellen Hagen"], p) == ["Ahnlund, Nils", "Hagen, Ellen Helga Lovisa"]
+
+
+def test_mentioned_names_drops_title_word_after_author():
+    text = "Samskr. m. Herodotos Grekiska historia. Geijers och Afzelius Svenska folkvisor. Intyg för Anders Friske"
+    rec = {"heading": "Thukydides", "description": text, "see": []}
+    body = [["PER", w, 1.0, text.index(w), text.index(w) + len(w)]
+            for w in ["Herodotos Grekiska", "Afzelius Svenska", "Anders Friske"]]
+    assert mentioned_names(rec, body) == ["Herodotos", "Afzelius", "Anders Friske"]

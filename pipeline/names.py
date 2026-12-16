@@ -24,6 +24,11 @@ WORK_RE = re.compile(rf"^[\[\"'\s]*(?:{WORK_WORDS})\b|^[^,]*,\s*(?:{WORK_WORDS})
 
 # Words that end up glued to a name at a line or field boundary.
 TRAILING = re.compile(r"\s+(?:Se|Jfr|i|och|o\.)$")
+# The capitalised first word of a title after its author: "Herodotos Grekiska
+# historia", "Afzelius Svenska folkvisor", "Ulphilae Götska". An -isk adjective
+# needs three letters before the ending, so the surname "Friske" stays.
+TRAILING_ADJ = re.compile(r"\s+(?:\w{3,}isk[ae]|(?:S[vw]en|Romer|Göt|Ty|Fran|Engel|Dan|Nor|Isländ|Fin|Ry|Pol|Span"
+                          r"|Holländ|Flamländ|Unger)sk[ae])$")
 # and before it: "Hos Hedvig Sofia"
 LEADING = re.compile(r"^(?:Hos|Till|Från|Av|Af|Med|Enl|Jfr|Se)\s+")
 # Capitalised catalogue words NER takes for names.
@@ -77,6 +82,7 @@ def clean_name(word: str) -> str | None:
     if "##" in word:
         return None  # a piece of a word the tokenizer split
     word = TRAILING.sub("", " ".join(word.split())).strip(" ,.;:")
+    word = TRAILING_ADJ.sub("", word)
     letters = re.sub(r"[^\w]", "", word)
     if len(letters) < 3 or not word[:1].isupper():
         return None  # initials and fragments: "J", "Ne"
