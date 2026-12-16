@@ -168,6 +168,7 @@ const BTN = "inline-flex min-h-8 items-center justify-center gap-1 rounded borde
 const BTN_OFF = "inline-flex min-h-8 items-center justify-center gap-1 rounded border border-line bg-paper px-2.5 py-1.5 text-xs font-medium text-subtle";
 // links out, as rounded pills with an arrow
 const PILL = "inline-flex items-center gap-1.5 rounded-full border border-line-strong px-3 py-1 text-xs font-medium text-body no-underline transition-colors hover:bg-hover hover:no-underline";
+const LINK = `<svg class="size-3.5 text-subtle" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2l-.8.8M9.5 6.5a3 3 0 0 0-4.2 0L3 8.8a3 3 0 0 0 4.2 4.2l.8-.8"/></svg>`;
 const EXT = `<svg class="size-3 text-subtle" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M7 1.5h3.5V5M10.5 1.5 5.5 6.5M9 7.5V10a.5.5 0 0 1-.5.5h-6.5a.5.5 0 0 1-.5-.5V3.5a.5.5 0 0 1 .5-.5H4.5"/></svg>`;
 // facet panel: the top sections, and the volume and series lists inside them
 const FACET_LIST = "px-2 pb-1";
@@ -287,6 +288,22 @@ const redrawVolumes = (d: HTMLElement) => {
   if (rows) rows.innerHTML = volumeRows.get(id)?.(volumeQuery.get(id) ?? "") ?? "";
   for (const b of d.querySelectorAll<HTMLElement>("[data-order]")) b.setAttribute("aria-pressed", String(b.dataset.order === volumeOrder));
 };
+// "Länk till posten": a click copies the card's own address, without the
+// search; ctrl-, cmd- or middle-click opens it as any link does
+cardEl.addEventListener("click", (e) => {
+  const a = (e.target as HTMLElement).closest<HTMLAnchorElement>("a[data-permalink]");
+  if (!a || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  const label = a.querySelector<HTMLElement>("[data-label]")!;
+  navigator.clipboard.writeText(a.href).then(
+    () => {
+      label.textContent = "Länken kopierad";
+      setTimeout(() => (label.textContent = "Länk till posten"), 2000);
+    },
+    () => (location.href = a.href), // no clipboard: go to the address, to copy it from there
+  );
+});
+
 // "Filter" over the results: unfold the column again and go to it
 resultsEl.addEventListener("click", (e) => {
   if (!(e.target as HTMLElement).closest("[data-show-filters]")) return;
@@ -651,7 +668,10 @@ async function renderCard(r: Route): Promise<void> {
     <div class="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2">
       <a class="${BTN} lg:hidden" data-back href="${hashFor({ ...r, card: null })}">← Tillbaka</a>
       <span class="text-xs text-subtle">${esc(boxLabel(card.box))} · kort ${card.seq} av ${cards.length}</span>
-      <span class="flex gap-2 lg:ml-auto">${nav(prev, "‹ Föregående", "prev")}${nav(next, "Nästa ›", "next")}</span>
+      <span class="flex flex-wrap gap-2 lg:ml-auto">
+        <a class="${BTN}" data-permalink href="${hashFor({ card: card.id })}" title="Kopiera en länk till kortet, utan sökningen">${LINK}<span data-label aria-live="polite">Länk till posten</span></a>
+        ${nav(prev, "‹ Föregående", "prev")}${nav(next, "Nästa ›", "next")}
+      </span>
     </div>
     <div class="aspect-[5/3.2] max-h-[62dvh] w-full overflow-hidden rounded-md bg-paper lg:aspect-[5/3]" id="viewer" role="img" aria-label="Bild av katalogkortet"></div>
     <div class="max-w-3xl">

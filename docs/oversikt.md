@@ -272,7 +272,8 @@ i `pipeline/build.py` (`number_kb`, `NOT_IN_KB`).
 ### Länkbart läge
 
 Hela läget ligger i URL:ens hash (`#q=…&fält=person&signum=v:D+944&kort=01-0193`), så varje sökning och varje kort
-går att länka till. Inställningar som sorteringsordning sparas i `localStorage`.
+går att länka till. Knappen *Länk till posten* i kortvyn kopierar kortets egen adress (`#kort=45-0278`), utan
+sökningen. Inställningar som sorteringsordning sparas i `localStorage`.
 
 ## Facettfiltrering: fyra filter som räknas om för varje sökning
 
