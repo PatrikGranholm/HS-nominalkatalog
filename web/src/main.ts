@@ -139,7 +139,29 @@ function hashFor(r: Partial<Route>): string {
 // reading the source, so they are always whole strings, never pieced together.
 // group-data-card/layout: <main> has data-card while a card is open.
 const RESULTS = "max-w-5xl divide-y divide-line border-b border-line";
-const STATUS = "m-0 border-b border-line px-4 py-3 text-sm lg:px-6"; // "33 träffar för …"
+// 48px high, as the Filter row beside it, so their lines meet
+const STATUS = "m-0 min-h-12 border-b border-line px-4 pt-3.5 pb-3.25 text-sm leading-5 lg:px-6"; // "33 träffar för …"
+const BADGE = "min-w-4.5 rounded-full bg-accent px-1.5 text-center text-2xs text-on-accent";
+
+/** How many filters are chosen: facet values, the box and the years. */
+const filterCount = (r: Route) =>
+  FACETS.reduce((n, { key }) => n + r.facets[key].length, 0) + (r.box ? 1 : 0) + (r.from || r.to ? 1 : 0);
+
+/** Brings the filter column back on large screens, where folding it hides it
+ * entirely: a row of its own over the results with a square button, as
+ * Libris's expand-leading-pane button. Shown only while the column is folded.
+ * The number of chosen filters sits on the button's corner. */
+const filtersButton = (r: Route) => {
+  const n = filterCount(r);
+  const label = `Visa filter${n ? ` (${n} valda)` : ""}`;
+  return `<div class="hidden h-12 items-center border-b border-line px-3 lg:group-has-[details[data-id=panel]:not([open])]/layout:flex">
+    <button type="button" data-show-filters aria-controls="facets" aria-label="${label}" title="${label}"
+      class="relative flex size-8 items-center justify-center rounded border border-line-strong text-subtle transition-colors hover:bg-hover hover:text-body">
+      <svg class="size-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="12" height="10" rx="1.5"/><path d="M6 3v10"/></svg>
+      ${n ? `<span class="absolute -top-1.5 -right-1.5 ${BADGE} leading-4" aria-hidden="true">${n}</span>` : ""}
+    </button>
+  </div>`;
+};
 const EMPTY = "m-0 px-4 py-8 text-subtle lg:px-6";
 const NOTE = "text-2xs text-subtle"; // small print under the card's text
 const BTN = "inline-flex min-h-8 items-center justify-center gap-1 rounded border border-line-strong bg-page px-2.5 py-1.5 text-xs font-medium text-body no-underline transition-colors hover:bg-hover hover:no-underline";
@@ -158,9 +180,10 @@ const FACET_FILTER = "form-input h-8 min-w-0 flex-[1_1_8em] rounded border-line-
 const CHEVRON = `<svg class="size-4 shrink-0 text-subtle transition-transform [[open]>summary>&]:rotate-180" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>`;
 const CHEVRON_SIDE = `<svg class="size-3.5 shrink-0 transition-transform [[open]>summary>&]:rotate-90" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 4 4 4-4 4"/></svg>`;
 
-function renderHome(): void {
+function renderHome(r: Route): void {
   const total = boxes.reduce((n, b) => n + b.cards, 0);
   resultsEl.innerHTML = `
+    ${filtersButton(r)}
     <div class="px-4 py-6 lg:px-8 lg:py-8">
       <div class="max-w-2xl">
         <h1 class="mt-2 mb-4 font-serif text-3xl font-medium tracking-tight text-balance">Sök i kortkatalogen över KB:s handskriftssamling</h1>
@@ -247,6 +270,9 @@ facetsEl.addEventListener(
     }
     if (d.open) openFacets.add(d.dataset.id);
     else openFacets.delete(d.dataset.id);
+    // folding hides the column on large screens: keep focus on the way back
+    if (d.dataset.id === "panel" && !d.open && facetsEl.contains(document.activeElement) && matchMedia("(width >= 64rem)").matches)
+      resultsEl.querySelector<HTMLElement>("[data-show-filters]")?.focus();
     try {
       localStorage.setItem("facets-closed", openFacets.has("panel") ? "0" : "1");
     } catch {
@@ -261,6 +287,14 @@ const redrawVolumes = (d: HTMLElement) => {
   if (rows) rows.innerHTML = volumeRows.get(id)?.(volumeQuery.get(id) ?? "") ?? "";
   for (const b of d.querySelectorAll<HTMLElement>("[data-order]")) b.setAttribute("aria-pressed", String(b.dataset.order === volumeOrder));
 };
+// "Filter" over the results: unfold the column again and go to it
+resultsEl.addEventListener("click", (e) => {
+  if (!(e.target as HTMLElement).closest("[data-show-filters]")) return;
+  const d = facetsEl.querySelector<HTMLDetailsElement>("details[data-id=panel]");
+  if (!d) return;
+  d.open = true;
+  d.querySelector("summary")?.focus();
+});
 // the years in the Tid section, taken on Enter or when the field is left
 const takeYears = () => {
   const val = (w: string) => Number(facetsEl.querySelector<HTMLInputElement>(`[data-year=${w}]`)?.value) || null;
@@ -308,9 +342,15 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
   const look = {
     panel: [
       "group/panel",
-      "flex cursor-pointer items-center gap-2 px-3 py-3 group-open/panel:border-b group-open/panel:border-line",
+      "flex h-12 cursor-pointer items-center gap-2 px-3 group-open/panel:border-b group-open/panel:border-line", // as high as STATUS
+      // on large screens the row ends in a "hide" mark, as Libris's collapse button;
+      // the whole row is the toggle, and folding it hides the column
       (t: string) => `<span class="inline-flex items-center gap-1.5 rounded border border-chip-line bg-chip px-2 py-1 text-xs font-medium">
-        <svg class="size-3.5" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h7M12 4.5h2M2 11.5h2M7 11.5h7"/><circle cx="10.5" cy="4.5" r="1.5"/><circle cx="5.5" cy="11.5" r="1.5"/></svg>${t}</span>`,
+        <svg class="size-3.5" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M2 4.5h7M12 4.5h2M2 11.5h2M7 11.5h7"/><circle cx="10.5" cy="4.5" r="1.5"/><circle cx="5.5" cy="11.5" r="1.5"/></svg>${t}</span>
+        <span class="ml-auto hidden size-8 items-center justify-center rounded border border-line-strong text-subtle transition-colors hover:bg-hover hover:text-body lg:flex" title="Dölj filter">
+          <svg class="size-4" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3v10M10 8H2.5M5.5 5l-3 3 3 3"/></svg>
+          <span class="sr-only">Dölj filter</span>
+        </span>`,
     ],
     facet: [
       "border-b border-line py-1 last:border-b-0",
@@ -475,11 +515,11 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
     persons.length ? details("person", "Person", personOpen ? lazyBodies.get("person")!() : "", "facet", !personOpen) : "",
   ].join("");
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
-  const chosen = FACETS.reduce((n, { key }) => n + r.facets[key].length, 0) + (r.box ? 1 : 0) + (r.from || r.to ? 1 : 0);
+  const chosen = filterCount(r);
   const clear = chosen
     ? `<a class="block px-4 pt-3 pb-1 text-sm" href="${hashFor({ ...r, card: null, page: 1, facets: none, box: null, from: null, to: null })}">Rensa filter</a>`
     : "";
-  facetsEl.innerHTML = details("panel", `Filter${chosen ? ` <span class="min-w-4.5 rounded-full bg-accent px-1.5 text-center text-2xs text-on-accent">${chosen}</span>` : ""}`, clear + sections, "panel");
+  facetsEl.innerHTML = details("panel", `Filter${chosen ? ` <span class="${BADGE}">${chosen}</span>` : ""}`, clear + sections, "panel");
 }
 
 function pager(r: Route, total: number): string {
@@ -527,7 +567,7 @@ async function renderList(r: Route): Promise<void> {
 
   if (r.q || r.from || r.to || anyFacet(r)) {
     if (!faceted) {
-      resultsEl.innerHTML = `<p class="${STATUS}">Laddar sökindex…</p>`;
+      resultsEl.innerHTML = `${filtersButton(r)}<p class="${STATUS}">Laddar sökindex…</p>`;
       return;
     }
     const hits = faceted.ids.map((id) => ({ id }));
@@ -535,6 +575,7 @@ async function renderList(r: Route): Promise<void> {
     const cards = await cardsFor(slice);
     if (renderedList !== key) return;
     resultsEl.innerHTML = `
+      ${filtersButton(r)}
       <p class="${STATUS}">${hits.length.toLocaleString("sv")} ${r.q ? `träffar för <strong>${esc(r.q)}</strong>` : "kort"}${yearLabel(r)}${r.field && r.q ? ` i ${FIELDS[r.field].label.toLowerCase()}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
       ${hits.length ? `<ol class="${RESULTS}">${cards.map((c) => resultItem(c, r, terms)).join("")}</ol>` : `<p class="${EMPTY}">Inga träffar. Prova en kortare sökning eller kontrollera stavningen – OCR-texten kan avvika från kortet.</p>`}
       ${pager(r, hits.length)}`;
@@ -544,12 +585,13 @@ async function renderList(r: Route): Promise<void> {
     const b = boxes.find((x) => x.box === r.box);
     const slice = all.slice((r.page - 1) * PAGE, r.page * PAGE);
     resultsEl.innerHTML = `
+      ${filtersButton(r)}
       <p class="${STATUS}"><a href="#">Alla lådor</a> › <strong>${esc(boxLabel(r.box))}</strong> · ${all.length} kort
       ${b ? ` · <a href="${b.digitalt}">KB Digitalt</a> · <a href="${b.manifest}">IIIF-manifest</a>` : ""}</p>
       <ol class="${RESULTS}">${slice.map((c) => resultItem(c, r, terms)).join("")}</ol>
       ${pager(r, all.length)}`;
   } else {
-    renderHome();
+    renderHome(r);
   }
 }
 
