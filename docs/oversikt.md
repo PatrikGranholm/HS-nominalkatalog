@@ -319,6 +319,8 @@ För hela katalogen är det 35 114 kort, och det går utan märkbar fördröjnin
 **Länkbart.** Valen ligger i URL:ens hash tillsammans med sökningen, till exempel `#signum=v:D+944,k:L&sekel=1600`.
 Personer skiljs med `;` eftersom namnen innehåller kommatecken: `person=Ahnlund, Nils;Strindberg, August`. Panelen
 visar hur många filter som är valda och har en länk för att rensa dem. På smala skärmar är den hopfälld från början.
+På stora skärmar döljer knappen ”←|” hela kolumnen, som i Libris, och en fyrkantig knapp i en egen rad ovanför
+träfflistan tar tillbaka den. Valet sparas i `localStorage`.
 
 ## IIIF-utdata: KB:s manifest med transkriptionen som annoteringar
 

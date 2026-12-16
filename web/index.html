@@ -88,16 +88,17 @@
       </div>
     </header>
     <!-- data-card is set while a card is open: the list narrows to a side pane.
-         The filter column shrinks to its button when the panel is folded. -->
+         On large screens a folded filter panel hides its whole column; the
+         "Filter" button over the results brings it back. -->
     <main id="main"
           class="group/layout grid grid-cols-1
                  lg:grid-cols-[300px_minmax(0,1fr)]
-                 lg:has-[details[data-id=panel]:not([open])]:grid-cols-[auto_minmax(0,1fr)]
+                 lg:has-[details[data-id=panel]:not([open])]:grid-cols-[minmax(0,1fr)]
                  lg:data-card:grid-cols-[300px_minmax(320px,440px)_minmax(0,1fr)]
-                 lg:data-card:has-[details[data-id=panel]:not([open])]:grid-cols-[auto_minmax(320px,440px)_minmax(0,1fr)]">
+                 lg:data-card:has-[details[data-id=panel]:not([open])]:grid-cols-[minmax(320px,440px)_minmax(0,1fr)]">
       <aside id="facets" aria-label="Filter"
              class="min-w-0 border-b border-line bg-aside lg:sticky lg:top-(--bar) lg:h-[calc(100dvh-var(--bar))] lg:overflow-y-auto lg:border-r lg:border-b-0
-                    max-lg:group-data-card/layout:hidden"></aside>
+                    lg:has-[details[data-id=panel]:not([open])]:hidden max-lg:group-data-card/layout:hidden"></aside>
       <section id="results" aria-live="polite"
                class="min-w-0 pb-10
                       group-data-card/layout:sticky group-data-card/layout:top-(--bar) group-data-card/layout:h-[calc(100dvh-var(--bar))]
