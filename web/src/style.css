@@ -24,6 +24,7 @@
   --on-accent: #fff;
   --chip: oklch(96.75% 0.017 242.42); /* accent-50 */
   --chip-line: oklch(78.37% 0.119 243.24); /* accent-300 */
+  --chip-hover: oklch(93.47% 0.035 241.45); /* accent-100 */
   --appbar: oklch(95.92% 0.029 121.98); /* primary-100 */
   --appbar-line: oklch(72.74% 0.156 126.68); /* primary-500 */
   --hover: oklch(95.92% 0.029 121.98); /* primary-100 */
@@ -33,8 +34,8 @@
   --hit-line: oklch(61.67% 0.131 70.3); /* warning-700 */
   --glow: oklch(52.25% 0.152 251.05 / 0.16);
 
-  /* height of the sticky header on large screens: bar + toolbar */
-  --bar: 124px;
+  /* height of the sticky header on large screens */
+  --bar: 76px;
   color-scheme: light;
 }
 
@@ -53,6 +54,7 @@
     --on-accent: oklch(0.16 0 0);
     --chip: oklch(24% 0.05 244);
     --chip-line: oklch(39.6% 0.113 250.2);
+    --chip-hover: oklch(30.64% 0.084 248.52);
     --appbar: oklch(25% 0.035 125);
     --appbar-line: oklch(54% 0.113 126.21);
     --hover: oklch(28% 0.04 125);
@@ -79,6 +81,7 @@
   --color-on-accent: var(--on-accent);
   --color-chip: var(--chip);
   --color-chip-line: var(--chip-line);
+  --color-chip-hover: var(--chip-hover);
   --color-appbar: var(--appbar);
   --color-appbar-line: var(--appbar-line);
   --color-hover: var(--hover);
