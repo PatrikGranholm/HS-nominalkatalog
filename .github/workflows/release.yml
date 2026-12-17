@@ -1,7 +1,8 @@
 name: Release
 
 # Push a tag such as v1.0.0 to publish a release. The tag must match the
-# version in pyproject.toml and web/package.json.
+# version in pyproject.toml and web/package.json, and web/andringar.html must
+# describe it for users.
 on:
   push:
     tags: ["v*.*.*"]
@@ -23,6 +24,10 @@ jobs:
           echo "tag $tag, pyproject.toml $py, web/package.json $web"
           if [ "$tag" != "$py" ] || [ "$tag" != "$web" ]; then
             echo "::error::Tag v$tag does not match pyproject.toml ($py) and web/package.json ($web)"
+            exit 1
+          fi
+          if ! grep -q "id=\"version-$tag\"" web/andringar.html; then
+            echo "::error::web/andringar.html has no section for version $tag"
             exit 1
           fi
 
