@@ -295,11 +295,11 @@ utan att skriva något. Utan sökord gäller filtren hela katalogen, eller den l
 | filter | värden | varifrån |
 |---|---|---|
 | **Rubriktyp** | Person, Plats, Organisation, Verk, Ämne/övrigt | rubrikens form och NER (`names.py`) |
+| **Person** | 21 739 personer, en form per person | rubrikpersonen och nämnda personer (`names.py`) |
+| **Titel/yrke** | 1 715 titlar och yrken, en form per titel | rubrikpersonens titlar (`titles.py`), se nedan |
 | **Tid** | årsintervall och ett värde per århundrade, t.ex. 1600-talet | årtalen i beskrivning och hänvisningar (`years.py`); ett kort med 1690–1720 hamnar i både 1600- och 1700-talet |
 | **Signum** | klass → serie → volym | normaliserade signum (`shelfValues` i `facets.ts`) |
 | **Låda** | de 52 lådorna, en i taget | kortets plats i katalogen |
-| **Person** | 21 739 personer, en form per person | rubrikpersonen och nämnda personer (`names.py`) |
-| **Titel/yrke** | 1 715 titlar och yrken, en form per titel | rubrikpersonens titlar (`titles.py`), se nedan |
 
 Under Tid står årsintervallet (”från – till”) ovanför århundradena. Det filtrerar på samma årtal men på enskilda år,
 tillämpas före facetterna och tas när man trycker Enter eller lämnar fältet. Låda räknas som facetterna över de

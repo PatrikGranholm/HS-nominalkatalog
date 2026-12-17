@@ -630,14 +630,15 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
       ${yearInput("from", r.from, "från")}<span class="text-subtle" aria-hidden="true">–</span>${yearInput("to", r.to, "till")}
     </div>`;
 
+  // the order of the sections; pillsFor in qualifiers.ts lists the pills in the same order
   const sections = [
     typ.length ? details("typ", "Rubriktyp", list("typ", typ), "facet") : "",
-    details("sekel", "Tid", years + (sekel.length ? list("sekel", sekel) : ""), "facet"),
-    boxRows ? details("lada", "Låda", `<ul class="${FACET_LIST}">${boxRows}</ul>`, "facet") : "",
-    letters.length ? details("signum", "Signum", `<ul class="${FACET_LIST}">${letterRows}</ul>`, "facet") : "",
-    collections.length ? details("c", "Samlingar", collectionList, "facet") : "",
     searchable("person", "Person", "Namn, t.ex. Strindberg", "Ingen person", "sök på namn"),
     searchable("titel", "Titel/yrke", "T.ex. landshövding", "Ingen titel", "sök på titel"),
+    details("sekel", "Tid", years + (sekel.length ? list("sekel", sekel) : ""), "facet"),
+    letters.length ? details("signum", "Signum", `<ul class="${FACET_LIST}">${letterRows}</ul>`, "facet") : "",
+    collections.length ? details("c", "Samlingar", collectionList, "facet") : "",
+    boxRows ? details("lada", "Låda", `<ul class="${FACET_LIST}">${boxRows}</ul>`, "facet") : "",
   ].join("");
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
   const chosen = filterCount(r);
