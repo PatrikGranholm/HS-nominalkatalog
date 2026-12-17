@@ -233,15 +233,16 @@ Klickar man i fältet öppnas en panel under det, också den efter Libris:
 
 - **”Sök efter ’…’”** överst när det finns text. Raden är markerad från början, så Enter söker på texten som förut.
 - **Förslag** på filter vars värden matchar texten: en låda (”45”), ett århundrade (”1750”), en rubriktyp (”plats”),
-  personer (alla ord måste börja ett ord i namnet, så ”aug strind” hittar Strindberg, August) och signum (”l 147”,
+  personer (alla ord måste börja ett ord i namnet, så ”aug strind” hittar Strindberg, August), titlar och yrken
+  (från tre bokstäver: ”överst” ger överste och överstelöjtnant) och signum (”l 147”,
   utan hänsyn till mellanslag och punkter). Text som är ett signum som det skrivs, t.ex. ”Ep S”, ger signumen före
   personerna. Siffrorna är antal kort i hela katalogen.
 - **”Sök ’…’ som signum”** när texten ser ut som ett signum (känns igen av `shelfValues`, med stor första bokstav):
   söker texten bara i signum.
-- **Lägg till filter:** Person, Signum, Låda, Årtal, Århundrade och Rubriktyp. Väljer man en sorts filter står den
+- **Lägg till filter:** Person, Titel/yrke, Signum, Låda, Årtal, Århundrade och Rubriktyp. Väljer man en sorts filter står den
   som en streckad etikett i fältet, och panelen föreslår bara den sortens värden, utan text de vanligaste. Låda tar
   ett nummer eller ett namn: ”strindberg” ger Låda 45 (Str-Sva), den låda namnet står i. Årtal tar ett år eller ett
-  intervall (”1700-1750”). Man kan också skriva sorten följd av kolon: ”person:”, ”låda:”, ”år:”.
+  intervall (”1700-1750”). Man kan också skriva sorten följd av kolon: ”person:”, ”titel:” eller ”yrke:”, ”låda:”, ”år:”.
 
 - **Liknande stavningar** och **Sökhjälp** längst ner. Sökhjälp fäller ut en kort hjälptext om ord, stavning,
   signum, filter och tangenter. Texten står i `web/index.html`.
@@ -252,7 +253,7 @@ finns i `web/src/qualifiers.ts`.
 
 ### Filter
 
-Fyra facetter, lådan och ett årsintervall, alla i filterpanelen till vänster. Se [Facettfiltrering](#facettfiltrering-fyra-filter-som-räknas-om-för-varje-sökning)
+Fem facetter, lådan och ett årsintervall, alla i filterpanelen till vänster. Se [Facettfiltrering](#facettfiltrering-fem-filter-som-räknas-om-för-varje-sökning)
 nedan.
 
 ### Kortvyn
@@ -275,7 +276,7 @@ Hela läget ligger i URL:ens hash (`#q=…&fält=person&signum=v:D+944&kort=01-0
 går att länka till. Knappen *Länk till posten* i kortvyn kopierar kortets egen adress (`#kort=45-0278`), utan
 sökningen. Inställningar som sorteringsordning sparas i `localStorage`.
 
-## Facettfiltrering: fyra filter som räknas om för varje sökning
+## Facettfiltrering: fem filter som räknas om för varje sökning
 
 Filterpanelen bredvid träfflistan går att använda både för att snäva in en sökning och för att bläddra i katalogen
 utan att skriva något. Utan sökord gäller filtren hela katalogen, eller den låda som är vald.
@@ -287,6 +288,7 @@ utan att skriva något. Utan sökord gäller filtren hela katalogen, eller den l
 | **Signum** | klass → serie → volym | normaliserade signum (`shelfValues` i `facets.ts`) |
 | **Låda** | de 52 lådorna, en i taget | kortets plats i katalogen |
 | **Person** | 21 722 personer, en form per person | rubrikpersonen och nämnda personer (`names.py`) |
+| **Titel/yrke** | 1 772 titlar och yrken, en form per titel | rubrikpersonens titlar (`titles.py`), se nedan |
 
 Under Tid står årsintervallet (”från – till”) ovanför århundradena. Det filtrerar på samma årtal men på enskilda år,
 tillämpas före facetterna och tas när man trycker Enter eller lämnar fältet. Låda räknas som facetterna över de
@@ -297,7 +299,7 @@ Siffran på varje rad är antalet kort man får om man klickar på den. Varje fi
 klarar de *andra* filtren, så att man ser vad alternativen inom samma filter skulle ge, inte bara de redan valda.
 
 **Ordning.** Som i Libris har varje filter utom Signum en sorteringsknapp med Flest träffar, Minst träffar, A–Ö
-och Ö–A. Rubriktyp, Samlingar och Person börjar med flest träffar, Tid och Låda med A–Ö (i tidsordning och lådordning).
+och Ö–A. Rubriktyp, Samlingar, Person och Titel/yrke börjar med flest träffar, Tid och Låda med A–Ö (i tidsordning och lådordning).
 Valet sparas i `localStorage`. Signum behåller katalogens ordning.
 
 **Signumträdet.** Autografsamlingen står först, sedan bokstavsklasserna A–Y och sist de namngivna klasserna (Isl.,
@@ -312,14 +314,31 @@ Samlingar (Til., Cod. Orient., Osign.), men den är dold eftersom inga kort har 
   varje del av namnet: `118` hittar `Isl. Papp. Fol. 118` och `B.III.2` hittar Engestr. B.III.2.1–19.
 - Volymerna kan sorteras efter *Antal* (flest kort först) eller *Nummer* (`D 3`, `D 3a`, `D 4`, och romerska siffror
   efter värde, så att B.IV kommer före B.IX). Valet gäller alla listor och sparas i `localStorage`.
-- Person är stängd från början och visar de 15 personerna med flest träffar, plus en sökruta (prefix på varje ord i
-  namnet).
+- Person och Titel/yrke är stängda från början och visar de 15 värdena med flest träffar, plus en sökruta (prefix
+  på varje ord).
 - Ett valt värde visas alltid, även om det hamnar utanför de rader som visas.
 
 **I webbläsaren.** Allt räknas på klienten. Vid start tas varje korts facettvärden fram en gång ur `search.json`:
-rubriktyp ur `k`, sekel ur årtalen i `y`, signumvärden genom att köra `shelfValues` på `m` och personer ur `p`.
-Vid varje ändring går `applyFacets` igenom träfflistan en gång, filtrerar och räknar alla fyra filter samtidigt.
+rubriktyp ur `k`, sekel ur årtalen i `y`, signumvärden genom att köra `shelfValues` på `m`, personer ur `p` och
+titlar ur `r`. Vid varje ändring går `applyFacets` igenom träfflistan en gång, filtrerar och räknar alla fem filter
+samtidigt.
 För hela katalogen är det 35 114 kort, och det går utan märkbar fördröjning.
+
+**Titel/yrke.** Katalogen skriver rubrikpersonens titlar efter namnet, efter levnadsåren när kortet har sådana:
+*Abell, Johan (1650-1710), överste*, *Adlerfelt, Per, riksråd*, *[Achlek, Carl, dräng]*. `pipeline/titles.py` tar
+fram dem, och 9 955 av 26 492 personkort får minst en titel. Varje titel skrivs i en form, så att filtret får ett
+värde för den:
+
+- flera titlar delas: *generalmajor, landshövding*, *skald o. professor*
+- det som följer en preposition tas bort: *professor i medicin i Åbo* blir *professor*
+- nationalitet tas bort: *ty. förf*, *svensk konung*
+- förkortningar skrivs ut: *förf* blir *författare*, *prof* blir *professor*, *statssekr* blir *statssekreterare*
+- gamla stavningar och bindestreck moderniseras: *öfverste*, *Landshöfding*, *general-major*
+- sällsynta felläsningar en bokstav från en mycket vanligare titel slås ihop med den: *kyrkoberde* blir *kyrkoherde*
+
+Kvinnliga former är egna värden: *förf:a* blir *författarinna*, inte *författare*. Bara rubrikens titlar räknas,
+inte titlar som nämns i beskrivningen. Kortvyn visar titeln som den står på kortet och de normaliserade formerna som
+länkar till filtret.
 
 **Länkbart.** Valen ligger i URL:ens hash tillsammans med sökningen, till exempel `#signum=v:D+944,k:L&sekel=1600`.
 Personer skiljs med `;` eftersom namnen innehåller kommatecken: `person=Ahnlund, Nils;Strindberg, August`. Panelen

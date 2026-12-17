@@ -44,6 +44,7 @@ export interface Card {
   guide?: boolean;
   kind?: "person" | "place" | "org" | "work" | "other" | null; // what the heading names
   mentions?: string[]; // persons named in the description and references
+  titles?: string[]; // the heading person's titles and occupations, one form each
   years?: [number, number][]; // years the material is from
   years_from?: "life"; // the years are the heading's life dates, as the text gives none
   kb?: number | null; // number in KB's search service, kortkataloger.kb.se/hsnominal/{kb}/
@@ -62,6 +63,7 @@ export interface SearchDoc {
   k: string; // heading kind: person, place, org, other
   n: string; // mentioned persons
   p: string; // persons for the Person facet: the heading person and the mentioned ones, one form each
+  r: string; // the heading person's titles and occupations, one form each, for the Titel/yrke facet
   y: string; // years the material is from: "1661-1663 1700-1799", or else the life dates
   t: string; // full text
 }

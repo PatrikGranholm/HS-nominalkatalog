@@ -262,7 +262,7 @@ def collect_identities(boxes: list[int], tag: str) -> Counter:
     from pipeline.ner import load_ner
     from pipeline.ocr import load_ocr
 
-    forenames, _, persons = catalogue_stats(tag)
+    forenames, _, persons, _ = catalogue_stats(tag)
     out: Counter = Counter()
     for b in boxes:
         ner = load_ner(tag, b)

@@ -21,6 +21,7 @@ export type Choice =
  * before a colon to start one ("person:", "låda:"). */
 export const SCOPES = [
   { key: "person", label: "Person", typed: ["person"] },
+  { key: "titel", label: "Titel/yrke", typed: ["titel", "yrke"] },
   { key: "signum", label: "Signum", typed: ["signum"] },
   { key: "box", label: "Låda", typed: ["låda", "lada"] },
   { key: "years", label: "Årtal", typed: ["år", "årtal", "ar", "artal"] },
@@ -145,6 +146,16 @@ const person = (v: string, n: number): Suggestion => ({ choice: { key: "person",
 const signum = (v: string, n: number): Suggestion => ({ choice: { key: "signum", value: v }, kind: "Signum", label: signumLabel(v), count: n });
 const box = (b: Box): Suggestion => ({ choice: { key: "box", value: b.box }, kind: "Låda", label: `${b.box} (${b.range})`, count: b.cards });
 
+/** Titles and occupations whose words the text starts: "lands" finds
+ * landshövding and vice landshövding; the most used first. */
+function titles(terms: string[], all: Counts, chosen: Filters, limit: number): Suggestion[] {
+  return [...all.titel]
+    .filter(([v]) => !chosen.facets.titel.includes(v) && (!terms.length || nameMatches(v, terms)))
+    .sort(([a, n], [b, m]) => m - n || sv(a, b))
+    .slice(0, limit)
+    .map(([v, n]) => ({ choice: { key: "titel", value: v }, kind: "Titel/yrke", label: v, count: n }));
+}
+
 function persons(terms: string[], all: Counts, chosen: Filters, limit: number): Suggestion[] {
   // those whose surname the text starts, then the rest; each by cards
   const first = terms[0] ?? "";
@@ -174,6 +185,8 @@ function suggestIn(scope: Scope, text: string, all: Counts, boxes: Box[], chosen
   switch (scope) {
     case "person":
       return persons(terms, all, chosen, MANY);
+    case "titel":
+      return titles(terms, all, chosen, MANY);
     case "signum":
       return signa(text, all, chosen, MANY);
     case "box": {
@@ -202,7 +215,7 @@ function suggestIn(scope: Scope, text: string, all: Counts, boxes: Box[], chosen
 }
 
 /** Filters that match the typed text, best first: a box, a century or a
- * heading type when the text names one, then persons, then shelfmarks.
+ * heading type when the text names one, then persons, titles and shelfmarks.
  * `all` is the facet counts over the whole catalogue. Values already chosen
  * are left out. With a scope, only that kind of filter. */
 export function suggest(q: string, all: Counts, boxes: Box[], chosen: Filters, scope: Scope | null = null): Suggestion[] {
@@ -240,10 +253,12 @@ export function suggest(q: string, all: Counts, boxes: Box[], chosen: Filters, s
     }
 
   const people = persons(terms, all, chosen, 5);
+  // a title needs three letters: "pro" is professor, "a" is nothing yet
+  const roles = compact(text).length >= 3 ? titles(terms, all, chosen, 3) : [];
   const shelf = /\p{L}/u.test(compact(text)) ? signa(text, all, chosen, 4) : [];
   // text that is a shelfmark as typed ("Ep S", "L 147") wants shelfmarks first
   const isShelf = shelf.some((x) => compact(valueLabel("signum", (x.choice as { value: string }).value)) === compact(text));
-  return [...out, ...(isShelf ? [...shelf, ...people] : [...people, ...shelf])];
+  return [...out, ...(isShelf ? [...shelf, ...people, ...roles] : [...people, ...roles, ...shelf])];
 }
 
 /** The label with the starts of words that match the query in bold. */
@@ -271,6 +286,7 @@ const ICON_FILTER = `<svg class="size-4 shrink-0" viewBox="0 0 16 16" fill="none
 /** What to show while a kind of filter waits for its value. */
 const HINTS: Partial<Record<Scope, string>> = {
   person: "Skriv ett namn, t.ex. Strindberg",
+  titel: "Skriv en titel eller ett yrke, t.ex. landshövding eller målare",
   signum: "Skriv ett signum, t.ex. L 147 eller Ep S",
   box: "Skriv ett nummer, eller ett namn för att se vilken låda det står i",
   years: "Skriv ett år eller ett intervall, t.ex. 1750 eller 1700–1750",

@@ -5,7 +5,7 @@ import type { SearchDoc } from "./data";
  * hits that pass the other facets, so a count says how many cards choosing
  * that value would give. */
 
-export type FacetKey = "typ" | "sekel" | "signum" | "person";
+export type FacetKey = "typ" | "sekel" | "signum" | "person" | "titel";
 export type Selected = Record<FacetKey, string[]>;
 export type Counts = Record<FacetKey, Map<string, number>>;
 
@@ -14,6 +14,7 @@ export const FACETS: { key: FacetKey; label: string }[] = [
   { key: "sekel", label: "Århundrade" },
   { key: "signum", label: "Signum" },
   { key: "person", label: "Person" },
+  { key: "titel", label: "Titel/yrke" },
 ];
 
 /** Separator of chosen values in the URL. Person values have a comma of their
@@ -104,7 +105,7 @@ export function shelfValues(shelfmark: string): string[] {
 export function valueLabel(key: FacetKey, v: string): string {
   if (key === "typ") return KINDS[v] ?? v;
   if (key === "sekel") return `${v}-talet`;
-  if (key === "person") return v;
+  if (key === "person" || key === "titel") return v;
   return v.slice(2);
 }
 
@@ -114,7 +115,10 @@ export function valuesOf(doc: SearchDoc, years: [number, number][] | undefined):
   for (const [a, b] of years ?? []) for (let c = Math.floor(a / 100); c <= Math.floor(b / 100); c++) centuries.add(`${c}00`);
   const shelf = new Set<string>();
   for (const s of doc.m ? doc.m.split(" ; ") : []) for (const v of shelfValues(s)) shelf.add(v);
-  return { typ: doc.k ? [doc.k] : [], sekel: [...centuries], signum: [...shelf], person: doc.p ? doc.p.split(" ; ") : [] };
+  return {
+    typ: doc.k ? [doc.k] : [], sekel: [...centuries], signum: [...shelf],
+    person: doc.p ? doc.p.split(" ; ") : [], titel: doc.r ? doc.r.split(" ; ") : [],
+  };
 }
 
 const passes = (v: Record<FacetKey, string[]>, sel: Selected, skip?: FacetKey) =>
