@@ -271,3 +271,62 @@ def test_corner_shelfmark_on_two_lines():
     raw = ('![header_image](879,33,941,114) stamp "[A]"\n\n![header](704,33,944,112) Huseby 1 [A]\n\n'
            "![text](30,240,500,300) Zeller")
     assert parse(raw)["shelfmarks"] == ["[A]", "Huseby 1 [A]"]
+
+
+def test_card_03_0160():
+    # the letter-spaced surname read with one space left, and "i" without its colon
+    raw = ("![text](51,150,998,260) Barbi er, Jules (1825-1901) och Barbi er, Pierre författare\n\n"
+           "![text](53,322,945,434) Hoffmans äventyr. Text till Offenbachs operett i översättning av Alf Henrikson.\n\n"
+           "![text](146,491,372,550) i L 107:23:4")
+    p = parse(raw)
+    assert p["heading"] == "Barbier, Jules (1825-1901) och Barbier, Pierre författare"
+    assert p["surname"] == "Barbier"
+    assert p["shelfmarks"] == ["L 107:23:4"]
+    assert "i L 107" not in (p["description"] or "")
+
+
+def test_join_split_name():
+    from pipeline.parse import join_split_name
+    assert join_split_name("Westerb erg, Carl") == "Westerberg, Carl"
+    assert join_split_name("Anckarsvär d, Carl Henrik") == "Anckarsvärd, Carl Henrik"
+    # particles, parishes and words stay
+    assert join_split_name("Fredrika von, x") == "Fredrika von, x"
+    assert join_split_name("Bro sn, Uppland") == "Bro sn, Uppland"
+    assert join_split_name("Skaraborgs län, x") == "Skaraborgs län, x"
+    assert join_split_name("Ekströms död, x") == "Ekströms död, x"
+
+
+def test_shelfmark_after_i_without_colon():
+    p = parse("![text](0,100,900,200) Abel, Carl\n\n![text](0,300,900,400) Brev.\n\n![text](0,500,900,550) i A. 75 a.")
+    assert p["shelfmarks"] == ["A. 75 a"]
+
+
+def test_split_persons():
+    from pipeline.parse import split_persons
+    assert split_persons("Barbier, Jules (1825-1901) och Barbier, Pierre författare") == (
+        "Barbier, Jules (1825-1901)", ["Barbier, Pierre"])
+    assert split_persons("Acke, Johan Axel Gustaf (1859-1924) & Acke, Eva, f. Topelius (1855-1929)") == (
+        "Acke, Johan Axel Gustaf (1859-1924)", ["Acke, Eva"])  # the birth name goes
+    assert split_persons("Aischylos (o. 525-456 f. Kr.) & Sofokles (497-406 f. Kr.) & Euripides (480-406 f. Kr.)")[1] == [
+        "Sofokles", "Euripides"]
+    # a work after the name, a role, an initial alone
+    assert split_persons("Bratt, Peter (1944- ) & Melander, Bo B. Klyvningen.")[1] == ["Melander, Bo B"]
+    assert split_persons("Berling, Christian & Willgren, Olof skåd. Kenta Åhmans Lonely Dreams.")[1] == ["Willgren, Olof"]
+    assert split_persons("Lindeberg, P. E. & G.")[1] == []
+    # not persons: an institution, places, a heading that is no person
+    assert split_persons("Kungl. Vitterhets och Antikvitets Akademien, Stockholm") == (
+        "Kungl. Vitterhets och Antikvitets Akademien, Stockholm", [])
+    assert split_persons("Bitterna socken, Öster- & Väster-, Skarab.län.")[1] == []
+    assert split_persons("Strindberg, August Schwarze Fahnen. München & Leipzig, 1908.")[1] == []
+    assert split_persons("Barn- och ungdomslitteratur i Sverige. Red.: Vivi Edström & Lars Furuland. Nr 1")[1] == []
+
+
+def test_card_03_0160_persons():
+    p = parse("![text](51,150,998,260) Barbi er, Jules (1825-1901) och Barbi er, Pierre författare")
+    assert (p["surname"], p["forenames"], p["dates"], p["role"]) == ("Barbier", "Jules", "1825-1901", None)
+    assert p["others"] == ["Barbier, Pierre"]
+
+
+def test_other_person_with_birth_name_unspaced():
+    from pipeline.parse import split_persons
+    assert split_persons("Acke, Johan Axel Gustaf (1859-1924) & Acke, Eva,f.Topelius (1855-1929)")[1] == ["Acke, Eva"]

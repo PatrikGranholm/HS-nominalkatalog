@@ -11,7 +11,7 @@ efternamnet rätt på 98 %.
 
 | lådor | kort | teckenfel (CER) | personer i filtret |
 |---:|---:|---:|---:|
-| 52 | 35 206 | 0,60 % | 21 722 |
+| 52 | 35 206 | 0,60 % | 21 739 |
 
 Appen är tänkt som ett komplement till KB:s officiella söktjänst för HS nominalkatalog,
 <https://kortkataloger.kb.se/hsnominal/>, inte som en ersättning för den.
@@ -127,8 +127,19 @@ spärrat (”A b e l l”) och följs av förnamn, levnadsår och titel. Följan
 volym eller samling och `Se: …` är en hänvisning. Ett inledande ”+” eller en hörnmarkering (läst som ”L”) före
 rubriken tas bort.
 
-Signum hittas på fyra ställen: efter `i:`, uppe i hörnet över rubriken, som eget block under beskrivningen och sist
-i ett block efter verket. Listor som `D. 1034, 1035` delas upp. Vanliga OCR-fel rättas, till exempel l:et i F.l.,
+Har OCR:en lämnat ett mellanslag kvar i ett spärrat efternamn (”B a r b i e r” läst som ”Barbi er”) fogas en bit
+på en till tre små bokstäver före kommat ihop med ordet före: *Barbier*, *Westerberg*, *Gripenhielm*. Namnpartiklar
+(*von*, *af*), sockenförkortningar (*sn*, *skn*) och ord som *län* lämnas (`join_split_name`, omkring 120 rubriker).
+
+Rubriker med flera personer, förenade med ”&” eller ”och” (*Barbier, Jules (1825-1901) och Barbier, Pierre
+författare*, *Acke, Johan Axel Gustaf (1859-1924) & Acke, Eva*), delas upp (`split_persons`). Den första personen
+får förnamn, levnadsår och titel; de andra hamnar i `others`, utan år och titlar, och räknas i Person-filtret.
+”och” delar bara när det följs av ett namn, ett kommatecken och ett förnamn, så *Svea och Göta hovrätt* lämnas.
+Ett namn med bara förnamn (*& Jacobine, f. Jacobsen*) får den första personens efternamn när alla orden är förnamn
+som katalogen använder. Omkring 240 personkort har fler personer i rubriken.
+
+Signum hittas på fem ställen: efter `i:`, efter `i` utan kolon på en egen rad (”i L 107:23:4”), uppe i hörnet över
+rubriken, som eget block under beskrivningen och sist i ett block efter verket. Listor som `D. 1034, 1035` delas upp. Vanliga OCR-fel rättas, till exempel l:et i F.l.,
 H.l., I.l. och J.l. som läses som 1 eller L (ungefär 600 ställen).
 
 **Rubriktyp** (person, plats, organisation, verk, övrigt) avgörs i `pipeline/names.py`. Katalogens egen form
@@ -167,7 +178,7 @@ matchas mot dem:
 | Carl XII, Karl XII:s | Karl XII |
 | Strindberg | Strindberg, August |
 
-Resultat: 53 580 personvärden på 29 814 kort, 21 722 unika personer. 57 % av de nämnda namnen knyts till en
+Resultat: 53 830 personvärden på 29 817 kort, 21 739 unika personer. 57 % av de nämnda namnen knyts till en
 rubrikperson. Resten är personer utan eget kort, efternamn som delas av flera (Dahlgren, Josephson) och lite
 NER-brus i den långa svansen. Detaljer i [persons.md](persons.md).
 
@@ -177,7 +188,7 @@ Libris auktoriteter och, om Libris saknar personen, i Wikidata. En länk sätts 
 med SBL, VIAF och ISNI. Av 4 709 daterade personer länkas 2 471 (1 853 via Libris, 618 via Wikidata); i en
 handgranskning av 30 slumpade länkar var alla rätt. Odaterade rubriker och nämnda namn får samma länk när alla
 daterade former av personen pekar på samma post, så ”Strindberg, August” utan år länkas men ”Kristina” (flera
-drottningar) gör det inte. Sammanlagt har 9 298 kort en länkad rubrikperson och 4 194 kort minst ett länkat nämnt
+drottningar) gör det inte. Sammanlagt har 9 307 kort en länkad rubrikperson och 4 190 kort minst ett länkat nämnt
 namn. Felaktiga länkar kan spärras eller läggas till för hand i `data/authority/overrides.json`.
 
 ## Signum: normaliserade och filtrerade mot KB:s egna former
@@ -287,8 +298,8 @@ utan att skriva något. Utan sökord gäller filtren hela katalogen, eller den l
 | **Tid** | årsintervall och ett värde per århundrade, t.ex. 1600-talet | årtalen i beskrivning och hänvisningar (`years.py`); ett kort med 1690–1720 hamnar i både 1600- och 1700-talet |
 | **Signum** | klass → serie → volym | normaliserade signum (`shelfValues` i `facets.ts`) |
 | **Låda** | de 52 lådorna, en i taget | kortets plats i katalogen |
-| **Person** | 21 722 personer, en form per person | rubrikpersonen och nämnda personer (`names.py`) |
-| **Titel/yrke** | 1 772 titlar och yrken, en form per titel | rubrikpersonens titlar (`titles.py`), se nedan |
+| **Person** | 21 739 personer, en form per person | rubrikpersonen och nämnda personer (`names.py`) |
+| **Titel/yrke** | 1 715 titlar och yrken, en form per titel | rubrikpersonens titlar (`titles.py`), se nedan |
 
 Under Tid står årsintervallet (”från – till”) ovanför århundradena. Det filtrerar på samma årtal men på enskilda år,
 tillämpas före facetterna och tas när man trycker Enter eller lämnar fältet. Låda räknas som facetterna över de
@@ -308,7 +319,7 @@ dem volymerna. Volymerna i den serie som bara är bokstaven (`D 944`) ligger dir
 klass och en av dess volymer får man hela klassen, eftersom valen kombineras med ELLER. Det finns också en sektion
 Samlingar (Til., Cod. Orient., Osign.), men den är dold eftersom inga kort har sådana värden än.
 
-**Långa listor.** Med 8 649 volymer och 21 722 personer går det inte att visa allt:
+**Långa listor.** Med 8 649 volymer och 21 739 personer går det inte att visa allt:
 
 - Volymlistor byggs först när de öppnas och visar 20 rader. Har listan fler finns en sökruta som matchar början av
   varje del av namnet: `118` hittar `Isl. Papp. Fol. 118` och `B.III.2` hittar Engestr. B.III.2.1–19.
@@ -326,7 +337,7 @@ För hela katalogen är det 35 114 kort, och det går utan märkbar fördröjnin
 
 **Titel/yrke.** Katalogen skriver rubrikpersonens titlar efter namnet, efter levnadsåren när kortet har sådana:
 *Abell, Johan (1650-1710), överste*, *Adlerfelt, Per, riksråd*, *[Achlek, Carl, dräng]*. `pipeline/titles.py` tar
-fram dem, och 9 955 av 26 492 personkort får minst en titel. Varje titel skrivs i en form, så att filtret får ett
+fram dem, och 9 937 av 26 492 personkort får minst en titel. Varje titel skrivs i en form, så att filtret får ett
 värde för den:
 
 - flera titlar delas: *generalmajor, landshövding*, *skald o. professor*

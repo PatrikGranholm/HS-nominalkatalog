@@ -17,7 +17,7 @@ from collections import Counter
 
 from pipeline.authority import Authorities
 from pipeline.kbapi import CACHE, ROOT, load_boxes, load_cards, read_json, write_json
-from pipeline.names import Persons, body_text, card_persons, heading_kind, mentioned_names
+from pipeline.names import Persons, body_text, card_persons, heading_kind, mentioned_names, split_name
 from pipeline.ner import load_ner
 from pipeline.ocr import load_ocr
 from pipeline.parse import collapse_spaced, fold, parse
@@ -63,6 +63,9 @@ def catalogue_stats(tag: str) -> tuple[set[str], Counter, Persons, dict[str, str
                     sur[p["surname"] or ""] += 1
                 if not p["guide"] and heading_kind(p, ner.get(card["id"], {}).get("head")) == "person":
                     persons.add(p["surname"], p["forenames"])
+                    for other in p["others"]:  # "& Acke, Eva", "och Barbier, Pierre"
+                        if "," in other:
+                            persons.add(*split_name(other))
                     titles.update(card_titles(p, "person"))
     return {w for w, n in fore.items() if n > sur[w]}, vocab, persons, merge_variants(titles)
 
@@ -89,6 +92,9 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
         # [x0, y0, x1, y1] on a 0–1000 scale, or null when unknown
         "blocks": [[*(b["box"] or [None] * 4), b["text"]] for b in p["blocks"]],
     })
+    # more persons in the heading: "& Acke, Eva", "och Barbier, Pierre"; forenames
+    # alone share the first person's surname: "Lundegård, Axel & Jeanie" is Jeanie Lundegård
+    rec["others"] = [shared_surname(o, p["surname"], forenames) for o in p["others"]] if rec["kind"] == "person" else []
     # the heading person's titles and occupations, one form each (see pipeline/titles.py)
     variants = title_variants or {}
     rec["titles"] = list(dict.fromkeys(variants.get(t, t) for t in card_titles(p, rec["kind"])))
@@ -103,6 +109,16 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
         if links := authorities.mentions(rec, persons or Persons()):
             rec["mention_links"] = links
     return rec
+
+
+def shared_surname(other: str, surname: str | None, forenames: set[str]) -> str:
+    """"Jeanie" after "Lundegård, Axel" -> "Lundegård, Jeanie": a name without a
+    comma whose words are all forenames the catalogue uses. "Grundel Arvid
+    Filip" starts with a surname and stays."""
+    words = re.findall(r"[^\W\d_]+", other)
+    if surname and "," not in other and all(w in forenames for w in words):
+        return f"{surname}, {other}"
+    return other
 
 
 def split_words(text: str, vocab: Counter) -> list[str]:
