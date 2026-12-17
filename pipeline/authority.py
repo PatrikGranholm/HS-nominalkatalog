@@ -28,6 +28,7 @@ import argparse
 import hashlib
 import json
 import re
+import time
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
@@ -174,8 +175,18 @@ class Fetcher:
 
     def wd(self, **params) -> dict:
         params = {**params, "format": "json"}
-        return self.cached("wikidata", json.dumps(params, sort_keys=True),
-                           lambda: self.wd_client.get_json(WD_API, params=params))
+        return self.cached("wikidata", json.dumps(params, sort_keys=True), lambda: self.wd_fetch(params))
+
+    def wd_fetch(self, params: dict, tries: int = 5, wait: float = 10.0) -> dict:
+        """A Wikidata answer, never an error: the API reports "too busy" in a
+        200 response, which must not be cached as the answer."""
+        for n in range(tries):
+            res = self.wd_client.get_json(WD_API, params=params)
+            if "error" not in res:
+                return res
+            if n + 1 < tries:
+                time.sleep(wait * (n + 1))
+        raise RuntimeError(f"Wikidata: {res['error'].get('code')}: {res['error'].get('info')}")
 
     def wd_entities(self, ids: list[str]) -> dict[str, dict]:
         """Labels and claims of up to 50 items, trimmed to what we use."""
