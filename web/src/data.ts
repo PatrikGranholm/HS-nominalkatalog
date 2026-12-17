@@ -25,6 +25,7 @@ export interface Authority {
 
 /** A description of the card's material elsewhere (see pipeline/links.py). */
 export interface ExternalLink {
+  shelfmark: string; // the card's shelfmark it was found from
   site: "manuscripta" | "arken";
   label: string; // the shelfmark, or the archive's title and signum
   url: string;
