@@ -177,3 +177,19 @@ The transcription conventions are in the docstring of `pipeline/evaluate.py`.
 `evaluate report` compares every result set under `data/ocr/` that covers all ground-truth cards. To compare
 another model, run `pipeline.ocr` on the sample with `--model`. LightOnOCR-3-1B (Mistral3-based) returned empty
 output with transformers 5.19 in the pilot and is not yet usable.
+
+## Releases
+
+Versions follow [semantic versioning](https://semver.org/). To release, set the same version in
+`pyproject.toml` and `web/package.json` (`npm version <x.y.z> --no-git-tag-version` in `web/` also updates the
+lockfile), merge to main, then tag the merge commit and push the tag:
+
+```bash
+git tag -a v1.0.0 -m "v1.0.0"
+git push origin v1.0.0
+```
+
+`.github/workflows/release.yml` checks that the tag matches both versions, runs the tests, builds the site and
+publishes a GitHub release. The release notes are generated from the merged pull requests, and the built site is
+attached as a zip. The site itself is deployed by `pages.yml` on every push to main, as before. Both workflows build
+the site with the composite action in `.github/actions/build-site`.
