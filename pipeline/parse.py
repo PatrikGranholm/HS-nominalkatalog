@@ -42,6 +42,9 @@ SEE_RE = re.compile(r"(?:^|(?<=\s))Se(?: även| också)?\s*(?::\s*|\s+)(\S.*?)\s
 # A block that is nothing but a shelfmark, typed on its own line below the
 # description instead of after "i:": "D 1020 c", "L 70:57", "F.l.9:2.", "A. 177."
 SHELF_ONLY_RE = re.compile(r"\*?\s*(?!U\.\s?å\b)[A-ZÅÄÖ](?:\.\s?[a-zåäö]|[A-Za-zåäö]{0,2})\.?\s?\d+(?:\s?[a-z])?(?:[:.,]\s?\d+[a-z]?)*(?:\s?[a-z])?\.?")
+# The same after "i" without its colon, on a line of its own: "i L 107:23:4",
+# "i A. 75 a."
+I_SHELF_RE = re.compile(r"i\s+(" + SHELF_ONLY_RE.pattern + ")")
 # A shelfmark at the end of a block, after the work it belongs to: "... riksd.
 # 1812. D.1059:3", "... Ep. L. 18: 1-8.", "= Engestr. C.XII.1.6." Not formats
 # or dates ("1 Vol. 4:o", "Jan. 1758", "U.å." for no year) or a year after
@@ -200,6 +203,65 @@ def clean(text: str) -> str:
     return "\n".join(" ".join(ln.split()) for ln in text.splitlines()).strip()
 
 
+# A letter-spaced surname the OCR collapsed all but one space of: "B a r b i e
+# r" read as "Barbi er", "Westerb erg", "Gripenhie lm". A word, a fragment of
+# one to three lower-case letters and the comma after the surname. Not a name
+# particle ("Fredrika von,"), a parish ("Bro sn,", "Giresta skn,") or another
+# word ("Skaraborgs län,", "Ekströms död,").
+SPLIT_NAME_RE = re.compile(r"\b([A-ZÅÄÖ][^\W\d_]+) ([a-zåäöéü]{1,3})(?=,)")
+NOT_FRAGMENTS = {"von", "af", "av", "de", "la", "le", "du", "van", "der", "den", "zu", "di", "da", "y", "e", "del",
+                 "des", "dos", "das", "län", "sn", "skn", "sin", "död", "och", "i", "på", "om", "med", "se", "jfr",
+                 "el", "ur", "vid", "st", "s", "bl", "nr", "ff", "fol", "kr", "ab", "co", "the", "of", "ett", "en", "år"}
+
+
+# More persons in one heading: "Acke, Johan (1859-1924) & Acke, Eva (1855-1929)",
+# "Barbier, Jules (1825-1901) och Barbier, Pierre författare". After "&" a
+# capital; after "och" a name, a comma and a forename, so "Svea och Göta
+# hovrätt" and "landshövding, pres. i Åbo o. Svea hovrätt" are not split.
+OTHER_RE = re.compile(r"\s*&\s*(?=\[?[A-ZÅÄÖ])"
+                      r"|\s+(?:och|o\.)\s+(?=\[?[A-ZÅÄÖ][^\W\d_]*(?:[ -][^\W\d_]+)?,\s*[A-ZÅÄÖ])")
+# A heading person's name without dates, titles or a work after it: "Barbier,
+# Pierre författare", "Willgren, Olof skåd. Kenta Åhmans …", "Melander, Bo B.
+# Klyvningen." -> "Melander, Bo B". Name particles and initials stay.
+NAME_END_RE = re.compile(r'\s*[(\["].*$'
+                         r"|(?:,\s*|\s+)(?!(?:von|af|av|de|la|le|du|van|der|den|zu|di|da)\b)[a-zåäö].*$"
+                         r"|\.\s+[A-ZÅÄÖ][a-zåäö]{2,}.*$")
+# The heading starts with a person: a surname of up to three words and a comma
+# ("Acke, ", "De Besche, "), or a name with dates ("Aischylos (o. 525-456 f. Kr.)").
+PERSON_START_RE = re.compile(r"^\[?[A-ZÅÄÖ][^\W\d_'-]*(?:[ '-][^\W\d_]+){0,2}\s?(?:,|\(\s*[^()]*\d)")
+
+
+def split_persons(heading: str) -> tuple[str, list[str]]:
+    """The first person of a heading, and the others' names, when the heading
+    starts with a person. Not initials alone ("& S. Lindblom"), places
+    ("Öster- & Väster-", "München & Leipzig, 1908") or a name with a work
+    after it, more than four words. A name of forenames only ("& Jacobine, f.
+    MacDowall") shares the first person's surname: see build.card_record."""
+    parts = OTHER_RE.split(heading)
+    if len(parts) == 1 or not PERSON_START_RE.match(parts[0]):
+        return heading, []
+    others = []
+    for part in parts[1:]:
+        name = NAME_END_RE.sub("", part).strip(" ,.[]")
+        words = re.findall(r"[^\W\d_]+", name)
+        if (not words or len(words) > 4 or max(map(len, words)) < 2 or re.match(r"[^\W\d_]+-(?:[\s,]|$)", name)
+                or not re.fullmatch(r"[A-ZÅÄÖ][^,]*(?:,\s*[A-ZÅÄÖ][^,]*)?", name)):
+            continue
+        others.append(name)
+    return parts[0], others
+
+
+def join_split_name(s: str) -> str:
+    """"Barbi er, Jules" -> "Barbier, Jules". A lone "d" or "o" is a particle
+    or "och" after a short word, but the end of a long one: "Anckarsvär d"."""
+    def join(m: re.Match) -> str:
+        word, frag = m[1], m[2]
+        if frag in NOT_FRAGMENTS or (frag in ("d", "o") and len(word) < 6):
+            return m[0]
+        return word + frag
+    return SPLIT_NAME_RE.sub(join, s)
+
+
 def collapse_spaced(s: str) -> str:
     """'A b e l l , Johannes' -> 'Abell, Johannes'."""
     s = SPACED_RE.sub(lambda m: m.group(1).replace(" ", ""), s)
@@ -253,7 +315,7 @@ def parse(raw: str) -> dict:
     text = "\n".join(b["text"] for b in blocks)
     rec: dict = {
         "text": text, "blocks": blocks, "heading": None, "surname": None, "forenames": None,
-        "dates": None, "role": None, "description": None, "shelfmarks": [], "see": [],
+        "dates": None, "role": None, "others": [], "description": None, "shelfmarks": [], "see": [],
         "marker": None, "guide": False, "sort": "",
     }
     if not blocks:
@@ -276,6 +338,9 @@ def parse(raw: str) -> dict:
             continue
         if texts and SHELF_ONLY_RE.fullmatch(t):
             rec["shelfmarks"].append(t.rstrip(".,"))
+            continue
+        if texts and (im := I_SHELF_RE.fullmatch(t)):
+            rec["shelfmarks"].append(im.group(1).rstrip(".,"))
             continue
         rec["shelfmarks"] += [m.group(1).rstrip(".,") for m in SHELF_RE.finditer(t)]
         t = SHELF_RE.sub("", t).strip()
@@ -309,17 +374,18 @@ def parse(raw: str) -> dict:
         if sm:
             rec["see"].append(sm.group(1))
 
-    heading = collapse_spaced(heading_raw).translate(DASHES)
+    heading = join_split_name(collapse_spaced(heading_raw)).translate(DASHES)
     heading = re.sub(r"(?<=[^\W\d_]) - (?=[^\W\d_])", "-", heading)  # "Angered - Strandberg"
     rec["heading"] = heading
+    first, rec["others"] = split_persons(heading)
 
-    dm = DATES_RE.search(heading)
+    dm = DATES_RE.search(first)
     if dm:
         rec["dates"] = dm.group(1).replace(" ", "")
-        rec["role"] = heading[dm.end():].strip(" ,.") or None
-        name_part = heading[: dm.start()]
+        rec["role"] = first[dm.end():].strip(" ,.") or None
+        name_part = first[: dm.start()]
     else:
-        name_part = heading
+        name_part = first
     name_part = name_part.strip(" ,.").strip("[]").strip()
 
     if "," in name_part:

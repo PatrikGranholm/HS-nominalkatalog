@@ -53,3 +53,12 @@ def test_range_labels():
     assert range_label("X-OE_Siffror") == "X-Ö, siffror"
     assert range_label("Me-Moy") == "Me-Moy"
     assert range_label("A-Am") == "A-Am"
+
+
+def test_shared_surname():
+    from pipeline.build import shared_surname
+    forenames = {"Jacobine", "Olof", "Emil", "Einar", "Anne"}
+    assert shared_surname("Jacobine", "Ring", forenames) == "Ring, Jacobine"
+    assert shared_surname("Olof Emil Einar", "Sporrong", forenames) == "Sporrong, Olof Emil Einar"
+    assert shared_surname("Grundel Arvid Filip", "Staaff", forenames) == "Grundel Arvid Filip"
+    assert shared_surname("Barbier, Pierre", "Barbier", forenames) == "Barbier, Pierre"

@@ -81,3 +81,8 @@ def test_mentioned_names_drops_title_word_after_author():
     body = [["PER", w, 1.0, text.index(w), text.index(w) + len(w)]
             for w in ["Herodotos Grekiska", "Afzelius Svenska", "Anders Friske"]]
     assert mentioned_names(rec, body) == ["Herodotos", "Afzelius", "Anders Friske"]
+
+
+def test_card_persons_takes_the_headings_other_persons():
+    rec = {"kind": "person", "surname": "Barbier", "forenames": "Jules", "others": ["Barbier, Pierre"]}
+    assert card_persons(rec, [], Persons()) == ["Barbier, Jules", "Barbier, Pierre"]

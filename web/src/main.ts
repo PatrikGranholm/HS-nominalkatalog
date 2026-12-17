@@ -744,7 +744,7 @@ async function renderCard(r: Route): Promise<void> {
     c ? `<a class="${BTN}" rel="${rel}" href="${hashFor({ ...r, card: c.id })}">${label}</a>` : `<span class="${BTN_OFF}">${label}</span>`;
 
   const fields: [string, string | null | undefined][] = [
-    ["Namn", [card.surname, card.forenames].filter(Boolean).join(", ") || null],
+    ["Namn", [[card.surname, card.forenames].filter(Boolean).join(", "), ...(card.others ?? [])].filter(Boolean).join(" ; ") || null],
     ["Levnadsår", card.dates],
     ["Titel/yrke", card.role || (card.titles?.length ? "" : null)],
     ["Finns i", card.shelfmarks?.join(" ; ")],

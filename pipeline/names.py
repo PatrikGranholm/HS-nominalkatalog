@@ -34,7 +34,7 @@ LEADING = re.compile(r"^(?:Hos|Till|Från|Av|Af|Med|Enl|Jfr|Se)\s+")
 # Capitalised catalogue words NER takes for names.
 NOT_NAMES = {"Fol", "Orig", "Rit", "Anhålla", "Resepass", "Avskrift", "Konc", "Dupl", "Saml", "Vol", "Brev",
              "Anhållan", "Anno", "Comedie", "Qwart", "Guds", "Heraldik", "Mad", "Jesu Christi", "Kristoffers",
-             "Christophers"}
+             "Christophers", "Folio", "Nov", "Skrivelse"}
 # A collection or a law named after a person: "Palmskölds Saml", "Christophers Landslag"
 NOT_NAME_RE = re.compile(r"\b(?:Saml|Landslag)\b", re.I)
 # A name used as a shelfmark ("Rålamb. saml. Fol. 134", "Rålamb.s. Fol. nr 170",
@@ -340,12 +340,16 @@ def person_key(name: str, persons: Persons) -> str:
 
 
 def card_persons(rec: dict, mentions: list[str], persons: Persons) -> list[str]:
-    """Person facet values of a card: the heading person, then the mentioned ones."""
+    """Person facet values of a card: the heading person, the heading's other
+    persons ("& Acke, Eva"), then the mentioned ones."""
     out: list[str] = []
     if rec.get("kind") == "person":
         sur, fore = heading_name(rec.get("surname"), rec.get("forenames"))
         if sur:
             out.append(person_key(f"{sur}, {fore}" if fore else sur, persons))
+        for n in rec.get("others") or []:
+            if (k := person_key(n, persons)) not in out:
+                out.append(k)
     for n in mentions:
         k = person_key(n, persons)
         if k not in out:

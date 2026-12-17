@@ -35,6 +35,7 @@ export interface Card {
   heading?: string | null;
   surname?: string | null;
   forenames?: string | null;
+  others?: string[]; // more persons in the heading: "& Acke, Eva", "och Barbier, Pierre"
   dates?: string | null;
   role?: string | null;
   description?: string | null;
