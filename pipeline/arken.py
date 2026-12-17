@@ -79,16 +79,19 @@ class Fetcher:
 
 
 def catalogue_records(tag: str):
-    """Card records without links, for their shelfmarks."""
+    """Card records without links, for their corrected shelfmarks."""
     from pipeline.build import catalogue_stats, card_record  # build imports pipeline.links
+    from pipeline.corrections import Corrections
     from pipeline.ner import load_ner
     from pipeline.ocr import load_ocr
 
     forenames, _, persons, _ = catalogue_stats(tag)
+    corrections = Corrections.load()
     for box in load_boxes():
         ner = load_ner(tag, box["box"])
         for card in load_cards(box["box"]):
-            yield card_record(card, load_ocr(tag, card), ner.get(card["id"]), forenames, persons)
+            yield card_record(card, load_ocr(tag, card), ner.get(card["id"]), forenames, persons,
+                              corrections=corrections)
 
 
 def main() -> None:

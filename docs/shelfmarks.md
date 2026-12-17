@@ -121,7 +121,8 @@ L (3,937), Engestr. (2,397), I (1,518) and D (1,351). Acc. has 47 cards in 38 vo
   that value would give. With no search, the facets apply to the whole catalogue.
 - **Hierarchy:** class → series → volume. The volumes of the series that is the letter itself (`D 944`) sit
   directly on the letter row. Ep is a class of its own, and its series are the writers' initials (`Ep S`, `Ep L`).
-  A volume belongs to the longest class or series name it starts with.
+  A volume belongs to the longest class or series name it starts with. A class's series are listed in alphabetical
+  order (Fa, Fb, Fc …), its volumes by the chosen order below.
 - **Volume lists** are built only when opened, so the panel stays at a few hundred rows. Each shows 20 volumes,
   plus any selected ones beyond that.
 - **Search box:** lists with more than 20 volumes get one. It matches the start of any part of the name: `118`
@@ -139,7 +140,12 @@ L (3,937), Engestr. (2,397), I (1,518) and D (1,351). Acc. has 47 cards in 38 vo
   have a zero for it (`Ep. 0 6`, O or Ö?), and the rest are odd forms like `Ep.a.8`.
 - **Not on the whitelist:** LA (139 shelfmarks) and NS (24). Bare numbers (`1`, `x. 948:2`) can't be placed.
 - **Possible noise:** the H and J sub-series accept any letter `a`–`x`, so a few one-card series such as Ho, Ja
-  and Jt may be OCR errors. The single letters O (4 cards) and W (2) are also doubtful.
+  and Jt may be OCR errors. The single letter O (4 cards) is also doubtful.
+- **Corrections by hand:** `data/corrections/shelfmarks.json` changes a card's shelfmark as parsed to the right one,
+  or to `null` when it is none, with a note on why (see `pipeline/corrections.py`). The first ones remove the
+  series F, V and W, which KB doesn't have: OCR errors (`F11.9:4` for F.l.9:4, `F. 31` for a handwritten T. 31,
+  `V 97` for Vt 97), typos on the card (`V. 128` for Vt. 128, `F. 89`, most likely Fb 9) and two years read as
+  shelfmarks (`Verser till W. 1722`). The card shows the corrected shelfmark with the card's form beside it.
 - **E:** if E is put back on the whitelist, its series list would also pick up Ep's initials, because the panel
   matches series by prefix.
 - **Series mark after a title:** a mark at the end of a title (`Tilas, … saml. 3. M.23:3`) is not used. In

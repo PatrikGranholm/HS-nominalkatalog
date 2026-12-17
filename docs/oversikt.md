@@ -221,6 +221,11 @@ mönster för handskriftssignum.
 serier och 8 649 volymer. Största klasserna: Autografsamlingen (4 919 kort), V (4 363), L (3 937), Engestr. (2 397),
 I (1 518) och D (1 351). Detaljerna, inklusive hur vitlistan ändras, finns i [shelfmarks.md](shelfmarks.md).
 
+**Rättelser för hand:** `data/corrections/shelfmarks.json` rättar ett signum på ett visst kort, från formen som
+tolkats ur OCR-texten till den rätta, eller till `null` när det inte är något signum (”Verser till W. 1722”). Varje
+rättelse har en kommentar om orsaken, OCR-fel eller skrivfel på kortet. Rättelsen används i filtret, i sökningen och
+för länkarna; kortet visar det rättade signumet med kortets form inom parentes, och transkriptionen är oförändrad.
+En rättelse som inte längre passar, till exempel efter en ny OCR-körning, rapporteras av `pipeline.build`.
 ## Webbappen: allt körs i webbläsaren, utan server
 
 Appen är Vite och TypeScript utan ramverk, med **MiniSearch** för sökindexet och **OpenSeadragon** för bildvisaren.
