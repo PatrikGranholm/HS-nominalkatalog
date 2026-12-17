@@ -161,6 +161,6 @@ L (3,967), Engestr. (2,405), I (2,091) and D (1,417). Rål. has 713 cards in 382
 - **1 for l, undotted:** the I sub-series go by the creator's surname (Ljungquist in I l), and the OCR often
   reads that l as 1. A lone 1 between F, H, I or J and the volume number is the l: `I 1 21 k` is `I l 21 k`
   (eight cards). The dotted form (`I.1.32`) is fixed in the text by `SERIES_L_RE`. `II 16a` (28-0338, Lindblad),
-  which could be I l or Ii, is corrected by hand to `I l 16a`.
+  which could be I l or Ii, is corrected by hand to `Il 16a`.
 - **Named series have no middle level:** Engestr. (849 volumes) and Rål. are flat lists. Engestr. could be grouped
   by B/C and roman numeral.
