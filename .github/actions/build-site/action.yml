@@ -1,0 +1,56 @@
+name: Build site
+description: Build the data, the IIIF manifests and the web app into web/dist.
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+
+    - uses: actions/setup-node@v4
+      with:
+        node-version: "24"
+        cache: npm
+        cache-dependency-path: web/package-lock.json
+
+    - name: Install pipeline
+      shell: bash
+      run: pip install -e .[dev]
+
+    - name: Run tests
+      shell: bash
+      run: pytest -q
+
+    # build.py reads KB's raw manifests from cache/, which is not committed.
+    # Fetch only those: pipeline.harvest would also rewrite the committed
+    # data/cards from KB's live API.
+    - uses: actions/cache@v4
+      with:
+        path: cache/manifests
+        key: manifests-${{ hashFiles('data/boxes.json') }}
+
+    - name: Fetch KB manifests
+      shell: bash
+      run: |
+        python - <<'PY'
+        from pipeline.kbapi import CACHE, KBClient, load_boxes, write_json
+        kb = KBClient()
+        for box in load_boxes():
+            raw = CACHE / "manifests" / f"{box['dark_id']}.json"
+            if not raw.exists():
+                write_json(raw, kb.get_json(box["manifest"], headers={"Accept": "application/ld+json"}), indent=None)
+                print(f"låda {box['box']:2d}: hämtad")
+        PY
+
+    # IIIF ids use build.py's default SITE_URL, https://patrikgranholm.github.io/HS-nominalkatalog
+    - name: Build data and IIIF manifests
+      shell: bash
+      run: python -m pipeline.build
+
+    - name: Build web app
+      shell: bash
+      working-directory: web
+      run: npm ci && npm run build
+      env:
+        BASE_PATH: /${{ github.event.repository.name }}/
