@@ -66,25 +66,32 @@ function signumLabel(v: string): string {
 
 const label = (key: FacetKey, v: string) => (key === "signum" ? signumLabel(v) : valueLabel(key, v));
 
-/** The pills for a route's filters, in the order the sidebar lists them. */
+/** The pills for a route's filters, in the order the sidebar lists them:
+ * Rubriktyp, Person, Titel/yrke, Tid (years, then centuries), Signum, Låda. */
 export function pillsFor(r: Filters, boxLabel: (n: number) => string): Pill[] {
   const pills: Pill[] = [];
-  // set by the card page's links ("Nämnda personer") and the signum row below
-  if (r.field && r.q) pills.push({ kind: "Sökt i", label: FIELDS[r.field].label, without: { field: "" } });
-  if (r.box) pills.push({ kind: "Låda", label: boxLabel(r.box).replace(/^Låda /, ""), without: { box: null } });
-  if (r.from || r.to)
-    pills.push({
-      kind: "Årtal",
-      label: r.from && r.to ? `${r.from}–${r.to}` : r.from ? `${r.from}–` : `–${r.to}`,
-      without: { from: null, to: null },
-    });
-  for (const { key } of FACETS)
+  const facet = (key: FacetKey) => {
     for (const v of r.facets[key])
       pills.push({
         kind: FACET_LABEL[key],
         label: label(key, v),
         without: { facets: { ...r.facets, [key]: r.facets[key].filter((x) => x !== v) } },
       });
+  };
+  // set by the card page's links ("Nämnda personer") and the signum row below
+  if (r.field && r.q) pills.push({ kind: "Sökt i", label: FIELDS[r.field].label, without: { field: "" } });
+  facet("typ");
+  facet("person");
+  facet("titel");
+  if (r.from || r.to)
+    pills.push({
+      kind: "Årtal",
+      label: r.from && r.to ? `${r.from}–${r.to}` : r.from ? `${r.from}–` : `–${r.to}`,
+      without: { from: null, to: null },
+    });
+  facet("sekel");
+  facet("signum");
+  if (r.box) pills.push({ kind: "Låda", label: boxLabel(r.box).replace(/^Låda /, ""), without: { box: null } });
   return pills;
 }
 
