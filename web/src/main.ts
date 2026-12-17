@@ -562,7 +562,10 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
   const letterRows = letters
     .map(([k, n]) => {
       const letter = k.slice(2);
-      const series = byCount(sig, (v) => v.startsWith(`s:${letter}`) && v !== `s:${letter}`);
+      // the letter's series in alphabetical order: Fa, Fb, Fc …
+      const series = [...sig]
+        .filter(([v]) => v.startsWith(`s:${letter}`) && v !== `s:${letter}`)
+        .sort((a, b) => a[0].localeCompare(b[0], "sv"));
       const label = `<b>${esc(letter)}</b>${CLASS_LABELS[letter] ? ` ${esc(CLASS_LABELS[letter])}` : ""}`;
       const sub = series.length
         ? details(`k${letter}`, `${series.length} ${series.length === 1 ? "serie" : "serier"}`, `<ul class="${SUB_LIST}">${series.map(([v, m]) => withVolumes(v, esc(valueLabel("signum", v)), m)).join("")}</ul>`, "sub")
@@ -750,6 +753,13 @@ async function renderCard(r: Route): Promise<void> {
     ["Titel/yrke", card.role || (card.titles?.length ? "" : null)],
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
+  // the shelfmarks, a corrected one with what the card or the OCR has (see data/corrections/)
+  const shelfmarkText = () =>
+    (card.shelfmarks ?? [])
+      .map((s) => highlight(s, terms) + (card.shelfmarks_read?.[s]
+        ? ` <span class="${NOTE}" title="Rättat för hand">(på kortet: ${esc(card.shelfmarks_read[s])})</span>`
+        : ""))
+      .join(" ; ");
   // the titles as written, then each in its single form as a link to the filter
   const titleLinks = (written: string) => {
     const links = (card.titles ?? [])
@@ -803,7 +813,7 @@ async function renderCard(r: Route): Promise<void> {
         card.ocr && !card.guide
           ? `<dl class="grid grid-cols-[max-content_1fr] gap-x-6 gap-y-2 text-sm [&>dt]:text-subtle">${fields
               .filter(([k, v]) => v || (k === "Titel/yrke" && v === "")) // "": titles without written text
-              .map(([k, v]) => `<dt>${k}</dt><dd>${k === "Titel/yrke" ? titleLinks(v!) : highlight(v!, terms)}</dd>`
+              .map(([k, v]) => `<dt>${k}</dt><dd>${k === "Titel/yrke" ? titleLinks(v!) : k === "Finns i" ? shelfmarkText() : highlight(v!, terms)}</dd>`
                 + (k === "Levnadsår" || (k === "Namn" && !card.dates) ? auth : ""))
               .join("")}${external}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="${NOTE}">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""

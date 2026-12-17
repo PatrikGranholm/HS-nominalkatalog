@@ -16,6 +16,7 @@ import re
 from collections import Counter
 
 from pipeline.authority import Authorities
+from pipeline.corrections import Corrections
 from pipeline.kbapi import CACHE, ROOT, load_boxes, load_cards, read_json, write_json
 from pipeline.links import Links
 from pipeline.names import Persons, body_text, card_persons, heading_kind, mentioned_names, split_name
@@ -73,17 +74,20 @@ def catalogue_stats(tag: str) -> tuple[set[str], Counter, Persons, dict[str, str
 
 def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames: set[str] = frozenset(),
                 persons: Persons | None = None, authorities: Authorities | None = None,
-                title_variants: dict[str, str] | None = None, external: Links | None = None) -> dict:
+                title_variants: dict[str, str] | None = None, external: Links | None = None,
+                corrections: Corrections | None = None) -> dict:
     rec = {k: card[k] for k in ("id", "box", "seq", "canvas", "iiif", "width", "height")}
     if not ocr:
         rec["ocr"] = None
         return rec
     p = parse(ocr["text"])
+    # shelfmarks corrected by hand (see pipeline/corrections.py)
+    shelfmarks, corrected = corrections.shelfmarks(card["id"], p["shelfmarks"]) if corrections else (p["shelfmarks"], {})
     rec.update({
         "ocr": {"engine": ocr["engine"], "model": ocr["model"]},
         "heading": p["heading"], "surname": p["surname"], "forenames": p["forenames"],
         "dates": p["dates"], "role": p["role"], "description": p["description"],
-        "shelfmarks": p["shelfmarks"], "see": p["see"], "marker": p["marker"],
+        "shelfmarks": shelfmarks, "see": p["see"], "marker": p["marker"],
         "guide": p["guide"], "sort": p["sort"], "text": p["text"],
         "kind": None if p["guide"] else heading_kind(p, (ner or {}).get("head")),
         "mentions": mentioned_names(p, (ner or {}).get("body"), forenames),
@@ -93,6 +97,8 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
         # [x0, y0, x1, y1] on a 0–1000 scale, or null when unknown
         "blocks": [[*(b["box"] or [None] * 4), b["text"]] for b in p["blocks"]],
     })
+    if corrected:
+        rec["shelfmarks_read"] = corrected  # corrected shelfmark -> as read
     # more persons in the heading: "& Acke, Eva", "och Barbier, Pierre"; forenames
     # alone share the first person's surname: "Lundegård, Axel & Jeanie" is Jeanie Lundegård
     rec["others"] = [shared_surname(o, p["surname"], forenames) for o in p["others"]] if rec["kind"] == "person" else []
@@ -249,10 +255,11 @@ def main() -> None:
     forenames, vocab, persons, title_variants = catalogue_stats(args.tag)
     authorities = Authorities.load()
     external = Links.load()
+    corrections = Corrections.load()
     for box in load_boxes():
         nn = f"{box['box']:02d}"
         ner = load_ner(args.tag, box["box"])
-        records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames, persons, authorities, title_variants, external)
+        records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames, persons, authorities, title_variants, external, corrections)
                    for c in load_cards(box["box"])]
         kb = number_kb(records, kb)
         n_ocr = sum(1 for r in records if r["ocr"])
@@ -269,6 +276,8 @@ def main() -> None:
                                      "label": {"sv": [box["title"]]}})
         print(f"låda {box['box']:2d}: {len(records)} kort, {n_ocr} med OCR")
 
+    for card_id, shelfmark in corrections.unused:
+        print(f"rättelse används inte: {card_id} {shelfmark!r} finns inte bland kortets signum")
     write_json(OUT / "data" / "boxes.json", boxes_out)
     write_json(OUT / "data" / "search.json", search, indent=None)
     write_json(OUT / "iiif" / "collection.json", {
