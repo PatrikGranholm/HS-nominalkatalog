@@ -60,7 +60,8 @@ export interface Card {
   authority?: Authority; // the heading person's
   mention_links?: Record<string, Authority>; // mentioned name -> the person's
   links?: ExternalLink[]; // manuscripta.se and Arken
-  shelfmarks_read?: Record<string, string>; // corrected shelfmark -> as read (data/corrections/)
+  // corrected shelfmark -> what was read, and whether the OCR or the card had it wrong (data/corrections/)
+  shelfmarks_read?: Record<string, { read: string; cause: "ocr" | "card" }>;
   text?: string;
   blocks?: Block[];
 }

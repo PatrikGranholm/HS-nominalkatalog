@@ -226,9 +226,12 @@ I (2 091) och D (1 417). Detaljerna, inklusive hur vitlistan ändras, finns i [s
 
 **Rättelser för hand:** `data/corrections/shelfmarks.json` rättar ett signum på ett visst kort, från formen som
 tolkats ur OCR-texten till den rätta, eller till `null` när det inte är något signum (”Verser till W. 1722”). Varje
-rättelse har en kommentar om orsaken, OCR-fel eller skrivfel på kortet. Rättelsen används i filtret, i sökningen och
-för länkarna; kortet visar det rättade signumet med kortets form inom parentes, och transkriptionen är oförändrad.
-En rättelse som inte längre passar, till exempel efter en ny OCR-körning, rapporteras av `pipeline.build`.
+rättelse anger var felet finns (`cause`: `ocr` när kortet är rätt men lästes fel, `card` när felet står på kortet)
+och har en kommentar. Rättelsen används i filtret, i sökningen och för länkarna. Kortet visar det rättade signumet
+med det som lästes inom parentes, ”(tolkat som II 16a)”, eller det som står på kortet, ”(på kortet: F. 89)”.
+Transkriptionen är oförändrad. En rättelse som inte längre passar, till exempel efter en ny OCR-körning, rapporteras
+av `pipeline.build`.
+
 ## Webbappen: allt körs i webbläsaren, utan server
 
 Appen är Vite och TypeScript utan ramverk, med **MiniSearch** för sökindexet och **OpenSeadragon** för bildvisaren.

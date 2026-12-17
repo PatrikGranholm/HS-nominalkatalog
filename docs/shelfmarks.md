@@ -145,7 +145,9 @@ L (3,967), Engestr. (2,405), I (2,091) and D (1,417). Rål. has 713 cards in 382
   or to `null` when it is none, with a note on why (see `pipeline/corrections.py`). The first ones remove the
   series F, V and W, which KB doesn't have: OCR errors (`F11.9:4` for F.l.9:4, `F. 31` for a handwritten T. 31,
   `V 97` for Vt 97), typos on the card (`V. 128` for Vt. 128, `F. 89`, most likely Fb 9) and two years read as
-  shelfmarks (`Verser till W. 1722`). The card shows the corrected shelfmark with the card's form beside it.
+  shelfmarks (`Verser till W. 1722`). Each correction says where the error is,
+  `"cause": "ocr"` (the card is right, the OCR misread it) or `"card"` (the card is wrong). The card shows the
+  corrected shelfmark with what was read, "(tolkat som II 16a)", or what the card has, "(på kortet: F. 89)".
 - **E:** if E is put back on the whitelist, its series list would also pick up Ep's initials, because the panel
   matches series by prefix.
 - **Series mark after a title:** after "i:", a reference that ends in a shelfmark gives that shelfmark
