@@ -40,6 +40,7 @@ Modellen ger ett block per stycke med koordinater. Blocken styr både fälttolkn
 | Tolka fält | `pipeline/parse.py` | Namn, levnadsår, titel, beskrivning, signum, Se:, årtal. |
 | Personer | `pipeline/ner.py`, `pipeline/names.py` | KB-BERT NER; namnen normaliseras mot katalogens rubriker. |
 | Auktoriteter | `pipeline/authority.py` | Rubrikpersoner med levnadsår länkas till Libris och Wikidata. |
+| Andra kataloger | `pipeline/manuscripta.py`, `pipeline/arken.py` | Signum länkas till manuscripta.se och Arken. |
 | Bygga | `pipeline/build.py` | Sökdata, kortfiler och IIIF-manifest med annoteringar. |
 | Webbapp | `web/` | MiniSearch och OpenSeadragon på KB:s bildserver. |
 
@@ -190,6 +191,15 @@ handgranskning av 30 slumpade länkar var alla rätt. Odaterade rubriker och nä
 daterade former av personen pekar på samma post, så ”Strindberg, August” utan år länkas men ”Kristina” (flera
 drottningar) gör det inte. Sammanlagt har 9 307 kort en länkad rubrikperson och 4 190 kort minst ett länkat nämnt
 namn. Felaktiga länkar kan spärras eller läggas till för hand i `data/authority/overrides.json`.
+
+**Länkar till manuscripta.se och Arken:** kortets signum jämförs med KB:s handskrifter i manuscripta.se och KB:s
+arkiv i Arken. Punkter, mellanslag och ett inledande ”i:” räknas inte, så ”Vp. 11 e” är samma som ”HS Vp11e”. Ett
+signum som pekar in i ett band eller arkiv, ”L 87:8”, leder till hela arkivet ”HS L87” när inget har just det
+signumet. manuscripta.se läses ur en dump av dess databas (`pipeline/manuscripta.py`, 1 089 handskrifter på KB);
+Arken nås via arkivens poster i Libris, bibliografin HARK (`pipeline/arken.py`, 4 942 arkiv). Arkiv matchas inte
+på person: Libris anger en författare som arkivbildare för varje enskilt manuskript, för Strindberg 340 stycken.
+Resultat: 1 132 kort länkas till manuscripta.se och 3 456 kort till 379 arkiv i Arken. Kortet visar länkarna
+under ”Se även”.
 
 ## Signum: normaliserade och filtrerade mot KB:s egna former
 
@@ -401,6 +411,8 @@ python3 -m venv .venv
   --tag LightOnOCR-3-0.8B-grounding-1536px
 .venv/bin/python -m pipeline.ner
 .venv/bin/python -m pipeline.authority --workers 4   # Libris och Wikidata, ca 1 h första gången
+.venv/bin/python -m pipeline.manuscripta        # ur ../manuscripta/data/msDescs
+.venv/bin/python -m pipeline.arken              # Libris (HARK), ca 15 min första gången
 .venv/bin/python -m pipeline.build              # web/public/data, web/public/iiif
 
 cd web && npm install && npm run dev

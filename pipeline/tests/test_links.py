@@ -1,0 +1,62 @@
+from pipeline.arken import archive, arken_url
+from pipeline.links import Links, shelfmark_key, shelfmark_keys
+
+MANUSCRIPTA = [
+    {"shelfmark": "A 24", "url": "https://www.manuscripta.se/ms/100214"},
+    {"shelfmark": "Va 7:1", "url": "https://www.manuscripta.se/ms/101001"},
+    {"shelfmark": "Isl. papp. 4:o 56", "url": "https://www.manuscripta.se/ms/101500"},
+]
+ARKEN = [
+    {"libris": "l87", "signum": "HS L87", "title": "Ellen Hagens samling",
+     "url": "https://arken.kb.se/SE-S-HS-L87"},
+    {"libris": "acc", "signum": "HS Acc2010/25", "title": "Ninnan Santesson : Brev",
+     "url": "https://arken.kb.se/SE-S-HS-Acc2010-25"},
+]
+
+
+def card(shelfmarks=()):
+    return {"shelfmarks": list(shelfmarks)}
+
+
+def test_shelfmark_key():
+    assert shelfmark_key("i: Vp. 11 e") == shelfmark_key("HS Vp11e") == "vp11e"
+    assert shelfmark_key("Isl. papp. 4:o 56") == "islpapp4:o56"
+
+
+def test_a_part_also_matches_the_whole():
+    assert shelfmark_keys("L 87:8") == ["l87:8", "l87"]
+    assert shelfmark_keys("Isl. papp. 4:o 56") == ["islpapp4:o56"]  # "4:o" is a format, not a part
+
+
+def test_manuscripta_by_shelfmark():
+    links = Links(MANUSCRIPTA)
+    assert links.card(card(["A. 24"])) == [{"site": "manuscripta", "label": "A 24", "url": MANUSCRIPTA[0]["url"]}]
+    assert links.card(card(["Va 7:1"]))[0]["url"] == MANUSCRIPTA[1]["url"]  # the exact one, not "Va 7"
+    assert links.card(card(["A 240"])) == []
+
+
+def test_arken_by_shelfmark_and_whole_archive():
+    links = Links(arken=ARKEN)
+    assert links.card(card(["HS Acc2010/25"]))[0]["url"] == "https://arken.kb.se/SE-S-HS-Acc2010-25"
+    assert links.card(card(["L 87:8"])) == [
+        {"site": "arken", "label": "Ellen Hagens samling (HS L87)", "url": "https://arken.kb.se/SE-S-HS-L87"}]
+
+
+def test_archive_from_libris_search():
+    item = {"@id": "https://libris.kb.se/2h6jk2gw0htdgpxt#it",
+            "identifiedBy": [{"@type": "Identifier", "qualifier": ["(KB-signum)"], "value": "HS Acc2010/25"}],
+            "hasTitle": [{"@type": "Title", "mainTitle": "Ninnan Santesson", "subtitle": "Brev och anteckningsböcker"}],
+            "instanceOf": {"contribution": [
+                {"@type": "PrimaryContribution", "role": [{"label": "arkivbildare"}],
+                 "agent": {"@type": "Person", "familyName": "Santesson", "givenName": "Ninnan", "lifeSpan": "1891-1969"}},
+                {"@type": "Contribution", "agent": {"@type": "Organization", "name": "Svenska Akademien"}}]}}
+    assert archive(item) == {"libris": "2h6jk2gw0htdgpxt", "signum": "HS Acc2010/25",
+                             "title": "Ninnan Santesson : Brev och anteckningsböcker"}
+
+
+def test_arken_url_from_full_record():
+    record = {"@graph": [{"@id": "https://libris.kb.se/m2r34mdsk64w81mk"},
+                         {"@id": "https://libris.kb.se/m2r34mdsk64w81mk#it",
+                          "isPrimaryTopicOf": [{"@type": "Document", "uri": ["https://arken.kb.se/SE-S-HS-SgKB_Dossier4"]}]}]}
+    assert arken_url(record) == "https://arken.kb.se/SE-S-HS-SgKB_Dossier4"
+    assert arken_url({"@graph": [{}]}) is None

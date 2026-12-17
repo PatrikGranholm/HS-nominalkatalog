@@ -759,6 +759,12 @@ async function renderCard(r: Route): Promise<void> {
     return highlight(written, terms) + (links ? ` <span class="text-2xs text-subtle">(${links})</span>` : "");
   };
   const auth = card.authority ? `<dt>Auktoritet</dt><dd class="text-xs">${authorityLinks(card.authority)}</dd>` : "";
+  const SITES = { manuscripta: "manuscripta.se", arken: "Arken" };
+  const external = card.links?.length
+    ? `<dt>Se även</dt><dd><ul class="m-0 list-none p-0">${card.links
+        .map((l) => `<li>${SITES[l.site]}: <a href="${esc(l.url)}">${esc(l.label)}</a></li>`)
+        .join("")}</ul></dd>`
+    : "";
   const yearText = card.years?.map(([a, b]) => (a === b ? String(a) : `${a}–${b}`)).join(", ");
   const kinds = { person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt" };
   const see = card.see?.length
@@ -799,7 +805,7 @@ async function renderCard(r: Route): Promise<void> {
               .filter(([k, v]) => v || (k === "Titel/yrke" && v === "")) // "": titles without written text
               .map(([k, v]) => `<dt>${k}</dt><dd>${k === "Titel/yrke" ? titleLinks(v!) : highlight(v!, terms)}</dd>`
                 + (k === "Levnadsår" || (k === "Namn" && !card.dates) ? auth : ""))
-              .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="${NOTE}">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
+              .join("")}${external}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="${NOTE}">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""
       }
       ${

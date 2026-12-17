@@ -23,6 +23,13 @@ export interface Authority {
   isni?: string;
 }
 
+/** A description of the card's material elsewhere (see pipeline/links.py). */
+export interface ExternalLink {
+  site: "manuscripta" | "arken";
+  label: string; // the shelfmark, or the archive's title and signum
+  url: string;
+}
+
 export interface Card {
   id: string;
   box: number;
@@ -51,6 +58,7 @@ export interface Card {
   kb?: number | null; // number in KB's search service, kortkataloger.kb.se/hsnominal/{kb}/
   authority?: Authority; // the heading person's
   mention_links?: Record<string, Authority>; // mentioned name -> the person's
+  links?: ExternalLink[]; // manuscripta.se and Arken
   text?: string;
   blocks?: Block[];
 }
