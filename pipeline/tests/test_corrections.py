@@ -2,14 +2,14 @@ from pipeline.corrections import SHELFMARKS, Corrections
 from pipeline.kbapi import read_json
 
 FIXES = {
-    "28-0702": [{"from": "F. 89", "to": "Fb 9", "note": ""}],
-    "51-0015": [{"from": "W. 1722", "to": None, "note": ""}],
+    "28-0702": [{"from": "F. 89", "to": "Fb 9", "cause": "card", "note": ""}],
+    "51-0015": [{"from": "W. 1722", "to": None, "cause": "ocr", "note": ""}],
 }
 
 
 def test_corrected_and_as_read():
     c = Corrections(FIXES)
-    assert c.shelfmarks("28-0702", ["F. 89"]) == (["Fb 9"], {"Fb 9": "F. 89"})
+    assert c.shelfmarks("28-0702", ["F. 89"]) == (["Fb 9"], {"Fb 9": {"read": "F. 89", "cause": "card"}})
 
 
 def test_null_drops_a_non_shelfmark():
@@ -33,4 +33,5 @@ def test_correction_file_is_well_formed():
     for card_id, fixes in read_json(SHELFMARKS).items():
         assert len(card_id) == 7 and card_id[2] == "-"
         for f in fixes:
-            assert set(f) == {"from", "to", "note"} and f["from"] and f["note"]
+            assert set(f) == {"from", "to", "cause", "note"} and f["from"] and f["note"]
+            assert f["cause"] in ("ocr", "card")

@@ -98,7 +98,7 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
         "blocks": [[*(b["box"] or [None] * 4), b["text"]] for b in p["blocks"]],
     })
     if corrected:
-        rec["shelfmarks_read"] = corrected  # corrected shelfmark -> as read
+        rec["shelfmarks_read"] = corrected  # corrected shelfmark -> {"read", "cause": "ocr" | "card"}
     # more persons in the heading: "& Acke, Eva", "och Barbier, Pierre"; forenames
     # alone share the first person's surname: "Lundegård, Axel & Jeanie" is Jeanie Lundegård
     rec["others"] = [shared_surname(o, p["surname"], forenames) for o in p["others"]] if rec["kind"] == "person" else []

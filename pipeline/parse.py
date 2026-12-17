@@ -63,6 +63,65 @@ END_SHELF_RE = re.compile(
 # part of one shelfmark.
 SHELF_LIST_RE = re.compile(r"(\*?\s?[A-ZÅÄÖ][A-Za-zåäö]{0,2}\.\s?)(\d+\s?[a-z]?(?:\s?,\s?\d+\s?[a-z]?)+)")
 
+# Rålamb's collection, by format and number, at the end of a line: "Rålamb. Fol.
+# N:o 94.", "= Rålamb. 4:0., nr.50.", "Rål. 4:o 174", "Rålamb. 4:o N:o 59,65"
+# (two volumes), "… 23,24,24a,105-125b" (a range stays one shelfmark).
+_RAL_NO = r"\d{1,4}\s?[a-z]?(?:\s?[-–]\s?\d{1,4}\s?[a-z]?)?"
+RAL_RE = re.compile(
+    r"(?:^|(?<=[\s=.]))(R[åa]l(?:amb|ams)?\.?\s?(?:s(?:aml)?\.\s?)?(?:Fol|4:[o0]|8:[o0]|12:[o0])\.?,?\s?"
+    r"(?:(?:N:o|[Nn]r)[.,]?\s?)?)(" + _RAL_NO + r"(?:\s?,\s?" + _RAL_NO + r")*)\.?\s*$", re.M)
+# A reference with its shelfmark at the end, after "i:": "Utläggning och övers.
+# av Den heliga skrift, s. 390-406. = A. 1", "Eichhorn, Konsthist. saml. 5. I. 15".
+# The OCR's "l" for the number 1: "= A. l".
+TRAILING_L_RE = re.compile(r"(?<=[A-ZÅÄÖ]\.\s)l\.?$|(?<=[A-ZÅÄÖ]\.)l\.?$")
+I_PREFIX_RE = re.compile(r"(?:i\s*[:;]\s*)?[\s*×=]*")
+
+
+def ral_shelfmarks(line: str) -> list[str]:
+    """The Rålamb shelfmarks at the end of a line, one per number."""
+    m = RAL_RE.search(line)
+    if not m:
+        return []
+    return [m[1] + n.strip() for n in m[2].split(",")]
+
+
+def shelfmarks_of_reference(s: str) -> list[str]:
+    """The shelfmarks at the end of a reference, "… Lovisa Ulrika. D. 934, D. 934 a"
+    giving both; the text as it is when it is a shelfmark itself ("i: Vt. 128")
+    or has none at the end ("Autografsaml")."""
+    t = TRAILING_L_RE.sub("1", " ".join(s.split()))
+    found = []
+    while (m := END_SHELF_RE.search(t)) and not I_PREFIX_RE.fullmatch(t[: m.start(1)]):
+        found.insert(0, m.group(1).strip())
+        t = t[: m.start(1)].rstrip(" =")
+        if not t.endswith(","):
+            break
+        t = t[:-1]
+    return found or [s]
+
+# A volume number spaced out by the typewriter and read digit by digit: "L 1 1
+# c:1-4" is L 11 c:1-4, "L 6 9 : 1 1 9" L 69:119 (the rest is joined too). Only
+# when the series' number itself is spaced, and only runs of single digits: in
+# "I 1 39" the 1 is the OCR's l (Il 39), and "Vp 11d:1992/93:8 2 vol" stays.
+# Not Ep, whose "Ep. 0 6" has a misread initial.
+SPACED_VOLUME_RE = re.compile(r"[A-ZÅÄÖ][a-zåäö]?\.?\s\d(?: \d)+(?![\d\w])")
+SPACED_DIGITS_RE = re.compile(r"(?<![\d\w])\d(?: \d)+(?![\d\w])")
+
+
+# The undotted form of SERIES_L_RE's l: "I 1 21 k" is I l 21 k (the I series
+# go by the creator's surname, Ljungquist in I l). A lone 1 between the series
+# letter and the volume number can only be the sub-series' l.
+SERIES_L_UNDOTTED_RE = re.compile(r"^((?:i:\s*)?[FHIJ] )1(?= \d)")
+
+
+def join_spaced_digits(s: str) -> str:
+    """The shelfmark with the OCR's spacing and 1-for-l errors in its series and
+    volume number undone."""
+    s = SERIES_L_UNDOTTED_RE.sub(r"\1l", s)
+    if s.startswith("Ep") or not SPACED_VOLUME_RE.match(s):
+        return s
+    return SPACED_DIGITS_RE.sub(lambda m: m[0].replace(" ", ""), s)
+
 
 def split_shelf_list(s: str) -> list[str]:
     m = SHELF_LIST_RE.fullmatch(s)
@@ -342,7 +401,7 @@ def parse(raw: str) -> dict:
         if texts and (im := I_SHELF_RE.fullmatch(t)):
             rec["shelfmarks"].append(im.group(1).rstrip(".,"))
             continue
-        rec["shelfmarks"] += [m.group(1).rstrip(".,") for m in SHELF_RE.finditer(t)]
+        rec["shelfmarks"] += [x for m in SHELF_RE.finditer(t) for x in shelfmarks_of_reference(m.group(1).rstrip(".,"))]
         t = SHELF_RE.sub("", t).strip()
         if t:
             texts.append(t)
@@ -350,12 +409,16 @@ def parse(raw: str) -> dict:
     # shelfmarks typed after each work in the description or references
     have = "".join(rec["shelfmarks"]).replace(" ", "")
     for t in texts[1:]:
+        if ral := [r for line in t.split("\n") for r in ral_shelfmarks(line.strip())]:
+            rec["shelfmarks"] += [r for r in ral if r.replace(" ", "") not in have]
+            have += "".join(ral).replace(" ", "")
+            continue
         m = END_SHELF_RE.search(" ".join(t.split()))
         if m and m.group(1).replace(" ", "") not in have:
             rec["shelfmarks"].append(m.group(1).strip())
             have += m.group(1).replace(" ", "")
 
-    rec["shelfmarks"] = [s for sm in rec["shelfmarks"] for s in split_shelf_list(sm)]
+    rec["shelfmarks"] = [s for sm in rec["shelfmarks"] for s in split_shelf_list(join_spaced_digits(sm))]
 
     heading_raw = " ".join(texts[0].split()) if texts else ""
     body = texts[1:]

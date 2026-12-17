@@ -755,13 +755,13 @@ async function renderCard(r: Route): Promise<void> {
     ["Titel/yrke", card.role || (card.titles?.length ? "" : null)],
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
-  // the shelfmarks, a corrected one with what the card or the OCR has (see data/corrections/)
+  // the shelfmarks, a corrected one with what the OCR read or the card has (see data/corrections/)
   // and the descriptions found from it in manuscripta.se and Arken: one shelfmark a line when there are any
   const SITES = { manuscripta: "manuscripta.se", arken: "Arken" };
   const shelfmarkText = () => {
     const items = (card.shelfmarks ?? []).map((s) =>
       highlight(s, terms)
-      + (card.shelfmarks_read?.[s] ? ` <span class="${NOTE}" title="Rättat för hand">(på kortet: ${esc(card.shelfmarks_read[s])})</span>` : "")
+      + (card.shelfmarks_read?.[s] ? ` <span class="${NOTE}" title="Rättat för hand">(${card.shelfmarks_read[s].cause === "card" ? "på kortet:" : "tolkat som"} ${esc(card.shelfmarks_read[s].read)})</span>` : "")
       + (card.links ?? [])
         .filter((l) => l.shelfmark === s)
         .map((l) => ` <span class="text-subtle">→</span> ${SITES[l.site]}: <a class="inline-flex items-center gap-1" href="${esc(l.url)}" ${NEW_TAB}>${esc(l.label)}${EXT}</a>`)

@@ -330,3 +330,48 @@ def test_card_03_0160_persons():
 def test_other_person_with_birth_name_unspaced():
     from pipeline.parse import split_persons
     assert split_persons("Acke, Johan Axel Gustaf (1859-1924) & Acke, Eva,f.Topelius (1855-1929)")[1] == ["Acke, Eva"]
+
+
+def test_ralamb_shelfmarks():
+    from pipeline.parse import ral_shelfmarks
+    assert ral_shelfmarks("Rålamb. 4:o N:o 59,65.") == ["Rålamb. 4:o N:o 59", "Rålamb. 4:o N:o 65"]
+    assert ral_shelfmarks("Kavallerireglemente. Afskr.- = Rålamb. 4:0., nr.50.") == ["Rålamb. 4:0., nr.50"]
+    assert ral_shelfmarks("Rålamb. 4:o N:o 23,24a,105-125b.") == [
+        "Rålamb. 4:o N:o 23", "Rålamb. 4:o N:o 24a", "Rålamb. 4:o N:o 105-125b"]
+    # the name, not the collection
+    assert ral_shelfmarks("Diarium … med Clas Rålamb, 1657-1658. Frag. Orig. 4:o.") == []
+
+
+def test_card_29_0422():
+    text = ("Luther, Martin\n\nUtläggning öfver evangelisten Johannes 14e och 15e kapitel. Öfvers. "
+            "samt 16e och 17e kap.\n\nRålamb. 4:o N:o 59,65.")
+    assert parse(text)["shelfmarks"] == ["Rålamb. 4:o N:o 59", "Rålamb. 4:o N:o 65"]
+
+
+def test_shelfmark_at_the_end_of_a_reference():
+    from pipeline.parse import shelfmarks_of_reference as ref
+    assert ref("Utläggnning och övers. av Den heliga skrift, s. 390-406. = A. 1") == ["A. 1"]
+    assert ref("Utläggning och övers. av Den heliga skrift, s.327-372. = A. l") == ["A. 1"]  # OCR l for 1
+    assert ref("Brev till drottning Lovisa Ulrika. D. 934, D. 934 a") == ["D. 934", "D. 934 a"]
+    # a shelfmark itself, or a reference without one, stays as it is
+    assert ref("i: V. 128") == ["i: V. 128"]
+    assert ref("Engestr. B.I.2:3") == ["Engestr. B.I.2:3"]
+    assert ref("Autografsaml") == ["Autografsaml"]
+
+
+def test_card_12_0638():
+    text = ("Esters bok\n\nSvensk övers. av Jöns Budde.- i: Utläggnning och övers. av Den heliga skrift, "
+            "s. 390-406. = A. 1.")
+    assert parse(text)["shelfmarks"] == ["A. 1"]
+
+
+def test_spaced_volume_number():
+    from pipeline.parse import join_spaced_digits as j
+    assert j("L 1 1 c:1-4") == "L 11 c:1-4"  # 26-0140
+    assert j("L 6 9 : 1 1 9") == "L 69 : 119"
+    assert j("I 1 39") == "I l 39"  # the OCR's 1 for the l of I.l., not I 139
+    assert j("I 1 21 k") == "I l 21 k"  # 29-0038, Ljungquist
+    assert j("I 1 34: 8-13") == "I l 34: 8-13"
+    assert j("I. 1") == "I. 1" and j("J 1") == "J 1"  # no volume number after it
+    assert j("Vp 11d:1992/93:8 2 vol") == "Vp 11d:1992/93:8 2 vol"
+    assert j("Ep. 0 6") == "Ep. 0 6"
