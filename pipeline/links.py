@@ -69,14 +69,14 @@ class Links:
         return list(dict.fromkeys(ids))
 
     def card(self, rec: dict) -> list[dict]:
-        """[{"site", "label", "url"}]: manuscripta.se, then Arken."""
+        """[{"shelfmark", "site", "label", "url"}]: per card shelfmark, its
+        manuscripta.se manuscript, then its Arken archive. A link found from two
+        shelfmarks is kept at the first."""
         out = []
         for s in rec.get("shelfmarks") or []:
             if ms := match_shelfmark(s, self.manuscripta):
-                out.append({"site": "manuscripta", "label": ms["shelfmark"], "url": ms["url"]})
-        for i in self.arken_ids(rec):
-            a = self.arken[i]
-            if a.get("url"):
+                out.append({"shelfmark": s, "site": "manuscripta", "label": ms["shelfmark"], "url": ms["url"]})
+            if (i := match_shelfmark(s, self.arken_by_signum)) and (a := self.arken[i]).get("url"):
                 label = f"{a['title']} ({a['signum']})" if a.get("title") else a["signum"]
-                out.append({"site": "arken", "label": label, "url": a["url"]})
-        return list({x["url"]: x for x in out}.values())
+                out.append({"shelfmark": s, "site": "arken", "label": label, "url": a["url"]})
+        return list({x["url"]: x for x in reversed(out)}.values())[::-1]

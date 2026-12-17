@@ -30,7 +30,8 @@ def test_a_part_also_matches_the_whole():
 
 def test_manuscripta_by_shelfmark():
     links = Links(MANUSCRIPTA)
-    assert links.card(card(["A. 24"])) == [{"site": "manuscripta", "label": "A 24", "url": MANUSCRIPTA[0]["url"]}]
+    assert links.card(card(["A. 24"])) == [
+        {"shelfmark": "A. 24", "site": "manuscripta", "label": "A 24", "url": MANUSCRIPTA[0]["url"]}]
     assert links.card(card(["Va 7:1"]))[0]["url"] == MANUSCRIPTA[1]["url"]  # the exact one, not "Va 7"
     assert links.card(card(["A 240"])) == []
 
@@ -39,7 +40,13 @@ def test_arken_by_shelfmark_and_whole_archive():
     links = Links(arken=ARKEN)
     assert links.card(card(["HS Acc2010/25"]))[0]["url"] == "https://arken.kb.se/SE-S-HS-Acc2010-25"
     assert links.card(card(["L 87:8"])) == [
-        {"site": "arken", "label": "Ellen Hagens samling (HS L87)", "url": "https://arken.kb.se/SE-S-HS-L87"}]
+        {"shelfmark": "L 87:8", "site": "arken", "label": "Ellen Hagens samling (HS L87)",
+         "url": "https://arken.kb.se/SE-S-HS-L87"}]
+
+
+def test_a_link_from_two_shelfmarks_stays_at_the_first():
+    links = Links(arken=ARKEN)
+    assert [x["shelfmark"] for x in links.card(card(["L 87:1", "L 87:8"]))] == ["L 87:1"]
 
 
 def test_archive_from_libris_search():

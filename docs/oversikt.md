@@ -198,8 +198,8 @@ signum som pekar in i ett band eller arkiv, ”L 87:8”, leder till hela arkive
 signumet. manuscripta.se läses ur en dump av dess databas (`pipeline/manuscripta.py`, 1 089 handskrifter på KB);
 Arken nås via arkivens poster i Libris, bibliografin HARK (`pipeline/arken.py`, 4 942 arkiv). Arkiv matchas inte
 på person: Libris anger en författare som arkivbildare för varje enskilt manuskript, för Strindberg 340 stycken.
-Resultat: 1 132 kort länkas till manuscripta.se och 3 456 kort till 379 arkiv i Arken. Kortet visar länkarna
-under ”Se även”.
+Resultat: 1 132 kort länkas till manuscripta.se och 3 456 kort till 379 arkiv i Arken. Kortet visar varje länk
+efter signumet den hittats från, under ”Finns i”.
 
 ## Signum: normaliserade och filtrerade mot KB:s egna former
 

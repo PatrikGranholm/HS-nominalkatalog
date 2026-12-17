@@ -56,7 +56,7 @@ function authorityLinks(a: Authority | undefined): string {
   ];
   return links
     .filter(([id]) => id)
-    .map(([, label, url]) => `<a class="decoration-1 underline-offset-[0.2em] not-first:before:mx-[0.45em] not-first:before:inline-block not-first:before:text-subtle not-first:before:content-['·']" href="${esc(url)}">${label}</a>`)
+    .map(([, label, url]) => `<a class="decoration-1 underline-offset-[0.2em] not-first:before:mx-[0.45em] not-first:before:inline-block not-first:before:text-subtle not-first:before:content-['·']" href="${esc(url)}" ${NEW_TAB}>${label}</a>`)
     .join("");
 }
 
@@ -170,6 +170,8 @@ const BTN_OFF = "inline-flex min-h-8 items-center justify-center gap-1 rounded b
 // links out, as rounded pills with an arrow
 const PILL = "inline-flex items-center gap-1.5 rounded-full border border-line-strong px-3 py-1 text-xs font-medium text-body no-underline transition-colors hover:bg-hover hover:no-underline";
 const LINK = `<svg class="size-3.5 text-subtle" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M6.5 9.5a3 3 0 0 0 4.2 0l2.3-2.3a3 3 0 0 0-4.2-4.2l-.8.8M9.5 6.5a3 3 0 0 0-4.2 0L3 8.8a3 3 0 0 0 4.2 4.2l.8-.8"/></svg>`;
+// links to other sites open in a new tab
+const NEW_TAB = `target="_blank" rel="noopener"`;
 const EXT = `<svg class="size-3 text-subtle" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><path d="M7 1.5h3.5V5M10.5 1.5 5.5 6.5M9 7.5V10a.5.5 0 0 1-.5.5h-6.5a.5.5 0 0 1-.5-.5V3.5a.5.5 0 0 1 .5-.5H4.5"/></svg>`;
 // facet panel: the top sections, and the volume and series lists inside them
 const FACET_LIST = "px-2 pb-1";
@@ -191,9 +193,9 @@ function renderHome(r: Route): void {
         <h1 class="mt-2 mb-4 font-serif text-3xl font-medium tracking-tight text-balance">Sök i kortkatalogen över KB:s handskriftssamling</h1>
         <p class="my-3 leading-relaxed">Katalogen består av ${total.toLocaleString("sv")} kort i ${boxes.length} lådor, digitaliserade av Kungliga biblioteket
         och tillgängliga via IIIF. Texten på korten har tolkats automatiskt med
-        <a href="https://huggingface.co/lightonai/LightOnOCR-3-0.8B">LightOnOCR-3</a> och kan innehålla fel – kontrollera alltid mot bilden.</p>
+        <a href="https://huggingface.co/lightonai/LightOnOCR-3-0.8B" ${NEW_TAB}>LightOnOCR-3</a> och kan innehålla fel – kontrollera alltid mot bilden.</p>
         <p class="my-3 leading-relaxed">Den här tjänsten är ett komplement till KB:s officiella söktjänst för katalogen,
-        <a href="${OFFICIAL}">HS nominalkatalog på kortkataloger.kb.se</a>.</p>
+        <a href="${OFFICIAL}" ${NEW_TAB}>HS nominalkatalog på kortkataloger.kb.se</a>.</p>
       </div>
       <h2 class="mt-10 mb-4 font-serif text-xl font-medium">Bläddra låda för låda</h2>
       <ol class="grid grid-cols-[repeat(auto-fill,minmax(200px,1fr))] gap-3">
@@ -754,12 +756,20 @@ async function renderCard(r: Route): Promise<void> {
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
   // the shelfmarks, a corrected one with what the card or the OCR has (see data/corrections/)
-  const shelfmarkText = () =>
-    (card.shelfmarks ?? [])
-      .map((s) => highlight(s, terms) + (card.shelfmarks_read?.[s]
-        ? ` <span class="${NOTE}" title="Rättat för hand">(på kortet: ${esc(card.shelfmarks_read[s])})</span>`
-        : ""))
-      .join(" ; ");
+  // and the descriptions found from it in manuscripta.se and Arken: one shelfmark a line when there are any
+  const SITES = { manuscripta: "manuscripta.se", arken: "Arken" };
+  const shelfmarkText = () => {
+    const items = (card.shelfmarks ?? []).map((s) =>
+      highlight(s, terms)
+      + (card.shelfmarks_read?.[s] ? ` <span class="${NOTE}" title="Rättat för hand">(på kortet: ${esc(card.shelfmarks_read[s])})</span>` : "")
+      + (card.links ?? [])
+        .filter((l) => l.shelfmark === s)
+        .map((l) => ` <span class="text-subtle">→</span> ${SITES[l.site]}: <a class="inline-flex items-center gap-1" href="${esc(l.url)}" ${NEW_TAB}>${esc(l.label)}${EXT}</a>`)
+        .join(""));
+    return card.links?.length
+      ? `<ul class="m-0 list-none p-0">${items.map((i) => `<li>${i}</li>`).join("")}</ul>`
+      : items.join(" ; ");
+  };
   // the titles as written, then each in its single form as a link to the filter
   const titleLinks = (written: string) => {
     const links = (card.titles ?? [])
@@ -769,12 +779,6 @@ async function renderCard(r: Route): Promise<void> {
     return highlight(written, terms) + (links ? ` <span class="text-2xs text-subtle">(${links})</span>` : "");
   };
   const auth = card.authority ? `<dt>Auktoritet</dt><dd class="text-xs">${authorityLinks(card.authority)}</dd>` : "";
-  const SITES = { manuscripta: "manuscripta.se", arken: "Arken" };
-  const external = card.links?.length
-    ? `<dt>Se även</dt><dd><ul class="m-0 list-none p-0">${card.links
-        .map((l) => `<li>${SITES[l.site]}: <a href="${esc(l.url)}">${esc(l.label)}</a></li>`)
-        .join("")}</ul></dd>`
-    : "";
   const yearText = card.years?.map(([a, b]) => (a === b ? String(a) : `${a}–${b}`)).join(", ");
   const kinds = { person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt" };
   const see = card.see?.length
@@ -815,7 +819,7 @@ async function renderCard(r: Route): Promise<void> {
               .filter(([k, v]) => v || (k === "Titel/yrke" && v === "")) // "": titles without written text
               .map(([k, v]) => `<dt>${k}</dt><dd>${k === "Titel/yrke" ? titleLinks(v!) : k === "Finns i" ? shelfmarkText() : highlight(v!, terms)}</dd>`
                 + (k === "Levnadsår" || (k === "Namn" && !card.dates) ? auth : ""))
-              .join("")}${external}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="${NOTE}">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
+              .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="${NOTE}">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""
       }
       ${
@@ -828,12 +832,12 @@ async function renderCard(r: Route): Promise<void> {
       }
       <h3 class="mt-8 mb-2 text-sm font-medium">Länkar</h3>
       <p class="m-0 flex flex-wrap gap-2">
-        ${box ? `<a class="${PILL}" href="${box.digitalt}">Visa lådan i KB Digitalt${EXT}</a>` : ""}
-        ${card.kb ? `<a class="${PILL}" href="${OFFICIAL}${card.kb}/">Kortet i KB:s officiella söktjänst${EXT}</a>` : `<a class="${PILL}" href="${OFFICIAL}">KB:s officiella söktjänst${EXT}</a>`}
-        <a class="${PILL}" href="${card.iiif}/full/max/0/default.jpg">Bild i full storlek${EXT}</a>
-        ${box ? `<a class="${PILL}" href="${box.manifest}">KB:s IIIF-manifest${EXT}</a>` : ""}
-        ${card.ocr ? `<a class="${PILL}" href="${base}iiif/${nn}/manifest.json">IIIF-manifest med transkription${EXT}</a>` : ""}
-        <a class="${PILL}" href="https://creativecommons.org/publicdomain/mark/1.0/deed.sv">Public Domain Mark${EXT}</a>
+        ${box ? `<a class="${PILL}" href="${box.digitalt}" ${NEW_TAB}>Visa lådan i KB Digitalt${EXT}</a>` : ""}
+        ${card.kb ? `<a class="${PILL}" href="${OFFICIAL}${card.kb}/" ${NEW_TAB}>Kortet i KB:s officiella söktjänst${EXT}</a>` : `<a class="${PILL}" href="${OFFICIAL}" ${NEW_TAB}>KB:s officiella söktjänst${EXT}</a>`}
+        <a class="${PILL}" href="${card.iiif}/full/max/0/default.jpg" ${NEW_TAB}>Bild i full storlek${EXT}</a>
+        ${box ? `<a class="${PILL}" href="${box.manifest}" ${NEW_TAB}>KB:s IIIF-manifest${EXT}</a>` : ""}
+        ${card.ocr ? `<a class="${PILL}" href="${base}iiif/${nn}/manifest.json" ${NEW_TAB}>IIIF-manifest med transkription${EXT}</a>` : ""}
+        <a class="${PILL}" href="https://creativecommons.org/publicdomain/mark/1.0/deed.sv" ${NEW_TAB}>Public Domain Mark${EXT}</a>
       </p>
     </div>`;
 
