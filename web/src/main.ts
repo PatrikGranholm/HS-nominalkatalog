@@ -206,6 +206,8 @@ function renderHome(r: Route): void {
           )
           .join("")}
       </ol>
+      <p class="mt-10 mb-0 text-xs text-subtle">Version ${esc(import.meta.env.VITE_APP_VERSION)} ·
+        <a href="andringar.html">Vad är nytt?</a></p>
     </div>`;
 }
 
