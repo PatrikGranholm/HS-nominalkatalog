@@ -140,7 +140,10 @@ Ett namn med bara förnamn (*& Jacobine, f. Jacobsen*) får den första personen
 som katalogen använder. Omkring 240 personkort har fler personer i rubriken.
 
 Signum hittas på fem ställen: efter `i:`, efter `i` utan kolon på en egen rad (”i L 107:23:4”), uppe i hörnet över
-rubriken, som eget block under beskrivningen och sist i ett block efter verket. Listor som `D. 1034, 1035` delas upp. Vanliga OCR-fel rättas, till exempel l:et i F.l.,
+rubriken, som eget block under beskrivningen och sist i ett block efter verket. Efter `i:` tas signumet sist i en
+hänvisning (”i: Utläggning och övers. av Den heliga skrift, s. 390-406. = A. 1” ger A. 1), och Rålambs signum
+hittas i alla sina former (”Rålamb. Fol. N:o 94”, ”= Rålamb. 4:0., nr.50”). Listor som `D. 1034, 1035` och
+”Rålamb. 4:o N:o 59,65” delas upp. Vanliga OCR-fel rättas, till exempel l:et i F.l.,
 H.l., I.l. och J.l. som läses som 1 eller L (ungefär 600 ställen).
 
 **Rubriktyp** (person, plats, organisation, verk, övrigt) avgörs i `pipeline/names.py`. Katalogens egen form
@@ -198,7 +201,7 @@ signum som pekar in i ett band eller arkiv, ”L 87:8”, leder till hela arkive
 signumet. manuscripta.se läses ur en dump av dess databas (`pipeline/manuscripta.py`, 1 089 handskrifter på KB);
 Arken nås via arkivens poster i Libris, bibliografin HARK (`pipeline/arken.py`, 4 942 arkiv). Arkiv matchas inte
 på person: Libris anger en författare som arkivbildare för varje enskilt manuskript, för Strindberg 340 stycken.
-Resultat: 1 132 kort länkas till manuscripta.se och 3 456 kort till 379 arkiv i Arken. Kortet visar varje länk
+Resultat: 1 324 kort länkas till manuscripta.se och 3 562 kort till 379 arkiv i Arken. Kortet visar varje länk
 efter signumet den hittats från, under ”Finns i”.
 
 ## Signum: normaliserade och filtrerade mot KB:s egna former
@@ -217,9 +220,9 @@ mönster för handskriftssignum.
 | `Rålamb. saml. 4:0, nr 152` | `Rål. 4:o 152` |
 | `Cod.Isl. papp. - Fol. nr.118` | `Isl. Papp. Fol. 118` |
 
-27 233 av 31 264 tolkade signum får ett filtervärde, på 26 691 av 35 114 sökbara kort. Det blir 31 klasser, 123
-serier och 8 649 volymer. Största klasserna: Autografsamlingen (4 919 kort), V (4 363), L (3 937), Engestr. (2 397),
-I (1 518) och D (1 351). Detaljerna, inklusive hur vitlistan ändras, finns i [shelfmarks.md](shelfmarks.md).
+29 836 av 31 971 tolkade signum får ett filtervärde, på 29 169 av 35 114 sökbara kort. Det blir 30 klasser, 121
+serier och 9 015 volymer. Största klasserna: Autografsamlingen (4 919 kort), V (4 763), L (3 967), Engestr. (2 405),
+I (2 091) och D (1 417). Detaljerna, inklusive hur vitlistan ändras, finns i [shelfmarks.md](shelfmarks.md).
 
 **Rättelser för hand:** `data/corrections/shelfmarks.json` rättar ett signum på ett visst kort, från formen som
 tolkats ur OCR-texten till den rätta, eller till `null` när det inte är något signum (”Verser till W. 1722”). Varje

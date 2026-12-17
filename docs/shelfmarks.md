@@ -74,7 +74,7 @@ Spelling variants then become one canonical form:
 | `Ep. S. 12`, `Ep.S 12` | `Ep S 12` |
 | `Engestr. B.III.2.19.(nr 13)` | `Engestr. B.III.2.19` |
 | `E.S. Osign. 20:3` (E.S. is Engestr.) | `Engestr. Osign. 20` |
-| `Rålamb. saml. 4:0, nr 152`, `Rål. 4:o 152` | `Rål. 4:o 152` |
+| `Rålamb. saml. 4:0, nr 152`, `Rål. 4:o 152`, `Rålamb. 4:o N:o 152` | `Rål. 4:o 152` |
 | `Cod.Isl. papp. - Fol. nr.118` | `Isl. Papp. Fol. 118` |
 
 ## 3. The whitelist
@@ -111,9 +111,9 @@ To change the whitelist:
 
 No rebuild is needed; the dev server reloads.
 
-**Coverage:** 27,233 of the 31,264 parsed shelfmarks get a value, on 26,691 of the 35,114 searchable cards. There
-are 31 classes, 123 series and 8,649 volumes. The largest classes are Autografsamlingen (4,919 cards), V (4,363),
-L (3,937), Engestr. (2,397), I (1,518) and D (1,351). Acc. has 47 cards in 38 volumes.
+**Coverage:** 29,836 of the 31,971 parsed shelfmarks get a value, on 29,169 of the 35,114 searchable cards. There
+are 30 classes, 121 series and 9,015 volumes. The largest classes are Autografsamlingen (4,919 cards), V (4,763),
+L (3,967), Engestr. (2,405), I (2,091) and D (1,417). Rål. has 713 cards in 382 volumes, Acc. 47 cards in 38.
 
 ## 4. The filter panel (`web/src/main.ts`)
 
@@ -148,7 +148,19 @@ L (3,937), Engestr. (2,397), I (1,518) and D (1,351). Acc. has 47 cards in 38 vo
   shelfmarks (`Verser till W. 1722`). The card shows the corrected shelfmark with the card's form beside it.
 - **E:** if E is put back on the whitelist, its series list would also pick up Ep's initials, because the panel
   matches series by prefix.
-- **Series mark after a title:** a mark at the end of a title (`Tilas, … saml. 3. M.23:3`) is not used. In
-  `Målare. I. 52`, "I." may be a part number rather than series I.
+- **Series mark after a title:** after "i:", a reference that ends in a shelfmark gives that shelfmark
+  (`parse.shelfmarks_of_reference`): `Tilas, … saml. 3. M.23:3` is M.23:3, `Utläggning och övers. av Den heliga
+  skrift, s. 390-406. = A. 1` is A. 1 (also with the OCR's `A. l`), and `… Lovisa Ulrika. D. 934, D. 934 a` gives
+  both. Marks in the middle of a long reference (`… M.23. " : Cronholm, … M.110. …`) are still missed.
+- **Rålamb:** a line ending in a Rålamb shelfmark gives it (`parse.ral_shelfmarks`): `Rålamb. Fol. N:o 94.`,
+  `= Rålamb. 4:0., nr.50.`, and one per number in `Rålamb. 4:o N:o 59,65` or `… 23,24a,105-125b` (a range stays
+  one shelfmark and is filed under its first number).
+- **Spaced volume numbers:** a volume number spaced out by the typewriter, `L 1 1 c:1-4`, is joined to
+  `L 11 c:1-4` (`parse.join_spaced_digits`). Only when the number right after the series is a run of single digits:
+  `Vp 11d:1992/93:8 2 vol` stays as it is.
+- **1 for l, undotted:** the I sub-series go by the creator's surname (Ljungquist in I l), and the OCR often
+  reads that l as 1. A lone 1 between F, H, I or J and the volume number is the l: `I 1 21 k` is `I l 21 k`
+  (eight cards). The dotted form (`I.1.32`) is fixed in the text by `SERIES_L_RE`. `II 16a` (28-0338, Lindblad),
+  which could be I l or Ii, is corrected by hand to `I l 16a`.
 - **Named series have no middle level:** Engestr. (849 volumes) and Rål. are flat lists. Engestr. could be grouped
   by B/C and roman numeral.
