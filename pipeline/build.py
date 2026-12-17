@@ -17,6 +17,7 @@ from collections import Counter
 
 from pipeline.authority import Authorities
 from pipeline.kbapi import CACHE, ROOT, load_boxes, load_cards, read_json, write_json
+from pipeline.links import Links
 from pipeline.names import Persons, body_text, card_persons, heading_kind, mentioned_names, split_name
 from pipeline.ner import load_ner
 from pipeline.ocr import load_ocr
@@ -72,7 +73,7 @@ def catalogue_stats(tag: str) -> tuple[set[str], Counter, Persons, dict[str, str
 
 def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames: set[str] = frozenset(),
                 persons: Persons | None = None, authorities: Authorities | None = None,
-                title_variants: dict[str, str] | None = None) -> dict:
+                title_variants: dict[str, str] | None = None, external: Links | None = None) -> dict:
     rec = {k: card[k] for k in ("id", "box", "seq", "canvas", "iiif", "width", "height")}
     if not ocr:
         rec["ocr"] = None
@@ -108,6 +109,9 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
             rec["authority"] = link
         if links := authorities.mentions(rec, persons or Persons()):
             rec["mention_links"] = links
+    # descriptions in manuscripta.se and Arken (see pipeline/links.py)
+    if external and (found := external.card(rec)):
+        rec["links"] = found
     return rec
 
 
@@ -244,10 +248,11 @@ def main() -> None:
     kb = 0
     forenames, vocab, persons, title_variants = catalogue_stats(args.tag)
     authorities = Authorities.load()
+    external = Links.load()
     for box in load_boxes():
         nn = f"{box['box']:02d}"
         ner = load_ner(args.tag, box["box"])
-        records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames, persons, authorities, title_variants)
+        records = [card_record(c, load_ocr(args.tag, c), ner.get(c["id"]), forenames, persons, authorities, title_variants, external)
                    for c in load_cards(box["box"])]
         kb = number_kb(records, kb)
         n_ocr = sum(1 for r in records if r["ocr"])

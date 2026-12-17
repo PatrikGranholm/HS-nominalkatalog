@@ -1,0 +1,82 @@
+"""Links from cards to descriptions elsewhere: manuscripta.se and Arken.
+
+Both are matched by the card's shelfmarks.
+
+  data/links/manuscripta.json  KB's manuscripts in manuscripta.se, from its
+                               database dump (pipeline/manuscripta.py)
+  data/links/arken.json        KB's archives in Arken, through their Libris
+                               records (pipeline/arken.py)
+
+A shelfmark matches when it is the same after shelfmark_key(): "Vp. 11 e" is
+"HS Vp11e". A shelfmark that points into a volume or archive, "L 87:8", also
+matches the whole one, "HS L87", when nothing matches it as it is.
+
+Arken is not matched by person: Libris names a writer as the creator of each
+of their manuscripts that Arken describes, 340 of them for Strindberg.
+"""
+
+from __future__ import annotations
+
+import re
+
+from pipeline.kbapi import DATA, read_json
+
+LINKS = DATA / "links"
+MANUSCRIPTA = LINKS / "manuscripta.json"
+ARKEN = LINKS / "arken.json"
+
+# "L 87:8", "Vp 11 e:3": a part of the volume or archive after a colon and a digit
+PART_RE = re.compile(r":\s*\d[^:]*$")
+
+
+def shelfmark_key(s: str) -> str:
+    """'i: Vp. 11 e' and 'HS Vp11e' -> 'vp11e'."""
+    s = re.sub(r"^\s*(?:i:|HS\s)\s*", "", s)
+    return re.sub(r"[\s.]+", "", s).lower()
+
+
+def shelfmark_keys(s: str) -> list[str]:
+    """The shelfmark's key, then the whole volume's: 'L 87:8' -> l87:8, l87."""
+    keys = [shelfmark_key(s)]
+    if (whole := PART_RE.sub("", s)) != s and (k := shelfmark_key(whole)):
+        keys.append(k)
+    return keys
+
+
+def match_shelfmark(shelfmark: str, index: dict):
+    for k in shelfmark_keys(shelfmark):
+        if k in index:
+            return index[k]
+    return None
+
+
+class Links:
+    """manuscripta.se and Arken links for card records."""
+
+    def __init__(self, manuscripta: list[dict] | None = None, arken: list[dict] | None = None):
+        self.manuscripta = {shelfmark_key(m["shelfmark"]): m for m in manuscripta or []}
+        self.arken = {a["libris"]: a for a in arken or []}
+        self.arken_by_signum = {shelfmark_key(a["signum"]): a["libris"] for a in arken or [] if a.get("signum")}
+
+    @classmethod
+    def load(cls) -> "Links":
+        return cls(read_json(MANUSCRIPTA) if MANUSCRIPTA.exists() else [],
+                   read_json(ARKEN) if ARKEN.exists() else [])
+
+    def arken_ids(self, rec: dict) -> list[str]:
+        """Libris ids of the archives that match the card's shelfmarks."""
+        ids = [i for s in rec.get("shelfmarks") or [] if (i := match_shelfmark(s, self.arken_by_signum))]
+        return list(dict.fromkeys(ids))
+
+    def card(self, rec: dict) -> list[dict]:
+        """[{"site", "label", "url"}]: manuscripta.se, then Arken."""
+        out = []
+        for s in rec.get("shelfmarks") or []:
+            if ms := match_shelfmark(s, self.manuscripta):
+                out.append({"site": "manuscripta", "label": ms["shelfmark"], "url": ms["url"]})
+        for i in self.arken_ids(rec):
+            a = self.arken[i]
+            if a.get("url"):
+                label = f"{a['title']} ({a['signum']})" if a.get("title") else a["signum"]
+                out.append({"site": "arken", "label": label, "url": a["url"]})
+        return list({x["url"]: x for x in out}.values())
