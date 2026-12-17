@@ -1,3 +1,5 @@
+import pytest
+
 from pipeline.authority import (Authorities, claim_values, identity, life_span, person_links, pick_libris, pick_wikidata,
                                 wikidata_rows)
 
@@ -103,3 +105,22 @@ def test_wikidata_rows_keep_humans_with_the_same_years():
     assert wikidata_rows({"Q477283": e}, 1663, 1732) == [{"item": "Q477283", "label": "Carl Gustaf Dücker"}]
     assert wikidata_rows({"Q477283": e}, 1663, 1733) == []
     assert pick_wikidata(wikidata_rows({"Q477283": e}, 1663, 1732), "Dücker", "Carl Gustaf") == "Q477283"
+
+
+def test_wikidata_busy_answer_is_retried_not_kept():
+    from pipeline.authority import Fetcher
+
+    class Client:
+        def __init__(self, answers):
+            self.answers = answers
+
+        def get_json(self, url, params):
+            return self.answers.pop(0)
+
+    busy = {"error": {"code": "cirrussearch-too-busy-error", "info": "Search is currently too busy."}}
+    fetch = Fetcher()
+    fetch.wd_client = Client([busy, {"query": {"search": []}}])
+    assert fetch.wd_fetch({}, wait=0) == {"query": {"search": []}}
+    fetch.wd_client = Client([busy, busy])
+    with pytest.raises(RuntimeError, match="too-busy"):
+        fetch.wd_fetch({}, tries=2, wait=0)
