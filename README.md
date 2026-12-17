@@ -73,7 +73,8 @@ source, so write each class name out in full.
 
 How shelfmarks are found, normalized and turned into the Signum and Samlingar filters is described in
 [docs/shelfmarks.md](docs/shelfmarks.md). How person names are normalized for the Person filter is described in
-[docs/persons.md](docs/persons.md). An overview of the whole project in Swedish is in [docs/oversikt.md](docs/oversikt.md).
+[docs/persons.md](docs/persons.md). How titles and occupations are read and normalized for the Titel/yrke filter is described in
+the docstring of `pipeline/titles.py`. An overview of the whole project in Swedish is in [docs/oversikt.md](docs/oversikt.md).
 
 ## OCR
 

@@ -22,6 +22,7 @@ let docs: SearchDoc[] = [];
 const yearsById = new Map<string, [number, number][]>();
 const facetValues = new Map<string, Record<FacetKey, string[]>>();
 let catalogue: Counts | null = null; // facet counts over all cards, for suggestions
+const noFacets = () => Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
 const anyFacet = (r: Route) => FACETS.some(({ key }) => r.facets[key].length);
 
 /** Does the card have material from the route's year range? */
@@ -353,7 +354,7 @@ facetsEl.addEventListener("click", (e) => {
 // Each starts in the order it always had; the shelfmark tree keeps its own.
 type SortOrder = "most" | "least" | "az" | "za";
 const SORTS: [SortOrder, string][] = [["most", "Flest träffar"], ["least", "Minst träffar"], ["az", "A–Ö"], ["za", "Ö–A"]];
-const SORT_DEFAULTS: Record<string, SortOrder> = { typ: "most", sekel: "az", lada: "az", c: "most", person: "most" };
+const SORT_DEFAULTS: Record<string, SortOrder> = { typ: "most", sekel: "az", lada: "az", c: "most", person: "most", titel: "most" };
 const facetSort: Record<string, SortOrder> = { ...SORT_DEFAULTS };
 try {
   const saved = JSON.parse(localStorage.getItem("facets-sort") ?? "{}") as Record<string, string>;
@@ -425,7 +426,7 @@ document.addEventListener("click", (e) => {
 });
 
 const VOLUMES_SHOWN = 20;
-const PERSONS_SHOWN = 15;
+const SEARCHABLE_SHOWN = 15; // rows of Person and Titel/yrke before searching
 
 /** The filter panel in the left margin: one collapsible section per facet,
  * shelfmarks grouped by letter with their series, and named collections. */
@@ -578,32 +579,36 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
       ? details("c-more", `${collections.length - 15} till`, list("signum", collections.slice(15).filter(([v]) => !chosenOutside.some(([c]) => c === v)), true), "sub")
       : "");
 
-  // persons: the most frequent, and the rest by searching; built when opened
-  const persons = sorted("person", [...counts.person]);
-  volumeRows.set("person", (q) => {
-    const terms = fold(q).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-    const found = terms.length
-      ? persons.filter(([v]) => {
-          const words = fold(v).split(/[^\p{L}\p{N}]+/u);
-          return terms.every((t) => words.some((w) => w.startsWith(t)));
-        })
-      : persons;
-    const shown = found.slice(0, PERSONS_SHOWN);
-    shown.push(...found.slice(PERSONS_SHOWN).filter(([v]) => r.facets.person.includes(v)));
-    const more = found.length - shown.length;
-    if (!found.length) return `<p class="${FACET_NOTE}">Ingen person ${esc(q)}</p>`;
-    return list("person", shown) + (more ? `<p class="${FACET_NOTE}">${more.toLocaleString("sv")} till – sök på namn</p>` : "");
-  });
-  lazyBodies.set("person", () => {
-    const q = volumeQuery.get("person") ?? "";
-    const search = persons.length > PERSONS_SHOWN
-      ? `<div class="${VOL_TOOLS}"><input type="search" class="${FACET_FILTER}" data-for="person" value="${esc(q)}" placeholder="Namn, t.ex. Strindberg" aria-label="Sök person"></div>`
-      : "";
-    return `${search}<div data-rows>${volumeRows.get("person")!(q)}</div>`;
-  });
-  // open when a person is chosen, so the choice shows
-  if (r.facets.person.length) openFacets.add("person");
-  const personOpen = openFacets.has("person");
+  // persons and titles: the most frequent, and the rest by searching; built when opened
+  const searchable = (key: "person" | "titel", label: string, placeholder: string, none: string, more: string) => {
+    const entries = sorted(key, [...counts[key]]);
+    if (!entries.length) return "";
+    volumeRows.set(key, (q) => {
+      const terms = fold(q).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+      const found = terms.length
+        ? entries.filter(([v]) => {
+            const words = fold(v).split(/[^\p{L}\p{N}]+/u);
+            return terms.every((t) => words.some((w) => w.startsWith(t)));
+          })
+        : entries;
+      const shown = found.slice(0, SEARCHABLE_SHOWN);
+      shown.push(...found.slice(SEARCHABLE_SHOWN).filter(([v]) => r.facets[key].includes(v)));
+      const rest = found.length - shown.length;
+      if (!found.length) return `<p class="${FACET_NOTE}">${none} ${esc(q)}</p>`;
+      return list(key, shown) + (rest ? `<p class="${FACET_NOTE}">${rest.toLocaleString("sv")} till – ${more}</p>` : "");
+    });
+    lazyBodies.set(key, () => {
+      const q = volumeQuery.get(key) ?? "";
+      const search = entries.length > SEARCHABLE_SHOWN
+        ? `<div class="${VOL_TOOLS}"><input type="search" class="${FACET_FILTER}" data-for="${key}" value="${esc(q)}" placeholder="${placeholder}" aria-label="Sök ${label.toLowerCase()}"></div>`
+        : "";
+      return `${search}<div data-rows>${volumeRows.get(key)!(q)}</div>`;
+    });
+    // open when a value is chosen, so the choice shows
+    if (r.facets[key].length) openFacets.add(key);
+    const open = openFacets.has(key);
+    return details(key, label, open ? lazyBodies.get(key)!() : "", "facet", !open);
+  };
 
   // boxes: one at a time, in their order; choosing the chosen one again lets go
   if (r.box) openFacets.add("lada");
@@ -631,7 +636,8 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
     boxRows ? details("lada", "Låda", `<ul class="${FACET_LIST}">${boxRows}</ul>`, "facet") : "",
     letters.length ? details("signum", "Signum", `<ul class="${FACET_LIST}">${letterRows}</ul>`, "facet") : "",
     collections.length ? details("c", "Samlingar", collectionList, "facet") : "",
-    persons.length ? details("person", "Person", personOpen ? lazyBodies.get("person")!() : "", "facet", !personOpen) : "",
+    searchable("person", "Person", "Namn, t.ex. Strindberg", "Ingen person", "sök på namn"),
+    searchable("titel", "Titel/yrke", "T.ex. landshövding", "Ingen titel", "sök på titel"),
   ].join("");
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
   const chosen = filterCount(r);
@@ -740,9 +746,17 @@ async function renderCard(r: Route): Promise<void> {
   const fields: [string, string | null | undefined][] = [
     ["Namn", [card.surname, card.forenames].filter(Boolean).join(", ") || null],
     ["Levnadsår", card.dates],
-    ["Titel/yrke", card.role],
+    ["Titel/yrke", card.role || (card.titles?.length ? "" : null)],
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
+  // the titles as written, then each in its single form as a link to the filter
+  const titleLinks = (written: string) => {
+    const links = (card.titles ?? [])
+      .map((t) => `<a href="${hashFor({ facets: { ...noFacets(), titel: [t] } })}" title="Alla kort med titeln ${esc(t)}">${esc(t)}</a>`)
+      .join(", ");
+    if (!written) return links;
+    return highlight(written, terms) + (links ? ` <span class="text-2xs text-subtle">(${links})</span>` : "");
+  };
   const auth = card.authority ? `<dt>Auktoritet</dt><dd class="text-xs">${authorityLinks(card.authority)}</dd>` : "";
   const yearText = card.years?.map(([a, b]) => (a === b ? String(a) : `${a}–${b}`)).join(", ");
   const kinds = { person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt" };
@@ -781,8 +795,8 @@ async function renderCard(r: Route): Promise<void> {
       ${
         card.ocr && !card.guide
           ? `<dl class="grid grid-cols-[max-content_1fr] gap-x-6 gap-y-2 text-sm [&>dt]:text-subtle">${fields
-              .filter(([, v]) => v)
-              .map(([k, v]) => `<dt>${k}</dt><dd>${highlight(v!, terms)}</dd>`
+              .filter(([k, v]) => v || (k === "Titel/yrke" && v === "")) // "": titles without written text
+              .map(([k, v]) => `<dt>${k}</dt><dd>${k === "Titel/yrke" ? titleLinks(v!) : highlight(v!, terms)}</dd>`
                 + (k === "Levnadsår" || (k === "Namn" && !card.dates) ? auth : ""))
               .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="${NOTE}">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
           : ""
