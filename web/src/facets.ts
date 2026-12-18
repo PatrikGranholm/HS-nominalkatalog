@@ -42,7 +42,7 @@ export const CLASS_LABELS: Record<string, string> = {
 // parser took for a shelfmark (formats, years, titles) gives no facet value.
 // The lettered series, in normalized form ("D 944", "Fl 9", "Vp 11d", "Vö 27"),
 // and Ep, the letters, by the writer's initial ("Ep S 53"):
-const SERIES_RE = /^(?:[A-DFH-Y]|[FHIJ][a-x]|V[a-xö]|Ep [A-ZÅÄÖ]) \d{1,4}[a-z]?$/;
+const SERIES_RE = /^(?:[A-DFH-Y]|[FHIJ][a-x]|Sh|V[a-xö]|Ep [A-ZÅÄÖ]) \d{1,4}[a-z]?$/;
 // and the named ones, as typed, each with the name it is listed under and how
 // its volume is named (null: no volumes). Autografsamlingen is listed under
 // Signum before the letters, the others after them in this order:
@@ -51,8 +51,10 @@ const SIGNUM_FIRST: [RegExp, string, null][] = [
   [/^(?:Autogr|Autogf|Autogäf|Aytogr|Autrogr)/i, "Autografsamlingen", null],
 ];
 const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] = [
-  [/^(?:Cod\.\s?)?Isl\.\s?(Perg|Papp)\.?\s?-?\s?(Fol|4:[o0]|8:[o0]|12:[o0])\.?\s?nr\.?\s?(\d{1,4})/i, "Isl.",
-    (m) => `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()}. ${fmt(m[2])} ${m[3]}`],
+  // "Isl. papp. 4:o nr 72", "Isl.perg. fol.10", "Cod. Isl. Papp. 4:o., Nr 53", and the
+  // number first: "Isl. perg. nr 33 4:o" (as pipeline/links.py reads them)
+  [/^(?:Cod\.?\s?)?Isl\.?\s?-?\s?(Perg|Papp)\.?[\s,.-]*(?:(Fol|4:[o0]|8:[o0]|12:[o0])\.?[\s,.-]*(?:nr|n:o)?\.?\s?(\d{1,4})|(?:nr|n:o)?\.?\s?(\d{1,4})\s?,?\s?(Fol|4:[o0]|8:[o0]|12:[o0]))(?!\d)/i, "Isl.",
+    (m) => `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()}. ${fmt(m[2] ?? m[5])} ${m[3] ?? m[4]}`],
   [/^Engestr\s?\.\s?([BC])\.\s?([IVXLC]+)\.\s?(\d+)(?:\s?\.\s?(\d+))?/, "Engestr.",
     (m) => [m[1], m[2], m[3], m[4]].filter(Boolean).join(".")],
   // E.S. is Engestr.; its unsigned volumes: "E.S. Osign. 20:3"
@@ -63,7 +65,7 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
     (m) => `${fmt(m[1])} ${m[2]}${m[3] ?? ""}`],
   [/^SgKB Smirnoff/, "SgKB Smirnoff", null],
   [/^Sg\s?K\s?B/, "SgKB", null], // "SgKB: doss. 2", "Sg KB doss. 1", "SgK Bdoss.: 1"
-  [/^Acc\.\s?(\d{4}\/\d{1,3})/i, "Acc.", (m) => m[1]], // "Acc. 1982/73", "acc. 1987/10 [L]"
+  [/^Acc\.?\s?(\d{4}\/\d{1,3})/i, "Acc.", (m) => m[1]], // "Acc. 1982/73", "acc. 1987/10 [L]", "Acc 2012/51"
 ];
 /** Signum's named classes: those before the letters, and those after. */
 export const SIGNUM_ORDER = {
@@ -89,7 +91,9 @@ const VOLUME_RE = /^([A-ZÅÄÖ])(?:\s?\.?\s?([a-zåäöA-ZÅÄÖ])(?!\p{L}))?\s
  * initials: "k:Ep", "s:Ep S", "v:Ep S 53". */
 export function shelfValues(shelfmark: string): string[] {
   // continuation number ("1. L.35"), "i:", "efter", raised x or asterisk
-  const s = shelfmark.replace(/^(?:\d{1,2}[.:]\s)?(?:i\s*[:;]\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×]*(?:x(?=[A-ZÅÄÖ]))?/, "");
+  const s = shelfmark.replace(/^(?:\d{1,2}[.:]\s)?(?:i\s*[:;]\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×]*(?:x(?=[A-ZÅÄÖ]))?/, "")
+    // the OCR's small letter for the series' capital: "s. 116", "vf 12", "l. 6:2a-p"
+    .replace(/^[a-zåäö](?=(?:\s?\.?\s?[a-zåäö])?\s?\.?\s?\d)/, (c) => c.toUpperCase());
   for (const [re, name, volume] of [...SIGNUM_FIRST, ...NAMED_SIGNA]) {
     const m = s.match(re);
     if (m) return volume ? [`k:${name}`, `v:${name} ${volume(m)}`] : [`k:${name}`];
