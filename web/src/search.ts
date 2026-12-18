@@ -140,12 +140,27 @@ export function phrases(q: string): Phrase[] {
   return out;
 }
 
+/** Is the word (folded) the phrase's j-th word? */
+export const phraseWord = (p: Phrase, j: number, w: string) =>
+  p.open && j === p.words.length - 1 ? w.startsWith(p.words[j]) : w === p.words[j];
+
 /** Does the text have the phrase's words next to each other, in order? The
  * words are whole words, without prefixes or near spellings. */
 export function hasPhrase(text: string, p: Phrase): boolean {
   const words = tokenize(text).map(fold);
   const n = p.words.length;
-  const same = (w: string, j: number) => (p.open && j === n - 1 ? w.startsWith(p.words[j]) : w === p.words[j]);
-  for (let i = 0; i + n <= words.length; i++) if (p.words.every((_, j) => same(words[i + j], j))) return true;
+  for (let i = 0; i + n <= words.length; i++) if (p.words.every((_, j) => phraseWord(p, j, words[i + j]))) return true;
   return false;
+}
+
+/** What to mark in the text of the hits: the words outside quotes one by
+ * one, and each phrase only where it stands whole. */
+export interface Marks {
+  words: string[];
+  phrases: Phrase[];
+}
+export function marksFor(q: string, field: Field = ""): Marks {
+  if (field === "signum") return { words: queryTerms(q), phrases: [] }; // no phrases in shelfmarks
+  const outside = q.split(QUOTE).filter((_, i) => i % 2 === 0).join(" ");
+  return { words: queryTerms(outside), phrases: phrases(q) };
 }

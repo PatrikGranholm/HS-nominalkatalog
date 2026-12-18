@@ -274,7 +274,8 @@ fullständiga korten hämtas låda för låda (`data/cards/NN.json`) när de beh
   ordningen, i samma fält. Sökningen hittar först korten med alla orden, och sedan behålls bara de där frasen finns.
   Frasens ord måste stämma helt, utan prefix och utan liknande stavningar, men skiljetecken mellan dem räknas inte.
   Så länge citattecknet inte är stängt får frasens sista ord vara början av ett ord, så att träffarna finns kvar
-  medan man skriver. I läget Signum används inte fraser.
+  medan man skriver. I läget Signum används inte fraser. I träfflistan och kortvyn markeras en fras som en helhet,
+  och bara där hela frasen står. Ord utanför citattecknen markeras var för sig.
 - **Liknande stavningar** är en omkopplare längst ner i sökpanelen. Avslagen söker den bara exakt (`exakt=1`).
 - **Avstavade ord** fogas ihop i indexet (”Alm- gren” ger även ”Almgren”), och ord som skrivmaskinen delat med ett
   mellanslag slås ihop med hjälp av katalogens ordförråd.
