@@ -124,7 +124,14 @@ def test_ranges_and_lists_in_entries_and_on_cards():
     assert labels(links, "F.h. 6,8") == ["Fh 6"]  # Fh 6, page 8
     assert labels(links, "F.l. 4 (c)") == ["Fl 4c"]
     assert labels(links, "F.b.6, s. 1-6", "i: F. m. 18.[Nr 3.]") == ["Fm 18"]
-    assert labels(links, "LA 1 A 98-102; Fa 9") == []
+    # not HS volumes: LA's own, at Riksarkivet
+    assert labels(links, "LA 1 A 98-102; Fa 9") == ["Frisinnade Landsföreningens arkiv (LA)"]
+
+
+def test_archives_handed_over_to_riksarkivet():
+    out = Links().card({"shelfmarks": ["LA 1: Ö 25:1-3", "LA 5:4:1-4", "L 87:8"]})
+    assert [(x["shelfmark"], x["site"]) for x in out] == [("LA 1: Ö 25:1-3", "riksarkivet")]
+    assert out[0]["url"] == "https://sok.riksarkivet.se/arkiv/X9FYFecRrH6d0G02H087k3"
 
 
 def test_icelandic_manuscripts_as_cards_write_them():

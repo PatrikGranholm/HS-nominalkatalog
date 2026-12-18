@@ -1,6 +1,7 @@
-"""Links from cards to descriptions elsewhere: manuscripta.se and Arken.
+"""Links from cards to descriptions elsewhere: manuscripta.se, Arken, and
+Riksarkivet for archives handed over to it.
 
-Both are matched by the card's shelfmarks.
+All are matched by the card's shelfmarks.
 
   data/links/manuscripta.json  KB's manuscripts in manuscripta.se, from its
                                database dump (pipeline/manuscripta.py)
@@ -19,6 +20,9 @@ and lists in manuscripta.se's own entries ("Fd 4:2-5", "Fl 5:3 + Fl 5:7"). A
 volume that manuscripta.se describes only in parts ("F.l. 9": Fl 9:1-9:5)
 links to every part.
 
+An archive handed over to Riksarkivet links to its description there, the
+same for every volume: LA, Frisinnade Landsföreningens arkiv (1990).
+
 Arken is not matched by person: Libris names a writer as the creator of each
 of their manuscripts that Arken describes, 340 of them for Strindberg.
 """
@@ -32,6 +36,12 @@ from pipeline.kbapi import DATA, read_json
 LINKS = DATA / "links"
 MANUSCRIPTA = LINKS / "manuscripta.json"
 ARKEN = LINKS / "arken.json"
+
+# Archives handed over to Riksarkivet: the shelfmarks, the label, the description.
+RIKSARKIVET = [
+    (re.compile(r"^(?:i\s*:\s*)?LA\s?\d"), "Frisinnade Landsföreningens arkiv (LA)",
+     "https://sok.riksarkivet.se/arkiv/X9FYFecRrH6d0G02H087k3"),
+]
 
 # "L 87:8", "L 69:114:Erik XIV", "SgA:Börjesson 1": a part of the volume or
 # archive after a colon. "4:o" is a format, not a part: "Isl. papp. 4:o 56".
@@ -223,7 +233,8 @@ class Links:
 
     def card(self, rec: dict) -> list[dict]:
         """[{"shelfmark", "site", "label", "url"}]: per card shelfmark, its
-        manuscripta.se manuscripts, then its Arken archives. A link found from two
+        manuscripta.se manuscripts, then its Arken archives, then the archive at
+        Riksarkivet it was handed over to. A link found from two
         shelfmarks is kept at the first."""
         out = []
         for s in rec.get("shelfmarks") or []:
@@ -233,6 +244,9 @@ class Links:
                 if (a := self.arken[i]).get("url"):
                     label = f"{a['title']} ({a['signum']})" if a.get("title") else a["signum"]
                     out.append({"shelfmark": s, "site": "arken", "label": label, "url": a["url"]})
+            for re_, label, url in RIKSARKIVET:
+                if re_.match(s):
+                    out.append({"shelfmark": s, "site": "riksarkivet", "label": label, "url": url})
         return list({x["url"]: x for x in reversed(out)}.values())[::-1]
 
 

@@ -29,7 +29,7 @@ export const KINDS: Record<string, string> = {
 /** Values of the Länkar facet, in their order: the sites a card links to
  * (see pipeline/links.py), or none. */
 export const LINK_VALUES: Record<string, string> = {
-  manuscripta: "manuscripta.se", arken: "arken.kb.se", ingen: "Inga länkar",
+  manuscripta: "manuscripta.se", arken: "arken.kb.se", riksarkivet: "riksarkivet.se", ingen: "Inga länkar",
 };
 
 /** Subject of each shelfmark letter. Only A is confirmed so far; add the

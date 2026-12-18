@@ -754,8 +754,8 @@ async function renderCard(r: Route): Promise<void> {
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
   // the shelfmarks, a corrected one with what the OCR read or the card has (see data/corrections/)
-  // and the descriptions found from it in manuscripta.se and Arken: one shelfmark a line when there are any
-  const SITES = { manuscripta: "manuscripta.se", arken: "Arken" };
+  // and the descriptions found from it in manuscripta.se, Arken and Riksarkivet: one shelfmark a line when there are any
+  const SITES = { manuscripta: "manuscripta.se", arken: "Arken", riksarkivet: "Riksarkivet" };
   const shelfmarkText = () => {
     const items = (card.shelfmarks ?? []).map((s) =>
       highlight(s, terms)
