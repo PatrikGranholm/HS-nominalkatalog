@@ -73,6 +73,7 @@ COL_COMMENT = "Källa eller kommentar"
 # added by hand in the sheet, right of the answers
 COL_STATUS = "Status"
 COL_CAUSE = "Orsak"
+COL_DONE = "Åtgärdad"  # the date the correction was made, "2026-12-18"
 
 CAUSES = {"Kortet är rätt men har tolkats fel": "ocr", "Felet står på kortet": "card"}
 NO_SHELFMARK = {"-", "–", "inget", "inget signum", "inte ett signum"}
@@ -104,6 +105,8 @@ class ImportReport:
     rejected: int = 0
     other_fields: list[str] = field(default_factory=list)
     problems: list[str] = field(default_factory=list)
+    done: int = 0  # other fields marked Åtgärdad, not listed
+    to_mark: list[int] = field(default_factory=list)  # rows now in the file, Åtgärdad still empty
 
 
 def import_rows(rows: list[dict], by_card: dict[str, list[dict]],
@@ -124,6 +127,9 @@ def import_rows(rows: list[dict], by_card: dict[str, list[dict]],
             continue
         card_id = get(COL_CARD)
         if get(COL_FIELD) != "Signum":
+            if get(COL_DONE):
+                rep.done += 1  # corrected by hand
+                continue
             rep.other_fields.append(f"{where}: {card_id} {get(COL_FIELD)}: {get(COL_FROM)!r} -> {get(COL_TO)!r}")
             continue
         if not CARD_ID_RE.fullmatch(card_id) or (parsed := parsed_shelfmarks(card_id)) is None:
@@ -146,15 +152,18 @@ def import_rows(rows: list[dict], by_card: dict[str, list[dict]],
             continue
         time = next((get(c) for c in COL_TIME if get(c)), "")
         note = get(COL_COMMENT) or "Rapporterat via formuläret."
-        for i, shown_one in enumerate(froms):
-            add_one(rep, by_card, card_id, parsed, shown_one, tos[i] if i < len(tos) else None, cause,
-                    note + (f" ({time})" if time else ""), where)
+        ok = [add_one(rep, by_card, card_id, parsed, shown_one, tos[i] if i < len(tos) else None, cause,
+                      note + (f" ({time})" if time else ""), where)
+              for i, shown_one in enumerate(froms)]
+        if all(ok) and not get(COL_DONE):
+            rep.to_mark.append(n)
     return rep
 
 
 def add_one(rep: ImportReport, by_card: dict[str, list[dict]], card_id: str, parsed: list[str],
-            shown: str, to: str | None, cause: str, note: str, where: str) -> None:
-    """Add, change or skip the correction of one shown shelfmark."""
+            shown: str, to: str | None, cause: str, note: str, where: str) -> bool:
+    """Add, change or skip the correction of one shown shelfmark: False when it
+    cannot be made."""
     fixes = by_card.setdefault(card_id, [])
     # the shelfmark as parsed, or one already corrected: then its correction changes
     old = next((f for f in fixes if same(f["from"], shown) or (f["to"] and same(f["to"], shown))), None)
@@ -162,12 +171,12 @@ def add_one(rep: ImportReport, by_card: dict[str, list[dict]], card_id: str, par
         rep.already += 1  # the card already reads it right, by a parse rule
         if not fixes:
             del by_card[card_id]
-        return
+        return True
     if old is None and not any(same(p, shown) for p in parsed):
         rep.problems.append(f"{where}: {card_id}: {shown!r} finns inte bland kortets signum {parsed}")
         if not fixes:
             del by_card[card_id]
-        return
+        return False
     entry = {"from": old["from"] if old else next(p for p in parsed if same(p, shown)),
              "to": to, "cause": cause, "note": note}
     if old and old["to"] == entry["to"] and old["cause"] == entry["cause"]:
@@ -178,6 +187,7 @@ def add_one(rep: ImportReport, by_card: dict[str, list[dict]], card_id: str, par
     else:
         fixes.append(entry)
         rep.added.append(f"{card_id}: {entry['from']!r} -> {to!r}")
+    return True
 
 
 def write_shelfmarks(by_card: dict[str, list[dict]], path: Path = SHELFMARKS) -> None:
@@ -227,7 +237,11 @@ def main() -> None:
         if items:
             print(f"{title}:\n" + "\n".join(f"  {x}" for x in items))
     print(f"{len(rep.added)} nya, {len(rep.changed)} ändrade, {rep.already} redan med, "
-          f"{rep.waiting} väntar på granskning, {rep.rejected} avvisade")
+          f"{rep.waiting} väntar på granskning, {rep.rejected} avvisade"
+          + (f", {rep.done} andra fält åtgärdade" if rep.done else ""))
+    if rep.to_mark:
+        print(f"Fyll i {COL_DONE} i arket{' när rättelserna är införda' if args.dry_run and (rep.added or rep.changed) else ''}: "
+              + ", ".join(f"rad {n}" for n in rep.to_mark))
     if not args.dry_run and (rep.added or rep.changed):
         write_shelfmarks(by_card)
         print(f"skrev {SHELFMARKS.relative_to(DATA.parent)}")

@@ -25,8 +25,8 @@ läser kolumnerna i arket efter namn.
 
 - **Inställningar:** stäng av ”Begränsa till användare i …” och ”Samla in e-postadresser”, så att alla kan svara
   utan att logga in. E-post är personuppgifter som lagras hos Google: frågan är frivillig och används bara för svar.
-- **Svar:** koppla formuläret till ett nytt kalkylark. Lägg till två kolumner till höger om svaren: **Status** och
-  **Orsak**.
+- **Svar:** koppla formuläret till ett nytt kalkylark. Lägg till tre kolumner till höger om svaren: **Status**,
+  **Orsak** och **Åtgärdad**.
 - **Länken på korten:** välj ”Hämta förifylld länk” i formulärets ⋮-meny, skriv `KORT` i fråga 1 och `VÄRDE` i
   fråga 3 och kopiera länken. Den ser ut som
   `https://docs.google.com/forms/d/e/…/viewform?usp=pp_url&entry.123=KORT&entry.456=VÄRDE`. För in adressen fram
@@ -43,6 +43,10 @@ Kontrollera varje nytt svar mot kortets bild och fyll i **Status**:
 
 Har förslagsställaren svarat ”Vet inte” på var felet finns, skriv `ocr` (kortet är rätt men lästes fel) eller
 `card` (felet står på kortet) i **Orsak**. Kolumnen Orsak går också före formulärets svar om du vill ändra det.
+
+**Åtgärdad** fylls i med datumet när rättelsen är gjord, som `2026-12-18`. Importen säger
+vilka rader det gäller (se nedan). En rad om ett annat fält som du har rättat för hand markerar du också, så att den
+inte listas igen. Kolumnen är frivillig: utan den fungerar importen som förut.
 
 Rätt värde ”inget signum” (eller `-`) betyder att det inte är något signum alls, som ”Verser till W. 1722”.
 
@@ -67,8 +71,11 @@ Importen läser bara godkända rader om signum och kontrollerar varje rad mot ko
 - **Flera signum:** står flera signum i ”Så här visas det nu”, skilda med ` ; ` som i kortvyn, får de de rätta
   värdena i tur och ordning, och de som blir över är inga signum. ”x. 658 ; L. 1852” → ”X. 658” rättar det första och
   tar bort det andra.
-- **Andra fält** (namn, levnadsår …) listas men förs inte in. Gäller en sådan rad egentligen signum, för in den för
-  hand i `data/corrections/shelfmarks.json`.
+- **Andra fält** (namn, levnadsår …) listas men förs inte in, utom de som redan har Åtgärdad ifyllt. Gäller en sådan
+  rad egentligen signum, för in den för hand i `data/corrections/shelfmarks.json`.
+- **Åtgärdad:** sist listas de signumrader som nu finns i rättelsefilen men saknar Åtgärdad, ”Fyll i Åtgärdad i
+  arket: rad 2, rad 5 …”. Fyll i dem i arket. En signumrad med Åtgärdad ifylld kontrolleras ändå, så en rad som
+  markerats för tidigt förs in om den är godkänd.
 - **Problem** listas och förs inte in: okänt kort, ett signum som inte finns på kortet, saknad orsak.
 
 ## 4. Publicering
