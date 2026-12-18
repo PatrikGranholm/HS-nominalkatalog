@@ -92,6 +92,18 @@ const boxLabel = (n: number) => {
 
 const cardTitle = (c: Card) => c.heading || (c.ocr ? "(ingen text)" : "(ej transkriberat än)");
 
+// as Libris's sort-select (lxlviewer, SearchResultSort.svelte), and as in
+// HS-realkatalog, with Katalogordning, the order of the boxes and their cards
+type ResultSort = "relevans" | "katalog" | "az" | "za" | "nyast" | "aldst";
+const RESULT_SORTS: [ResultSort, string][] = [
+  ["relevans", "Relevans"],
+  ["katalog", "Katalogordning"],
+  ["az", "A–Ö"],
+  ["za", "Ö–A"],
+  ["nyast", "Nyast (årtal)"],
+  ["aldst", "Äldst (årtal)"],
+];
+
 interface Route {
   q: string;
   field: Field;
@@ -101,6 +113,7 @@ interface Route {
   box: number | null;
   facets: Selected; // chosen facet values
   card: string | null;
+  sort: ResultSort | null; // null: the default, relevance for a search, otherwise the catalogue's order
   page: number;
 }
 
@@ -116,6 +129,7 @@ function parseHash(): Route {
     box: Number.isFinite(box) && box > 0 ? box : null,
     facets: Object.fromEntries(FACETS.map(({ key }) => [key, splitFacet(key, p.get(key) ?? "")])) as Selected,
     card: p.get("kort"),
+    sort: RESULT_SORTS.some(([v]) => v === p.get("sort")) ? (p.get("sort") as ResultSort) : null,
     page: Math.max(1, Number(p.get("sida")) || 1),
   };
 }
@@ -129,6 +143,7 @@ function hashFor(r: Partial<Route>): string {
   if (r.to) p.set("till", String(r.to));
   if (r.box) p.set("låda", String(r.box));
   for (const { key } of FACETS) if (r.facets?.[key].length) p.set(key, r.facets[key].join(facetSep(key)));
+  if (r.sort) p.set("sort", r.sort);
   if (r.page && r.page > 1) p.set("sida", String(r.page));
   if (r.card) p.set("kort", r.card);
   const s = p.toString();
@@ -143,6 +158,8 @@ function hashFor(r: Partial<Route>): string {
 const RESULTS = "max-w-5xl divide-y divide-line border-b border-line";
 // 48px high, as the Filter row beside it, so their lines meet
 const STATUS = "m-0 min-h-12 border-b border-line px-4 pt-3.5 pb-3.25 text-sm leading-5 lg:px-6"; // "33 träffar för …"
+// the same with a sort menu at its end
+const STATUS_ROW = "flex min-h-12 flex-wrap items-center gap-x-4 gap-y-1 border-b border-line px-4 py-2 text-sm leading-5 lg:px-6";
 const BADGE = "min-w-4.5 rounded-full bg-accent px-1.5 text-center text-2xs text-on-accent";
 
 /** How many filters are chosen: facet values, the box and the years. */
@@ -184,6 +201,82 @@ const FACET_FILTER = "form-input h-8 min-w-0 flex-[1_1_8em] rounded border-line-
 // a chevron that turns when its <details> opens: it sits in that details' <summary>
 const CHEVRON = `<svg class="size-4 shrink-0 text-subtle transition-transform [[open]>summary>&]:rotate-180" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>`;
 const CHEVRON_SIDE = `<svg class="size-3.5 shrink-0 transition-transform [[open]>summary>&]:rotate-90" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 4 4 4-4 4"/></svg>`;
+
+// ---------- the order of the hits ----------
+
+/** The order in use: relevance only for a search with words. */
+const sortOf = (r: Route): ResultSort =>
+  r.sort === "relevans" && !r.q.trim() ? "katalog" : r.sort ?? (r.q.trim() ? "relevans" : "katalog");
+const catalogueOrder = new Map<string, number>(); // search.json is in box and card order
+const headingById = new Map<string, string>();
+const collator = new Intl.Collator("sv");
+const titleKey = (t: string | null | undefined) => (t ?? "").replace(/^[^\p{L}\p{N}]+/u, ""); // "[Achlek, Carl]" by A
+
+/** What an item (a card, or its id) is sorted by. */
+interface SortKeys<T> {
+  pos: (x: T) => number; // its place in the catalogue
+  title: (x: T) => string | null | undefined;
+  years: (x: T) => [number, number][] | undefined;
+}
+/** Items in an order other than relevance. */
+function sortBy<T>(items: T[], sort: Exclude<ResultSort, "relevans">, k: SortKeys<T>): T[] {
+  if (sort === "katalog") return [...items].sort((a, b) => k.pos(a) - k.pos(b));
+  const first = (x: T) => {
+    const ys = k.years(x);
+    return ys?.length ? Math.min(...ys.map((y) => y[0])) : undefined;
+  };
+  const last = (x: T) => {
+    const ys = k.years(x);
+    return ys?.length ? Math.max(...ys.map((y) => y[1])) : undefined;
+  };
+  // cards without a year come last, in the catalogue's order
+  const by = (key: (x: T) => number | undefined, dir: 1 | -1) => (a: T, b: T) => {
+    const [x, y] = [key(a), key(b)];
+    return x === undefined || y === undefined
+      ? Number(x === undefined) - Number(y === undefined) || k.pos(a) - k.pos(b)
+      : (x - y) * dir || k.pos(a) - k.pos(b);
+  };
+  // by heading; after them headings starting with a digit, and last cards without one
+  const group = (t: string) => (!t ? 2 : /^\p{N}/u.test(t) ? 1 : 0);
+  const byTitle = (dir: 1 | -1) => (a: T, b: T) => {
+    const [x, y] = [titleKey(k.title(a)), titleKey(k.title(b))];
+    return group(x) - group(y) || collator.compare(x, y) * dir || k.pos(a) - k.pos(b);
+  };
+  const cmp = { aldst: by(first, 1), nyast: by(last, -1), az: byTitle(1), za: byTitle(-1) };
+  return [...items].sort(cmp[sort]);
+}
+/** The ids of the hits in the route's order. */
+function sortIds(ids: string[], r: Route): string[] {
+  const sort = sortOf(r);
+  if (sort === "relevans") return ids;
+  return sortBy(ids, sort, {
+    pos: (id) => catalogueOrder.get(id) ?? 0,
+    title: (id) => headingById.get(id),
+    years: (id) => yearsById.get(id),
+  });
+}
+/** A box's cards in the route's order. */
+function sortCards(cards: Card[], r: Route): Card[] {
+  const sort = sortOf(r);
+  if (sort === "relevans" || sort === "katalog") return cards;
+  return sortBy(cards, sort, { pos: (c) => c.seq, title: (c) => c.heading, years: (c) => c.years });
+}
+/** The sort menu beside the number of hits, as Libris's: a native select
+ * looking like a button, its label shown when there is room. */
+const SORT_ICON = `<svg class="size-3.5" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 2.5v11M1.5 11.5l2 2 2-2M7.5 4h7M7.5 7.5h5M7.5 11h3"/></svg>`;
+const SELECT_CHEVRON = `<svg class="size-4 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>`;
+const sortSelect = (r: Route) => `<div class="flex items-center gap-2">
+    <label for="result-sort" class="sr-only text-xs text-subtle sm:not-sr-only">Sortering:</label>
+    <div class="relative">
+      <span class="pointer-events-none absolute inset-y-0 left-2 flex items-center text-subtle">${SORT_ICON}</span>
+      <select id="result-sort" data-result-sort class="h-8 cursor-pointer appearance-none rounded border border-line-strong bg-page bg-none py-0 pr-7 pl-7 text-xs font-medium text-body transition-colors hover:bg-hover focus:border-accent focus:ring-accent">${RESULT_SORTS.filter(
+        ([v]) => v !== "relevans" || r.q.trim(),
+      )
+        .map(([v, label]) => `<option value="${v}"${sortOf(r) === v ? " selected" : ""}>${label}</option>`)
+        .join("")}</select>
+      <span class="pointer-events-none absolute inset-y-0 right-1.5 flex items-center text-subtle">${SELECT_CHEVRON}</span>
+    </div>
+  </div>`;
 
 function renderHome(r: Route): void {
   const total = boxes.reduce((n, b) => n + b.cards, 0);
@@ -308,6 +401,17 @@ cardEl.addEventListener("click", (e) => {
     },
     () => (location.href = a.href), // no clipboard: go to the address, to copy it from there
   );
+});
+
+// the sort menu over the hits; a new order starts on the first page
+resultsEl.addEventListener("change", (e) => {
+  const el = e.target as HTMLSelectElement;
+  if (!el.matches("select[data-result-sort]")) return;
+  const r = parseHash();
+  // the default order is left out of the address
+  const sort = el.value === (r.q.trim() ? "relevans" : "katalog") ? null : (el.value as ResultSort);
+  history.pushState(null, "", hashFor({ ...r, sort, page: 1 }));
+  void route();
 });
 
 // "Filter" over the results: unfold the column again and go to it
@@ -668,7 +772,7 @@ async function cardsFor(ids: string[]): Promise<Card[]> {
 let renderedList = "";
 
 async function renderList(r: Route): Promise<void> {
-  const key = JSON.stringify([r.q, r.field, r.exact, r.from, r.to, r.facets, r.box, r.page]);
+  const key = JSON.stringify([r.q, r.field, r.exact, r.from, r.to, r.facets, r.box, r.sort, r.page]);
   if (key === renderedList) {
     for (const a of resultsEl.querySelectorAll<HTMLAnchorElement>("a[data-id]")) {
       setCurrent(a, a.dataset.id === r.card);
@@ -699,24 +803,24 @@ async function renderList(r: Route): Promise<void> {
       resultsEl.innerHTML = `${filtersButton(r)}<p class="${STATUS}">Laddar sökindex…</p>`;
       return;
     }
-    const hits = faceted.ids.map((id) => ({ id }));
-    const slice = hits.slice((r.page - 1) * PAGE, r.page * PAGE).map((h) => h.id as string);
+    const hits = sortIds(faceted.ids, r);
+    const slice = hits.slice((r.page - 1) * PAGE, r.page * PAGE);
     const cards = await cardsFor(slice);
     if (renderedList !== key) return;
     resultsEl.innerHTML = `
       ${filtersButton(r)}
-      <p class="${STATUS}">${hits.length.toLocaleString("sv")} ${r.q ? `träffar för <strong>${esc(r.q)}</strong>` : "kort"}${yearLabel(r)}${r.field && r.q ? ` i ${FIELDS[r.field].label.toLowerCase()}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>
+      <div class="${STATUS_ROW}"><p class="m-0 flex-1">${hits.length.toLocaleString("sv")} ${r.q ? `träffar för <strong>${esc(r.q)}</strong>` : "kort"}${yearLabel(r)}${r.field && r.q ? ` i ${FIELDS[r.field].label.toLowerCase()}` : ""}${r.box ? ` i ${esc(boxLabel(r.box))}` : ""}</p>${hits.length > 1 ? sortSelect(r) : ""}</div>
       ${hits.length ? `<ol class="${RESULTS}">${cards.map((c) => resultItem(c, r, terms)).join("")}</ol>` : `<p class="${EMPTY}">Inga träffar. Prova en kortare sökning eller kontrollera stavningen – OCR-texten kan avvika från kortet.</p>`}
       ${pager(r, hits.length)}`;
   } else if (r.box) {
-    const all = await loadBox(r.box);
+    const all = sortCards(await loadBox(r.box), r);
     if (renderedList !== key) return;
     const b = boxes.find((x) => x.box === r.box);
     const slice = all.slice((r.page - 1) * PAGE, r.page * PAGE);
     resultsEl.innerHTML = `
       ${filtersButton(r)}
-      <p class="${STATUS}"><a href="#">Alla lådor</a> › <strong>${esc(boxLabel(r.box))}</strong> · ${all.length} kort
-      ${b ? ` · <a href="${b.digitalt}">KB Digitalt</a> · <a href="${b.manifest}">IIIF-manifest</a>` : ""}</p>
+      <div class="${STATUS_ROW}"><p class="m-0 flex-1"><a href="#">Alla lådor</a> › <strong>${esc(boxLabel(r.box))}</strong> · ${all.length} kort
+      ${b ? ` · <a href="${b.digitalt}">KB Digitalt</a> · <a href="${b.manifest}">IIIF-manifest</a>` : ""}</p>${all.length > 1 ? sortSelect(r) : ""}</div>
       <ol class="${RESULTS}">${slice.map((c) => resultItem(c, r, terms)).join("")}</ol>
       ${pager(r, all.length)}`;
   } else {
@@ -963,7 +1067,11 @@ document.addEventListener("keydown", (e) => {
   docs = await loadSearchDocs();
   for (const d of docs)
     if (d.y) yearsById.set(d.id, d.y.split(" ").map((s) => s.split("-").map(Number) as [number, number]));
-  for (const d of docs) facetValues.set(d.id, valuesOf(d, yearsById.get(d.id)));
+  for (const d of docs) {
+    facetValues.set(d.id, valuesOf(d, yearsById.get(d.id)));
+    catalogueOrder.set(d.id, catalogueOrder.size);
+    headingById.set(d.id, d.h);
+  }
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
   catalogue = applyFacets(docs.map((d) => d.id), (id) => facetValues.get(id)!, none).counts;
   panel.refresh();
