@@ -51,6 +51,8 @@ const SIGNUM_FIRST: [RegExp, string, null][] = [
   [/^(?:Autogr|Autogf|Autogäf|Aytogr|Autrogr)/i, "Autografsamlingen", null],
   [/^Kempes\s?autog/i, "Kempes autografsamling", null], // "Kempes autogr. Patkull", "Kempesautograaf"
   [/^Beskow-Dahlgrens\s?auto/i, "Beskow-Dahlgrens autografsamling", null], // "Beskow-Dahlgrens autogr.-saml"
+  // also the OCR's "Frits Löfflers autografsaml", and "Frits Läflers autografsaml"
+  [/^Frits\s?L[äöa]f{1,2}lers\s?autogr/i, "Frits Läfflers autografsamling", null],
 ];
 const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] = [
   // "Isl. papp. 4:o nr 72", "Isl.perg. fol.10", "Cod. Isl. Papp. 4:o., Nr 53", and the
