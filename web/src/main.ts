@@ -2,7 +2,7 @@ import "./style.css";
 import type MiniSearch from "minisearch";
 import { correctionLink } from "./correction-form";
 import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
-import { FIELDS, buildIndex, fold, hasPhrase, phrases, queryTerms, search, seeTarget, type Field } from "./search";
+import { FIELDS, buildIndex, fold, hasPhrase, marksFor, phraseWord, phrases, search, seeTarget, type Field, type Marks } from "./search";
 import { CardViewer } from "./viewer";
 import { type Suggestion, type Without, initPanel, pillsFor, renderPills, suggest } from "./qualifiers";
 import { CLASS_LABELS, COLLECTIONS, OLD_COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, splitFacet, valueLabel, valuesOf } from "./facets";
@@ -64,23 +64,42 @@ function authorityLinks(a: Authority | undefined): string {
 const esc = (s: string) =>
   s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 
-/** Escape text and wrap words that match (prefix of) a query term in <mark>. */
-function highlight(text: string, terms: string[]): string {
-  if (!terms.length) return esc(text);
-  return text
-    .split(/([\p{L}\p{N}]+)/u)
-    .map((part, i) => {
-      if (i % 2 === 0) return esc(part);
-      return matches(fold(part), terms) ? `<mark>${esc(part)}</mark>` : esc(part);
-    })
-    .join("");
+/** Escape text and wrap in <mark> the words that match (the start of) a
+ * query word, and each phrase where it stands whole, as one span. */
+function highlight(text: string, m: Marks): string {
+  if (!m.words.length && !m.phrases.length) return esc(text);
+  const parts = text.split(/([\p{L}\p{N}]+)/u); // words at the odd places
+  const n = (parts.length - 1) / 2;
+  const word = (k: number) => fold(parts[2 * k + 1]);
+  // the phrases' spans, as the last word of a span starting at a word
+  const spans = new Map<number, number>();
+  for (const p of m.phrases)
+    for (let k = 0; k + p.words.length <= n; k++)
+      if (p.words.every((_, j) => phraseWord(p, j, word(k + j)))) spans.set(k, Math.max(spans.get(k) ?? -1, k + p.words.length - 1));
+  let out = esc(parts[0]);
+  for (let k = 0; k < n; k++) {
+    if (spans.has(k)) {
+      // overlapping phrases make one span
+      let last = spans.get(k)!;
+      for (let i = k + 1; i <= last; i++) last = Math.max(last, spans.get(i) ?? -1);
+      out += `<mark>${esc(parts.slice(2 * k + 1, 2 * last + 2).join(""))}</mark>${esc(parts[2 * last + 2])}`;
+      k = last;
+      continue;
+    }
+    const w = parts[2 * k + 1];
+    out += (matches(word(k), m.words) ? `<mark>${esc(w)}</mark>` : esc(w)) + esc(parts[2 * k + 2]);
+  }
+  return out;
 }
 
-const blockHits = (card: Card, terms: string[]) => {
+/** Does the text have something to mark? */
+const marked = (text: string, m: Marks) =>
+  text.split(/[^\p{L}\p{N}]+/u).some((w) => matches(fold(w), m.words)) || m.phrases.some((p) => hasPhrase(text, p));
+
+const blockHits = (card: Card, m: Marks) => {
   const hits = new Set<number>();
   (card.blocks ?? []).forEach((b, i) => {
-    const words = b[4].split(/[^\p{L}\p{N}]+/u).map(fold);
-    if (words.some((w) => matches(w, terms))) hits.add(i);
+    if (marked(b[4], m)) hits.add(i);
   });
   return hits;
 };
@@ -323,12 +342,12 @@ function renderHome(r: Route): void {
 const setCurrent = (a: HTMLElement, on: boolean) => (on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"));
 
 /** One row in the list, as in Libris: where it is, the heading, then details. */
-function resultItem(c: Card, r: Route, terms: string[]): string {
+function resultItem(c: Card, r: Route, terms: Marks): string {
   const href = hashFor({ ...r, card: c.id });
   const meta = [c.dates, ...(c.shelfmarks ?? []).map((s) => `i: ${s}`)].filter(Boolean).join(" · ");
   const desc = c.description ?? c.text ?? "";
   // Mentioned names that match the query; the description preview may cut them off.
-  const named = (c.mentions ?? []).filter((n) => n.split(/[^\p{L}\p{N}]+/u).some((w) => matches(fold(w), terms)));
+  const named = (c.mentions ?? []).filter((n) => marked(n, terms));
   return `<li><a class="group/result flex gap-4 px-4 py-4 text-body no-underline transition-colors hover:bg-aside hover:no-underline lg:px-6 aria-[current=true]:bg-hover aria-[current=true]:shadow-[inset_3px_0_0_var(--color-appbar-line)]" href="${href}" data-id="${c.id}"${r.card === c.id ? ` aria-current="true"` : ""}>
     <span class="w-32 flex-none self-start rounded-sm bg-paper p-1.5 max-lg:w-20 group-data-card/layout:w-20">
       <img class="h-auto w-full rounded-xs" loading="lazy" src="${thumb(c, 300)}" alt="" width="150" height="${Math.round((150 * c.height) / c.width)}" />
@@ -793,7 +812,7 @@ async function renderList(r: Route): Promise<void> {
     return;
   }
   renderedList = key;
-  const terms = queryTerms(r.q);
+  const terms = marksFor(r.q, r.field);
 
   // facets over the hits, or over all cards when nothing is searched; the box
   // is a filter like them, its counts over the hits that pass the others
@@ -853,7 +872,7 @@ async function renderCard(r: Route): Promise<void> {
     return;
   }
   const { card, cards } = found;
-  const terms = queryTerms(r.q);
+  const terms = marksFor(r.q, r.field);
   const i = cards.indexOf(card);
   const prev = cards[i - 1];
   const next = cards[i + 1];
