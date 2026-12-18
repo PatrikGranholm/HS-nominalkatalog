@@ -2,7 +2,7 @@ import "./style.css";
 import type MiniSearch from "minisearch";
 import { correctionLink } from "./correction-form";
 import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
-import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
+import { FIELDS, buildIndex, fold, hasPhrase, phrases, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
 import { type Suggestion, type Without, initPanel, pillsFor, renderPills, suggest } from "./qualifiers";
 import { CLASS_LABELS, COLLECTIONS, OLD_COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, splitFacet, valueLabel, valuesOf } from "./facets";
@@ -209,6 +209,18 @@ const sortOf = (r: Route): ResultSort =>
   r.sort === "relevans" && !r.q.trim() ? "katalog" : r.sort ?? (r.q.trim() ? "relevans" : "katalog");
 const catalogueOrder = new Map<string, number>(); // search.json is in box and card order
 const headingById = new Map<string, string>();
+const docById = new Map<string, SearchDoc>();
+
+/** The cards with every phrase of the query, each phrase within one field. */
+function withPhrases(ids: string[], r: Route): string[] {
+  const ps = r.field === "signum" ? [] : phrases(r.q);
+  if (!ps.length) return ids;
+  const fields = (d: SearchDoc) => [d.h, d.s, d.d, d.m, d.n, d.t];
+  return ids.filter((id) => {
+    const d = docById.get(id);
+    return d && ps.every((p) => fields(d).some((f) => f && hasPhrase(f, p)));
+  });
+}
 const collator = new Intl.Collator("sv");
 const titleKey = (t: string | null | undefined) => (t ?? "").replace(/^[^\p{L}\p{N}]+/u, ""); // "[Achlek, Carl]" by A
 
@@ -788,7 +800,7 @@ async function renderList(r: Route): Promise<void> {
   let faceted: { ids: string[]; counts: Counts } | null = null;
   let boxCounts: Map<number, number> | null = null;
   if (index) {
-    const found = (r.q ? search(index, r.q, undefined, r.field, !r.exact).map((h) => h.id as string) : docs.map((d) => d.id)) // catalogue order
+    const found = (r.q ? withPhrases(search(index, r.q, undefined, r.field, !r.exact).map((h) => h.id as string), r) : docs.map((d) => d.id)) // catalogue order
       .filter((id) => inYears(id, r));
     const values = (id: string) => facetValues.get(id)!;
     const everyBox = applyFacets(found, values, r.facets);
@@ -1071,6 +1083,7 @@ document.addEventListener("keydown", (e) => {
     facetValues.set(d.id, valuesOf(d, yearsById.get(d.id)));
     catalogueOrder.set(d.id, catalogueOrder.size);
     headingById.set(d.id, d.h);
+    docById.set(d.id, d);
   }
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;
   catalogue = applyFacets(docs.map((d) => d.id), (id) => facetValues.get(id)!, none).counts;
