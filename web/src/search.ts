@@ -118,3 +118,34 @@ export function seeTarget(ms: MiniSearch<SearchDoc>, ref: string, selfId: string
 
 /** Query terms (folded) for highlighting. */
 export const queryTerms = (q: string) => tokenize(q).map(fold).filter((t) => t.length > 0);
+
+// straight and typographic quotes: "…", ”…”, „…“, «…»
+const QUOTE = /["“”„«»]/;
+
+/** A phrase in quotes: its words, folded. Until its quote is closed, its last
+ * word may be the start of a word, so the hits stay while it is typed. */
+export interface Phrase {
+  words: string[];
+  open: boolean;
+}
+
+/** The phrases in a query: `"Carl Gustaf" brev` has one. */
+export function phrases(q: string): Phrase[] {
+  const parts = q.split(QUOTE);
+  const out: Phrase[] = [];
+  for (let i = 1; i < parts.length; i += 2) {
+    const words = tokenize(parts[i]).map(fold).filter(Boolean);
+    if (words.length) out.push({ words, open: i === parts.length - 1 });
+  }
+  return out;
+}
+
+/** Does the text have the phrase's words next to each other, in order? The
+ * words are whole words, without prefixes or near spellings. */
+export function hasPhrase(text: string, p: Phrase): boolean {
+  const words = tokenize(text).map(fold);
+  const n = p.words.length;
+  const same = (w: string, j: number) => (p.open && j === n - 1 ? w.startsWith(p.words[j]) : w === p.words[j]);
+  for (let i = 0; i + n <= words.length; i++) if (p.words.every((_, j) => same(words[i + j], j))) return true;
+  return false;
+}
