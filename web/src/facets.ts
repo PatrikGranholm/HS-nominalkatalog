@@ -41,6 +41,7 @@ export const LINK_VALUES: Record<string, string> = {
  * others as they are known and they show next to the letter. */
 export const CLASS_LABELS: Record<string, string> = {
   A: "Teologi",
+  MfH: "Mikrofilm",
 };
 /** What a collection's short name stands for, shown next to it. */
 export const SERIES_LABELS: Record<string, string> = {
@@ -87,6 +88,8 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
   [/^SgA\s?:\s?(\d{1,3}|(?:Bonnier|Börjesson)\s?\d{1,3})(?!\d)/, "SgA", (m) => m[1].replace(/(\D)\s?(\d)/, "$1 $2")],
   [/^SgKB Smirnoff/, "SgKB Smirnoff", null],
   [/^Sg\s?K\s?B/, "SgKB", null], // "SgKB: doss. 2", "Sg KB doss. 1", "SgK Bdoss.: 1"
+  // the unsigned ones: "Sg osign. 5", "Sg osign.3", "Sg osigm. 1"
+  [/^Sg\.?\s?osig[nm]\.?\s?(\d{1,3})(?!\d)/, "Sg osign.", (m) => m[1]],
   // papers about Nelly Sachs, by accession: "NS 1974/98:3 Edfelt", "NS 1984/78 Lamm [L 90]"
   [/^NS\s?(\d{4}\/\d{1,3})(?!\d)/, "NS", (m) => m[1]],
   // "Acc. 1982/73", "acc. 1987/10 [L]", "Acc 2012/51", "Acc. nr 2002/41:2", "Acc.-nr 1963/32", "Acc.nr: 1989/57",
@@ -96,6 +99,8 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
   [/^Dep(?:os)?\.?\s?(\d{1,4})(?!\d)/i, "Dep.", (m) => m[1]],
   // by cabinet: "Sköldebrevssamlingen, skåp 2 nr 57", "Samlingen av sköldebrev, Sköldebrevsskåp 1"
   [/^(?:Sköldebrevssamlingen|Samlingen av sköldebrev),?\s?(?:Sköldebrevs)?skåp\s?(\d)/i, "Sköldebrevssamlingen", (m) => `skåp ${m[1]}`],
+  // microfilms, by the first number: "MfH 712", "MfH 451, 452 och 453", "(V.u.) MfH 241 & 242"
+  [/^(?:\([^)]{1,8}\)\s?)?MfH\s?(\d{1,4})(?!\d)/, "MfH", (m) => m[1]],
 ];
 /** The last class: the collections by their old names. */
 export const OLD_COLLECTIONS = "Gamla samlingsbeteckningar";
@@ -149,8 +154,8 @@ export function shelfValues(shelfmark: string): string[] {
   // a title, then the shelfmark: "Polhem, Chr., Blandade skrifter ... x. 265:3",
   // "Småskrifter, Vittra ... 4:o. Engestr. Osign. N:o 69", "Mittag-Lefflersamlingen, L233",
   // "Fryxell, A., Samlingar till Sveriges historia. D. 329:1:5", "Isaeus, E.L.: Rerum memorabilium. - = I.i. l",
-  // "Strödda handl. ... - i:U. 86", "Verser till och över enskilda. vt.128"
-  const tail = shelfmark.match(/(?:[.,-]\s|=\s?)((?:Engestr\.\s?Osign\.|x\.\s?\d|L\s?\d|D\.\s?\d{3}|B\s\d|vt\.\s?\d|I\.i\.\s?l|i:\s?U\.\s?\d).*)$/);
+  // "Strödda handl. ... - i:U. 86", "Verser till och över enskilda. vt.128", "Cicero, De legibus. Va 12"
+  const tail = shelfmark.match(/(?:[.,-]\s|=\s?)((?:Engestr\.\s?Osign\.|x\.\s?\d|L\s?\d|D\.\s?\d{3}|B\s\d|V[a-zåäö]\s\d|vt\.\s?\d|I\.i\.\s?l|i:\s?U\.\s?\d).*)$/);
   return tail ? leadingValues(tail[1]) : [];
 }
 
@@ -160,10 +165,12 @@ function leadingValues(shelfmark: string): string[] {
   // raised x or asterisk ("x A. 412", "*.D.792"), the OCR's stray n ("nEp.A.2b"),
   // and "=" where a card gives the shelfmark of the same volume ("= D.924:3")
   const s = shelfmark.replace(/^(?:[1-9]\d?(?:[.:]\s|\s(?=[A-ZÅÄÖ])))?(?:i\s*[:;]\s*|I\s?[:;](?:\s?:)?\s*(?=[A-ZÅÄÖ])|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+"|red\s(?:stamp|signature)\s"(?=[A-ZÅÄÖ])|(?:logo|signature)\s")?(?:efter\s)?[\s*×=~]*(?:(?<=\*)\.)?(?:x\s?(?=[A-ZÅÄÖ])|n(?=Ep))?/, "")
+    // and after it a second "i" or a note: "i: i Vt. 128", "annotation \"i H. 36", "i Låne-exp. U 156 a", "i.* A.809"
+    .replace(/^(?:i\s(?=[A-ZÅÄÖ])|Låne-exp\.\s|i\.\*\s?)+/, "")
     // Iå with a colon: "I Å:1"
     .replace(/^I\s?Å\s?:\s?(?=\d)/, "Iå ")
-    // a colon after the series: "i:B: 190 b"
-    .replace(/^([A-ZÅÄÖ]):\s?(?=\d)/, "$1 ")
+    // a colon after the series: "i:B: 190 b", "I. j: 1 a"
+    .replace(/^([A-ZÅÄÖ](?:\.\s?[a-zåäö])?):\s?(?=\d)/, "$1 ")
     // the OCR's 0 for O: "0. 31", "0 30 c", "Ep. 0 6"
     .replace(/^(Ep\s?\.?\s?)?0(?=\.?\s?\d)/, "$1O")
     // the OCR's small letter for the series' capital: "s. 116", "vf 12", "l. 6:2a-p"
