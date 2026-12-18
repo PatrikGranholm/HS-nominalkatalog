@@ -317,11 +317,20 @@ nedan.
 
 En meny bredvid antalet träffar sorterar listan, byggd som Libris `sort-select` och som i HS-realkatalog:
 *Relevans* (bara när man har sökt, och då förvald), *Katalogordning* (lådornas och kortens ordning, förvald annars),
-*A–Ö* och *Ö–A* efter rubriken, och *Nyast* eller *Äldst* efter kortets årtal, samma årtal som filtret Tid (det
-senaste respektive det tidigaste). Rubriker som börjar med en siffra kommer efter de andra, och kort utan rubrik
-eller årtal sist, i katalogordning. Tecken före första bokstaven räknas inte, så *[Achlek, Carl]* sorteras under A.
-En låda man bläddrar i sorteras på samma sätt. Ordningen ligger i adressen som `sort=` (`az`, `za`, `nyast`,
-`aldst`, `katalog`, `relevans`), men inte när den är den förvalda, och ett nytt val börjar om på första sidan.
+*A–Ö* och *Ö–A* efter rubriken, *Signum*, och *Nyast* eller *Äldst* efter kortets årtal, samma årtal som filtret
+Tid (det senaste respektive det tidigaste). Rubriker som börjar med en siffra kommer efter de andra, och kort utan
+rubrik eller årtal sist, i katalogordning. Tecken före första bokstaven räknas inte, så *[Achlek, Carl]* sorteras
+under A.
+
+*Signum* följer filtret Signum: Autografsamlingen och de andra klasserna före bokstäverna, bokstäverna A–Ö med
+serier och volymer i nummerordning (`D 944` före `D 1000`, `L 97:3:11` före `L 97:5`), sedan de namngivna klasserna
+och sist Gamla samlingsbeteckningar. Ett kort med flera signum sorteras efter det som kommer först. Inom en klass
+utan volymer, som Autografsamlingen, står korten i katalogordning, eftersom signumets stavning där är OCR:ens.
+Kort utan signum som filtret känner igen kommer sist, i katalogordning.
+
+En låda man bläddrar i sorteras på samma sätt. Ordningen ligger i adressen som `sort=` (`az`, `za`, `signum`,
+`nyast`, `aldst`, `katalog`, `relevans`), men inte när den är den förvalda, och ett nytt val börjar om på första
+sidan.
 Föregående och nästa i kortvyn bläddrar fortfarande i lådan, som i den fysiska katalogen.
 
 ### Kortvyn
