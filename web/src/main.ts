@@ -5,7 +5,7 @@ import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, lo
 import { FIELDS, buildIndex, fold, hasPhrase, marksFor, phraseWord, phrases, search, seeTarget, type Field, type Marks } from "./search";
 import { CardViewer } from "./viewer";
 import { type Suggestion, type Without, initPanel, pillsFor, renderPills, suggest } from "./qualifiers";
-import { CLASS_LABELS, COLLECTIONS, OLD_COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, splitFacet, valueLabel, valuesOf } from "./facets";
+import { CLASS_LABELS, COLLECTIONS, OLD_COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, shelfValues, splitFacet, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -113,12 +113,13 @@ const cardTitle = (c: Card) => c.heading || (c.ocr ? "(ingen text)" : "(ej trans
 
 // as Libris's sort-select (lxlviewer, SearchResultSort.svelte), and as in
 // HS-realkatalog, with Katalogordning, the order of the boxes and their cards
-type ResultSort = "relevans" | "katalog" | "az" | "za" | "nyast" | "aldst";
+type ResultSort = "relevans" | "katalog" | "az" | "za" | "signum" | "nyast" | "aldst";
 const RESULT_SORTS: [ResultSort, string][] = [
   ["relevans", "Relevans"],
   ["katalog", "Katalogordning"],
   ["az", "A–Ö"],
   ["za", "Ö–A"],
+  ["signum", "Signum"],
   ["nyast", "Nyast (årtal)"],
   ["aldst", "Äldst (årtal)"],
 ];
@@ -243,11 +244,48 @@ function withPhrases(ids: string[], r: Route): string[] {
 const collator = new Intl.Collator("sv");
 const titleKey = (t: string | null | undefined) => (t ?? "").replace(/^[^\p{L}\p{N}]+/u, ""); // "[Achlek, Carl]" by A
 
+/** A Signum class's place: Autografsamlingen and the other classes before the
+ * letters (negative), the letters A-Ö (0), then the named classes in their order. */
+function classRank(name: string): number {
+  const first = SIGNUM_ORDER.first.indexOf(name);
+  const last = SIGNUM_ORDER.last.indexOf(name);
+  return first >= 0 ? first - SIGNUM_ORDER.first.length : last + 1;
+}
+/** Where a shelfmark goes in the Signum order: its class, then its most specific
+ * value in the filter (volume, series or class), then, within a volume, the
+ * shelfmark as written ("L 97:3:11" before "L 97:5"). Without a volume the
+ * spelling is the OCR's ("Autogr.", "Autografsaml"), so it is left out. */
+type SignumKey = [rank: number, cls: string, value: string, shelfmark: string];
+function signumKey(shelfmark: string): SignumKey | undefined {
+  const vs = shelfValues(shelfmark);
+  const cls = vs.find((v) => v.startsWith("k:"));
+  if (!cls) return undefined;
+  const value = vs.find((v) => v.startsWith("v:")) ?? vs.find((v) => v.startsWith("s:")) ?? cls;
+  return [classRank(cls.slice(2)), cls.slice(2), value.slice(2), value.startsWith("v:") ? shelfmark : ""];
+}
+const shelfCompare = (a: string, b: string) => volumeKey(a).localeCompare(volumeKey(b), "sv", { numeric: true });
+const compareSignum = (a: SignumKey, b: SignumKey) =>
+  a[0] - b[0] || a[1].localeCompare(b[1], "sv") || shelfCompare(a[2], b[2]) || shelfCompare(a[3], b[3]);
+/** A card's first shelfmark in the Signum order, from its shelfmarks; cached by the list's text. */
+const signumKeys = new Map<string, SignumKey | null>();
+function firstSignum(shelfmarks: string[] | undefined): SignumKey | undefined {
+  if (!shelfmarks?.length) return undefined;
+  const id = shelfmarks.join(" ; ");
+  let key = signumKeys.get(id);
+  if (key === undefined) {
+    const keys = shelfmarks.map(signumKey).filter((k): k is SignumKey => !!k);
+    key = keys.length ? keys.reduce((a, b) => (compareSignum(b, a) < 0 ? b : a)) : null;
+    signumKeys.set(id, key);
+  }
+  return key ?? undefined;
+}
+
 /** What an item (a card, or its id) is sorted by. */
 interface SortKeys<T> {
   pos: (x: T) => number; // its place in the catalogue
   title: (x: T) => string | null | undefined;
   years: (x: T) => [number, number][] | undefined;
+  shelfmarks: (x: T) => string[] | undefined;
 }
 /** Items in an order other than relevance. */
 function sortBy<T>(items: T[], sort: Exclude<ResultSort, "relevans">, k: SortKeys<T>): T[] {
@@ -273,7 +311,12 @@ function sortBy<T>(items: T[], sort: Exclude<ResultSort, "relevans">, k: SortKey
     const [x, y] = [titleKey(k.title(a)), titleKey(k.title(b))];
     return group(x) - group(y) || collator.compare(x, y) * dir || k.pos(a) - k.pos(b);
   };
-  const cmp = { aldst: by(first, 1), nyast: by(last, -1), az: byTitle(1), za: byTitle(-1) };
+  // by the first signum in the Signum filter's order; cards without one last
+  const bySignum = (a: T, b: T) => {
+    const [x, y] = [firstSignum(k.shelfmarks(a)), firstSignum(k.shelfmarks(b))];
+    return !x || !y ? Number(!x) - Number(!y) || k.pos(a) - k.pos(b) : compareSignum(x, y) || k.pos(a) - k.pos(b);
+  };
+  const cmp = { aldst: by(first, 1), nyast: by(last, -1), az: byTitle(1), za: byTitle(-1), signum: bySignum };
   return [...items].sort(cmp[sort]);
 }
 /** The ids of the hits in the route's order. */
@@ -284,13 +327,14 @@ function sortIds(ids: string[], r: Route): string[] {
     pos: (id) => catalogueOrder.get(id) ?? 0,
     title: (id) => headingById.get(id),
     years: (id) => yearsById.get(id),
+    shelfmarks: (id) => docById.get(id)?.m?.split(" ; "),
   });
 }
 /** A box's cards in the route's order. */
 function sortCards(cards: Card[], r: Route): Card[] {
   const sort = sortOf(r);
   if (sort === "relevans" || sort === "katalog") return cards;
-  return sortBy(cards, sort, { pos: (c) => c.seq, title: (c) => c.heading, years: (c) => c.years });
+  return sortBy(cards, sort, { pos: (c) => c.seq, title: (c) => c.heading, years: (c) => c.years, shelfmarks: (c) => c.shelfmarks });
 }
 /** The sort menu beside the number of hits, as Libris's: a native select
  * looking like a button, its label shown when there is room. */
@@ -692,13 +736,7 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
   };
   const withVolumes = (v: string, label: string, n: number, more = "") =>
     row("signum", v, label, n).replace("</li>", `${volumes(v.slice(2))}${more}</li>`);
-  // Autografsamlingen, the letters A-Ö, then the named classes in their order
-  const rank = (k: string) => {
-    const first = SIGNUM_ORDER.first.indexOf(k.slice(2));
-    const last = SIGNUM_ORDER.last.indexOf(k.slice(2));
-    return first >= 0 ? first - SIGNUM_ORDER.first.length : last + 1;
-  };
-  const letters = [...sig].filter(([v]) => v.startsWith("k:")).sort((a, b) => rank(a[0]) - rank(b[0]) || a[0].localeCompare(b[0], "sv"));
+  const letters = [...sig].filter(([v]) => v.startsWith("k:")).sort((a, b) => classRank(a[0].slice(2)) - classRank(b[0].slice(2)) || a[0].localeCompare(b[0], "sv"));
   const letterRows = letters
     .map(([k, n]) => {
       const letter = k.slice(2);
