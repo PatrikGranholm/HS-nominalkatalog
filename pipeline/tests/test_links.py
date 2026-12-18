@@ -21,6 +21,8 @@ def card(shelfmarks=()):
 def test_shelfmark_key():
     assert shelfmark_key("i: Vp. 11 e") == shelfmark_key("HS Vp11e") == "vp11e"
     assert shelfmark_key("Isl. papp. 4:o 56") == "islpapp4:o56"
+    assert shelfmark_key("1. L 2:1-14") == shelfmark_key("1: L 2:1-14") == "l2:1-14"
+    assert shelfmark_key("L 2:1-14") == "l2:1-14"
 
 
 def test_a_part_also_matches_the_whole():

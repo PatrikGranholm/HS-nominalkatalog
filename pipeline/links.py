@@ -31,8 +31,10 @@ PART_RE = re.compile(r":\s*\d[^:]*$")
 
 
 def shelfmark_key(s: str) -> str:
-    """'i: Vp. 11 e' and 'HS Vp11e' -> 'vp11e'."""
-    s = re.sub(r"^\s*(?:i:|HS\s)\s*", "", s)
+    """'i: Vp. 11 e' and 'HS Vp11e' -> 'vp11e'. The number of a card among
+    cards that belong together goes too, as in shelfValues (web/src/facets.ts):
+    '1. L 2:1-14' -> 'l2:1-14'."""
+    s = re.sub(r"^\s*(?:\d{1,2}[.:]\s)?(?:i:|HS\s)?\s*", "", s)
     return re.sub(r"[\s.]+", "", s).lower()
 
 
