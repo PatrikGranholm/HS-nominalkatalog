@@ -30,6 +30,10 @@ jobs:
             echo "::error::web/andringar.html has no section for version $tag"
             exit 1
           fi
+          if grep -q 'id="unreleased"' web/andringar.html; then
+            echo "::error::web/andringar.html still has unreleased changes: run python -m pipeline.release first"
+            exit 1
+          fi
 
       - uses: ./.github/actions/build-site
 

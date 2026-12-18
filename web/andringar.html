@@ -27,7 +27,9 @@
 
     <!-- What has changed for the people who use the catalogue, newest first,
          in plain Swedish. Each version is a <section id="version-x.y.z">: the
-         release workflow checks that the tagged version has one. -->
+         release workflow checks that the tagged version has one. Changes not
+         yet released go in <section id="unreleased"> at the top, headed
+         "Nytt sedan version x.y.z"; python -m pipeline.release names it. -->
     <main class="max-w-2xl px-4 py-6 leading-relaxed lg:px-8 lg:py-8
                  [&_h2]:mt-10 [&_h2]:mb-1 [&_h2]:font-serif [&_h2]:text-xl [&_h2]:font-medium
                  [&_ul]:my-3 [&_ul]:list-disc [&_ul]:pl-5 [&_li]:my-1.5">
@@ -36,33 +38,44 @@
       <p class="my-3">Här ser du vad som har ändrats i tjänsten, med det senaste först.
         Du använder version %VITE_APP_VERSION%.</p>
 
-      <section id="version-1.4.6">
-        <h2>Version 1.4.6</h2>
+      <section id="version-1.4.0">
+        <h2>Version 1.4.0</h2>
         <p class="mt-0 text-sm text-subtle">18 december 2026</p>
         <ul>
-          <li>Rättade rubriken på 3 kort, efter förslag från användare. Ett kort med rättad rubrik visar den som den
-            tolkades bredvid, ”(tolkat som …)”, och sökningen, filtret Person, sorteringen och länkarna följer
-            rättelsen.</li>
-          <li>Förslag om namn, levnadsår och rubriktyp kan nu föras in som rättelser, liksom signum.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.4.5">
-        <h2>Version 1.4.5</h2>
-        <p class="mt-0 text-sm text-subtle">18 december 2026</p>
-        <ul>
+          <li>Hittar du ett fel på ett kort kan du föreslå en rättelse med knappen ”Föreslå rättelse” under Länkar.
+            Den öppnar ett formulär där kortets nummer redan är ifyllt. Du behöver inget konto. Förslagen granskas
+            innan de förs in, och de kan gälla signum, namn, levnadsår, rubrik och rubriktyp. Ett kort med rättad
+            rubrik visar den som den tolkades bredvid, ”(tolkat som …)”, och sökningen, filtret Person, sorteringen
+            och länkarna följer rättelsen.</li>
+          <li>Ord inom citattecken söks som en fras: ”Carl Gustaf” hittar bara kort där orden står intill varandra,
+            i den ordningen, och inte Carl X Gustaf. Frasen markeras som en helhet i träfflistan, på kortet och i
+            bilden.</li>
           <li>Träfflistan kan sorteras, som i Libris, med en meny bredvid antalet träffar: Relevans (när du har sökt),
             Katalogordning (lådornas och kortens ordning), A–Ö och Ö–A efter rubriken, och Nyast eller Äldst efter
-            kortets årtal. Kort utan rubrik eller årtal kommer sist. En låda du bläddrar i sorteras på samma sätt.</li>
-          <li>Sorteringen finns i adressen, så att en länk till sökningen visar träffarna i samma ordning.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.4.4">
-        <h2>Version 1.4.4</h2>
-        <p class="mt-0 text-sm text-subtle">18 december 2026</p>
-        <ul>
-          <li>Nästan alla signum finns nu i filtret Signum. Nytt är
+            kortets årtal. Kort utan rubrik eller årtal kommer sist. En låda du bläddrar i sorteras på samma sätt.
+            Sorteringen finns i adressen, så att en länk till sökningen visar träffarna i samma ordning.</li>
+          <li>Ett nytt filter, Länkar, visar vilka kort som länkar till en beskrivning i manuscripta.se, i Arken
+            eller hos Riksarkivet, och vilka som saknar länkar. Du kan också skriva ”länkar:” i sökfältet.</li>
+          <li>Tusentals fler kort länkar till arkiv i Arken och handskrifter i manuscripta.se:
+            <ul>
+              <li>Signum som pekar djupt in i ett arkiv, som L 97:3:11, länkar till hela arkivet, här HS L97.
+                Drygt 2 000 kort har fått en länk på det sättet, de flesta i Vp 11d och Vp 11e.</li>
+              <li>Nästan 400 kort länkar nu också när signumet står i en form som inte hittades förut: numrerat
+                efter kort som hör ihop, som ”1. L 2:1-14”, med ”i” eller en asterisk före, som ”i L 62:46” och
+                ”* F. m. 40”, med en del efter kolon som börjar med en bokstav, som L 69:114:Erik XIV, med en
+                anteckning inom parentes, eller med en bokstav eller ett ord efter arkivets nummer, som L 20 d,
+                R. 33 a och L 159 Tillägg.</li>
+              <li>F-serierna: ett band som manuscripta.se beskriver i delar länkar till alla delarna, och ett signum
+                som nämner flera band till vart och ett.</li>
+              <li>Isländska handskrifter länkar till manuscripta.se, också Kongsbókin (Isl. perg. 4:o 33), som nu
+                finns i Tórshavn.</li>
+              <li>Ellen Keys saml. och Samf:s Pro fide et christianismo arkiv länkar till sina arkiv i Arken,
+                HS L41 och HS Acc2013/73.</li>
+              <li>LA, Frisinnade Landsföreningens arkiv, länkar till Riksarkivet, dit det lämnades 1990.</li>
+            </ul>
+          </li>
+          <li>Nästan alla signum finns nu i filtret Signum, och varje bokstav visar sitt ämne, som A Teologi och
+            L Enskilda arkiv. Du kan söka på ämnet: ”signum: teol” ger A Teologi. Nytt i filtret är
             <ul>
               <li>Kempes, Beskow-Dahlgrens och Frits Läfflers autografsamlingar, efter Autografsamlingen,</li>
               <li>Cod. Orient., SgA, Sg osign., NS, Dep., Sköldebrevssamlingen och MfH (mikrofilm),</li>
@@ -72,98 +85,7 @@
               <li>många signum som lästs fel eller har något framför sig, som ”~ D. 358” och ”i: i Vt. 128”.</li>
             </ul>
           </li>
-          <li>Fler länkar:
-            <ul>
-              <li>F-serierna: ett band som manuscripta.se beskriver i delar länkar till alla delarna, och ett signum
-                som nämner flera band till vart och ett,</li>
-              <li>isländska handskrifter till manuscripta.se, också Kongsbókin (Isl. perg. 4:o 33), som nu finns
-                i Tórshavn,</li>
-              <li>Ellen Keys saml. och Samf:s Pro fide et christianismo arkiv till sina arkiv i Arken, HS L41 och
-                HS Acc2013/73,</li>
-              <li>LA, Frisinnade Landsföreningens arkiv, till Riksarkivet, dit det lämnades 1990. Filtret Länkar har
-                fått värdet riksarkivet.se.</li>
-            </ul>
-          </li>
           <li>Ett signum med flera delar på egen rad, som ”L 66:1-29”, hittas nu. 89 kort har fått ett signum.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.4.3">
-        <h2>Version 1.4.3</h2>
-        <p class="mt-0 text-sm text-subtle">18 december 2026</p>
-        <ul>
-          <li>Nästan 400 nya länkar till arkiv i Arken och handskrifter i manuscripta.se. Nu hittas också signum
-            <ul>
-              <li>på kort som hör ihop och är numrerade före signumet, som ”1. L 2:1-14”,</li>
-              <li>med ”i” eller en asterisk före, som ”i L 62:46” och ”* F. m. 40”,</li>
-              <li>med en del efter kolon som börjar med en bokstav, som L 69:114:Erik XIV och SgA:Börjesson 1,</li>
-              <li>med en anteckning inom parentes, som L 54 (Brändström-Ulich, E. Brev till Mia Leche Löfgren),</li>
-              <li>med en bokstav eller ett ord efter arkivets nummer, som L 20 d, R. 33 a och L 159 Tillägg.</li>
-            </ul>
-          </li>
-        </ul>
-      </section>
-
-      <section id="version-1.4.2">
-        <h2>Version 1.4.2</h2>
-        <p class="mt-0 text-sm text-subtle">18 december 2026</p>
-        <ul>
-          <li>Ett nytt filter, Länkar, visar vilka kort som länkar till en beskrivning i manuscripta.se eller i Arken,
-            och vilka som saknar länkar. Du kan också skriva ”länkar:” i sökfältet.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.4.1">
-        <h2>Version 1.4.1</h2>
-        <p class="mt-0 text-sm text-subtle">18 december 2026</p>
-        <ul>
-          <li>Fler kort länkar till arkivet i Arken. Signum som pekar djupt in i ett arkiv, som L 97:3:11,
-            länkar nu till hela arkivet, här HS L97. Drygt 2 000 kort har fått en länk, de flesta i Vp 11d och Vp 11e.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.4.0">
-        <h2>Version 1.4.0</h2>
-        <p class="mt-0 text-sm text-subtle">18 december 2026</p>
-        <ul>
-          <li>Hittar du ett fel på ett kort kan du föreslå en rättelse med knappen ”Föreslå rättelse” under Länkar.
-            Den öppnar ett formulär där kortets nummer redan är ifyllt. Du behöver inget konto. Förslagen granskas
-            innan de förs in, och rättelser av signum syns på kortet med nästa version.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.3.3">
-        <h2>Version 1.3.3</h2>
-        <p class="mt-0 text-sm text-subtle">17 december 2026</p>
-        <ul>
-          <li>Signum i Rålambska samlingen hittas nu även när de skrivs ”Rålamb. Fol. N:o 94” eller ”= Rålamb. 4:0.,
-            nr.50”. Över 600 kort har fått sitt Rålamb-signum, och flera nummer på samma kort blir var sitt.</li>
-          <li>När kortet hänvisar till ett verk med signumet sist, som ”i: Utläggning och övers. av Den heliga skrift,
-            s. 390-406. = A. 1”, används nu signumet A 1. Sammanlagt har omkring 2 400 fler kort fått ett signum som
-            går att filtrera på, och fler kort har länkar till manuscripta.se och Arken.</li>
-          <li>Ett signum som skrivits med glesa siffror, som ”L 1 1 c” för L 11 c, läses nu rätt. Detsamma gäller
-            ”I 1 21 k”, där ettan är ett l: serien I l (till exempel Ljungquist).</li>
-          <li>Vid ett rättat signum står nu om det var den automatiska tolkningen som läste fel, ”(tolkat som II 16a)”,
-            eller om felet står på kortet, ”(på kortet: F. 89)”.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.3.2">
-        <h2>Version 1.3.2</h2>
-        <p class="mt-0 text-sm text-subtle">17 december 2026</p>
-        <ul>
-          <li>Länkarna till manuscripta.se och Arken står nu direkt efter signumet de hör till, under ”Finns i”.</li>
-          <li>Länkar till andra webbplatser öppnas i en ny flik.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.3.1">
-        <h2>Version 1.3.1</h2>
-        <p class="mt-0 text-sm text-subtle">17 december 2026</p>
-        <ul>
-          <li>Under Signum står serierna nu i bokstavsordning: Fa, Fb, Fc och så vidare.</li>
-          <li>Några felaktiga signum är rättade, till exempel ”F. 89”, som nu är Fb 9. På kortet syns det rättade
-            signumet, och inom parentes det som står på kortet. De påhittade serierna F, V och W är borta.</li>
         </ul>
       </section>
 
@@ -171,41 +93,22 @@
         <h2>Version 1.3.0</h2>
         <p class="mt-0 text-sm text-subtle">17 december 2026</p>
         <ul>
-          <li>Under ”Se även” på kortet finns nu länkar till beskrivningar av samma material på andra ställen:
-            handskrifter i manuscripta.se och arkiv i Arken, KB:s katalog över arkiv och utvalda samlingar.</li>
-          <li>Länkarna hittas genom signumet på kortet. Ett signum som pekar in i ett arkiv, som ”L 87:8”, leder
-            till hela arkivet.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.2.3">
-        <h2>Version 1.2.3</h2>
-        <p class="mt-0 text-sm text-subtle">17 december 2026</p>
-        <ul>
-          <li>Fler personer har fått länkar till Libris och Wikidata, bland andra Jules Barbier.</li>
-          <li>De två personerna som heter Johan Engeström, biskopen (1699–1777) och statsmannen (1743–1807),
-            har nu var sin länk.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.2.2">
-        <h2>Version 1.2.2</h2>
-        <p class="mt-0 text-sm text-subtle">17 december 2026</p>
-        <ul>
-          <li>Filtren till vänster står i en ny ordning: Rubriktyp, Person, Titel/yrke, Tid, Signum och Låda.
-            Filtren du har valt visas i samma ordning i sökfältet.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.2.1">
-        <h2>Version 1.2.1</h2>
-        <p class="mt-0 text-sm text-subtle">17 december 2026</p>
-        <ul>
-          <li>Kort med flera personer i rubriken, som <i>Barbier, Jules och Barbier, Pierre</i>, visar nu alla personerna.
-            Du hittar kortet under var och en av dem i filtret <i>Person</i>.</li>
-          <li>Efternamn som skrivits med mellanrum mellan bokstäverna läses nu rätt på omkring 120 kort, till exempel
-            <i>Barbier</i> och <i>Westerberg</i>, som tidigare blev <i>Barbi er</i> och <i>Westerb erg</i>.</li>
-          <li>Omkring 30 kort som saknade signum har nu ett, till exempel <i>L 107:23:4</i>.</li>
+          <li>På kortet finns nu länkar till beskrivningar av samma material på andra ställen: handskrifter i
+            manuscripta.se och arkiv i Arken, KB:s katalog över arkiv och utvalda samlingar. Länkarna står direkt
+            efter signumet de hör till, under ”Finns i”, och hittas genom signumet. Ett signum som pekar in i ett
+            arkiv, som ”L 87:8”, leder till hela arkivet.</li>
+          <li>Länkar till andra webbplatser öppnas i en ny flik.</li>
+          <li>Signum i Rålambska samlingen hittas nu även när de skrivs ”Rålamb. Fol. N:o 94” eller ”= Rålamb. 4:0.,
+            nr.50”. Över 600 kort har fått sitt Rålamb-signum, och flera nummer på samma kort blir var sitt.</li>
+          <li>När kortet hänvisar till ett verk med signumet sist, som ”i: Utläggning och övers. av Den heliga skrift,
+            s. 390-406. = A. 1”, används signumet A 1. Sammanlagt har omkring 2 400 fler kort fått ett signum som
+            går att filtrera på.</li>
+          <li>Ett signum som skrivits med glesa siffror, som ”L 1 1 c” för L 11 c, läses nu rätt. Detsamma gäller
+            ”I 1 21 k”, där ettan är ett l: serien I l (till exempel Ljungquist).</li>
+          <li>Några felaktiga signum är rättade, till exempel ”F. 89”, som nu är Fb 9. Vid ett rättat signum står om
+            det var den automatiska tolkningen som läste fel, ”(tolkat som II 16a)”, eller om felet står på kortet,
+            ”(på kortet: F. 89)”. De påhittade serierna F, V och W är borta.</li>
+          <li>Under Signum står serierna nu i bokstavsordning: Fa, Fb, Fc och så vidare.</li>
         </ul>
       </section>
 
@@ -222,6 +125,15 @@
             <i>författarinna</i>, är egna val.</li>
           <li>På kortet leder titeln till alla kort med samma titel.</li>
           <li>Filtret bygger på titlarna i kortens rubriker. Drygt en tredjedel av personkorten har en sådan titel.</li>
+          <li>Filtren till vänster står i en ny ordning: Rubriktyp, Person, Titel/yrke, Tid, Signum och Låda.
+            Filtren du har valt visas i samma ordning i sökfältet.</li>
+          <li>Kort med flera personer i rubriken, som <i>Barbier, Jules och Barbier, Pierre</i>, visar nu alla personerna.
+            Du hittar kortet under var och en av dem i filtret <i>Person</i>.</li>
+          <li>Efternamn som skrivits med mellanrum mellan bokstäverna läses nu rätt på omkring 120 kort, till exempel
+            <i>Barbier</i> och <i>Westerberg</i>, som tidigare blev <i>Barbi er</i> och <i>Westerb erg</i>.</li>
+          <li>Omkring 30 kort som saknade signum har nu ett, till exempel <i>L 107:23:4</i>.</li>
+          <li>Fler personer har fått länkar till Libris och Wikidata, bland andra Jules Barbier. De två personerna
+            som heter Johan Engeström, biskopen (1699–1777) och statsmannen (1743–1807), har nu var sin länk.</li>
         </ul>
       </section>
 
@@ -231,14 +143,6 @@
         <ul>
           <li>Längst ner på startsidan står nu vilken version av tjänsten du använder,
             med en länk till den här sidan.</li>
-        </ul>
-      </section>
-
-      <section id="version-1.0.1">
-        <h2>Version 1.0.1</h2>
-        <p class="mt-0 text-sm text-subtle">17 december 2026</p>
-        <ul>
-          <li>Inga ändringar som syns när du söker. Vi har uppdaterat verktygen som bygger och publicerar webbplatsen.</li>
         </ul>
       </section>
 

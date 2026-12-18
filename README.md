@@ -181,18 +181,26 @@ output with transformers 5.19 in the pilot and is not yet usable.
 
 ## Releases
 
-Versions follow [semantic versioning](https://semver.org/). To release, set the same version in
-`pyproject.toml` and `web/package.json` (`npm version <x.y.z> --no-git-tag-version` in `web/` also updates the
-lockfile), and add a section for the version at the top of `web/andringar.html`, the changelog the app links to
-as "Vad är nytt?". Write it in Swedish for the people who search the catalogue, not for developers: what they can
-now do or will notice, not how it was done. Then merge to main, then tag the merge commit and push the tag:
+Versions follow [semantic versioning](https://semver.org/): a new feature raises the minor version, fixes and
+corrections the patch version. `web/andringar.html` is the changelog the app links to as "Vad är nytt?". Write it in
+Swedish for the people who search the catalogue, not for developers: what they can now do or will notice, not how it
+was done.
+
+Pull requests do not change the version. One that users will notice adds a line under `<section id="unreleased">`,
+headed "Nytt sedan version x.y.z", at the top of `web/andringar.html`, and creates the section if it is not there.
+The site is deployed on every push to main, so the change is live at once; a release only names a set of changes.
+
+To release, run the script with `minor`, `patch` or an explicit version, open a pull request for the result, and tag
+the merge commit:
 
 ```bash
-git tag -a v1.0.0 -m "v1.0.0"
-git push origin v1.0.0
+python -m pipeline.release minor   # names and dates the unreleased section, sets the version in
+                                   # pyproject.toml, web/package.json and web/package-lock.json
+git tag -a v1.5.0 -m "Release 1.5.0"
+git push origin v1.5.0
 ```
 
-`.github/workflows/release.yml` checks that the tag matches both versions and has a section in the changelog, runs the tests, builds the site and
+`.github/workflows/release.yml` checks that the tag matches both versions, has a section in the changelog and that no changes are left unreleased, runs the tests, builds the site and
 publishes a GitHub release. The release notes are generated from the merged pull requests, and the built site is
 attached as a zip. The site itself is deployed by `pages.yml` on every push to main, as before. Both workflows build
 the site with the composite action in `.github/actions/build-site`.
