@@ -45,10 +45,11 @@ SHELF_CAP_RE = re.compile(r"(?:(?:^|(?<=\s))i|^I)\s*[:;]\s*(\S.*?)\s*$", re.M)
 NUMBERED_RE = re.compile(r"^II\s*[:;]", re.M)
 # An Icelandic manuscript anywhere in the text: "C.1= Isl.perg. fol.10", "Cod. Isl.
 # Papp. 4:o., Nr 53", "Isl. perg. nr 33 4:o". Not where the catalogue is pointed
-# to: "före signum Isl. Perg. fol. 1".
+# to, "före signum Isl. Perg. fol. 1", nor in a list of former shelfmarks and
+# their Isl. ones, "C.1= Isl.perg. fol.10" (07-0002).
 _ISL_FORMAT = r"(?:fol|4:[o0]|8:[o0]|12:[o0])\.?"
 _ISL_NR = r"(?:nr|n:o)?\.?\s?"
-ISL_TEXT_RE = re.compile(r"(?<!signum )(?<![\w.])(?:cod\.?\s?)?isl\.?\s?-?\s?(?:perg|papp)\.?[\s,.-]*"
+ISL_TEXT_RE = re.compile(r"(?<!signum )(?<!=)(?<!= )(?<![\w.])(?:cod\.?\s?)?isl\.?\s?-?\s?(?:perg|papp)\.?[\s,.-]*"
                          rf"(?:{_ISL_FORMAT}[\s,.-]*{_ISL_NR}\d{{1,4}}|{_ISL_NR}\d{{1,4}}\s?,?\s?{_ISL_FORMAT})(?!\d)", re.I)
 SEE_RE = re.compile(r"(?:^|(?<=\s))Se(?: även| också)?\s*(?::\s*|\s+)(\S.*?)\s*$", re.M)
 # A block that is nothing but a shelfmark, typed on its own line below the

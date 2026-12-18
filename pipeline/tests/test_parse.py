@@ -385,8 +385,9 @@ def test_capital_i_reference_at_line_start():
 
 
 def test_icelandic_manuscripts_in_the_text():
-    assert parse("Ólafs saga\nC.1= Isl.perg. fol.10\nC.12= Isl.papp.4:0 67")["shelfmarks"] == \
-        ["Isl.perg. fol.10", "Isl.papp.4:0 67"]
+    assert parse("Janua Linguarum\nÖfwersatt på Isländska.- Isl.papp.- 8:o. 24.")["shelfmarks"] == ["Isl.papp.- 8:o. 24"]
+    # a list of former shelfmarks and their Isl. ones, not the card's manuscripts
+    assert parse("C-handskrifter som inordnats bland Islandica\nC.1= Isl.perg. fol.10\nC.12= Isl.papp.4:0 67")["shelfmarks"] == []
     assert parse("Vilkina saga\nSe: Vilkina saga. Svensk övers. Cod. Isl. Papp. 4:o., Nr 53.")["shelfmarks"] == \
         ["Cod. Isl. Papp. 4:o., Nr 53"]
     assert parse("Isländska handskrifter\nÖversikt finns i realkatalogen före signum Isl. Perg. fol. 1!")["shelfmarks"] == []
