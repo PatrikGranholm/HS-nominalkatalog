@@ -55,6 +55,8 @@ const SIGNUM_FIRST: [RegExp, string, null][] = [
   [/^Frits\s?L[äöa]f{1,2}lers\s?autogr/i, "Frits Läfflers autografsamling", null],
 ];
 const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] = [
+  // "Cod. orient. 103", "Cod.orient. 97", "Cod. orient. 1a", the OCR's "Col. orient. 102", and without a number
+  [/^Co[dl]\.\s?Orient\.?(?:\s?(\d{1,4}[a-z]?)(?![\d\p{L}]))?/iu, "Cod. Orient.", (m) => m[1] ?? ""],
   // "Isl. papp. 4:o nr 72", "Isl.perg. fol.10", "Cod. Isl. Papp. 4:o., Nr 53", and the
   // number first: "Isl. perg. nr 33 4:o" (as pipeline/links.py reads them)
   [/^(?:Cod\.?\s?)?Isl\.?\s?-?\s?(Perg|Papp)\.?[\s,.-]*(?:(Fol|4:[o0]|8:[o0]|12:[o0])\.?[\s,.-]*(?:nr|n:o)?\.?\s?(\d{1,4})|(?:nr|n:o)?\.?\s?(\d{1,4})\s?,?\s?(Fol|4:[o0]|8:[o0]|12:[o0]))(?!\d)/i, "Isl.",
@@ -102,7 +104,6 @@ const NAMED: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] = [
   // also "Arvid Bergmans heraldiska samling"
   [/^Arvid\s?Berg?h?mans\s?herald/i, "Arvid Berghmans heraldiska samling", null],
   [/^Til\.\s?(?:Esp|Fr|It|Lat|Ty)\.\s?\d{1,4}/, "Til.", null],
-  [/^Cod\.\s?Orient\.\s?\d{1,4}/i, "Cod. Orient.", null], // also "Cod.orient. 97"
   [/^Osign\./, "Osign.", null], // Til. and Osign.: none on the cards so far
 ];
 /** The series of Samlingar (not of the letter their name starts with: LA is not in L). */
@@ -145,7 +146,9 @@ function leadingValues(shelfmark: string): string[] {
     .replace(/^((?:Ep\s?\.?\s?)?[A-ZÅÄÖ](?:\s?\.?\s?[a-zåäöA-ZÅÄÖ](?!\p{L}))?\s?\.?\s?)l(?=(?:\s?[a-zåäö])?(?:$|[\s.:,;]))(?!\s?\.?\s?\d)/u, "$11");
   for (const [re, name, volume] of [...SIGNUM_FIRST, ...NAMED_SIGNA]) {
     const m = s.match(re);
-    if (m) return volume ? [`k:${name}`, `v:${name} ${volume(m)}`] : [`k:${name}`];
+    if (!m) continue;
+    const v = volume?.(m);
+    return v ? [`k:${name}`, `v:${name} ${v}`] : [`k:${name}`];
   }
   for (const [re, name, volume] of NAMED) {
     const m = s.match(re);
