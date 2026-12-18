@@ -40,7 +40,7 @@ Modellen ger ett block per stycke med koordinater. Blocken styr både fälttolkn
 | Tolka fält | `pipeline/parse.py` | Namn, levnadsår, titel, beskrivning, signum, Se:, årtal. |
 | Personer | `pipeline/ner.py`, `pipeline/names.py` | KB-BERT NER; namnen normaliseras mot katalogens rubriker. |
 | Auktoriteter | `pipeline/authority.py` | Rubrikpersoner med levnadsår länkas till Libris och Wikidata. |
-| Andra kataloger | `pipeline/manuscripta.py`, `pipeline/arken.py` | Signum länkas till manuscripta.se och Arken. |
+| Andra kataloger | `pipeline/manuscripta.py`, `pipeline/arken.py` | Signum länkas till manuscripta.se, Arken och Riksarkivet. |
 | Bygga | `pipeline/build.py` | Sökdata, kortfiler och IIIF-manifest med annoteringar. |
 | Webbapp | `web/` | MiniSearch och OpenSeadragon på KB:s bildserver. |
 
@@ -139,10 +139,13 @@ får förnamn, levnadsår och titel; de andra hamnar i `others`, utan år och ti
 Ett namn med bara förnamn (*& Jacobine, f. Jacobsen*) får den första personens efternamn när alla orden är förnamn
 som katalogen använder. Omkring 240 personkort har fler personer i rubriken.
 
-Signum hittas på fem ställen: efter `i:`, efter `i` utan kolon på en egen rad (”i L 107:23:4”), uppe i hörnet över
-rubriken, som eget block under beskrivningen och sist i ett block efter verket. Efter `i:` tas signumet sist i en
-hänvisning (”i: Utläggning och övers. av Den heliga skrift, s. 390-406. = A. 1” ger A. 1), och Rålambs signum
-hittas i alla sina former (”Rålamb. Fol. N:o 94”, ”= Rålamb. 4:0., nr.50”). Listor som `D. 1034, 1035` och
+Signum hittas på sju ställen: efter `i:`, efter `I:` i början av en rad (”I: A. 148”, utom när raderna numreras
+”I:”, ”II:”), efter `i` utan kolon på en egen rad (”i L 107:23:4”), uppe i hörnet över rubriken, som eget block under
+beskrivningen (också med delar, ”Y 108:1-4”), sist i ett block efter verket, och isländska handskrifter var som
+helst i texten (”Cod. Isl. Papp. 4:o., Nr 53”, men inte i 07-0002:s lista över gamla C-signum). Efter `i:` tas
+signumet sist i en hänvisning (”i: Utläggning och övers. av Den heliga skrift, s. 390-406. = A. 1” ger A. 1), och
+en samling med sitt signum delas i två (”Arvid Berghmans heraldiska samling. Y 105”). Rålambs signum hittas i alla
+sina former (”Rålamb. Fol. N:o 94”, ”= Rålamb. 4:0., nr.50”). Listor som `D. 1034, 1035` och
 ”Rålamb. 4:o N:o 59,65” delas upp. Vanliga OCR-fel rättas, till exempel l:et i F.l.,
 H.l., I.l. och J.l. som läses som 1 eller L (ungefär 600 ställen).
 
@@ -195,14 +198,23 @@ daterade former av personen pekar på samma post, så ”Strindberg, August” u
 drottningar) gör det inte. Sammanlagt har 9 307 kort en länkad rubrikperson och 4 190 kort minst ett länkat nämnt
 namn. Felaktiga länkar kan spärras eller läggas till för hand i `data/authority/overrides.json`.
 
-**Länkar till manuscripta.se och Arken:** kortets signum jämförs med KB:s handskrifter i manuscripta.se och KB:s
-arkiv i Arken. Punkter, mellanslag och ett inledande ”i:” räknas inte, så ”Vp. 11 e” är samma som ”HS Vp11e”. Ett
-signum som pekar in i ett band eller arkiv, ”L 87:8”, leder till hela arkivet ”HS L87” när inget har just det
-signumet. manuscripta.se läses ur en dump av dess databas (`pipeline/manuscripta.py`, 1 089 handskrifter på KB);
-Arken nås via arkivens poster i Libris, bibliografin HARK (`pipeline/arken.py`, 4 942 arkiv). Arkiv matchas inte
-på person: Libris anger en författare som arkivbildare för varje enskilt manuskript, för Strindberg 340 stycken.
-Resultat: 1 324 kort länkas till manuscripta.se och 3 562 kort till 379 arkiv i Arken. Kortet visar varje länk
-efter signumet den hittats från, under ”Finns i”.
+**Länkar till manuscripta.se, Arken och Riksarkivet:** kortets signum jämförs med KB:s handskrifter i
+manuscripta.se och KB:s arkiv i Arken (`pipeline/links.py`). Punkter, mellanslag och ett inledande ”i:” räknas inte,
+så ”Vp. 11 e” är samma som ”HS Vp11e”, och isländska handskrifter skrivs som manuscripta.se skriver dem (”Isl.
+papp. fol. 118”). Ett signum som pekar in i ett band eller arkiv, ”L 87:8”, leder till hela arkivet ”HS L87” när
+inget har just det signumet, och en bokstavsdel av ett L- eller R-arkiv, ”L 20 d”, till arkivet, om inte Libris har
+bokstavsarkiv med det numret (”L 129 a-j” är HS L129a-k). Ett signum som nämner flera band (”F.a. 9,15”, ”F d
+6a-d”) länkar till vart och ett, och ett band som manuscripta.se bara beskriver i delar (”F.l. 9”) till alla
+delarna. Samlingar som katalogen anger med sitt gamla namn länkar till sitt arkiv i Arken: ”Ellen Keys saml.” till
+HS L41 och ”Samf:s Pro fide et christianismo arkiv” till HS Acc2013/73. LA, Frisinnade Landsföreningens arkiv,
+lämnades till Riksarkivet 1990, och alla LA-kort länkar dit.
+
+manuscripta.se läses ur en dump av dess databas (`pipeline/manuscripta.py`, 1 090 handskrifter på KB, också
+Kongsbókin, Isl. perg. 4:o 33, som nu finns i Tórshavn); Arken nås via arkivens poster i Libris, bibliografin HARK
+(`pipeline/arken.py`, 4 942 arkiv). Arkiv matchas inte på person: Libris anger en författare som arkivbildare för
+varje enskilt manuskript, för Strindberg 340 stycken. Resultat: 1 537 kort länkas till manuscripta.se, 6 277 kort
+till 407 arkiv i Arken och 139 kort till Riksarkivet. Kortet visar varje länk efter signumet den hittats från, under
+”Finns i”, och filtret Länkar väljer kort efter vart de länkar.
 
 ## Signum: normaliserade och filtrerade mot KB:s egna former
 
@@ -218,11 +230,17 @@ mönster för handskriftssignum.
 | `Ep. S. 12`, `Ep.S 12` | `Ep S 12` |
 | `E.S. Osign. 20:3` | `Engestr. Osign. 20` |
 | `Rålamb. saml. 4:0, nr 152` | `Rål. 4:o 152` |
-| `Cod.Isl. papp. - Fol. nr.118` | `Isl. Papp. Fol. 118` |
+| `Cod.Isl. papp. - Fol. nr.118`, `Isl. perg. nr 33 4:o` | `Isl. Papp. Fol. 118`, `Isl. Perg. 4:o 33` |
+| `0. 31`, `s. 116`, `I a l a` (0 för O, liten bokstav för versal, l för 1) | `O 31`, `S 116`, `Ia 1a` |
+| `i:B: 190 b`, `X,75`, `~ D. 358`, `[U 408] Tj.-rum` | `B 190b`, `X 75`, `D 358`, `U 408` |
+| `1982/124` (accession utan ”Acc.”) | `Acc. 1982/124` |
+| `Polhem, Chr., Blandade skrifter ... x. 265:3` (ett verk, sedan signumet) | `X 265` |
 
-29 836 av 31 971 tolkade signum får ett filtervärde, på 29 169 av 35 114 sökbara kort. Det blir 30 klasser, 121
-serier och 9 015 volymer. Största klasserna: Autografsamlingen (4 919 kort), V (4 763), L (3 967), Engestr. (2 405),
-I (2 091) och D (1 417). Detaljerna, inklusive hur vitlistan ändras, finns i [shelfmarks.md](shelfmarks.md).
+31 575 av 32 272 tolkade signum får ett filtervärde, på 30 850 av 35 114 sökbara kort. Det blir 41 klasser, 139
+serier och 9 428 volymer. Största klasserna: Autografsamlingen (4 936 kort), V (4 798), L (4 046), Engestr. (2 434),
+I (2 201) och D (1 489). Detaljerna, inklusive hur vitlistan ändras, finns i [shelfmarks.md](shelfmarks.md), och de
+697 signum som inte får något värde, efter slag och med kortnummer, i
+[shelfmarks-remaining.md](shelfmarks-remaining.md).
 
 **Rättelser för hand:** `data/corrections/shelfmarks.json` rättar ett signum på ett visst kort, från formen som
 tolkats ur OCR-texten till den rätta, eller till `null` när det inte är något signum (”Verser till W. 1722”). Varje
@@ -286,7 +304,7 @@ finns i `web/src/qualifiers.ts`.
 
 ### Filter
 
-Fem facetter, lådan och ett årsintervall, alla i filterpanelen till vänster. Se [Facettfiltrering](#facettfiltrering-fem-filter-som-räknas-om-för-varje-sökning)
+Sex facetter, lådan och ett årsintervall, alla i filterpanelen till vänster. Se [Facettfiltrering](#facettfiltrering-sex-filter-som-räknas-om-för-varje-sökning)
 nedan.
 
 ### Kortvyn
@@ -309,7 +327,7 @@ Hela läget ligger i URL:ens hash (`#q=…&fält=person&signum=v:D+944&kort=01-0
 går att länka till. Knappen *Länk till posten* i kortvyn kopierar kortets egen adress (`#kort=45-0278`), utan
 sökningen. Inställningar som sorteringsordning sparas i `localStorage`.
 
-## Facettfiltrering: fem filter som räknas om för varje sökning
+## Facettfiltrering: sex filter som räknas om för varje sökning
 
 Filterpanelen bredvid träfflistan går att använda både för att snäva in en sökning och för att bläddra i katalogen
 utan att skriva något. Utan sökord gäller filtren hela katalogen, eller den låda som är vald.
@@ -321,6 +339,7 @@ utan att skriva något. Utan sökord gäller filtren hela katalogen, eller den l
 | **Titel/yrke** | 1 715 titlar och yrken, en form per titel | rubrikpersonens titlar (`titles.py`), se nedan |
 | **Tid** | årsintervall och ett värde per århundrade, t.ex. 1600-talet | årtalen i beskrivning och hänvisningar (`years.py`); ett kort med 1690–1720 hamnar i både 1600- och 1700-talet |
 | **Signum** | klass → serie → volym | normaliserade signum (`shelfValues` i `facets.ts`) |
+| **Länkar** | manuscripta.se, arken.kb.se, riksarkivet.se, Inga länkar | kortets länkar (`links.py`) |
 | **Låda** | de 52 lådorna, en i taget | kortets plats i katalogen |
 
 Under Tid står årsintervallet (”från – till”) ovanför århundradena. Det filtrerar på samma årtal men på enskilda år,
@@ -332,16 +351,19 @@ Siffran på varje rad är antalet kort man får om man klickar på den. Varje fi
 klarar de *andra* filtren, så att man ser vad alternativen inom samma filter skulle ge, inte bara de redan valda.
 
 **Ordning.** Som i Libris har varje filter utom Signum en sorteringsknapp med Flest träffar, Minst träffar, A–Ö
-och Ö–A. Rubriktyp, Samlingar, Person och Titel/yrke börjar med flest träffar, Tid och Låda med A–Ö (i tidsordning och lådordning).
-Valet sparas i `localStorage`. Signum behåller katalogens ordning.
+och Ö–A. Rubriktyp, Person och Titel/yrke börjar med flest träffar, Tid och Låda med A–Ö (i tidsordning och lådordning).
+Valet sparas i `localStorage`. Signum och Länkar behåller sin egen ordning.
 
-**Signumträdet.** Autografsamlingen står först, sedan bokstavsklasserna A–Y och sist de namngivna klasserna (Isl.,
-Engestr., Huseby, Rål., SgKB Smirnoff, SgKB, Acc.). Under en bokstav ligger serierna (`F` → `Fl`, `Fm` …) och under
-dem volymerna. Volymerna i den serie som bara är bokstaven (`D 944`) ligger direkt på bokstaven. Väljer man både en
-klass och en av dess volymer får man hela klassen, eftersom valen kombineras med ELLER. Det finns också en sektion
-Samlingar (Til., Cod. Orient., Osign.), men den är dold eftersom inga kort har sådana värden än.
+**Signumträdet.** Autografsamlingarna står först (Autografsamlingen, Kempes, Beskow-Dahlgrens och Frits Läfflers),
+sedan bokstavsklasserna A–Y och Ep, därefter de namngivna klasserna (Cod. Orient., Isl., Engestr., Huseby, Rål.,
+SgA, SgKB Smirnoff, SgKB, Sg osign., NS, Acc., Dep., Sköldebrevssamlingen, MfH) och sist Gamla
+samlingsbeteckningar, med samlingar som katalogen anger med sitt gamla namn som serier (Samf:s Pro fide et
+christianismo arkiv, LA, Ellen Keys saml., Biographica …). Under en bokstav ligger serierna (`F` → `Fl`, `Fm` …) och
+under dem volymerna. Volymerna i den serie som bara är bokstaven (`D 944`) ligger direkt på bokstaven. Några rader har
+en förklaring efter namnet: *A Teologi*, *MfH Mikrofilm*, *LA Frisinnade Landsföreningens arkiv*. Väljer man både en
+klass och en av dess volymer får man hela klassen, eftersom valen kombineras med ELLER.
 
-**Långa listor.** Med 8 649 volymer och 21 739 personer går det inte att visa allt:
+**Långa listor.** Med 9 428 volymer och 21 739 personer går det inte att visa allt:
 
 - Volymlistor byggs först när de öppnas och visar 20 rader. Har listan fler finns en sökruta som matchar början av
   varje del av namnet: `118` hittar `Isl. Papp. Fol. 118` och `B.III.2` hittar Engestr. B.III.2.1–19.
@@ -352,8 +374,8 @@ Samlingar (Til., Cod. Orient., Osign.), men den är dold eftersom inga kort har 
 - Ett valt värde visas alltid, även om det hamnar utanför de rader som visas.
 
 **I webbläsaren.** Allt räknas på klienten. Vid start tas varje korts facettvärden fram en gång ur `search.json`:
-rubriktyp ur `k`, sekel ur årtalen i `y`, signumvärden genom att köra `shelfValues` på `m`, personer ur `p` och
-titlar ur `r`. Vid varje ändring går `applyFacets` igenom träfflistan en gång, filtrerar och räknar alla fem filter
+rubriktyp ur `k`, sekel ur årtalen i `y`, signumvärden genom att köra `shelfValues` på `m`, personer ur `p`,
+titlar ur `r` och länkarnas webbplatser ur `l`. Vid varje ändring går `applyFacets` igenom träfflistan en gång, filtrerar och räknar alla sex filter
 samtidigt.
 För hela katalogen är det 35 114 kort, och det går utan märkbar fördröjning.
 
@@ -374,7 +396,9 @@ inte titlar som nämns i beskrivningen. Kortvyn visar titeln som den står på k
 länkar till filtret.
 
 **Länkbart.** Valen ligger i URL:ens hash tillsammans med sökningen, till exempel `#signum=v:D+944,k:L&sekel=1600`.
-Personer skiljs med `;` eftersom namnen innehåller kommatecken: `person=Ahnlund, Nils;Strindberg, August`. Panelen
+Personer skiljs med `;` eftersom namnen innehåller kommatecken: `person=Ahnlund, Nils;Strindberg, August`. Ett
+signumvärde kan också ha kommatecken (`s:Eichhorn, Konsthist. saml.`), så där skiljer ett kommatecken bara när nästa
+värdes nivå följer (`k:`, `s:`, `v:`). Panelen
 visar hur många filter som är valda och har en länk för att rensa dem. På smala skärmar är den hopfälld från början.
 På stora skärmar döljer knappen ”←|” hela kolumnen, som i Libris, och en fyrkantig knapp i en egen rad ovanför
 träfflistan tar tillbaka den. Valet sparas i `localStorage`.
