@@ -154,8 +154,9 @@ export function shelfValues(shelfmark: string): string[] {
   // a title, then the shelfmark: "Polhem, Chr., Blandade skrifter ... x. 265:3",
   // "Småskrifter, Vittra ... 4:o. Engestr. Osign. N:o 69", "Mittag-Lefflersamlingen, L233",
   // "Fryxell, A., Samlingar till Sveriges historia. D. 329:1:5", "Isaeus, E.L.: Rerum memorabilium. - = I.i. l",
-  // "Strödda handl. ... - i:U. 86", "Verser till och över enskilda. vt.128", "Cicero, De legibus. Va 12"
-  const tail = shelfmark.match(/(?:[.,-]\s|=\s?)((?:Engestr\.\s?Osign\.|x\.\s?\d|L\s?\d|D\.\s?\d{3}|B\s\d|V[a-zåäö]\s\d|vt\.\s?\d|I\.i\.\s?l|i:\s?U\.\s?\d).*)$/);
+  // "Strödda handl. ... - i:U. 86", "Verser till och över enskilda. vt.128", "Cicero, De legibus. Va 12",
+  // "Baner, Sigrid, Stambok. I. b. l a"
+  const tail = shelfmark.match(/(?:[.,-]\s|=\s?)((?:Engestr\.\s?Osign\.|x\.\s?\d|L\s?\d|D\.\s?\d{3}|B\s\d|V[a-zåäö]\s\d|vt\.\s?\d|I\.\s?[a-zåäö]\.\s?[\dl]|i:\s?U\.\s?\d).*)$/);
   return tail ? leadingValues(tail[1]) : [];
 }
 
@@ -164,9 +165,12 @@ function leadingValues(shelfmark: string): string[] {
   // the OCR's note of a stamp or logo ("red stamp \"Vf 93a", "logo \"Biogr. Sv. Pts."), "efter", a tilde ("~ D. 358"),
   // raised x or asterisk ("x A. 412", "*.D.792"), the OCR's stray n ("nEp.A.2b"),
   // and "=" where a card gives the shelfmark of the same volume ("= D.924:3")
-  const s = shelfmark.replace(/^(?:[1-9]\d?(?:[.:]\s|\s(?=[A-ZÅÄÖ])))?(?:i\s*[:;]\s*|I\s?[:;](?:\s?:)?\s*(?=[A-ZÅÄÖ])|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+"|red\s(?:stamp|signature)\s"(?=[A-ZÅÄÖ])|(?:logo|signature)\s")?(?:efter\s)?[\s*×=~]*(?:(?<=\*)\.)?(?:x\s?(?=[A-ZÅÄÖ])|n(?=Ep))?/, "")
-    // and after it a second "i" or a note: "i: i Vt. 128", "annotation \"i H. 36", "i Låne-exp. U 156 a", "i.* A.809"
-    .replace(/^(?:i\s(?=[A-ZÅÄÖ])|Låne-exp\.\s|i\.\*\s?)+/, "")
+  const s = shelfmark.replace(/^(?:[1-9]\d?(?:[.:]\s|\s(?=[A-ZÅÄÖ])))?(?:i\s*[:;]\s*|I\s?[:;](?:\s?:)?\s*(?=[A-ZÅÄÖ])|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+"|red\s(?:stamp|signature)\s"(?=[A-ZÅÄÖ])|(?:logo|signature)\s")?(?:efter\s)?[\s*×=~^]*(?:(?<=\*)\.)?(?:x\s?(?=[A-ZÅÄÖ])|n(?=Ep))?/, "")
+    // and after it a second "i" or a note: "i: i Vt. 128", "annotation \"i H. 36", "i Låne-exp. U 156 a", "i.* A.809",
+    // the OCR's c for i ("c * D.944", "c : Vt.128:1"), "[L]: 1982/66", a bracket ("[U 408] Tj.-rum")
+    .replace(/^(?:i\s(?=[A-ZÅÄÖ])|Låne-exp\.\s|i\.\*\s?|c\s[:*]\s*(?=[A-ZÅÄÖ])|\[L\]:?\s?|\[(?=[A-ZÅÄÖ][a-zåäö]?\.?\s?\d))+/, "")
+    // a comma after the series: "X,75", "Vt,128:1"
+    .replace(/^([A-ZÅÄÖ][a-zåäö]?\.?),\s?(?=\d)/, "$1 ")
     // Iå with a colon: "I Å:1"
     .replace(/^I\s?Å\s?:\s?(?=\d)/, "Iå ")
     // a colon after the series: "i:B: 190 b", "I. j: 1 a"
