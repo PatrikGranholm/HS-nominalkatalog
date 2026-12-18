@@ -120,6 +120,8 @@ function leadingValues(shelfmark: string): string[] {
   // "efter", raised x or asterisk ("x A. 412", "*.D.792"), the OCR's stray n ("nEp.A.2b"),
   // and "=" where a card gives the shelfmark of the same volume ("= D.924:3")
   const s = shelfmark.replace(/^(?:[1-9]\d?(?:[.:]\s|\s(?=[A-ZÅÄÖ])))?(?:i\s*[:;]\s*|I\s[:;](?:\s?:)?\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×=]*(?:(?<=\*)\.)?(?:x\s?(?=[A-ZÅÄÖ])|n(?=Ep))?/, "")
+    // Iå with a colon: "I Å:1"
+    .replace(/^I\s?Å\s?:\s?(?=\d)/, "Iå ")
     // the OCR's 0 for O: "0. 31", "0 30 c", "Ep. 0 6"
     .replace(/^(Ep\s?\.?\s?)?0(?=\.?\s?\d)/, "$1O")
     // the OCR's small letter for the series' capital: "s. 116", "vf 12", "l. 6:2a-p"
