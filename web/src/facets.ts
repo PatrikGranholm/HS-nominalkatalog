@@ -41,8 +41,8 @@ export const CLASS_LABELS: Record<string, string> = {
 // Only shelfmarks of the forms KB uses count; anything else the OCR or the
 // parser took for a shelfmark (formats, years, titles) gives no facet value.
 // The lettered series, in normalized form ("D 944", "Fl 9", "Vp 11d", "Vö 27"),
-// and Ep, the letters, by the writer's initial ("Ep S 53"):
-const SERIES_RE = /^(?:[A-DFH-Y]|[FHIJ][a-x]|Sh|V[a-xö]|Ep [A-ZÅÄÖ]) \d{1,4}[a-z]?$/;
+// and Ep, the letters, by the writer's initial ("Ep S 53") or without one ("Ep 4"):
+const SERIES_RE = /^(?:[A-DFH-Y]|[FHIJ][a-zåäö]|Sh|V[a-xö]|Ep [A-ZÅÄÖ]|Ep) \d{1,4}[a-z]?$/;
 // and the named ones, as typed, each with the name it is listed under and how
 // its volume is named (null: no volumes). Autografsamlingen is listed under
 // Signum before the letters, the others after them in this order:
@@ -55,10 +55,14 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
   // number first: "Isl. perg. nr 33 4:o" (as pipeline/links.py reads them)
   [/^(?:Cod\.?\s?)?Isl\.?\s?-?\s?(Perg|Papp)\.?[\s,.-]*(?:(Fol|4:[o0]|8:[o0]|12:[o0])\.?[\s,.-]*(?:nr|n:o)?\.?\s?(\d{1,4})|(?:nr|n:o)?\.?\s?(\d{1,4})\s?,?\s?(Fol|4:[o0]|8:[o0]|12:[o0]))(?!\d)/i, "Isl.",
     (m) => `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()}. ${fmt(m[2] ?? m[5])} ${m[3] ?? m[4]}`],
-  [/^Engestr\s?\.\s?([BC])\.\s?([IVXLC]+)\.\s?(\d+)(?:\s?\.\s?(\d+))?/, "Engestr.",
-    (m) => [m[1], m[2], m[3], m[4]].filter(Boolean).join(".")],
-  // E.S. is Engestr.; its unsigned volumes: "E.S. Osign. 20:3"
-  [/^E\.\s?S\.\s?Osign\.\s?(\d{1,4})/, "Engestr.", (m) => `Osign. ${m[1]}`],
+  // "Engestr. B.II.1.12", also "Engestr. saml. B VIII.2.27", "Engestr: B.III.2.19",
+  // "Engeströmska samlingen B X, 1, 63", and the OCR's l for 1: "B.I.l.l."
+  // (a comma before the last number only where the card writes them all so: "B.I.2,1-2" is B.I.2)
+  [/^Engestr(?:ömska)?\s?[.:]?\s?(?:saml(?:\.|ingen)?\s?)?([BC])[.\s]\s?([IVXLCivxlc]+)\s?([.,:])\s?([\dl]+)(?:\s?(\.|,)\s?([\dl]+))?/, "Engestr.",
+    (m) => [m[1], m[2].toUpperCase(), m[4], m[5] === "." || m[3] === "," ? m[6] : undefined]
+      .filter(Boolean).map((n) => n!.replace(/^l+$|(?<=\d)l|l(?=\d)/g, (x) => x.replace(/l/g, "1"))).join(".")],
+  // its unsigned volumes: "E.S. Osign. 20:3", "Engestr. Osign. 18", "Engestr.0sign.25", "Engestr. osigm. 19"
+  [/^(?:E\.\s?S\.|Engestr\s?\.)\s?[O0o]sig[nm]\.\s?(?:N:o\s?)?(\d{1,4})/, "Engestr.", (m) => `Osign. ${m[1]}`],
   [/^Huseby\s(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/u, "Huseby", (m) => `${m[1]}${m[2] ?? ""}`],
   // "Rål. 4:o 174", also written out: "Rålamb. saml. Fol. nr 22", "Rålamb.s. 4:0, nr.100", "Rålamb. Fol. N:o 94"
   [/^R[åa]l(?:amb|ams)?\.?\s?(?:s(?:aml)?\.\s?)?(Fol|4:[o0]|8:[o0]|12:[o0])\.?,?\s?(?:(?:nr|N:o)[.,]?\s?)?(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/iu, "Rål.",
@@ -69,7 +73,8 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
   [/^Sg\s?K\s?B/, "SgKB", null], // "SgKB: doss. 2", "Sg KB doss. 1", "SgK Bdoss.: 1"
   // papers about Nelly Sachs, by accession: "NS 1974/98:3 Edfelt", "NS 1984/78 Lamm [L 90]"
   [/^NS\s?(\d{4}\/\d{1,3})(?!\d)/, "NS", (m) => m[1]],
-  [/^Acc\.?\s?(\d{4}\/\d{1,3})/i, "Acc.", (m) => m[1]], // "Acc. 1982/73", "acc. 1987/10 [L]", "Acc 2012/51"
+  // "Acc. 1982/73", "acc. 1987/10 [L]", "Acc 2012/51", "Acc. nr 2002/41:2", "Acc.-nr 1963/32", "Acc.nr: 1989/57"
+  [/^Acc\.?(?:-?\s?nr\.?:?)?\s?(\d{4}\/\d{1,3})/i, "Acc.", (m) => m[1]],
   // deposits, by number: "Dep. 111", "DEP. 298", "Dep.303 kapsel I:F", "Depos. 40"
   [/^Dep(?:os)?\.?\s?(\d{1,4})(?!\d)/i, "Dep.", (m) => m[1]],
 ];
@@ -81,7 +86,7 @@ export const SIGNUM_ORDER = {
 // and these under Samlingar (none on the cards so far):
 const NAMED: [RegExp, string][] = [
   [/^Til\.\s?(?:Esp|Fr|It|Lat|Ty)\.\s?\d{1,4}/, "Til."],
-  [/^Cod\.\s?Orient\.\s?\d{1,4}/, "Cod. Orient."],
+  [/^Cod\.\s?Orient\.\s?\d{1,4}/i, "Cod. Orient."], // also "Cod.orient. 97"
   [/^Osign\./, "Osign."],
 ];
 
@@ -96,19 +101,30 @@ const VOLUME_RE = /^([A-ZÅÄÖ])(?:\s?\.?\s?([a-zåäöA-ZÅÄÖ])(?!\p{L}))?\s
  * under Samlingar. Ep is a class of its own, its series the writers'
  * initials: "k:Ep", "s:Ep S", "v:Ep S 53". */
 export function shelfValues(shelfmark: string): string[] {
-  // continuation number ("1. L.35"), "i:", "efter", raised x or asterisk
-  const s = shelfmark.replace(/^(?:\d{1,2}[.:]\s)?(?:i\s*[:;]\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×]*(?:x(?=[A-ZÅÄÖ]))?/, "")
+  // continuation number ("1. L.35", never 0: "0. 31" is O 31), "i:", "efter", raised x or asterisk ("x A. 412"),
+  // and "=" where a card gives the shelfmark of the same volume ("= D.924:3")
+  const s = shelfmark.replace(/^(?:[1-9]\d?[.:]\s)?(?:i\s*[:;]\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×=]*(?:x\s?(?=[A-ZÅÄÖ]))?/, "")
+    // the OCR's 0 for O: "0. 31", "0 30 c", "Ep. 0 6"
+    .replace(/^(Ep\s?\.?\s?)?0(?=\.?\s?\d)/, "$1O")
     // the OCR's small letter for the series' capital: "s. 116", "vf 12", "l. 6:2a-p"
-    .replace(/^[a-zåäö](?=(?:\s?\.?\s?[a-zåäö])?\s?\.?\s?\d)/, (c) => c.toUpperCase());
+    .replace(/^[a-zåäö](?=(?:\s?\.?\s?[a-zåäö])?\s?\.?\s?\d)/, (c) => c.toUpperCase())
+    // the OCR's l for 1 where the volume's number goes: "I a l a", "H. m. l", "Ep. L.l"
+    // (not the series' l, "F.l. 9", "Il 16a", where the number follows)
+    .replace(/^((?:Ep\s?\.?\s?)?[A-ZÅÄÖ](?:\s?\.?\s?[a-zåäöA-ZÅÄÖ](?!\p{L}))?\s?\.?\s?)l(?=(?:\s?[a-zåäö])?(?:$|[\s.:,;]))(?!\s?\.?\s?\d)/u, "$11");
   for (const [re, name, volume] of [...SIGNUM_FIRST, ...NAMED_SIGNA]) {
     const m = s.match(re);
     if (m) return volume ? [`k:${name}`, `v:${name} ${volume(m)}`] : [`k:${name}`];
   }
   for (const [re, name] of NAMED) if (re.test(s)) return [`c:${name}`];
-  const ep = s.match(/^Ep\s?\.?\s?([A-ZÅÄÖ])\s?\.?\s?(\d+)(?:\s?([a-z])(?!\p{L}))?/u);
+  // also "Ep.a.8", "Ep. M: 3b", and without an initial: "Ep. 4:1-4"
+  const ep = s.match(/^Ep\s?[.,]?\s?(?:([A-ZÅÄÖa-zåäö])(?!\p{L})\s?[.:]?\s?)?(\d+)(?:\s?([a-z])(?!\p{L}))?/u);
   if (ep) {
-    const volume = `Ep ${ep[1]} ${ep[2].replace(/^0+(?=\d)/, "")}${ep[3] ?? ""}`;
-    return SERIES_RE.test(volume) ? ["k:Ep", `s:Ep ${ep[1]}`, `v:${volume}`] : [];
+    const initial = ep[1]?.toUpperCase();
+    // without an initial, a plain number ("Ep. 4:1-4"): "Ep 11d:1968/69:98" is the OCR's Vp 11d
+    if (!initial && (ep[3] || /^\s?\d/.test(s.slice(ep[0].length)))) return [];
+    const volume = `Ep ${initial ? `${initial} ` : ""}${ep[2].replace(/^0+(?=\d)/, "")}${ep[3] ?? ""}`;
+    if (!SERIES_RE.test(volume)) return [];
+    return initial ? ["k:Ep", `s:Ep ${initial}`, `v:${volume}`] : ["k:Ep", `v:${volume}`];
   }
   const vol = s.match(VOLUME_RE);
   if (!vol) return [];
