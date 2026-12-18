@@ -66,6 +66,8 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
   [/^SgKB Smirnoff/, "SgKB Smirnoff", null],
   [/^Sg\s?K\s?B/, "SgKB", null], // "SgKB: doss. 2", "Sg KB doss. 1", "SgK Bdoss.: 1"
   [/^Acc\.?\s?(\d{4}\/\d{1,3})/i, "Acc.", (m) => m[1]], // "Acc. 1982/73", "acc. 1987/10 [L]", "Acc 2012/51"
+  // deposits, by number: "Dep. 111", "DEP. 298", "Dep.303 kapsel I:F", "Depos. 40"
+  [/^Dep(?:os)?\.?\s?(\d{1,4})(?!\d)/i, "Dep.", (m) => m[1]],
 ];
 /** Signum's named classes: those before the letters, and those after. */
 export const SIGNUM_ORDER = {
