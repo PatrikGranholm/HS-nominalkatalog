@@ -1,5 +1,5 @@
 import type { Box } from "./data";
-import { CLASS_LABELS, FACETS, KINDS, LINK_VALUES, type Counts, type FacetKey, type Selected, shelfValues, valueLabel } from "./facets";
+import { CLASS_LABELS, FACETS, SERIES_LABELS, KINDS, LINK_VALUES, type Counts, type FacetKey, type Selected, shelfValues, valueLabel } from "./facets";
 import { FIELDS, fold, type Field } from "./search";
 
 /** The search field's pills and panel, after Libris's qualifiers: each
@@ -62,6 +62,7 @@ const FACET_LABEL = Object.fromEntries(FACETS.map(({ key, label }) => [key, labe
 function signumLabel(v: string): string {
   const name = valueLabel("signum", v);
   if (v.startsWith("k:") && CLASS_LABELS[name]) return `${name} ${CLASS_LABELS[name]}`;
+  if (v.startsWith("s:") && SERIES_LABELS[name]) return `${name} ${SERIES_LABELS[name]}`;
   return name;
 }
 

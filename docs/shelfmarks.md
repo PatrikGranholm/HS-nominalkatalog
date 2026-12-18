@@ -1,7 +1,7 @@
 # Shelfmarks and the filter panel
 
 How shelfmarks (signa) get from the OCR text to the Signum filter in the web app,
-and where to change the rules. Figures are from the full catalogue as of 2026-10-16.
+and where to change the rules. Figures are from the full catalogue as of 2026-12-18.
 
 ```
 OCR text ──► pipeline/parse.py ──────────────► web/src/facets.ts ──────────────► web/src/main.ts
@@ -20,11 +20,15 @@ A card's shelfmarks come from four places:
 | where | example | rule |
 |---|---|---|
 | after `i:` | `i: Vt. 128:1` | `SHELF_RE`, takes anything after `i:` |
+| after `I:` at the start of a line | `I: A. 148, bl. 0.` | `SHELF_CAP_RE`, not when a line starts with `II:` (then I is the first of numbered volumes) |
 | above the heading, usually top right | `* D.183.` | `is_corner_shelfmark` |
-| a block of its own below the description | `D 1020 c`, `F.l.9:2.` | `SHELF_ONLY_RE` |
+| a block of its own below the description | `D 1020 c`, `F.l.9:2.`, `Y 108:1-4` | `SHELF_ONLY_RE` |
 | at the end of a block, after the work | `… riksd. 1812. D.1059:3` | `END_SHELF_RE` |
+| an Icelandic manuscript anywhere in the text | `Cod. Isl. Papp. 4:o., Nr 53` | `ISL_TEXT_RE`, not after `signum ` or `=` (07-0002 lists former C shelfmarks and their Isl. ones) |
 
-Lists such as `D. 1034, 1035` are split into one shelfmark each (`split_shelf_list`).
+Lists such as `D. 1034, 1035` are split into one shelfmark each (`split_shelf_list`). A collection and its
+shelfmark after one `i:`, `Arvid Berghmans heraldiska samling. Y 105`, become two (`NAMED_SHELF_RE`, only after a
+name ending in `samling` or `saml.`).
 
 Cleanup and exclusions:
 
@@ -53,13 +57,17 @@ Each parsed shelfmark gets zero or more facet values:
 
 | value | meaning | example |
 |---|---|---|
-| `k:` | class: a letter, Ep, or a named class | `k:D`, `k:Ep`, `k:Engestr.`, `k:Autografsamlingen` |
-| `s:` | series within the class | `s:D`, `s:Fl`, `s:Ep S` |
-| `v:` | volume | `v:D 944`, `v:Ep S 53`, `v:Rål. 4:o 174a`, `v:Acc. 1982/73` |
-| `c:` | entry under Samlingar (none on the cards so far) | `c:Til.` |
+| `k:` | class: a letter, Ep, or a named class | `k:D`, `k:Ep`, `k:Engestr.`, `k:Autografsamlingen`, `k:Gamla samlingsbeteckningar` |
+| `s:` | series within the class | `s:D`, `s:Fl`, `s:Ep S`, `s:LA` |
+| `v:` | volume | `v:D 944`, `v:Ep S 53`, `v:Ep 4`, `v:Rål. 4:o 174a`, `v:Acc. 1982/73`, `v:LA 1` |
 
-Before matching, these are removed from the start: a continuation number (`1. L.35`), `i:` or `i` with no colon,
-`efter`, an asterisk, a raised `x`/`×`, and the OCR artefact `annotation "`.
+Before matching, these are removed from the start:
+- a continuation number: `1. L.35`, `3 L.17.a-c` (never 0: `0. 31` is O 31)
+- `i:` or `i` with no colon, `I :` before a capital (`I : : Vs. 144:2`), a second `i` (`i: i Vt. 128`), and the
+  OCR's `c` for it (`c * D.944`)
+- notes: `efter`, `Låne-exp.`, `[L]:`, the OCR's `annotation "`, `red stamp "`, `logo "` and `signature "`
+- marks: an asterisk (`*.D.792`), a raised `x`/`×`, `~`, `^`, `=`, an opening bracket (`[U 408] Tj.-rum`) and a
+  stray `n` before Ep (`nEp.A.2b`)
 
 Spelling variants then become one canonical form:
 
@@ -75,7 +83,19 @@ Spelling variants then become one canonical form:
 | `Engestr. B.III.2.19.(nr 13)` | `Engestr. B.III.2.19` |
 | `E.S. Osign. 20:3` (E.S. is Engestr.) | `Engestr. Osign. 20` |
 | `Rålamb. saml. 4:0, nr 152`, `Rål. 4:o 152`, `Rålamb. 4:o N:o 152` | `Rål. 4:o 152` |
-| `Cod.Isl. papp. - Fol. nr.118` | `Isl. Papp. Fol. 118` |
+| `Cod.Isl. papp. - Fol. nr.118`, `Isl. perg. nr 33 4:o` | `Isl. Papp. Fol. 118`, `Isl. Perg. 4:o 33` |
+| `0. 31`, `Ep. 0 6` (zero for O) | `O 31`, `Ep O 6` |
+| `s. 116`, `vf 12` (small letter for the series' capital) | `S 116`, `Vf 12` |
+| `I a l a`, `Ep. L.l` (l for the number 1; not the series' l in `F.l. 9`) | `Ia 1a`, `Ep L 1` |
+| `i:B: 190 b`, `I. j: 1 a`, `X,75`, `Vt,128:1` (colon or comma after the series) | `B 190b`, `Ij 1a`, `X 75`, `Vt 128` |
+| `I Å:1` | `Iå 1` |
+| `1982/124` (an accession without `Acc.`, years 1930–2029) | `Acc. 1982/124` |
+
+**A title, then the shelfmark:** when nothing matches at the start, the end of the string is tried after `. `,
+`, `, `- ` or `=`, for these series only: `x.`, `L`, `D.` with three digits, `B`, `V` with a sub-series, `vt.`,
+`I.` with a sub-series, `i:U.` and `Engestr. Osign.`: `Polhem, Chr., Blandade skrifter ... x. 265:3` is X 265,
+`Mittag-Lefflersamlingen, L233` is L 233. The list is short on purpose: `Peringsköld, Monumenta, D. 8` is a volume
+in Uppsala, and Aschaneus's `F.b.5` may be another archive's.
 
 ## 3. The whitelist
 
@@ -89,31 +109,56 @@ pattern:
 ```
 
 It was then extended with Ep, Vö, the H and J sub-series, Y, SgKB and Autografsamlingen, and E and G were removed.
-The current rules:
+Later rounds added the other autograph collections, more named classes and Gamla samlingsbeteckningar. All of Signum,
+in the panel's order:
 
-| listed under | what counts | where in `facets.ts` |
-|---|---|---|
-| Signum, letters | `A`–`Y` except E and G | `SERIES_RE` |
-| Signum, sub-series | `F`, `H`, `I`, `J` + `a`–`x`; `V` + `a`–`x` or `ö` | `SERIES_RE` |
-| Signum, Ep | `Ep` + the writer's initial + number | `SERIES_RE` |
-| Signum, before A | Autografsamlingen (and its OCR misspellings) | `SIGNUM_FIRST` |
-| Signum, after Y | Isl., Engestr., Huseby, Rål., SgKB Smirnoff, SgKB, Acc. (in this order) | `NAMED_SIGNA` |
-| Samlingar | Til., Cod. Orient., Osign. (no cards so far, so the section is hidden) | `NAMED` |
+| place in Signum | what counts | volumes | where in `facets.ts` |
+|---|---|---|---|
+| before A | Autografsamlingen, Kempes autografsamling, Beskow-Dahlgrens autografsamling, Frits Läfflers autografsamling (also the OCR's `Löfflers`) | none: what follows is the writer | `SIGNUM_FIRST` |
+| letters | `A`–`Y` except E and G; sub-series `F`, `H`, `I`, `J` + a small letter (`Fl`, `Iå`), `V` + `a`–`x` or `ö`, and `Sh` under S | `D 944`, `Vp 11d` | `SERIES_RE` |
+| Ep | `Ep` + the writer's initial + number, or a number alone (`Ep. 4:1-4`) | `Ep S 53`, `Ep 4` | `SERIES_RE` |
+| after Y, in this order | Cod. Orient. (also `Col. orient.`) | `Cod. Orient. 97` | `NAMED_SIGNA` |
+| | Isl. | `Isl. Papp. Fol. 118` | |
+| | Engestr. (also `E.S.`, `Engeströmska samlingen`, `von Engeström osign.`) | `Engestr. B.III.2.19`, `Engestr. Osign. 20` | |
+| | Huseby | `Huseby 12` | |
+| | Rål. | `Rål. 4:o 174a` | |
+| | SgA, Carlheim-Gyllenskölds Strindbergsarkiv | `SgA 6`, `SgA Börjesson 18` | |
+| | SgKB Smirnoff, SgKB | none | |
+| | Sg osign. | `Sg osign. 5` | |
+| | NS, the papers about Nelly Sachs, by accession | `NS 1974/98` | |
+| | Acc. | `Acc. 1982/73` | |
+| | Dep. (also `Depos.`) | `Dep. 111` | |
+| | Sköldebrevssamlingen, by cabinet | `Sköldebrevssamlingen skåp 2` | |
+| | MfH, microfilms | `MfH 712` | |
+| last | Gamla samlingsbeteckningar: collections by their old designation, each a series | | `NAMED` |
+| | Samf:s Pro fide et christianismo arkiv (now Acc. 2013/73) | `… arkiv 3` | |
+| | LA, Frisinnade Landsföreningens arkiv (at Riksarkivet since 1990) | `LA 1` | |
+| | Ellen Keys saml. (now L 41) | `Ellen Keys saml. 68` | |
+| | Arvid Berghmans heraldiska samling, Biographica, Örnhielmiana, Lagerlöfsaml. | none | |
+| | Brocmans samlingar, Eichhorn, Konsthist. saml., Lagergren, Saml. till Smålands hist. | `Brocmans samlingar 6` | |
 
-The volume number is 1–4 digits with an optional letter (`D 944`, `Vp 11d`).
+A volume number is 1–4 digits with an optional letter. For a named class it is the first number: `MfH 451, 452 och
+453` is MfH 451, `Ellen Keys saml. 66-78` is volume 66, `Samf:s Pro fide … 3:2:4` is volume 3. Til. and Osign. are
+also in `NAMED` but on no card.
+
+A class or series can have a description shown after its name: `CLASS_LABELS` (A Teologi, MfH Mikrofilm) and
+`SERIES_LABELS` (LA Frisinnade Landsföreningens arkiv).
 
 To change the whitelist:
 - **Add a letter or sub-series:** edit the character classes in `SERIES_RE`.
 - **Add a named class to Signum:** add an entry to `NAMED_SIGNA` (after Y) or `SIGNUM_FIRST` (before A). Its
-  position in the list is its position in the panel. Its function builds the volume name, and `null` means the
-  class has no volumes (Autografsamlingen, SgKB).
-- **Add an entry to Samlingar:** add it to `NAMED`.
+  position in the list is its position in the panel. Its function builds the volume name, and `null` or an empty
+  name means no volume.
+- **Add a collection to Gamla samlingsbeteckningar:** add it to `NAMED`. Its series is listed under that class
+  only, not under the letter its name starts with (`COLLECTIONS`): LA is not a series of L.
 
-No rebuild is needed; the dev server reloads.
+No rebuild is needed; the dev server reloads. Before and after a change, run every shelfmark on the cards through
+`shelfValues` and compare: a new rule should only add values, not change existing ones.
 
-**Coverage:** 29,836 of the 31,971 parsed shelfmarks get a value, on 29,169 of the 35,114 searchable cards. There
-are 30 classes, 121 series and 9,015 volumes. The largest classes are Autografsamlingen (4,919 cards), V (4,763),
-L (3,967), Engestr. (2,405), I (2,091) and D (1,417). Rål. has 713 cards in 382 volumes, Acc. 47 cards in 38.
+**Coverage:** 31,575 of the 32,272 parsed shelfmarks get a value, on 30,850 of the 35,114 searchable cards. There
+are 41 classes, 139 series and 9,428 volumes. The largest classes are Autografsamlingen (4,936 cards), V (4,798),
+L (4,046), Engestr. (2,434), I (2,201) and D (1,489). Rål. has 716 cards in 382 volumes, Acc. 84 cards in 61, and
+Gamla samlingsbeteckningar 528 cards.
 
 ## 4. The filter panel (`web/src/main.ts`)
 
@@ -130,16 +175,21 @@ L (3,967), Engestr. (2,405), I (2,091) and D (1,417). Rål. has 713 cards in 382
 - **Order:** *Antal* (most cards first) or *Nummer* (natural order: `D 3`, `D 3a`, `D 4`). In Nummer order, roman
   numerals sort by value (B.IV < B.V < B.IX < B.X), and search results are always in this order. The choice applies
   to all lists and is kept in `localStorage` (`facets-volume-order`).
+- **Gamla samlingsbeteckningar** is the last class. Its series are the collections in `NAMED`, by name, and their
+  volumes sit under each series as under a letter's.
 - **Selecting:** a selected volume is in the URL, e.g. `#signum=v:D+944`. Selecting both a class and one of its
-  volumes gives the whole class (OR), and the class row isn't marked when only a volume is selected.
+  volumes gives the whole class (OR), and the class row isn't marked when only a volume is selected. Several values
+  are separated by commas, and a comma only separates when the next value's level follows (`k:`, `s:`, `v:`), so
+  `s:Eichhorn, Konsthist. saml.` stays one value (`splitFacet`).
 
 ## 5. Known gaps
 
 - **Shelfmark mid-block:** a shelfmark followed by more text in the same block (`F.l.9:3. bl.75.`) is not found.
-- **Ep with no initial or a misread one:** 25 such shelfmarks get no value. Most have no initial (`Ep. 2`), a few
-  have a zero for it (`Ep. 0 6`, O or Ö?), and the rest are odd forms like `Ep.a.8`.
-- **Not on the whitelist:** LA (139 shelfmarks) and NS (24). Bare numbers (`1`, `x. 948:2`) can't be placed.
-- **Possible noise:** the H and J sub-series accept any letter `a`–`x`, so a few one-card series such as Ho, Ja
+- **Ep with no initial** gets the class and a volume but no series (`Ep 4`). Not when a letter or another number
+  follows the number: `Ep 11d:1968/69:98` is the OCR's Vp 11d. A zero for the initial is read as O (`Ep O 6`).
+- **What is left:** the shelfmarks that still get no value, about 2% of them, are listed by kind in
+  [shelfmarks-remaining.md](shelfmarks-remaining.md), with the card numbers.
+- **Possible noise:** the H and J sub-series accept any small letter, so a few one-card series such as Ho, Ja
   and Jt may be OCR errors. The single letter O (4 cards) is also doubtful.
 - **Corrections by hand:** `data/corrections/shelfmarks.json` changes a card's shelfmark as parsed to the right one,
   or to `null` when it is none, with a note on why (see `pipeline/corrections.py`). The first ones remove the

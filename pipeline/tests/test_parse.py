@@ -192,6 +192,17 @@ def test_shelfmark_on_its_own_line():
     r = parse("![text](30,200,600,260) Anckarström, Jacob Johan\n\n![text](30,300,600,360) Se: Anckarström\n\n![text](30,400,300,450) D 1020 c")
     assert r["shelfmarks"] == ["D 1020 c"]
     assert parse("![title](30,200,600,260) Stenstil\n\n![text](30,300,600,360) Brev 1758")["shelfmarks"] == []
+    # with a range of parts (45-0699)
+    r = parse("![title](57,111,896,237) Sturdza-Saucesti, Marcel\n\n![text](57,277,764,344) Armorial românesc. Vol. 1-4.\n\n"
+              "![text](94,511,798,573) i: Arvid Berghmans heraldiska samling.\n\n![text](666,626,839,687) Y 108:1-4")
+    assert r["shelfmarks"] == ["Arvid Berghmans heraldiska samling", "Y 108:1-4"]
+
+
+def test_collection_and_its_shelfmark():
+    # 16-0293: the collection and its shelfmark after one "i:"
+    r = parse("![title](55,96,487,168) Grünwald, [Paul]\n\n"
+              "![text](59,215,860,394) Se: Wappenbuch, Grünwaldsches. Omkr. 1470. i: Arvid Berghmans heraldiska samling. Y 105")
+    assert r["shelfmarks"] == ["Arvid Berghmans heraldiska samling", "Y 105"]
 
 
 def test_shelfmark_after_each_work():
@@ -385,8 +396,9 @@ def test_capital_i_reference_at_line_start():
 
 
 def test_icelandic_manuscripts_in_the_text():
-    assert parse("Ólafs saga\nC.1= Isl.perg. fol.10\nC.12= Isl.papp.4:0 67")["shelfmarks"] == \
-        ["Isl.perg. fol.10", "Isl.papp.4:0 67"]
+    assert parse("Janua Linguarum\nÖfwersatt på Isländska.- Isl.papp.- 8:o. 24.")["shelfmarks"] == ["Isl.papp.- 8:o. 24"]
+    # a list of former shelfmarks and their Isl. ones, not the card's manuscripts
+    assert parse("C-handskrifter som inordnats bland Islandica\nC.1= Isl.perg. fol.10\nC.12= Isl.papp.4:0 67")["shelfmarks"] == []
     assert parse("Vilkina saga\nSe: Vilkina saga. Svensk övers. Cod. Isl. Papp. 4:o., Nr 53.")["shelfmarks"] == \
         ["Cod. Isl. Papp. 4:o., Nr 53"]
     assert parse("Isländska handskrifter\nÖversikt finns i realkatalogen före signum Isl. Perg. fol. 1!")["shelfmarks"] == []

@@ -45,15 +45,19 @@ SHELF_CAP_RE = re.compile(r"(?:(?:^|(?<=\s))i|^I)\s*[:;]\s*(\S.*?)\s*$", re.M)
 NUMBERED_RE = re.compile(r"^II\s*[:;]", re.M)
 # An Icelandic manuscript anywhere in the text: "C.1= Isl.perg. fol.10", "Cod. Isl.
 # Papp. 4:o., Nr 53", "Isl. perg. nr 33 4:o". Not where the catalogue is pointed
-# to: "före signum Isl. Perg. fol. 1".
+# to, "före signum Isl. Perg. fol. 1", nor in a list of former shelfmarks and
+# their Isl. ones, "C.1= Isl.perg. fol.10" (07-0002).
 _ISL_FORMAT = r"(?:fol|4:[o0]|8:[o0]|12:[o0])\.?"
 _ISL_NR = r"(?:nr|n:o)?\.?\s?"
-ISL_TEXT_RE = re.compile(r"(?<!signum )(?<![\w.])(?:cod\.?\s?)?isl\.?\s?-?\s?(?:perg|papp)\.?[\s,.-]*"
+ISL_TEXT_RE = re.compile(r"(?<!signum )(?<!=)(?<!= )(?<![\w.])(?:cod\.?\s?)?isl\.?\s?-?\s?(?:perg|papp)\.?[\s,.-]*"
                          rf"(?:{_ISL_FORMAT}[\s,.-]*{_ISL_NR}\d{{1,4}}|{_ISL_NR}\d{{1,4}}\s?,?\s?{_ISL_FORMAT})(?!\d)", re.I)
 SEE_RE = re.compile(r"(?:^|(?<=\s))Se(?: även| också)?\s*(?::\s*|\s+)(\S.*?)\s*$", re.M)
 # A block that is nothing but a shelfmark, typed on its own line below the
-# description instead of after "i:": "D 1020 c", "L 70:57", "F.l.9:2.", "A. 177."
-SHELF_ONLY_RE = re.compile(r"\*?\s*(?!U\.\s?å\b)[A-ZÅÄÖ](?:\.\s?[a-zåäö]|[A-Za-zåäö]{0,2})\.?\s?\d+(?:\s?[a-z])?(?:[:.,]\s?\d+[a-z]?)*(?:\s?[a-z])?\.?")
+# description instead of after "i:": "D 1020 c", "L 70:57", "F.l.9:2.", "A. 177.",
+# "Y 108:1-4"
+SHELF_ONLY_RE = re.compile(r"\*?\s*(?!U\.\s?å\b)[A-ZÅÄÖ](?:\.\s?[a-zåäö]|[A-Za-zåäö]{0,2})\.?\s?\d+(?:\s?[a-z])?(?:[:.,]\s?\d+[a-z]?(?:\s?[-–]\s?\d+[a-z]?)?)*(?:\s?[a-z])?\.?")
+# A collection and its shelfmark after "i:": "Arvid Berghmans heraldiska samling. Y 105"
+NAMED_SHELF_RE = re.compile(r"(.*\bsaml(?:ing(?:en)?)?)\.\s(" + SHELF_ONLY_RE.pattern + ")")
 # The same after "i" without its colon, on a line of its own: "i L 107:23:4",
 # "i A. 75 a."
 I_SHELF_RE = re.compile(r"i\s+(" + SHELF_ONLY_RE.pattern + ")")
@@ -109,6 +113,8 @@ def shelfmarks_of_reference(s: str) -> list[str]:
         if not t.endswith(","):
             break
         t = t[:-1]
+    if not found and (m := NAMED_SHELF_RE.fullmatch(t)):
+        return [m[1], m[2].rstrip(".,")]
     return found or [s]
 
 # A volume number spaced out by the typewriter and read digit by digit: "L 1 1

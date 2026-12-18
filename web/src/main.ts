@@ -5,7 +5,7 @@ import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, lo
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
 import { type Suggestion, type Without, initPanel, pillsFor, renderPills, suggest } from "./qualifiers";
-import { CLASS_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
+import { CLASS_LABELS, COLLECTIONS, OLD_COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, splitFacet, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -114,7 +114,7 @@ function parseHash(): Route {
     to: Number(p.get("till")) || null,
     field: (p.get("fält") ?? "") in FIELDS ? (p.get("fält") as Field) : "",
     box: Number.isFinite(box) && box > 0 ? box : null,
-    facets: Object.fromEntries(FACETS.map(({ key }) => [key, (p.get(key) ?? "").split(facetSep(key)).filter(Boolean)])) as Selected,
+    facets: Object.fromEntries(FACETS.map(({ key }) => [key, splitFacet(key, p.get(key) ?? "")])) as Selected,
     card: p.get("kort"),
     page: Math.max(1, Number(p.get("sida")) || 1),
   };
@@ -238,7 +238,7 @@ function resultItem(c: Card, r: Route, terms: string[]): string {
 }
 
 // Which <details> in the facet panel are open, kept across re-renders.
-const openFacets = new Set<string>(["panel", "typ", "sekel", "signum", "c", "lank"]);
+const openFacets = new Set<string>(["panel", "typ", "sekel", "signum", "lank"]);
 try {
   const saved = localStorage.getItem("facets-open");
   if (saved) for (const x of JSON.parse(saved) as string[]) openFacets.add(x);
@@ -357,7 +357,7 @@ facetsEl.addEventListener("click", (e) => {
 // Each starts in the order it always had; the shelfmark tree keeps its own.
 type SortOrder = "most" | "least" | "az" | "za";
 const SORTS: [SortOrder, string][] = [["most", "Flest träffar"], ["least", "Minst träffar"], ["az", "A–Ö"], ["za", "Ö–A"]];
-const SORT_DEFAULTS: Record<string, SortOrder> = { typ: "most", sekel: "az", lada: "az", c: "most", person: "most", titel: "most" };
+const SORT_DEFAULTS: Record<string, SortOrder> = { typ: "most", sekel: "az", lada: "az", person: "most", titel: "most" };
 const facetSort: Record<string, SortOrder> = { ...SORT_DEFAULTS };
 try {
   const saved = JSON.parse(localStorage.getItem("facets-sort") ?? "{}") as Record<string, string>;
@@ -503,8 +503,8 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
   // the sites in a fixed order, then cards without links
   const lank = Object.keys(LINK_VALUES).filter((v) => counts.lank.has(v) || r.facets.lank.includes(v)).map((v): [string, number] => [v, counts.lank.get(v) ?? 0]);
 
-  // shelfmarks: letters A-Ö, each with its series and their volumes; then
-  // named collections
+  // shelfmarks: letters A-Ö, each with its series and their volumes; the
+  // named classes; and Gamla samlingsbeteckningar, its series the collections
   const sig = counts.signum;
   const volumesBySeries = new Map<string, [string, number][]>();
   // a volume's series is the longest class or series its name starts with
@@ -567,25 +567,20 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
   const letterRows = letters
     .map(([k, n]) => {
       const letter = k.slice(2);
-      // the letter's series in alphabetical order: Fa, Fb, Fc …
+      // the letter's series in alphabetical order: Fa, Fb, Fc …; those of Gamla samlingsbeteckningar by name
+      const inClass = (v: string) =>
+        letter === OLD_COLLECTIONS ? COLLECTIONS.has(v.slice(2)) : v.startsWith(`s:${letter}`) && v !== `s:${letter}` && !COLLECTIONS.has(v.slice(2));
       const series = [...sig]
-        .filter(([v]) => v.startsWith(`s:${letter}`) && v !== `s:${letter}`)
+        .filter(([v]) => v.startsWith("s:") && inClass(v))
         .sort((a, b) => a[0].localeCompare(b[0], "sv"));
       const label = `<b>${esc(letter)}</b>${CLASS_LABELS[letter] ? ` ${esc(CLASS_LABELS[letter])}` : ""}`;
       const sub = series.length
-        ? details(`k${letter}`, `${series.length} ${series.length === 1 ? "serie" : "serier"}`, `<ul class="${SUB_LIST}">${series.map(([v, m]) => withVolumes(v, esc(valueLabel("signum", v)), m)).join("")}</ul>`, "sub")
+        ? details(`k${letter}`, `${series.length} ${series.length === 1 ? "serie" : "serier"}`, `<ul class="${SUB_LIST}">${series.map(([v, m]) => withVolumes(v, esc(valueLabel("signum", v)) + (SERIES_LABELS[v.slice(2)] ? ` ${esc(SERIES_LABELS[v.slice(2)])}` : ""), m)).join("")}</ul>`, "sub")
         : "";
       // volumes of the series that is just the letter ("D 944") sit on the letter
       return withVolumes(k, label, n, sub);
     })
     .join("");
-  const collections = sorted("c", byCount(sig, (v) => v.startsWith("c:")), (v) => valueLabel("signum", v));
-  const chosenOutside = collections.slice(15).filter(([v]) => r.facets.signum.includes(v));
-  const collectionList =
-    list("signum", [...collections.slice(0, 15), ...chosenOutside]) +
-    (collections.length > 15
-      ? details("c-more", `${collections.length - 15} till`, list("signum", collections.slice(15).filter(([v]) => !chosenOutside.some(([c]) => c === v)), true), "sub")
-      : "");
 
   // persons and titles: the most frequent, and the rest by searching; built when opened
   const searchable = (key: "person" | "titel", label: string, placeholder: string, none: string, more: string) => {
@@ -645,7 +640,6 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
     searchable("titel", "Titel/yrke", "T.ex. landshövding", "Ingen titel", "sök på titel"),
     details("sekel", "Tid", years + (sekel.length ? list("sekel", sekel) : ""), "facet"),
     letters.length ? details("signum", "Signum", `<ul class="${FACET_LIST}">${letterRows}</ul>`, "facet") : "",
-    collections.length ? details("c", "Samlingar", collectionList, "facet") : "",
     lank.length ? details("lank", "Länkar", list("lank", lank), "facet") : "",
     boxRows ? details("lada", "Låda", `<ul class="${FACET_LIST}">${boxRows}</ul>`, "facet") : "",
   ].join("");
@@ -760,8 +754,8 @@ async function renderCard(r: Route): Promise<void> {
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
   // the shelfmarks, a corrected one with what the OCR read or the card has (see data/corrections/)
-  // and the descriptions found from it in manuscripta.se and Arken: one shelfmark a line when there are any
-  const SITES = { manuscripta: "manuscripta.se", arken: "Arken" };
+  // and the descriptions found from it in manuscripta.se, Arken and Riksarkivet: one shelfmark a line when there are any
+  const SITES = { manuscripta: "manuscripta.se", arken: "Arken", riksarkivet: "Riksarkivet" };
   const shelfmarkText = () => {
     const items = (card.shelfmarks ?? []).map((s) =>
       highlight(s, terms)
