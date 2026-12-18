@@ -89,14 +89,24 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
 /** Signum's named classes: those before the letters, and those after. */
 export const SIGNUM_ORDER = {
   first: SIGNUM_FIRST.map(([, name]) => name),
-  last: [...new Set(NAMED_SIGNA.map(([, name]) => name))],
+  last: [...new Set(NAMED_SIGNA.map(([, name]) => name)), "Samlingar"],
 };
-// and these under Samlingar (none on the cards so far):
-const NAMED: [RegExp, string][] = [
-  [/^Til\.\s?(?:Esp|Fr|It|Lat|Ty)\.\s?\d{1,4}/, "Til."],
-  [/^Cod\.\s?Orient\.\s?\d{1,4}/i, "Cod. Orient."], // also "Cod.orient. 97"
-  [/^Osign\./, "Osign."],
+// and the class Samlingar, last, its series these collections, some by volume, the first number:
+const NAMED: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] = [
+  // "Samf:s Pro fide et christianismo arkiv, 3:2:4", "Sámfs Pro fide et christianismo arkiv, 22:2"
+  [/^S[aá]mf:?s\.?\s?Pro fide et christianismo arkiv[,.]?\s?(\d{1,2})?(?!\d)/i, "Samf:s Pro fide et christianismo arkiv", (m) => m[1] ?? ""],
+  // "LA 1: Ö 25:1-3", "LA 5:4:1-4", "LA 7"
+  [/^LA\s?(\d{1,2})(?!\d)/, "LA", (m) => m[1]],
+  // "Ellen Keys saml. 68:6", "Ellen Keys saml.25:8", "Ellen Keys Samling 65", "Ellen Keys saml. 66-78"
+  [/^Ellen\s?Keys\s?saml(?:\.|ing)?\s?(\d{1,2})?(?!\d)/i, "Ellen Keys saml.", (m) => m[1] ?? ""],
+  // also "Arvid Bergmans heraldiska samling"
+  [/^Arvid\s?Berg?h?mans\s?herald/i, "Arvid Berghmans heraldiska samling", null],
+  [/^Til\.\s?(?:Esp|Fr|It|Lat|Ty)\.\s?\d{1,4}/, "Til.", null],
+  [/^Cod\.\s?Orient\.\s?\d{1,4}/i, "Cod. Orient.", null], // also "Cod.orient. 97"
+  [/^Osign\./, "Osign.", null], // Til. and Osign.: none on the cards so far
 ];
+/** The series of Samlingar (not of the letter their name starts with: LA is not in L). */
+export const COLLECTIONS = new Set(NAMED.map(([, name]) => name));
 
 // Series letters, a volume number and an optional letter after it, however
 // spaced and dotted: "D. 944", "A.77 a", "I. t. 23", "V.p.20". Parts after
@@ -105,8 +115,8 @@ const VOLUME_RE = /^([A-ZÅÄÖ])(?:\s?\.?\s?([a-zåäöA-ZÅÄÖ])(?!\p{L}))?\s
 
 /** Shelfmark values of a card: "k:L" for the letter (subject class), "s:Fl"
  * for a lettered series, "v:Fl 9" for a volume in it, "k:Rål." for a named
- * class listed with the letters ("v:Rål. 4:o 174"), "c:Til." for one listed
- * under Samlingar. Ep is a class of its own, its series the writers'
+ * class listed with the letters ("v:Rål. 4:o 174"), "s:LA" for a collection
+ * under Samlingar ("k:Samlingar", "v:LA 1"). Ep is a class of its own, its series the writers'
  * initials: "k:Ep", "s:Ep S", "v:Ep S 53". */
 export function shelfValues(shelfmark: string): string[] {
   const values = leadingValues(shelfmark);
@@ -137,7 +147,12 @@ function leadingValues(shelfmark: string): string[] {
     const m = s.match(re);
     if (m) return volume ? [`k:${name}`, `v:${name} ${volume(m)}`] : [`k:${name}`];
   }
-  for (const [re, name] of NAMED) if (re.test(s)) return [`c:${name}`];
+  for (const [re, name, volume] of NAMED) {
+    const m = s.match(re);
+    if (!m) continue;
+    const v = volume?.(m);
+    return v ? ["k:Samlingar", `s:${name}`, `v:${name} ${v}`] : ["k:Samlingar", `s:${name}`];
+  }
   // also "Ep.a.8", "Ep. M: 3b", and without an initial: "Ep. 4:1-4"
   const ep = s.match(/^Ep\s?[.,]?\s?(?:([A-ZÅÄÖa-zåäö])(?!\p{L})\s?[.:]?\s?)?(\d+)(?:\s?([a-z])(?!\p{L}))?/u);
   if (ep) {
