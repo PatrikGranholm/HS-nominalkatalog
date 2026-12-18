@@ -74,3 +74,26 @@ def test_written_file_keeps_its_form(tmp_path):
     out = tmp_path / "s.json"
     write_shelfmarks(read_json(SHELFMARKS), out)
     assert out.read_text(encoding="utf-8") == SHELFMARKS.read_text(encoding="utf-8")
+
+
+def test_import_matches_spacing_and_several_shelfmarks():
+    from pipeline.corrections import import_rows
+
+    row = lambda card, shown, to, where="Kortet är rätt men har tolkats fel": {
+        "Kort": card, "Vad är fel?": "Signum", "Så här visas det nu": shown, "Så här ska det vara": to,
+        "Var finns felet?": where, "Status": "godkänd"}
+    cards = {"30-0066": ["Aschaneus saml", "F. l. 21"], "02-0551": ["P.20", "Örnhielmiana"],
+             "29-0543": ["x. 658", "L. 1852"], "26-0140": ["L 11 c:1-4"]}
+    by_card: dict = {}
+    rep = import_rows([
+        row("30-0066", "F.l. 21", "F.b. 21", "Felet står på kortet"),  # spaced otherwise than the card
+        row("02-0551", "P. 20.", "O.20", "Felet står på kortet"),  # and a dot at the end
+        row("29-0543", "x. 658 ; L. 1852", "X. 658"),  # two shown, one right: the other is none
+        row("26-0140", "L 1 1 c:1-4", "L 12 c:1-4"),  # other spaces count
+    ], by_card, cards.get)
+    assert [(f["from"], f["to"]) for f in by_card["30-0066"]] == [("F. l. 21", "F.b. 21")]
+    assert [(f["from"], f["to"]) for f in by_card["02-0551"]] == [("P.20", "O.20")]
+    assert [(f["from"], f["to"]) for f in by_card["29-0543"]] == [("x. 658", "X. 658"), ("L. 1852", None)]
+    assert "26-0140" not in by_card and len(rep.problems) == 1
+    # more right values than shown shelfmarks
+    assert import_rows([row("29-0543", "x. 658", "X. 658 ; L 1")], {}, cards.get).problems

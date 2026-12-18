@@ -61,7 +61,14 @@ Importen läser bara godkända rader om signum och kontrollerar varje rad mot ko
 - **Ändrade:** gäller förslaget ett signum som redan är rättat, ersätts den rättelsen.
 - **Redan med:** rader som redan är införda, eller kort som redan läses rätt, hoppas över. Hela arket kan alltså
   importeras igen varje gång.
-- **Andra fält** (namn, levnadsår …) listas men förs inte in.
+- **Skrivsätt:** ”Så här visas det nu” behöver inte vara skrivet exakt som på kortet. Mellanslag efter en punkt och
+  punkt sist räknas inte, så ”F.l. 21” hittar kortets ”F. l. 21” och ”P. 20.” hittar ”P.20”. Andra mellanslag och
+  stor eller liten bokstav räknas: ”L 1 1” är inte ”L 11”.
+- **Flera signum:** står flera signum i ”Så här visas det nu”, skilda med ` ; ` som i kortvyn, får de de rätta
+  värdena i tur och ordning, och de som blir över är inga signum. ”x. 658 ; L. 1852” → ”X. 658” rättar det första och
+  tar bort det andra.
+- **Andra fält** (namn, levnadsår …) listas men förs inte in. Gäller en sådan rad egentligen signum, för in den för
+  hand i `data/corrections/shelfmarks.json`.
 - **Problem** listas och förs inte in: okänt kort, ett signum som inte finns på kortet, saknad orsak.
 
 ## 4. Publicering

@@ -79,8 +79,20 @@ NO_SHELFMARK = {"-", "–", "inget", "inget signum", "inte ett signum"}
 CARD_ID_RE = re.compile(r"\d{2}-\d{4}")
 
 
+def _spacing(s: str) -> str:
+    return re.sub(r"\.\s+", ".", " ".join(s.split())).rstrip(".")
+
+
 def same(a: str, b: str) -> bool:
-    return " ".join(a.split()) == " ".join(b.split())
+    """The same shelfmark, whether spaced after its dots or ended with one: the
+    form's "F.l. 21" is the card's "F. l. 21", "P. 20." its "P.20". Other
+    spaces and letter case count: "L 1 1" is not "L 11", "x. 658" not "X. 658"."""
+    return _spacing(a) == _spacing(b)
+
+
+def parts(value: str) -> list[str]:
+    """The shelfmarks of a field, as the card view lists them: "x. 658 ; L. 1852"."""
+    return [p for p in re.split(r"\s*;\s*", value) if p]
 
 
 @dataclass
@@ -126,32 +138,46 @@ def import_rows(rows: list[dict], by_card: dict[str, list[dict]],
         if not to and to is not None:
             rep.problems.append(f"{where}: {card_id}: inget rätt värde")
             continue
-        fixes = by_card.setdefault(card_id, [])
-        # the shelfmark as parsed, or one already corrected: then its correction changes
-        old = next((f for f in fixes if same(f["from"], shown) or (f["to"] and same(f["to"], shown))), None)
-        if old is None and to and any(same(p, to) for p in parsed):
-            rep.already += 1  # the card already reads it right, by a parse rule
-            if not fixes:
-                del by_card[card_id]
-            continue
-        if old is None and not any(same(p, shown) for p in parsed):
-            rep.problems.append(f"{where}: {card_id}: {shown!r} finns inte bland kortets signum {parsed}")
-            if not fixes:
-                del by_card[card_id]
+        # several shelfmarks shown, "x. 658 ; L. 1852" -> "X. 658": each takes the
+        # right value in its place, and those left over are no shelfmarks
+        froms, tos = parts(shown) or [shown], parts(to) if to else []
+        if len(tos) > len(froms):
+            rep.problems.append(f"{where}: {card_id}: fler rätta värden än signum, {tos} för {froms}")
             continue
         time = next((get(c) for c in COL_TIME if get(c)), "")
         note = get(COL_COMMENT) or "Rapporterat via formuläret."
-        entry = {"from": old["from"] if old else next(p for p in parsed if same(p, shown)),
-                 "to": to, "cause": cause, "note": note + (f" ({time})" if time else "")}
-        if old and old["to"] == entry["to"] and old["cause"] == entry["cause"]:
-            rep.already += 1
-        elif old:
-            fixes[fixes.index(old)] = entry
-            rep.changed.append(f"{card_id}: {entry['from']!r} -> {to!r}")
-        else:
-            fixes.append(entry)
-            rep.added.append(f"{card_id}: {entry['from']!r} -> {to!r}")
+        for i, shown_one in enumerate(froms):
+            add_one(rep, by_card, card_id, parsed, shown_one, tos[i] if i < len(tos) else None, cause,
+                    note + (f" ({time})" if time else ""), where)
     return rep
+
+
+def add_one(rep: ImportReport, by_card: dict[str, list[dict]], card_id: str, parsed: list[str],
+            shown: str, to: str | None, cause: str, note: str, where: str) -> None:
+    """Add, change or skip the correction of one shown shelfmark."""
+    fixes = by_card.setdefault(card_id, [])
+    # the shelfmark as parsed, or one already corrected: then its correction changes
+    old = next((f for f in fixes if same(f["from"], shown) or (f["to"] and same(f["to"], shown))), None)
+    if old is None and to and any(same(p, to) for p in parsed):
+        rep.already += 1  # the card already reads it right, by a parse rule
+        if not fixes:
+            del by_card[card_id]
+        return
+    if old is None and not any(same(p, shown) for p in parsed):
+        rep.problems.append(f"{where}: {card_id}: {shown!r} finns inte bland kortets signum {parsed}")
+        if not fixes:
+            del by_card[card_id]
+        return
+    entry = {"from": old["from"] if old else next(p for p in parsed if same(p, shown)),
+             "to": to, "cause": cause, "note": note}
+    if old and old["to"] == entry["to"] and old["cause"] == entry["cause"]:
+        rep.already += 1
+    elif old:
+        fixes[fixes.index(old)] = entry
+        rep.changed.append(f"{card_id}: {entry['from']!r} -> {to!r}")
+    else:
+        fixes.append(entry)
+        rep.added.append(f"{card_id}: {entry['from']!r} -> {to!r}")
 
 
 def write_shelfmarks(by_card: dict[str, list[dict]], path: Path = SHELFMARKS) -> None:
