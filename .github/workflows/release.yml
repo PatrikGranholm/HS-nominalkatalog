@@ -30,7 +30,8 @@ jobs:
             echo "::error::web/andringar.html has no section for version $tag"
             exit 1
           fi
-          if grep -q 'id="unreleased"' web/andringar.html; then
+          # Only a section opening its own line: the comment above the sections names it too.
+          if grep -qE '^[[:space:]]*<section id="unreleased">' web/andringar.html; then
             echo "::error::web/andringar.html still has unreleased changes: run python -m pipeline.release first"
             exit 1
           fi
