@@ -125,3 +125,13 @@ def test_ranges_and_lists_in_entries_and_on_cards():
     assert labels(links, "F.l. 4 (c)") == ["Fl 4c"]
     assert labels(links, "F.b.6, s. 1-6", "i: F. m. 18.[Nr 3.]") == ["Fm 18"]
     assert labels(links, "LA 1 A 98-102; Fa 9") == []
+
+
+def test_icelandic_manuscripts_as_cards_write_them():
+    links = Links(manuscripta=[{"shelfmark": s, "url": s} for s in
+                               ["Isl. papp. fol. 118", "Isl. papp. 4:o 72", "Isl. perg. 4:o 15", "Isl. perg. fol. 9 II"]])
+    assert labels(links, "Cod.Isl. papp. - Fol. nr.118") == ["Isl. papp. fol. 118"]
+    assert labels(links, "Cod.Isl.papp. - 4:0. Nr.72") == ["Isl. papp. 4:o 72"]
+    assert labels(links, "Isl. papp. 4:o nr 72, bl. 144-147") == ["Isl. papp. 4:o 72"]
+    assert labels(links, "Isl. perg. 4:0 nr 15") == ["Isl. perg. 4:o 15"]
+    assert labels(links, "Isl. perg. fol. nr. 9") == []  # Isl. perg. fol. 9 II is another volume

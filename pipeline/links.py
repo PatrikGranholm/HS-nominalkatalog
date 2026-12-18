@@ -69,7 +69,25 @@ def bare(s: str) -> str:
     s = re.sub(r"(?<=\d)\s*\.?\s*\(([a-z])\.?\)\s*$", r"\1", s)
     s = re.sub(r"(?<=\S)(?:\s*\(|(?:\s+|\.\s*)\[).*$", "", s)  # not Libris's "L135[tillägg]"
     s = re.sub(r"\s+efter\b.*$", "", s)  # what it was copied from: "A 134 b efter: A. 244"
-    return re.sub(r"(?<=\d)[.,]?\s*(?:s|sid|bl)\.\s*\d.*$", "", s)
+    s = re.sub(r"(?<=\d)[.,]?\s*(?:s|sid|bl)\.\s*\d.*$", "", s)
+    return isl(s)
+
+
+# the Icelandic manuscripts as cards write them: "Cod.Isl. papp. - Fol. nr.118",
+# "Isl. perg. 4:0 nr 15", "Isl. perg. nr 33 4:o"
+_FORMAT = r"(fol|4:[o0]|8:[o0]|12:[o0])\.?"
+_NR = r"(?:nr|n:o)?\.?\s?"
+ISL_RE = re.compile(r"^(?:cod\.?\s?)?isl\.?\s?-?\s?(perg|papp)\.?[\s,.-]*"
+                    rf"(?:{_FORMAT}[\s,.-]*{_NR}(\d{{1,4}})|{_NR}(\d{{1,4}})\s?,?\s?{_FORMAT})(?!\d)", re.I)
+
+
+def isl(s: str) -> str:
+    """An Icelandic manuscript as manuscripta.se writes it: 'Isl. papp. fol. 118'.
+    What follows the number stays: 'Isl. perg. fol. 9 II'."""
+    if not (m := ISL_RE.match(s)):
+        return s
+    fmt = (m[2] or m[5]).lower().replace(":0", ":o")
+    return f"Isl. {m[1].lower()}. {fmt + '.' if fmt == 'fol' else fmt} {m[3] or m[4]}{s[m.end():]}"
 
 
 def shelfmark_keys(s: str, lettered: frozenset[str] = frozenset()) -> list[str]:
