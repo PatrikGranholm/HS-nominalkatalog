@@ -23,6 +23,9 @@ def test_shelfmark_key():
     assert shelfmark_key("Isl. papp. 4:o 56") == "islpapp4:o56"
     assert shelfmark_key("1. L 2:1-14") == shelfmark_key("1: L 2:1-14") == "l2:1-14"
     assert shelfmark_key("L 2:1-14") == "l2:1-14"
+    assert shelfmark_key("i L 62:46") == shelfmark_key("i; L 62:46") == "l62:46"
+    assert shelfmark_key("* F. m. 40") == shelfmark_key("×F. m. 40") == shelfmark_key("xF. m. 40") == "fm40"
+    assert shelfmark_key("efter Vp 11 e") == "vp11e"
     assert shelfmark_key("L 54 (Brändström-Ulich, E. Brev till Mia-Leche Löfgren)") == "l54"
     assert shelfmark_key("Engestr. B.III.1.19.(nr 5)") == "engestrbiii119"
 

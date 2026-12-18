@@ -52,8 +52,12 @@ def shelfmark_key(s: str) -> str:
 
 
 def bare(s: str) -> str:
-    """The shelfmark without what goes before it and the note after it."""
-    s = re.sub(r"^\s*(?:\d{1,2}[.:]\s)?(?:i:|HS\s)?\s*", "", s)
+    """The shelfmark without what goes before it and the note after it. Before
+    it, as in shelfValues (web/src/facets.ts): the card's number among cards that
+    belong together, "i:" or "i" ("i L 62:46"), "HS", "efter", and a raised x or
+    an asterisk ("* F. m. 40", "×F. m. 26")."""
+    s = re.sub(r'^\s*(?:\d{1,2}[.:]\s)?(?:i\s*[:;]\s*|i\s(?=[A-ZÅÄÖ])|HS\s)?(?:annotation\s+")?(?:efter\s)?'
+               r"[\s*×]*(?:x(?=[A-ZÅÄÖ]))?", "", s)
     return re.sub(r"(?<=\S)\s*\(.*$", "", s)
 
 
