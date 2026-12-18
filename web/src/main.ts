@@ -5,7 +5,7 @@ import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, lo
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
 import { type Suggestion, type Without, initPanel, pillsFor, renderPills, suggest } from "./qualifiers";
-import { CLASS_LABELS, COLLECTIONS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
+import { CLASS_LABELS, COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -575,7 +575,7 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
         .sort((a, b) => a[0].localeCompare(b[0], "sv"));
       const label = `<b>${esc(letter)}</b>${CLASS_LABELS[letter] ? ` ${esc(CLASS_LABELS[letter])}` : ""}`;
       const sub = series.length
-        ? details(`k${letter}`, `${series.length} ${series.length === 1 ? "serie" : "serier"}`, `<ul class="${SUB_LIST}">${series.map(([v, m]) => withVolumes(v, esc(valueLabel("signum", v)), m)).join("")}</ul>`, "sub")
+        ? details(`k${letter}`, `${series.length} ${series.length === 1 ? "serie" : "serier"}`, `<ul class="${SUB_LIST}">${series.map(([v, m]) => withVolumes(v, esc(valueLabel("signum", v)) + (SERIES_LABELS[v.slice(2)] ? ` ${esc(SERIES_LABELS[v.slice(2)])}` : ""), m)).join("")}</ul>`, "sub")
         : "";
       // volumes of the series that is just the letter ("D 944") sit on the letter
       return withVolumes(k, label, n, sub);

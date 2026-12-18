@@ -37,6 +37,10 @@ export const LINK_VALUES: Record<string, string> = {
 export const CLASS_LABELS: Record<string, string> = {
   A: "Teologi",
 };
+/** What a collection's short name stands for, shown next to it. */
+export const SERIES_LABELS: Record<string, string> = {
+  LA: "Frisinnade Landsföreningens arkiv", // handed over to Riksarkivet in 1990
+};
 
 // Only shelfmarks of the forms KB uses count; anything else the OCR or the
 // parser took for a shelfmark (formats, years, titles) gives no facet value.
