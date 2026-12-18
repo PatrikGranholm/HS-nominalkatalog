@@ -95,3 +95,33 @@ def test_a_lettered_range_matches_the_archive_of_its_first_letter():
                          {"libris": "y", "signum": "HS L129", "title": "Einar Forseths samling", "url": "https://arken.kb.se/y"}])
     assert [x["url"] for x in links.card(card(["L 129 a-j"]))] == ["https://arken.kb.se/x"]
     assert [x["url"] for x in links.card(card(["L 129:4"]))] == ["https://arken.kb.se/y"]
+
+
+MS = [{"shelfmark": s, "url": f"https://www.manuscripta.se/ms/{i}"} for i, s in enumerate(
+    ["Fl 9:1", "Fl 9:2", "Fl 7a", "Fl 7b", "Fd 4:1", "Fd 4:2-5", "Fl 5:3 + Fl 5:7", "Fa 9", "Fa 15",
+     "Fh 6", "Fh 8", "Fc 5", "Fc 6", "Fl 4c", "B 179 [1]", "B 179 [2]", "D 121b", "Fm 18"])]
+
+
+def labels(links, *shelfmarks):
+    return [x["label"] for x in links.card(card(list(shelfmarks)))]
+
+
+def test_a_volume_described_in_parts_links_every_part():
+    links = Links(manuscripta=MS)
+    assert labels(links, "F.l. 9") == ["Fl 9:1", "Fl 9:2"]
+    assert labels(links, "F.l. 7") == ["Fl 7a", "Fl 7b"]
+    assert labels(links, "F.d. 4") == ["Fd 4:1", "Fd 4:2-5"]
+    assert labels(links, "B. 179") == ["B 179 [1]", "B 179 [2]"]
+    assert labels(links, "D. 121") == []  # D 121b is a volume of its own
+
+
+def test_ranges_and_lists_in_entries_and_on_cards():
+    links = Links(manuscripta=MS)
+    assert labels(links, "F d 4:3") == ["Fd 4:2-5"]
+    assert labels(links, "F. l. 5: 7") == ["Fl 5:3 + Fl 5:7"]
+    assert labels(links, "F.a. 9,15") == ["Fa 9", "Fa 15"]
+    assert labels(links, "F. c. 5 & 6") == ["Fc 5", "Fc 6"]
+    assert labels(links, "F.h. 6,8") == ["Fh 6"]  # Fh 6, page 8
+    assert labels(links, "F.l. 4 (c)") == ["Fl 4c"]
+    assert labels(links, "F.b.6, s. 1-6", "i: F. m. 18.[Nr 3.]") == ["Fm 18"]
+    assert labels(links, "LA 1 A 98-102; Fa 9") == []
