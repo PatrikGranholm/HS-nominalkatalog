@@ -44,11 +44,13 @@ export const CLASS_LABELS: Record<string, string> = {
 // and Ep, the letters, by the writer's initial ("Ep S 53") or without one ("Ep 4"):
 const SERIES_RE = /^(?:[A-DFH-Y]|[FHIJ][a-zåäö]|Sh|V[a-xö]|Ep [A-ZÅÄÖ]|Ep) \d{1,4}[a-z]?$/;
 // and the named ones, as typed, each with the name it is listed under and how
-// its volume is named (null: no volumes). Autografsamlingen is listed under
-// Signum before the letters, the others after them in this order:
+// its volume is named (null: no volumes). The autograph collections are listed
+// under Signum before the letters, the others after them in this order:
 const fmt = (f: string) => (/^fol$/i.test(f) ? "Fol." : f.replace(/:0$/, ":o")); // "4:0" is the OCR's 4:o
 const SIGNUM_FIRST: [RegExp, string, null][] = [
   [/^(?:Autogr|Autogf|Autogäf|Aytogr|Autrogr)/i, "Autografsamlingen", null],
+  [/^Kempes\s?autog/i, "Kempes autografsamling", null], // "Kempes autogr. Patkull", "Kempesautograaf"
+  [/^Beskow-Dahlgrens\s?auto/i, "Beskow-Dahlgrens autografsamling", null], // "Beskow-Dahlgrens autogr.-saml"
 ];
 const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] = [
   // "Isl. papp. 4:o nr 72", "Isl.perg. fol.10", "Cod. Isl. Papp. 4:o., Nr 53", and the
@@ -77,6 +79,8 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
   [/^Acc\.?(?:-?\s?nr\.?:?)?\s?(\d{4}\/\d{1,3})/i, "Acc.", (m) => m[1]],
   // deposits, by number: "Dep. 111", "DEP. 298", "Dep.303 kapsel I:F", "Depos. 40"
   [/^Dep(?:os)?\.?\s?(\d{1,4})(?!\d)/i, "Dep.", (m) => m[1]],
+  // by cabinet: "Sköldebrevssamlingen, skåp 2 nr 57", "Samlingen av sköldebrev, Sköldebrevsskåp 1"
+  [/^(?:Sköldebrevssamlingen|Samlingen av sköldebrev),?\s?(?:Sköldebrevs)?skåp\s?(\d)/i, "Sköldebrevssamlingen", (m) => `skåp ${m[1]}`],
 ];
 /** Signum's named classes: those before the letters, and those after. */
 export const SIGNUM_ORDER = {
