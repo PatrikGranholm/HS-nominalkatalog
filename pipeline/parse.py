@@ -38,6 +38,18 @@ MD_RE = re.compile(r"^\s*#{1,6}\s+|\*\*|__|</?[a-z][^>]*>", re.M)
 SPACED_RE = re.compile(r"(?<![\w])((?:[^\W\d_]{1,2} ){2,}[^\W\d_]{1,2})(?![\w])")
 DATES_RE = re.compile(r"\(\s*([^()]*?\d{3,4}[^()]*?)\s*\)")
 SHELF_RE = re.compile(r"(?:^|(?<=\s))i\s*[:;]\s*(\S.*?)\s*$", re.M)
+# and at the start of a line also "I: A. 148, bl. 0.", unless I is the first of
+# numbered volumes, "I: för åren 1583-1771; / II: 1772-1784;" (elsewhere a
+# capital I before a colon can be a numeral too: "Vol. I: Brev")
+SHELF_CAP_RE = re.compile(r"(?:(?:^|(?<=\s))i|^I)\s*[:;]\s*(\S.*?)\s*$", re.M)
+NUMBERED_RE = re.compile(r"^II\s*[:;]", re.M)
+# An Icelandic manuscript anywhere in the text: "C.1= Isl.perg. fol.10", "Cod. Isl.
+# Papp. 4:o., Nr 53", "Isl. perg. nr 33 4:o". Not where the catalogue is pointed
+# to: "före signum Isl. Perg. fol. 1".
+_ISL_FORMAT = r"(?:fol|4:[o0]|8:[o0]|12:[o0])\.?"
+_ISL_NR = r"(?:nr|n:o)?\.?\s?"
+ISL_TEXT_RE = re.compile(r"(?<!signum )(?<![\w.])(?:cod\.?\s?)?isl\.?\s?-?\s?(?:perg|papp)\.?[\s,.-]*"
+                         rf"(?:{_ISL_FORMAT}[\s,.-]*{_ISL_NR}\d{{1,4}}|{_ISL_NR}\d{{1,4}}\s?,?\s?{_ISL_FORMAT})(?!\d)", re.I)
 SEE_RE = re.compile(r"(?:^|(?<=\s))Se(?: även| också)?\s*(?::\s*|\s+)(\S.*?)\s*$", re.M)
 # A block that is nothing but a shelfmark, typed on its own line below the
 # description instead of after "i:": "D 1020 c", "L 70:57", "F.l.9:2.", "A. 177."
@@ -385,6 +397,7 @@ def parse(raw: str) -> dict:
         return rec
 
     texts = []
+    shelf_re = SHELF_RE if NUMBERED_RE.search(text) else SHELF_CAP_RE
     corner = None  # the last corner block taken as a shelfmark
     for b in blocks:
         t = b["text"]
@@ -401,8 +414,8 @@ def parse(raw: str) -> dict:
         if texts and (im := I_SHELF_RE.fullmatch(t)):
             rec["shelfmarks"].append(im.group(1).rstrip(".,"))
             continue
-        rec["shelfmarks"] += [x for m in SHELF_RE.finditer(t) for x in shelfmarks_of_reference(m.group(1).rstrip(".,"))]
-        t = SHELF_RE.sub("", t).strip()
+        rec["shelfmarks"] += [x for m in shelf_re.finditer(t) for x in shelfmarks_of_reference(m.group(1).rstrip(".,"))]
+        t = shelf_re.sub("", t).strip()
         if t:
             texts.append(t)
 
@@ -417,6 +430,12 @@ def parse(raw: str) -> dict:
         if m and m.group(1).replace(" ", "") not in have:
             rec["shelfmarks"].append(m.group(1).strip())
             have += m.group(1).replace(" ", "")
+
+    # Icelandic manuscripts named in the text, if not taken already
+    for m in ISL_TEXT_RE.finditer(" ".join(text.split())):
+        if (isl := m.group(0).rstrip(".,")).replace(" ", "") not in have:
+            rec["shelfmarks"].append(isl)
+            have += isl.replace(" ", "")
 
     rec["shelfmarks"] = [s for sm in rec["shelfmarks"] for s in split_shelf_list(join_spaced_digits(sm))]
 

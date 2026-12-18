@@ -375,3 +375,18 @@ def test_spaced_volume_number():
     assert j("I. 1") == "I. 1" and j("J 1") == "J 1"  # no volume number after it
     assert j("Vp 11d:1992/93:8 2 vol") == "Vp 11d:1992/93:8 2 vol"
     assert j("Ep. 0 6") == "Ep. 0 6"
+
+
+def test_capital_i_reference_at_line_start():
+    assert parse("Abel, Bo\nBrev.\nI: D. 151, s. 441.")["shelfmarks"] == ["D. 151, s. 441"]
+    # numbered volumes, not a reference
+    rec = parse("Ep. 4:1-4.\nGjörwell, Carl\nBref.\nI: för åren 1583-1771;\nII: 1772-1784;")
+    assert rec["shelfmarks"] == ["Ep. 4:1-4"]
+
+
+def test_icelandic_manuscripts_in_the_text():
+    assert parse("Ólafs saga\nC.1= Isl.perg. fol.10\nC.12= Isl.papp.4:0 67")["shelfmarks"] == \
+        ["Isl.perg. fol.10", "Isl.papp.4:0 67"]
+    assert parse("Vilkina saga\nSe: Vilkina saga. Svensk övers. Cod. Isl. Papp. 4:o., Nr 53.")["shelfmarks"] == \
+        ["Cod. Isl. Papp. 4:o., Nr 53"]
+    assert parse("Isländska handskrifter\nÖversikt finns i realkatalogen före signum Isl. Perg. fol. 1!")["shelfmarks"] == []
