@@ -5,7 +5,7 @@ import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, lo
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
 import { type Suggestion, type Without, initPanel, pillsFor, renderPills, suggest } from "./qualifiers";
-import { CLASS_LABELS, COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
+import { CLASS_LABELS, COLLECTIONS, OLD_COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -504,7 +504,7 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
   const lank = Object.keys(LINK_VALUES).filter((v) => counts.lank.has(v) || r.facets.lank.includes(v)).map((v): [string, number] => [v, counts.lank.get(v) ?? 0]);
 
   // shelfmarks: letters A-Ö, each with its series and their volumes; the
-  // named classes; and Samlingar, its series the collections
+  // named classes; and Gamla samlingsbeteckningar, its series the collections
   const sig = counts.signum;
   const volumesBySeries = new Map<string, [string, number][]>();
   // a volume's series is the longest class or series its name starts with
@@ -567,9 +567,9 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
   const letterRows = letters
     .map(([k, n]) => {
       const letter = k.slice(2);
-      // the letter's series in alphabetical order: Fa, Fb, Fc …; those of Samlingar by name
+      // the letter's series in alphabetical order: Fa, Fb, Fc …; those of Gamla samlingsbeteckningar by name
       const inClass = (v: string) =>
-        letter === "Samlingar" ? COLLECTIONS.has(v.slice(2)) : v.startsWith(`s:${letter}`) && v !== `s:${letter}` && !COLLECTIONS.has(v.slice(2));
+        letter === OLD_COLLECTIONS ? COLLECTIONS.has(v.slice(2)) : v.startsWith(`s:${letter}`) && v !== `s:${letter}` && !COLLECTIONS.has(v.slice(2));
       const series = [...sig]
         .filter(([v]) => v.startsWith("s:") && inClass(v))
         .sort((a, b) => a[0].localeCompare(b[0], "sv"));
