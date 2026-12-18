@@ -97,3 +97,25 @@ def test_import_matches_spacing_and_several_shelfmarks():
     assert "26-0140" not in by_card and len(rep.problems) == 1
     # more right values than shown shelfmarks
     assert import_rows([row("29-0543", "x. 658", "X. 658 ; L 1")], {}, cards.get).problems
+
+
+def test_rows_to_mark_done():
+    from pipeline.corrections import import_rows
+
+    row = lambda card, field, shown, to, done="": {
+        "Kort": card, "Vad är fel?": field, "Så här visas det nu": shown, "Så här ska det vara": to,
+        "Var finns felet?": "Kortet är rätt men har tolkats fel", "Status": "godkänd", "Åtgärdad": done}
+    cards = {"12-0001": ["A 1"], "12-0002": ["B 2"], "12-0003": ["C 3"]}
+    rep = import_rows([
+        row("12-0001", "Signum", "A 1", "A 7"),  # rad 2: imported, to be marked
+        row("12-0002", "Signum", "B 2", "B 8", done="2026-12-18"),  # rad 3: marked already, still imported
+        row("12-0003", "Signum", "X 9", "C 9"),  # rad 4: a problem, not to be marked
+        row("12-0001", "Namn", "Ek", "Ekh"),  # rad 5: listed
+        row("12-0002", "Namn", "Ek", "Ekh", done="för hand"),  # rad 6: corrected by hand, not listed
+    ], {}, cards.get)
+    assert rep.to_mark == [2]
+    assert len(rep.added) == 2 and len(rep.problems) == 1
+    assert len(rep.other_fields) == 1 and "rad 5" in rep.other_fields[0] and rep.done == 1
+    # a sheet without the column works as before
+    assert import_rows([{k: v for k, v in row("12-0001", "Signum", "A 1", "A 7").items() if k != "Åtgärdad"}],
+                       {}, cards.get).to_mark == [2]
