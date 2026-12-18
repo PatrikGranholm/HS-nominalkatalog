@@ -62,6 +62,8 @@ export interface Card {
   links?: ExternalLink[]; // manuscripta.se and Arken
   // corrected shelfmark -> what was read, and whether the OCR or the card had it wrong (data/corrections/)
   shelfmarks_read?: Record<string, { read: string; cause: "ocr" | "card" }>;
+  heading_read?: { read: string; cause: "ocr" | "card" }; // the heading as read, when corrected by hand
+  kind_read?: { read: string; cause: "ocr" | "card" }; // the kind of heading as read, when corrected
   text?: string;
   blocks?: Block[];
 }

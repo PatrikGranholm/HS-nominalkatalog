@@ -38,7 +38,7 @@ DEFAULT_TAG = "LightOnOCR-3-0.8B-grounding-1536px"
 DEFAULT_BASE = os.environ.get("SITE_URL", "https://patrikgranholm.github.io/HS-nominalkatalog")
 
 
-def catalogue_stats(tag: str) -> tuple[set[str], Counter, Persons, dict[str, str]]:
+def catalogue_stats(tag: str, corrections: Corrections | None = None) -> tuple[set[str], Counter, Persons, dict[str, str]]:
     """Four things learnt from the whole catalogue:
 
     - Forenames: words the headings use mostly as forenames, e.g. "Carl",
@@ -50,7 +50,10 @@ def catalogue_stats(tag: str) -> tuple[set[str], Counter, Persons, dict[str, str
     - Persons: the person headings, which mentioned names are matched against
       for the Person facet (see names.person_key).
     - Title variants: rare misreadings of a common title ("kyrkoberde"), and
-      the title they are (see titles.merge_variants)."""
+      the title they are (see titles.merge_variants).
+
+    Headings corrected by hand count as corrected."""
+    corrections = corrections or Corrections()
     fore, sur, vocab, titles = Counter(), Counter(), Counter(), Counter()
     persons = Persons()
     for box in load_boxes():
@@ -58,12 +61,13 @@ def catalogue_stats(tag: str) -> tuple[set[str], Counter, Persons, dict[str, str
         for card in load_cards(box["box"]):
             ocr = load_ocr(tag, card)
             if ocr:
-                p = parse(ocr["text"])
+                p = parse(ocr["text"], fixed := corrections.heading(card["id"]))
                 vocab.update(fold(w) for w in WORD_RE.findall(collapse_spaced(p["text"])))
                 fore.update(w for w in re.findall(r"\w+", p["forenames"] or "") if w[:1].isupper())
                 if p["forenames"]:
                     sur[p["surname"] or ""] += 1
-                if not p["guide"] and heading_kind(p, ner.get(card["id"], {}).get("head")) == "person":
+                head = None if fixed else ner.get(card["id"], {}).get("head")
+                if not p["guide"] and (corrections.kind(card["id"]) or heading_kind(p, head)) == "person":
                     persons.add(p["surname"], p["forenames"])
                     for other in p["others"]:  # "& Acke, Eva", "och Barbier, Pierre"
                         if "," in other:
@@ -80,7 +84,11 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
     if not ocr:
         rec["ocr"] = None
         return rec
-    p = parse(ocr["text"])
+    # a heading corrected by hand takes the place of the one read (see pipeline/corrections.py); the
+    # NER of the heading as read does not fit it
+    fixed = corrections.heading(card["id"]) if corrections else None
+    p = parse(ocr["text"], fixed)
+    head = None if fixed else (ner or {}).get("head")
     # shelfmarks corrected by hand (see pipeline/corrections.py)
     shelfmarks, corrected = corrections.shelfmarks(card["id"], p["shelfmarks"]) if corrections else (p["shelfmarks"], {})
     rec.update({
@@ -89,7 +97,7 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
         "dates": p["dates"], "role": p["role"], "description": p["description"],
         "shelfmarks": shelfmarks, "see": p["see"], "marker": p["marker"],
         "guide": p["guide"], "sort": p["sort"], "text": p["text"],
-        "kind": None if p["guide"] else heading_kind(p, (ner or {}).get("head")),
+        "kind": None if p["guide"] else heading_kind(p, head),
         "mentions": mentioned_names(p, (ner or {}).get("body"), forenames),
         # years the material is from, as [start, end] intervals: from the text,
         # or else the heading's life dates (see life_years)
@@ -99,6 +107,13 @@ def card_record(card: dict, ocr: dict | None, ner: dict | None = None, forenames
     })
     if corrected:
         rec["shelfmarks_read"] = corrected  # corrected shelfmark -> {"read", "cause": "ocr" | "card"}
+    # the heading and its kind as read, beside the corrected ones: {"read", "cause": "ocr" | "card"}
+    if fixed is not None and (read := parse(ocr["text"])["heading"]) != rec["heading"]:
+        rec["heading_read"] = {"read": read, "cause": corrections.cause(card["id"])}
+    if corrections and (kind := corrections.kind(card["id"])) and not p["guide"]:
+        if rec["kind"] != kind:
+            rec["kind_read"] = {"read": rec["kind"], "cause": corrections.cause(card["id"])}
+        rec["kind"] = kind
     # more persons in the heading: "& Acke, Eva", "och Barbier, Pierre"; forenames
     # alone share the first person's surname: "Lundegård, Axel & Jeanie" is Jeanie Lundegård
     rec["others"] = [shared_surname(o, p["surname"], forenames) for o in p["others"]] if rec["kind"] == "person" else []
@@ -253,10 +268,10 @@ def main() -> None:
 
     boxes_out, search, collection_items = [], [], []
     kb = 0
-    forenames, vocab, persons, title_variants = catalogue_stats(args.tag)
+    corrections = Corrections.load()
+    forenames, vocab, persons, title_variants = catalogue_stats(args.tag, corrections)
     authorities = Authorities.load()
     external = Links.load()
-    corrections = Corrections.load()
     for box in load_boxes():
         nn = f"{box['box']:02d}"
         ner = load_ner(args.tag, box["box"])
