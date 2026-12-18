@@ -110,6 +110,18 @@ const NAMED: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] = [
   [/^Ellen\s?Keys\s?saml(?:\.|ing)?\s?(\d{1,2})?(?!\d)/i, "Ellen Keys saml.", (m) => m[1] ?? ""],
   // also "Arvid Bergmans heraldiska samling"
   [/^Arvid\s?Berg?h?mans\s?herald/i, "Arvid Berghmans heraldiska samling", null],
+  // "Biographica. Bellman", "Biogr. Sv. (Br.)", "Biografi: Graaner", "Sv. saml. Biographica"
+  // (not "Biografiska saml." or "Biogr. saml. rör. sv. konstnärer")
+  [/^(?:Sv\.\s?saml\.\s?)?Biogr(?:aphica|afica|afi(?!\p{L})|\.|(?!\p{L}))(?!\.?\s?saml\.?\s?rör)/u, "Biographica", null],
+  // "Brocmans samlingar, 6", "Brocmans samlingar.⁶"
+  [/^Brocmans\s?samlingar[.,]?\s?([\d⁰¹²³⁴⁵⁶⁷⁸⁹]{1,2})?/, "Brocmans samlingar",
+    (m) => (m[1] ?? "").replace(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/g, (c) => String("⁰¹²³⁴⁵⁶⁷⁸⁹".indexOf(c)))],
+  [/^Örnhielmiana/, "Örnhielmiana", null],
+  // "Eichhorn, Konsthist.saml. 2", "Eichhorn: Konsthist.saml.11. = 1.15"
+  [/^Eichhorn[,:]?\s?Konsthist\.\s?saml\.\s?(\d{1,2})?/i, "Eichhorn, Konsthist. saml.", (m) => m[1] ?? ""],
+  [/^Lagerlöf-?saml/, "Lagerlöfsaml.", null], // "Lagerlöfsaml.: Släktpapper", "Lagerlöf-saml"
+  // "Lagergren, J.E., Saml. till Smålands hist. o. beskrifning. 8"
+  [/^Lagergren,?\s?J\.\s?E\.[,:]?\s?Saml\.\s?till\s?Smålands\s?hist[^\d]*(\d{1,2})?/, "Lagergren, Saml. till Smålands hist.", (m) => m[1] ?? ""],
   [/^Til\.\s?(?:Esp|Fr|It|Lat|Ty)\.\s?\d{1,4}/, "Til.", null],
   [/^Osign\./, "Osign.", null], // Til. and Osign.: none on the cards so far
 ];
@@ -139,11 +151,14 @@ export function shelfValues(shelfmark: string): string[] {
 
 function leadingValues(shelfmark: string): string[] {
   // continuation number ("1. L.35", "3 L.17.a-c", never 0: "0. 31" is O 31), "i:" (also "I : : Vs. 144:2", "I: V.s. 143"),
-  // the OCR's note of a stamp ("red stamp \"Vf 93a"), "efter", raised x or asterisk ("x A. 412", "*.D.792"), the OCR's stray n ("nEp.A.2b"),
+  // the OCR's note of a stamp or logo ("red stamp \"Vf 93a", "logo \"Biogr. Sv. Pts."), "efter", a tilde ("~ D. 358"),
+  // raised x or asterisk ("x A. 412", "*.D.792"), the OCR's stray n ("nEp.A.2b"),
   // and "=" where a card gives the shelfmark of the same volume ("= D.924:3")
-  const s = shelfmark.replace(/^(?:[1-9]\d?(?:[.:]\s|\s(?=[A-ZÅÄÖ])))?(?:i\s*[:;]\s*|I\s?[:;](?:\s?:)?\s*(?=[A-ZÅÄÖ])|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+"|red\s(?:stamp|signature)\s"(?=[A-ZÅÄÖ]))?(?:efter\s)?[\s*×=]*(?:(?<=\*)\.)?(?:x\s?(?=[A-ZÅÄÖ])|n(?=Ep))?/, "")
+  const s = shelfmark.replace(/^(?:[1-9]\d?(?:[.:]\s|\s(?=[A-ZÅÄÖ])))?(?:i\s*[:;]\s*|I\s?[:;](?:\s?:)?\s*(?=[A-ZÅÄÖ])|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+"|red\s(?:stamp|signature)\s"(?=[A-ZÅÄÖ])|(?:logo|signature)\s")?(?:efter\s)?[\s*×=~]*(?:(?<=\*)\.)?(?:x\s?(?=[A-ZÅÄÖ])|n(?=Ep))?/, "")
     // Iå with a colon: "I Å:1"
     .replace(/^I\s?Å\s?:\s?(?=\d)/, "Iå ")
+    // a colon after the series: "i:B: 190 b"
+    .replace(/^([A-ZÅÄÖ]):\s?(?=\d)/, "$1 ")
     // the OCR's 0 for O: "0. 31", "0 30 c", "Ep. 0 6"
     .replace(/^(Ep\s?\.?\s?)?0(?=\.?\s?\d)/, "$1O")
     // the OCR's small letter for the series' capital: "s. 116", "vf 12", "l. 6:2a-p"
