@@ -50,6 +50,8 @@ def test_arken_by_shelfmark_and_whole_archive():
 def test_shelfmark_keys_strip_every_part():
     assert shelfmark_keys("L 97:3:11") == ["l97:3:11", "l97:3", "l97"]
     assert shelfmark_keys("Vp 11 e") == ["vp11e"]
+    assert shelfmark_keys("L 69:114:Erik XIV") == ["l69:114:erikxiv", "l69:114", "l69"]
+    assert shelfmark_keys("SgA:Börjesson 1") == ["sga:börjesson1", "sga"]
 
 
 def test_a_link_from_two_shelfmarks_stays_at_the_first():

@@ -26,8 +26,9 @@ LINKS = DATA / "links"
 MANUSCRIPTA = LINKS / "manuscripta.json"
 ARKEN = LINKS / "arken.json"
 
-# "L 87:8", "Vp 11 e:3": a part of the volume or archive after a colon and a digit
-PART_RE = re.compile(r":\s*\d[^:]*$")
+# "L 87:8", "L 69:114:Erik XIV", "SgA:Börjesson 1": a part of the volume or
+# archive after a colon. "4:o" is a format, not a part: "Isl. papp. 4:o 56".
+PART_RE = re.compile(r":(?!\s*o\b)[^:]*$")
 
 
 def shelfmark_key(s: str) -> str:
