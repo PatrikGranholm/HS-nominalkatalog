@@ -63,6 +63,8 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
   // "Rål. 4:o 174", also written out: "Rålamb. saml. Fol. nr 22", "Rålamb.s. 4:0, nr.100", "Rålamb. Fol. N:o 94"
   [/^R[åa]l(?:amb|ams)?\.?\s?(?:s(?:aml)?\.\s?)?(Fol|4:[o0]|8:[o0]|12:[o0])\.?,?\s?(?:(?:nr|N:o)[.,]?\s?)?(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/iu, "Rål.",
     (m) => `${fmt(m[1])} ${m[2]}${m[3] ?? ""}`],
+  // Carlheim-Gyllenskölds Strindbergsarkiv, by volume: "SgA:6,1", "SgA: 9", "SgA:Börjesson 18"
+  [/^SgA\s?:\s?(\d{1,3}|(?:Bonnier|Börjesson)\s?\d{1,3})(?!\d)/, "SgA", (m) => m[1].replace(/(\D)\s?(\d)/, "$1 $2")],
   [/^SgKB Smirnoff/, "SgKB Smirnoff", null],
   [/^Sg\s?K\s?B/, "SgKB", null], // "SgKB: doss. 2", "Sg KB doss. 1", "SgK Bdoss.: 1"
   [/^Acc\.?\s?(\d{4}\/\d{1,3})/i, "Acc.", (m) => m[1]], // "Acc. 1982/73", "acc. 1987/10 [L]", "Acc 2012/51"
