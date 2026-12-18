@@ -35,3 +35,42 @@ def test_correction_file_is_well_formed():
         for f in fixes:
             assert set(f) == {"from", "to", "cause", "note"} and f["from"] and f["note"]
             assert f["cause"] in ("ocr", "card")
+
+
+def test_import_from_the_form():
+    import csv
+    from pathlib import Path
+
+    from pipeline.corrections import import_rows
+
+    cards = {"26-0140": ["L 1 1 c:1-4"], "28-0702": ["F. 89"], "51-0015": ["i: Vt. 128", "W. 1722"],
+             "12-0001": ["A 1"], "12-0002": [], "12-0005": ["Y 3"]}
+    with (Path(__file__).parent / "data" / "rattelser.csv").open(encoding="utf-8-sig", newline="") as f:
+        rows = list(csv.DictReader(f))
+    by_card = {"28-0702": [{"from": "F. 89", "to": "Fb 8", "cause": "card", "note": "Fel."}]}
+    rep = import_rows(rows, by_card, cards.get)
+
+    assert by_card["26-0140"] == [{"from": "L 1 1 c:1-4", "to": "L 11 c:1-4", "cause": "ocr",
+                                   "note": "Glesa siffror på kortet. (2026-12-18 09:12:03)"}]
+    # no "shown" value: the card's only shelfmark; an earlier correction is replaced
+    assert by_card["28-0702"][0]["to"] == "Fb 9" and rep.changed == ["28-0702: 'F. 89' -> 'Fb 9'"]
+    # "inget signum" drops it; the sheet's Orsak column answers "Vet inte"
+    assert by_card["51-0015"][0] | {"note": ""} == {"from": "W. 1722", "to": None, "cause": "ocr", "note": ""}
+    assert rep.waiting == 1 and rep.rejected == 1
+    assert len(rep.other_fields) == 1 and "Namn" in rep.other_fields[0]
+    assert [p.split(":")[1].strip() for p in rep.problems] == ["12-0001", "12-0005", "inget kort '99-9999'"]
+    assert "12-0005" not in by_card
+    # a card the parser already reads right
+    assert import_rows(rows[:1], {}, {"26-0140": ["L 11 c:1-4"]}.get).already == 1
+
+    # a second import of the same answers adds nothing
+    again = import_rows(rows, by_card, cards.get)
+    assert again.added == again.changed == [] and again.already == 3
+
+
+def test_written_file_keeps_its_form(tmp_path):
+    from pipeline.corrections import write_shelfmarks
+
+    out = tmp_path / "s.json"
+    write_shelfmarks(read_json(SHELFMARKS), out)
+    assert out.read_text(encoding="utf-8") == SHELFMARKS.read_text(encoding="utf-8")

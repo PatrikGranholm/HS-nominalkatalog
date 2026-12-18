@@ -230,7 +230,8 @@ rättelse anger var felet finns (`cause`: `ocr` när kortet är rätt men läste
 och har en kommentar. Rättelsen används i filtret, i sökningen och för länkarna. Kortet visar det rättade signumet
 med det som lästes inom parentes, ”(tolkat som II 16a)”, eller det som står på kortet, ”(på kortet: F. 89)”.
 Transkriptionen är oförändrad. En rättelse som inte längre passar, till exempel efter en ny OCR-körning, rapporteras
-av `pipeline.build`.
+av `pipeline.build`. Förslag till rättelser kommer in via ett Google-formulär och förs in med
+`pipeline.corrections import`; arbetsgången beskrivs i [rattelser.md](rattelser.md).
 
 ## Webbappen: allt körs i webbläsaren, utan server
 

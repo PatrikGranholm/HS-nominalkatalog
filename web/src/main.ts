@@ -1,5 +1,6 @@
 import "./style.css";
 import type MiniSearch from "minisearch";
+import { correctionLink } from "./correction-form";
 import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, loadBoxes, loadCard, loadSearchDocs, thumb } from "./data";
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
@@ -799,6 +800,7 @@ async function renderCard(r: Route): Promise<void> {
         .join(" ; ")}</dd>`
     : "";
 
+  const fix = correctionLink(card.id, card.shelfmarks);
   cardEl.hidden = false;
   mainEl.dataset.card = "";
   cardEl.innerHTML = `
@@ -838,6 +840,7 @@ async function renderCard(r: Route): Promise<void> {
         ${box ? `<a class="${PILL}" href="${box.manifest}" ${NEW_TAB}>KB:s IIIF-manifest${EXT}</a>` : ""}
         ${card.ocr ? `<a class="${PILL}" href="${base}iiif/${nn}/manifest.json" ${NEW_TAB}>IIIF-manifest med transkription${EXT}</a>` : ""}
         <a class="${PILL}" href="https://creativecommons.org/publicdomain/mark/1.0/deed.sv" ${NEW_TAB}>Public Domain Mark${EXT}</a>
+        ${fix ? `<a class="${PILL}" href="${esc(fix)}" ${NEW_TAB}>Föreslå rättelse${EXT}</a>` : ""}
       </p>
     </div>`;
 
