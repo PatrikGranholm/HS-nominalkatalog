@@ -128,6 +128,16 @@ def test_ranges_and_lists_in_entries_and_on_cards():
     assert labels(links, "LA 1 A 98-102; Fa 9") == ["Frisinnade Landsföreningens arkiv (LA)"]
 
 
+def test_collections_with_a_signum_now():
+    links = Links(arken=[{"libris": "l41", "signum": "HS L41", "title": "Ellen Keys samling", "url": "u1"},
+                         {"libris": "l41a", "signum": "HS L41a", "title": "Ellen Keys samling, tillägg"},
+                         {"libris": "pf", "signum": "HS Acc2013/73", "title": "Samfundet Pro Fide et Christianismos arkiv", "url": "u2"}])
+    assert links.archives("Ellen Keys saml. 68:6") == ["l41"]
+    assert links.archives("i: Ellen Keys saml. 66") == ["l41"]
+    assert links.archives("Samf:s Pro fide et christianismo arkiv, 3:2:4") == ["pf"]
+    assert links.archives("Sámfs Pro fide et christianismo arkiv, 22:2") == ["pf"]
+
+
 def test_archives_handed_over_to_riksarkivet():
     out = Links().card({"shelfmarks": ["LA 1: Ö 25:1-3", "LA 5:4:1-4", "L 87:8"]})
     assert [(x["shelfmark"], x["site"]) for x in out] == [("LA 1: Ö 25:1-3", "riksarkivet")]

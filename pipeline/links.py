@@ -20,6 +20,10 @@ and lists in manuscripta.se's own entries ("Fd 4:2-5", "Fl 5:3 + Fl 5:7"). A
 volume that manuscripta.se describes only in parts ("F.l. 9": Fl 9:1-9:5)
 links to every part.
 
+A collection the cards name that has since got a signum of its own links to
+its archive in Arken: "Ellen Keys saml. 68:6" to HS L41, "Samf:s Pro fide et
+christianismo arkiv, 3:2:4" to HS Acc2013/73.
+
 An archive handed over to Riksarkivet links to its description there, the
 same for every volume: LA, Frisinnade Landsföreningens arkiv (1990).
 
@@ -36,6 +40,12 @@ from pipeline.kbapi import DATA, read_json
 LINKS = DATA / "links"
 MANUSCRIPTA = LINKS / "manuscripta.json"
 ARKEN = LINKS / "arken.json"
+
+# Collections named on the cards, and their signum now
+RENAMED = [
+    (re.compile(r"^(?:i\s*:\s*)?S[aá]mf:?s\.?\s?Pro fide et christianismo arkiv", re.I), "Acc 2013/73"),
+    (re.compile(r"^(?:i\s*:\s*)?Ellen\s?Keys\s?saml", re.I), "L 41"),
+]
 
 # Archives handed over to Riksarkivet: the shelfmarks, the label, the description.
 RIKSARKIVET = [
@@ -220,6 +230,9 @@ class Links:
 
     def archives(self, s: str) -> list[str]:
         """Libris ids of the Arken archives of a card shelfmark, or else of each volume it names."""
+        for re_, signum in RENAMED:
+            if re_.match(s):
+                return [i] if (i := match_shelfmark(signum, self.arken_by_signum)) else []
         if i := match_shelfmark(s, self.arken_by_signum, self.lettered):
             return [i]
         vols = volumes(s)
