@@ -5,7 +5,7 @@ import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, lo
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
 import { type Suggestion, type Without, initPanel, pillsFor, renderPills, suggest } from "./qualifiers";
-import { CLASS_LABELS, FACETS, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
+import { CLASS_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -238,7 +238,7 @@ function resultItem(c: Card, r: Route, terms: string[]): string {
 }
 
 // Which <details> in the facet panel are open, kept across re-renders.
-const openFacets = new Set<string>(["panel", "typ", "sekel", "signum", "c"]);
+const openFacets = new Set<string>(["panel", "typ", "sekel", "signum", "c", "lank"]);
 try {
   const saved = localStorage.getItem("facets-open");
   if (saved) for (const x of JSON.parse(saved) as string[]) openFacets.add(x);
@@ -500,6 +500,8 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
 
   const typ = sorted("typ", [...counts.typ], (v) => valueLabel("typ", v));
   const sekel = sorted("sekel", [...counts.sekel]);
+  // the sites in a fixed order, then cards without links
+  const lank = Object.keys(LINK_VALUES).filter((v) => counts.lank.has(v) || r.facets.lank.includes(v)).map((v): [string, number] => [v, counts.lank.get(v) ?? 0]);
 
   // shelfmarks: letters A-Ö, each with its series and their volumes; then
   // named collections
@@ -644,6 +646,7 @@ function renderFacets(r: Route, counts: Counts | null, boxCounts: Map<number, nu
     details("sekel", "Tid", years + (sekel.length ? list("sekel", sekel) : ""), "facet"),
     letters.length ? details("signum", "Signum", `<ul class="${FACET_LIST}">${letterRows}</ul>`, "facet") : "",
     collections.length ? details("c", "Samlingar", collectionList, "facet") : "",
+    lank.length ? details("lank", "Länkar", list("lank", lank), "facet") : "",
     boxRows ? details("lada", "Låda", `<ul class="${FACET_LIST}">${boxRows}</ul>`, "facet") : "",
   ].join("");
   const none = Object.fromEntries(FACETS.map(({ key }) => [key, []])) as unknown as Selected;

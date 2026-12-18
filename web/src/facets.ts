@@ -5,7 +5,7 @@ import type { SearchDoc } from "./data";
  * hits that pass the other facets, so a count says how many cards choosing
  * that value would give. */
 
-export type FacetKey = "typ" | "sekel" | "signum" | "person" | "titel";
+export type FacetKey = "typ" | "sekel" | "signum" | "person" | "titel" | "lank";
 export type Selected = Record<FacetKey, string[]>;
 export type Counts = Record<FacetKey, Map<string, number>>;
 
@@ -15,6 +15,7 @@ export const FACETS: { key: FacetKey; label: string }[] = [
   { key: "signum", label: "Signum" },
   { key: "person", label: "Person" },
   { key: "titel", label: "Titel/yrke" },
+  { key: "lank", label: "Länkar" },
 ];
 
 /** Separator of chosen values in the URL. Person values have a comma of their
@@ -23,6 +24,12 @@ export const facetSep = (key: FacetKey) => (key === "person" ? ";" : ",");
 
 export const KINDS: Record<string, string> = {
   person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt",
+};
+
+/** Values of the Länkar facet, in their order: the sites a card links to
+ * (see pipeline/links.py), or none. */
+export const LINK_VALUES: Record<string, string> = {
+  manuscripta: "manuscripta.se", arken: "arken.kb.se", ingen: "Inga länkar",
 };
 
 /** Subject of each shelfmark letter. Only A is confirmed so far; add the
@@ -105,6 +112,7 @@ export function shelfValues(shelfmark: string): string[] {
 export function valueLabel(key: FacetKey, v: string): string {
   if (key === "typ") return KINDS[v] ?? v;
   if (key === "sekel") return `${v}-talet`;
+  if (key === "lank") return LINK_VALUES[v] ?? v;
   if (key === "person" || key === "titel") return v;
   return v.slice(2);
 }
@@ -118,6 +126,7 @@ export function valuesOf(doc: SearchDoc, years: [number, number][] | undefined):
   return {
     typ: doc.k ? [doc.k] : [], sekel: [...centuries], signum: [...shelf],
     person: doc.p ? doc.p.split(" ; ") : [], titel: doc.r ? doc.r.split(" ; ") : [],
+    lank: doc.l ? doc.l.split(" ") : ["ingen"],
   };
 }
 

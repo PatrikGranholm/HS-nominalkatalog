@@ -161,6 +161,7 @@ def search_doc(rec: dict, vocab: Counter = Counter()) -> dict:
         "p": " ; ".join(rec.get("persons") or []),
         "r": " ; ".join(rec.get("titles") or []),
         "y": " ".join(f"{a}-{b}" for a, b in rec.get("years") or []),
+        "l": " ".join(dict.fromkeys(x["site"] for x in rec.get("links") or [])),
         "t": search_text(rec.get("text") or "", vocab),
     }
 
