@@ -307,6 +307,17 @@ finns i `web/src/qualifiers.ts`.
 Sex facetter, lådan och ett årsintervall, alla i filterpanelen till vänster. Se [Facettfiltrering](#facettfiltrering-sex-filter-som-räknas-om-för-varje-sökning)
 nedan.
 
+### Sortering
+
+En meny bredvid antalet träffar sorterar listan, byggd som Libris `sort-select` och som i HS-realkatalog:
+*Relevans* (bara när man har sökt, och då förvald), *Katalogordning* (lådornas och kortens ordning, förvald annars),
+*A–Ö* och *Ö–A* efter rubriken, och *Nyast* eller *Äldst* efter kortets årtal, samma årtal som filtret Tid (det
+senaste respektive det tidigaste). Rubriker som börjar med en siffra kommer efter de andra, och kort utan rubrik
+eller årtal sist, i katalogordning. Tecken före första bokstaven räknas inte, så *[Achlek, Carl]* sorteras under A.
+En låda man bläddrar i sorteras på samma sätt. Ordningen ligger i adressen som `sort=` (`az`, `za`, `nyast`,
+`aldst`, `katalog`, `relevans`), men inte när den är den förvalda, och ett nytt val börjar om på första sidan.
+Föregående och nästa i kortvyn bläddrar fortfarande i lådan, som i den fysiska katalogen.
+
 ### Kortvyn
 
 Kortet visas med djupzoom direkt från KB:s bildserver. OCR-blocken ritas som ramar över bilden, block med sökträffar
@@ -323,7 +334,7 @@ i `pipeline/build.py` (`number_kb`, `NOT_IN_KB`).
 
 ### Länkbart läge
 
-Hela läget ligger i URL:ens hash (`#q=…&fält=person&signum=v:D+944&kort=01-0193`), så varje sökning och varje kort
+Hela läget ligger i URL:ens hash (`#q=…&fält=person&signum=v:D+944&sort=aldst&kort=01-0193`), så varje sökning och varje kort
 går att länka till. Knappen *Länk till posten* i kortvyn kopierar kortets egen adress (`#kort=45-0278`), utan
 sökningen. Inställningar som sorteringsordning sparas i `localStorage`.
 
