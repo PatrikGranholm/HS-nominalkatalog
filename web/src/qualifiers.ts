@@ -1,5 +1,5 @@
 import type { Box } from "./data";
-import { CLASS_LABELS, FACETS, KINDS, type Counts, type FacetKey, type Selected, shelfValues, valueLabel } from "./facets";
+import { CLASS_LABELS, FACETS, KINDS, LINK_VALUES, type Counts, type FacetKey, type Selected, shelfValues, valueLabel } from "./facets";
 import { FIELDS, fold, type Field } from "./search";
 
 /** The search field's pills and panel, after Libris's qualifiers: each
@@ -27,6 +27,7 @@ export const SCOPES = [
   { key: "years", label: "Årtal", typed: ["år", "årtal", "ar", "artal"] },
   { key: "sekel", label: "Århundrade", typed: ["århundrade", "sekel"] },
   { key: "typ", label: "Rubriktyp", typed: ["rubriktyp", "typ"] },
+  { key: "lank", label: "Länkar", typed: ["länkar", "lankar", "länk", "lank"] },
 ] as const;
 export type Scope = (typeof SCOPES)[number]["key"];
 
@@ -67,7 +68,7 @@ function signumLabel(v: string): string {
 const label = (key: FacetKey, v: string) => (key === "signum" ? signumLabel(v) : valueLabel(key, v));
 
 /** The pills for a route's filters, in the order the sidebar lists them:
- * Rubriktyp, Person, Titel/yrke, Tid (years, then centuries), Signum, Låda. */
+ * Rubriktyp, Person, Titel/yrke, Tid (years, then centuries), Signum, Länkar, Låda. */
 export function pillsFor(r: Filters, boxLabel: (n: number) => string): Pill[] {
   const pills: Pill[] = [];
   const facet = (key: FacetKey) => {
@@ -91,6 +92,7 @@ export function pillsFor(r: Filters, boxLabel: (n: number) => string): Pill[] {
     });
   facet("sekel");
   facet("signum");
+  facet("lank");
   if (r.box) pills.push({ kind: "Låda", label: boxLabel(r.box).replace(/^Låda /, ""), without: { box: null } });
   return pills;
 }
@@ -218,6 +220,10 @@ function suggestIn(scope: Scope, text: string, all: Counts, boxes: Box[], chosen
       return Object.entries(KINDS)
         .filter(([v, name]) => all.typ.get(v) && !chosen.facets.typ.includes(v) && fold(name).startsWith(fold(text.trim())))
         .map(([v, name]) => ({ choice: { key: "typ", value: v }, kind: "Rubriktyp", label: name, count: all.typ.get(v)! }));
+    case "lank":
+      return Object.entries(LINK_VALUES)
+        .filter(([v, name]) => all.lank.get(v) && !chosen.facets.lank.includes(v) && fold(name).startsWith(fold(text.trim())))
+        .map(([v, name]) => ({ choice: { key: "lank", value: v }, kind: "Länkar", label: name, count: all.lank.get(v)! }));
   }
 }
 

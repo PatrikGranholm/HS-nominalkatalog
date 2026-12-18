@@ -1,4 +1,4 @@
-from pipeline.build import search_text
+from pipeline.build import search_doc, search_text
 
 
 def test_split_words_joined_for_search():
@@ -62,3 +62,9 @@ def test_shared_surname():
     assert shared_surname("Olof Emil Einar", "Sporrong", forenames) == "Sporrong, Olof Emil Einar"
     assert shared_surname("Grundel Arvid Filip", "Staaff", forenames) == "Grundel Arvid Filip"
     assert shared_surname("Barbier, Pierre", "Barbier", forenames) == "Barbier, Pierre"
+
+
+def test_search_doc_lists_each_linked_site_once():
+    rec = {"id": "01-0001", "links": [{"site": "arken"}, {"site": "manuscripta"}, {"site": "arken"}]}
+    assert search_doc(rec)["l"] == "arken manuscripta"
+    assert search_doc({"id": "01-0002"})["l"] == ""

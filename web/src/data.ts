@@ -76,6 +76,7 @@ export interface SearchDoc {
   n: string; // mentioned persons
   p: string; // persons for the Person facet: the heading person and the mentioned ones, one form each
   r: string; // the heading person's titles and occupations, one form each, for the Titel/yrke facet
+  l: string; // sites the card links to, for the Länkar facet: "manuscripta arken"
   y: string; // years the material is from: "1661-1663 1700-1799", or else the life dates
   t: string; // full text
 }
