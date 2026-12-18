@@ -63,8 +63,9 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
   [/^Engestr(?:ömska)?\s?[.:]?\s?(?:saml(?:\.|ingen)?\s?)?([BC])[.\s]\s?([IVXLCivxlc]+)\s?([.,:])\s?([\dl]+)(?:\s?(\.|,)\s?([\dl]+))?/, "Engestr.",
     (m) => [m[1], m[2].toUpperCase(), m[4], m[5] === "." || m[3] === "," ? m[6] : undefined]
       .filter(Boolean).map((n) => n!.replace(/^l+$|(?<=\d)l|l(?=\d)/g, (x) => x.replace(/l/g, "1"))).join(".")],
-  // its unsigned volumes: "E.S. Osign. 20:3", "Engestr. Osign. 18", "Engestr.0sign.25", "Engestr. osigm. 19"
-  [/^(?:E\.\s?S\.|Engestr\s?\.)\s?[O0o]sig[nm]\.\s?(?:N:o\s?)?(\d{1,4})/, "Engestr.", (m) => `Osign. ${m[1]}`],
+  // its unsigned volumes: "E.S. Osign. 20:3", "Engestr. Osign. 18", "Engestr.0sign.25", "Engestr. osigm. 19",
+  // "von Engeström osign. 2"
+  [/^(?:E\.\s?S\.|Engestr\s?\.|(?:von\s)?Engeström\s)\s?[O0o]sig[nm]\.\s?(?:N:o\s?)?(\d{1,4})/, "Engestr.", (m) => `Osign. ${m[1]}`],
   [/^Huseby\s(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/u, "Huseby", (m) => `${m[1]}${m[2] ?? ""}`],
   // "Rål. 4:o 174", also written out: "Rålamb. saml. Fol. nr 22", "Rålamb.s. 4:0, nr.100", "Rålamb. Fol. N:o 94"
   [/^R[åa]l(?:amb|ams)?\.?\s?(?:s(?:aml)?\.\s?)?(Fol|4:[o0]|8:[o0]|12:[o0])\.?,?\s?(?:(?:nr|N:o)[.,]?\s?)?(\d{1,4})(?:\s?([a-z])(?!\p{L}))?/iu, "Rål.",
@@ -75,8 +76,9 @@ const NAMED_SIGNA: [RegExp, string, ((m: RegExpMatchArray) => string) | null][] 
   [/^Sg\s?K\s?B/, "SgKB", null], // "SgKB: doss. 2", "Sg KB doss. 1", "SgK Bdoss.: 1"
   // papers about Nelly Sachs, by accession: "NS 1974/98:3 Edfelt", "NS 1984/78 Lamm [L 90]"
   [/^NS\s?(\d{4}\/\d{1,3})(?!\d)/, "NS", (m) => m[1]],
-  // "Acc. 1982/73", "acc. 1987/10 [L]", "Acc 2012/51", "Acc. nr 2002/41:2", "Acc.-nr 1963/32", "Acc.nr: 1989/57"
-  [/^Acc\.?(?:-?\s?nr\.?:?)?\s?(\d{4}\/\d{1,3})/i, "Acc.", (m) => m[1]],
+  // "Acc. 1982/73", "acc. 1987/10 [L]", "Acc 2012/51", "Acc. nr 2002/41:2", "Acc.-nr 1963/32", "Acc.nr: 1989/57",
+  // and without "Acc.": "1982/124", "1970/107:1 Pergament"
+  [/^(?:Acc\.?(?:-?\s?nr\.?:?)?\s?(\d{4}\/\d{1,3})|((?:19[3-9]|20[0-2])\d\/\d{1,3})(?!\d))/i, "Acc.", (m) => m[1] ?? m[2]],
   // deposits, by number: "Dep. 111", "DEP. 298", "Dep.303 kapsel I:F", "Depos. 40"
   [/^Dep(?:os)?\.?\s?(\d{1,4})(?!\d)/i, "Dep.", (m) => m[1]],
   // by cabinet: "Sköldebrevssamlingen, skåp 2 nr 57", "Samlingen av sköldebrev, Sköldebrevsskåp 1"
@@ -105,9 +107,19 @@ const VOLUME_RE = /^([A-ZÅÄÖ])(?:\s?\.?\s?([a-zåäöA-ZÅÄÖ])(?!\p{L}))?\s
  * under Samlingar. Ep is a class of its own, its series the writers'
  * initials: "k:Ep", "s:Ep S", "v:Ep S 53". */
 export function shelfValues(shelfmark: string): string[] {
-  // continuation number ("1. L.35", never 0: "0. 31" is O 31), "i:", "efter", raised x or asterisk ("x A. 412"),
+  const values = leadingValues(shelfmark);
+  if (values.length) return values;
+  // a title, then the shelfmark: "Polhem, Chr., Blandade skrifter ... x. 265:3",
+  // "Småskrifter, Vittra ... 4:o. Engestr. Osign. N:o 69", "Mittag-Lefflersamlingen, L233"
+  const tail = shelfmark.match(/[.,]\s((?:Engestr\.\s?Osign\.|x\.\s?\d|L\s?\d).*)$/);
+  return tail ? leadingValues(tail[1]) : [];
+}
+
+function leadingValues(shelfmark: string): string[] {
+  // continuation number ("1. L.35", "3 L.17.a-c", never 0: "0. 31" is O 31), "i:" (also "I : : Vs. 144:2"),
+  // "efter", raised x or asterisk ("x A. 412", "*.D.792"), the OCR's stray n ("nEp.A.2b"),
   // and "=" where a card gives the shelfmark of the same volume ("= D.924:3")
-  const s = shelfmark.replace(/^(?:[1-9]\d?[.:]\s)?(?:i\s*[:;]\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×=]*(?:x\s?(?=[A-ZÅÄÖ]))?/, "")
+  const s = shelfmark.replace(/^(?:[1-9]\d?(?:[.:]\s|\s(?=[A-ZÅÄÖ])))?(?:i\s*[:;]\s*|I\s[:;](?:\s?:)?\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×=]*(?:(?<=\*)\.)?(?:x\s?(?=[A-ZÅÄÖ])|n(?=Ep))?/, "")
     // the OCR's 0 for O: "0. 31", "0 30 c", "Ep. 0 6"
     .replace(/^(Ep\s?\.?\s?)?0(?=\.?\s?\d)/, "$1O")
     // the OCR's small letter for the series' capital: "s. 116", "vf 12", "l. 6:2a-p"
