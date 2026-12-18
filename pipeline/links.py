@@ -93,6 +93,10 @@ class Links:
         self.manuscripta = {shelfmark_key(m["shelfmark"]): m for m in manuscripta or []}
         self.arken = {a["libris"]: a for a in arken or []}
         self.arken_by_signum = {shelfmark_key(a["signum"]): a["libris"] for a in arken or [] if a.get("signum")}
+        # a range of lettered parts also by its first: "L 129 a-j" on the card is HS L129a-k
+        for k, i in list(self.arken_by_signum.items()):
+            if m := re.match(r"^([lr]\d+[a-zåäö])-[a-zåäö]$", k):
+                self.arken_by_signum.setdefault(m[1], i)
         self.lettered = lettered_archives(a["signum"] for a in arken or [] if a.get("signum"))
 
     @classmethod

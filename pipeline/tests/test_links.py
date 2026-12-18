@@ -85,3 +85,10 @@ def test_arken_url_from_full_record():
                           "isPrimaryTopicOf": [{"@type": "Document", "uri": ["https://arken.kb.se/SE-S-HS-SgKB_Dossier4"]}]}]}
     assert arken_url(record) == "https://arken.kb.se/SE-S-HS-SgKB_Dossier4"
     assert arken_url({"@graph": [{}]}) is None
+
+
+def test_a_lettered_range_matches_the_archive_of_its_first_letter():
+    links = Links(arken=[{"libris": "x", "signum": "HS L129a-k", "title": "Teofron Dahlmans samling", "url": "https://arken.kb.se/x"},
+                         {"libris": "y", "signum": "HS L129", "title": "Einar Forseths samling", "url": "https://arken.kb.se/y"}])
+    assert [x["url"] for x in links.card(card(["L 129 a-j"]))] == ["https://arken.kb.se/x"]
+    assert [x["url"] for x in links.card(card(["L 129:4"]))] == ["https://arken.kb.se/y"]
