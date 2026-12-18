@@ -39,8 +39,32 @@ export const LINK_VALUES: Record<string, string> = {
 
 /** Subject of each shelfmark letter. Only A is confirmed so far; add the
  * others as they are known and they show next to the letter. */
+// the letters' subjects from the department's list of its shelfmarks
+// (SignumHS.docx, KSy 2014); G is vacant, and C and K are both Danica
 export const CLASS_LABELS: Record<string, string> = {
   A: "Teologi",
+  B: "Juridik",
+  C: "Danica",
+  D: "Historia",
+  Ep: "Brevsamlingar",
+  F: "Fornkunskap",
+  H: "Genealogi",
+  I: "Biografi",
+  J: "Sällskap",
+  K: "Danica",
+  L: "Enskilda arkiv",
+  M: "Geografi",
+  N: "Språkvetenskap",
+  O: "Undervisning",
+  P: "Filosofi",
+  Q: "Film",
+  R: "Litteraturhistoria",
+  S: "Skön konst",
+  T: "Teater",
+  U: "Bibliografi",
+  V: "Vitterhet",
+  X: "Diverse",
+  Y: "Heraldik",
   MfH: "Mikrofilm",
 };
 /** What a collection's short name stands for, shown next to it. */
