@@ -110,16 +110,18 @@ export function shelfValues(shelfmark: string): string[] {
   const values = leadingValues(shelfmark);
   if (values.length) return values;
   // a title, then the shelfmark: "Polhem, Chr., Blandade skrifter ... x. 265:3",
-  // "Småskrifter, Vittra ... 4:o. Engestr. Osign. N:o 69", "Mittag-Lefflersamlingen, L233"
-  const tail = shelfmark.match(/[.,]\s((?:Engestr\.\s?Osign\.|x\.\s?\d|L\s?\d).*)$/);
+  // "Småskrifter, Vittra ... 4:o. Engestr. Osign. N:o 69", "Mittag-Lefflersamlingen, L233",
+  // "Fryxell, A., Samlingar till Sveriges historia. D. 329:1:5", "Isaeus, E.L.: Rerum memorabilium. - = I.i. l",
+  // "Strödda handl. ... - i:U. 86", "Verser till och över enskilda. vt.128"
+  const tail = shelfmark.match(/(?:[.,-]\s|=\s?)((?:Engestr\.\s?Osign\.|x\.\s?\d|L\s?\d|D\.\s?\d{3}|B\s\d|vt\.\s?\d|I\.i\.\s?l|i:\s?U\.\s?\d).*)$/);
   return tail ? leadingValues(tail[1]) : [];
 }
 
 function leadingValues(shelfmark: string): string[] {
-  // continuation number ("1. L.35", "3 L.17.a-c", never 0: "0. 31" is O 31), "i:" (also "I : : Vs. 144:2"),
-  // "efter", raised x or asterisk ("x A. 412", "*.D.792"), the OCR's stray n ("nEp.A.2b"),
+  // continuation number ("1. L.35", "3 L.17.a-c", never 0: "0. 31" is O 31), "i:" (also "I : : Vs. 144:2", "I: V.s. 143"),
+  // the OCR's note of a stamp ("red stamp \"Vf 93a"), "efter", raised x or asterisk ("x A. 412", "*.D.792"), the OCR's stray n ("nEp.A.2b"),
   // and "=" where a card gives the shelfmark of the same volume ("= D.924:3")
-  const s = shelfmark.replace(/^(?:[1-9]\d?(?:[.:]\s|\s(?=[A-ZÅÄÖ])))?(?:i\s*[:;]\s*|I\s[:;](?:\s?:)?\s*|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+")?(?:efter\s)?[\s*×=]*(?:(?<=\*)\.)?(?:x\s?(?=[A-ZÅÄÖ])|n(?=Ep))?/, "")
+  const s = shelfmark.replace(/^(?:[1-9]\d?(?:[.:]\s|\s(?=[A-ZÅÄÖ])))?(?:i\s*[:;]\s*|I\s?[:;](?:\s?:)?\s*(?=[A-ZÅÄÖ])|i\s(?=[A-ZÅÄÖ]))?(?:annotation\s+"|red\s(?:stamp|signature)\s"(?=[A-ZÅÄÖ]))?(?:efter\s)?[\s*×=]*(?:(?<=\*)\.)?(?:x\s?(?=[A-ZÅÄÖ])|n(?=Ep))?/, "")
     // Iå with a colon: "I Å:1"
     .replace(/^I\s?Å\s?:\s?(?=\d)/, "Iå ")
     // the OCR's 0 for O: "0. 31", "0 30 c", "Ep. 0 6"
