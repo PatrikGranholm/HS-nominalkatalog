@@ -177,12 +177,15 @@ function persons(terms: string[], all: Counts, chosen: Filters, limit: number): 
 }
 
 /** Shelfmarks the text starts, ignoring spaces and dots ("l147" finds
- * "L 147"); the shortest first, so a series comes before its volumes. With no
- * text: the letters and named classes, the largest first. */
+ * "L 147"), and classes whose subject has a word it starts ("teol" finds
+ * A Teologi); the shortest first, so a series comes before its volumes. With
+ * no text: the letters and named classes, the largest first. */
 function signa(text: string, all: Counts, chosen: Filters, limit: number): Suggestion[] {
   const want = compact(text);
+  const bySubject = (v: string) =>
+    v.startsWith("k:") && (CLASS_LABELS[v.slice(2)] ?? "").split(/\s+/).some((w) => compact(w).startsWith(want));
   return [...all.signum]
-    .filter(([v]) => !chosen.facets.signum.includes(v) && (want ? compact(valueLabel("signum", v)).startsWith(want) : v.startsWith("k:")))
+    .filter(([v]) => !chosen.facets.signum.includes(v) && (want ? compact(valueLabel("signum", v)).startsWith(want) || bySubject(v) : v.startsWith("k:")))
     .sort(([a, n], [b, m]) => (want ? a.length - b.length : 0) || m - n)
     .slice(0, limit)
     .map(([v, n]) => signum(v, n));

@@ -376,8 +376,10 @@ sedan bokstavsklasserna A–Y och Ep, därefter de namngivna klasserna (Cod. Ori
 SgA, SgKB Smirnoff, SgKB, Sg osign., NS, Acc., Dep., Sköldebrevssamlingen, MfH) och sist Gamla
 samlingsbeteckningar, med samlingar som katalogen anger med sitt gamla namn som serier (Samf:s Pro fide et
 christianismo arkiv, LA, Ellen Keys saml., Biographica …). Under en bokstav ligger serierna (`F` → `Fl`, `Fm` …) och
-under dem volymerna. Volymerna i den serie som bara är bokstaven (`D 944`) ligger direkt på bokstaven. Några rader har
-en förklaring efter namnet: *A Teologi*, *MfH Mikrofilm*, *LA Frisinnade Landsföreningens arkiv*. Väljer man både en
+under dem volymerna. Volymerna i den serie som bara är bokstaven (`D 944`) ligger direkt på bokstaven. Bokstäverna har
+sitt ämne efter namnet, från avdelningens förteckning över signum: *A Teologi*, *B Juridik*, *L Enskilda arkiv*,
+*V Vitterhet* och så vidare, liksom några andra rader: *MfH Mikrofilm*, *LA Frisinnade Landsföreningens
+arkiv*. Förslagen under *signum:* hittar också en klass på ämnet, så att *signum: teol* ger A Teologi. Väljer man både en
 klass och en av dess volymer får man hela klassen, eftersom valen kombineras med ELLER.
 
 **Långa listor.** Med 9 428 volymer och 21 739 personer går det inte att visa allt:

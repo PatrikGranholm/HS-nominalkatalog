@@ -142,7 +142,12 @@ A volume number is 1–4 digits with an optional letter. For a named class it is
 also in `NAMED` but on no card.
 
 A class or series can have a description shown after its name: `CLASS_LABELS` (A Teologi, MfH Mikrofilm) and
-`SERIES_LABELS` (LA Frisinnade Landsföreningens arkiv).
+`SERIES_LABELS` (LA Frisinnade Landsföreningens arkiv). The letters' subjects come from the department's own list of
+its shelfmarks (*Handskriftssamlingen, signaturer m.m.*, 2014), where the letters A–M are the list's numbering:
+A Teologi, B Juridik, C Danica, D Historia, E (Ep) Brevsamlingar, F Fornkunskap, G vacant, H Genealogi, I Biografi,
+J Sällskap, K Danica (C and K both), L Enskilda arkiv, M Geografi, N Språkvetenskap, O Undervisning, P Filosofi,
+Q Film, R Litteraturhistoria, S Skön konst, T Teater, U Bibliografi, V Vitterhet (the list says Klassiska författare), X Diverse, Y Heraldik.
+The `signum:` suggestions also find a class by a word of its subject: `signum: teol` gives A Teologi.
 
 To change the whitelist:
 - **Add a letter or sub-series:** edit the character classes in `SERIES_RE`.
