@@ -138,7 +138,8 @@ L (3,967), Engestr. (2,405), I (2,091) and D (1,417). Rål. has 713 cards in 382
 - **Shelfmark mid-block:** a shelfmark followed by more text in the same block (`F.l.9:3. bl.75.`) is not found.
 - **Ep with no initial or a misread one:** 25 such shelfmarks get no value. Most have no initial (`Ep. 2`), a few
   have a zero for it (`Ep. 0 6`, O or Ö?), and the rest are odd forms like `Ep.a.8`.
-- **Not on the whitelist:** LA (139 shelfmarks) and NS (24). Bare numbers (`1`, `x. 948:2`) can't be placed.
+- **What is left:** the shelfmarks that still get no value, about 2% of them, are listed by kind in
+  [shelfmarks-remaining.md](shelfmarks-remaining.md), with the card numbers.
 - **Possible noise:** the H and J sub-series accept any letter `a`–`x`, so a few one-card series such as Ho, Ja
   and Jt may be OCR errors. The single letter O (4 cards) is also doubtful.
 - **Corrections by hand:** `data/corrections/shelfmarks.json` changes a card's shelfmark as parsed to the right one,
