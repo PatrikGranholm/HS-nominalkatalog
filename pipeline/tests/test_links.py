@@ -42,6 +42,12 @@ def test_arken_by_shelfmark_and_whole_archive():
     assert links.card(card(["L 87:8"])) == [
         {"shelfmark": "L 87:8", "site": "arken", "label": "Ellen Hagens samling (HS L87)",
          "url": "https://arken.kb.se/SE-S-HS-L87"}]
+    assert links.card(card(["L 87:3:11"]))[0]["url"] == "https://arken.kb.se/SE-S-HS-L87"
+
+
+def test_shelfmark_keys_strip_every_part():
+    assert shelfmark_keys("L 97:3:11") == ["l97:3:11", "l97:3", "l97"]
+    assert shelfmark_keys("Vp 11 e") == ["vp11e"]
 
 
 def test_a_link_from_two_shelfmarks_stays_at_the_first():

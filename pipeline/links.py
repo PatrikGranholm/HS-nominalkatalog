@@ -8,8 +8,9 @@ Both are matched by the card's shelfmarks.
                                records (pipeline/arken.py)
 
 A shelfmark matches when it is the same after shelfmark_key(): "Vp. 11 e" is
-"HS Vp11e". A shelfmark that points into a volume or archive, "L 87:8", also
-matches the whole one, "HS L87", when nothing matches it as it is.
+"HS Vp11e". A shelfmark that points into a volume or archive, "L 87:8" or
+"L 97:3:11", also matches the whole one, "HS L87" or "HS L97", when nothing
+matches it more closely.
 
 Arken is not matched by person: Libris names a writer as the creator of each
 of their manuscripts that Arken describes, 340 of them for Strindberg.
@@ -36,10 +37,12 @@ def shelfmark_key(s: str) -> str:
 
 
 def shelfmark_keys(s: str) -> list[str]:
-    """The shelfmark's key, then the whole volume's: 'L 87:8' -> l87:8, l87."""
+    """The shelfmark's key, then each enclosing part's, up to the whole volume's:
+    'L 97:3:11' -> l97:3:11, l97:3, l97."""
     keys = [shelfmark_key(s)]
-    if (whole := PART_RE.sub("", s)) != s and (k := shelfmark_key(whole)):
+    while (whole := PART_RE.sub("", s)) != s and (k := shelfmark_key(whole)):
         keys.append(k)
+        s = whole
     return keys
 
 
