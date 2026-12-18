@@ -888,13 +888,16 @@ async function renderCard(r: Route): Promise<void> {
     ["Titel/yrke", card.role || (card.titles?.length ? "" : null)],
     ["Finns i", card.shelfmarks?.join(" ; ")],
   ];
-  // the shelfmarks, a corrected one with what the OCR read or the card has (see data/corrections/)
+  // what was read or the card has, beside a value corrected by hand (see data/corrections/)
+  const asRead = (fix: { read: string; cause: "ocr" | "card" } | undefined, shown = (s: string) => esc(s), cls = "") =>
+    fix ? ` <span class="${NOTE}${cls}" title="Rättat för hand">(${fix.cause === "card" ? "på kortet:" : "tolkat som"} ${shown(fix.read)})</span>` : "";
+  // the shelfmarks, a corrected one with what the OCR read or the card has
   // and the descriptions found from it in manuscripta.se, Arken and Riksarkivet: one shelfmark a line when there are any
   const SITES = { manuscripta: "manuscripta.se", arken: "Arken", riksarkivet: "Riksarkivet" };
   const shelfmarkText = () => {
     const items = (card.shelfmarks ?? []).map((s) =>
       highlight(s, terms)
-      + (card.shelfmarks_read?.[s] ? ` <span class="${NOTE}" title="Rättat för hand">(${card.shelfmarks_read[s].cause === "card" ? "på kortet:" : "tolkat som"} ${esc(card.shelfmarks_read[s].read)})</span>` : "")
+      + asRead(card.shelfmarks_read?.[s])
       + (card.links ?? [])
         .filter((l) => l.shelfmark === s)
         .map((l) => ` <span class="text-subtle">→</span> ${SITES[l.site]}: <a class="inline-flex items-center gap-1" href="${esc(l.url)}" ${NEW_TAB}>${esc(l.label)}${EXT}</a>`)
@@ -946,14 +949,14 @@ async function renderCard(r: Route): Promise<void> {
     </div>
     <div class="aspect-[5/3.2] max-h-[62dvh] w-full overflow-hidden rounded-md bg-paper lg:aspect-[5/3]" id="viewer" role="img" aria-label="Bild av katalogkortet"></div>
     <div class="max-w-3xl">
-      <h2 class="mt-6 mb-5 font-serif text-2xl leading-snug font-medium text-balance">${highlight(cardTitle(card), terms)}</h2>
+      <h2 class="mt-6 mb-5 font-serif text-2xl leading-snug font-medium text-balance">${highlight(cardTitle(card), terms)}${asRead(card.heading_read, undefined, " font-sans font-normal")}</h2>
       ${
         card.ocr && !card.guide
           ? `<dl class="grid grid-cols-[max-content_1fr] gap-x-6 gap-y-2 text-sm [&>dt]:text-subtle">${fields
               .filter(([k, v]) => v || (k === "Titel/yrke" && v === "")) // "": titles without written text
               .map(([k, v]) => `<dt>${k}</dt><dd>${k === "Titel/yrke" ? titleLinks(v!) : k === "Finns i" ? shelfmarkText() : highlight(v!, terms)}</dd>`
                 + (k === "Levnadsår" || (k === "Namn" && !card.dates) ? auth : ""))
-              .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="${NOTE}">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}</dd>` : ""}</dl>`
+              .join("")}${see}${mentions}${yearText ? `<dt>Årtal</dt><dd>${esc(yearText)}${card.years_from === "life" ? ` <span class="${NOTE}">(levnadsår, inga årtal i texten)</span>` : ""}</dd>` : ""}${card.kind ? `<dt>Rubriktyp</dt><dd>${kinds[card.kind]}${asRead(card.kind_read, (k) => kinds[k as keyof typeof kinds] ?? esc(k))}</dd>` : ""}</dl>`
           : ""
       }
       ${

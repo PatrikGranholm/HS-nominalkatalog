@@ -387,7 +387,13 @@ def fold(s: str) -> str:
     return unicodedata.normalize("NFC", s)
 
 
-def parse(raw: str) -> dict:
+def parse(raw: str, heading: str | None = None) -> dict:
+    """The card's parts. heading, a heading corrected by hand (see
+    pipeline/corrections.py), takes the place of the heading block as read and
+    is parsed as it would have been: a leading "+" and a "Se …" in it are the
+    marker and a cross-reference, and an Icelandic shelfmark in it counts. The
+    same text as a block further down, where the OCR took another line for the
+    heading, leaves the description. The text and blocks stay as read."""
     blocks = split_blocks(raw)
     text = "\n".join(b["text"] for b in blocks)
     rec: dict = {
@@ -438,7 +444,7 @@ def parse(raw: str) -> dict:
             have += m.group(1).replace(" ", "")
 
     # Icelandic manuscripts named in the text, if not taken already
-    for m in ISL_TEXT_RE.finditer(" ".join(text.split())):
+    for m in ISL_TEXT_RE.finditer(" ".join(f"{text} {heading or ''}".split())):
         if (isl := m.group(0).rstrip(".,")).replace(" ", "") not in have:
             rec["shelfmarks"].append(isl)
             have += isl.replace(" ", "")
@@ -457,6 +463,17 @@ def parse(raw: str) -> dict:
     if see_m:
         rec["see"].append(see_m.group(1))
         heading_raw = heading_raw[: see_m.start()].strip()
+    if heading is not None:
+        # corrected by hand: its marker and cross-reference go before the misread ones
+        heading_raw = " ".join(heading.split())
+        if m := MARKER_RE.match(heading_raw):
+            rec["marker"] = "+" if "+" in (m.group(1), m.group(2)) else "⌊"
+            heading_raw = heading_raw[m.end():]
+        if see_m := SEE_RE.search(heading_raw):
+            rec["see"] = [see_m.group(1)]
+            heading_raw = heading_raw[: see_m.start()].strip()
+        same = collapse_spaced(heading_raw).translate(DASHES)
+        body = [t for t in body if collapse_spaced(" ".join(t.split())).translate(DASHES).rstrip(".") != same.rstrip(".")]
     for i, t in enumerate(body):
         sm = SEE_RE.search(t)
         if sm:
