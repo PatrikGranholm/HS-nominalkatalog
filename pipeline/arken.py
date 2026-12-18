@@ -20,7 +20,7 @@ import json
 import re
 
 from pipeline.kbapi import CACHE, KBClient, load_boxes, load_cards, read_json, write_json
-from pipeline.links import ARKEN, Links
+from pipeline.links import ARKEN, LETTER_RE, Links, shelfmark_key
 
 FIND = "https://libris.kb.se/find.jsonld"
 HARK = "https://libris.kb.se/library/HARK"
@@ -116,9 +116,13 @@ def main() -> None:
             found.append({**a, "url": url})
         if n % 100 == 0:
             print(f"  {n}/{len(cards)} ({fetch.asked} requests)", flush=True)
-    write_json(ARKEN, found)
-    print(f"{len(found)} archives linked on {sum(cards[a['libris']] for a in found)} cards "
-          f"({len(cards) - len(found)} without an Arken URL); {fetch.asked} requests")
+    # lettered L and R archives keep a lettered part of another from matching it
+    # ("L 129 a-j" is HS L129a-k, not HS L129), linked or not (see pipeline/links.py)
+    found += [a for a in archives if a["libris"] not in cards and LETTER_RE.match(shelfmark_key(a["signum"]))]
+    write_json(ARKEN, sorted(found, key=lambda a: a["libris"]))
+    linked = [a for a in found if a.get("url")]
+    print(f"{len(linked)} archives linked on {sum(cards[a['libris']] for a in linked)} cards "
+          f"({len(cards) - len(linked)} without an Arken URL); {fetch.asked} requests")
 
 
 if __name__ == "__main__":

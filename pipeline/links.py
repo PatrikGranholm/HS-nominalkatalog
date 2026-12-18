@@ -10,7 +10,8 @@ Both are matched by the card's shelfmarks.
 A shelfmark matches when it is the same after shelfmark_key(): "Vp. 11 e" is
 "HS Vp11e". A shelfmark that points into a volume or archive, "L 87:8" or
 "L 97:3:11", also matches the whole one, "HS L87" or "HS L97", when nothing
-matches it more closely.
+matches it more closely. So does a lettered part of an L or R archive in Arken,
+"L 20 d" or "R. 33 a", unless Libris has lettered archives of that number.
 
 Arken is not matched by person: Libris names a writer as the creator of each
 of their manuscripts that Arken describes, 340 of them for Strindberg.
@@ -30,27 +31,56 @@ ARKEN = LINKS / "arken.json"
 # archive after a colon. "4:o" is a format, not a part: "Isl. papp. 4:o 56".
 PART_RE = re.compile(r":(?!\s*o\b)[^:]*$")
 
+# "L 20 d", "R. 33 a", "L 8 a - q": a part of an L or R archive, named by a
+# letter. Some lettered ones are archives of their own ("HS L129a-k" is not
+# HS L129), and then the letter stays.
+LETTER_RE = re.compile(r"^([lr]\d+)[a-zåäö](?:-[a-zåäö])?$")
+
+# The L or R archive a shelfmark starts with, whatever follows: "L 159 Tillägg",
+# "L 178a Tillägg", "L 120;99", "L 175 175", "L 8 le". Only for L and R: in other
+# series a letter or a word names a volume of its own ("A 134 b").
+ARCHIVE_RE = re.compile(r"^([LR])\s?\.?\s?(\d+)(?:\s?([a-zåäö])(?![\wåäö]))?")
+
 
 def shelfmark_key(s: str) -> str:
     """'i: Vp. 11 e' and 'HS Vp11e' -> 'vp11e'. The number of a card among
     cards that belong together goes too, as in shelfValues (web/src/facets.ts):
-    '1. L 2:1-14' -> 'l2:1-14'."""
+    '1. L 2:1-14' -> 'l2:1-14'. So does a note in parentheses after it, such
+    as the archive's title or a page: 'L 54 (Brändström-Ulich, E. Brev till
+    Mia Leche Löfgren)' -> 'l54', 'Fm 18 (nr 4)' -> 'fm18'."""
+    return re.sub(r"[\s.]+", "", bare(s)).lower()
+
+
+def bare(s: str) -> str:
+    """The shelfmark without what goes before it and the note after it."""
     s = re.sub(r"^\s*(?:\d{1,2}[.:]\s)?(?:i:|HS\s)?\s*", "", s)
-    return re.sub(r"[\s.]+", "", s).lower()
+    return re.sub(r"(?<=\S)\s*\(.*$", "", s)
 
 
-def shelfmark_keys(s: str) -> list[str]:
+def shelfmark_keys(s: str, lettered: frozenset[str] = frozenset()) -> list[str]:
     """The shelfmark's key, then each enclosing part's, up to the whole volume's:
-    'L 97:3:11' -> l97:3:11, l97:3, l97."""
+    'L 97:3:11' -> l97:3:11, l97:3, l97; 'L 11 c:1-4' -> l11c:1-4, l11c, l11.
+    Then the L or R archive it starts with: 'L 159 Tillägg' -> l159tillägg, l159.
+    `lettered`: the L and R archives with lettered archives of their own ('l129')."""
     keys = [shelfmark_key(s)]
-    while (whole := PART_RE.sub("", s)) != s and (k := shelfmark_key(whole)):
+    whole = s
+    while (part := PART_RE.sub("", whole)) != whole and (k := shelfmark_key(part)):
         keys.append(k)
-        s = whole
+        whole = part
+    if (m := ARCHIVE_RE.match(bare(s))) and (k := f"{m[1]}{m[2]}{m[3] or ''}".lower()) not in keys:
+        keys.append(k)
+    if (m := LETTER_RE.match(keys[-1])) and m[1] not in lettered:
+        keys.append(m[1])
     return keys
 
 
-def match_shelfmark(shelfmark: str, index: dict):
-    for k in shelfmark_keys(shelfmark):
+def lettered_archives(signa) -> frozenset[str]:
+    """'l129' for 'HS L129a-k': archives whose lettered parts are archives of their own."""
+    return frozenset(m[1] for s in signa if (m := LETTER_RE.match(shelfmark_key(s))))
+
+
+def match_shelfmark(shelfmark: str, index: dict, lettered: frozenset[str] = frozenset()):
+    for k in shelfmark_keys(shelfmark, lettered):
         if k in index:
             return index[k]
     return None
@@ -63,6 +93,7 @@ class Links:
         self.manuscripta = {shelfmark_key(m["shelfmark"]): m for m in manuscripta or []}
         self.arken = {a["libris"]: a for a in arken or []}
         self.arken_by_signum = {shelfmark_key(a["signum"]): a["libris"] for a in arken or [] if a.get("signum")}
+        self.lettered = lettered_archives(a["signum"] for a in arken or [] if a.get("signum"))
 
     @classmethod
     def load(cls) -> "Links":
@@ -71,7 +102,7 @@ class Links:
 
     def arken_ids(self, rec: dict) -> list[str]:
         """Libris ids of the archives that match the card's shelfmarks."""
-        ids = [i for s in rec.get("shelfmarks") or [] if (i := match_shelfmark(s, self.arken_by_signum))]
+        ids = [i for s in rec.get("shelfmarks") or [] if (i := match_shelfmark(s, self.arken_by_signum, self.lettered))]
         return list(dict.fromkeys(ids))
 
     def card(self, rec: dict) -> list[dict]:
@@ -82,7 +113,7 @@ class Links:
         for s in rec.get("shelfmarks") or []:
             if ms := match_shelfmark(s, self.manuscripta):
                 out.append({"shelfmark": s, "site": "manuscripta", "label": ms["shelfmark"], "url": ms["url"]})
-            if (i := match_shelfmark(s, self.arken_by_signum)) and (a := self.arken[i]).get("url"):
+            if (i := match_shelfmark(s, self.arken_by_signum, self.lettered)) and (a := self.arken[i]).get("url"):
                 label = f"{a['title']} ({a['signum']})" if a.get("title") else a["signum"]
                 out.append({"shelfmark": s, "site": "arken", "label": label, "url": a["url"]})
         return list({x["url"]: x for x in reversed(out)}.values())[::-1]

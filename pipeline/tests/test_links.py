@@ -23,6 +23,8 @@ def test_shelfmark_key():
     assert shelfmark_key("Isl. papp. 4:o 56") == "islpapp4:o56"
     assert shelfmark_key("1. L 2:1-14") == shelfmark_key("1: L 2:1-14") == "l2:1-14"
     assert shelfmark_key("L 2:1-14") == "l2:1-14"
+    assert shelfmark_key("L 54 (Brändström-Ulich, E. Brev till Mia-Leche Löfgren)") == "l54"
+    assert shelfmark_key("Engestr. B.III.1.19.(nr 5)") == "engestrbiii119"
 
 
 def test_a_part_also_matches_the_whole():
@@ -52,6 +54,12 @@ def test_shelfmark_keys_strip_every_part():
     assert shelfmark_keys("Vp 11 e") == ["vp11e"]
     assert shelfmark_keys("L 69:114:Erik XIV") == ["l69:114:erikxiv", "l69:114", "l69"]
     assert shelfmark_keys("SgA:Börjesson 1") == ["sga:börjesson1", "sga"]
+    assert shelfmark_keys("L 20 d") == ["l20d", "l20"]
+    assert shelfmark_keys("L 129 a-j", frozenset({"l129"})) == ["l129a-j", "l129a"]
+    assert shelfmark_keys("L 159 Tillägg") == ["l159tillägg", "l159"]
+    assert shelfmark_keys("L 178a Tillägg") == ["l178atillägg", "l178a", "l178"]
+    assert shelfmark_keys("L 120;99")[-1] == "l120"
+    assert shelfmark_keys("A 134 b") == ["a134b"]
 
 
 def test_a_link_from_two_shelfmarks_stays_at_the_first():
