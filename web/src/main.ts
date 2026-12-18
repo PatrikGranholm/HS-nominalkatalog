@@ -994,10 +994,10 @@ async function route(): Promise<void> {
   if (document.activeElement !== qInput) qInput.value = r.q;
   fuzzySwitch.setAttribute("aria-checked", String(!r.exact));
   document.title = r.card
-    ? `Kort ${r.card} – Handskriftssamlingens kortkatalog`
+    ? `Kort ${r.card} – Handskriftssamlingens nominalkatalog`
     : r.q
-      ? `”${r.q}” – Handskriftssamlingens kortkatalog`
-      : "Handskriftssamlingens kortkatalog";
+      ? `”${r.q}” – Handskriftssamlingens nominalkatalog`
+      : "Handskriftssamlingens nominalkatalog";
   showPills(r);
   await Promise.all([renderList(r), renderCard(r)]);
 }
