@@ -21,6 +21,11 @@ export const FACETS: { key: FacetKey; label: string }[] = [
 /** Separator of chosen values in the URL. Person values have a comma of their
  * own ("Ahnlund, Nils"). */
 export const facetSep = (key: FacetKey) => (key === "person" ? ";" : ",");
+/** The chosen values of a facet as the URL gives them. A shelfmark value can
+ * have a comma of its own ("s:Eichhorn, Konsthist. saml."): only a comma
+ * before the next value's level separates. */
+export const splitFacet = (key: FacetKey, s: string) =>
+  s.split(key === "signum" ? /,(?=[ksv]:)/ : facetSep(key)).filter(Boolean);
 
 export const KINDS: Record<string, string> = {
   person: "Person", place: "Plats", org: "Organisation", work: "Verk", other: "Ämne/övrigt",

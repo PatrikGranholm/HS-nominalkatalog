@@ -5,7 +5,7 @@ import { type Authority, type Box, type Card, type SearchDoc, boxOf, loadBox, lo
 import { FIELDS, buildIndex, fold, queryTerms, search, seeTarget, type Field } from "./search";
 import { CardViewer } from "./viewer";
 import { type Suggestion, type Without, initPanel, pillsFor, renderPills, suggest } from "./qualifiers";
-import { CLASS_LABELS, COLLECTIONS, OLD_COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, valueLabel, valuesOf } from "./facets";
+import { CLASS_LABELS, COLLECTIONS, OLD_COLLECTIONS, SERIES_LABELS, FACETS, LINK_VALUES, SIGNUM_ORDER, type Counts, type FacetKey, type Selected, applyFacets, facetSep, splitFacet, valueLabel, valuesOf } from "./facets";
 
 const PAGE = 60;
 const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -114,7 +114,7 @@ function parseHash(): Route {
     to: Number(p.get("till")) || null,
     field: (p.get("fält") ?? "") in FIELDS ? (p.get("fält") as Field) : "",
     box: Number.isFinite(box) && box > 0 ? box : null,
-    facets: Object.fromEntries(FACETS.map(({ key }) => [key, (p.get(key) ?? "").split(facetSep(key)).filter(Boolean)])) as Selected,
+    facets: Object.fromEntries(FACETS.map(({ key }) => [key, splitFacet(key, p.get(key) ?? "")])) as Selected,
     card: p.get("kort"),
     page: Math.max(1, Number(p.get("sida")) || 1),
   };
